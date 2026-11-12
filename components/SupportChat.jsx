@@ -116,8 +116,12 @@ export default function SupportChat() {
             </ul>
             <div className="grid grid-cols-2 gap-2 border-t border-slate-200 pt-3">
               {tawkReady && (
-                <button type="button" onClick={openTawk} className="col-span-2 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-brand-500 py-2.5 text-sm font-black text-slate-950 hover:bg-brand-600">
-                  <MessageCircle size={16} aria-hidden="true" />Live chat
+                <button type="button" onClick={openTawk} className="relative col-span-2 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-brand-500 py-2.5 text-sm font-black text-slate-950 hover:bg-brand-600">
+                  <MessageCircle size={16} aria-hidden="true" />Live chat<span className="sr-only"> (online)</span>
+                  <span aria-hidden="true" className="absolute right-4 top-1/2 flex h-2.5 w-2.5 -translate-y-1/2">
+                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75 motion-reduce:animate-none" />
+                    <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-500 ring-2 ring-white/70" />
+                  </span>
                 </button>
               )}
               <a href={wa} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-300 py-2.5 text-sm font-bold text-slate-800 hover:border-brand-500">

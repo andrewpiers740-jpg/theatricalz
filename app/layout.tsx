@@ -5,7 +5,7 @@ import AnnouncementBar from '@/components/AnnouncementBar';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import CartDrawer from '@/components/CartDrawer';
-import ChatHub from '@/components/ChatHub';
+import SupportChat from '@/components/SupportChat';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
@@ -70,7 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </main>
           <Footer />
           <CartDrawer />
-          <ChatHub />
+          <SupportChat />
         </CartProvider>
         {/* Cookie-free page-view counts and real-visitor speed (Core Web Vitals). Active once switched on in the Vercel project. */}
         <Analytics />

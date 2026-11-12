@@ -19,6 +19,10 @@
   --color-amber-400: #fbbf24;
   --color-amber-500: #f5a30c;
   --color-amber-600: #d98a06;
+  --color-brand-50: #fff8e6;
+  --color-brand-500: #f5a30c;
+  --color-brand-600: #d98a06;
+  --color-brand-700: #92590a;
 }
 
 /* Gold gradient on primary calls to action */

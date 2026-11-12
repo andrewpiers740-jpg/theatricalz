@@ -8,6 +8,7 @@ export const SITE = {
   currency: 'AUD',
   target: 'vercel',
   primaryColor: '#0f172a', // Cinematic slate/carbon
+  tawk: { propertyId: '6af5b5f80c67493c4d3a7816', widgetId: 'default' }, // public: appears in the tawk.to embed script
   accentColor: '#f59e0b',  // Cinema amber gold
   gscVerification: 'Pending',
   bingCode: 'Pending',
@@ -131,18 +132,6 @@ export const REPLY = {
       closing: 'Use your order reference {ref} as the transfer description for instant matching.',
     },
   ],
-};
-
-export const CHAT = {
-  channels: [
-    { type: 'whatsapp', value: '61489989442', label: 'WhatsApp Gear Desk' },
-    { type: 'phone', value: '+61489989442', label: 'Call 0489 989 442' },
-    { type: 'email', value: 'sales@theatricalz.com.au', label: 'Email Sales' },
-  ],
-  widget: {
-    type: 'tawk',
-    id: 'theatricalz',
-  },
 };
 
 export const BRAND = {

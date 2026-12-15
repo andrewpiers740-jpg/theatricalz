@@ -31,11 +31,35 @@ import TrustpilotReviewsList from '@/components/TrustpilotReviewsList';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata = {
-  title: 'Theatricalz — Pro Camera, Audio & Music Gear Australia',
+  title: 'Cameras for Sale Australia | Buy Genuine Stock - Theatricalz',
   description:
-    'Shop over 13,000 genuine Australian-stock cameras, lenses, microphones, lighting, guitars and more from Melbourne. Free StarTrack Express over $500.',
+    'Cameras for sale in Australia: shop cinema, video and mirrorless cameras. Camera deals on genuine Australian stock, free StarTrack Express over $500.',
   alternates: {
     canonical: `https://${SITE.domain}/`,
+  },
+  // Social cards repeat the homepage title and description (this replaces the site-wide defaults from layout.tsx).
+  openGraph: {
+    type: 'website',
+    siteName: SITE.name,
+    title: 'Cameras for Sale Australia | Buy Genuine Stock - Theatricalz',
+    description:
+      'Cameras for sale in Australia: shop cinema, video and mirrorless cameras. Camera deals on genuine Australian stock, free StarTrack Express over $500.',
+    url: `https://${SITE.domain}/`,
+    images: [
+      {
+        url: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1200&h=630&fit=crop',
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — cameras for sale in Australia`,
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Cameras for Sale Australia | Buy Genuine Stock - Theatricalz',
+    description:
+      'Cameras for sale in Australia: shop cinema, video and mirrorless cameras. Camera deals on genuine Australian stock, free StarTrack Express over $500.',
+    images: ['https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1200&h=630&fit=crop'],
   },
   other: {
     'og:updated_time': new Date().toISOString(),
@@ -153,12 +177,12 @@ export default function HomePage() {
 
               {/* Exact Single H1 containing target keywords */}
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.1] uppercase">
-                Pro Camera, Audio & Music Gear <span className="text-amber-400">Australia</span>
+                Cameras for Sale in <span className="text-amber-400">Australia</span>
               </h1>
 
-              {/* Brand Entity Statement */}
+              {/* Answer-first opening: states what we sell, the stock guarantee and the buying terms in one citable paragraph */}
               <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                Cinema cameras, lenses, microphones, LED lighting, guitars, drums, keys and more — over 13,000 genuine Australian-stock products shipped from our Melbourne warehouse to Australia, New Zealand and worldwide.
+                Theatricalz has cameras for sale in Australia: cinema, video and mirrorless cameras, plus lenses, audio and lighting. Every product is genuine Australian stock with official local manufacturer warranties. Prices include 10% GST, orders over $500 ship free by StarTrack Express from Melbourne, and eligible items can be returned within 30 days.
               </p>
 
               {/* Highlights List */}

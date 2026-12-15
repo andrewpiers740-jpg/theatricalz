@@ -1,9 +1,34 @@
 # Keyword Map & Technical SEO Strategy: Theatricalz
 
-## Primary Keyword
-- `pro cinema gear australia` (Target Page: Homepage /)
+## Primary keyword registry (one primary per URL, never shared — see docs/seo-rules.md)
+Data: Semrush Keyword Magic Tool, Australia database, seed "cameras for sale", pages 1–5 (500 keywords), pulled 2026-12-15. Filters: KD 0–32, volume ≥ 20.
 
-## Secondary Keywords (Tier 1 & Tier 2)
+| Page | Primary focus keyphrase | Intent | Volume | KD |
+|---|---|---|---|---|
+| `/` (homepage) | cameras for sale | Transactional | 590 | 25 |
+
+## Homepage secondary keywords (batch 1, approved 2026-12-15)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera sale | T | 590 | 22 |
+| camera deals | C | 320 | 22 |
+| digital camera sale | T | 320 | 30 |
+| buy digital camera | T | 260 | 17 |
+| canon cameras for sale | T | 170 | 24 |
+| cameras australia | C | 210 | 12 |
+| cameras on sale | T | 110 | 8 |
+| video cameras for sale | T | 90 | 21 |
+| cameras and accessories | C | 110 | 26 |
+| small cameras (informational) | I+C | 480 | 22 |
+| black friday camera deals (informational) | I+C | 90 | 14 |
+
+Notes:
+- No navigational keywords: every navigational result was a competitor brand (JB Hi-Fi, Big W, Camera House, Cameras Direct, Camzilla). Canon "store/retailer near me" would imply authorised-dealer status, which is not sourced.
+- Excluded: used/second-hand/refurbished (site sells new stock), CCTV/dashcam/body-worn/drain cameras, other cities, non-English terms.
+- "dslr for sale" and "digital slr cameras for sale" dropped: the site stocks DSLR accessories, not DSLR camera bodies.
+- Avoid "camera shop/store" wording: the address is a warehouse, not a walk-in shop.
+
+## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
 3. `canon c70 melbourne` -> /shop/video-cinema/canon-eos-c70-cinema-camera/

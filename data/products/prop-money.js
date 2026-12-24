@@ -10,7 +10,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-1-US-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -94,7 +94,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-2-US-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -178,7 +178,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-5-US-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -262,7 +262,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-10-US-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -346,7 +346,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-20-US-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -430,7 +430,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-50-US-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -514,7 +514,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-100-US-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -598,7 +598,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-100-NEW-DESIGN-US-DOLLAR-PROP-MONEY-STAC",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -682,7 +682,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 135.69,
   "sku": "PROP-US-DOLLAR-PROP-MONEY-FULL-SET-7-NOTES",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [
@@ -765,7 +765,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-1-FULL-PRINT-DOUBLE-SIDED-PROP-MONEY-STA",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -851,7 +851,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-2-FULL-PRINT-DOUBLE-SIDED-PROP-MONEY-STA",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -937,7 +937,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-5-FULL-PRINT-DOUBLE-SIDED-PROP-MONEY-STA",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -1023,7 +1023,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-10-FULL-PRINT-DOUBLE-SIDED-PROP-MONEY-ST",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -1109,7 +1109,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-20-FULL-PRINT-DOUBLE-SIDED-PROP-MONEY-ST",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -1195,7 +1195,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-50-FULL-PRINT-DOUBLE-SIDED-PROP-MONEY-ST",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -1281,7 +1281,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-100-FULL-PRINT-DOUBLE-SIDED-PROP-MONEY-S",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -1367,7 +1367,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-100-FULL-PRINT-PROP-MONEY-STACK-ORIGINAL",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -1453,7 +1453,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-20-COPY-MONEY-FULL-PRINT-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -1539,7 +1539,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-100-PLAY-MONEY-FULL-PRINT-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -1625,7 +1625,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-100-PAPER-PLAY-MONEY-STACK-CLASSIC",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -1711,7 +1711,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 150.74,
   "sku": "PROP-FULL-PRINT-PROP-MONEY-10-STACK-BRICK-100",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "brick",
   "variantNote": "10 stacks of 100 notes per brick",
   "variants": [
@@ -1797,7 +1797,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 135.66,
   "sku": "PROP-ALL-DENOMINATIONS-FULL-PRINT-MIX-7-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [
@@ -1883,7 +1883,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 22.6,
   "sku": "PROP-100-GOLD-FOIL-NOVELTY-NOTE",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "pack",
   "variantNote": "10 notes per pack",
   "variants": [
@@ -1969,7 +1969,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 15.06,
   "sku": "PROP-US-DOLLAR-GOLD-FOIL-NOVELTY-NOTE-SET-7-N",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "set",
   "variantNote": "one note of each denomination per set",
   "variants": [
@@ -2054,7 +2054,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "US Dollar (USD)",
   "price": 150.77,
   "sku": "PROP-ONE-MILLION-DOLLAR-STATUE-OF-LIBERTY-NOV",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -2140,7 +2140,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Euro (EUR)",
   "price": 22.6,
   "sku": "PROP-5-EURO-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -2224,7 +2224,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Euro (EUR)",
   "price": 22.6,
   "sku": "PROP-10-EURO-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -2308,7 +2308,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Euro (EUR)",
   "price": 22.6,
   "sku": "PROP-20-EURO-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -2392,7 +2392,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Euro (EUR)",
   "price": 22.6,
   "sku": "PROP-50-EURO-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -2476,7 +2476,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Euro (EUR)",
   "price": 22.6,
   "sku": "PROP-100-EURO-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -2560,7 +2560,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Euro (EUR)",
   "price": 22.6,
   "sku": "PROP-200-EURO-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -2644,7 +2644,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Euro (EUR)",
   "price": 22.6,
   "sku": "PROP-500-EURO-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -2728,7 +2728,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Euro (EUR)",
   "price": 135.69,
   "sku": "PROP-EURO-PROP-MONEY-FULL-SET-7-NOTES",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [
@@ -2811,7 +2811,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Euro (EUR)",
   "price": 15.06,
   "sku": "PROP-EURO-GOLD-FOIL-NOVELTY-NOTE-SET-7-NOTES",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "set",
   "variantNote": "one note of each denomination per set",
   "variants": [
@@ -2897,7 +2897,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "British Pound (GBP)",
   "price": 22.6,
   "sku": "PROP-5-BRITISH-POUND-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -2981,7 +2981,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "British Pound (GBP)",
   "price": 22.6,
   "sku": "PROP-10-BRITISH-POUND-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -3065,7 +3065,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "British Pound (GBP)",
   "price": 22.6,
   "sku": "PROP-20-BRITISH-POUND-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -3149,7 +3149,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "British Pound (GBP)",
   "price": 22.6,
   "sku": "PROP-50-BRITISH-POUND-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -3233,7 +3233,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "British Pound (GBP)",
   "price": 75.38,
   "sku": "PROP-BRITISH-POUND-PROP-MONEY-FULL-SET-4-NOTE",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [
@@ -3316,7 +3316,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Japanese Yen (JPY)",
   "price": 22.6,
   "sku": "PROP-1000-JAPANESE-YEN-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -3400,7 +3400,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Japanese Yen (JPY)",
   "price": 22.6,
   "sku": "PROP-5000-JAPANESE-YEN-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -3484,7 +3484,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Japanese Yen (JPY)",
   "price": 22.6,
   "sku": "PROP-10000-JAPANESE-YEN-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -3568,7 +3568,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Japanese Yen (JPY)",
   "price": 60.3,
   "sku": "PROP-JAPANESE-YEN-PROP-MONEY-FULL-SET-3-NOTES",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [
@@ -3651,7 +3651,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Japanese Yen (JPY)",
   "price": 22.6,
   "sku": "PROP-10000-JAPANESE-YEN-GOLD-FOIL-NOVELTY-NOT",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "pack",
   "variantNote": "10 notes per pack",
   "variants": [
@@ -3737,7 +3737,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Japanese Yen (JPY)",
   "price": 22.6,
   "sku": "PROP-5000-JAPANESE-YEN-GOLD-FOIL-NOVELTY-NOTE",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "pack",
   "variantNote": "10 notes per pack",
   "variants": [
@@ -3823,7 +3823,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Canadian Dollar (CAD)",
   "price": 22.6,
   "sku": "PROP-5-CANADIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -3907,7 +3907,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Canadian Dollar (CAD)",
   "price": 22.6,
   "sku": "PROP-10-CANADIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -3991,7 +3991,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Canadian Dollar (CAD)",
   "price": 22.6,
   "sku": "PROP-20-CANADIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4075,7 +4075,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Canadian Dollar (CAD)",
   "price": 22.6,
   "sku": "PROP-50-CANADIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4159,7 +4159,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Canadian Dollar (CAD)",
   "price": 22.6,
   "sku": "PROP-100-CANADIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4243,7 +4243,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Canadian Dollar (CAD)",
   "price": 105.54,
   "sku": "PROP-CANADIAN-DOLLAR-PROP-MONEY-FULL-SET-5-NO",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [
@@ -4326,7 +4326,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Hong Kong Dollar (HKD)",
   "price": 22.6,
   "sku": "PROP-10-HONG-KONG-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4410,7 +4410,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Hong Kong Dollar (HKD)",
   "price": 22.6,
   "sku": "PROP-20-HONG-KONG-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4494,7 +4494,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Hong Kong Dollar (HKD)",
   "price": 22.6,
   "sku": "PROP-50-HONG-KONG-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4578,7 +4578,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Hong Kong Dollar (HKD)",
   "price": 22.6,
   "sku": "PROP-100-HONG-KONG-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4662,7 +4662,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Hong Kong Dollar (HKD)",
   "price": 22.6,
   "sku": "PROP-500-HONG-KONG-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4746,7 +4746,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Hong Kong Dollar (HKD)",
   "price": 22.6,
   "sku": "PROP-1000-HONG-KONG-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4830,7 +4830,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Hong Kong Dollar (HKD)",
   "price": 120.61,
   "sku": "PROP-HONG-KONG-DOLLAR-PROP-MONEY-FULL-SET-6-N",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [
@@ -4913,7 +4913,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Korean Won (KRW)",
   "price": 22.6,
   "sku": "PROP-1000-KOREAN-WON-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -4997,7 +4997,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Korean Won (KRW)",
   "price": 22.6,
   "sku": "PROP-5000-KOREAN-WON-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -5081,7 +5081,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Korean Won (KRW)",
   "price": 22.6,
   "sku": "PROP-10000-KOREAN-WON-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -5165,7 +5165,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Korean Won (KRW)",
   "price": 22.6,
   "sku": "PROP-50000-KOREAN-WON-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -5249,7 +5249,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Korean Won (KRW)",
   "price": 75.38,
   "sku": "PROP-KOREAN-WON-PROP-MONEY-FULL-SET-4-NOTES",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [
@@ -5332,7 +5332,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Russian Ruble (RUB)",
   "price": 22.6,
   "sku": "PROP-10-RUSSIAN-RUBLE-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -5416,7 +5416,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Russian Ruble (RUB)",
   "price": 22.6,
   "sku": "PROP-50-RUSSIAN-RUBLE-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -5499,7 +5499,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Russian Ruble (RUB)",
   "price": 22.6,
   "sku": "PROP-100-RUSSIAN-RUBLE-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -5583,7 +5583,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Russian Ruble (RUB)",
   "price": 22.6,
   "sku": "PROP-500-RUSSIAN-RUBLE-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -5667,7 +5667,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Russian Ruble (RUB)",
   "price": 22.6,
   "sku": "PROP-1000-RUSSIAN-RUBLE-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -5751,7 +5751,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Russian Ruble (RUB)",
   "price": 22.6,
   "sku": "PROP-5000-RUSSIAN-RUBLE-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -5835,7 +5835,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Russian Ruble (RUB)",
   "price": 120.61,
   "sku": "PROP-RUSSIAN-RUBLE-PROP-MONEY-FULL-SET-6-NOTE",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [
@@ -5918,7 +5918,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Singapore Dollar (SGD)",
   "price": 15.06,
   "sku": "PROP-SINGAPORE-DOLLAR-GOLD-FOIL-NOVELTY-NOTE-",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "set",
   "variantNote": "one note of each denomination per set",
   "variants": [
@@ -6004,7 +6004,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Zimbabwe Dollar (ZWL)",
   "price": 22.6,
   "sku": "PROP-ZIMBABWE-100-TRILLION-DOLLAR-SILVER-FOIL",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "pack",
   "variantNote": "10 notes per pack",
   "variants": [
@@ -6089,7 +6089,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Australian Dollar (AUD)",
   "price": 22.6,
   "sku": "PROP-5-AUSTRALIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -6173,7 +6173,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Australian Dollar (AUD)",
   "price": 22.6,
   "sku": "PROP-10-AUSTRALIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -6257,7 +6257,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Australian Dollar (AUD)",
   "price": 22.6,
   "sku": "PROP-20-AUSTRALIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -6341,7 +6341,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Australian Dollar (AUD)",
   "price": 22.6,
   "sku": "PROP-50-AUSTRALIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -6425,7 +6425,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Australian Dollar (AUD)",
   "price": 22.6,
   "sku": "PROP-100-AUSTRALIAN-DOLLAR-PROP-MONEY-STACK",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "stack",
   "variantNote": "100 notes per stack",
   "variants": [
@@ -6509,7 +6509,7 @@ export const PROP_MONEY_PRODUCTS = [
   "subcategory": "Australian Dollar (AUD)",
   "price": 105.54,
   "sku": "PROP-AUSTRALIAN-DOLLAR-PROP-MONEY-FULL-SET-5-",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "variantUnit": "bundle",
   "variantNote": "one 100-note stack of each denomination per bundle",
   "variants": [

@@ -13,3 +13,6 @@ data/products/index.json
 public/product-index*.json
 public/brands.*.json
 public/compare-index*.json
+
+# Semrush API results (may be kept one month at most)
+.cache/

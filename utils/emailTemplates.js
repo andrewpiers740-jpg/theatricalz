@@ -240,7 +240,7 @@ export function orderConfirmationEmail(order, customer, appUrl = '') {
     </p>
 
     <p style="font-size: 13px; color: #64748b; margin-top: 24px; line-height: 1.5;">
-      Need immediate assistance or urgent shoot dispatch? Reply directly to this email or chat with our team on WhatsApp at <strong>+61 489 989 442</strong>.
+      Need immediate assistance or urgent shoot dispatch? Reply directly to this email or chat with our team on WhatsApp at <strong>+61 489 980 653</strong>.
     </p>
   `;
 
@@ -382,7 +382,7 @@ export function enquiryReplyEmail(opts) {
     </div>
 
     <p style="font-size: 13px; color: #64748b; margin-top: 24px; line-height: 1.5;">
-      You can reply directly to this email or speak with our gear specialists on WhatsApp at <strong>+61 489 989 442</strong>.
+      You can reply directly to this email or speak with our gear specialists on WhatsApp at <strong>+61 489 980 653</strong>.
     </p>
   `;
 

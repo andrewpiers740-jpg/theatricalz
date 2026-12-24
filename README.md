@@ -5,7 +5,7 @@ Built with **WebForge v11.1** for Next.js App Router & Vercel deployment.
 - **Domain:** `theatricalz.com.au`
 - **Location:** 3 Kirks Lane, Melbourne VIC 3000, Australia
 - **ABN:** 28 614 589 481 | **ACN:** 614 589 481
-- **Phone:** +61 489 989 442 | **WhatsApp:** 61489989442
+- **Phone:** +61 489 980 653 | **WhatsApp:** 61489980653
 - **Email:** `sales@theatricalz.com.au`
 - **Support & Live Chat:** WhatsApp direct links, Phone, Email, and Tawk.to widget support
 

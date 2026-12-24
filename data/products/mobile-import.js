@@ -9,7 +9,7 @@ export const MOBILE_IMPORT_PRODUCTS = [
   "subcategory": "Phone Rigs & Mounts",
   "price": 194,
   "sku": "k-m-19743-tablet-pc-holder-bio-based",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Mounting accessory from K&M. Holds devices securely.",
   "description": "The K&M 19743 Tablet PC Holder Bio-Based is a mounting accessory from K&M. Holds devices securely. Designed for the use listed.",

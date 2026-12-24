@@ -9,7 +9,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 35,
   "sku": "audio-technica-at6012-a-record-cleaning-kit",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Audio Technica. Keeps your camera kit working well.",
   "description": "The Audio Technica AT6012 (A) Record Cleaning Kit is a camera accessory from Audio Technica. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -47,49 +47,49 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "pgytech-roller-camera-backpack-black",
-  "name": "PGYTECH Roller Camera Backpack - Black",
-  "brand": "PGYTECH",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 473,
-  "sku": "pgytech-roller-camera-backpack-black",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from PGYTECH. Sharp stills and video. Black finish.",
-  "description": "The PGYTECH Roller Camera Backpack - Black is a camera from PGYTECH. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Black finish.",
-  "metaTitle": "PGYTECH Roller Camera Backpack - Black",
-  "metaDescription": "Camera from PGYTECH. Sharp stills and video. Black finish. The PGYTECH Roller Camera Backpack - Black is a camera from PGYTECH. Sharp stills and video. Use…",
-  "content": [
-   {
-    "h2": "PGYTECH Roller Camera Backpack - Black Overview",
-    "body": "The PGYTECH Roller Camera Backpack - Black is a camera from PGYTECH. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Black finish."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "pgytech-roller-camera-backpack-black",
+   "name": "PGYTECH Roller Camera Backpack - Black",
+   "brand": "PGYTECH",
+   "category": "photography",
+   "subcategory": "Camera Accessories",
+   "price": 473,
+   "sku": "pgytech-roller-camera-backpack-black",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Camera bag from PGYTECH. Protects your camera kit on the move.",
+   "description": "The PGYTECH Roller Camera Backpack - Black is a camera bag from PGYTECH. Protects your camera kit on the move. Carry it on your back or roll it.",
+   "metaTitle": "PGYTECH Roller Camera Backpack - Black",
+   "metaDescription": "Camera bag from PGYTECH. Protects your camera kit on the move. Carry it on your back or roll it. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "PGYTECH Roller Camera Backpack - Black Overview",
+       "body": "The PGYTECH Roller Camera Backpack - Black is a camera bag from PGYTECH. Protects your camera kit on the move. Carry it on your back or roll it."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Gear Protection",
+           "body": "Protects your camera kit on the move."
+         },
+         {
+           "h3": "Two Ways to Carry",
+           "body": "Carry it on your back or roll it."
+         },
+         {
+           "h3": "Room for Extras",
+           "body": "Expandable front compartment for clothing and accessories."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For travelling photographers and content creators."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/pgytech-roller-camera-backpack-black.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/pgytech-roller-camera-backpack-black.webp"
+   ]
  },
  {
   "slug": "fujifilm-x-s20-camera-w-xc-15-45mm-lens",
@@ -99,7 +99,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2080,
   "sku": "fujifilm-x-s20-mirrorless-camera-with-xc-15-45mm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
   "description": "The FUJIFILM X-S20 Camera w/ XC 15-45mm Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -144,7 +144,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1724,
   "sku": "sony-fe-16-25mm-f-2-8-g-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
   "description": "The Sony FE 16-25mm f/2.8 G Lens is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -189,7 +189,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 379,
   "sku": "samyang-af-18mm-f-2-8-sony-fe-full-frame-auto-focus-super-wide-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Samyang. Shapes the look of your photos and video. Sony FE Mount finish.",
   "description": "The Samyang 18mm f/2.8 Super Wide AF Lens - Sony FE Mount is a lens from Samyang. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Sony FE Mount finish.",
@@ -234,7 +234,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1146,
   "sku": "laowa-12mm-f-2-8-lite-zero-d-af-lens-sony-fe-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Sony FE Mount finish.",
   "description": "The Laowa 12mm f/2.8 Lite Zero-D AF Lens - Sony FE Mount is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Sony FE Mount finish.",
@@ -279,7 +279,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2469,
   "sku": "fujifilm-x-s20-with-xf-35mm-f-2-wr-lens-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video. Black finish.",
   "description": "The FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Black finish.",
@@ -324,7 +324,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 321,
   "sku": "laowa-4mm-f-2-8-fisheye-lens-fujifilm-x-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Fujifilm X Mount finish.",
   "description": "The Laowa 4mm f/2.8 Fisheye Lens - Fujifilm X Mount is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Fujifilm X Mount finish.",
@@ -369,7 +369,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 677,
   "sku": "samyang-35mm-t-1-9-v-af-sony-fe-full-frame",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Samyang. Shapes the look of your photos and video. Sony FE Mount finish.",
   "description": "The Samyang 35mm T1.9 V-AF Lens - Sony FE Mount is a lens from Samyang. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Sony FE Mount finish.",
@@ -407,51 +407,6 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "peak-design-camera-cube-x-large-v2-black",
-  "name": "Peak Design Camera Cube X-Large v2 - Black",
-  "brand": "Peak Design",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 265,
-  "sku": "peak-design-camera-cube-x-large-v2-black",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Peak Design. Sharp stills and video. Black finish.",
-  "description": "The Peak Design Camera Cube X-Large v2 - Black is a camera from Peak Design. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Black finish.",
-  "metaTitle": "Peak Design Camera Cube X-Large v2 - Black",
-  "metaDescription": "Camera from Peak Design. Sharp stills and video. Black finish. The Peak Design Camera Cube X-Large v2 - Black is a camera from Peak Design. Sharp stills and…",
-  "content": [
-   {
-    "h2": "Peak Design Camera Cube X-Large v2 - Black Overview",
-    "body": "The Peak Design Camera Cube X-Large v2 - Black is a camera from Peak Design. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Black finish."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
-     },
-     {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
-     },
-     {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/peak-design-camera-cube-x-large-v2-black.webp"
-  ]
- },
- {
   "slug": "fujifilm-x-e5-silver-with-sigma-18-50mm-f-2-8-dc-dn",
   "name": "FUJIFILM X-E5 Silver with Sigma 18-50mm f/2.8 DC DN",
   "brand": "Fujifilm",
@@ -459,7 +414,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 3086,
   "sku": "fujifilm-x-e5-silver-with-sigma-18-50mm-f-2-8-dc-dn",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Fujifilm. Sharp stills and video.",
   "description": "The FUJIFILM X-E5 Silver with Sigma 18-50mm f/2.8 DC DN is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable.",
@@ -504,7 +459,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 759,
   "sku": "samyang-24mm-t-1-9-v-af-sony-fe-full-frame",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Samyang. Shapes the look of your photos and video. Sony FE Mount finish.",
   "description": "The Samyang 24mm T1.9 V-AF Lens - Sony FE Mount is a lens from Samyang. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Sony FE Mount finish.",
@@ -549,7 +504,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 11778,
   "sku": "fujifilm-gfx100s-ii-w-gf-55mm-f-1-7-r-wr-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
   "description": "The FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -594,7 +549,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 11398,
   "sku": "fujifilm-gfx100s-ii-w-gf-45-100mm-f-4-r-lm-ois-wr-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
   "description": "The FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -639,7 +594,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 3086,
   "sku": "fujifilm-x-e5-black-with-sigma-18-50mm-f-2-8-dc-dn",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Fujifilm. Sharp stills and video.",
   "description": "The FUJIFILM X-E5 Black with Sigma 18-50mm f/2.8 DC DN is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable.",
@@ -684,7 +639,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 324,
   "sku": "laowa-4mm-f-2-8-fisheye-lens-sony-e-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Sony E Mount finish.",
   "description": "The Laowa 4mm f/2.8 Fisheye Lens - Sony E Mount is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Sony E Mount finish.",
@@ -729,7 +684,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 664,
   "sku": "laowa-7-5mm-f-2-lightweight-version-micro-four-thirds-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Black finish.",
   "description": "The Laowa 7.5mm f/2 Lightweight Version - Micro Four Thirds - Black is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Black finish.",
@@ -774,7 +729,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 772,
   "sku": "laowa-6mm-f-2-zero-d-lens-micro-four-thirds",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Micro Four Thirds finish.",
   "description": "The Laowa 6mm f/2 Zero-D Lens - Micro Four Thirds is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Micro Four Thirds finish.",
@@ -819,7 +774,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 349,
   "sku": "laowa-4mm-f-2-8-fisheye-lens-canon-m-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Canon M Mount finish.",
   "description": "The Laowa 4mm f/2.8 Fisheye Lens - Canon M Mount is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Canon M Mount finish.",
@@ -864,7 +819,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 343,
   "sku": "laowa-4mm-f-2-8-fisheye-lens-micro-four-thirds",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Micro Four Thirds finish.",
   "description": "The Laowa 4mm f/2.8 Fisheye Lens - Micro Four Thirds is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Micro Four Thirds finish.",
@@ -909,7 +864,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 4103,
   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-sony-fe-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Sony FE Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -954,7 +909,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 11873,
   "sku": "fujifilm-gfx100s-ii-w-gf-20-35mm-f-4-r-wr-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
   "description": "The FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -999,7 +954,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-canon-rf-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Canon RF Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -1044,7 +999,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 11208,
   "sku": "fujifilm-gfx100s-ii-w-gf-100-200mm-f-5-6-r-lm-wr-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
   "description": "The FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -1089,7 +1044,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 12253,
   "sku": "fujifilm-gfx100s-ii-w-gf-110mm-f-2-r-lm-wr-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
   "description": "The FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -1134,7 +1089,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 576,
   "sku": "laowa-10mm-f-2-zero-d-lens-micro-four-thirds",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Micro Four Thirds finish.",
   "description": "The Laowa 10mm f/2 Zero-D Lens - Micro Four Thirds is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Micro Four Thirds finish.",
@@ -1179,7 +1134,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 6449,
   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-arri-pl-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Arri PL Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -1217,94 +1172,94 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "laowa-12mm-f-2-8-lite-zero-d-af-lens-nikon-z-mount",
-  "name": "Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount",
-  "brand": "Laowa",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 1172,
-  "sku": "laowa-12mm-f-2-8-lite-zero-d-af-lens-nikon-z-mount",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Laowa. Sharp stills and video. Nikon Z Mount finish.",
-  "description": "The Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Nikon Z Mount finish.",
-  "metaTitle": "Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount",
-  "metaDescription": "Camera from Laowa. Sharp stills and video. Nikon Z Mount finish. The Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount is a camera from Laowa. Sharp…",
-  "content": [
-   {
-    "h2": "Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount Overview",
-    "body": "The Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Nikon Z Mount finish."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "laowa-12mm-f-2-8-lite-zero-d-af-lens-nikon-z-mount",
+   "name": "Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount",
+   "brand": "Laowa",
+   "category": "photography",
+   "subcategory": "Lenses",
+   "price": 1172,
+   "sku": "laowa-12mm-f-2-8-lite-zero-d-af-lens-nikon-z-mount",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video.",
+   "description": "The Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+   "metaTitle": "Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount",
+   "metaDescription": "Lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount Overview",
+       "body": "The Laowa 12mm f/2.8 Lite Zero-D AF Lens - Nikon Z Mount is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Image Character",
+           "body": "Shapes the look of your photos and video."
+         },
+         {
+           "h3": "Mount as Listed",
+           "body": "Fits the mount listed in the product name."
+         },
+         {
+           "h3": "Quality Optics",
+           "body": "Built for sharp results."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and filmmakers."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/laowa-12mm-f-2-8-lite-zero-d-af-lens-nikon-z-mount.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/laowa-12mm-f-2-8-lite-zero-d-af-lens-nikon-z-mount.webp"
+   ]
  },
  {
-  "slug": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-blue",
-  "name": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Blue",
-  "brand": "Laowa",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 4103,
-  "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-blue",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Laowa. Sharp stills and video. Blue finish.",
-  "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Blue is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Blue finish.",
-  "metaTitle": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm…",
-  "metaDescription": "Camera from Laowa. Sharp stills and video. Blue finish. The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Blue is a camera…",
-  "content": [
-   {
-    "h2": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Blue Overview",
-    "body": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Blue is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Blue finish."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-blue",
+   "name": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Blue",
+   "brand": "Laowa",
+   "category": "photography",
+   "subcategory": "Lenses",
+   "price": 4103,
+   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-blue",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video.",
+   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+   "metaTitle": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm…",
+   "metaDescription": "Lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Blue Overview",
+       "body": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Image Character",
+           "body": "Shapes the look of your photos and video."
+         },
+         {
+           "h3": "Mount as Listed",
+           "body": "Fits the mount listed in the product name."
+         },
+         {
+           "h3": "Quality Optics",
+           "body": "Built for sharp results."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and filmmakers."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-blue.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-blue.webp"
+   ]
  },
  {
   "slug": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-dl-mount-amber",
@@ -1314,7 +1269,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 4103,
   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-dl-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - DL Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -1359,7 +1314,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 811,
   "sku": "laowa-10mm-t2-1-zero-d-cine-lens-micro-four-thirds",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Micro Four Thirds finish.",
   "description": "The Laowa 10mm T2.1 Zero-D Cine Lens - Micro Four Thirds is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Micro Four Thirds finish.",
@@ -1404,7 +1359,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 597,
   "sku": "laowa-17mm-t1-9-cine-lens-micro-four-thirds",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Micro Four Thirds finish.",
   "description": "The Laowa 17mm T1.9 Cine Lens - Micro Four Thirds is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Micro Four Thirds finish.",
@@ -1449,7 +1404,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 3972,
   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-canon-rf-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Canon RF Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -1494,7 +1449,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2459,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-arri-pl-and-ef-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Arri PL and EF Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -1539,7 +1494,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1036,
   "sku": "laowa-6mm-t2-1-zero-d-cine-lens-micro-four-thirds",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Micro Four Thirds finish.",
   "description": "The Laowa 6mm T2.1 Zero-D Cine Lens - Micro Four Thirds is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Micro Four Thirds finish.",
@@ -1584,7 +1539,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 965,
   "sku": "laowa-9mm-t2-9-zero-d-cine-lens-sony-fe-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Sony FE Mount finish.",
   "description": "The Laowa 9mm T2.9 Zero-D Cine Lens - Sony FE Mount is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Sony FE Mount finish.",
@@ -1629,7 +1584,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1633,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-micro-four-thirds-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Micro Four Thirds - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -1674,7 +1629,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 4103,
   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-micro-four-thirds-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Micro Four Thirds - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -1719,7 +1674,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 4103,
   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-fujifilm-x-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Fujifilm X Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -1764,7 +1719,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 4103,
   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-leica-l-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Leica L Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -1809,7 +1764,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1668,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-leica-l-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - Leica L Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -1854,7 +1809,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1668,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-canon-rf-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - Canon RF Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -1899,7 +1854,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-dl-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - DL Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -1944,7 +1899,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 6449,
   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-arri-pl-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Arri PL Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -1989,7 +1944,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 4103,
   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-sony-fe-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Sony FE Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -2034,7 +1989,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-fujifilm-x-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Fujifilm X Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -2079,7 +2034,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 374,
   "sku": "laowa-4mm-f-2-8-fisheye-lens-leica-l-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Leica L Mount finish.",
   "description": "The Laowa 4mm f/2.8 Fisheye Lens - Leica L Mount is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Leica L Mount finish.",
@@ -2124,7 +2079,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2459,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-arri-pl-and-ef-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Arri PL and EF Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -2162,49 +2117,49 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-nikon-z-mount-amber",
-  "name": "Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount - Amber",
-  "brand": "Laowa",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 1651,
-  "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-nikon-z-mount-amber",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Laowa. Sharp stills and video. Amber finish.",
-  "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount - Amber is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Amber finish.",
-  "metaTitle": "Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount…",
-  "metaDescription": "Camera from Laowa. Sharp stills and video. Amber finish. The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount - Amber is a camera from Laowa. Sharp…",
-  "content": [
-   {
-    "h2": "Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount - Amber Overview",
-    "body": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount - Amber is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Amber finish."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-nikon-z-mount-amber",
+   "name": "Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount - Amber",
+   "brand": "Laowa",
+   "category": "photography",
+   "subcategory": "Lenses",
+   "price": 1651,
+   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-nikon-z-mount-amber",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video.",
+   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+   "metaTitle": "Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount…",
+   "metaDescription": "Lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount - Amber Overview",
+       "body": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Nikon Z Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Image Character",
+           "body": "Shapes the look of your photos and video."
+         },
+         {
+           "h3": "Mount as Listed",
+           "body": "Fits the mount listed in the product name."
+         },
+         {
+           "h3": "Quality Optics",
+           "body": "Built for sharp results."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and filmmakers."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/laowa-nanomorph-27mm-t2-8-anamorphic-lens-nikon-z-mount-amber.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/laowa-nanomorph-27mm-t2-8-anamorphic-lens-nikon-z-mount-amber.webp"
+   ]
  },
  {
   "slug": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-dl-mount-silver",
@@ -2214,7 +2169,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-dl-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - DL Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -2259,7 +2214,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1633,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-fujifilm-x-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Fujifilm X Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -2297,139 +2252,139 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-silver",
-  "name": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Silver",
-  "brand": "Laowa",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 4103,
-  "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-silver",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Laowa. Sharp stills and video. Silver finish.",
-  "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Silver is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Silver finish.",
-  "metaTitle": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm…",
-  "metaDescription": "Camera from Laowa. Sharp stills and video. Silver finish. The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Silver is a…",
-  "content": [
-   {
-    "h2": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Silver Overview",
-    "body": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Silver is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Silver finish."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-silver",
+   "name": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Silver",
+   "brand": "Laowa",
+   "category": "photography",
+   "subcategory": "Lenses",
+   "price": 4103,
+   "sku": "laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-silver",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video.",
+   "description": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+   "metaTitle": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm…",
+   "metaDescription": "Lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Silver Overview",
+       "body": "The Laowa Nanomorph S35 Prime 3 Lens Bundle - 27mm, 35mm, 50mm - Nikon Z Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Image Character",
+           "body": "Shapes the look of your photos and video."
+         },
+         {
+           "h3": "Mount as Listed",
+           "body": "Fits the mount listed in the product name."
+         },
+         {
+           "h3": "Quality Optics",
+           "body": "Built for sharp results."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and filmmakers."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-silver.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-nikon-z-mount-silver.webp"
+   ]
  },
  {
-  "slug": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-blue",
-  "name": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Blue",
-  "brand": "Laowa",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 1747,
-  "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-blue",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Laowa. Sharp stills and video. Blue finish.",
-  "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Blue is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Blue finish.",
-  "metaTitle": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount…",
-  "metaDescription": "Camera from Laowa. Sharp stills and video. Blue finish. The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Blue is a camera from Laowa. Sharp…",
-  "content": [
-   {
-    "h2": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Blue Overview",
-    "body": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Blue is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Blue finish."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-blue",
+   "name": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Blue",
+   "brand": "Laowa",
+   "category": "photography",
+   "subcategory": "Lenses",
+   "price": 1747,
+   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-blue",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video.",
+   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+   "metaTitle": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount…",
+   "metaDescription": "Lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Blue Overview",
+       "body": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Image Character",
+           "body": "Shapes the look of your photos and video."
+         },
+         {
+           "h3": "Mount as Listed",
+           "body": "Fits the mount listed in the product name."
+         },
+         {
+           "h3": "Quality Optics",
+           "body": "Built for sharp results."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and filmmakers."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-blue.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-blue.webp"
+   ]
  },
  {
-  "slug": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-silver",
-  "name": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Silver",
-  "brand": "Laowa",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 1651,
-  "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-silver",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Laowa. Sharp stills and video. Silver finish.",
-  "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Silver is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Silver finish.",
-  "metaTitle": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount…",
-  "metaDescription": "Camera from Laowa. Sharp stills and video. Silver finish. The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Silver is a camera from Laowa.…",
-  "content": [
-   {
-    "h2": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Silver Overview",
-    "body": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Silver is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Silver finish."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-silver",
+   "name": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Silver",
+   "brand": "Laowa",
+   "category": "photography",
+   "subcategory": "Lenses",
+   "price": 1651,
+   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-silver",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video.",
+   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+   "metaTitle": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount…",
+   "metaDescription": "Lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Silver Overview",
+       "body": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Nikon Z Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Image Character",
+           "body": "Shapes the look of your photos and video."
+         },
+         {
+           "h3": "Mount as Listed",
+           "body": "Fits the mount listed in the product name."
+         },
+         {
+           "h3": "Quality Optics",
+           "body": "Built for sharp results."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and filmmakers."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-silver.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/laowa-nanomorph-35mm-t2-4-anamorphic-lens-nikon-z-mount-silver.webp"
+   ]
  },
  {
   "slug": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-sony-fe-mount-amber",
@@ -2439,7 +2394,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-sony-fe-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Sony FE Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -2484,7 +2439,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1671,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-leica-l-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - Leica L Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -2529,7 +2484,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1668,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-sony-fe-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - Sony FE Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -2567,49 +2522,49 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "laowa-12mm-f-2-8-lite-zero-d-mf-lens-nikon-z-mount-14-blade-aperture",
-  "name": "Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14 Blade Aperture",
-  "brand": "Laowa",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 1172,
-  "sku": "laowa-12mm-f-2-8-lite-zero-d-mf-lens-nikon-z-mount-14-blade-aperture",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Laowa. Sharp stills and video.",
-  "description": "The Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14 Blade Aperture is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable.",
-  "metaTitle": "Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14…",
-  "metaDescription": "Camera from Laowa. Sharp stills and video. The Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14 Blade Aperture is a camera from Laowa. Sharp stills…",
-  "content": [
-   {
-    "h2": "Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14 Blade Aperture Overview",
-    "body": "The Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14 Blade Aperture is a camera from Laowa. Sharp stills and video. Use the lens system listed where applicable."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "laowa-12mm-f-2-8-lite-zero-d-mf-lens-nikon-z-mount-14-blade-aperture",
+   "name": "Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14 Blade Aperture",
+   "brand": "Laowa",
+   "category": "photography",
+   "subcategory": "Lenses",
+   "price": 1172,
+   "sku": "laowa-12mm-f-2-8-lite-zero-d-mf-lens-nikon-z-mount-14-blade-aperture",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video.",
+   "description": "The Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14 Blade Aperture is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+   "metaTitle": "Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14…",
+   "metaDescription": "Lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14 Blade Aperture Overview",
+       "body": "The Laowa 12mm f/2.8 Lite Zero-D MF Lens - Nikon Z Mount - 14 Blade Aperture is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Image Character",
+           "body": "Shapes the look of your photos and video."
+         },
+         {
+           "h3": "Mount as Listed",
+           "body": "Fits the mount listed in the product name."
+         },
+         {
+           "h3": "Quality Optics",
+           "body": "Built for sharp results."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and filmmakers."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/laowa-12mm-f-2-8-lite-zero-d-mf-lens-nikon-z-mount-14-blade-aperture.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/laowa-12mm-f-2-8-lite-zero-d-mf-lens-nikon-z-mount-14-blade-aperture.webp"
+   ]
  },
  {
   "slug": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-fujifilm-x-mount-silver",
@@ -2619,7 +2574,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-fujifilm-x-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Fujifilm X Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -2664,7 +2619,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-micro-four-thirds-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Micro Four Thirds - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -2709,7 +2664,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-leica-l-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Leica L Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -2754,7 +2709,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-sony-fe-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Sony FE Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -2799,7 +2754,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-leica-l-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Leica L Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -2844,7 +2799,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1633,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-canon-rf-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Canon RF Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -2889,7 +2844,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2459,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-arri-pl-and-ef-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - Arri PL and EF Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -2934,7 +2889,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2459,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-arri-pl-and-ef-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Arri PL and EF Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -2979,7 +2934,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-dl-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - DL Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -3024,7 +2979,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-micro-four-thirds-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Micro Four Thirds - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -3069,7 +3024,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1668,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-fujifilm-x-mount-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - Fujifilm X Mount - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -3114,7 +3069,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1668,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-dl-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - DL Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -3159,7 +3114,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1668,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-canon-rf-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - Canon RF Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -3204,7 +3159,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1668,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-sony-fe-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - Sony FE Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -3249,7 +3204,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-canon-rf-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - Canon RF Mount - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -3294,7 +3249,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1668,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-dl-mount-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - DL MOunt - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -3339,7 +3294,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-micro-four-thirds-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Silver finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Micro Four Thirds - Silver is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Silver finish.",
@@ -3384,7 +3339,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1668,
   "sku": "laowa-nanomorph-50mm-t2-4-anamorphic-lens-micro-four-thirds-amber",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Amber finish.",
   "description": "The Laowa Nanomorph 50mm T2.4 Anamorphic Lens - Micro Four Thirds - Amber is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Amber finish.",
@@ -3429,7 +3384,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-leica-l-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Leica L Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -3474,7 +3429,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1651,
   "sku": "laowa-nanomorph-35mm-t2-4-anamorphic-lens-fujifilm-x-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 35mm T2.4 Anamorphic Lens - Fujifilm X Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -3519,7 +3474,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1633,
   "sku": "laowa-nanomorph-27mm-t2-8-anamorphic-lens-dl-mount-blue",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Blue finish.",
   "description": "The Laowa Nanomorph 27mm T2.8 Anamorphic Lens - DL Mount - Blue is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Blue finish.",
@@ -3564,7 +3519,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 944,
   "sku": "laowa-9mm-t2-9-zero-d-cine-lens-canon-rf-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Laowa. Shapes the look of your photos and video. Canon RF Mount finish.",
   "description": "The Laowa 9mm T2.9 Zero-D Cine Lens - Canon RF Mount is a lens from Laowa. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Canon RF Mount finish.",
@@ -3609,16 +3564,16 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 874,
   "sku": "canon-powershot-sx740-hs-digital-camera-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Canon. Sharp stills and video.",
-  "description": "The Canon PowerShot SX740 HS Digital Camera (Black) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
+  "description": "The Canon PowerShot SX740 HS Digital Camera (Black) is a camera from Canon. Sharp stills and video. The lens is built in.",
   "metaTitle": "Canon PowerShot SX740 HS Digital Camera (Black)",
-  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon PowerShot SX740 HS Digital Camera (Black) is a camera from Canon. Sharp stills and video. Use the lens…",
+  "metaDescription": "Buy the Canon PowerShot SX740 HS Digital Camera (Black), a compact camera with a built-in lens. Genuine Australian stock, local warranty, AUD inc. GST.",
   "content": [
    {
     "h2": "Canon PowerShot SX740 HS Digital Camera Overview",
-    "body": "The Canon PowerShot SX740 HS Digital Camera (Black) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
+    "body": "The Canon PowerShot SX740 HS Digital Camera (Black) is a camera from Canon. Sharp stills and video. The lens is built in."
    },
    {
     "h2": "Key Features",
@@ -3628,8 +3583,8 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
       "body": "Sharp stills and video."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+      "h3": "Built-In Lens",
+      "body": "The lens is built in."
      },
      {
       "h3": "Creator Friendly",
@@ -3654,16 +3609,16 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 1362,
   "sku": "canon-powershot-g7-x-mark-iii-digital-camera-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Canon. Sharp stills and video.",
-  "description": "The Canon PowerShot G7 X Mark III Digital Camera (Silver) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
+  "description": "The Canon PowerShot G7 X Mark III Digital Camera (Silver) is a camera from Canon. Sharp stills and video. The lens is built in.",
   "metaTitle": "Canon PowerShot G7 X Mark III Digital Camera (Silver)",
-  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon PowerShot G7 X Mark III Digital Camera (Silver) is a camera from Canon. Sharp stills and video. Use the…",
+  "metaDescription": "Buy the Canon PowerShot G7 X Mark III Digital Camera (Silver), a compact camera with a built-in lens. Genuine Australian stock, local warranty, AUD inc. GST.",
   "content": [
    {
     "h2": "Canon PowerShot G7 X Mark III Digital Camera Overview",
-    "body": "The Canon PowerShot G7 X Mark III Digital Camera (Silver) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
+    "body": "The Canon PowerShot G7 X Mark III Digital Camera (Silver) is a camera from Canon. Sharp stills and video. The lens is built in."
    },
    {
     "h2": "Key Features",
@@ -3673,8 +3628,8 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
       "body": "Sharp stills and video."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+      "h3": "Built-In Lens",
+      "body": "The lens is built in."
      },
      {
       "h3": "Creator Friendly",
@@ -3699,7 +3654,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 203,
   "sku": "amaran-peak-portable-battery-system-86-4wh",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Aputure. Keeps your camera kit working well.",
   "description": "The Aputure Amaran Peak Portable Battery System (86.4Wh) is a camera accessory from Aputure. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -3744,7 +3699,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 1614,
   "sku": "sony-cybershot-dsc-rx100-m7",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Sony. Keeps your camera kit working well.",
   "description": "The Sony Cybershot DSC-RX100 M7 is a camera accessory from Sony. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -3789,7 +3744,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 299,
   "sku": "godox-v1-ttl-li-ion-round-head-speedlite-flash-for-canon",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Godox. Support and lighting for better photos.",
   "description": "The Godox V1 Flash for Canon is a tripod or flash from Godox. Support and lighting for better photos. Set the height or power you need.",
@@ -3834,7 +3789,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 293,
   "sku": "manfrotto-mk290xta3-3w-290-xtra-aluminum-tripod-with-804-3-way-pan-tilt-head",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Manfrotto. Support and lighting for better photos. 3 W output.",
   "description": "The Manfrotto MK290XTA3-3W 290 Xtra Aluminum Tripod with 804 3-Way Pan/Tilt Head is a tripod or flash from Manfrotto. Support and lighting for better photos. Set the height or power you need. Key details from the model name: 3 W output.",
@@ -3879,16 +3834,16 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 204,
   "sku": "kodak-pixpro-fz55-digital-camera-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera from Kodak. Sharp stills and video.",
-  "description": "The Kodak PIXPRO FZ55 Digital Camera (Black) is a camera from Kodak. Sharp stills and video. Use the lens system listed where applicable.",
+  "shortDescription": "Compact camera from Kodak with a built-in 5x optical zoom lens.",
+  "description": "The Kodak PIXPRO FZ55 Digital Camera (Black) is a compact point-and-shoot with a built-in 5x optical zoom lens (28-140mm equivalent), a 16MP CMOS sensor and Full HD video.",
   "metaTitle": "Kodak PIXPRO FZ55 Digital Camera (Black)",
-  "metaDescription": "Camera from Kodak. Sharp stills and video. The Kodak PIXPRO FZ55 Digital Camera (Black) is a camera from Kodak. Sharp stills and video. Use the lens system…",
+  "metaDescription": "Buy the Kodak PIXPRO FZ55 digital camera in black for everyday photos and video. Genuine Australian stock, local warranty and AUD prices including GST.",
   "content": [
    {
     "h2": "Kodak PIXPRO FZ55 Digital Camera Overview",
-    "body": "The Kodak PIXPRO FZ55 Digital Camera (Black) is a camera from Kodak. Sharp stills and video. Use the lens system listed where applicable."
+    "body": "The Kodak PIXPRO FZ55 Digital Camera (Black) is a compact point-and-shoot with a built-in 5x optical zoom lens (28-140mm equivalent), a 16MP CMOS sensor and Full HD video."
    },
    {
     "h2": "Key Features",
@@ -3898,8 +3853,8 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
       "body": "Sharp stills and video."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+      "h3": "Built-In 5x Zoom Lens",
+      "body": "The fixed lens covers 28-140mm equivalent, so there are no extra lenses to buy."
      },
      {
       "h3": "Creator Friendly",
@@ -3924,7 +3879,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 759,
   "sku": "sony-selp18105g-e-mount-pz-18-105mm-f4-g-oss-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
   "description": "The Sony SELP18105G E-Mount PZ 18-105mm F4 G OSS Lens is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -3962,49 +3917,49 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "panasonic-lumix-g-vario-12-60mm-f3-5-5-6-aspherical-lens-power-o-i-s",
-  "name": "Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens Power O.I.S.",
-  "brand": "Panasonic",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 550,
-  "sku": "panasonic-lumix-g-vario-12-60mm-f3-5-5-6-aspherical-lens-power-o-i-s",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Panasonic. Sharp stills and video.",
-  "description": "The Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens Power O.I.S. is a camera from Panasonic. Sharp stills and video. Use the lens system listed where applicable.",
-  "metaTitle": "Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens…",
-  "metaDescription": "Camera from Panasonic. Sharp stills and video. The Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens Power O.I.S. is a camera from Panasonic. Sharp…",
-  "content": [
-   {
-    "h2": "Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens Power O.I.S. Overview",
-    "body": "The Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens Power O.I.S. is a camera from Panasonic. Sharp stills and video. Use the lens system listed where applicable."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "panasonic-lumix-g-vario-12-60mm-f3-5-5-6-aspherical-lens-power-o-i-s",
+   "name": "Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens Power O.I.S.",
+   "brand": "Panasonic",
+   "category": "photography",
+   "subcategory": "Lenses",
+   "price": 550,
+   "sku": "panasonic-lumix-g-vario-12-60mm-f3-5-5-6-aspherical-lens-power-o-i-s",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
+   "description": "The Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens Power O.I.S. is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+   "metaTitle": "Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens…",
+   "metaDescription": "Lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens Power O.I.S. Overview",
+       "body": "The Panasonic Lumix G Vario 12-60mm/F3.5-5.6 Aspherical lens Power O.I.S. is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Image Character",
+           "body": "Shapes the look of your photos and video."
+         },
+         {
+           "h3": "Mount as Listed",
+           "body": "Fits the mount listed in the product name."
+         },
+         {
+           "h3": "Quality Optics",
+           "body": "Built for sharp results."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and filmmakers."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/panasonic-lumix-g-vario-12-60mm-f3-5-5-6-aspherical-lens-power-o-i-s.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/panasonic-lumix-g-vario-12-60mm-f3-5-5-6-aspherical-lens-power-o-i-s.webp"
+   ]
  },
  {
   "slug": "canon-eos-1500d-w-ef-s-18-55mm-iii-lens-digital-slr-camera",
@@ -4014,7 +3969,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 742,
   "sku": "canon-eos-1500d-w-ef-s-18-55mm-iii-lens-digital-slr-camera",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Canon. Sharp stills and video. Digital SLR Camera finish.",
   "description": "The Canon EOS 1500D w/EF-S 18-55mm III Lens - Digital SLR Camera is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Digital SLR Camera finish.",
@@ -4059,7 +4014,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 917,
   "sku": "panasonic-lumix-g-vario-14-140mm-f-3-5-5-6-ii-asph-power-o-i-s-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Lumix G Vario 14-140mm f/3.5-5.6 II ASPH. POWER O.I.S. Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4104,7 +4059,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2374,
   "sku": "sony-e-mount-24-70mm-f-2-8-g-master-standard-zoom",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
   "description": "The Sony E-Mount 24-70mm f/2.8 G-Master Standard Zoom is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4149,7 +4104,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 265,
   "sku": "panasonic-lumix-g-25mm-f-1-7-ii-asph-black-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Lumix G 25mm f/1.7 II ASPH Black Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4194,7 +4149,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 397,
   "sku": "f-stop-ajna-duradiamond-37l-travel-adventure-photo-backpack-anthracite-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from f-stop. Keeps your camera kit working well.",
   "description": "The f-stop AJNA DuraDiamond 37L Travel & Adventure Photo Backpack (Anthracite Black) is a camera accessory from f-stop. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -4239,7 +4194,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 253,
   "sku": "smallrig-3899-handheld-kit-for-canon-eos-c70",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from SmallRig. Keeps your camera kit working well.",
   "description": "The SmallRig 3899 Handheld Kit for Canon EOS C70 is a camera accessory from SmallRig. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -4284,7 +4239,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 941,
   "sku": "canon-eos-r100-mirrorless-camera-with-18-45mm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EOS R100 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4329,7 +4284,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 498,
   "sku": "shure-sbc203-dual-docking-recharging-station-2x-sb903-rechargeable-battery-for-slx-d-transmitter-set",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Shure. Keeps your camera kit working well.",
   "description": "The Shure SBC203 Dual-Docking Recharging Station + 2x SB903 Rechargeable Battery for SLX-D Transmitter Set is a camera accessory from Shure. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -4374,7 +4329,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 282,
   "sku": "godox-v1-flash-for-fujifilm",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Godox. Support and lighting for better photos.",
   "description": "The Godox V1 Flash for FUJIFILM is a tripod or flash from Godox. Support and lighting for better photos. Set the height or power you need.",
@@ -4419,7 +4374,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1120,
   "sku": "thypoch-simera-28mm-f-1-4-type-ii-lens-leica-m-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Thypoch. Shapes the look of your photos and video.",
   "description": "The Thypoch Simera 28mm f/1.4 Type II Lens (Leica M, Black) is a lens from Thypoch. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4464,7 +4419,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 569,
   "sku": "sigma-tc-1411-1-4x-teleconverter-for-leica-l",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sigma. Shapes the look of your photos and video.",
   "description": "The Sigma TC-1411 1.4x Teleconverter for Leica L is a lens from Sigma. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4509,7 +4464,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1274,
   "sku": "sigma-35mm-f-1-4-dg-dn-art-lens-for-sony-e-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sigma. Shapes the look of your photos and video.",
   "description": "The Sigma 35mm f/1.4 DG DN Art Lens for Sony-E Mount is a lens from Sigma. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4554,7 +4509,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 8005,
   "sku": "canon-eos-r5-mark-ii-mirrorless-camera-with-24-105mm-f-4-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4 Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4599,7 +4554,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 1627,
   "sku": "canon-eos-r50-mirrorless-camera-with-18-45mm-and-55-210mm-lenses-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Canon. Sharp stills and video.",
   "description": "The Canon EOS R50 Mirrorless Camera with 18-45mm and 55-210mm Lenses (Black) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
@@ -4644,7 +4599,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 199,
   "sku": "manfrotto-element-mii-aluminum-tripod-with-ball-head-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Manfrotto. Support and lighting for better photos.",
   "description": "The Manfrotto Element MII Aluminum Tripod with Ball Head (Black) is a tripod or flash from Manfrotto. Support and lighting for better photos. Set the height or power you need.",
@@ -4689,7 +4644,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 740,
   "sku": "panasonic-lumix-g-x-vario-pz-45-175mm-f-4-5-6-asph-power-o-i-s-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Lumix G X Vario PZ 45-175mm f/4-5.6 ASPH. POWER O.I.S. Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4734,7 +4689,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1890,
   "sku": "sigma-85mm-f-1-4-dg-dn-art-lens-for-sony-e",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sigma. Shapes the look of your photos and video.",
   "description": "The Sigma 85mm f/1.4 DG DN Art Lens for Sony E is a lens from Sigma. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4779,7 +4734,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 3134,
   "sku": "sony-e-mount-fe-pz-28-135mm-f-4-g-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
   "description": "The Sony E-Mount FE PZ 28-135mm f/4 G Lens is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4824,7 +4779,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 474,
   "sku": "sony-e-mount-50mm-f1-8-standard-prime-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
   "description": "The Sony E-Mount 50mm F1.8 Standard Prime Lens is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4869,7 +4824,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 570,
   "sku": "panasonic-lumix-g-42-5mm-f-1-7-black-portrait-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Lumix G 42.5mm f/1.7 Black Portrait Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4914,7 +4869,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 654,
   "sku": "canon-ef5014u-ef-50mm-f-1-4-usm-diameter-58mm-to-suit-lens-hood-es-71-ii",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EF5014U EF 50mm f/1.4 USM, Diameter 58mm to suit Lens Hood ES-71 II is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -4959,7 +4914,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 344,
   "sku": "benro-gd3wh-3-way-geared-head",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Benro. Keeps your camera kit working well.",
   "description": "The Benro GD3WH 3-Way Geared Head is a camera accessory from Benro. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -5004,7 +4959,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2377,
   "sku": "canon-eos-r8-kit-with-rf-24-50mm-f-4-5-6-3-is-stm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5049,7 +5004,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 2105,
   "sku": "canon-eos-r8-body-only",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Canon. Sharp stills and video.",
   "description": "The Canon EOS R8 (Body Only) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
@@ -5094,7 +5049,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 3102,
   "sku": "canon-eos-r6-mark-ii-mirrorless-camera-body-only",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Canon. Sharp stills and video.",
   "description": "The Canon EOS R6 Mark II Mirrorless Camera (Body Only) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
@@ -5139,7 +5094,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2009,
   "sku": "canon-eos-r10-mirrorless-camera-with-18-150mm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EOS R10 Mirrorless Camera with 18-150mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5184,7 +5139,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 1512,
   "sku": "idx-system-technology-bl-4sx-4-bay-battery-simultaneous-quick-charger-b-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from IDX. Keeps your camera kit working well.",
   "description": "The IDX System Technology BL-4SX 4-Bay Battery Simultaneous Quick Charger (B-Mount) is a camera accessory from IDX. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -5229,16 +5184,16 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 312,
   "sku": "kodak-pixpro-az255-digital-camera-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Kodak. Sharp stills and video.",
-  "description": "The Kodak PIXPRO AZ255 Digital Camera (Black) is a camera from Kodak. Sharp stills and video. Use the lens system listed where applicable.",
+  "description": "The Kodak PIXPRO AZ255 Digital Camera (Black) is a camera from Kodak. Sharp stills and video. The lens is built in.",
   "metaTitle": "Kodak PIXPRO AZ255 Digital Camera (Black)",
-  "metaDescription": "Camera from Kodak. Sharp stills and video. The Kodak PIXPRO AZ255 Digital Camera (Black) is a camera from Kodak. Sharp stills and video. Use the lens system…",
+  "metaDescription": "Buy the Kodak PIXPRO AZ255 Digital Camera (Black), a compact camera with a built-in lens. Genuine Australian stock, local warranty, AUD inc. GST.",
   "content": [
    {
     "h2": "Kodak PIXPRO AZ255 Digital Camera Overview",
-    "body": "The Kodak PIXPRO AZ255 Digital Camera (Black) is a camera from Kodak. Sharp stills and video. Use the lens system listed where applicable."
+    "body": "The Kodak PIXPRO AZ255 Digital Camera (Black) is a camera from Kodak. Sharp stills and video. The lens is built in."
    },
    {
     "h2": "Key Features",
@@ -5248,8 +5203,8 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
       "body": "Sharp stills and video."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+      "h3": "Built-In Lens",
+      "body": "The lens is built in."
      },
      {
       "h3": "Creator Friendly",
@@ -5274,16 +5229,16 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 2350,
   "sku": "panasonic-lumix-l10-digital-camera-black",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Panasonic. Sharp stills and video.",
-  "description": "The Panasonic LUMIX L10 Digital Camera (Black) is a camera from Panasonic. Sharp stills and video. Use the lens system listed where applicable.",
+  "description": "The Panasonic LUMIX L10 Digital Camera (Black) is a camera from Panasonic. Sharp stills and video. The lens is built in.",
   "metaTitle": "Panasonic LUMIX L10 Digital Camera (Black)",
-  "metaDescription": "Camera from Panasonic. Sharp stills and video. The Panasonic LUMIX L10 Digital Camera (Black) is a camera from Panasonic. Sharp stills and video. Use the…",
+  "metaDescription": "Buy the Panasonic LUMIX L10 Digital Camera (Black), a compact camera with a built-in lens. Genuine Australian stock, local warranty, AUD inc. GST.",
   "content": [
    {
     "h2": "Panasonic LUMIX L10 Digital Camera Overview",
-    "body": "The Panasonic LUMIX L10 Digital Camera (Black) is a camera from Panasonic. Sharp stills and video. Use the lens system listed where applicable."
+    "body": "The Panasonic LUMIX L10 Digital Camera (Black) is a camera from Panasonic. Sharp stills and video. The lens is built in."
    },
    {
     "h2": "Key Features",
@@ -5293,8 +5248,8 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
       "body": "Sharp stills and video."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+      "h3": "Built-In Lens",
+      "body": "The lens is built in."
      },
      {
       "h3": "Creator Friendly",
@@ -5319,7 +5274,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 553,
   "sku": "godox-v100-flash-for-canon",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Godox. Support and lighting for better photos.",
   "description": "The Godox V100 Flash for Canon is a tripod or flash from Godox. Support and lighting for better photos. Set the height or power you need.",
@@ -5364,7 +5319,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1404,
   "sku": "sigma-35mm-f-1-4-dg-dn-art-lens-for-leica-l",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sigma. Shapes the look of your photos and video.",
   "description": "The Sigma 35mm f/1.4 DG DN Art Lens for Leica L is a lens from Sigma. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5409,7 +5364,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1595,
   "sku": "sigma-85mm-f-1-4-dg-dn-art-lens-for-l-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sigma. Shapes the look of your photos and video.",
   "description": "The Sigma 85mm f/1.4 DG DN Art Lens for L-Mount is a lens from Sigma. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5454,7 +5409,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 854,
   "sku": "dzofilm-hard-case-for-arles-5-lens-set",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from DZOFilm. Shapes the look of your photos and video.",
   "description": "The DZOFilm Hard Case for Arles 5-Lens Set is a lens from DZOFilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5499,7 +5454,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 6379,
   "sku": "canon-eos-r5ii-mirrorless-digital-camera-body-only",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Canon. Sharp stills and video.",
   "description": "The Canon EOS R5 Mark II Mirrorless Digital Camera (Body Only) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
@@ -5544,7 +5499,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1329,
   "sku": "thypoch-eureka-50mm-f-2-lens-leica-m-brass",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Thypoch. Shapes the look of your photos and video.",
   "description": "The Thypoch Eureka 50mm f/2 Lens (Leica M, Brass) is a lens from Thypoch. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5589,7 +5544,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 3653,
   "sku": "canon-rf-50mm-f-1-2l-usm-portrait-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon RF 50mm f/1.2L USM Portrait Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5627,49 +5582,49 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "canon-rf-24-105mm-f-4l-is-usm-compact-zoom-lens-for-the-eos-r-system",
-  "name": "Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the EOS R System",
-  "brand": "Canon",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 1994,
-  "sku": "canon-rf-24-105mm-f-4l-is-usm-compact-zoom-lens-for-the-eos-r-system",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Canon. Sharp stills and video.",
-  "description": "The Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the EOS R System is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
-  "metaTitle": "Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the…",
-  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the EOS R System is a camera from Canon. Sharp stills and…",
-  "content": [
-   {
-    "h2": "Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the EOS R System Overview",
-    "body": "The Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the EOS R System is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "canon-rf-24-105mm-f-4l-is-usm-compact-zoom-lens-for-the-eos-r-system",
+   "name": "Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the EOS R System",
+   "brand": "Canon",
+   "category": "photography",
+   "subcategory": "Lenses",
+   "price": 1994,
+   "sku": "canon-rf-24-105mm-f-4l-is-usm-compact-zoom-lens-for-the-eos-r-system",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
+   "description": "The Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the EOS R System is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+   "metaTitle": "Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the…",
+   "metaDescription": "Lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the EOS R System Overview",
+       "body": "The Canon RF 24-105mm f/4L IS USM Compact Zoom lens for the EOS R System is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Image Character",
+           "body": "Shapes the look of your photos and video."
+         },
+         {
+           "h3": "Mount as Listed",
+           "body": "Fits the mount listed in the product name."
+         },
+         {
+           "h3": "Quality Optics",
+           "body": "Built for sharp results."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and filmmakers."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/canon-rf-24-105mm-f-4l-is-usm-compact-zoom-lens-for-the-eos-r-system.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/canon-rf-24-105mm-f-4l-is-usm-compact-zoom-lens-for-the-eos-r-system.webp"
+   ]
  },
  {
   "slug": "sony-fe-24-105mm-f-4-g-oss-lens",
@@ -5679,7 +5634,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1962,
   "sku": "sony-fe-24-105mm-f-4-g-oss-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
   "description": "The Sony FE 24-105mm f/4 G OSS Lens is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5724,7 +5679,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 773,
   "sku": "panasonic-leica-15mm-f-1-7-black-lens-1",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Leica 15mm f/1.7 Black Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5769,7 +5724,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 326,
   "sku": "magmod-professional-flash-kit-2",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from MagMod. Support and lighting for better photos.",
   "description": "The MagMod Professional Flash Kit 2 is a tripod or flash from MagMod. Support and lighting for better photos. Set the height or power you need.",
@@ -5814,7 +5769,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 520,
   "sku": "canon-speedlite-el-5",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Canon. Support and lighting for better photos.",
   "description": "The Canon Speedlite EL-5 is a tripod or flash from Canon. Support and lighting for better photos. Set the height or power you need.",
@@ -5859,7 +5814,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 530,
   "sku": "panasonic-lumix-g-x-vario-pz-14-42mm-f-3-5-5-6-asph-power-o-i-s-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Lumix G X Vario PZ 14-42mm f/3.5-5.6 ASPH. POWER O.I.S. Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5904,7 +5859,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 591,
   "sku": "peak-design-aluminum-travel-tripod",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Peak Design. Support and lighting for better photos.",
   "description": "The Peak Design Aluminum Travel Tripod is a tripod or flash from Peak Design. Support and lighting for better photos. Set the height or power you need.",
@@ -5949,7 +5904,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 746,
   "sku": "panasonic-leica-dg-summilux-9mm-f-1-7-asph-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Leica DG Summilux 9mm f/1.7 ASPH. Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -5994,7 +5949,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 783,
   "sku": "sony-hvl-f60rm2-wireless-radio-flash",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Sony. Support and lighting for better photos.",
   "description": "The Sony HVL-F60RM2 Wireless Radio Flash is a tripod or flash from Sony. Support and lighting for better photos. Set the height or power you need.",
@@ -6032,49 +5987,49 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "panasonic-dmw-sfu2-lumix-s1-filmmaker-v-log-upgrade-software-key",
-  "name": "Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade Software Key",
-  "brand": "Panasonic",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 284,
-  "sku": "panasonic-dmw-sfu2-lumix-s1-filmmaker-v-log-upgrade-software-key",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Panasonic. Sharp stills and video.",
-  "description": "The Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade Software Key is a camera from Panasonic. Sharp stills and video. Use the lens system listed where applicable.",
-  "metaTitle": "Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade…",
-  "metaDescription": "Camera from Panasonic. Sharp stills and video. The Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade Software Key is a camera from Panasonic. Sharp stills…",
-  "content": [
-   {
-    "h2": "Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade Software Key Overview",
-    "body": "The Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade Software Key is a camera from Panasonic. Sharp stills and video. Use the lens system listed where applicable."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "panasonic-dmw-sfu2-lumix-s1-filmmaker-v-log-upgrade-software-key",
+   "name": "Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade Software Key",
+   "brand": "Panasonic",
+   "category": "photography",
+   "subcategory": "Camera Accessories",
+   "price": 284,
+   "sku": "panasonic-dmw-sfu2-lumix-s1-filmmaker-v-log-upgrade-software-key",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Camera software upgrade from Panasonic. Adds V-Log L recording to supported Lumix cameras.",
+   "description": "The Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade Software Key is a camera software upgrade from Panasonic. Adds V-Log L recording to supported Lumix cameras. Check that your camera model is supported before ordering.",
+   "metaTitle": "Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade…",
+   "metaDescription": "V-Log software upgrade key from Panasonic for supported Lumix cameras. Check your model before ordering. Genuine Australian stock, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade Software Key Overview",
+       "body": "The Panasonic DMW-SFU2 Lumix S1 Filmmaker V-Log Upgrade Software Key is a camera software upgrade from Panasonic. Adds V-Log L recording to supported Lumix cameras. Check that your camera model is supported before ordering."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "V-Log Upgrade",
+           "body": "Adds V-Log L recording to supported Lumix cameras."
+         },
+         {
+           "h3": "Fit as Listed",
+           "body": "Check that your camera model is supported before ordering."
+         },
+         {
+           "h3": "Flexible Grading",
+           "body": "More freedom when colour grading."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For filmmakers using supported Lumix cameras."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/panasonic-dmw-sfu2-lumix-s1-filmmaker-v-log-upgrade-software-key.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/panasonic-dmw-sfu2-lumix-s1-filmmaker-v-log-upgrade-software-key.webp"
+   ]
  },
  {
   "slug": "canon-rf-15-35mm-f-2-8l-is-usm-lens",
@@ -6084,7 +6039,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 3552,
   "sku": "canon-rf-15-35mm-f-2-8l-is-usm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon RF 15-35mm f/2.8L IS USM Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6129,7 +6084,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 290,
   "sku": "godox-v1-ttl-li-ion-round-head-speedlite-flash-for-sony",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Godox. Support and lighting for better photos.",
   "description": "The Godox V1 TTL Li-Ion Round Head Speedlite Flash for Sony is a tripod or flash from Godox. Support and lighting for better photos. Set the height or power you need.",
@@ -6174,7 +6129,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 406,
   "sku": "sony-hvl-f28rm-external-flash",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Sony. Support and lighting for better photos.",
   "description": "The Sony HVL-F28RM External Flash is a tripod or flash from Sony. Support and lighting for better photos. Set the height or power you need.",
@@ -6219,7 +6174,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1288,
   "sku": "sony-e-70-350mm-f-4-5-6-3-g-oss-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
   "description": "The Sony E 70-350mm f/4.5-6.3 G OSS Lens is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6264,7 +6219,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1139,
   "sku": "panasonic-lumix-g-vario-100-300mm-f-4-5-6-ii-power-o-i-s-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Lumix G Vario 100-300mm f/4-5.6 II POWER O.I.S. Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6309,7 +6264,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1234,
   "sku": "sony-e-mount-90mm-f2-8-macro-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
   "description": "The Sony E-Mount 90mm F2.8 Macro Lens is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6354,7 +6309,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1234,
   "sku": "sony-e-mount-zeiss-35mm-f2-8-wide-angle",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
   "description": "The Sony E-Mount Zeiss 35mm F2.8 WIDE ANGLE is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6399,7 +6354,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1405,
   "sku": "panasonic-lumix-g-vario-7-14mm-f4-0-aspherical-lens-wide-zoom-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Lumix G Vario 7-14mm/F4.0 Aspherical lens Wide zoom lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6444,7 +6399,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 208,
   "sku": "canon-ef5018st-ef-50mm-f-1-8-stm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EF5018ST EF 50mm f/1.8 STM Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6489,7 +6444,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 521,
   "sku": "manfrotto-mk055xpro3-bhq2-aluminium-tripod-system",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Manfrotto. Support and lighting for better photos.",
   "description": "The Manfrotto MK055XPRO3-BHQ2 Aluminium Tripod System is a tripod or flash from Manfrotto. Support and lighting for better photos. Set the height or power you need.",
@@ -6534,7 +6489,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 312,
   "sku": "f-stop-master-icu-black-cine",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from f-stop. Keeps your camera kit working well.",
   "description": "The f-stop Master ICU (Black, CINE) is a camera accessory from f-stop. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -6579,7 +6534,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 198,
   "sku": "jupio-pair-of-np-fz100-v3-batteries-usb-dual-charger-value-pack-2040mah",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Jupio. Keeps your camera kit working well.",
   "description": "The Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger Value Pack (2040mAh) is a camera accessory from Jupio. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -6624,7 +6579,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Tripods & Flash",
   "price": 838,
   "sku": "benro-tma48cxl-extra-long-series-4-mach3-carbon-fiber-tripod",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Tripod or flash from Benro. Support and lighting for better photos.",
   "description": "The Benro TMA48CXL Extra Long Series 4 Mach3 Carbon Fiber Tripod is a tripod or flash from Benro. Support and lighting for better photos. Set the height or power you need.",
@@ -6669,7 +6624,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 207,
   "sku": "manfrotto-128rc-qr-micro-fluid-head",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Manfrotto. Keeps your camera kit working well.",
   "description": "The Manfrotto 128RC QR Micro Fluid Head is a camera accessory from Manfrotto. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -6714,7 +6669,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1202,
   "sku": "canon-eos-r50-mirrorless-camera-with-18-45mm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EOS R50 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6759,7 +6714,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1537,
   "sku": "canon-eos-r10-mirrorless-camera-with-18-45mm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EOS R10 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6804,7 +6759,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 2691,
   "sku": "canon-eos-r7-mirrorless-camera-with-rf-s-18-150mm-f-3-5-6-3-is-stm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EOS R7 Mirrorless Camera with RF-S 18-150mm f/3.5-6.3 IS STM Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6849,7 +6804,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1329,
   "sku": "panasonic-lumix-dmc-g85-mirrorless-micro-four-thirds-digital-camera-with-12-60mm-lens",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
   "description": "The Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds Digital Camera with 12-60mm Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -6894,7 +6849,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Mirrorless Cameras",
   "price": 3516,
   "sku": "canon-eos-5d-mark-iv-camera-body-only",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera from Canon. Sharp stills and video.",
   "description": "The Canon EOS 5D Mark IV Camera (Body Only) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
@@ -6939,7 +6894,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 249,
   "sku": "panasonic-dmw-btc15-battery-charger",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Panasonic. Keeps your camera kit working well.",
   "description": "The Panasonic DMW-BTC15 Battery Charger is a camera accessory from Panasonic. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -6984,7 +6939,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 4700,
   "sku": "canon-eos-r6-v-w-rf-20-50mm-f-4l-is-usm-pz-limited-edition-w-rode-wireless-go-gen-3",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
   "description": "The Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited Edition w/ RØDE Wireless GO (Gen 3) is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -7029,7 +6984,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 717,
   "sku": "core-swx-compact-quad-micro-battery-fast-charger-v-mount",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Core SWX. Keeps your camera kit working well.",
   "description": "The Core SWX Compact Quad Micro Battery Fast Charger (V-Mount) is a camera accessory from Core SWX. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7067,49 +7022,49 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "manfrotto-befree-3-way-live-advanced-alpha-aluminium-tripod-kit",
-  "name": "Manfrotto Befree 3-Way Live Advanced Alpha Aluminium Tripod Kit",
-  "brand": "Manfrotto",
-  "category": "photography",
-  "subcategory": "Mirrorless Cameras",
-  "price": 474,
-  "sku": "manfrotto-befree-3-way-live-advanced-alpha-aluminium-tripod-kit",
-  "stockShort": "Special order",
-  "imported": true,
-  "shortDescription": "Camera from Manfrotto. Sharp stills and video.",
-  "description": "The Manfrotto Befree 3-Way Live Advanced Alpha Aluminium Tripod Kit is a camera from Manfrotto. Sharp stills and video. Use the lens system listed where applicable.",
-  "metaTitle": "Manfrotto Befree 3-Way Live Advanced Alpha Aluminium…",
-  "metaDescription": "Camera from Manfrotto. Sharp stills and video. The Manfrotto Befree 3-Way Live Advanced Alpha Aluminium Tripod Kit is a camera from Manfrotto. Sharp stills…",
-  "content": [
-   {
-    "h2": "Manfrotto Befree 3-Way Live Advanced Alpha Aluminium Tripod Kit Overview",
-    "body": "The Manfrotto Befree 3-Way Live Advanced Alpha Aluminium Tripod Kit is a camera from Manfrotto. Sharp stills and video. Use the lens system listed where applicable."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
+   "slug": "manfrotto-befree-3-way-live-advanced-alpha-aluminium-tripod-kit",
+   "name": "Manfrotto Befree 3-Way Live Advanced Alpha Aluminium Tripod Kit",
+   "brand": "Manfrotto",
+   "category": "photography",
+   "subcategory": "Tripods & Flash",
+   "price": 474,
+   "sku": "manfrotto-befree-3-way-live-advanced-alpha-aluminium-tripod-kit",
+   "stockShort": "In stock",
+   "imported": true,
+   "shortDescription": "Tripod from Manfrotto. Steady support for photos and video.",
+   "description": "The Manfrotto Befree 3-Way Live Advanced Alpha Aluminium Tripod Kit is a tripod from Manfrotto. Steady support for photos and video. Set the height you need.",
+   "metaTitle": "Manfrotto Befree 3-Way Live Advanced Alpha Aluminium…",
+   "metaDescription": "Tripod from Manfrotto. Steady support for photos and video. Set the height you need. Genuine Australian stock, local warranty, AUD inc. GST.",
+   "content": [
      {
-      "h3": "Image Quality",
-      "body": "Sharp stills and video."
+       "h2": "Manfrotto Befree 3-Way Live Advanced Alpha Aluminium Tripod Kit Overview",
+       "body": "The Manfrotto Befree 3-Way Live Advanced Alpha Aluminium Tripod Kit is a tripod from Manfrotto. Steady support for photos and video. Set the height you need."
      },
      {
-      "h3": "Interchangeable Lenses",
-      "body": "Use the lens system listed where applicable."
+       "h2": "Key Features",
+       "sub": [
+         {
+           "h3": "Steady Support",
+           "body": "Steady support for photos and video."
+         },
+         {
+           "h3": "Adjustable",
+           "body": "Set the height you need."
+         },
+         {
+           "h3": "Portable",
+           "body": "Easy to carry."
+         }
+       ]
      },
      {
-      "h3": "Creator Friendly",
-      "body": "Designed for photo and video."
+       "h2": "Ideal Applications",
+       "body": "For photographers and video creators."
      }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For photographers and content creators."
-   }
-  ],
-  "images": [
-   "/images/products/photography/manfrotto-befree-3-way-live-advanced-alpha-aluminium-tripod-kit.webp"
-  ]
+   ],
+   "images": [
+     "/images/products/photography/manfrotto-befree-3-way-live-advanced-alpha-aluminium-tripod-kit.webp"
+   ]
  },
  {
   "slug": "thypoch-simera-21mm-f-1-4-lens-leica-m-silver",
@@ -7119,7 +7074,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Lenses",
   "price": 1471,
   "sku": "thypoch-simera-21mm-f-1-4-lens-leica-m-silver",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Lens from Thypoch. Shapes the look of your photos and video.",
   "description": "The Thypoch Simera 21mm f/1.4 Lens (Leica M, Silver) is a lens from Thypoch. Shapes the look of your photos and video. Fits the mount listed in the product name.",
@@ -7164,7 +7119,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 42,
   "sku": "vsgo-vs-s03e-24mm-full-frame-sensor-cleaning-rod-swab-kit-for-digital-slr-camera",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from VSGO. Keeps your camera kit working well.",
   "description": "The VSGO VS-S03E 24mm Full-frame Sensor Cleaning Rod Swab Kit for Digital SLR Camera is a camera accessory from VSGO. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7209,7 +7164,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 23,
   "sku": "vsgo-vs-s02e-16mm-aps-c-dslr-sensor-cleaning-rod-swab-kit",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from VSGO. Keeps your camera kit working well.",
   "description": "The VSGO VS-S02E 16mm APS-C DSLR Sensor Cleaning Rod Swab Kit is a camera accessory from VSGO. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7254,7 +7209,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 46,
   "sku": "giottos-cl1002-pro-camera-cleaning-kit",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Giotos. Keeps your camera kit working well.",
   "description": "The Giotos Giottos CL1002 Pro Camera Cleaning Kit is a camera accessory from Giotos. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7299,7 +7254,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 28,
   "sku": "vsgo-travel-camera-cleaning-kit-grey",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from VSGO. Keeps your camera kit working well.",
   "description": "The VSGO Travel Camera Cleaning Kit Grey is a camera accessory from VSGO. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7344,7 +7299,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 27,
   "sku": "vsgo-dkl-20-portable-camera-cleaning-maintenance-kit-for-aps-c-cameras",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from VSGO. Keeps your camera kit working well.",
   "description": "The VSGO DKL-20 Portable Camera Cleaning & Maintenance Kit for APS-C Cameras is a camera accessory from VSGO. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7389,7 +7344,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 33,
   "sku": "vsgo-dkl-20f-portable-camera-cleaning-maintenance-kit-for-full-frame-cameras",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from VSGO. Keeps your camera kit working well.",
   "description": "The VSGO DKL-20F Portable Camera Cleaning & Maintenance Kit for Full Frame Cameras is a camera accessory from VSGO. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7434,7 +7389,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 20,
   "sku": "inca-lens-pen-2-in-1-cleaning-system",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Inca. Keeps your camera kit working well. 2-inch size.",
   "description": "The Inca Lens Pen 2 in 1 Cleaning System is a camera accessory from Inca. Keeps your camera kit working well. Designed for the gear listed in the name. Key details from the model name: 2-inch size.",
@@ -7479,7 +7434,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 12.35,
   "sku": "glanz-large-camera-cleaning-kit",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from Glanz. Keeps your camera kit working well.",
   "description": "The Glanz Large Camera Cleaning Kit is a camera accessory from Glanz. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7524,7 +7479,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 18.95,
   "sku": "vsgo-tumbler-air-blower-exclusive-inbuilt-air-filtering-system",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from VSGO. Keeps your camera kit working well.",
   "description": "The VSGO Tumbler Air Blower Exclusive Inbuilt Air Filtering System is a camera accessory from VSGO. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7569,7 +7524,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 37,
   "sku": "urth-glass-cleaning-kit",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from URTH. Keeps your camera kit working well.",
   "description": "The Urth Glass Cleaning Kit is a camera accessory from URTH. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7614,7 +7569,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 43,
   "sku": "vsgo-filtered-air-blower",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from VSGO. Keeps your camera kit working well.",
   "description": "The VSGO Filtered Air Blower is a camera accessory from VSGO. Keeps your camera kit working well. Designed for the gear listed in the name.",
@@ -7659,7 +7614,7 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "subcategory": "Camera Accessories",
   "price": 18.95,
   "sku": "vsgo-vs-s01e-12mm-mirrorless-micro-4-3-sensor-cleaning-rod-swab-kit",
-  "stockShort": "Special order",
+  "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Camera accessory from VSGO. Keeps your camera kit working well.",
   "description": "The VSGO VS-S01E 12mm Mirrorless Micro 4/3 Sensor Cleaning Rod Swab Kit is a camera accessory from VSGO. Keeps your camera kit working well. Designed for the gear listed in the name.",

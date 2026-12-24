@@ -24,9 +24,9 @@ export const SITE = {
 export const CONTACT = {
   email: 'sales@theatricalz.com.au',
   orderEmail: 'sales@theatricalz.com.au',
-  phone: '+61 489 989 442',
-  phoneDisplay: '0489 989 442',
-  whatsapp: '61489989442',
+  phone: '+61 489 980 653',
+  phoneDisplay: '0489 980 653',
+  whatsapp: '61489980653',
   address: '3 Kirks Lane, Melbourne VIC 3000, Australia',
   hq: 'Melbourne, Victoria, Australia',
   country: 'Australia',
@@ -80,7 +80,7 @@ export const REPLY = {
   dispatchLine: 'Secure dispatch via StarTrack Express / Toll Priority from Melbourne with transit insurance & signature on delivery.',
   channels: {
     email: 'sales@theatricalz.com.au',
-    whatsapp: '61489989442',
+    whatsapp: '61489980653',
   },
   paymentMethods: [
     {
@@ -377,7 +377,7 @@ export const FAQ = [
   },
   {
     question: 'Can you help me choose gear or check compatibility?',
-    answer: 'Yes. Call 0489 989 442, message us on WhatsApp or send an enquiry from our contact page with the model you own, and we will help you check mounts, connectors and compatibility before you buy.',
+    answer: 'Yes. Call 0489 980 653, message us on WhatsApp or send an enquiry from our contact page with the model you own, and we will help you check mounts, connectors and compatibility before you buy.',
   },
 ];
 
@@ -398,4 +398,12 @@ export const REDIRECTS = [
   { from: '/shop/pro-audio/', to: '/shop/music-audio/' },
   { from: '/shop/support-rigging/', to: '/shop/video/' },
   { from: '/shop/post-storage/', to: '/shop/audio-visual/' },
+  // Duplicate product listings merged into one page
+  { from: '/shop/mobile/moment-t-series-fisheye-lens-14mm/', to: '/shop/mobile/moment-14mm-t-series-fisheye-lens/' },
+  { from: '/shop/music-audio/audio-technica-at2050-multi-pattern-condenser-microphone/', to: '/shop/streaming-podcasting/audio-technica-at2050-large-diaphragm-multi-pattern-condenser-microphone/' },
+  { from: '/shop/computers/aoc-q27g4sd-26-5in-2k-360hz-0-03ms-oled-gaming-monitor/', to: '/shop/computers/aoc-q27g4sd-26-5in-2k-oled-360hz-0-03ms-gaming-monitor/' },
+  { from: '/shop/music-audio/rode-rodecaster-duo-white-integrated-audio-production-studio/', to: '/shop/music-audio/rode-rodecaster-duo-integrated-audio-production-studio-white/' },
+  { from: '/shop/video/atomos-7in-shogun-hdr-classic-cinema-monitor-recorder-switcher-2/', to: '/shop/video/atomos-7in-shogun-hdr-classic-cinema-monitor-recorder-switcher/' },
+  { from: '/shop/photography/peak-design-camera-cube-x-large-v2-black/', to: '/shop/cases-bags/peak-design-camera-cube-v2-x-large/' },
+  { from: '/shop/computers/lexar-256gb-professional-2000x-uhs-ii-v-90-sdxc-memory-card/', to: '/shop/computers/lexar-256gb-professional-2000x-uhs-ii-sdxc-memory-card/' },
 ];

@@ -38,6 +38,6 @@ Never hand-edit generated files (llms.txt, .well-known/*, vercel.json) — edit 
 ## Brand Facts (Real only — verified)
 - Founded: 2016 in Melbourne VIC (3 Kirks Lane, Melbourne VIC 3000)
 - Australian Business Number (ABN): 28 614 589 481 · ACN: 614 589 481
-- Phone: +61 489 989 442 (0489 989 442) · WhatsApp: 61489989442
+- Phone: +61 489 980 653 (0489 980 653) · WhatsApp: 61489980653
 - Over 15,000 Australian creators and productions outfitted
 - Reviews: 300 Trustpilot verified Australian buyer reviews with 4.9 average score

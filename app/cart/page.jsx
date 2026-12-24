@@ -337,7 +337,7 @@ customer: customerPayload,
                       name="phone"
                       value={formData.phone}
                       onChange={handleInputChange}
-                      placeholder="0489 989 442"
+                      placeholder="0489 980 653"
                       className="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/40 transition"
                       required
                     />

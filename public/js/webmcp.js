@@ -31,7 +31,7 @@
         inputSchema: { type: "object", properties: { message: { type: "string" } } },
         execute: async ({ message }) => {
           const greeting = "Hi Theatricalz, ";
-          const url = "https://wa.me/61489989442?text=" + encodeURIComponent(greeting + (message || ''));
+          const url = "https://wa.me/61489980653?text=" + encodeURIComponent(greeting + (message || ''));
           window.open(url, '_blank');
           return { url };
         }

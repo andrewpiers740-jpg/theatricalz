@@ -37,6 +37,41 @@
       "source": "/shop/post-storage/:path*",
       "destination": "/shop/audio-visual/:path*",
       "permanent": true
+    },
+    {
+      "source": "/shop/mobile/moment-t-series-fisheye-lens-14mm/:path*",
+      "destination": "/shop/mobile/moment-14mm-t-series-fisheye-lens/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/shop/music-audio/audio-technica-at2050-multi-pattern-condenser-microphone/:path*",
+      "destination": "/shop/streaming-podcasting/audio-technica-at2050-large-diaphragm-multi-pattern-condenser-microphone/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/shop/computers/aoc-q27g4sd-26-5in-2k-360hz-0-03ms-oled-gaming-monitor/:path*",
+      "destination": "/shop/computers/aoc-q27g4sd-26-5in-2k-oled-360hz-0-03ms-gaming-monitor/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/shop/music-audio/rode-rodecaster-duo-white-integrated-audio-production-studio/:path*",
+      "destination": "/shop/music-audio/rode-rodecaster-duo-integrated-audio-production-studio-white/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/shop/video/atomos-7in-shogun-hdr-classic-cinema-monitor-recorder-switcher-2/:path*",
+      "destination": "/shop/video/atomos-7in-shogun-hdr-classic-cinema-monitor-recorder-switcher/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/shop/photography/peak-design-camera-cube-x-large-v2-black/:path*",
+      "destination": "/shop/cases-bags/peak-design-camera-cube-v2-x-large/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/shop/computers/lexar-256gb-professional-2000x-uhs-ii-v-90-sdxc-memory-card/:path*",
+      "destination": "/shop/computers/lexar-256gb-professional-2000x-uhs-ii-sdxc-memory-card/:path*",
+      "permanent": true
     }
   ],
   "headers": [

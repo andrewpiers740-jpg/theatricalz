@@ -56,7 +56,7 @@ export default function ReturnsPage() {
 
         <h2 className="text-xl font-bold text-white uppercase tracking-tight pt-4">How to Initiate a Return or Warranty Claim</h2>
         <ol className="list-decimal pl-5 space-y-2 text-xs sm:text-sm">
-          <li>Email our returns desk at <EmailLink className="text-amber-400 underline" /> or message our WhatsApp desk at <strong>+61 489 989 442</strong> with your order reference (e.g. TH-XXXXXX).</li>
+          <li>Email our returns desk at <EmailLink className="text-amber-400 underline" /> or message our WhatsApp desk at <strong>+61 489 980 653</strong> with your order reference (e.g. TH-XXXXXX).</li>
           <li>Our technicians will verify your serial number and provide an authorized Return Merchandise Authorization (RMA) shipping label.</li>
           <li>Carefully re-pack the gear into its protective shipping outer carton and drop off at any StarTrack or Australia Post outlet.</li>
           <li>Upon inspection at 3 Kirks Lane, Melbourne, your refund or replacement will be processed within 2 business days.</li>

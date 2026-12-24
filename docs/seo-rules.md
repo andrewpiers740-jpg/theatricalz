@@ -23,6 +23,13 @@ Never deployed (lives in `docs/`). Where a rule conflicts with CLAUDE.md (title 
 - A secondary keyword may be used on as many pages, posts, products, categories and brand pages as it fits naturally, as long as it does not stuff the content. The 3% combined secondary density cap still applies.
 - Paginated (`/page/n`) and filtered variants are not separate pages for this rule; they canonicalise to their parent.
 
+## Fallback primaries and category intent (added 2026-12-15)
+- **No matching phrase?** If no keyword matches a page, post, category, brand or product name, use every other way to find a suitable primary: closely related terms, **misspellings** with the same meaning, and terms describing the product, its use and its users. For these fallback primaries the intent and KD rules (rule 1 and rule 2) do not have to be followed. Prefer the best available volume, and still keep one unique primary per URL.
+- **Fallback keywords must exist in the collected Semrush data** (`docs/keywords/semrush-au.jsonl`). Never invent or guess one. If the file has nothing usable for a page, say so and collect more Semrush data first (added 2026-12-16).
+- **Category pages:** the primary should be **navigational**. If no navigational keyword is suitable, fall back to a suitable **transactional or commercial** keyword.
+- **Only exclusion (2026-12-16):** never exclude a keyword for any other reason (used, second-hand, DSLR, CCTV, city, shop/store, etc.). Exclude only keywords of competitor sellers/shops that carry their business name.
+- Navigational keywords must not be competitor brand names (misleading and a trademark risk).
+
 ## 1. Keyword selection
 Search by brand, product, category and subcategory (and niche terms). Apply the settings above.
 

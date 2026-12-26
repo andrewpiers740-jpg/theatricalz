@@ -464,40 +464,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "sennheiser-e835-cardioid-handheld-dynamic-microphone",
     "name": "Sennheiser e835 Cardioid Handheld Dynamic Microphone",
     "brand": "Sennheiser",
-    "category": "streaming-podcasting",
-    "subcategory": "Podcast Microphones",
+    "category": "music-audio",
+    "subcategory": "Dynamic & Vocal Mics",
     "price": 151,
     "sku": "sennheiser-e-835-cardioid-handheld-dynamic-microphone",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Sennheiser. Tuned for speech.",
-    "description": "The Sennheiser e835 Dynamic Cardioid Dynamic Microphone is a podcast and broadcast microphone from Sennheiser. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
+    "description": "The Sennheiser e835 Dynamic Cardioid Dynamic Microphone is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
     "metaTitle": "Sennheiser e835 Cardioid Handheld Dynamic Microphone",
-    "metaDescription": "Podcast and broadcast microphone from Sennheiser. Tuned for speech. The Sennheiser e835 Dynamic Cardioid Dynamic Microphone is a podcast and broadcast…",
+    "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser e835 Dynamic Cardioid Dynamic Microphone is a dynamic…",
     "content": [
       {
         "h2": "Sennheiser e835 Cardioid Handheld Dynamic Microphone Overview",
-        "body": "The Sennheiser e835 Dynamic Cardioid Dynamic Microphone is a podcast and broadcast microphone from Sennheiser. Tuned for speech. Focuses on the speaker."
+        "body": "The Sennheiser e835 Dynamic Cardioid Dynamic Microphone is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Rejects Room Noise",
+            "body": "Focuses on close sources and ignores reflections."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Rugged Build",
+            "body": "Handles live use and travel."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Clear Vocals",
+            "body": "Present, natural voice reproduction."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For live vocals, rehearsals, podcasting and broadcast."
       }
     ],
     "images": [
@@ -786,40 +786,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "sennheiser-xsw-1-835-a-uhf-vocal-set-with-e835-dynamic-microphone-a-548-to-572-m",
     "name": "Sennheiser XSW 1-835-A UHF Vocal Set with e835 Dynamic Microphone (A: 548 to 572 MHz)",
     "brand": "Sennheiser",
-    "category": "streaming-podcasting",
-    "subcategory": "Podcast Microphones",
+    "category": "music-audio",
+    "subcategory": "Wireless Systems",
     "price": 480,
     "sku": "sennheiser-xsw-1-835-a-uhf-vocal-set-with-e835-dynamic-microphone-a-548-to-572-mhz",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Sennheiser. Tuned for speech.",
-    "description": "The Sennheiser XSW 1-835-A UHF Vocal Set with e835 Dynamic Microphone (A: 548 to 572 MHz) is a podcast and broadcast microphone from Sennheiser. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+    "description": "The Sennheiser XSW 1-835-A UHF Vocal Set with e835 Dynamic Microphone (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
     "metaTitle": "Sennheiser XSW 1-835-A UHF Vocal Set with e835 Dynamic…",
-    "metaDescription": "Podcast and broadcast microphone from Sennheiser. Tuned for speech. The Sennheiser XSW 1-835-A UHF Vocal Set with e835 Dynamic Microphone (A: 548 to 572…",
+    "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser XSW 1-835-A UHF Vocal Set with e835 Dynamic…",
     "content": [
       {
         "h2": "Sennheiser XSW 1-835-A UHF Vocal Set with e835 Dynamic Microphone Overview",
-        "body": "The Sennheiser XSW 1-835-A UHF Vocal Set with e835 Dynamic Microphone (A: 548 to 572 MHz) is a podcast and broadcast microphone from Sennheiser. Tuned for speech. Focuses on the speaker."
+        "body": "The Sennheiser XSW 1-835-A UHF Vocal Set with e835 Dynamic Microphone (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Wireless Freedom",
+            "body": "Record without cables between talent and camera."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Reliable Link",
+            "body": "Stable digital or UHF transmission, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Compact Units",
+            "body": "Small transmitters that clip on easily."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For interviews, vlogging, corporate video, events and broadcast."
       }
     ],
     "images": [
@@ -924,40 +924,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "audio-technica-at2050-large-diaphragm-multi-pattern-condenser-microphone",
     "name": "Audio-Technica AT2050 Large Diaphragm Multi-pattern Condenser Microphone",
     "brand": "Audio Technica",
-    "category": "streaming-podcasting",
-    "subcategory": "Podcast Microphones",
+    "category": "music-audio",
+    "subcategory": "Studio Condenser & Ribbon Mics",
     "price": 331,
     "sku": "audio-technica-at2050-large-diaphragm-multi-pattern-condenser-microphone",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech.",
-    "description": "The Audio-Technica AT2050 Large Diaphragm Multi-pattern Condenser Microphone is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Condenser microphone from Audio Technica. Captures nuance in vocals and instruments.",
+    "description": "The Audio-Technica AT2050 Large Diaphragm Multi-pattern Condenser Microphone is a condenser microphone from Audio Technica. Captures nuance in vocals and instruments. Low self-noise for recording.",
     "metaTitle": "Audio-Technica AT2050 Large Diaphragm Multi-pattern…",
-    "metaDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech. The Audio-Technica AT2050 Large Diaphragm Multi-pattern Condenser Microphone is a…",
+    "metaDescription": "Condenser microphone from Audio Technica. Captures nuance in vocals and instruments. The Audio-Technica AT2050 Large Diaphragm Multi-pattern Condenser…",
     "content": [
       {
         "h2": "Audio-Technica AT2050 Large Diaphragm Multi-pattern Condenser Microphone Overview",
-        "body": "The Audio-Technica AT2050 Large Diaphragm Multi-pattern Condenser Microphone is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker."
+        "body": "The Audio-Technica AT2050 Large Diaphragm Multi-pattern Condenser Microphone is a condenser microphone from Audio Technica. Captures nuance in vocals and instruments. Low self-noise for recording."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Detailed Sound",
+            "body": "Captures nuance in vocals and instruments."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Studio Performance",
+            "body": "Low self-noise for recording."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Versatile Use",
+            "body": "Vocals, voice-over and instruments."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For home studios, voice-over, podcasts and music recording."
       }
     ],
     "images": [
@@ -1334,40 +1334,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "sennheiser-e835s-handheld-cardioid-dynamic-microphone-with-on-off-switch",
     "name": "Sennheiser e835S Handheld Cardioid Dynamic Microphone with On/Off Switch",
     "brand": "Sennheiser",
-    "category": "streaming-podcasting",
-    "subcategory": "Podcast Microphones",
+    "category": "music-audio",
+    "subcategory": "Dynamic & Vocal Mics",
     "price": 128,
     "sku": "sennheiser-e835s-handheld-cardioid-dynamic-microphone-with-on-off-switch",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Sennheiser. Tuned for speech.",
-    "description": "The Sennheiser e835S Handheld Cardioid Dynamic Microphone is a podcast and broadcast microphone from Sennheiser. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
+    "description": "The Sennheiser e835S Handheld Cardioid Dynamic Microphone is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
     "metaTitle": "Sennheiser e835S Handheld Cardioid Dynamic Microphone with…",
-    "metaDescription": "Podcast and broadcast microphone from Sennheiser. Tuned for speech. The Sennheiser e835S Handheld Cardioid Dynamic Microphone is a podcast and broadcast…",
+    "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser e835S Handheld Cardioid Dynamic Microphone is a dynamic…",
     "content": [
       {
         "h2": "Sennheiser e835S Handheld Cardioid Dynamic Microphone with On/Off Switch Overview",
-        "body": "The Sennheiser e835S Handheld Cardioid Dynamic Microphone is a podcast and broadcast microphone from Sennheiser. Tuned for speech. Focuses on the speaker."
+        "body": "The Sennheiser e835S Handheld Cardioid Dynamic Microphone is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Rejects Room Noise",
+            "body": "Focuses on close sources and ignores reflections."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Rugged Build",
+            "body": "Handles live use and travel."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Clear Vocals",
+            "body": "Present, natural voice reproduction."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For live vocals, rehearsals, podcasting and broadcast."
       }
     ],
     "images": [
@@ -1517,40 +1517,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "zoom-podtrak-p2-dual-usb-mic-recorder-for-podcasters",
     "name": "Zoom PodTrak P2 Dual USB Mic Recorder for Podcasters",
     "brand": "Zoom",
-    "category": "streaming-podcasting",
-    "subcategory": "Podcast Microphones",
+    "category": "music-audio",
+    "subcategory": "Recorders & Mixers",
     "price": 107,
     "sku": "zoom-podtrak-p2-dual-usb-mic-recorder-for-podcasters",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Zoom. Connects straight to a computer.",
-    "description": "The Zoom PodTrak P2 Dual USB Mic Recorder for Podcasters is an USB streaming microphone from Zoom. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models.",
+    "description": "The Zoom PodTrak P2 Dual USB Mic Recorder for Podcasters is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered.",
     "metaTitle": "Zoom PodTrak P2 Dual USB Mic Recorder for Podcasters",
-    "metaDescription": "USB streaming microphone from Zoom. Connects straight to a computer. The Zoom PodTrak P2 Dual USB Mic Recorder for Podcasters is an USB streaming microphone…",
+    "metaDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models. The Zoom PodTrak P2 Dual USB Mic Recorder for Podcasters is a…",
     "content": [
       {
         "h2": "Zoom PodTrak P2 Dual USB Mic Recorder for Podcasters Overview",
-        "body": "The Zoom PodTrak P2 Dual USB Mic Recorder for Podcasters is an USB streaming microphone from Zoom. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Zoom PodTrak P2 Dual USB Mic Recorder for Podcasters is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "Multitrack Recording",
+            "body": "Record several sources at once on supported models."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Field Ready",
+            "body": "Portable and battery powered."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "High-Resolution Audio",
+            "body": "Professional-quality files for post-production."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For film sound, podcasts, music and field recording."
       }
     ],
     "images": [
@@ -1747,40 +1747,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "shure-sm63lb-omnidirectional-dynamic-microphone",
     "name": "Shure SM63LB - Omnidirectional Dynamic Microphone",
     "brand": "Shure",
-    "category": "streaming-podcasting",
-    "subcategory": "Podcast Microphones",
+    "category": "music-audio",
+    "subcategory": "Dynamic & Vocal Mics",
     "price": 426,
     "sku": "shure-sm63lb-omnidirectional-dynamic-microphone",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Shure. Tuned for speech.",
-    "description": "The Shure SM63LB - Omnidirectional Dynamic Microphone is a podcast and broadcast microphone from Shure. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections.",
+    "description": "The Shure SM63LB - Omnidirectional Dynamic Microphone is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel.",
     "metaTitle": "Shure SM63LB - Omnidirectional Dynamic Microphone",
-    "metaDescription": "Podcast and broadcast microphone from Shure. Tuned for speech. The Shure SM63LB - Omnidirectional Dynamic Microphone is a podcast and broadcast microphone…",
+    "metaDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections. The Shure SM63LB - Omnidirectional Dynamic Microphone is a dynamic…",
     "content": [
       {
         "h2": "Shure SM63LB - Omnidirectional Dynamic Microphone Overview",
-        "body": "The Shure SM63LB - Omnidirectional Dynamic Microphone is a podcast and broadcast microphone from Shure. Tuned for speech. Focuses on the speaker."
+        "body": "The Shure SM63LB - Omnidirectional Dynamic Microphone is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Rejects Room Noise",
+            "body": "Focuses on close sources and ignores reflections."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Rugged Build",
+            "body": "Handles live use and travel."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Clear Vocals",
+            "body": "Present, natural voice reproduction."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For live vocals, rehearsals, podcasting and broadcast."
       }
     ],
     "images": [
@@ -2111,40 +2111,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "audio-technica-at2031-condenser-instrument-microphone",
     "name": "Audio Technica AT2031 Condenser Instrument Microphone",
     "brand": "Audio Technica",
-    "category": "streaming-podcasting",
-    "subcategory": "Podcast Microphones",
+    "category": "music-audio",
+    "subcategory": "Instrument & Drum Mics",
     "price": 160,
     "sku": "audio-technica-at2031-condenser-instrument-microphone",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech.",
-    "description": "The Audio Technica AT2031 Condenser Instrument Microphone is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Instrument microphone from Audio Technica. Tailored for drums, amps or acoustic instruments.",
+    "description": "The Audio Technica AT2031 Condenser Instrument Microphone is an instrument microphone from Audio Technica. Tailored for drums, amps or acoustic instruments. Copes with loud sources.",
     "metaTitle": "Audio Technica AT2031 Condenser Instrument Microphone",
-    "metaDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech. The Audio Technica AT2031 Condenser Instrument Microphone is a podcast and broadcast…",
+    "metaDescription": "Instrument microphone from Audio Technica. Tailored for drums, amps or acoustic instruments. The Audio Technica AT2031 Condenser Instrument Microphone is an…",
     "content": [
       {
         "h2": "Audio Technica AT2031 Condenser Instrument Microphone Overview",
-        "body": "The Audio Technica AT2031 Condenser Instrument Microphone is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker."
+        "body": "The Audio Technica AT2031 Condenser Instrument Microphone is an instrument microphone from Audio Technica. Tailored for drums, amps or acoustic instruments. Copes with loud sources."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Made for Instruments",
+            "body": "Tailored for drums, amps or acoustic instruments."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Handles High Levels",
+            "body": "Copes with loud sources."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Stage and Studio",
+            "body": "For live sound and recording."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For drummers, engineers and bands."
       }
     ],
     "images": [
@@ -2390,35 +2390,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 56,
     "sku": "rode-ds1-microphone-desk-stand",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from RODE. Tuned for speech.",
-    "description": "The Rode DS1 Microphone Desk Stand is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from RODE. Holds your microphone in position.",
+    "description": "The Rode DS1 Microphone Desk Stand is a microphone stand from RODE. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "Rode DS1 Microphone Desk Stand",
-    "metaDescription": "Podcast and broadcast microphone from RODE. Tuned for speech. The Rode DS1 Microphone Desk Stand is a podcast and broadcast microphone from RODE. Tuned for…",
+    "metaDescription": "Microphone stand from RODE. Holds your microphone in position. The Rode DS1 Microphone Desk Stand is a microphone stand from RODE. Holds your microphone in…",
     "content": [
       {
         "h2": "Rode DS1 Microphone Desk Stand Overview",
-        "body": "The Rode DS1 Microphone Desk Stand is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker."
+        "body": "The Rode DS1 Microphone Desk Stand is a microphone stand from RODE. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -2526,35 +2526,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 43,
     "sku": "rode-red-pop-filter-for-podmic-or-podmic-usb",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from RODE. Tuned for speech.",
-    "description": "The RODE WS14 Pop Filter for PodMic (Red) is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Pop filter from RODE. Softens hard “p” and “b” sounds before they reach the mic.",
+    "description": "The RODE WS14 Pop Filter for PodMic (Red) is a pop filter from RODE. Softens hard “p” and “b” sounds before they reach the mic. Fits the microphones listed in the product name.",
     "metaTitle": "RODE WS14 Pop Filter for PodMic (Red)",
-    "metaDescription": "Podcast and broadcast microphone from RODE. Tuned for speech. The RODE WS14 Pop Filter for PodMic (Red) is a podcast and broadcast microphone from RODE.…",
+    "metaDescription": "Pop filter from RODE. Softens hard “p” and “b” sounds before they reach the mic. The RODE WS14 Pop Filter for PodMic (Red) is a pop filter from RODE.…",
     "content": [
       {
         "h2": "RODE WS14 Pop Filter for PodMic Overview",
-        "body": "The RODE WS14 Pop Filter for PodMic (Red) is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker."
+        "body": "The RODE WS14 Pop Filter for PodMic (Red) is a pop filter from RODE. Softens hard “p” and “b” sounds before they reach the mic. Fits the microphones listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Smoother Speech",
+            "body": "Softens hard “p” and “b” sounds before they reach the mic."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Fit as Listed",
+            "body": "Fits the microphones listed in the product name."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, streamers and voice-over."
       }
     ],
     "images": [
@@ -2618,35 +2618,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 85,
     "sku": "rode-sm2-elastic-suspension-microphone-shock-mount",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from RODE. Tuned for speech.",
-    "description": "The Rode SM2 Microphone Shock Mount is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Shock mount from RODE. Reduces handling and desk noise.",
+    "description": "The Rode SM2 Microphone Shock Mount is a shock mount from RODE. Reduces handling and desk noise. Keeps the microphone steady.",
     "metaTitle": "Rode SM2 Elastic Suspension Microphone Shock Mount",
-    "metaDescription": "Podcast and broadcast microphone from RODE. Tuned for speech. The Rode SM2 Microphone Shock Mount is a podcast and broadcast microphone from RODE. Tuned for…",
+    "metaDescription": "Shock mount from RODE. Reduces handling and desk noise. The Rode SM2 Microphone Shock Mount is a shock mount from RODE. Reduces handling and desk noise.…",
     "content": [
       {
         "h2": "Rode SM2 Elastic Suspension Microphone Shock Mount Overview",
-        "body": "The Rode SM2 Microphone Shock Mount is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker."
+        "body": "The Rode SM2 Microphone Shock Mount is a shock mount from RODE. Reduces handling and desk noise. Keeps the microphone steady."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Isolation",
+            "body": "Reduces handling and desk noise."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Secure Hold",
+            "body": "Keeps the microphone steady."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Easy Mounting",
+            "body": "Fits standard threads."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For studios and on-camera setups."
       }
     ],
     "images": [
@@ -2658,8 +2658,8 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "kupo-ks-479-vesa-monitor-mounting-kit-with-super-knuckle",
     "name": "KUPO KS-479 Vesa Monitor mounting kit with super knuckle",
     "brand": "Kupo",
-    "category": "streaming-podcasting",
-    "subcategory": "Boom Arms & Mounts",
+    "category": "video",
+    "subcategory": "Monitor Mounts & Accessories",
     "price": 90,
     "sku": "kupo-ks-479-vesa-monitor-mounting-kit-with-super-knuckle",
     "stockShort": "In stock",
@@ -2801,35 +2801,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 122,
     "sku": "audio-technica-at8700-adjustable-microphone-boom-arm",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech.",
-    "description": "The Audio-Technica AT8700 Microphone Boom Arm is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone boom arm from Audio Technica. Place the mic exactly where you need it.",
+    "description": "The Audio-Technica AT8700 Microphone Boom Arm is a microphone boom arm from Audio Technica. Place the mic exactly where you need it. Clamps to your desk.",
     "metaTitle": "Audio-Technica AT8700 Adjustable Microphone Boom Arm",
-    "metaDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech. The Audio-Technica AT8700 Microphone Boom Arm is a podcast and broadcast microphone…",
+    "metaDescription": "Microphone boom arm from Audio Technica. Place the mic exactly where you need it. The Audio-Technica AT8700 Microphone Boom Arm is a microphone boom arm…",
     "content": [
       {
         "h2": "Audio-Technica AT8700 Adjustable Microphone Boom Arm Overview",
-        "body": "The Audio-Technica AT8700 Microphone Boom Arm is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker."
+        "body": "The Audio-Technica AT8700 Microphone Boom Arm is a microphone boom arm from Audio Technica. Place the mic exactly where you need it. Clamps to your desk."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Flexible Positioning",
+            "body": "Place the mic exactly where you need it."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Desk Mounting",
+            "body": "Clamps to your desk."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Clean Setup",
+            "body": "Keeps cables tidy."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters and streamers."
       }
     ],
     "images": [
@@ -2933,19 +2933,64 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "kupo-kcp-648-junior-boom-arm",
     "name": "KUPO KCP-648 Junior Boom Arm",
     "brand": "Kupo",
-    "category": "streaming-podcasting",
-    "subcategory": "Boom Arms & Mounts",
+    "category": "lighting-studio",
+    "subcategory": "Stands & Grip",
     "price": 537,
     "sku": "kupo-kcp-648-junior-boom-arm",
     "stockShort": "In stock",
-    "shortDescription": "Microphone boom arm from Kupo. Place the mic exactly where you need it.",
-    "description": "The KUPO KCP-648 Junior Boom Arm is a microphone boom arm from Kupo. Place the mic exactly where you need it. Clamps to your desk.",
+    "shortDescription": "Lighting stand or grip item from Kupo. Holds lights and modifiers safely.",
+    "description": "The KUPO KCP-648 Junior Boom Arm is a lighting stand or grip item from Kupo. Holds lights and modifiers safely. Position gear where you need it.",
     "metaTitle": "KUPO KCP-648 Junior Boom Arm",
-    "metaDescription": "Microphone boom arm from Kupo. Place the mic exactly where you need it. The KUPO KCP-648 Junior Boom Arm is a microphone boom arm from Kupo. Place the mic…",
+    "metaDescription": "Lighting stand or grip item from Kupo. Holds lights and modifiers safely. The KUPO KCP-648 Junior Boom Arm is a lighting stand or grip item from Kupo. Holds…",
     "content": [
       {
         "h2": "KUPO KCP-648 Junior Boom Arm Overview",
-        "body": "The KUPO KCP-648 Junior Boom Arm is a microphone boom arm from Kupo. Place the mic exactly where you need it. Clamps to your desk."
+        "body": "The KUPO KCP-648 Junior Boom Arm is a lighting stand or grip item from Kupo. Holds lights and modifiers safely. Position gear where you need it."
+      },
+      {
+        "h2": "Key Features",
+        "sub": [
+          {
+            "h3": "Secure Support",
+            "body": "Holds lights and modifiers safely."
+          },
+          {
+            "h3": "Adjustable",
+            "body": "Position gear where you need it."
+          },
+          {
+            "h3": "Pro Build",
+            "body": "Built for film sets."
+          }
+        ]
+      },
+      {
+        "h2": "Ideal Applications",
+        "body": "For grips, gaffers and photographers."
+      }
+    ],
+    "images": [
+      "/images/products/streaming-podcasting/kupo-kcp-648-junior-boom-arm.webp",
+      "/images/products/streaming-podcasting/kupo-kcp-648-junior-boom-arm-2.webp"
+    ]
+  },
+  {
+    "slug": "elgato-wave-mic-arm-pro-black",
+    "name": "Elgato Wave Mic Arm Pro (Black)",
+    "brand": "Elgato Systems",
+    "category": "streaming-podcasting",
+    "subcategory": "Boom Arms & Mounts",
+    "price": 284,
+    "sku": "elgato-wave-mic-arm-pro-black",
+    "stockShort": "In stock",
+    "shortDescription": "Microphone boom arm from Elgato Systems. Place the mic exactly where you need it.",
+    "description": "The Elgato Wave Mic Arm Pro (Black) is a microphone boom arm from Elgato Systems. Place the mic exactly where you need it. Clamps to your desk.",
+    "metaTitle": "Elgato Wave Mic Arm Pro (Black)",
+    "metaDescription": "Microphone boom arm from Elgato Systems. Place the mic exactly where you need it. The Elgato Wave Mic Arm Pro (Black) is a microphone boom arm from Elgato…",
+    "content": [
+      {
+        "h2": "Elgato Wave Mic Arm Pro Overview",
+        "body": "The Elgato Wave Mic Arm Pro (Black) is a microphone boom arm from Elgato Systems. Place the mic exactly where you need it. Clamps to your desk."
       },
       {
         "h2": "Key Features",
@@ -2967,51 +3012,6 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
       {
         "h2": "Ideal Applications",
         "body": "For podcasters and streamers."
-      }
-    ],
-    "images": [
-      "/images/products/streaming-podcasting/kupo-kcp-648-junior-boom-arm.webp",
-      "/images/products/streaming-podcasting/kupo-kcp-648-junior-boom-arm-2.webp"
-    ]
-  },
-  {
-    "slug": "elgato-wave-mic-arm-pro-black",
-    "name": "Elgato Wave Mic Arm Pro (Black)",
-    "brand": "Elgato Systems",
-    "category": "streaming-podcasting",
-    "subcategory": "Boom Arms & Mounts",
-    "price": 284,
-    "sku": "elgato-wave-mic-arm-pro-black",
-    "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Elgato Systems. Connects straight to a computer.",
-    "description": "The Elgato Wave Mic Arm Pro (Black) is an USB streaming microphone from Elgato Systems. Connects straight to a computer. Clear voice for streams and podcasts.",
-    "metaTitle": "Elgato Wave Mic Arm Pro (Black)",
-    "metaDescription": "USB streaming microphone from Elgato Systems. Connects straight to a computer. The Elgato Wave Mic Arm Pro (Black) is an USB streaming microphone from…",
-    "content": [
-      {
-        "h2": "Elgato Wave Mic Arm Pro Overview",
-        "body": "The Elgato Wave Mic Arm Pro (Black) is an USB streaming microphone from Elgato Systems. Connects straight to a computer. Clear voice for streams and podcasts."
-      },
-      {
-        "h2": "Key Features",
-        "sub": [
-          {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
-          },
-          {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
-          },
-          {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
-          }
-        ]
-      },
-      {
-        "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
       }
     ],
     "images": [
@@ -3075,35 +3075,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 140,
     "sku": "elgato-wave-mic-arm-lp",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Elgato Systems. Connects straight to a computer.",
-    "description": "The Elgato Wave Mic Arm LP is an USB streaming microphone from Elgato Systems. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Microphone boom arm from Elgato Systems. Place the mic exactly where you need it.",
+    "description": "The Elgato Wave Mic Arm LP is a microphone boom arm from Elgato Systems. Place the mic exactly where you need it. Clamps to your desk.",
     "metaTitle": "Elgato Wave Mic Arm LP",
-    "metaDescription": "USB streaming microphone from Elgato Systems. Connects straight to a computer. The Elgato Wave Mic Arm LP is an USB streaming microphone from Elgato…",
+    "metaDescription": "Microphone boom arm from Elgato Systems. Place the mic exactly where you need it. The Elgato Wave Mic Arm LP is a microphone boom arm from Elgato Systems.…",
     "content": [
       {
         "h2": "Elgato Wave Mic Arm LP Overview",
-        "body": "The Elgato Wave Mic Arm LP is an USB streaming microphone from Elgato Systems. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Elgato Wave Mic Arm LP is a microphone boom arm from Elgato Systems. Place the mic exactly where you need it. Clamps to your desk."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "Flexible Positioning",
+            "body": "Place the mic exactly where you need it."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Desk Mounting",
+            "body": "Clamps to your desk."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Clean Setup",
+            "body": "Keeps cables tidy."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For podcasters and streamers."
       }
     ],
     "images": [
@@ -3166,35 +3166,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 131,
     "sku": "rode-ds2-microphone-stand",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from RODE. Tuned for speech.",
-    "description": "The Rode DS2 Microphone Stand is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from RODE. Holds your microphone in position.",
+    "description": "The Rode DS2 Microphone Stand is a microphone stand from RODE. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "Rode DS2 Microphone Stand",
-    "metaDescription": "Podcast and broadcast microphone from RODE. Tuned for speech. The Rode DS2 Microphone Stand is a podcast and broadcast microphone from RODE. Tuned for…",
+    "metaDescription": "Microphone stand from RODE. Holds your microphone in position. The Rode DS2 Microphone Stand is a microphone stand from RODE. Holds your microphone in…",
     "content": [
       {
         "h2": "Rode DS2 Microphone Stand Overview",
-        "body": "The Rode DS2 Microphone Stand is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker."
+        "body": "The Rode DS2 Microphone Stand is a microphone stand from RODE. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -3298,40 +3298,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "kupo-boom-arm-support",
     "name": "Kupo Boom Arm Support",
     "brand": "Kupo",
-    "category": "streaming-podcasting",
-    "subcategory": "Boom Arms & Mounts",
+    "category": "lighting-studio",
+    "subcategory": "Stands & Grip",
     "price": 103,
     "sku": "kupo-boom-arm-support",
     "stockShort": "In stock",
-    "shortDescription": "Microphone boom arm from Kupo. Place the mic exactly where you need it.",
-    "description": "The Kupo Boom Arm Support is a microphone boom arm from Kupo. Place the mic exactly where you need it. Clamps to your desk.",
+    "shortDescription": "Lighting stand or grip item from Kupo. Holds lights and modifiers safely.",
+    "description": "The Kupo Boom Arm Support is a lighting stand or grip item from Kupo. Holds lights and modifiers safely. Position gear where you need it.",
     "metaTitle": "Kupo Boom Arm Support",
-    "metaDescription": "Microphone boom arm from Kupo. Place the mic exactly where you need it. The Kupo Boom Arm Support is a microphone boom arm from Kupo. Place the mic exactly…",
+    "metaDescription": "Lighting stand or grip item from Kupo. Holds lights and modifiers safely. The Kupo Boom Arm Support is a lighting stand or grip item from Kupo. Holds lights…",
     "content": [
       {
         "h2": "Kupo Boom Arm Support Overview",
-        "body": "The Kupo Boom Arm Support is a microphone boom arm from Kupo. Place the mic exactly where you need it. Clamps to your desk."
+        "body": "The Kupo Boom Arm Support is a lighting stand or grip item from Kupo. Holds lights and modifiers safely. Position gear where you need it."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Flexible Positioning",
-            "body": "Place the mic exactly where you need it."
+            "h3": "Secure Support",
+            "body": "Holds lights and modifiers safely."
           },
           {
-            "h3": "Desk Mounting",
-            "body": "Clamps to your desk."
+            "h3": "Adjustable",
+            "body": "Position gear where you need it."
           },
           {
-            "h3": "Clean Setup",
-            "body": "Keeps cables tidy."
+            "h3": "Pro Build",
+            "body": "Built for film sets."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasters and streamers."
+        "body": "For grips, gaffers and photographers."
       }
     ],
     "images": [
@@ -3349,35 +3349,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 78,
     "sku": "rode-sm8-shockmount-for-long-shotgun-microphones",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from RODE. Tuned for speech.",
-    "description": "The Rode SM8 Shockmount for Long Shotgun Microphones is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Shock mount from RODE. Reduces handling and desk noise.",
+    "description": "The Rode SM8 Shockmount for Long Shotgun Microphones is a shock mount from RODE. Reduces handling and desk noise. Keeps the microphone steady.",
     "metaTitle": "Rode SM8 Shockmount for Long Shotgun Microphones",
-    "metaDescription": "Podcast and broadcast microphone from RODE. Tuned for speech. The Rode SM8 Shockmount for Long Shotgun Microphones is a podcast and broadcast microphone…",
+    "metaDescription": "Shock mount from RODE. Reduces handling and desk noise. The Rode SM8 Shockmount for Long Shotgun Microphones is a shock mount from RODE. Reduces handling…",
     "content": [
       {
         "h2": "Rode SM8 Shockmount for Long Shotgun Microphones Overview",
-        "body": "The Rode SM8 Shockmount for Long Shotgun Microphones is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker."
+        "body": "The Rode SM8 Shockmount for Long Shotgun Microphones is a shock mount from RODE. Reduces handling and desk noise. Keeps the microphone steady."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Isolation",
+            "body": "Reduces handling and desk noise."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Secure Hold",
+            "body": "Keeps the microphone steady."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Easy Mounting",
+            "body": "Fits standard threads."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For studios and on-camera setups."
       }
     ],
     "images": [
@@ -3394,35 +3394,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 73,
     "sku": "rycote-invision-on-camera-shockmount-for-microphones-cameras",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Rycote. Tuned for speech.",
-    "description": "The Rycote InVision On-Camera Shockmount for Microphones & Cameras is a podcast and broadcast microphone from Rycote. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Shock mount from Rycote. Reduces handling and desk noise.",
+    "description": "The Rycote InVision On-Camera Shockmount for Microphones & Cameras is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady.",
     "metaTitle": "Rycote InVision On-Camera Shockmount for Microphones &…",
-    "metaDescription": "Podcast and broadcast microphone from Rycote. Tuned for speech. The Rycote InVision On-Camera Shockmount for Microphones & Cameras is a podcast and…",
+    "metaDescription": "Shock mount from Rycote. Reduces handling and desk noise. The Rycote InVision On-Camera Shockmount for Microphones & Cameras is a shock mount from Rycote.…",
     "content": [
       {
         "h2": "Rycote InVision On-Camera Shockmount for Microphones & Cameras Overview",
-        "body": "The Rycote InVision On-Camera Shockmount for Microphones & Cameras is a podcast and broadcast microphone from Rycote. Tuned for speech. Focuses on the speaker."
+        "body": "The Rycote InVision On-Camera Shockmount for Microphones & Cameras is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Isolation",
+            "body": "Reduces handling and desk noise."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Secure Hold",
+            "body": "Keeps the microphone steady."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Easy Mounting",
+            "body": "Fits standard threads."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For studios and on-camera setups."
       }
     ],
     "images": [
@@ -3527,8 +3527,8 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "smallrig-swivel-and-tilt-monitor-mount-with-shoe-adapter",
     "name": "SmallRig Swivel and Tilt Monitor Mount with Shoe Adapter",
     "brand": "SmallRig",
-    "category": "streaming-podcasting",
-    "subcategory": "Boom Arms & Mounts",
+    "category": "video",
+    "subcategory": "Monitor Mounts & Accessories",
     "price": 56,
     "sku": "smallrig-swivel-and-tilt-monitor-mount-with-shoe-adapter",
     "stockShort": "In stock",
@@ -3578,35 +3578,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 56,
     "sku": "elgato-wave-shock-mount",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Elgato Systems. Connects straight to a computer.",
-    "description": "The Elgato Wave Shock Mount is an USB streaming microphone from Elgato Systems. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Shock mount from Elgato Systems. Reduces handling and desk noise.",
+    "description": "The Elgato Wave Shock Mount is a shock mount from Elgato Systems. Reduces handling and desk noise. Keeps the microphone steady.",
     "metaTitle": "Elgato Wave Shock Mount",
-    "metaDescription": "USB streaming microphone from Elgato Systems. Connects straight to a computer. The Elgato Wave Shock Mount is an USB streaming microphone from Elgato…",
+    "metaDescription": "Shock mount from Elgato Systems. Reduces handling and desk noise. The Elgato Wave Shock Mount is a shock mount from Elgato Systems. Reduces handling and…",
     "content": [
       {
         "h2": "Elgato Wave Shock Mount Overview",
-        "body": "The Elgato Wave Shock Mount is an USB streaming microphone from Elgato Systems. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Elgato Wave Shock Mount is a shock mount from Elgato Systems. Reduces handling and desk noise. Keeps the microphone steady."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "Isolation",
+            "body": "Reduces handling and desk noise."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Secure Hold",
+            "body": "Keeps the microphone steady."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Easy Mounting",
+            "body": "Fits standard threads."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For studios and on-camera setups."
       }
     ],
     "images": [
@@ -3624,35 +3624,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 56,
     "sku": "audio-technica-at8175-pop-filter-for-20-series-microphones",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech.",
-    "description": "The Audio-Technica AT8175 Pop Filter for 20-Series Microphones is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Pop filter from Audio Technica. Softens hard “p” and “b” sounds before they reach the mic.",
+    "description": "The Audio-Technica AT8175 Pop Filter for 20-Series Microphones is a pop filter from Audio Technica. Softens hard “p” and “b” sounds before they reach the mic. Fits the microphones listed in the product name.",
     "metaTitle": "Audio-Technica AT8175 Pop Filter for 20-Series Microphones",
-    "metaDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech. The Audio-Technica AT8175 Pop Filter for 20-Series Microphones is a podcast and…",
+    "metaDescription": "Pop filter from Audio Technica. Softens hard “p” and “b” sounds before they reach the mic. The Audio-Technica AT8175 Pop Filter for 20-Series Microphones is…",
     "content": [
       {
         "h2": "Audio-Technica AT8175 Pop Filter for 20-Series Microphones Overview",
-        "body": "The Audio-Technica AT8175 Pop Filter for 20-Series Microphones is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker."
+        "body": "The Audio-Technica AT8175 Pop Filter for 20-Series Microphones is a pop filter from Audio Technica. Softens hard “p” and “b” sounds before they reach the mic. Fits the microphones listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Smoother Speech",
+            "body": "Softens hard “p” and “b” sounds before they reach the mic."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Fit as Listed",
+            "body": "Fits the microphones listed in the product name."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, streamers and voice-over."
       }
     ],
     "images": [
@@ -3665,8 +3665,8 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "smallrig-swivel-and-tilt-monitor-mount-with-cold-shoe-bse2346",
     "name": "SmallRig Swivel and Tilt Monitor Mount with Cold Shoe BSE2346",
     "brand": "SmallRig",
-    "category": "streaming-podcasting",
-    "subcategory": "Boom Arms & Mounts",
+    "category": "video",
+    "subcategory": "Monitor Mounts & Accessories",
     "price": 49,
     "sku": "smallrig-swivel-and-tilt-monitor-mount-with-cold-shoe-bse2346",
     "stockShort": "In stock",
@@ -3716,35 +3716,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 242,
     "sku": "k-m-252-microphone-stand-with-boom-arm-black",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from K&M. Tuned for speech.",
-    "description": "The K&M 252 Microphone Stand with Boom Arm (Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from K&M. Holds your microphone in position.",
+    "description": "The K&M 252 Microphone Stand with Boom Arm (Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "K&M 252 Microphone Stand with Boom Arm (Black)",
-    "metaDescription": "Podcast and broadcast microphone from K&M. Tuned for speech. The K&M 252 Microphone Stand with Boom Arm (Black) is a podcast and broadcast microphone from…",
+    "metaDescription": "Microphone stand from K&M. Holds your microphone in position. The K&M 252 Microphone Stand with Boom Arm (Black) is a microphone stand from K&M. Holds your…",
     "content": [
       {
         "h2": "K&M 252 Microphone Stand with Boom Arm Overview",
-        "body": "The K&M 252 Microphone Stand with Boom Arm (Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker."
+        "body": "The K&M 252 Microphone Stand with Boom Arm (Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -3760,35 +3760,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 228,
     "sku": "k-m-overhead-boom-mic-stand-black-km-21021",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from K&M. Tuned for speech.",
-    "description": "The K&M Overhead Boom Mic Stand - Black (KM 21021) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from K&M. Holds your microphone in position.",
+    "description": "The K&M Overhead Boom Mic Stand - Black (KM 21021) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "K&M Overhead Boom Mic Stand - Black (KM 21021)",
-    "metaDescription": "Podcast and broadcast microphone from K&M. Tuned for speech. The K&M Overhead Boom Mic Stand - Black (KM 21021) is a podcast and broadcast microphone from…",
+    "metaDescription": "Microphone stand from K&M. Holds your microphone in position. The K&M Overhead Boom Mic Stand - Black (KM 21021) is a microphone stand from K&M. Holds your…",
     "content": [
       {
         "h2": "K&M Overhead Boom Mic Stand - Black Overview",
-        "body": "The K&M Overhead Boom Mic Stand - Black (KM 21021) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker."
+        "body": "The K&M Overhead Boom Mic Stand - Black (KM 21021) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -3850,35 +3850,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 190,
     "sku": "k-m-25960-low-level-cast-iron-base-microphone-stand-with-telescoping-boom-43cm-black",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from K&M. Tuned for speech.",
-    "description": "The K&M 25960 Low Level Cast-Iron Base Microphone Stand with Telescoping Boom (43cm, Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from K&M. Holds your microphone in position.",
+    "description": "The K&M 25960 Low Level Cast-Iron Base Microphone Stand with Telescoping Boom (43cm, Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "K&M 25960 Low Level Cast-Iron Base Microphone Stand with…",
-    "metaDescription": "Podcast and broadcast microphone from K&M. Tuned for speech. The K&M 25960 Low Level Cast-Iron Base Microphone Stand with Telescoping Boom (43cm, Black) is…",
+    "metaDescription": "Microphone stand from K&M. Holds your microphone in position. The K&M 25960 Low Level Cast-Iron Base Microphone Stand with Telescoping Boom (43cm, Black) is…",
     "content": [
       {
         "h2": "K&M 25960 Low Level Cast-Iron Base Microphone Stand with Telescoping Boom Overview",
-        "body": "The K&M 25960 Low Level Cast-Iron Base Microphone Stand with Telescoping Boom (43cm, Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker."
+        "body": "The K&M 25960 Low Level Cast-Iron Base Microphone Stand with Telescoping Boom (43cm, Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -3894,35 +3894,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 188,
     "sku": "k-m-floor-tabletop-microphone-stand",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from K&M. Tuned for speech.",
-    "description": "The K&M Floor/Tabletop Microphone Stand (KM 25993) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from K&M. Holds your microphone in position.",
+    "description": "The K&M Floor/Tabletop Microphone Stand (KM 25993) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "K&M Floor/Tabletop Microphone Stand (KM 25993)",
-    "metaDescription": "Podcast and broadcast microphone from K&M. Tuned for speech. The K&M Floor/Tabletop Microphone Stand (KM 25993) is a podcast and broadcast microphone from…",
+    "metaDescription": "Microphone stand from K&M. Holds your microphone in position. The K&M Floor/Tabletop Microphone Stand (KM 25993) is a microphone stand from K&M. Holds your…",
     "content": [
       {
         "h2": "K&M Floor/Tabletop Microphone Stand Overview",
-        "body": "The K&M Floor/Tabletop Microphone Stand (KM 25993) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker."
+        "body": "The K&M Floor/Tabletop Microphone Stand (KM 25993) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -3938,35 +3938,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 182,
     "sku": "k-m-26085-one-hand-adjustable-microphone-stand-with-cast-iron-base-1m-to-1-7m-black",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from K&M. Tuned for speech.",
-    "description": "The K&M 26085 One-Hand Adjustable Microphone Stand with Cast-Iron Base (1m to 1.7m, Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from K&M. Holds your microphone in position.",
+    "description": "The K&M 26085 One-Hand Adjustable Microphone Stand with Cast-Iron Base (1m to 1.7m, Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "K&M 26085 One-Hand Adjustable Microphone Stand with…",
-    "metaDescription": "Podcast and broadcast microphone from K&M. Tuned for speech. The K&M 26085 One-Hand Adjustable Microphone Stand with Cast-Iron Base (1m to 1.7m, Black) is a…",
+    "metaDescription": "Microphone stand from K&M. Holds your microphone in position. The K&M 26085 One-Hand Adjustable Microphone Stand with Cast-Iron Base (1m to 1.7m, Black) is…",
     "content": [
       {
         "h2": "K&M 26085 One-Hand Adjustable Microphone Stand with Cast-Iron Base Overview",
-        "body": "The K&M 26085 One-Hand Adjustable Microphone Stand with Cast-Iron Base (1m to 1.7m, Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker."
+        "body": "The K&M 26085 One-Hand Adjustable Microphone Stand with Cast-Iron Base (1m to 1.7m, Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -3982,35 +3982,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 174,
     "sku": "k-m-259-1-extra-low-microphone-stand-with-boom-arm-black",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from K&M. Tuned for speech.",
-    "description": "The K&M 259/1 Extra Low Microphone Stand with Boom Arm (Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from K&M. Holds your microphone in position.",
+    "description": "The K&M 259/1 Extra Low Microphone Stand with Boom Arm (Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "K&M 259/1 Extra Low Microphone Stand with Boom Arm (Black)",
-    "metaDescription": "Podcast and broadcast microphone from K&M. Tuned for speech. The K&M 259/1 Extra Low Microphone Stand with Boom Arm (Black) is a podcast and broadcast…",
+    "metaDescription": "Microphone stand from K&M. Holds your microphone in position. The K&M 259/1 Extra Low Microphone Stand with Boom Arm (Black) is a microphone stand from K&M.…",
     "content": [
       {
         "h2": "K&M 259/1 Extra Low Microphone Stand with Boom Arm Overview",
-        "body": "The K&M 259/1 Extra Low Microphone Stand with Boom Arm (Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker."
+        "body": "The K&M 259/1 Extra Low Microphone Stand with Boom Arm (Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -4026,35 +4026,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 164,
     "sku": "rode-microphones-ds3",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from RODE. Tuned for speech.",
-    "description": "The Rode Microphones DS3 Desktop Microphone Stand Compact Ball Head Desk Stand | Black is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from RODE. Holds your microphone in position.",
+    "description": "The Rode Microphones DS3 Desktop Microphone Stand Compact Ball Head Desk Stand | Black is a microphone stand from RODE. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "Rode Microphones DS3 Desktop Microphone Stand Compact Ball…",
-    "metaDescription": "Podcast and broadcast microphone from RODE. Tuned for speech. The Rode Microphones DS3 Desktop Microphone Stand Compact Ball Head Desk Stand | Black is a…",
+    "metaDescription": "Microphone stand from RODE. Holds your microphone in position. The Rode Microphones DS3 Desktop Microphone Stand Compact Ball Head Desk Stand | Black is a…",
     "content": [
       {
         "h2": "Rode Microphones DS3 Desktop Microphone Stand Compact Ball Head Desk Stand | Black Overview",
-        "body": "The Rode Microphones DS3 Desktop Microphone Stand Compact Ball Head Desk Stand | Black is a podcast and broadcast microphone from RODE. Tuned for speech. Focuses on the speaker."
+        "body": "The Rode Microphones DS3 Desktop Microphone Stand Compact Ball Head Desk Stand | Black is a microphone stand from RODE. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -4072,35 +4072,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 164,
     "sku": "audtech-at8484",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech.",
-    "description": "The Audio-Technica AT8484 Shock Mount With Locking Mechanism For Bp40; Fits 5/8Æ-27 Threaded Stands; Fits C is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Shock mount from Audio Technica. Reduces handling and desk noise.",
+    "description": "The Audio-Technica AT8484 Shock Mount With Locking Mechanism For Bp40; Fits 5/8Æ-27 Threaded Stands; Fits C is a shock mount from Audio Technica. Reduces handling and desk noise. Keeps the microphone steady.",
     "metaTitle": "Audio-Technica AT8484 Shock Mount With Locking Mechanism…",
-    "metaDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech. The Audio-Technica AT8484 Shock Mount With Locking Mechanism For Bp40; Fits 5/8Æ-27…",
+    "metaDescription": "Shock mount from Audio Technica. Reduces handling and desk noise. The Audio-Technica AT8484 Shock Mount With Locking Mechanism For Bp40; Fits 5/8Æ-27…",
     "content": [
       {
         "h2": "Audio-Technica AT8484 Shock Mount With Locking Mechanism For Bp40; Fits 5/8Æ-27 Threaded Stands; Fits C Overview",
-        "body": "The Audio-Technica AT8484 Shock Mount With Locking Mechanism For Bp40; Fits 5/8Æ-27 Threaded Stands; Fits C is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker."
+        "body": "The Audio-Technica AT8484 Shock Mount With Locking Mechanism For Bp40; Fits 5/8Æ-27 Threaded Stands; Fits C is a shock mount from Audio Technica. Reduces handling and desk noise. Keeps the microphone steady."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Isolation",
+            "body": "Reduces handling and desk noise."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Secure Hold",
+            "body": "Keeps the microphone steady."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Easy Mounting",
+            "body": "Fits standard threads."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For studios and on-camera setups."
       }
     ],
     "images": [
@@ -4111,40 +4111,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "kupo-aluminum-baby-handheld-boom-arm-3-8-to-10-black",
     "name": "Kupo Aluminum Baby Handheld Boom Arm, 3.8' to 10' - Black",
     "brand": "Kupo",
-    "category": "streaming-podcasting",
-    "subcategory": "Boom Arms & Mounts",
+    "category": "lighting-studio",
+    "subcategory": "Stands & Grip",
     "price": 162,
     "sku": "kupo-baby-handheld-boom-arm",
     "stockShort": "In stock",
-    "shortDescription": "Microphone boom arm from Kupo. Place the mic exactly where you need it.",
-    "description": "The Kupo Aluminum Baby Handheld Boom Arm, 3.8' to 10' - Black is a microphone boom arm from Kupo. Place the mic exactly where you need it. Clamps to your desk.",
+    "shortDescription": "Lighting stand or grip item from Kupo. Holds lights and modifiers safely.",
+    "description": "The Kupo Aluminum Baby Handheld Boom Arm, 3.8' to 10' - Black is a lighting stand or grip item from Kupo. Holds lights and modifiers safely. Position gear where you need it.",
     "metaTitle": "Kupo Aluminum Baby Handheld Boom Arm, 3.8' to 10' - Black",
-    "metaDescription": "Microphone boom arm from Kupo. Place the mic exactly where you need it. The Kupo Aluminum Baby Handheld Boom Arm, 3.8' to 10' - Black is a microphone boom…",
+    "metaDescription": "Lighting stand or grip item from Kupo. Holds lights and modifiers safely. The Kupo Aluminum Baby Handheld Boom Arm, 3.8' to 10' - Black is a lighting stand…",
     "content": [
       {
         "h2": "Kupo Aluminum Baby Handheld Boom Arm, 3.8' to 10' - Black Overview",
-        "body": "The Kupo Aluminum Baby Handheld Boom Arm, 3.8' to 10' - Black is a microphone boom arm from Kupo. Place the mic exactly where you need it. Clamps to your desk."
+        "body": "The Kupo Aluminum Baby Handheld Boom Arm, 3.8' to 10' - Black is a lighting stand or grip item from Kupo. Holds lights and modifiers safely. Position gear where you need it."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Flexible Positioning",
-            "body": "Place the mic exactly where you need it."
+            "h3": "Secure Support",
+            "body": "Holds lights and modifiers safely."
           },
           {
-            "h3": "Desk Mounting",
-            "body": "Clamps to your desk."
+            "h3": "Adjustable",
+            "body": "Position gear where you need it."
           },
           {
-            "h3": "Clean Setup",
-            "body": "Keeps cables tidy."
+            "h3": "Pro Build",
+            "body": "Built for film sets."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasters and streamers."
+        "body": "For grips, gaffers and photographers."
       }
     ],
     "images": [
@@ -4162,35 +4162,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 160,
     "sku": "rycote-ryc041118-invision-inv-hg-mkiii-microphone-suspension-lyre-shockmount",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Rycote. Tuned for speech.",
-    "description": "The Rycote RYC041118 InVision INV-HG mkIII Microphone Suspension - Lyre Shockmount is a podcast and broadcast microphone from Rycote. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Shock mount from Rycote. Reduces handling and desk noise.",
+    "description": "The Rycote RYC041118 InVision INV-HG mkIII Microphone Suspension - Lyre Shockmount is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady.",
     "metaTitle": "Rycote RYC041118 InVision INV-HG mkIII Microphone…",
-    "metaDescription": "Podcast and broadcast microphone from Rycote. Tuned for speech. The Rycote RYC041118 InVision INV-HG mkIII Microphone Suspension - Lyre Shockmount is a…",
+    "metaDescription": "Shock mount from Rycote. Reduces handling and desk noise. The Rycote RYC041118 InVision INV-HG mkIII Microphone Suspension - Lyre Shockmount is a shock…",
     "content": [
       {
         "h2": "Rycote RYC041118 InVision INV-HG mkIII Microphone Suspension - Lyre Shockmount Overview",
-        "body": "The Rycote RYC041118 InVision INV-HG mkIII Microphone Suspension - Lyre Shockmount is a podcast and broadcast microphone from Rycote. Tuned for speech. Focuses on the speaker."
+        "body": "The Rycote RYC041118 InVision INV-HG mkIII Microphone Suspension - Lyre Shockmount is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Isolation",
+            "body": "Reduces handling and desk noise."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Secure Hold",
+            "body": "Keeps the microphone steady."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Easy Mounting",
+            "body": "Fits standard threads."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For studios and on-camera setups."
       }
     ],
     "images": [
@@ -4208,35 +4208,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 154,
     "sku": "k-m-260-straight-microphone-stand-black",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from K&M. Tuned for speech.",
-    "description": "The K&M 260 Straight Microphone Stand (Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from K&M. Holds your microphone in position.",
+    "description": "The K&M 260 Straight Microphone Stand (Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "K&M 260 Straight Microphone Stand (Black)",
-    "metaDescription": "Podcast and broadcast microphone from K&M. Tuned for speech. The K&M 260 Straight Microphone Stand (Black) is a podcast and broadcast microphone from K&M.…",
+    "metaDescription": "Microphone stand from K&M. Holds your microphone in position. The K&M 260 Straight Microphone Stand (Black) is a microphone stand from K&M. Holds your…",
     "content": [
       {
         "h2": "K&M 260 Straight Microphone Stand Overview",
-        "body": "The K&M 260 Straight Microphone Stand (Black) is a podcast and broadcast microphone from K&M. Tuned for speech. Focuses on the speaker."
+        "body": "The K&M 260 Straight Microphone Stand (Black) is a microphone stand from K&M. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -4252,35 +4252,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 150,
     "sku": "rycote-invision-universal-microphone-shock-mount",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Rycote. Tuned for speech.",
-    "description": "The Rycote InVision Universal Microphone Shock Mount is a podcast and broadcast microphone from Rycote. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Shock mount from Rycote. Reduces handling and desk noise.",
+    "description": "The Rycote InVision Universal Microphone Shock Mount is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady.",
     "metaTitle": "Rycote InVision Universal Microphone Shock Mount",
-    "metaDescription": "Podcast and broadcast microphone from Rycote. Tuned for speech. The Rycote InVision Universal Microphone Shock Mount is a podcast and broadcast microphone…",
+    "metaDescription": "Shock mount from Rycote. Reduces handling and desk noise. The Rycote InVision Universal Microphone Shock Mount is a shock mount from Rycote. Reduces…",
     "content": [
       {
         "h2": "Rycote InVision Universal Microphone Shock Mount Overview",
-        "body": "The Rycote InVision Universal Microphone Shock Mount is a podcast and broadcast microphone from Rycote. Tuned for speech. Focuses on the speaker."
+        "body": "The Rycote InVision Universal Microphone Shock Mount is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Isolation",
+            "body": "Reduces handling and desk noise."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Secure Hold",
+            "body": "Keeps the microphone steady."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Easy Mounting",
+            "body": "Fits standard threads."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For studios and on-camera setups."
       }
     ],
     "images": [
@@ -4298,35 +4298,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 150,
     "sku": "rycote-invision-universal-lite-microphone-shock-mount",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Rycote. Tuned for speech.",
-    "description": "The Rycote InVision Universal Lite Microphone Shock Mount is a podcast and broadcast microphone from Rycote. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Shock mount from Rycote. Reduces handling and desk noise.",
+    "description": "The Rycote InVision Universal Lite Microphone Shock Mount is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady.",
     "metaTitle": "Rycote InVision Universal Lite Microphone Shock Mount",
-    "metaDescription": "Podcast and broadcast microphone from Rycote. Tuned for speech. The Rycote InVision Universal Lite Microphone Shock Mount is a podcast and broadcast…",
+    "metaDescription": "Shock mount from Rycote. Reduces handling and desk noise. The Rycote InVision Universal Lite Microphone Shock Mount is a shock mount from Rycote. Reduces…",
     "content": [
       {
         "h2": "Rycote InVision Universal Lite Microphone Shock Mount Overview",
-        "body": "The Rycote InVision Universal Lite Microphone Shock Mount is a podcast and broadcast microphone from Rycote. Tuned for speech. Focuses on the speaker."
+        "body": "The Rycote InVision Universal Lite Microphone Shock Mount is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Isolation",
+            "body": "Reduces handling and desk noise."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Secure Hold",
+            "body": "Keeps the microphone steady."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Easy Mounting",
+            "body": "Fits standard threads."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For studios and on-camera setups."
       }
     ],
     "images": [
@@ -4430,40 +4430,40 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "slug": "smallrig-2896c-basic-shoulder-mount-kit",
     "name": "SmallRig 2896C Basic Shoulder Mount Kit",
     "brand": "SmallRig",
-    "category": "streaming-podcasting",
-    "subcategory": "Boom Arms & Mounts",
+    "category": "video",
+    "subcategory": "Camera Cages & Plates",
     "price": 149,
     "sku": "smallrig-2896b-basic-shoulder-mount-kit",
     "stockShort": "In stock",
-    "shortDescription": "Camera and monitor mount from SmallRig. Holds cameras or monitors firmly.",
-    "description": "The SmallRig 2896C Basic Shoulder Mount Kit is a camera and monitor mount from SmallRig. Holds cameras or monitors firmly. Adjustable angles.",
+    "shortDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera.",
+    "description": "The SmallRig 2896C Basic Shoulder Mount Kit is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles.",
     "metaTitle": "SmallRig 2896C Basic Shoulder Mount Kit",
-    "metaDescription": "Camera and monitor mount from SmallRig. Holds cameras or monitors firmly. The SmallRig 2896C Basic Shoulder Mount Kit is a camera and monitor mount from…",
+    "metaDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera. The SmallRig 2896C Basic Shoulder Mount Kit is a camera rigging accessory from…",
     "content": [
       {
         "h2": "SmallRig 2896C Basic Shoulder Mount Kit Overview",
-        "body": "The SmallRig 2896C Basic Shoulder Mount Kit is a camera and monitor mount from SmallRig. Holds cameras or monitors firmly. Adjustable angles."
+        "body": "The SmallRig 2896C Basic Shoulder Mount Kit is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Secure Mounting",
-            "body": "Holds cameras or monitors firmly."
+            "h3": "Secure Rigging",
+            "body": "Mount and protect your camera."
           },
           {
-            "h3": "Flexible Positioning",
-            "body": "Adjustable angles."
+            "h3": "Expandable",
+            "body": "Attach monitors, mics and handles."
           },
           {
-            "h3": "Quick Setup",
-            "body": "Fast to rig."
+            "h3": "Precise Fit",
+            "body": "Designed for the cameras or systems listed."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streaming setups, vehicles and studios."
+        "body": "For filmmakers and camera operators."
       }
     ],
     "images": [
@@ -4479,35 +4479,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 149,
     "sku": "audtech-at8699",
     "stockShort": "In stock",
-    "shortDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech.",
-    "description": "The Audio-Technica AT8699 Microphone Desk Stand, Xlr3F-Type In And Xlr3M-Type Out Connectors is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker.",
+    "shortDescription": "Microphone stand from Audio Technica. Holds your microphone in position.",
+    "description": "The Audio-Technica AT8699 Microphone Desk Stand, Xlr3F-Type In And Xlr3M-Type Out Connectors is a microphone stand from Audio Technica. Holds your microphone in position. For desk, floor or stage use, depending on model.",
     "metaTitle": "Audio-Technica AT8699 Microphone Desk Stand, Xlr3F-Type In…",
-    "metaDescription": "Podcast and broadcast microphone from Audio Technica. Tuned for speech. The Audio-Technica AT8699 Microphone Desk Stand, Xlr3F-Type In And Xlr3M-Type Out…",
+    "metaDescription": "Microphone stand from Audio Technica. Holds your microphone in position. The Audio-Technica AT8699 Microphone Desk Stand, Xlr3F-Type In And Xlr3M-Type Out…",
     "content": [
       {
         "h2": "Audio-Technica AT8699 Microphone Desk Stand, Xlr3F-Type In And Xlr3M-Type Out Connectors Overview",
-        "body": "The Audio-Technica AT8699 Microphone Desk Stand, Xlr3F-Type In And Xlr3M-Type Out Connectors is a podcast and broadcast microphone from Audio Technica. Tuned for speech. Focuses on the speaker."
+        "body": "The Audio-Technica AT8699 Microphone Desk Stand, Xlr3F-Type In And Xlr3M-Type Out Connectors is a microphone stand from Audio Technica. Holds your microphone in position. For desk, floor or stage use, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Voice-Focused",
-            "body": "Tuned for speech."
+            "h3": "Steady Support",
+            "body": "Holds your microphone in position."
           },
           {
-            "h3": "Rejects Background Noise",
-            "body": "Focuses on the speaker."
+            "h3": "Easy Positioning",
+            "body": "For desk, floor or stage use, depending on model."
           },
           {
-            "h3": "Studio Build",
-            "body": "Built for daily use."
+            "h3": "Durable",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasts, radio, streaming and voice-over."
+        "body": "For podcasters, studios and live performers."
       }
     ],
     "images": [
@@ -6356,35 +6356,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 2358,
     "sku": "magewell-usb-fusion-hdmi-usb-video-capture-device",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Magewell. Connects straight to a computer.",
-    "description": "The Magewell USB Fusion HDMI & USB Video Capture Device is an USB streaming microphone from Magewell. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Video capture device from Magewell. Bring camera or console video into a computer.",
+    "description": "The Magewell USB Fusion HDMI & USB Video Capture Device is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time.",
     "metaTitle": "Magewell USB Fusion HDMI & USB Video Capture Device",
-    "metaDescription": "USB streaming microphone from Magewell. Connects straight to a computer. The Magewell USB Fusion HDMI & USB Video Capture Device is an USB streaming…",
+    "metaDescription": "Video capture device from Magewell. Bring camera or console video into a computer. The Magewell USB Fusion HDMI & USB Video Capture Device is a video…",
     "content": [
       {
         "h2": "Magewell USB Fusion HDMI & USB Video Capture Device Overview",
-        "body": "The Magewell USB Fusion HDMI & USB Video Capture Device is an USB streaming microphone from Magewell. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Magewell USB Fusion HDMI & USB Video Capture Device is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "Capture Video",
+            "body": "Bring camera or console video into a computer."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Low Latency",
+            "body": "Monitor in near real time."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Software Compatible",
+            "body": "Works with popular streaming and editing apps."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For streaming, recording and video conferencing."
       }
     ],
     "images": [
@@ -6538,35 +6538,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 877,
     "sku": "magewell-usb-capture-hdmi-4k-plus",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Magewell. Connects straight to a computer.",
-    "description": "The Magewell USB Capture HDMI 4K Plus is an USB streaming microphone from Magewell. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Video capture device from Magewell. Bring camera or console video into a computer.",
+    "description": "The Magewell USB Capture HDMI 4K Plus is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time.",
     "metaTitle": "Magewell USB Capture HDMI 4K Plus",
-    "metaDescription": "USB streaming microphone from Magewell. Connects straight to a computer. The Magewell USB Capture HDMI 4K Plus is an USB streaming microphone from Magewell.…",
+    "metaDescription": "Video capture device from Magewell. Bring camera or console video into a computer. The Magewell USB Capture HDMI 4K Plus is a video capture device from…",
     "content": [
       {
         "h2": "Magewell USB Capture HDMI 4K Plus Overview",
-        "body": "The Magewell USB Capture HDMI 4K Plus is an USB streaming microphone from Magewell. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Magewell USB Capture HDMI 4K Plus is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "Capture Video",
+            "body": "Bring camera or console video into a computer."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Low Latency",
+            "body": "Monitor in near real time."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Software Compatible",
+            "body": "Works with popular streaming and editing apps."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For streaming, recording and video conferencing."
       }
     ],
     "images": [
@@ -6630,35 +6630,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 528,
     "sku": "magewell-usb-capture-hdmi-gen-2",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Magewell. Connects straight to a computer.",
-    "description": "The Magewell USB Capture HDMI Gen 2 is an USB streaming microphone from Magewell. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Video capture device from Magewell. Bring camera or console video into a computer.",
+    "description": "The Magewell USB Capture HDMI Gen 2 is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time.",
     "metaTitle": "Magewell USB Capture HDMI Gen 2",
-    "metaDescription": "USB streaming microphone from Magewell. Connects straight to a computer. The Magewell USB Capture HDMI Gen 2 is an USB streaming microphone from Magewell.…",
+    "metaDescription": "Video capture device from Magewell. Bring camera or console video into a computer. The Magewell USB Capture HDMI Gen 2 is a video capture device from…",
     "content": [
       {
         "h2": "Magewell USB Capture HDMI Gen 2 Overview",
-        "body": "The Magewell USB Capture HDMI Gen 2 is an USB streaming microphone from Magewell. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Magewell USB Capture HDMI Gen 2 is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "Capture Video",
+            "body": "Bring camera or console video into a computer."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Low Latency",
+            "body": "Monitor in near real time."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Software Compatible",
+            "body": "Works with popular streaming and editing apps."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For streaming, recording and video conferencing."
       }
     ],
     "images": [
@@ -6767,35 +6767,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 307,
     "sku": "roland-uvc-01-usb-video-capture",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Roland. Connects straight to a computer.",
-    "description": "The Roland UVC-01 USB Video Capture & Streaming Device is an USB streaming microphone from Roland. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Video capture device from Roland. Bring camera or console video into a computer.",
+    "description": "The Roland UVC-01 USB Video Capture & Streaming Device is a video capture device from Roland. Bring camera or console video into a computer. Monitor in near real time.",
     "metaTitle": "Roland UVC-01 USB Video Capture",
-    "metaDescription": "USB streaming microphone from Roland. Connects straight to a computer. The Roland UVC-01 USB Video Capture & Streaming Device is an USB streaming microphone…",
+    "metaDescription": "Video capture device from Roland. Bring camera or console video into a computer. The Roland UVC-01 USB Video Capture & Streaming Device is a video capture…",
     "content": [
       {
         "h2": "Roland UVC-01 USB Video Capture Overview",
-        "body": "The Roland UVC-01 USB Video Capture & Streaming Device is an USB streaming microphone from Roland. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Roland UVC-01 USB Video Capture & Streaming Device is a video capture device from Roland. Bring camera or console video into a computer. Monitor in near real time."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "Capture Video",
+            "body": "Bring camera or console video into a computer."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Low Latency",
+            "body": "Monitor in near real time."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Software Compatible",
+            "body": "Works with popular streaming and editing apps."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For streaming, recording and video conferencing."
       }
     ],
     "images": [
@@ -8372,35 +8372,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 391,
     "sku": "elgato-prompter-all-in-one-usb-c-teleprompter-w-built-in-screen",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Elgato Systems. Connects straight to a computer.",
-    "description": "The Elgato Prompter All-in-One USB-C Teleprompter w built-in Screen is an USB streaming microphone from Elgato Systems. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Teleprompter from Elgato Systems. Natural eye contact on camera.",
+    "description": "The Elgato Prompter All-in-One USB-C Teleprompter w built-in Screen is a teleprompter from Elgato Systems. Natural eye contact on camera. Works with your camera and device.",
     "metaTitle": "Elgato Prompter All-in-One USB-C Teleprompter w built-in…",
-    "metaDescription": "USB streaming microphone from Elgato Systems. Connects straight to a computer. The Elgato Prompter All-in-One USB-C Teleprompter w built-in Screen is an USB…",
+    "metaDescription": "Teleprompter from Elgato Systems. Natural eye contact on camera. The Elgato Prompter All-in-One USB-C Teleprompter w built-in Screen is a teleprompter from…",
     "content": [
       {
         "h2": "Elgato Prompter All-in-One USB-C Teleprompter w built-in Screen Overview",
-        "body": "The Elgato Prompter All-in-One USB-C Teleprompter w built-in Screen is an USB streaming microphone from Elgato Systems. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Elgato Prompter All-in-One USB-C Teleprompter w built-in Screen is a teleprompter from Elgato Systems. Natural eye contact on camera. Works with your camera and device."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "Read While Looking at the Lens",
+            "body": "Natural eye contact on camera."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Easy Setup",
+            "body": "Works with your camera and device."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Portable",
+            "body": "Packs down for travel."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For presenters, YouTubers and corporate video."
       }
     ],
     "images": [
@@ -9107,35 +9107,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 71,
     "sku": "logitech-c505e-hd-business-usb-webcam",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Logitech. Connects straight to a computer.",
-    "description": "The Logitech C505e HD Business USB Webcam is an USB streaming microphone from Logitech. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Webcam from Logitech. Sharp video for streams and calls.",
+    "description": "The Logitech C505e HD Business USB Webcam is a webcam from Logitech. Sharp video for streams and calls. Plug in and go.",
     "metaTitle": "Logitech C505e HD Business USB Webcam",
-    "metaDescription": "USB streaming microphone from Logitech. Connects straight to a computer. The Logitech C505e HD Business USB Webcam is an USB streaming microphone from…",
+    "metaDescription": "Webcam from Logitech. Sharp video for streams and calls. The Logitech C505e HD Business USB Webcam is a webcam from Logitech. Sharp video for streams and…",
     "content": [
       {
         "h2": "Logitech C505e HD Business USB Webcam Overview",
-        "body": "The Logitech C505e HD Business USB Webcam is an USB streaming microphone from Logitech. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Logitech C505e HD Business USB Webcam is a webcam from Logitech. Sharp video for streams and calls. Plug in and go."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "High-Quality Video",
+            "body": "Sharp video for streams and calls."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Easy Setup",
+            "body": "Plug in and go."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Smart Features",
+            "body": "Auto-focus and framing on supported models."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For streaming, meetings and content creation."
       }
     ],
     "images": [
@@ -9290,35 +9290,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 102,
     "sku": "obsbot-smart-remote-controller-with-usb-a-dongle-for-tiny-2",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from OBSBOT. Connects straight to a computer.",
-    "description": "The OBSBOT Smart Remote Controller with USB-A Dongle for Tiny 2 is an USB streaming microphone from OBSBOT. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Camera remote from OBSBOT. Controls your camera from a distance.",
+    "description": "The OBSBOT Smart Remote Controller with USB-A Dongle for Tiny 2 is a camera remote from OBSBOT. Controls your camera from a distance. Works with the camera listed in the product name.",
     "metaTitle": "OBSBOT Smart Remote Controller with USB-A Dongle for Tiny 2",
-    "metaDescription": "USB streaming microphone from OBSBOT. Connects straight to a computer. The OBSBOT Smart Remote Controller with USB-A Dongle for Tiny 2 is an USB streaming…",
+    "metaDescription": "Camera remote from OBSBOT. Controls your camera from a distance. The OBSBOT Smart Remote Controller with USB-A Dongle for Tiny 2 is a camera remote from…",
     "content": [
       {
         "h2": "OBSBOT Smart Remote Controller with USB-A Dongle for Tiny 2 Overview",
-        "body": "The OBSBOT Smart Remote Controller with USB-A Dongle for Tiny 2 is an USB streaming microphone from OBSBOT. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The OBSBOT Smart Remote Controller with USB-A Dongle for Tiny 2 is a camera remote from OBSBOT. Controls your camera from a distance. Works with the camera listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "Remote Control",
+            "body": "Controls your camera from a distance."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Fit as Listed",
+            "body": "Works with the camera listed in the product name."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For presenters, teachers and streamers."
       }
     ],
     "images": [
@@ -9704,35 +9704,35 @@ export const STREAMING_PODCASTING_CATALOGUE_PRODUCTS = [
     "price": 189,
     "sku": "logitech-brio-505-fhd-1080p-usbc-business-webcam-graphite-ac59108",
     "stockShort": "In stock",
-    "shortDescription": "USB streaming microphone from Logitech. Connects straight to a computer.",
-    "description": "The Logitech Brio 505 FHD 1080p USB-C Business Webcam - Graphite is an USB streaming microphone from Logitech. Connects straight to a computer. Clear voice for streams and podcasts.",
+    "shortDescription": "Webcam from Logitech. Sharp video for streams and calls.",
+    "description": "The Logitech Brio 505 FHD 1080p USB-C Business Webcam - Graphite is a webcam from Logitech. Sharp video for streams and calls. Plug in and go.",
     "metaTitle": "Logitech Brio 505 FHD 1080p USB-C Business Webcam - Graphite",
-    "metaDescription": "USB streaming microphone from Logitech. Connects straight to a computer. The Logitech Brio 505 FHD 1080p USB-C Business Webcam - Graphite is an USB…",
+    "metaDescription": "Webcam from Logitech. Sharp video for streams and calls. The Logitech Brio 505 FHD 1080p USB-C Business Webcam - Graphite is a webcam from Logitech. Sharp…",
     "content": [
       {
         "h2": "Logitech Brio 505 FHD 1080p USB-C Business Webcam - Graphite Overview",
-        "body": "The Logitech Brio 505 FHD 1080p USB-C Business Webcam - Graphite is an USB streaming microphone from Logitech. Connects straight to a computer. Clear voice for streams and podcasts."
+        "body": "The Logitech Brio 505 FHD 1080p USB-C Business Webcam - Graphite is a webcam from Logitech. Sharp video for streams and calls. Plug in and go."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Plug and Play",
-            "body": "Connects straight to a computer."
+            "h3": "High-Quality Video",
+            "body": "Sharp video for streams and calls."
           },
           {
-            "h3": "Broadcast Sound",
-            "body": "Clear voice for streams and podcasts."
+            "h3": "Easy Setup",
+            "body": "Plug in and go."
           },
           {
-            "h3": "Easy Monitoring",
-            "body": "Headphone output or software control on many models."
+            "h3": "Smart Features",
+            "body": "Auto-focus and framing on supported models."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For streamers, podcasters, gamers and remote workers."
+        "body": "For streaming, meetings and content creation."
       }
     ],
     "images": [

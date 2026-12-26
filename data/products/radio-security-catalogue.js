@@ -5284,39 +5284,39 @@ export const RADIO_SECURITY_CATALOGUE_PRODUCTS = [
     "name": "Uniden X76 In-Vehicle UHF Radio + Antenna + UH825 2-Watt UHF Radio",
     "brand": "Uniden",
     "category": "radio-security",
-    "subcategory": "Headsets & Accessories",
+    "subcategory": "Two-Way Radios",
     "price": 570,
     "sku": "x76-in-vehicle-uhf-radio-antenna-uh825-2-watt-uhf-radio",
     "stockShort": "In stock",
-    "shortDescription": "Antenna system accessory from Uniden. Improves wireless reception.",
-    "description": "The Uniden X76 In-Vehicle UHF Radio + Antenna + UH825 2-Watt UHF Radio is an antenna system accessory from Uniden. Improves wireless reception. For multi-channel wireless setups.",
+    "shortDescription": "UHF CB radio from Uniden. Talk across sites and convoys.",
+    "description": "The Uniden X76 In-Vehicle UHF Radio + Antenna + UH825 2-Watt UHF Radio is an UHF CB radio from Uniden. Talk across sites and convoys. Designed for outdoor use.",
     "metaTitle": "Uniden X76 In-Vehicle UHF Radio + Antenna + UH825 2-Watt…",
-    "metaDescription": "Antenna system accessory from Uniden. Improves wireless reception. The Uniden X76 In-Vehicle UHF Radio + Antenna + UH825 2-Watt UHF Radio is an antenna…",
+    "metaDescription": "UHF CB radio from Uniden. Talk across sites and convoys. The Uniden X76 In-Vehicle UHF Radio + Antenna + UH825 2-Watt UHF Radio is an UHF CB radio from…",
     "content": [
       {
         "h2": "Uniden X76 In-Vehicle UHF Radio + Antenna + UH825 2-Watt UHF Radio Overview",
-        "body": "The Uniden X76 In-Vehicle UHF Radio + Antenna + UH825 2-Watt UHF Radio is an antenna system accessory from Uniden. Improves wireless reception. For multi-channel wireless setups."
+        "body": "The Uniden X76 In-Vehicle UHF Radio + Antenna + UH825 2-Watt UHF Radio is an UHF CB radio from Uniden. Talk across sites and convoys. Designed for outdoor use."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Better Range",
-            "body": "Improves wireless reception."
+            "h3": "Clear Communication",
+            "body": "Talk across sites and convoys."
           },
           {
-            "h3": "Professional RF",
-            "body": "For multi-channel wireless setups."
+            "h3": "Rugged Build",
+            "body": "Designed for outdoor use."
           },
           {
-            "h3": "Robust Build",
-            "body": "Built for touring and installs."
+            "h3": "Easy Operation",
+            "body": "Simple controls."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For live sound, broadcast and installations."
+        "body": "For 4WD, events, film sets, farms and worksites."
       }
     ],
     "images": [
@@ -5464,39 +5464,39 @@ export const RADIO_SECURITY_CATALOGUE_PRODUCTS = [
     "name": "Uniden XTRAK 80 Offroad Pack with ATX970 Heavy Duty Antenna",
     "brand": "Uniden",
     "category": "radio-security",
-    "subcategory": "Headsets & Accessories",
+    "subcategory": "Two-Way Radios",
     "price": 511,
     "sku": "uniden-xtrak-80-offroad-pack-with-atx970-heavy-duty-antenna",
     "stockShort": "In stock",
-    "shortDescription": "Antenna system accessory from Uniden. Improves wireless reception.",
-    "description": "The Uniden XTRAK 80 Offroad Pack with ATX970 Heavy Duty Antenna is an antenna system accessory from Uniden. Improves wireless reception. For multi-channel wireless setups.",
+    "shortDescription": "UHF CB radio from Uniden. Talk across sites and convoys.",
+    "description": "The Uniden XTRAK 80 Offroad Pack with ATX970 Heavy Duty Antenna is an UHF CB radio from Uniden. Talk across sites and convoys. Designed for outdoor use.",
     "metaTitle": "Uniden XTRAK 80 Offroad Pack with ATX970 Heavy Duty Antenna",
-    "metaDescription": "Antenna system accessory from Uniden. Improves wireless reception. The Uniden XTRAK 80 Offroad Pack with ATX970 Heavy Duty Antenna is an antenna system…",
+    "metaDescription": "UHF CB radio from Uniden. Talk across sites and convoys. The Uniden XTRAK 80 Offroad Pack with ATX970 Heavy Duty Antenna is an UHF CB radio from Uniden.…",
     "content": [
       {
         "h2": "Uniden XTRAK 80 Offroad Pack with ATX970 Heavy Duty Antenna Overview",
-        "body": "The Uniden XTRAK 80 Offroad Pack with ATX970 Heavy Duty Antenna is an antenna system accessory from Uniden. Improves wireless reception. For multi-channel wireless setups."
+        "body": "The Uniden XTRAK 80 Offroad Pack with ATX970 Heavy Duty Antenna is an UHF CB radio from Uniden. Talk across sites and convoys. Designed for outdoor use."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Better Range",
-            "body": "Improves wireless reception."
+            "h3": "Clear Communication",
+            "body": "Talk across sites and convoys."
           },
           {
-            "h3": "Professional RF",
-            "body": "For multi-channel wireless setups."
+            "h3": "Rugged Build",
+            "body": "Designed for outdoor use."
           },
           {
-            "h3": "Robust Build",
-            "body": "Built for touring and installs."
+            "h3": "Easy Operation",
+            "body": "Simple controls."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For live sound, broadcast and installations."
+        "body": "For 4WD, events, film sets, farms and worksites."
       }
     ],
     "images": [
@@ -5909,39 +5909,39 @@ export const RADIO_SECURITY_CATALOGUE_PRODUCTS = [
     "name": "Uniden X76 Value Pack-Compact UHF & 5.5 dBi Antenna & Dual Watch Function",
     "brand": "Uniden",
     "category": "radio-security",
-    "subcategory": "Headsets & Accessories",
+    "subcategory": "Two-Way Radios",
     "price": 330,
     "sku": "uniden-x76-value-pack-compact-uhf-5-5-dbi-antenna-dual-watch-function",
     "stockShort": "In stock",
-    "shortDescription": "Antenna system accessory from Uniden. Improves wireless reception.",
-    "description": "The Uniden X76 Value Pack-Compact UHF & 5.5 dBi Antenna & Dual Watch Function is an antenna system accessory from Uniden. Improves wireless reception. For multi-channel wireless setups.",
+    "shortDescription": "UHF CB radio from Uniden. Talk across sites and convoys.",
+    "description": "The Uniden X76 Value Pack-Compact UHF & 5.5 dBi Antenna & Dual Watch Function is an UHF CB radio from Uniden. Talk across sites and convoys. Designed for outdoor use.",
     "metaTitle": "Uniden X76 Value Pack-Compact UHF & 5.5 dBi Antenna & Dual…",
-    "metaDescription": "Antenna system accessory from Uniden. Improves wireless reception. The Uniden X76 Value Pack-Compact UHF & 5.5 dBi Antenna & Dual Watch Function is an…",
+    "metaDescription": "UHF CB radio from Uniden. Talk across sites and convoys. The Uniden X76 Value Pack-Compact UHF & 5.5 dBi Antenna & Dual Watch Function is an UHF CB radio…",
     "content": [
       {
         "h2": "Uniden X76 Value Pack-Compact UHF & 5.5 dBi Antenna & Dual Watch Function Overview",
-        "body": "The Uniden X76 Value Pack-Compact UHF & 5.5 dBi Antenna & Dual Watch Function is an antenna system accessory from Uniden. Improves wireless reception. For multi-channel wireless setups."
+        "body": "The Uniden X76 Value Pack-Compact UHF & 5.5 dBi Antenna & Dual Watch Function is an UHF CB radio from Uniden. Talk across sites and convoys. Designed for outdoor use."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Better Range",
-            "body": "Improves wireless reception."
+            "h3": "Clear Communication",
+            "body": "Talk across sites and convoys."
           },
           {
-            "h3": "Professional RF",
-            "body": "For multi-channel wireless setups."
+            "h3": "Rugged Build",
+            "body": "Designed for outdoor use."
           },
           {
-            "h3": "Robust Build",
-            "body": "Built for touring and installs."
+            "h3": "Easy Operation",
+            "body": "Simple controls."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For live sound, broadcast and installations."
+        "body": "For 4WD, events, film sets, farms and worksites."
       }
     ],
     "images": [
@@ -7998,35 +7998,35 @@ export const RADIO_SECURITY_CATALOGUE_PRODUCTS = [
     "price": 930,
     "sku": "synology-visualstation-vs600hd-4k-tvwall-solution-for-surveillance-station-ac76651",
     "stockShort": "In stock",
-    "shortDescription": "Security camera from Synology. Monitor your property.",
-    "description": "The Synology VisualStation VS600HD 4K TV-Wall Solution for Surveillance Station is a security camera from Synology. Monitor your property. Motion detection and notifications.",
+    "shortDescription": "Surveillance display unit from Synology. Shows camera feeds on connected screens.",
+    "description": "The Synology VisualStation VS600HD 4K TV-Wall Solution for Surveillance Station is a surveillance display unit from Synology. Shows camera feeds on connected screens. Made for Synology Surveillance Station.",
     "metaTitle": "Synology VisualStation VS600HD 4K TV-Wall Solution for…",
-    "metaDescription": "Security camera from Synology. Monitor your property. The Synology VisualStation VS600HD 4K TV-Wall Solution for Surveillance Station is a security camera…",
+    "metaDescription": "Surveillance display unit from Synology. Shows camera feeds on connected screens. The Synology VisualStation VS600HD 4K TV-Wall Solution for Surveillance…",
     "content": [
       {
         "h2": "Synology VisualStation VS600HD 4K TV-Wall Solution for Surveillance Station Overview",
-        "body": "The Synology VisualStation VS600HD 4K TV-Wall Solution for Surveillance Station is a security camera from Synology. Monitor your property. Motion detection and notifications."
+        "body": "The Synology VisualStation VS600HD 4K TV-Wall Solution for Surveillance Station is a surveillance display unit from Synology. Shows camera feeds on connected screens. Made for Synology Surveillance Station."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Home Security",
-            "body": "Monitor your property."
+            "h3": "Live Viewing",
+            "body": "Shows camera feeds on connected screens."
           },
           {
-            "h3": "Smart Alerts",
-            "body": "Motion detection and notifications."
+            "h3": "Made for Synology",
+            "body": "Made for Synology Surveillance Station."
           },
           {
-            "h3": "Weatherproof",
-            "body": "Outdoor ready on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For homes, farms and small businesses."
+        "body": "For security rooms, offices and shops."
       }
     ],
     "images": [
@@ -8997,35 +8997,35 @@ export const RADIO_SECURITY_CATALOGUE_PRODUCTS = [
     "price": 37,
     "sku": "earpiece-microphone-em620-8757061",
     "stockShort": "In stock",
-    "shortDescription": "Product from Uniden. Uniden build quality.",
-    "description": "The Uniden Earpiece microphone EM620 - 8757061 is a product from Uniden. Uniden build quality. Made for professional and enthusiast use.",
+    "shortDescription": "Earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio.",
+    "description": "The Uniden Earpiece microphone EM620 - 8757061 is an earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio. Check your radio model before ordering.",
     "metaTitle": "Uniden Earpiece microphone EM620 - 8757061",
-    "metaDescription": "Product from Uniden. Uniden build quality. The Uniden Earpiece microphone EM620 - 8757061 is a product from Uniden. Uniden build quality. Made for…",
+    "metaDescription": "Earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio. The Uniden Earpiece microphone EM620 - 8757061 is an earpiece microphone…",
     "content": [
       {
         "h2": "Uniden Earpiece microphone EM620 - 8757061 Overview",
-        "body": "The Uniden Earpiece microphone EM620 - 8757061 is a product from Uniden. Uniden build quality. Made for professional and enthusiast use."
+        "body": "The Uniden Earpiece microphone EM620 - 8757061 is an earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio. Check your radio model before ordering."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Quality Build",
-            "body": "Uniden build quality."
+            "h3": "Private Listening",
+            "body": "Listen and talk hands-free on a handheld radio."
           },
           {
-            "h3": "Designed for Creators",
-            "body": "Made for professional and enthusiast use."
+            "h3": "Radio Accessory",
+            "body": "Check your radio model before ordering."
           },
           {
-            "h3": "Reliable Performance",
-            "body": "Dependable day after day."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For creators, crews and enthusiasts."
+        "body": "For security, events and worksites."
       }
     ],
     "images": [
@@ -9041,35 +9041,35 @@ export const RADIO_SECURITY_CATALOGUE_PRODUCTS = [
     "price": 37,
     "sku": "earpiece-microphone-em800-8757036",
     "stockShort": "In stock",
-    "shortDescription": "Product from Uniden. Uniden build quality.",
-    "description": "The Uniden Earpiece microphone EM800 - 8757036 is a product from Uniden. Uniden build quality. Made for professional and enthusiast use.",
+    "shortDescription": "Earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio.",
+    "description": "The Uniden Earpiece microphone EM800 - 8757036 is an earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio. Check your radio model before ordering.",
     "metaTitle": "Uniden Earpiece microphone EM800 - 8757036",
-    "metaDescription": "Product from Uniden. Uniden build quality. The Uniden Earpiece microphone EM800 - 8757036 is a product from Uniden. Uniden build quality. Made for…",
+    "metaDescription": "Earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio. The Uniden Earpiece microphone EM800 - 8757036 is an earpiece microphone…",
     "content": [
       {
         "h2": "Uniden Earpiece microphone EM800 - 8757036 Overview",
-        "body": "The Uniden Earpiece microphone EM800 - 8757036 is a product from Uniden. Uniden build quality. Made for professional and enthusiast use."
+        "body": "The Uniden Earpiece microphone EM800 - 8757036 is an earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio. Check your radio model before ordering."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Quality Build",
-            "body": "Uniden build quality."
+            "h3": "Private Listening",
+            "body": "Listen and talk hands-free on a handheld radio."
           },
           {
-            "h3": "Designed for Creators",
-            "body": "Made for professional and enthusiast use."
+            "h3": "Radio Accessory",
+            "body": "Check your radio model before ordering."
           },
           {
-            "h3": "Reliable Performance",
-            "body": "Dependable day after day."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For creators, crews and enthusiasts."
+        "body": "For security, events and worksites."
       }
     ],
     "images": [
@@ -9085,35 +9085,35 @@ export const RADIO_SECURITY_CATALOGUE_PRODUCTS = [
     "price": 37,
     "sku": "earpiece-microphone-em755-8757059",
     "stockShort": "In stock",
-    "shortDescription": "Product from Uniden. Uniden build quality.",
-    "description": "The Uniden Earpiece microphone EM755 - 8757059 is a product from Uniden. Uniden build quality. Made for professional and enthusiast use.",
+    "shortDescription": "Earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio.",
+    "description": "The Uniden Earpiece microphone EM755 - 8757059 is an earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio. Check your radio model before ordering.",
     "metaTitle": "Uniden Earpiece microphone EM755 - 8757059",
-    "metaDescription": "Product from Uniden. Uniden build quality. The Uniden Earpiece microphone EM755 - 8757059 is a product from Uniden. Uniden build quality. Made for…",
+    "metaDescription": "Earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio. The Uniden Earpiece microphone EM755 - 8757059 is an earpiece microphone…",
     "content": [
       {
         "h2": "Uniden Earpiece microphone EM755 - 8757059 Overview",
-        "body": "The Uniden Earpiece microphone EM755 - 8757059 is a product from Uniden. Uniden build quality. Made for professional and enthusiast use."
+        "body": "The Uniden Earpiece microphone EM755 - 8757059 is an earpiece microphone from Uniden. Listen and talk hands-free on a handheld radio. Check your radio model before ordering."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Quality Build",
-            "body": "Uniden build quality."
+            "h3": "Private Listening",
+            "body": "Listen and talk hands-free on a handheld radio."
           },
           {
-            "h3": "Designed for Creators",
-            "body": "Made for professional and enthusiast use."
+            "h3": "Radio Accessory",
+            "body": "Check your radio model before ordering."
           },
           {
-            "h3": "Reliable Performance",
-            "body": "Dependable day after day."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For creators, crews and enthusiasts."
+        "body": "For security, events and worksites."
       }
     ],
     "images": [
@@ -9263,35 +9263,35 @@ export const RADIO_SECURITY_CATALOGUE_PRODUCTS = [
     "price": 1515,
     "sku": "synology-dva1622-2bay-diskless-nvr-celeronj4125-6gb-ac55042",
     "stockShort": "In stock",
-    "shortDescription": "Product from Synology. Synology build quality.",
-    "description": "The Synology DVA1622 2-Bay Diskless NVR Celeron-J4125 6GB is a product from Synology. Synology build quality. Made for professional and enthusiast use.",
+    "shortDescription": "Network video recorder from Synology. Records footage from your network cameras.",
+    "description": "The Synology DVA1622 2-Bay Diskless NVR Celeron-J4125 6GB is a network video recorder from Synology. Records footage from your network cameras. Diskless model, so drives are sold separately.",
     "metaTitle": "Synology DVA1622 2-Bay Diskless NVR Celeron-J4125 6GB",
-    "metaDescription": "Product from Synology. Synology build quality. The Synology DVA1622 2-Bay Diskless NVR Celeron-J4125 6GB is a product from Synology. Synology build quality.…",
+    "metaDescription": "Network video recorder from Synology. Records footage from your network cameras. The Synology DVA1622 2-Bay Diskless NVR Celeron-J4125 6GB is a network…",
     "content": [
       {
         "h2": "Synology DVA1622 2-Bay Diskless NVR Celeron-J4125 6GB Overview",
-        "body": "The Synology DVA1622 2-Bay Diskless NVR Celeron-J4125 6GB is a product from Synology. Synology build quality. Made for professional and enthusiast use."
+        "body": "The Synology DVA1622 2-Bay Diskless NVR Celeron-J4125 6GB is a network video recorder from Synology. Records footage from your network cameras. Diskless model, so drives are sold separately."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Quality Build",
-            "body": "Synology build quality."
+            "h3": "Local Recording",
+            "body": "Records footage from your network cameras."
           },
           {
-            "h3": "Designed for Creators",
-            "body": "Made for professional and enthusiast use."
+            "h3": "Choose Your Drives",
+            "body": "Diskless model, so drives are sold separately."
           },
           {
-            "h3": "Reliable Performance",
-            "body": "Dependable day after day."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For creators, crews and enthusiasts."
+        "body": "For homes, offices and small businesses."
       }
     ],
     "images": [

@@ -5,41 +5,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "audio-technica-at6012-a-record-cleaning-kit",
   "name": "Audio Technica AT6012 (A) Record Cleaning Kit",
   "brand": "Audio Technica",
-  "category": "photography",
-  "subcategory": "Camera Accessories",
+  "category": "dj-live-sound",
+  "subcategory": "Turntables & Media Players",
   "price": 35,
   "sku": "audio-technica-at6012-a-record-cleaning-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from Audio Technica. Keeps your camera kit working well.",
-  "description": "The Audio Technica AT6012 (A) Record Cleaning Kit is a camera accessory from Audio Technica. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Record care product from Audio Technica. Cleans dust and dirt from vinyl records.",
+  "description": "The Audio Technica AT6012 (A) Record Cleaning Kit is a record care product from Audio Technica. Cleans dust and dirt from vinyl records. Helps protect your records and stylus.",
   "metaTitle": "Audio Technica AT6012 (A) Record Cleaning Kit",
-  "metaDescription": "Camera accessory from Audio Technica. Keeps your camera kit working well. The Audio Technica AT6012 (A) Record Cleaning Kit is a camera accessory from Audio…",
+  "metaDescription": "Record care product from Audio Technica. Cleans dust and dirt from vinyl records. The Audio Technica AT6012 (A) Record Cleaning Kit is a record care product…",
   "content": [
    {
     "h2": "Audio Technica AT6012 (A) Record Cleaning Kit Overview",
-    "body": "The Audio Technica AT6012 (A) Record Cleaning Kit is a camera accessory from Audio Technica. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The Audio Technica AT6012 (A) Record Cleaning Kit is a record care product from Audio Technica. Cleans dust and dirt from vinyl records. Helps protect your records and stylus."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Cleaner Records",
+      "body": "Cleans dust and dirt from vinyl records."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "h3": "Protects Your Collection",
+      "body": "Helps protect your records and stylus."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For record collectors, DJs and home listeners."
    }
   ],
   "images": [
@@ -50,8 +50,8 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
    "slug": "pgytech-roller-camera-backpack-black",
    "name": "PGYTECH Roller Camera Backpack - Black",
    "brand": "PGYTECH",
-   "category": "photography",
-   "subcategory": "Camera Accessories",
+   "category": "cases-bags",
+   "subcategory": "Wheeled Cases",
    "price": 473,
    "sku": "pgytech-roller-camera-backpack-black",
    "stockShort": "In stock",
@@ -96,40 +96,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "FUJIFILM X-S20 Camera w/ XC 15-45mm Lens",
   "brand": "Fujifilm",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 2080,
   "sku": "fujifilm-x-s20-mirrorless-camera-with-xc-15-45mm-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
-  "description": "The FUJIFILM X-S20 Camera w/ XC 15-45mm Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Fujifilm. Sharp stills and video.",
+  "description": "The FUJIFILM X-S20 Camera w/ XC 15-45mm Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "FUJIFILM X-S20 Camera w/ XC 15-45mm Lens",
-  "metaDescription": "Lens from Fujifilm. Shapes the look of your photos and video. The FUJIFILM X-S20 Camera w/ XC 15-45mm Lens is a lens from Fujifilm. Shapes the look of your…",
+  "metaDescription": "Camera from Fujifilm. Sharp stills and video. The FUJIFILM X-S20 Camera w/ XC 15-45mm Lens is a camera from Fujifilm. Sharp stills and video. Use the lens…",
   "content": [
    {
     "h2": "FUJIFILM X-S20 Camera w/ XC 15-45mm Lens Overview",
-    "body": "The FUJIFILM X-S20 Camera w/ XC 15-45mm Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The FUJIFILM X-S20 Camera w/ XC 15-45mm Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -276,40 +276,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black",
   "brand": "Fujifilm",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 2469,
   "sku": "fujifilm-x-s20-with-xf-35mm-f-2-wr-lens-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video. Black finish.",
-  "description": "The FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Black finish.",
+  "shortDescription": "Camera from Fujifilm. Sharp stills and video. Black finish.",
+  "description": "The FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Black finish.",
   "metaTitle": "FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black",
-  "metaDescription": "Lens from Fujifilm. Shapes the look of your photos and video. Black finish. The FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black is a lens from Fujifilm.…",
+  "metaDescription": "Camera from Fujifilm. Sharp stills and video. Black finish. The FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black is a camera from Fujifilm. Sharp stills and…",
   "content": [
    {
     "h2": "FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black Overview",
-    "body": "The FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Black finish."
+    "body": "The FUJIFILM X-S20 with XF 35mm f/2 WR Lens - Black is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -501,40 +501,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens",
   "brand": "Fujifilm",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 11778,
   "sku": "fujifilm-gfx100s-ii-w-gf-55mm-f-1-7-r-wr-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
-  "description": "The FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Fujifilm. Sharp stills and video.",
+  "description": "The FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens",
-  "metaDescription": "Lens from Fujifilm. Shapes the look of your photos and video. The FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens is a lens from Fujifilm. Shapes the look of…",
+  "metaDescription": "Camera from Fujifilm. Sharp stills and video. The FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens is a camera from Fujifilm. Sharp stills and video. Use the…",
   "content": [
    {
     "h2": "FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens Overview",
-    "body": "The FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The FUJIFILM GFX100S II w/ GF 55mm f/1.7 R WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -546,40 +546,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens",
   "brand": "Fujifilm",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 11398,
   "sku": "fujifilm-gfx100s-ii-w-gf-45-100mm-f-4-r-lm-ois-wr-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
-  "description": "The FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Fujifilm. Sharp stills and video.",
+  "description": "The FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens",
-  "metaDescription": "Lens from Fujifilm. Shapes the look of your photos and video. The FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens is a lens from Fujifilm. Shapes…",
+  "metaDescription": "Camera from Fujifilm. Sharp stills and video. The FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens is a camera from Fujifilm. Sharp stills and video.…",
   "content": [
    {
     "h2": "FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens Overview",
-    "body": "The FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The FUJIFILM GFX100S II w/ GF 45-100mm f/4 R LM OIS WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -906,40 +906,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens",
   "brand": "Fujifilm",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 11873,
   "sku": "fujifilm-gfx100s-ii-w-gf-20-35mm-f-4-r-wr-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
-  "description": "The FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Fujifilm. Sharp stills and video.",
+  "description": "The FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens",
-  "metaDescription": "Lens from Fujifilm. Shapes the look of your photos and video. The FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens is a lens from Fujifilm. Shapes the look…",
+  "metaDescription": "Camera from Fujifilm. Sharp stills and video. The FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens is a camera from Fujifilm. Sharp stills and video. Use the…",
   "content": [
    {
     "h2": "FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens Overview",
-    "body": "The FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The FUJIFILM GFX100S II w/ GF 20-35mm f/4 R WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -996,40 +996,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens",
   "brand": "Fujifilm",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 11208,
   "sku": "fujifilm-gfx100s-ii-w-gf-100-200mm-f-5-6-r-lm-wr-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
-  "description": "The FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Fujifilm. Sharp stills and video.",
+  "description": "The FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens",
-  "metaDescription": "Lens from Fujifilm. Shapes the look of your photos and video. The FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens is a lens from Fujifilm. Shapes the…",
+  "metaDescription": "Camera from Fujifilm. Sharp stills and video. The FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens is a camera from Fujifilm. Sharp stills and video.…",
   "content": [
    {
     "h2": "FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens Overview",
-    "body": "The FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The FUJIFILM GFX100S II w/ GF 100-200mm f/5.6 R LM WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -1041,40 +1041,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens",
   "brand": "Fujifilm",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 12253,
   "sku": "fujifilm-gfx100s-ii-w-gf-110mm-f-2-r-lm-wr-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Fujifilm. Shapes the look of your photos and video.",
-  "description": "The FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Fujifilm. Sharp stills and video.",
+  "description": "The FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens",
-  "metaDescription": "Lens from Fujifilm. Shapes the look of your photos and video. The FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens is a lens from Fujifilm. Shapes the look…",
+  "metaDescription": "Camera from Fujifilm. Sharp stills and video. The FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens is a camera from Fujifilm. Sharp stills and video. Use…",
   "content": [
    {
     "h2": "FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens Overview",
-    "body": "The FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens is a lens from Fujifilm. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The FUJIFILM GFX100S II w/ GF 110mm f/2 R LM WR Lens is a camera from Fujifilm. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -3650,41 +3650,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "aputure-amaran-peak-portable-battery-system-86-4wh",
   "name": "Aputure Amaran Peak Portable Battery System (86.4Wh)",
   "brand": "Aputure",
-  "category": "photography",
-  "subcategory": "Camera Accessories",
+  "category": "video",
+  "subcategory": "Batteries & Power",
   "price": 203,
   "sku": "amaran-peak-portable-battery-system-86-4wh",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from Aputure. Keeps your camera kit working well.",
-  "description": "The Aputure Amaran Peak Portable Battery System (86.4Wh) is a camera accessory from Aputure. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Battery and power product from Aputure. Powers cameras, lights or monitors on location.",
+  "description": "The Aputure Amaran Peak Portable Battery System (86.4Wh) is a battery and power product from Aputure. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
   "metaTitle": "Aputure Amaran Peak Portable Battery System (86.4Wh)",
-  "metaDescription": "Camera accessory from Aputure. Keeps your camera kit working well. The Aputure Amaran Peak Portable Battery System (86.4Wh) is a camera accessory from…",
+  "metaDescription": "Battery and power product from Aputure. Powers cameras, lights or monitors on location. The Aputure Amaran Peak Portable Battery System (86.4Wh) is a…",
   "content": [
    {
     "h2": "Aputure Amaran Peak Portable Battery System Overview",
-    "body": "The Aputure Amaran Peak Portable Battery System (86.4Wh) is a camera accessory from Aputure. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The Aputure Amaran Peak Portable Battery System (86.4Wh) is a battery and power product from Aputure. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Keep Shooting",
+      "body": "Powers cameras, lights or monitors on location."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "body": "Designed for the mount or device listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for professional crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For film crews, photographers and content creators."
    }
   ],
   "images": [
@@ -3696,40 +3696,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Sony Cybershot DSC-RX100 M7",
   "brand": "Sony",
   "category": "photography",
-  "subcategory": "Camera Accessories",
+  "subcategory": "Mirrorless Cameras",
   "price": 1614,
   "sku": "sony-cybershot-dsc-rx100-m7",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from Sony. Keeps your camera kit working well.",
-  "description": "The Sony Cybershot DSC-RX100 M7 is a camera accessory from Sony. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Camera from Sony. Sharp stills and video.",
+  "description": "The Sony Cybershot DSC-RX100 M7 is a camera from Sony. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Sony Cybershot DSC-RX100 M7",
-  "metaDescription": "Camera accessory from Sony. Keeps your camera kit working well. The Sony Cybershot DSC-RX100 M7 is a camera accessory from Sony. Keeps your camera kit…",
+  "metaDescription": "Camera from Sony. Sharp stills and video. The Sony Cybershot DSC-RX100 M7 is a camera from Sony. Sharp stills and video. Use the lens system listed where…",
   "content": [
    {
     "h2": "Sony Cybershot DSC-RX100 M7 Overview",
-    "body": "The Sony Cybershot DSC-RX100 M7 is a camera accessory from Sony. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The Sony Cybershot DSC-RX100 M7 is a camera from Sony. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -4145,41 +4145,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "f-stop-ajna-duradiamond-37l-travel-and-adventure-photo-backpack-anthracite-black",
   "name": "f-stop AJNA DuraDiamond 37L Travel & Adventure Photo Backpack (Anthracite Black)",
   "brand": "f-stop",
-  "category": "photography",
-  "subcategory": "Camera Accessories",
+  "category": "cases-bags",
+  "subcategory": "Camera Backpacks",
   "price": 397,
   "sku": "f-stop-ajna-duradiamond-37l-travel-adventure-photo-backpack-anthracite-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from f-stop. Keeps your camera kit working well.",
-  "description": "The f-stop AJNA DuraDiamond 37L Travel & Adventure Photo Backpack (Anthracite Black) is a camera accessory from f-stop. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Camera backpack from f-stop. Padded straps for long days.",
+  "description": "The f-stop AJNA DuraDiamond 37L Travel & Adventure Photo Backpack (Anthracite Black) is a camera backpack from f-stop. Padded straps for long days. Dividers for cameras and lenses.",
   "metaTitle": "f-stop AJNA DuraDiamond 37L Travel & Adventure Photo…",
-  "metaDescription": "Camera accessory from f-stop. Keeps your camera kit working well. The f-stop AJNA DuraDiamond 37L Travel & Adventure Photo Backpack (Anthracite Black) is a…",
+  "metaDescription": "Camera backpack from f-stop. Padded straps for long days. The f-stop AJNA DuraDiamond 37L Travel & Adventure Photo Backpack (Anthracite Black) is a camera…",
   "content": [
    {
     "h2": "f-stop AJNA DuraDiamond 37L Travel & Adventure Photo Backpack Overview",
-    "body": "The f-stop AJNA DuraDiamond 37L Travel & Adventure Photo Backpack (Anthracite Black) is a camera accessory from f-stop. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The f-stop AJNA DuraDiamond 37L Travel & Adventure Photo Backpack (Anthracite Black) is a camera backpack from f-stop. Padded straps for long days. Dividers for cameras and lenses."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Comfortable Carry",
+      "body": "Padded straps for long days."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "h3": "Organised Interior",
+      "body": "Dividers for cameras and lenses."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Weather Resistance",
+      "body": "Protects gear outdoors on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For travel, landscape, wedding and outdoor photographers."
    }
   ],
   "images": [
@@ -4190,41 +4190,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "smallrig-3899-handheld-kit-for-canon-eos-c70",
   "name": "SmallRig 3899 Handheld Kit for Canon EOS C70",
   "brand": "SmallRig",
-  "category": "photography",
-  "subcategory": "Camera Accessories",
+  "category": "video",
+  "subcategory": "Camera Cages & Plates",
   "price": 253,
   "sku": "smallrig-3899-handheld-kit-for-canon-eos-c70",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from SmallRig. Keeps your camera kit working well.",
-  "description": "The SmallRig 3899 Handheld Kit for Canon EOS C70 is a camera accessory from SmallRig. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera.",
+  "description": "The SmallRig 3899 Handheld Kit for Canon EOS C70 is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles.",
   "metaTitle": "SmallRig 3899 Handheld Kit for Canon EOS C70",
-  "metaDescription": "Camera accessory from SmallRig. Keeps your camera kit working well. The SmallRig 3899 Handheld Kit for Canon EOS C70 is a camera accessory from SmallRig.…",
+  "metaDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera. The SmallRig 3899 Handheld Kit for Canon EOS C70 is a camera rigging accessory from…",
   "content": [
    {
     "h2": "SmallRig 3899 Handheld Kit for Canon EOS C70 Overview",
-    "body": "The SmallRig 3899 Handheld Kit for Canon EOS C70 is a camera accessory from SmallRig. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The SmallRig 3899 Handheld Kit for Canon EOS C70 is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Secure Rigging",
+      "body": "Mount and protect your camera."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "h3": "Expandable",
+      "body": "Attach monitors, mics and handles."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Precise Fit",
+      "body": "Designed for the cameras or systems listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For filmmakers and camera operators."
    }
   ],
   "images": [
@@ -4236,40 +4236,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Canon EOS R100 Mirrorless Camera with 18-45mm Lens",
   "brand": "Canon",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 941,
   "sku": "canon-eos-r100-mirrorless-camera-with-18-45mm-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
-  "description": "The Canon EOS R100 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Canon. Sharp stills and video.",
+  "description": "The Canon EOS R100 Mirrorless Camera with 18-45mm Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Canon EOS R100 Mirrorless Camera with 18-45mm Lens",
-  "metaDescription": "Lens from Canon. Shapes the look of your photos and video. The Canon EOS R100 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of…",
+  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon EOS R100 Mirrorless Camera with 18-45mm Lens is a camera from Canon. Sharp stills and video. Use the…",
   "content": [
    {
     "h2": "Canon EOS R100 Mirrorless Camera with 18-45mm Lens Overview",
-    "body": "The Canon EOS R100 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The Canon EOS R100 Mirrorless Camera with 18-45mm Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -4280,41 +4280,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "shure-sbc203-dual-docking-recharging-station-2x-sb903-rechargeable-battery-for-s",
   "name": "Shure SBC203 Dual-Docking Recharging Station + 2x SB903 Rechargeable Battery for SLX-D Transmitter Set",
   "brand": "Shure",
-  "category": "photography",
-  "subcategory": "Camera Accessories",
+  "category": "radio-security",
+  "subcategory": "Headsets & Accessories",
   "price": 498,
   "sku": "shure-sbc203-dual-docking-recharging-station-2x-sb903-rechargeable-battery-for-slx-d-transmitter-set",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from Shure. Keeps your camera kit working well.",
-  "description": "The Shure SBC203 Dual-Docking Recharging Station + 2x SB903 Rechargeable Battery for SLX-D Transmitter Set is a camera accessory from Shure. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Charging and power accessory from Shure. Charge batteries between shifts.",
+  "description": "The Shure SBC203 Dual-Docking Recharging Station + 2x SB903 Rechargeable Battery for SLX-D Transmitter Set is a charging and power accessory from Shure. Charge batteries between shifts. Charge several units at once on many models.",
   "metaTitle": "Shure SBC203 Dual-Docking Recharging Station + 2x SB903…",
-  "metaDescription": "Camera accessory from Shure. Keeps your camera kit working well. The Shure SBC203 Dual-Docking Recharging Station + 2x SB903 Rechargeable Battery for SLX-D…",
+  "metaDescription": "Charging and power accessory from Shure. Charge batteries between shifts. The Shure SBC203 Dual-Docking Recharging Station + 2x SB903 Rechargeable Battery…",
   "content": [
    {
     "h2": "Shure SBC203 Dual-Docking Recharging Station + 2x SB903 Rechargeable Battery for SLX-D Transmitter Set Overview",
-    "body": "The Shure SBC203 Dual-Docking Recharging Station + 2x SB903 Rechargeable Battery for SLX-D Transmitter Set is a camera accessory from Shure. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The Shure SBC203 Dual-Docking Recharging Station + 2x SB903 Rechargeable Battery for SLX-D Transmitter Set is a charging and power accessory from Shure. Charge batteries between shifts. Charge several units at once on many models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Keep Devices Ready",
+      "body": "Charge batteries between shifts."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "h3": "Multi-Unit",
+      "body": "Charge several units at once on many models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For crews running wireless systems."
    }
   ],
   "images": [
@@ -4506,40 +4506,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4 Lens",
   "brand": "Canon",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 8005,
   "sku": "canon-eos-r5-mark-ii-mirrorless-camera-with-24-105mm-f-4-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
-  "description": "The Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4 Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Canon. Sharp stills and video.",
+  "description": "The Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4 Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4…",
-  "metaDescription": "Lens from Canon. Shapes the look of your photos and video. The Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4 Lens is a lens from Canon. Shapes…",
+  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4 Lens is a camera from Canon. Sharp stills and video.…",
   "content": [
    {
     "h2": "Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4 Lens Overview",
-    "body": "The Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4 Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The Canon EOS R5 Mark II Mirrorless Camera with 24-105mm f/4 Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -4911,40 +4911,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Benro GD3WH 3-Way Geared Head",
   "brand": "Benro",
   "category": "photography",
-  "subcategory": "Camera Accessories",
+  "subcategory": "Tripods & Flash",
   "price": 344,
   "sku": "benro-gd3wh-3-way-geared-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from Benro. Keeps your camera kit working well.",
-  "description": "The Benro GD3WH 3-Way Geared Head is a camera accessory from Benro. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Tripod head from Benro. Accurate framing and locking.",
+  "description": "The Benro GD3WH 3-Way Geared Head is a tripod head from Benro. Accurate framing and locking. Holds your camera steadily.",
   "metaTitle": "Benro GD3WH 3-Way Geared Head",
-  "metaDescription": "Camera accessory from Benro. Keeps your camera kit working well. The Benro GD3WH 3-Way Geared Head is a camera accessory from Benro. Keeps your camera kit…",
+  "metaDescription": "Tripod head from Benro. Accurate framing and locking. The Benro GD3WH 3-Way Geared Head is a tripod head from Benro. Accurate framing and locking. Holds…",
   "content": [
    {
     "h2": "Benro GD3WH 3-Way Geared Head Overview",
-    "body": "The Benro GD3WH 3-Way Geared Head is a camera accessory from Benro. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The Benro GD3WH 3-Way Geared Head is a tripod head from Benro. Accurate framing and locking. Holds your camera steadily."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Precise Positioning",
+      "body": "Accurate framing and locking."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "h3": "Secure Hold",
+      "body": "Holds your camera steadily."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Quick Release",
+      "body": "Fast camera changes."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For landscape, studio and travel photographers."
    }
   ],
   "images": [
@@ -4956,40 +4956,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens",
   "brand": "Canon",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 2377,
   "sku": "canon-eos-r8-kit-with-rf-24-50mm-f-4-5-6-3-is-stm-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
-  "description": "The Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Canon. Sharp stills and video.",
+  "description": "The Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens",
-  "metaDescription": "Lens from Canon. Shapes the look of your photos and video. The Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens is a lens from Canon. Shapes the look…",
+  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens is a camera from Canon. Sharp stills and video. Use…",
   "content": [
    {
     "h2": "Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens Overview",
-    "body": "The Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The Canon EOS R8 Kit with RF 24-50mm f/4.5-6.3 IS STM Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -5091,40 +5091,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Canon EOS R10 Mirrorless Camera with 18-150mm Lens",
   "brand": "Canon",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 2009,
   "sku": "canon-eos-r10-mirrorless-camera-with-18-150mm-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
-  "description": "The Canon EOS R10 Mirrorless Camera with 18-150mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Canon. Sharp stills and video.",
+  "description": "The Canon EOS R10 Mirrorless Camera with 18-150mm Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Canon EOS R10 Mirrorless Camera with 18-150mm Lens",
-  "metaDescription": "Lens from Canon. Shapes the look of your photos and video. The Canon EOS R10 Mirrorless Camera with 18-150mm Lens is a lens from Canon. Shapes the look of…",
+  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon EOS R10 Mirrorless Camera with 18-150mm Lens is a camera from Canon. Sharp stills and video. Use the…",
   "content": [
    {
     "h2": "Canon EOS R10 Mirrorless Camera with 18-150mm Lens Overview",
-    "body": "The Canon EOS R10 Mirrorless Camera with 18-150mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The Canon EOS R10 Mirrorless Camera with 18-150mm Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -5135,41 +5135,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "idx-system-technology-bl-4sx-4-bay-battery-simultaneous-quick-charger-b-mount",
   "name": "IDX System Technology BL-4SX 4-Bay Battery Simultaneous Quick Charger (B-Mount)",
   "brand": "IDX",
-  "category": "photography",
-  "subcategory": "Camera Accessories",
+  "category": "video",
+  "subcategory": "Batteries & Power",
   "price": 1512,
   "sku": "idx-system-technology-bl-4sx-4-bay-battery-simultaneous-quick-charger-b-mount",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from IDX. Keeps your camera kit working well.",
-  "description": "The IDX System Technology BL-4SX 4-Bay Battery Simultaneous Quick Charger (B-Mount) is a camera accessory from IDX. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Battery and power product from IDX. Powers cameras, lights or monitors on location.",
+  "description": "The IDX System Technology BL-4SX 4-Bay Battery Simultaneous Quick Charger (B-Mount) is a battery and power product from IDX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
   "metaTitle": "IDX System Technology BL-4SX 4-Bay Battery Simultaneous…",
-  "metaDescription": "Camera accessory from IDX. Keeps your camera kit working well. The IDX System Technology BL-4SX 4-Bay Battery Simultaneous Quick Charger (B-Mount) is a…",
+  "metaDescription": "Battery and power product from IDX. Powers cameras, lights or monitors on location. The IDX System Technology BL-4SX 4-Bay Battery Simultaneous Quick…",
   "content": [
    {
     "h2": "IDX System Technology BL-4SX 4-Bay Battery Simultaneous Quick Charger Overview",
-    "body": "The IDX System Technology BL-4SX 4-Bay Battery Simultaneous Quick Charger (B-Mount) is a camera accessory from IDX. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The IDX System Technology BL-4SX 4-Bay Battery Simultaneous Quick Charger (B-Mount) is a battery and power product from IDX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Keep Shooting",
+      "body": "Powers cameras, lights or monitors on location."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "body": "Designed for the mount or device listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for professional crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For film crews, photographers and content creators."
    }
   ],
   "images": [
@@ -5405,41 +5405,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "dzofilm-hard-case-for-arles-5-lens-set",
   "name": "DZOFilm Hard Case for Arles 5-Lens Set",
   "brand": "DZOFilm",
-  "category": "photography",
-  "subcategory": "Lenses",
+  "category": "cases-bags",
+  "subcategory": "Hard Cases",
   "price": 854,
   "sku": "dzofilm-hard-case-for-arles-5-lens-set",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from DZOFilm. Shapes the look of your photos and video.",
-  "description": "The DZOFilm Hard Case for Arles 5-Lens Set is a lens from DZOFilm. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Protective hard case from DZOFilm. Sealed against water and dust on rated models.",
+  "description": "The DZOFilm Hard Case for Arles 5-Lens Set is a protective hard case from DZOFilm. Sealed against water and dust on rated models. Tough shell for transport.",
   "metaTitle": "DZOFilm Hard Case for Arles 5-Lens Set",
-  "metaDescription": "Lens from DZOFilm. Shapes the look of your photos and video. The DZOFilm Hard Case for Arles 5-Lens Set is a lens from DZOFilm. Shapes the look of your…",
+  "metaDescription": "Protective hard case from DZOFilm. Sealed against water and dust on rated models. The DZOFilm Hard Case for Arles 5-Lens Set is a protective hard case from…",
   "content": [
    {
     "h2": "DZOFilm Hard Case for Arles 5-Lens Set Overview",
-    "body": "The DZOFilm Hard Case for Arles 5-Lens Set is a lens from DZOFilm. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The DZOFilm Hard Case for Arles 5-Lens Set is a protective hard case from DZOFilm. Sealed against water and dust on rated models. Tough shell for transport."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Waterproof Protection",
+      "body": "Sealed against water and dust on rated models."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Crushproof Build",
+      "body": "Tough shell for transport."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Custom Interior",
+      "body": "Foam or dividers for your gear."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For transporting cameras, lenses, lights and electronics."
    }
   ],
   "images": [
@@ -6530,41 +6530,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "jupio-pair-of-np-fz100-v3-batteries-and-usb-dual-charger-value-pack-2040mah",
   "name": "Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger Value Pack (2040mAh)",
   "brand": "Jupio",
-  "category": "photography",
-  "subcategory": "Camera Accessories",
+  "category": "video",
+  "subcategory": "Batteries & Power",
   "price": 198,
   "sku": "jupio-pair-of-np-fz100-v3-batteries-usb-dual-charger-value-pack-2040mah",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from Jupio. Keeps your camera kit working well.",
-  "description": "The Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger Value Pack (2040mAh) is a camera accessory from Jupio. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Battery and power product from Jupio. Powers cameras, lights or monitors on location.",
+  "description": "The Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger Value Pack (2040mAh) is a battery and power product from Jupio. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
   "metaTitle": "Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger…",
-  "metaDescription": "Camera accessory from Jupio. Keeps your camera kit working well. The Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger Value Pack (2040mAh) is a camera…",
+  "metaDescription": "Battery and power product from Jupio. Powers cameras, lights or monitors on location. The Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger Value Pack…",
   "content": [
    {
     "h2": "Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger Value Pack Overview",
-    "body": "The Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger Value Pack (2040mAh) is a camera accessory from Jupio. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The Jupio Pair of NP-FZ100 V3 Batteries & USB Dual Charger Value Pack (2040mAh) is a battery and power product from Jupio. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Keep Shooting",
+      "body": "Powers cameras, lights or monitors on location."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "body": "Designed for the mount or device listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for professional crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For film crews, photographers and content creators."
    }
   ],
   "images": [
@@ -6621,40 +6621,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Manfrotto 128RC QR Micro Fluid Head",
   "brand": "Manfrotto",
   "category": "photography",
-  "subcategory": "Camera Accessories",
+  "subcategory": "Tripods & Flash",
   "price": 207,
   "sku": "manfrotto-128rc-qr-micro-fluid-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from Manfrotto. Keeps your camera kit working well.",
-  "description": "The Manfrotto 128RC QR Micro Fluid Head is a camera accessory from Manfrotto. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Tripod head from Manfrotto. Accurate framing and locking.",
+  "description": "The Manfrotto 128RC QR Micro Fluid Head is a tripod head from Manfrotto. Accurate framing and locking. Holds your camera steadily.",
   "metaTitle": "Manfrotto 128RC QR Micro Fluid Head",
-  "metaDescription": "Camera accessory from Manfrotto. Keeps your camera kit working well. The Manfrotto 128RC QR Micro Fluid Head is a camera accessory from Manfrotto. Keeps…",
+  "metaDescription": "Tripod head from Manfrotto. Accurate framing and locking. The Manfrotto 128RC QR Micro Fluid Head is a tripod head from Manfrotto. Accurate framing and…",
   "content": [
    {
     "h2": "Manfrotto 128RC QR Micro Fluid Head Overview",
-    "body": "The Manfrotto 128RC QR Micro Fluid Head is a camera accessory from Manfrotto. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The Manfrotto 128RC QR Micro Fluid Head is a tripod head from Manfrotto. Accurate framing and locking. Holds your camera steadily."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Precise Positioning",
+      "body": "Accurate framing and locking."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "h3": "Secure Hold",
+      "body": "Holds your camera steadily."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Quick Release",
+      "body": "Fast camera changes."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For landscape, studio and travel photographers."
    }
   ],
   "images": [
@@ -6666,40 +6666,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Canon EOS R50 Mirrorless Camera with 18-45mm Lens",
   "brand": "Canon",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 1202,
   "sku": "canon-eos-r50-mirrorless-camera-with-18-45mm-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
-  "description": "The Canon EOS R50 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Canon. Sharp stills and video.",
+  "description": "The Canon EOS R50 Mirrorless Camera with 18-45mm Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Canon EOS R50 Mirrorless Camera with 18-45mm Lens",
-  "metaDescription": "Lens from Canon. Shapes the look of your photos and video. The Canon EOS R50 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of…",
+  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon EOS R50 Mirrorless Camera with 18-45mm Lens is a camera from Canon. Sharp stills and video. Use the…",
   "content": [
    {
     "h2": "Canon EOS R50 Mirrorless Camera with 18-45mm Lens Overview",
-    "body": "The Canon EOS R50 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The Canon EOS R50 Mirrorless Camera with 18-45mm Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -6711,40 +6711,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Canon EOS R10 Mirrorless Camera with 18-45mm Lens",
   "brand": "Canon",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 1537,
   "sku": "canon-eos-r10-mirrorless-camera-with-18-45mm-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
-  "description": "The Canon EOS R10 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Canon. Sharp stills and video.",
+  "description": "The Canon EOS R10 Mirrorless Camera with 18-45mm Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Canon EOS R10 Mirrorless Camera with 18-45mm Lens",
-  "metaDescription": "Lens from Canon. Shapes the look of your photos and video. The Canon EOS R10 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of…",
+  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon EOS R10 Mirrorless Camera with 18-45mm Lens is a camera from Canon. Sharp stills and video. Use the…",
   "content": [
    {
     "h2": "Canon EOS R10 Mirrorless Camera with 18-45mm Lens Overview",
-    "body": "The Canon EOS R10 Mirrorless Camera with 18-45mm Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The Canon EOS R10 Mirrorless Camera with 18-45mm Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -6756,40 +6756,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Canon EOS R7 Mirrorless Camera with RF-S 18-150mm f/3.5-6.3 IS STM Lens",
   "brand": "Canon",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 2691,
   "sku": "canon-eos-r7-mirrorless-camera-with-rf-s-18-150mm-f-3-5-6-3-is-stm-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
-  "description": "The Canon EOS R7 Mirrorless Camera with RF-S 18-150mm f/3.5-6.3 IS STM Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Canon. Sharp stills and video.",
+  "description": "The Canon EOS R7 Mirrorless Camera with RF-S 18-150mm f/3.5-6.3 IS STM Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Canon EOS R7 Mirrorless Camera with RF-S 18-150mm…",
-  "metaDescription": "Lens from Canon. Shapes the look of your photos and video. The Canon EOS R7 Mirrorless Camera with RF-S 18-150mm f/3.5-6.3 IS STM Lens is a lens from Canon.…",
+  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon EOS R7 Mirrorless Camera with RF-S 18-150mm f/3.5-6.3 IS STM Lens is a camera from Canon. Sharp stills…",
   "content": [
    {
     "h2": "Canon EOS R7 Mirrorless Camera with RF-S 18-150mm f/3.5-6.3 IS STM Lens Overview",
-    "body": "The Canon EOS R7 Mirrorless Camera with RF-S 18-150mm f/3.5-6.3 IS STM Lens is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The Canon EOS R7 Mirrorless Camera with RF-S 18-150mm f/3.5-6.3 IS STM Lens is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -6801,40 +6801,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds Digital Camera with 12-60mm Lens",
   "brand": "Panasonic",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 1329,
   "sku": "panasonic-lumix-dmc-g85-mirrorless-micro-four-thirds-digital-camera-with-12-60mm-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
-  "description": "The Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds Digital Camera with 12-60mm Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Panasonic. Sharp stills and video.",
+  "description": "The Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds Digital Camera with 12-60mm Lens is a camera from Panasonic. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds…",
-  "metaDescription": "Lens from Panasonic. Shapes the look of your photos and video. The Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds Digital Camera with 12-60mm Lens is…",
+  "metaDescription": "Camera from Panasonic. Sharp stills and video. The Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds Digital Camera with 12-60mm Lens is a camera from…",
   "content": [
    {
     "h2": "Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds Digital Camera with 12-60mm Lens Overview",
-    "body": "The Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds Digital Camera with 12-60mm Lens is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The Panasonic Lumix DMC-G85 Mirrorless Micro Four Thirds Digital Camera with 12-60mm Lens is a camera from Panasonic. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -6890,41 +6890,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "panasonic-dmw-btc15-battery-charger",
   "name": "Panasonic DMW-BTC15 Battery Charger",
   "brand": "Panasonic",
-  "category": "photography",
-  "subcategory": "Camera Accessories",
+  "category": "video",
+  "subcategory": "Batteries & Power",
   "price": 249,
   "sku": "panasonic-dmw-btc15-battery-charger",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from Panasonic. Keeps your camera kit working well.",
-  "description": "The Panasonic DMW-BTC15 Battery Charger is a camera accessory from Panasonic. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Battery and power product from Panasonic. Powers cameras, lights or monitors on location.",
+  "description": "The Panasonic DMW-BTC15 Battery Charger is a battery and power product from Panasonic. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
   "metaTitle": "Panasonic DMW-BTC15 Battery Charger",
-  "metaDescription": "Camera accessory from Panasonic. Keeps your camera kit working well. The Panasonic DMW-BTC15 Battery Charger is a camera accessory from Panasonic. Keeps…",
+  "metaDescription": "Battery and power product from Panasonic. Powers cameras, lights or monitors on location. The Panasonic DMW-BTC15 Battery Charger is a battery and power…",
   "content": [
    {
     "h2": "Panasonic DMW-BTC15 Battery Charger Overview",
-    "body": "The Panasonic DMW-BTC15 Battery Charger is a camera accessory from Panasonic. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The Panasonic DMW-BTC15 Battery Charger is a battery and power product from Panasonic. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Keep Shooting",
+      "body": "Powers cameras, lights or monitors on location."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "body": "Designed for the mount or device listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for professional crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For film crews, photographers and content creators."
    }
   ],
   "images": [
@@ -6936,40 +6936,40 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "name": "Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited Edition w/ RØDE Wireless GO (Gen 3)",
   "brand": "Canon",
   "category": "photography",
-  "subcategory": "Lenses",
+  "subcategory": "Mirrorless Cameras",
   "price": 4700,
   "sku": "canon-eos-r6-v-w-rf-20-50mm-f-4l-is-usm-pz-limited-edition-w-rode-wireless-go-gen-3",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Canon. Shapes the look of your photos and video.",
-  "description": "The Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited Edition w/ RØDE Wireless GO (Gen 3) is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name.",
+  "shortDescription": "Camera from Canon. Sharp stills and video.",
+  "description": "The Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited Edition w/ RØDE Wireless GO (Gen 3) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited…",
-  "metaDescription": "Lens from Canon. Shapes the look of your photos and video. The Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited Edition w/ RØDE Wireless GO (Gen 3) is a…",
+  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited Edition w/ RØDE Wireless GO (Gen 3) is a camera from…",
   "content": [
    {
     "h2": "Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited Edition w/ RØDE Wireless GO Overview",
-    "body": "The Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited Edition w/ RØDE Wireless GO (Gen 3) is a lens from Canon. Shapes the look of your photos and video. Fits the mount listed in the product name."
+    "body": "The Canon EOS R6 V w/ RF 20-50mm f /4L IS USM PZ Limited Edition w/ RØDE Wireless GO (Gen 3) is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Image Character",
-      "body": "Shapes the look of your photos and video."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Quality Optics",
-      "body": "Built for sharp results."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -6980,41 +6980,41 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "slug": "core-swx-compact-quad-micro-battery-fast-charger-v-mount",
   "name": "Core SWX Compact Quad Micro Battery Fast Charger (V-Mount)",
   "brand": "Core SWX",
-  "category": "photography",
-  "subcategory": "Camera Accessories",
+  "category": "video",
+  "subcategory": "Batteries & Power",
   "price": 717,
   "sku": "core-swx-compact-quad-micro-battery-fast-charger-v-mount",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera accessory from Core SWX. Keeps your camera kit working well.",
-  "description": "The Core SWX Compact Quad Micro Battery Fast Charger (V-Mount) is a camera accessory from Core SWX. Keeps your camera kit working well. Designed for the gear listed in the name.",
+  "shortDescription": "Battery and power product from Core SWX. Powers cameras, lights or monitors on location.",
+  "description": "The Core SWX Compact Quad Micro Battery Fast Charger (V-Mount) is a battery and power product from Core SWX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
   "metaTitle": "Core SWX Compact Quad Micro Battery Fast Charger (V-Mount)",
-  "metaDescription": "Camera accessory from Core SWX. Keeps your camera kit working well. The Core SWX Compact Quad Micro Battery Fast Charger (V-Mount) is a camera accessory…",
+  "metaDescription": "Battery and power product from Core SWX. Powers cameras, lights or monitors on location. The Core SWX Compact Quad Micro Battery Fast Charger (V-Mount) is a…",
   "content": [
    {
     "h2": "Core SWX Compact Quad Micro Battery Fast Charger Overview",
-    "body": "The Core SWX Compact Quad Micro Battery Fast Charger (V-Mount) is a camera accessory from Core SWX. Keeps your camera kit working well. Designed for the gear listed in the name."
+    "body": "The Core SWX Compact Quad Micro Battery Fast Charger (V-Mount) is a battery and power product from Core SWX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Camera Essential",
-      "body": "Keeps your camera kit working well."
+      "h3": "Keep Shooting",
+      "body": "Powers cameras, lights or monitors on location."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the gear listed in the name."
+      "body": "Designed for the mount or device listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for professional crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For film crews, photographers and content creators."
    }
   ],
   "images": [

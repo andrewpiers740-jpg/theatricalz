@@ -185,41 +185,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "shure-rpm626-inline-preamplifier-to-suit-beta53-91-98-mc50-51-sm35-wbh53",
   "name": "Shure RPM626 Inline Preamplifier to suit Beta53/91/98 MC50/51 SM35 WBH53",
   "brand": "Shure",
-  "category": "dj-live-sound",
-  "subcategory": "Live Sound Accessories",
+  "category": "music-audio",
+  "subcategory": "Preamps & Outboard",
   "price": 189,
   "sku": "shure-inline-preamplifier-beta53-beta91-beta98-mc50-mc51-sm35-wbh53",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound accessory from Shure. Fills a gap in a live sound setup.",
-  "description": "The Shure RPM626 Inline Preamplifier to suit Beta53/91/98 MC50/51 SM35 WBH53 is a live sound accessory from Shure. Fills a gap in a live sound setup. Built for regular gigs.",
+  "shortDescription": "Studio processor from Shure. Shapes and controls your sound at the recording stage.",
+  "description": "The Shure RPM626 Inline Preamplifier to suit Beta53/91/98 MC50/51 SM35 WBH53 is a studio processor from Shure. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Shure RPM626 Inline Preamplifier to suit Beta53/91/98…",
-  "metaDescription": "Live sound accessory from Shure. Fills a gap in a live sound setup. The Shure RPM626 Inline Preamplifier to suit Beta53/91/98 MC50/51 SM35 WBH53 is a live…",
+  "metaDescription": "Studio processor from Shure. Shapes and controls your sound at the recording stage. The Shure RPM626 Inline Preamplifier to suit Beta53/91/98 MC50/51 SM35…",
   "content": [
    {
     "h2": "Shure RPM626 Inline Preamplifier to suit Beta53/91/98 MC50/51 SM35 WBH53 Overview",
-    "body": "The Shure RPM626 Inline Preamplifier to suit Beta53/91/98 MC50/51 SM35 WBH53 is a live sound accessory from Shure. Fills a gap in a live sound setup. Built for regular gigs."
+    "body": "The Shure RPM626 Inline Preamplifier to suit Beta53/91/98 MC50/51 SM35 WBH53 is a studio processor from Shure. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete the Rig",
-      "body": "Fills a gap in a live sound setup."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular gigs."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday sound-engineering need."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For engineers, bands and venues."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -456,40 +456,40 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "name": "AlphaTheta RMX-IGNITE Professional DJ Effects & Sampler",
   "brand": "AlphaTheta",
   "category": "dj-live-sound",
-  "subcategory": "DJ Headphones & Accessories",
+  "subcategory": "DJ Controllers & Mixers",
   "price": 2089,
   "sku": "alphatheta-rmx-ignite-professional-dj-effects-sampler",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from AlphaTheta. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The AlphaTheta RMX-IGNITE Professional DJ Effects & Sampler is a DJ accessory from AlphaTheta. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "DJ controller or mixer from AlphaTheta. Blend tracks with hands-on controls.",
+  "description": "The AlphaTheta RMX-IGNITE Professional DJ Effects & Sampler is a DJ controller or mixer from AlphaTheta. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model.",
   "metaTitle": "AlphaTheta RMX-IGNITE Professional DJ Effects & Sampler",
-  "metaDescription": "DJ accessory from AlphaTheta. Designed for cueing, carrying or setting up a DJ rig. The AlphaTheta RMX-IGNITE Professional DJ Effects & Sampler is a DJ…",
+  "metaDescription": "DJ controller or mixer from AlphaTheta. Blend tracks with hands-on controls. The AlphaTheta RMX-IGNITE Professional DJ Effects & Sampler is a DJ controller…",
   "content": [
    {
     "h2": "AlphaTheta RMX-IGNITE Professional DJ Effects & Sampler Overview",
-    "body": "The AlphaTheta RMX-IGNITE Professional DJ Effects & Sampler is a DJ accessory from AlphaTheta. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The AlphaTheta RMX-IGNITE Professional DJ Effects & Sampler is a DJ controller or mixer from AlphaTheta. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Mix Live",
+      "body": "Blend tracks with hands-on controls."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Software Ready",
+      "body": "Works with popular DJ software or as a standalone system, depending on model."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Club Workflow",
+      "body": "Layout familiar to working DJs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mobile DJs, club DJs and beginners."
    }
   ],
   "images": [
@@ -2030,41 +2030,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "pioneer-djs-1000-standalone-dj-sampler",
   "name": "Pioneer DJS-1000 Standalone DJ Sampler",
   "brand": "Pioneer",
-  "category": "dj-live-sound",
-  "subcategory": "DJ Headphones & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 2296,
   "sku": "pioneer-djs1000",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Pioneer DJS-1000 Standalone DJ Sampler is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "Groovebox from Pioneer. Program drum patterns and grooves.",
+  "description": "The Pioneer DJS-1000 Standalone DJ Sampler is a groovebox from Pioneer. Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Pioneer DJS-1000 Standalone DJ Sampler",
-  "metaDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. The Pioneer DJS-1000 Standalone DJ Sampler is a DJ accessory from Pioneer.…",
+  "metaDescription": "Groovebox from Pioneer. Program drum patterns and grooves. The Pioneer DJS-1000 Standalone DJ Sampler is a groovebox from Pioneer. Program drum patterns and…",
   "content": [
    {
     "h2": "Pioneer DJS-1000 Standalone DJ Sampler Overview",
-    "body": "The Pioneer DJS-1000 Standalone DJ Sampler is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Pioneer DJS-1000 Standalone DJ Sampler is a groovebox from Pioneer. Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -2481,40 +2481,40 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "name": "Pioneer DJ Road Case for DJM-A9",
   "brand": "Pioneer",
   "category": "dj-live-sound",
-  "subcategory": "DJ Controllers & Mixers",
+  "subcategory": "DJ Headphones & Accessories",
   "price": 273,
   "sku": "pioneer-dj-road-case-for-djm-a9",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ controller or mixer from Pioneer. Blend tracks with hands-on controls.",
-  "description": "The Pioneer DJ Road Case for DJM-A9 is a DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model.",
+  "shortDescription": "DJ case or bag from Pioneer. Protects your DJ gear in transit.",
+  "description": "The Pioneer DJ Road Case for DJM-A9 is a DJ case or bag from Pioneer. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Pioneer DJ Road Case for DJM-A9",
-  "metaDescription": "DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. The Pioneer DJ Road Case for DJM-A9 is a DJ controller or mixer from Pioneer.…",
+  "metaDescription": "DJ case or bag from Pioneer. Protects your DJ gear in transit. The Pioneer DJ Road Case for DJM-A9 is a DJ case or bag from Pioneer. Protects your DJ gear…",
   "content": [
    {
     "h2": "Pioneer DJ Road Case for DJM-A9 Overview",
-    "body": "The Pioneer DJ Road Case for DJM-A9 is a DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model."
+    "body": "The Pioneer DJ Road Case for DJM-A9 is a DJ case or bag from Pioneer. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mix Live",
-      "body": "Blend tracks with hands-on controls."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Software Ready",
-      "body": "Works with popular DJ software or as a standalone system, depending on model."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Club Workflow",
-      "body": "Layout familiar to working DJs."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mobile DJs, club DJs and beginners."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2526,40 +2526,40 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "name": "UDG Creator Pioneer XDJ-RX3 Hardcase - Black",
   "brand": "UDG",
   "category": "dj-live-sound",
-  "subcategory": "Turntables & Media Players",
+  "subcategory": "DJ Headphones & Accessories",
   "price": 208,
   "sku": "udg-creator-pioneer-xdj-rx3-hardcase-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ deck or media player from UDG. Spin vinyl or digital files. Black finish.",
-  "description": "The UDG Creator Pioneer XDJ-RX3 Hardcase - Black is a DJ deck or media player from UDG. Spin vinyl or digital files. Pitch and control for mixing, depending on model. Key details from the model name: Black finish.",
+  "shortDescription": "DJ case or bag from UDG. Protects your DJ gear in transit. Black finish.",
+  "description": "The UDG Creator Pioneer XDJ-RX3 Hardcase - Black is a DJ case or bag from UDG. Protects your DJ gear in transit. Made for the gear listed in the product name. Key details from the model name: Black finish.",
   "metaTitle": "UDG Creator Pioneer XDJ-RX3 Hardcase - Black",
-  "metaDescription": "DJ deck or media player from UDG. Spin vinyl or digital files. Black finish. The UDG Creator Pioneer XDJ-RX3 Hardcase - Black is a DJ deck or media player…",
+  "metaDescription": "DJ case or bag from UDG. Protects your DJ gear in transit. Black finish. The UDG Creator Pioneer XDJ-RX3 Hardcase - Black is a DJ case or bag from UDG.…",
   "content": [
    {
     "h2": "UDG Creator Pioneer XDJ-RX3 Hardcase - Black Overview",
-    "body": "The UDG Creator Pioneer XDJ-RX3 Hardcase - Black is a DJ deck or media player from UDG. Spin vinyl or digital files. Pitch and control for mixing, depending on model. Key details from the model name: Black finish."
+    "body": "The UDG Creator Pioneer XDJ-RX3 Hardcase - Black is a DJ case or bag from UDG. Protects your DJ gear in transit. Made for the gear listed in the product name. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Play Your Music",
-      "body": "Spin vinyl or digital files."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "DJ Performance",
-      "body": "Pitch and control for mixing, depending on model."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Solid Build",
-      "body": "Built for regular use."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For DJs, collectors and venues."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2571,40 +2571,40 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "name": "Pioneer DJ Roadcase Coffin style Black for 2x CDJ-3000/ CDJ-2000NXS2 and 1x DJM-900NXS2",
   "brand": "Pioneer",
   "category": "dj-live-sound",
-  "subcategory": "DJ Controllers & Mixers",
+  "subcategory": "DJ Headphones & Accessories",
   "price": 458,
   "sku": "pioneer-dj-roadcase-coffin-style-black-for-2x-cdj-3000-cdj-2000nxs2-and-1x-djm-900nxs2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ controller or mixer from Pioneer. Blend tracks with hands-on controls.",
-  "description": "The Pioneer DJ Roadcase Coffin style Black for 2x CDJ-3000/ CDJ-2000NXS2 and 1x DJM-900NXS2 is a DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model.",
+  "shortDescription": "DJ case or bag from Pioneer. Protects your DJ gear in transit.",
+  "description": "The Pioneer DJ Roadcase Coffin style Black for 2x CDJ-3000/ CDJ-2000NXS2 and 1x DJM-900NXS2 is a DJ case or bag from Pioneer. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Pioneer DJ Roadcase Coffin style Black for 2x CDJ-3000/…",
-  "metaDescription": "DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. The Pioneer DJ Roadcase Coffin style Black for 2x CDJ-3000/ CDJ-2000NXS2 and 1x…",
+  "metaDescription": "DJ case or bag from Pioneer. Protects your DJ gear in transit. The Pioneer DJ Roadcase Coffin style Black for 2x CDJ-3000/ CDJ-2000NXS2 and 1x DJM-900NXS2…",
   "content": [
    {
     "h2": "Pioneer DJ Roadcase Coffin style Black for 2x CDJ-3000/ CDJ-2000NXS2 and 1x DJM-900NXS2 Overview",
-    "body": "The Pioneer DJ Roadcase Coffin style Black for 2x CDJ-3000/ CDJ-2000NXS2 and 1x DJM-900NXS2 is a DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model."
+    "body": "The Pioneer DJ Roadcase Coffin style Black for 2x CDJ-3000/ CDJ-2000NXS2 and 1x DJM-900NXS2 is a DJ case or bag from Pioneer. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mix Live",
-      "body": "Blend tracks with hands-on controls."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Software Ready",
-      "body": "Works with popular DJ software or as a standalone system, depending on model."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Club Workflow",
-      "body": "Layout familiar to working DJs."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mobile DJs, club DJs and beginners."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2621,35 +2621,35 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "sku": "alphatheta-djc-sts2-stand-for-dj-booth",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from AlphaTheta. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The AlphaTheta DJC-STS2 Stand for DJ Booth is a DJ accessory from AlphaTheta. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "DJ stand from AlphaTheta. Holds DJ gear at the right height and angle.",
+  "description": "The AlphaTheta DJC-STS2 Stand for DJ Booth is a DJ stand from AlphaTheta. Holds DJ gear at the right height and angle. Made for DJ booths.",
   "metaTitle": "AlphaTheta DJC-STS2 Stand for DJ Booth",
-  "metaDescription": "DJ accessory from AlphaTheta. Designed for cueing, carrying or setting up a DJ rig. The AlphaTheta DJC-STS2 Stand for DJ Booth is a DJ accessory from…",
+  "metaDescription": "DJ stand from AlphaTheta. Holds DJ gear at the right height and angle. The AlphaTheta DJC-STS2 Stand for DJ Booth is a DJ stand from AlphaTheta. Holds DJ…",
   "content": [
    {
     "h2": "AlphaTheta DJC-STS2 Stand for DJ Booth Overview",
-    "body": "The AlphaTheta DJC-STS2 Stand for DJ Booth is a DJ accessory from AlphaTheta. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The AlphaTheta DJC-STS2 Stand for DJ Booth is a DJ stand from AlphaTheta. Holds DJ gear at the right height and angle. Made for DJ booths."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Better Position",
+      "body": "Holds DJ gear at the right height and angle."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Booth Ready",
+      "body": "Made for DJ booths."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For DJs, clubs and venues."
    }
   ],
   "images": [
@@ -2661,40 +2661,40 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "name": "Pioneer DJ Road Case for OPUS-QUAD",
   "brand": "Pioneer",
   "category": "dj-live-sound",
-  "subcategory": "DJ Controllers & Mixers",
+  "subcategory": "DJ Headphones & Accessories",
   "price": 467,
   "sku": "pioneer-dj-road-case-for-opus-quad",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ controller or mixer from Pioneer. Blend tracks with hands-on controls.",
-  "description": "The Pioneer DJ Road Case for OPUS-QUAD is a DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model.",
+  "shortDescription": "DJ case or bag from Pioneer. Protects your DJ gear in transit.",
+  "description": "The Pioneer DJ Road Case for OPUS-QUAD is a DJ case or bag from Pioneer. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Pioneer DJ Road Case for OPUS-QUAD",
-  "metaDescription": "DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. The Pioneer DJ Road Case for OPUS-QUAD is a DJ controller or mixer from Pioneer.…",
+  "metaDescription": "DJ case or bag from Pioneer. Protects your DJ gear in transit. The Pioneer DJ Road Case for OPUS-QUAD is a DJ case or bag from Pioneer. Protects your DJ…",
   "content": [
    {
     "h2": "Pioneer DJ Road Case for OPUS-QUAD Overview",
-    "body": "The Pioneer DJ Road Case for OPUS-QUAD is a DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model."
+    "body": "The Pioneer DJ Road Case for OPUS-QUAD is a DJ case or bag from Pioneer. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mix Live",
-      "body": "Blend tracks with hands-on controls."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Software Ready",
-      "body": "Works with popular DJ software or as a standalone system, depending on model."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Club Workflow",
-      "body": "Layout familiar to working DJs."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mobile DJs, club DJs and beginners."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2706,40 +2706,40 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "name": "Pioneer DJ Road Case for DDJ-REV7 Controller with Laptop Holder",
   "brand": "Pioneer",
   "category": "dj-live-sound",
-  "subcategory": "DJ Controllers & Mixers",
+  "subcategory": "DJ Headphones & Accessories",
   "price": 379,
   "sku": "pioneer-dj-road-case-for-ddj-rev7-controller-with-laptop-holder",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ controller or mixer from Pioneer. Blend tracks with hands-on controls.",
-  "description": "The Pioneer DJ Road Case for DDJ-REV7 Controller with Laptop Holder is a DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model.",
+  "shortDescription": "DJ case or bag from Pioneer. Protects your DJ gear in transit.",
+  "description": "The Pioneer DJ Road Case for DDJ-REV7 Controller with Laptop Holder is a DJ case or bag from Pioneer. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Pioneer DJ Road Case for DDJ-REV7 Controller with Laptop…",
-  "metaDescription": "DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. The Pioneer DJ Road Case for DDJ-REV7 Controller with Laptop Holder is a DJ…",
+  "metaDescription": "DJ case or bag from Pioneer. Protects your DJ gear in transit. The Pioneer DJ Road Case for DDJ-REV7 Controller with Laptop Holder is a DJ case or bag from…",
   "content": [
    {
     "h2": "Pioneer DJ Road Case for DDJ-REV7 Controller with Laptop Holder Overview",
-    "body": "The Pioneer DJ Road Case for DDJ-REV7 Controller with Laptop Holder is a DJ controller or mixer from Pioneer. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model."
+    "body": "The Pioneer DJ Road Case for DDJ-REV7 Controller with Laptop Holder is a DJ case or bag from Pioneer. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mix Live",
-      "body": "Blend tracks with hands-on controls."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Software Ready",
-      "body": "Works with popular DJ software or as a standalone system, depending on model."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Club Workflow",
-      "body": "Layout familiar to working DJs."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mobile DJs, club DJs and beginners."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2756,35 +2756,35 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "sku": "gator-g-icondj-lg-bp-gator-icon-series-bag-for-large-dj-controllers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Gator G-ICONDJ-LG-BP Gator ICON Series Bag for Large DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "DJ case or bag from Gator. Protects your DJ gear in transit.",
+  "description": "The Gator G-ICONDJ-LG-BP Gator ICON Series Bag for Large DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Gator G-ICONDJ-LG-BP Gator ICON Series Bag for Large DJ…",
-  "metaDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. The Gator G-ICONDJ-LG-BP Gator ICON Series Bag for Large DJ Controllers is a…",
+  "metaDescription": "DJ case or bag from Gator. Protects your DJ gear in transit. The Gator G-ICONDJ-LG-BP Gator ICON Series Bag for Large DJ Controllers is a DJ case or bag…",
   "content": [
    {
     "h2": "Gator G-ICONDJ-LG-BP Gator ICON Series Bag for Large DJ Controllers Overview",
-    "body": "The Gator G-ICONDJ-LG-BP Gator ICON Series Bag for Large DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Gator G-ICONDJ-LG-BP Gator ICON Series Bag for Large DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2801,35 +2801,35 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "sku": "gator-g-icondj-md-bp-gator-icon-series-bag-for-medium-dj-controllers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Gator G-ICONDJ-MD-BP Gator ICON Series Bag for Medium DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "DJ case or bag from Gator. Protects your DJ gear in transit.",
+  "description": "The Gator G-ICONDJ-MD-BP Gator ICON Series Bag for Medium DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Gator G-ICONDJ-MD-BP Gator ICON Series Bag for Medium DJ…",
-  "metaDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. The Gator G-ICONDJ-MD-BP Gator ICON Series Bag for Medium DJ Controllers is a…",
+  "metaDescription": "DJ case or bag from Gator. Protects your DJ gear in transit. The Gator G-ICONDJ-MD-BP Gator ICON Series Bag for Medium DJ Controllers is a DJ case or bag…",
   "content": [
    {
     "h2": "Gator G-ICONDJ-MD-BP Gator ICON Series Bag for Medium DJ Controllers Overview",
-    "body": "The Gator G-ICONDJ-MD-BP Gator ICON Series Bag for Medium DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Gator G-ICONDJ-MD-BP Gator ICON Series Bag for Medium DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2846,35 +2846,35 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "sku": "gator-g-icondj-sm-bp-gator-icon-series-bag-for-small-dj-controllers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Gator G-ICONDJ-SM-BP Gator ICON Series Bag for Small DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "DJ case or bag from Gator. Protects your DJ gear in transit.",
+  "description": "The Gator G-ICONDJ-SM-BP Gator ICON Series Bag for Small DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Gator G-ICONDJ-SM-BP Gator ICON Series Bag for Small DJ…",
-  "metaDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. The Gator G-ICONDJ-SM-BP Gator ICON Series Bag for Small DJ Controllers is a…",
+  "metaDescription": "DJ case or bag from Gator. Protects your DJ gear in transit. The Gator G-ICONDJ-SM-BP Gator ICON Series Bag for Small DJ Controllers is a DJ case or bag…",
   "content": [
    {
     "h2": "Gator G-ICONDJ-SM-BP Gator ICON Series Bag for Small DJ Controllers Overview",
-    "body": "The Gator G-ICONDJ-SM-BP Gator ICON Series Bag for Small DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Gator G-ICONDJ-SM-BP Gator ICON Series Bag for Small DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2891,35 +2891,35 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "sku": "gator-g-ctrl-dj-xl-control-series-dj-case-for-x-large-dj-controllers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Gator G-CTRL-DJ-XL Control Series DJ Case for X-Large DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "DJ case or bag from Gator. Protects your DJ gear in transit.",
+  "description": "The Gator G-CTRL-DJ-XL Control Series DJ Case for X-Large DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Gator G-CTRL-DJ-XL Control Series DJ Case for X-Large DJ…",
-  "metaDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. The Gator G-CTRL-DJ-XL Control Series DJ Case for X-Large DJ Controllers is a…",
+  "metaDescription": "DJ case or bag from Gator. Protects your DJ gear in transit. The Gator G-CTRL-DJ-XL Control Series DJ Case for X-Large DJ Controllers is a DJ case or bag…",
   "content": [
    {
     "h2": "Gator G-CTRL-DJ-XL Control Series DJ Case for X-Large DJ Controllers Overview",
-    "body": "The Gator G-CTRL-DJ-XL Control Series DJ Case for X-Large DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Gator G-CTRL-DJ-XL Control Series DJ Case for X-Large DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2936,35 +2936,35 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "sku": "gator-g-ctrl-dj-lg-control-series-dj-case-for-large-dj-controllers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Gator G-CTRL-DJ-LG Control Series DJ Case for Large DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "DJ case or bag from Gator. Protects your DJ gear in transit.",
+  "description": "The Gator G-CTRL-DJ-LG Control Series DJ Case for Large DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Gator G-CTRL-DJ-LG Control Series DJ Case for Large DJ…",
-  "metaDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. The Gator G-CTRL-DJ-LG Control Series DJ Case for Large DJ Controllers is a…",
+  "metaDescription": "DJ case or bag from Gator. Protects your DJ gear in transit. The Gator G-CTRL-DJ-LG Control Series DJ Case for Large DJ Controllers is a DJ case or bag from…",
   "content": [
    {
     "h2": "Gator G-CTRL-DJ-LG Control Series DJ Case for Large DJ Controllers Overview",
-    "body": "The Gator G-CTRL-DJ-LG Control Series DJ Case for Large DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Gator G-CTRL-DJ-LG Control Series DJ Case for Large DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -2981,35 +2981,35 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "sku": "gator-g-ctrl-dj-md-control-series-dj-case-for-medium-dj-controllers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Gator G-CTRL-DJ-MD Control Series DJ Case for Medium DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "DJ case or bag from Gator. Protects your DJ gear in transit.",
+  "description": "The Gator G-CTRL-DJ-MD Control Series DJ Case for Medium DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Gator G-CTRL-DJ-MD Control Series DJ Case for Medium DJ…",
-  "metaDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. The Gator G-CTRL-DJ-MD Control Series DJ Case for Medium DJ Controllers is a…",
+  "metaDescription": "DJ case or bag from Gator. Protects your DJ gear in transit. The Gator G-CTRL-DJ-MD Control Series DJ Case for Medium DJ Controllers is a DJ case or bag…",
   "content": [
    {
     "h2": "Gator G-CTRL-DJ-MD Control Series DJ Case for Medium DJ Controllers Overview",
-    "body": "The Gator G-CTRL-DJ-MD Control Series DJ Case for Medium DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Gator G-CTRL-DJ-MD Control Series DJ Case for Medium DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -3026,35 +3026,35 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "sku": "gator-g-ctrl-dj-sm-control-series-dj-case-for-small-dj-controllers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Gator G-CTRL-DJ-SM Control Series DJ Case for Small DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "DJ case or bag from Gator. Protects your DJ gear in transit.",
+  "description": "The Gator G-CTRL-DJ-SM Control Series DJ Case for Small DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "Gator G-CTRL-DJ-SM Control Series DJ Case for Small DJ…",
-  "metaDescription": "DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. The Gator G-CTRL-DJ-SM Control Series DJ Case for Small DJ Controllers is a…",
+  "metaDescription": "DJ case or bag from Gator. Protects your DJ gear in transit. The Gator G-CTRL-DJ-SM Control Series DJ Case for Small DJ Controllers is a DJ case or bag from…",
   "content": [
    {
     "h2": "Gator G-CTRL-DJ-SM Control Series DJ Case for Small DJ Controllers Overview",
-    "body": "The Gator G-CTRL-DJ-SM Control Series DJ Case for Small DJ Controllers is a DJ accessory from Gator. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Gator G-CTRL-DJ-SM Control Series DJ Case for Small DJ Controllers is a DJ case or bag from Gator. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -3066,40 +3066,40 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "name": "UDG Creator Pioneer DDJ-FLX4 Hardcase - Black",
   "brand": "UDG",
   "category": "dj-live-sound",
-  "subcategory": "DJ Controllers & Mixers",
+  "subcategory": "DJ Headphones & Accessories",
   "price": 170,
   "sku": "udg-creator-pioneer-ddj-flx4-hardcase-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ controller or mixer from UDG. Blend tracks with hands-on controls. Black finish.",
-  "description": "The UDG Creator Pioneer DDJ-FLX4 Hardcase - Black is a DJ controller or mixer from UDG. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model. Key details from the model name: Black finish.",
+  "shortDescription": "DJ case or bag from UDG. Protects your DJ gear in transit. Black finish.",
+  "description": "The UDG Creator Pioneer DDJ-FLX4 Hardcase - Black is a DJ case or bag from UDG. Protects your DJ gear in transit. Made for the gear listed in the product name. Key details from the model name: Black finish.",
   "metaTitle": "UDG Creator Pioneer DDJ-FLX4 Hardcase - Black",
-  "metaDescription": "DJ controller or mixer from UDG. Blend tracks with hands-on controls. Black finish. The UDG Creator Pioneer DDJ-FLX4 Hardcase - Black is a DJ controller or…",
+  "metaDescription": "DJ case or bag from UDG. Protects your DJ gear in transit. Black finish. The UDG Creator Pioneer DDJ-FLX4 Hardcase - Black is a DJ case or bag from UDG.…",
   "content": [
    {
     "h2": "UDG Creator Pioneer DDJ-FLX4 Hardcase - Black Overview",
-    "body": "The UDG Creator Pioneer DDJ-FLX4 Hardcase - Black is a DJ controller or mixer from UDG. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model. Key details from the model name: Black finish."
+    "body": "The UDG Creator Pioneer DDJ-FLX4 Hardcase - Black is a DJ case or bag from UDG. Protects your DJ gear in transit. Made for the gear listed in the product name. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mix Live",
-      "body": "Blend tracks with hands-on controls."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Software Ready",
-      "body": "Works with popular DJ software or as a standalone system, depending on model."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Club Workflow",
-      "body": "Layout familiar to working DJs."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mobile DJs, club DJs and beginners."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -3111,40 +3111,40 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "name": "UDG Creator Pioneer OPUS-QUAD Hardcase - Black",
   "brand": "UDG",
   "category": "dj-live-sound",
-  "subcategory": "DJ Controllers & Mixers",
+  "subcategory": "DJ Headphones & Accessories",
   "price": 220,
   "sku": "udg-creator-pioneer-opus-quad-hardcase-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ controller or mixer from UDG. Blend tracks with hands-on controls. Black finish.",
-  "description": "The UDG Creator Pioneer OPUS-QUAD Hardcase - Black is a DJ controller or mixer from UDG. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model. Key details from the model name: Black finish.",
+  "shortDescription": "DJ case or bag from UDG. Protects your DJ gear in transit. Black finish.",
+  "description": "The UDG Creator Pioneer OPUS-QUAD Hardcase - Black is a DJ case or bag from UDG. Protects your DJ gear in transit. Made for the gear listed in the product name. Key details from the model name: Black finish.",
   "metaTitle": "UDG Creator Pioneer OPUS-QUAD Hardcase - Black",
-  "metaDescription": "DJ controller or mixer from UDG. Blend tracks with hands-on controls. Black finish. The UDG Creator Pioneer OPUS-QUAD Hardcase - Black is a DJ controller or…",
+  "metaDescription": "DJ case or bag from UDG. Protects your DJ gear in transit. Black finish. The UDG Creator Pioneer OPUS-QUAD Hardcase - Black is a DJ case or bag from UDG.…",
   "content": [
    {
     "h2": "UDG Creator Pioneer OPUS-QUAD Hardcase - Black Overview",
-    "body": "The UDG Creator Pioneer OPUS-QUAD Hardcase - Black is a DJ controller or mixer from UDG. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model. Key details from the model name: Black finish."
+    "body": "The UDG Creator Pioneer OPUS-QUAD Hardcase - Black is a DJ case or bag from UDG. Protects your DJ gear in transit. Made for the gear listed in the product name. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mix Live",
-      "body": "Blend tracks with hands-on controls."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Software Ready",
-      "body": "Works with popular DJ software or as a standalone system, depending on model."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Club Workflow",
-      "body": "Layout familiar to working DJs."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mobile DJs, club DJs and beginners."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -4280,41 +4280,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "akai-force-standalone-music-production-dj-performance-system",
   "name": "AKAI Force Standalone Music Production / DJ Performance System",
   "brand": "AKAI",
-  "category": "dj-live-sound",
-  "subcategory": "DJ Headphones & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 1804,
   "sku": "akai-force",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from AKAI. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The AKAI Force Standalone Music Production / DJ Performance System is a DJ accessory from AKAI. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "Groovebox from AKAI. Program drum patterns and grooves.",
+  "description": "The AKAI Force Standalone Music Production / DJ Performance System is a groovebox from AKAI. Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "AKAI Force Standalone Music Production / DJ Performance…",
-  "metaDescription": "DJ accessory from AKAI. Designed for cueing, carrying or setting up a DJ rig. The AKAI Force Standalone Music Production / DJ Performance System is a DJ…",
+  "metaDescription": "Groovebox from AKAI. Program drum patterns and grooves. The AKAI Force Standalone Music Production / DJ Performance System is a groovebox from AKAI. Program…",
   "content": [
    {
     "h2": "AKAI Force Standalone Music Production / DJ Performance System Overview",
-    "body": "The AKAI Force Standalone Music Production / DJ Performance System is a DJ accessory from AKAI. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The AKAI Force Standalone Music Production / DJ Performance System is a groovebox from AKAI. Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -4325,41 +4325,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "pioneer-dj-vm-80-vm-series-active-monitor-speaker-single",
   "name": "Pioneer DJ VM-80 VM Series Active Monitor Speaker (Single)",
   "brand": "Pioneer",
-  "category": "dj-live-sound",
-  "subcategory": "DJ Headphones & Accessories",
+  "category": "music-audio",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 451,
   "sku": "pioneer-dj-vm-80-vm-series-active-monitor-speaker-single",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Pioneer DJ VM-80 VM Series Active Monitor Speaker (Single) is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "Studio monitor from Pioneer. Hear your mix as it really is.",
+  "description": "The Pioneer DJ VM-80 VM Series Active Monitor Speaker (Single) is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models.",
   "metaTitle": "Pioneer DJ VM-80 VM Series Active Monitor Speaker (Single)",
-  "metaDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. The Pioneer DJ VM-80 VM Series Active Monitor Speaker (Single) is a DJ…",
+  "metaDescription": "Studio monitor from Pioneer. Hear your mix as it really is. The Pioneer DJ VM-80 VM Series Active Monitor Speaker (Single) is a studio monitor from Pioneer.…",
   "content": [
    {
     "h2": "Pioneer DJ VM-80 VM Series Active Monitor Speaker Overview",
-    "body": "The Pioneer DJ VM-80 VM Series Active Monitor Speaker (Single) is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Pioneer DJ VM-80 VM Series Active Monitor Speaker (Single) is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -4370,41 +4370,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "pioneer-dj-vm-70-vm-series-active-monitor-speaker-single",
   "name": "Pioneer DJ VM-70 VM Series Active Monitor Speaker (Single)",
   "brand": "Pioneer",
-  "category": "dj-live-sound",
-  "subcategory": "DJ Headphones & Accessories",
+  "category": "music-audio",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 356,
   "sku": "pioneer-dj-vm-70-vm-series-active-monitor-speaker-single",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Pioneer DJ VM-70 VM Series Active Monitor Speaker (Single) is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "Studio monitor from Pioneer. Hear your mix as it really is.",
+  "description": "The Pioneer DJ VM-70 VM Series Active Monitor Speaker (Single) is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models.",
   "metaTitle": "Pioneer DJ VM-70 VM Series Active Monitor Speaker (Single)",
-  "metaDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. The Pioneer DJ VM-70 VM Series Active Monitor Speaker (Single) is a DJ…",
+  "metaDescription": "Studio monitor from Pioneer. Hear your mix as it really is. The Pioneer DJ VM-70 VM Series Active Monitor Speaker (Single) is a studio monitor from Pioneer.…",
   "content": [
    {
     "h2": "Pioneer DJ VM-70 VM Series Active Monitor Speaker Overview",
-    "body": "The Pioneer DJ VM-70 VM Series Active Monitor Speaker (Single) is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Pioneer DJ VM-70 VM Series Active Monitor Speaker (Single) is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -4415,41 +4415,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "pioneer-dj-vm-50-vm-series-active-monitor-speaker-single",
   "name": "Pioneer DJ VM-50 VM Series Active Monitor Speaker (Single)",
   "brand": "Pioneer",
-  "category": "dj-live-sound",
-  "subcategory": "DJ Headphones & Accessories",
+  "category": "music-audio",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 261,
   "sku": "pioneer-dj-vm-50-vm-series-active-monitor-speaker-single",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig.",
-  "description": "The Pioneer DJ VM-50 VM Series Active Monitor Speaker (Single) is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel.",
+  "shortDescription": "Studio monitor from Pioneer. Hear your mix as it really is.",
+  "description": "The Pioneer DJ VM-50 VM Series Active Monitor Speaker (Single) is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models.",
   "metaTitle": "Pioneer DJ VM-50 VM Series Active Monitor Speaker (Single)",
-  "metaDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. The Pioneer DJ VM-50 VM Series Active Monitor Speaker (Single) is a DJ…",
+  "metaDescription": "Studio monitor from Pioneer. Hear your mix as it really is. The Pioneer DJ VM-50 VM Series Active Monitor Speaker (Single) is a studio monitor from Pioneer.…",
   "content": [
    {
     "h2": "Pioneer DJ VM-50 VM Series Active Monitor Speaker Overview",
-    "body": "The Pioneer DJ VM-50 VM Series Active Monitor Speaker (Single) is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel."
+    "body": "The Pioneer DJ VM-50 VM Series Active Monitor Speaker (Single) is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for DJs",
-      "body": "Designed for cueing, carrying or setting up a DJ rig."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -4460,41 +4460,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "audio-technica-sp3x-compact-bookshelf-speakers",
   "name": "Audio Technica SP3x Compact Bookshelf Speakers",
   "brand": "Audio Technica",
-  "category": "dj-live-sound",
-  "subcategory": "Live Sound Accessories",
+  "category": "music-audio",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 299,
   "sku": "audio-technica-sp3x-compact-bookshelf-speakers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound accessory from Audio Technica. Fills a gap in a live sound setup.",
-  "description": "The Audio Technica SP3x Compact Bookshelf Speakers is a live sound accessory from Audio Technica. Fills a gap in a live sound setup. Built for regular gigs.",
+  "shortDescription": "Studio monitor from Audio Technica. Hear your mix as it really is.",
+  "description": "The Audio Technica SP3x Compact Bookshelf Speakers is a studio monitor from Audio Technica. Hear your mix as it really is. Built-in amplification on powered models.",
   "metaTitle": "Audio Technica SP3x Compact Bookshelf Speakers",
-  "metaDescription": "Live sound accessory from Audio Technica. Fills a gap in a live sound setup. The Audio Technica SP3x Compact Bookshelf Speakers is a live sound accessory…",
+  "metaDescription": "Studio monitor from Audio Technica. Hear your mix as it really is. The Audio Technica SP3x Compact Bookshelf Speakers is a studio monitor from Audio…",
   "content": [
    {
     "h2": "Audio Technica SP3x Compact Bookshelf Speakers Overview",
-    "body": "The Audio Technica SP3x Compact Bookshelf Speakers is a live sound accessory from Audio Technica. Fills a gap in a live sound setup. Built for regular gigs."
+    "body": "The Audio Technica SP3x Compact Bookshelf Speakers is a studio monitor from Audio Technica. Hear your mix as it really is. Built-in amplification on powered models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete the Rig",
-      "body": "Fills a gap in a live sound setup."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular gigs."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday sound-engineering need."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For engineers, bands and venues."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -4505,20 +4505,20 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "pioneer-dj-dm-50d-5in-desktop-monitor-system-white",
   "name": "Pioneer DJ DM-50D 5in Desktop Monitor System - White",
   "brand": "Pioneer",
-  "category": "dj-live-sound",
-  "subcategory": "DJ Headphones & Accessories",
+  "category": "music-audio",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 348,
   "sku": "pioneer-dj-dm-50d-5-desktop-monitor-system-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. 5-inch size, White finish.",
-  "description": "The Pioneer DJ DM-50D 5in Desktop Monitor System - White is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel. Key details from the model name: 5-inch size, White finish.",
+  "shortDescription": "Studio monitor from Pioneer. Hear your mix as it really is. 5-inch size, White finish.",
+  "description": "The Pioneer DJ DM-50D 5in Desktop Monitor System - White is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 5-inch size, White finish.",
   "metaTitle": "Pioneer DJ DM-50D 5in Desktop Monitor System - White",
-  "metaDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. 5-inch size, White finish. The Pioneer DJ DM-50D 5in Desktop Monitor System…",
+  "metaDescription": "Studio monitor from Pioneer. Hear your mix as it really is. 5-inch size, White finish. The Pioneer DJ DM-50D 5in Desktop Monitor System - White is a studio…",
   "content": [
    {
     "h2": "Pioneer DJ DM-50D 5in Desktop Monitor System - White Overview",
-    "body": "The Pioneer DJ DM-50D 5in Desktop Monitor System - White is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel. Key details from the model name: 5-inch size, White finish."
+    "body": "The Pioneer DJ DM-50D 5in Desktop Monitor System - White is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 5-inch size, White finish."
    },
    {
     "h2": "Key Features",
@@ -4528,18 +4528,18 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
       "body": "5-inch size, White finish."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -4550,20 +4550,20 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "pioneer-dj-dm-50d-5in-desktop-monitor-system-black",
   "name": "Pioneer DJ DM-50D 5in Desktop Monitor System - Black",
   "brand": "Pioneer",
-  "category": "dj-live-sound",
-  "subcategory": "DJ Headphones & Accessories",
+  "category": "music-audio",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 348,
   "sku": "pioneer-dj-dm-50d-5-desktop-monitor-system-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. 5-inch size, Black finish.",
-  "description": "The Pioneer DJ DM-50D 5in Desktop Monitor System - Black is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel. Key details from the model name: 5-inch size, Black finish.",
+  "shortDescription": "Studio monitor from Pioneer. Hear your mix as it really is. 5-inch size, Black finish.",
+  "description": "The Pioneer DJ DM-50D 5in Desktop Monitor System - Black is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 5-inch size, Black finish.",
   "metaTitle": "Pioneer DJ DM-50D 5in Desktop Monitor System - Black",
-  "metaDescription": "DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. 5-inch size, Black finish. The Pioneer DJ DM-50D 5in Desktop Monitor System…",
+  "metaDescription": "Studio monitor from Pioneer. Hear your mix as it really is. 5-inch size, Black finish. The Pioneer DJ DM-50D 5in Desktop Monitor System - Black is a studio…",
   "content": [
    {
     "h2": "Pioneer DJ DM-50D 5in Desktop Monitor System - Black Overview",
-    "body": "The Pioneer DJ DM-50D 5in Desktop Monitor System - Black is a DJ accessory from Pioneer. Designed for cueing, carrying or setting up a DJ rig. Built for clubs and travel. Key details from the model name: 5-inch size, Black finish."
+    "body": "The Pioneer DJ DM-50D 5in Desktop Monitor System - Black is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 5-inch size, Black finish."
    },
    {
     "h2": "Key Features",
@@ -4573,18 +4573,18 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
       "body": "5-inch size, Black finish."
      },
      {
-      "h3": "Durable",
-      "body": "Built for clubs and travel."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday DJ need."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For working and aspiring DJs."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -4640,41 +4640,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "behringer-ms16-multimedia-speakers",
   "name": "Behringer MS16 Multimedia Speakers",
   "brand": "Behringer",
-  "category": "dj-live-sound",
-  "subcategory": "Live Sound Accessories",
+  "category": "music-audio",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 198,
   "sku": "behringer-ms16-multimedia-speakers-pair",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound accessory from Behringer. Fills a gap in a live sound setup.",
-  "description": "The Behringer MS16 Multimedia Speakers is a live sound accessory from Behringer. Fills a gap in a live sound setup. Built for regular gigs.",
+  "shortDescription": "Studio monitor from Behringer. Hear your mix as it really is.",
+  "description": "The Behringer MS16 Multimedia Speakers is a studio monitor from Behringer. Hear your mix as it really is. Built-in amplification on powered models.",
   "metaTitle": "Behringer MS16 Multimedia Speakers",
-  "metaDescription": "Live sound accessory from Behringer. Fills a gap in a live sound setup. The Behringer MS16 Multimedia Speakers is a live sound accessory from Behringer.…",
+  "metaDescription": "Studio monitor from Behringer. Hear your mix as it really is. The Behringer MS16 Multimedia Speakers is a studio monitor from Behringer. Hear your mix as it…",
   "content": [
    {
     "h2": "Behringer MS16 Multimedia Speakers Overview",
-    "body": "The Behringer MS16 Multimedia Speakers is a live sound accessory from Behringer. Fills a gap in a live sound setup. Built for regular gigs."
+    "body": "The Behringer MS16 Multimedia Speakers is a studio monitor from Behringer. Hear your mix as it really is. Built-in amplification on powered models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete the Rig",
-      "body": "Fills a gap in a live sound setup."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular gigs."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday sound-engineering need."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For engineers, bands and venues."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -5613,7 +5613,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -6153,7 +6153,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -6198,7 +6198,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -6333,7 +6333,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -6513,7 +6513,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -6828,7 +6828,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -7638,7 +7638,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -7683,7 +7683,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -11148,7 +11148,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -11643,7 +11643,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Stage Ready",
-      "body": "Built for performance."
+      "body": "Backed by local warranty and support."
      }
     ]
    },
@@ -12695,41 +12695,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "audix-adx-scx25amp-matched-pair-of-scx25a-condensers",
   "name": "Audix ADX-SCX25AMP Matched Pair of SCX25A Condensers",
   "brand": "Audix",
-  "category": "dj-live-sound",
-  "subcategory": "Live Sound Accessories",
+  "category": "music-audio",
+  "subcategory": "Studio Condenser & Ribbon Mics",
   "price": 3039,
   "sku": "audix-adx-scx25amp-matched-pair-of-scx25a-condensers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound accessory from Audix. Fills a gap in a live sound setup.",
-  "description": "The Audix ADX-SCX25AMP Matched Pair of SCX25A Condensers is a live sound accessory from Audix. Fills a gap in a live sound setup. Built for regular gigs.",
+  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments.",
+  "description": "The Audix ADX-SCX25AMP Matched Pair of SCX25A Condensers is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
   "metaTitle": "Audix ADX-SCX25AMP Matched Pair of SCX25A Condensers",
-  "metaDescription": "Live sound accessory from Audix. Fills a gap in a live sound setup. The Audix ADX-SCX25AMP Matched Pair of SCX25A Condensers is a live sound accessory from…",
+  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. The Audix ADX-SCX25AMP Matched Pair of SCX25A Condensers is a studio microphone…",
   "content": [
    {
     "h2": "Audix ADX-SCX25AMP Matched Pair of SCX25A Condensers Overview",
-    "body": "The Audix ADX-SCX25AMP Matched Pair of SCX25A Condensers is a live sound accessory from Audix. Fills a gap in a live sound setup. Built for regular gigs."
+    "body": "The Audix ADX-SCX25AMP Matched Pair of SCX25A Condensers is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete the Rig",
-      "body": "Fills a gap in a live sound setup."
+      "h3": "Detailed Sound",
+      "body": "Captures the nuance of vocals and instruments."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular gigs."
+      "h3": "Studio Performance",
+      "body": "Designed for recording in treated rooms."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday sound-engineering need."
+      "h3": "Versatile",
+      "body": "Vocals, voice-over and instruments."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For engineers, bands and venues."
+    "body": "For home studios, commercial studios and voice-over."
    }
   ],
   "images": [
@@ -12740,41 +12740,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "behringer-flow-4v-field-recorder",
   "name": "Behringer FLOW 4V Field Recorder",
   "brand": "Behringer",
-  "category": "dj-live-sound",
-  "subcategory": "Live Sound Accessories",
+  "category": "music-audio",
+  "subcategory": "Recorders & Mixers",
   "price": 521,
   "sku": "behringer-flow-4v-field-recorder",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound accessory from Behringer. Fills a gap in a live sound setup.",
-  "description": "The Behringer FLOW 4V Field Recorder is a live sound accessory from Behringer. Fills a gap in a live sound setup. Built for regular gigs.",
+  "shortDescription": "Recorder or mixer from Behringer. Record and blend audio sources.",
+  "description": "The Behringer FLOW 4V Field Recorder is a recorder or mixer from Behringer. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "Behringer FLOW 4V Field Recorder",
-  "metaDescription": "Live sound accessory from Behringer. Fills a gap in a live sound setup. The Behringer FLOW 4V Field Recorder is a live sound accessory from Behringer. Fills…",
+  "metaDescription": "Recorder or mixer from Behringer. Record and blend audio sources. The Behringer FLOW 4V Field Recorder is a recorder or mixer from Behringer. Record and…",
   "content": [
    {
     "h2": "Behringer FLOW 4V Field Recorder Overview",
-    "body": "The Behringer FLOW 4V Field Recorder is a live sound accessory from Behringer. Fills a gap in a live sound setup. Built for regular gigs."
+    "body": "The Behringer FLOW 4V Field Recorder is a recorder or mixer from Behringer. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete the Rig",
-      "body": "Fills a gap in a live sound setup."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular gigs."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday sound-engineering need."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For engineers, bands and venues."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -12830,41 +12830,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "boss-gcs5-gigcaster-5-audio-streaming-mixer",
   "name": "Boss GCS5 Gigcaster 5 Audio Streaming Mixer",
   "brand": "Boss",
-  "category": "dj-live-sound",
-  "subcategory": "Live Mixers",
+  "category": "music-audio",
+  "subcategory": "Recorders & Mixers",
   "price": 644,
   "sku": "boss-gcs5-gigcaster-5-audio-streaming-mixer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound mixer from Boss. Mix microphones and instruments for an audience.",
-  "description": "The Boss GCS5 Gigcaster 5 Audio Streaming Mixer is a live sound mixer from Boss. Mix microphones and instruments for an audience. Shape the sound of every channel.",
+  "shortDescription": "Recorder or mixer from Boss. Record and blend audio sources.",
+  "description": "The Boss GCS5 Gigcaster 5 Audio Streaming Mixer is a recorder or mixer from Boss. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "Boss GCS5 Gigcaster 5 Audio Streaming Mixer",
-  "metaDescription": "Live sound mixer from Boss. Mix microphones and instruments for an audience. The Boss GCS5 Gigcaster 5 Audio Streaming Mixer is a live sound mixer from…",
+  "metaDescription": "Recorder or mixer from Boss. Record and blend audio sources. The Boss GCS5 Gigcaster 5 Audio Streaming Mixer is a recorder or mixer from Boss. Record and…",
   "content": [
    {
     "h2": "Boss GCS5 Gigcaster 5 Audio Streaming Mixer Overview",
-    "body": "The Boss GCS5 Gigcaster 5 Audio Streaming Mixer is a live sound mixer from Boss. Mix microphones and instruments for an audience. Shape the sound of every channel."
+    "body": "The Boss GCS5 Gigcaster 5 Audio Streaming Mixer is a recorder or mixer from Boss. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Multiple Inputs",
-      "body": "Mix microphones and instruments for an audience."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Effects and EQ",
-      "body": "Shape the sound of every channel."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Recording Options",
-      "body": "USB recording on many models."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For bands, churches, venues and events."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -12875,41 +12875,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "boss-gcs8-gigcaster-8-audio-streaming-mixer",
   "name": "Boss GCS8 Gigcaster 8 Audio Streaming Mixer",
   "brand": "Boss",
-  "category": "dj-live-sound",
-  "subcategory": "Live Mixers",
+  "category": "music-audio",
+  "subcategory": "Recorders & Mixers",
   "price": 970,
   "sku": "boss-gcs8-gigcaster-8-audio-streaming-mixer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound mixer from Boss. Mix microphones and instruments for an audience.",
-  "description": "The Boss GCS8 Gigcaster 8 Audio Streaming Mixer is a live sound mixer from Boss. Mix microphones and instruments for an audience. Shape the sound of every channel.",
+  "shortDescription": "Recorder or mixer from Boss. Record and blend audio sources.",
+  "description": "The Boss GCS8 Gigcaster 8 Audio Streaming Mixer is a recorder or mixer from Boss. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "Boss GCS8 Gigcaster 8 Audio Streaming Mixer",
-  "metaDescription": "Live sound mixer from Boss. Mix microphones and instruments for an audience. The Boss GCS8 Gigcaster 8 Audio Streaming Mixer is a live sound mixer from…",
+  "metaDescription": "Recorder or mixer from Boss. Record and blend audio sources. The Boss GCS8 Gigcaster 8 Audio Streaming Mixer is a recorder or mixer from Boss. Record and…",
   "content": [
    {
     "h2": "Boss GCS8 Gigcaster 8 Audio Streaming Mixer Overview",
-    "body": "The Boss GCS8 Gigcaster 8 Audio Streaming Mixer is a live sound mixer from Boss. Mix microphones and instruments for an audience. Shape the sound of every channel."
+    "body": "The Boss GCS8 Gigcaster 8 Audio Streaming Mixer is a recorder or mixer from Boss. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Multiple Inputs",
-      "body": "Mix microphones and instruments for an audience."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Effects and EQ",
-      "body": "Shape the sound of every channel."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Recording Options",
-      "body": "USB recording on many models."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For bands, churches, venues and events."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -12920,41 +12920,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "nux-nu-x-nxb6-digital-2-4ghz-wireless-system-for-saxophone",
   "name": "NUX NU-X NXB6 Digital 2.4GHz Wireless System for Saxophone",
   "brand": "NUX",
-  "category": "dj-live-sound",
-  "subcategory": "Live Sound Accessories",
+  "category": "music-audio",
+  "subcategory": "Wireless Systems",
   "price": 308,
   "sku": "nux-nxb6-digital-2-4ghz-wireless-system-for-saxophone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound accessory from NUX. Fills a gap in a live sound setup.",
-  "description": "The NUX NU-X NXB6 Digital 2.4GHz Wireless System for Saxophone is a live sound accessory from NUX. Fills a gap in a live sound setup. Built for regular gigs.",
+  "shortDescription": "Wireless microphone system from NUX. Record without cables between talent and camera.",
+  "description": "The NUX NU-X NXB6 Digital 2.4GHz Wireless System for Saxophone is a wireless microphone system from NUX. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "NUX NU-X NXB6 Digital 2.4GHz Wireless System for Saxophone",
-  "metaDescription": "Live sound accessory from NUX. Fills a gap in a live sound setup. The NUX NU-X NXB6 Digital 2.4GHz Wireless System for Saxophone is a live sound accessory…",
+  "metaDescription": "Wireless microphone system from NUX. Record without cables between talent and camera. The NUX NU-X NXB6 Digital 2.4GHz Wireless System for Saxophone is a…",
   "content": [
    {
     "h2": "NUX NU-X NXB6 Digital 2.4GHz Wireless System for Saxophone Overview",
-    "body": "The NUX NU-X NXB6 Digital 2.4GHz Wireless System for Saxophone is a live sound accessory from NUX. Fills a gap in a live sound setup. Built for regular gigs."
+    "body": "The NUX NU-X NXB6 Digital 2.4GHz Wireless System for Saxophone is a wireless microphone system from NUX. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete the Rig",
-      "body": "Fills a gap in a live sound setup."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular gigs."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday sound-engineering need."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For engineers, bands and venues."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -12965,41 +12965,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "onstage-mbs7500-microphone-boom-arm",
   "name": "OnStage MBS7500 Microphone Boom Arm",
   "brand": "On Stage",
-  "category": "dj-live-sound",
-  "subcategory": "Live Sound Accessories",
+  "category": "music-audio",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 171,
   "sku": "onstage-mbs7500-microphone-boom-arm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound accessory from On Stage. Fills a gap in a live sound setup.",
-  "description": "The OnStage MBS7500 Microphone Boom Arm is a live sound accessory from On Stage. Fills a gap in a live sound setup. Built for regular gigs.",
+  "shortDescription": "Studio accessory from On Stage. Positions mics and speakers or treats the room for better sound.",
+  "description": "The OnStage MBS7500 Microphone Boom Arm is a studio accessory from On Stage. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "OnStage MBS7500 Microphone Boom Arm",
-  "metaDescription": "Live sound accessory from On Stage. Fills a gap in a live sound setup. The OnStage MBS7500 Microphone Boom Arm is a live sound accessory from On Stage.…",
+  "metaDescription": "Studio accessory from On Stage. Positions mics and speakers or treats the room for better sound. The OnStage MBS7500 Microphone Boom Arm is a studio…",
   "content": [
    {
     "h2": "OnStage MBS7500 Microphone Boom Arm Overview",
-    "body": "The OnStage MBS7500 Microphone Boom Arm is a live sound accessory from On Stage. Fills a gap in a live sound setup. Built for regular gigs."
+    "body": "The OnStage MBS7500 Microphone Boom Arm is a studio accessory from On Stage. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete the Rig",
-      "body": "Fills a gap in a live sound setup."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular gigs."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday sound-engineering need."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For engineers, bands and venues."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -13010,41 +13010,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "universal-audio-sp-1-standard-pencil-microphone-pair",
   "name": "Universal Audio SP-1 Standard Pencil Microphone - Pair",
   "brand": "Universal Audio",
-  "category": "dj-live-sound",
-  "subcategory": "Live Sound Accessories",
+  "category": "music-audio",
+  "subcategory": "Studio Condenser & Ribbon Mics",
   "price": 662,
   "sku": "universal-audio-sp-1-standard-pencil-microphone-pair",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Live sound accessory from Universal Audio. Fills a gap in a live sound setup. Pair finish.",
-  "description": "The Universal Audio SP-1 Standard Pencil Microphone - Pair is a live sound accessory from Universal Audio. Fills a gap in a live sound setup. Built for regular gigs. Key details from the model name: Pair finish.",
+  "shortDescription": "Studio microphone from Universal Audio. Captures the nuance of vocals and instruments. Pair finish.",
+  "description": "The Universal Audio SP-1 Standard Pencil Microphone - Pair is a studio microphone from Universal Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: Pair finish.",
   "metaTitle": "Universal Audio SP-1 Standard Pencil Microphone - Pair",
-  "metaDescription": "Live sound accessory from Universal Audio. Fills a gap in a live sound setup. Pair finish. The Universal Audio SP-1 Standard Pencil Microphone - Pair is a…",
+  "metaDescription": "Studio microphone from Universal Audio. Captures the nuance of vocals and instruments. Pair finish. The Universal Audio SP-1 Standard Pencil Microphone -…",
   "content": [
    {
     "h2": "Universal Audio SP-1 Standard Pencil Microphone - Pair Overview",
-    "body": "The Universal Audio SP-1 Standard Pencil Microphone - Pair is a live sound accessory from Universal Audio. Fills a gap in a live sound setup. Built for regular gigs. Key details from the model name: Pair finish."
+    "body": "The Universal Audio SP-1 Standard Pencil Microphone - Pair is a studio microphone from Universal Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: Pair finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete the Rig",
-      "body": "Fills a gap in a live sound setup."
+      "h3": "Detailed Sound",
+      "body": "Captures the nuance of vocals and instruments."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular gigs."
+      "h3": "Studio Performance",
+      "body": "Designed for recording in treated rooms."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday sound-engineering need."
+      "h3": "Versatile",
+      "body": "Vocals, voice-over and instruments."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For engineers, bands and venues."
+    "body": "For home studios, commercial studios and voice-over."
    }
   ],
   "images": [
@@ -14945,41 +14945,41 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "k-and-m-21435-adjustable-speaker-stand-black",
   "name": "K&M 21435 Adjustable Speaker Stand (Black)",
   "brand": "K&M",
-  "category": "dj-live-sound",
-  "subcategory": "PA Speakers & Subwoofers",
+  "category": "music-audio",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 228,
   "sku": "k-m-21435-adjustable-speaker-stand-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "PA speaker from K&M. Delivers music and voice to an audience.",
-  "description": "The K&M 21435 Adjustable Speaker Stand (Black) is a PA speaker from K&M. Delivers music and voice to an audience. As listed in the product name.",
+  "shortDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound.",
+  "description": "The K&M 21435 Adjustable Speaker Stand (Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "K&M 21435 Adjustable Speaker Stand (Black)",
-  "metaDescription": "PA speaker from K&M. Delivers music and voice to an audience. The K&M 21435 Adjustable Speaker Stand (Black) is a PA speaker from K&M. Delivers music and…",
+  "metaDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound. The K&M 21435 Adjustable Speaker Stand (Black) is a studio…",
   "content": [
    {
     "h2": "K&M 21435 Adjustable Speaker Stand Overview",
-    "body": "The K&M 21435 Adjustable Speaker Stand (Black) is a PA speaker from K&M. Delivers music and voice to an audience. As listed in the product name."
+    "body": "The K&M 21435 Adjustable Speaker Stand (Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Projection",
-      "body": "Delivers music and voice to an audience."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Powered or Passive",
-      "body": "As listed in the product name."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Event Ready",
-      "body": "For bands, DJs, venues and functions."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live music, events, worship and functions."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -15080,20 +15080,20 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "slug": "stylus-352-1in-24mm-x-25m-console-camera-cloth-tape-black",
   "name": "Stylus 352 1\" (24mm x 25m) Console/Camera Cloth Tape - Black",
   "brand": "Stylus Tapes",
-  "category": "dj-live-sound",
-  "subcategory": "Turntables & Media Players",
+  "category": "video",
+  "subcategory": "Rigs & Wireless Video",
   "price": 6.17,
   "sku": "stylus-352-1-24mm-x-25m-console-camera-cloth-tape-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "DJ deck or media player from Stylus Tapes. Spin vinyl or digital files. 1-inch size, Black finish.",
-  "description": "The Stylus 352 1\" (24mm x 25m) Console/Camera Cloth Tape - Black is a DJ deck or media player from Stylus Tapes. Spin vinyl or digital files. Pitch and control for mixing, depending on model. Key details from the model name: 1-inch size, Black finish.",
+  "shortDescription": "Production accessory from Stylus Tapes. Supports a professional video workflow. 1-inch size, Black finish.",
+  "description": "The Stylus 352 1\" (24mm x 25m) Console/Camera Cloth Tape - Black is a production accessory from Stylus Tapes. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 1-inch size, Black finish.",
   "metaTitle": "Stylus 352 1\" (24mm x 25m) Console/Camera Cloth Tape - Black",
-  "metaDescription": "DJ deck or media player from Stylus Tapes. Spin vinyl or digital files. 1-inch size, Black finish. The Stylus 352 1\" (24mm x 25m) Console/Camera Cloth Tape…",
+  "metaDescription": "Production accessory from Stylus Tapes. Supports a professional video workflow. 1-inch size, Black finish. The Stylus 352 1\" (24mm x 25m) Console/Camera…",
   "content": [
    {
     "h2": "Stylus 352 1\" (24mm x 25m) Console/Camera Cloth Tape - Black Overview",
-    "body": "The Stylus 352 1\" (24mm x 25m) Console/Camera Cloth Tape - Black is a DJ deck or media player from Stylus Tapes. Spin vinyl or digital files. Pitch and control for mixing, depending on model. Key details from the model name: 1-inch size, Black finish."
+    "body": "The Stylus 352 1\" (24mm x 25m) Console/Camera Cloth Tape - Black is a production accessory from Stylus Tapes. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 1-inch size, Black finish."
    },
    {
     "h2": "Key Features",
@@ -15103,18 +15103,18 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
       "body": "1-inch size, Black finish."
      },
      {
-      "h3": "DJ Performance",
-      "body": "Pitch and control for mixing, depending on model."
+      "h3": "Fit as Listed",
+      "body": "Designed for the system listed in the name."
      },
      {
-      "h3": "Solid Build",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For DJs, collectors and venues."
+    "body": "For film, broadcast and live production."
    }
   ],
   "images": [

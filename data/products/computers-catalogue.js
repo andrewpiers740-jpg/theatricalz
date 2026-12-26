@@ -2674,35 +2674,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 379,
     "sku": "sandisk-128gb-extreme-pro-uhs-ii-sdxc-memory-card",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk 128GB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk 128GB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk 128GB Extreme PRO UHS-II SDXC Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk 128GB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk 128GB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk.…",
     "content": [
       {
         "h2": "SanDisk 128GB Extreme PRO UHS-II SDXC Memory Card Overview",
-        "body": "The SanDisk 128GB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk 128GB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -2948,35 +2948,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 60,
     "sku": "sandisk-extreme-pro-cfexpress-card-reader",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme PRO USB-C CFexpress Type B Card Reader is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card reader from Sandisk. Transfer cards quickly.",
+    "description": "The SanDisk Extreme PRO USB-C CFexpress Type B Card Reader is a memory card reader from Sandisk. Transfer cards quickly. Plug into laptops and desktops.",
     "metaTitle": "SanDisk Extreme PRO USB-C CFexpress Type B Card Reader",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme PRO USB-C CFexpress Type B Card Reader is a solid-state drive from Sandisk.…",
+    "metaDescription": "Memory card reader from Sandisk. Transfer cards quickly. The SanDisk Extreme PRO USB-C CFexpress Type B Card Reader is a memory card reader from Sandisk.…",
     "content": [
       {
         "h2": "SanDisk Extreme PRO USB-C CFexpress Type B Card Reader Overview",
-        "body": "The SanDisk Extreme PRO USB-C CFexpress Type B Card Reader is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme PRO USB-C CFexpress Type B Card Reader is a memory card reader from Sandisk. Transfer cards quickly. Plug into laptops and desktops."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "Fast Offloads",
+            "body": "Transfer cards quickly."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "USB Connectivity",
+            "body": "Plug into laptops and desktops."
           },
           {
             "h3": "Compact",
-            "body": "Easy to carry or install."
+            "body": "Travel friendly."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photographers and filmmakers."
       }
     ],
     "images": [
@@ -3039,35 +3039,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 604,
     "sku": "sandisk-extreme-pro-cfast-2-0-256gb-525mb-s-memory-card",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme Pro 256GB CFAST 2.0 Card 525MB/s is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk Extreme Pro 256GB CFAST 2.0 Card 525MB/s is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk Extreme PRO 256GB CFast 2.0 525MB/s Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme Pro 256GB CFAST 2.0 Card 525MB/s is a solid-state drive from Sandisk. Move…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk Extreme Pro 256GB CFAST 2.0 Card 525MB/s is a memory card from Sandisk. Built for…",
     "content": [
       {
         "h2": "SanDisk Extreme PRO 256GB CFast 2.0 525MB/s Memory Card Overview",
-        "body": "The SanDisk Extreme Pro 256GB CFAST 2.0 Card 525MB/s is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme Pro 256GB CFAST 2.0 Card 525MB/s is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -3084,35 +3084,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 571,
     "sku": "sandisk-256gb-extreme-pro-cfast-2-0-memory-card",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk 256GB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk 256GB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk 256GB Extreme PRO CFast 2.0 Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk 256GB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk 256GB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk.…",
     "content": [
       {
         "h2": "SanDisk 256GB Extreme PRO CFast 2.0 Memory Card Overview",
-        "body": "The SanDisk 256GB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk 256GB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -3904,35 +3904,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 997,
     "sku": "sandisk-extreme-pro-sdxc-1tb-280-100mb-s-memory-card",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme Pro SDXC 1TB 280/100MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk Extreme Pro SDXC 1TB 280/100MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk Extreme Pro SDXC 1TB 280/100MB/s Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme Pro SDXC 1TB 280/100MB/s Memory Card is a solid-state drive from Sandisk. Move…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk Extreme Pro SDXC 1TB 280/100MB/s Memory Card is a memory card from Sandisk. Built…",
     "content": [
       {
         "h2": "SanDisk Extreme Pro SDXC 1TB 280/100MB/s Memory Card Overview",
-        "body": "The SanDisk Extreme Pro SDXC 1TB 280/100MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme Pro SDXC 1TB 280/100MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4042,35 +4042,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 913,
     "sku": "sandisk-512gb-extreme-pro-cfexpress-card-type-b",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk 512GB Extreme PRO CFexpress Card Type B is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk 512GB Extreme PRO CFexpress Card Type B is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk 512GB Extreme PRO CFexpress Card Type B",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk 512GB Extreme PRO CFexpress Card Type B is a solid-state drive from Sandisk. Move…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk 512GB Extreme PRO CFexpress Card Type B is a memory card from Sandisk. Built for…",
     "content": [
       {
         "h2": "SanDisk 512GB Extreme PRO CFexpress Card Type B Overview",
-        "body": "The SanDisk 512GB Extreme PRO CFexpress Card Type B is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk 512GB Extreme PRO CFexpress Card Type B is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4178,35 +4178,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 858,
     "sku": "sandisk-extreme-pro-sdxc-512gb",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme Pro SDXC 512GB 300/300MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk Extreme Pro SDXC 512GB 300/300MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk Extreme Pro SDXC 512GB 300/300MB/s Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme Pro SDXC 512GB 300/300MB/s Memory Card is a solid-state drive from Sandisk.…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk Extreme Pro SDXC 512GB 300/300MB/s Memory Card is a memory card from Sandisk.…",
     "content": [
       {
         "h2": "SanDisk Extreme Pro SDXC 512GB 300/300MB/s Memory Card Overview",
-        "body": "The SanDisk Extreme Pro SDXC 512GB 300/300MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme Pro SDXC 512GB 300/300MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4269,35 +4269,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 683,
     "sku": "sandisk-extreme-pro-cfexpress-card-type-b-512g-1700mb-s-r-1400mb-s-w",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme Pro CFexpress Card Type B 512GB 1700MB/s r 1400MB/S W is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk Extreme Pro CFexpress Card Type B 512GB 1700MB/s r 1400MB/S W is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk Extreme Pro CFexpress Card Type B 512GB 1700MB/s r…",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme Pro CFexpress Card Type B 512GB 1700MB/s r 1400MB/S W is a solid-state drive…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk Extreme Pro CFexpress Card Type B 512GB 1700MB/s r 1400MB/S W is a memory card…",
     "content": [
       {
         "h2": "SanDisk Extreme Pro CFexpress Card Type B 512GB 1700MB/s r 1400MB/S W Overview",
-        "body": "The SanDisk Extreme Pro CFexpress Card Type B 512GB 1700MB/s r 1400MB/S W is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme Pro CFexpress Card Type B 512GB 1700MB/s r 1400MB/S W is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4315,35 +4315,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 648,
     "sku": "sandisk-400gb-extreme-pro-cfexpress-4-0-type-b-memory-card",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk 400GB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk 400GB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk 400GB Extreme PRO CFexpress 4.0 Type B Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk 400GB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk 400GB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk.…",
     "content": [
       {
         "h2": "SanDisk 400GB Extreme PRO CFexpress 4.0 Type B Memory Card Overview",
-        "body": "The SanDisk 400GB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk 400GB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4361,35 +4361,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 632,
     "sku": "sandisk-1tb-extreme-pro-uhs-i-microsdxc-memory-card-with-sd-adapter",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk 1TB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk 1TB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk 1TB Extreme PRO UHS-I microSDXC Memory Card with…",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk 1TB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from Sandisk.…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk 1TB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk.…",
     "content": [
       {
         "h2": "SanDisk 1TB Extreme PRO UHS-I microSDXC Memory Card with SD Adapter Overview",
-        "body": "The SanDisk 1TB Extreme PRO CFexpress 4.0 Type B Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk 1TB Extreme PRO CFexpress 4.0 Type B Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4406,35 +4406,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 588,
     "sku": "sandisk-extreme-pro-sdxc-1tb-200mb-s-memory-card",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme PRO SDXC 1TB 200MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk Extreme PRO SDXC 1TB 200MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk Extreme PRO SDXC 1TB 200MB/s Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme PRO SDXC 1TB 200MB/s Memory Card is a solid-state drive from Sandisk. Move…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk Extreme PRO SDXC 1TB 200MB/s Memory Card is a memory card from Sandisk. Built for…",
     "content": [
       {
         "h2": "SanDisk Extreme PRO SDXC 1TB 200MB/s Memory Card Overview",
-        "body": "The SanDisk Extreme PRO SDXC 1TB 200MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme PRO SDXC 1TB 200MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4451,35 +4451,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 569,
     "sku": "sandisk-extreme-pro-sdxc-512gb-280mb-s-r-100mb-s-v60-u3-c10-uhs-ii-card",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme Pro SDXC 512GB 280/100MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk Extreme Pro SDXC 512GB 280/100MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk Extreme Pro SDXC 512GB 280/100MB/s Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme Pro SDXC 512GB 280/100MB/s Memory Card is a solid-state drive from Sandisk.…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk Extreme Pro SDXC 512GB 280/100MB/s Memory Card is a memory card from Sandisk.…",
     "content": [
       {
         "h2": "SanDisk Extreme Pro SDXC 512GB 280/100MB/s Memory Card Overview",
-        "body": "The SanDisk Extreme Pro SDXC 512GB 280/100MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme Pro SDXC 512GB 280/100MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4497,35 +4497,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 554,
     "sku": "sandisk-extreme-pro-sdxc-128gb-300-300mb-s-memory-card",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme Pro SDXC 128GB 300/300MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk Extreme Pro SDXC 128GB 300/300MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk Extreme Pro SDXC 128GB 300/300MB/s Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme Pro SDXC 128GB 300/300MB/s Memory Card is a solid-state drive from Sandisk.…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk Extreme Pro SDXC 128GB 300/300MB/s Memory Card is a memory card from Sandisk.…",
     "content": [
       {
         "h2": "SanDisk Extreme Pro SDXC 128GB 300/300MB/s Memory Card Overview",
-        "body": "The SanDisk Extreme Pro SDXC 128GB 300/300MB/s Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme Pro SDXC 128GB 300/300MB/s Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4632,35 +4632,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 474,
     "sku": "sandisk-extreme-pro-cfexpress-card-type-b-256g-1700mb-s-r-1200mb-s-w",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme Pro CFexpress Card Type B 256GB 1700MB/s r 1200MB/S W is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk Extreme Pro CFexpress Card Type B 256GB 1700MB/s r 1200MB/S W is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk Extreme Pro CFexpress Card Type B 256GB 1700MB/s r…",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme Pro CFexpress Card Type B 256GB 1700MB/s r 1200MB/S W is a solid-state drive…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk Extreme Pro CFexpress Card Type B 256GB 1700MB/s r 1200MB/S W is a memory card…",
     "content": [
       {
         "h2": "SanDisk Extreme Pro CFexpress Card Type B 256GB 1700MB/s r 1200MB/S W Overview",
-        "body": "The SanDisk Extreme Pro CFexpress Card Type B 256GB 1700MB/s r 1200MB/S W is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme Pro CFexpress Card Type B 256GB 1700MB/s r 1200MB/S W is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [
@@ -4768,35 +4768,35 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "price": 347,
     "sku": "sandisk-extreme-pro-sdxc-256gb-1",
     "stockShort": "In stock",
-    "shortDescription": "Solid-state drive from Sandisk. Move large files quickly.",
-    "description": "The SanDisk Extreme Pro SDXC 256GB 280/150MB/s V60 Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts.",
+    "shortDescription": "Memory card from Sandisk. Built for demanding camera formats.",
+    "description": "The SanDisk Extreme Pro SDXC 256GB 280/150MB/s V60 Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage.",
     "metaTitle": "SanDisk Extreme Pro SDXC 256GB 280/150MB/s V60 Memory Card",
-    "metaDescription": "Solid-state drive from Sandisk. Move large files quickly. The SanDisk Extreme Pro SDXC 256GB 280/150MB/s V60 Memory Card is a solid-state drive from…",
+    "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. The SanDisk Extreme Pro SDXC 256GB 280/150MB/s V60 Memory Card is a memory card from Sandisk.…",
     "content": [
       {
         "h2": "SanDisk Extreme Pro SDXC 256GB 280/150MB/s V60 Memory Card Overview",
-        "body": "The SanDisk Extreme Pro SDXC 256GB 280/150MB/s V60 Memory Card is a solid-state drive from Sandisk. Move large files quickly. No moving parts."
+        "body": "The SanDisk Extreme Pro SDXC 256GB 280/150MB/s V60 Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Fast Transfers",
-            "body": "Move large files quickly."
+            "h3": "High-Speed Recording",
+            "body": "Built for demanding camera formats."
           },
           {
-            "h3": "Durable",
-            "body": "No moving parts."
+            "h3": "Reliable Media",
+            "body": "Professional-grade storage."
           },
           {
-            "h3": "Compact",
-            "body": "Easy to carry or install."
+            "h3": "Fast Offloads",
+            "body": "Quick transfers to your computer."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For editing, offloading footage and fast storage."
+        "body": "For photo and video capture."
       }
     ],
     "images": [

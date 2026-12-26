@@ -14136,40 +14136,40 @@ export const COMPUTERS_IMPORT_PRODUCTS = [
   "name": "Angelbird AtomX SSDmini (2TB)",
   "brand": "Angelbird",
   "category": "computers",
-  "subcategory": "Card Readers & Media",
+  "subcategory": "Storage & RAID",
   "price": 1467,
   "sku": "angelbird-atomx-ssdmini-2tb",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Memory card or reader from Angelbird. Speed and capacity as listed in the product name. 2TB capacity.",
-  "description": "The Angelbird AtomX SSDmini (2TB) is a memory card or reader from Angelbird. Speed and capacity as listed in the product name. Built for professional cameras. Key details from the model name: 2TB capacity.",
+  "shortDescription": "Solid-state drive from Angelbird. Move large files quickly. 2TB capacity.",
+  "description": "The Angelbird AtomX SSDmini (2TB) is a solid-state drive from Angelbird. Move large files quickly. No moving parts. Key details from the model name: 2TB capacity.",
   "metaTitle": "Angelbird AtomX SSDmini (2TB)",
-  "metaDescription": "Memory card or reader from Angelbird. Speed and capacity as listed in the product name. 2TB capacity. The Angelbird AtomX SSDmini (2TB) is a memory card or…",
+  "metaDescription": "Solid-state drive from Angelbird. Move large files quickly. 2TB capacity. The Angelbird AtomX SSDmini (2TB) is a solid-state drive from Angelbird. Move…",
   "content": [
    {
     "h2": "Angelbird AtomX SSDmini Overview",
-    "body": "The Angelbird AtomX SSDmini (2TB) is a memory card or reader from Angelbird. Speed and capacity as listed in the product name. Built for professional cameras. Key details from the model name: 2TB capacity."
+    "body": "The Angelbird AtomX SSDmini (2TB) is a solid-state drive from Angelbird. Move large files quickly. No moving parts. Key details from the model name: 2TB capacity."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Fast Media",
-      "body": "Speed and capacity as listed in the product name."
+      "h3": "Fast Transfers",
+      "body": "Move large files quickly."
      },
      {
-      "h3": "Reliable Storage",
-      "body": "Built for professional cameras."
+      "h3": "Durable",
+      "body": "No moving parts."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Check compatibility with your device."
+      "h3": "Compact",
+      "body": "Easy to carry or install."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For editing, offloading footage and fast storage."
    }
   ],
   "images": [
@@ -15620,41 +15620,41 @@ export const COMPUTERS_IMPORT_PRODUCTS = [
   "slug": "canon-cn-e-18-80mm-t4-4-compact-servo-cinema-zoom-lens-ef-mount",
   "name": "Canon CN-E 18-80mm T4.4 COMPACT-SERVO Cinema Zoom Lens (EF Mount)",
   "brand": "Canon",
-  "category": "computers",
-  "subcategory": "Card Readers & Media",
+  "category": "video",
+  "subcategory": "Cinema Lenses",
   "price": 6834,
   "sku": "canon-cn-e-18-80mm-t4-4-compact-servo-cinema-zoom-lens-ef-mount-1",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Memory card or reader from Canon. Speed and capacity as listed in the product name.",
-  "description": "The Canon CN-E 18-80mm T4.4 COMPACT-SERVO Cinema Zoom Lens (EF Mount) is a memory card or reader from Canon. Speed and capacity as listed in the product name. Built for professional cameras.",
+  "shortDescription": "Lens product from Canon. Shapes the character of your image.",
+  "description": "The Canon CN-E 18-80mm T4.4 COMPACT-SERVO Cinema Zoom Lens (EF Mount) is a lens product from Canon. Shapes the character of your image. Fits the mount listed in the product name.",
   "metaTitle": "Canon CN-E 18-80mm T4.4 COMPACT-SERVO Cinema Zoom Lens",
-  "metaDescription": "Memory card or reader from Canon. Speed and capacity as listed in the product name. The Canon CN-E 18-80mm T4.4 COMPACT-SERVO Cinema Zoom Lens (EF Mount) is…",
+  "metaDescription": "Lens product from Canon. Shapes the character of your image. The Canon CN-E 18-80mm T4.4 COMPACT-SERVO Cinema Zoom Lens (EF Mount) is a lens product from…",
   "content": [
    {
     "h2": "Canon CN-E 18-80mm T4.4 COMPACT-SERVO Cinema Zoom Lens Overview",
-    "body": "The Canon CN-E 18-80mm T4.4 COMPACT-SERVO Cinema Zoom Lens (EF Mount) is a memory card or reader from Canon. Speed and capacity as listed in the product name. Built for professional cameras."
+    "body": "The Canon CN-E 18-80mm T4.4 COMPACT-SERVO Cinema Zoom Lens (EF Mount) is a lens product from Canon. Shapes the character of your image. Fits the mount listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Fast Media",
-      "body": "Speed and capacity as listed in the product name."
+      "h3": "Cinematic Look",
+      "body": "Shapes the character of your image."
      },
      {
-      "h3": "Reliable Storage",
-      "body": "Built for professional cameras."
+      "h3": "Mount as Listed",
+      "body": "Fits the mount listed in the product name."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Check compatibility with your device."
+      "h3": "Pro Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For filmmakers and camera operators."
    }
   ],
   "images": [
@@ -16481,35 +16481,35 @@ export const COMPUTERS_IMPORT_PRODUCTS = [
   "sku": "sandisk-1tb-extreme-pro-uhs-i-sdxc-memory-card",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Memory card or reader from Sandisk. Speed and capacity as listed in the product name. 1TB capacity.",
-  "description": "The SanDisk 1TB Extreme PRO UHS-I SDXC Memory Card is a memory card or reader from Sandisk. Speed and capacity as listed in the product name. Built for professional cameras. Key details from the model name: 1TB capacity.",
+  "shortDescription": "Memory card from Sandisk. Built for demanding camera formats. 1TB capacity.",
+  "description": "The SanDisk 1TB Extreme PRO UHS-I SDXC Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage. Key details from the model name: 1TB capacity.",
   "metaTitle": "SanDisk 1TB Extreme PRO UHS-I SDXC Memory Card",
-  "metaDescription": "Memory card or reader from Sandisk. Speed and capacity as listed in the product name. 1TB capacity. The SanDisk 1TB Extreme PRO UHS-I SDXC Memory Card is a…",
+  "metaDescription": "Memory card from Sandisk. Built for demanding camera formats. 1TB capacity. The SanDisk 1TB Extreme PRO UHS-I SDXC Memory Card is a memory card from…",
   "content": [
    {
     "h2": "SanDisk 1TB Extreme PRO UHS-I SDXC Memory Card Overview",
-    "body": "The SanDisk 1TB Extreme PRO UHS-I SDXC Memory Card is a memory card or reader from Sandisk. Speed and capacity as listed in the product name. Built for professional cameras. Key details from the model name: 1TB capacity."
+    "body": "The SanDisk 1TB Extreme PRO UHS-I SDXC Memory Card is a memory card from Sandisk. Built for demanding camera formats. Professional-grade storage. Key details from the model name: 1TB capacity."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Fast Media",
-      "body": "Speed and capacity as listed in the product name."
+      "h3": "High-Speed Recording",
+      "body": "Built for demanding camera formats."
      },
      {
-      "h3": "Reliable Storage",
-      "body": "Built for professional cameras."
+      "h3": "Reliable Media",
+      "body": "Professional-grade storage."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Check compatibility with your device."
+      "h3": "Fast Offloads",
+      "body": "Quick transfers to your computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photo and video capture."
    }
   ],
   "images": [

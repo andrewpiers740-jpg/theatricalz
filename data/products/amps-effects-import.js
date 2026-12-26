@@ -996,40 +996,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Headrush FRFR-112 MKII 12\" Speaker",
   "brand": "Headrush",
   "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "subcategory": "Guitar Speaker Cabinets",
   "price": 582,
   "sku": "headrush-frfr-112-mkii-12-speaker",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit. 12-inch size.",
-  "description": "The Headrush FRFR-112 MKII 12\" Speaker is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: 12-inch size.",
+  "shortDescription": "Guitar speaker cabinet from Headrush. Turns an amp head’s output into sound in the room. 12-inch size.",
+  "description": "The Headrush FRFR-112 MKII 12\" Speaker is a guitar speaker cabinet from Headrush. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 12-inch size.",
   "metaTitle": "Headrush FRFR-112 MKII 12\" Speaker",
-  "metaDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit. 12-inch size. The Headrush FRFR-112 MKII 12\" Speaker is a multi-effects…",
+  "metaDescription": "Guitar speaker cabinet from Headrush. Turns an amp head’s output into sound in the room. 12-inch size. The Headrush FRFR-112 MKII 12\" Speaker is a guitar…",
   "content": [
    {
     "h2": "Headrush FRFR-112 MKII 12\" Speaker Overview",
-    "body": "The Headrush FRFR-112 MKII 12\" Speaker is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: 12-inch size."
+    "body": "The Headrush FRFR-112 MKII 12\" Speaker is a guitar speaker cabinet from Headrush. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 12-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Speaker Cabinet",
+      "body": "Turns an amp head’s output into sound in the room."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Shapes Your Tone",
+      "body": "Cabinet and speaker choice have a big effect on guitar sound."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Built to Tour",
+      "body": "Rugged construction for transport and stage use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For guitarists running an amp head or power amp."
    }
   ],
   "images": [
@@ -4911,40 +4911,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Fender FSR '68 Custom Pro Reverb - Pewter/Silver w/Celestion Redback (Limited Edition)",
   "brand": "Fender",
   "category": "amps-effects",
-  "subcategory": "Amp Accessories & Load Boxes",
+  "subcategory": "Guitar Amp Combos",
   "price": 2136,
   "sku": "fender-fsr-68-custom-pro-reverb-pewter-silver-w-celestion-redback-limited-edition",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Amplifier accessory from Fender. Keeps your amplifier running, protected or under control.",
-  "description": "The Fender FSR '68 Custom Pro Reverb - Pewter/Silver w/Celestion Redback (Limited Edition) is an amplifier accessory from Fender. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
+  "shortDescription": "Guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play.",
+  "description": "The Fender FSR '68 Custom Pro Reverb - Pewter/Silver w/Celestion Redback (Limited Edition) is a guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
   "metaTitle": "Fender FSR '68 Custom Pro Reverb - Pewter/Silver…",
-  "metaDescription": "Amplifier accessory from Fender. Keeps your amplifier running, protected or under control. The Fender FSR '68 Custom Pro Reverb - Pewter/Silver w/Celestion…",
+  "metaDescription": "Guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. The Fender FSR '68 Custom Pro Reverb - Pewter/Silver…",
   "content": [
    {
     "h2": "Fender FSR '68 Custom Pro Reverb - Pewter/Silver w/Celestion Redback Overview",
-    "body": "The Fender FSR '68 Custom Pro Reverb - Pewter/Silver w/Celestion Redback (Limited Edition) is an amplifier accessory from Fender. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
+    "body": "The Fender FSR '68 Custom Pro Reverb - Pewter/Silver w/Celestion Redback (Limited Edition) is a guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rig Essential",
-      "body": "Keeps your amplifier running, protected or under control."
+      "h3": "All-in-One",
+      "body": "Amplifier and speaker in one cabinet — plug in and play."
      },
      {
-      "h3": "Direct Fit",
-      "body": "Designed for the amp or use listed in the product name."
+      "h3": "Gig and Rehearsal Volume",
+      "body": "Enough level for practice, rehearsal and stage use, depending on model."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular use on stage and in the studio."
+      "h3": "Tone Shaping",
+      "body": "Front-panel controls to dial in clean and driven sounds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitar and bass players maintaining or expanding their rig."
+    "body": "For rehearsals, gigs, recording and home practice."
    }
   ],
   "images": [
@@ -6216,40 +6216,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Headrush FRFR-108 MKII 8\" Speaker",
   "brand": "Headrush",
   "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "subcategory": "Guitar Speaker Cabinets",
   "price": 449,
   "sku": "headrush-frfr-108-mkii-8-speaker",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit. 8-inch size.",
-  "description": "The Headrush FRFR-108 MKII 8\" Speaker is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: 8-inch size.",
+  "shortDescription": "Guitar speaker cabinet from Headrush. Turns an amp head’s output into sound in the room. 8-inch size.",
+  "description": "The Headrush FRFR-108 MKII 8\" Speaker is a guitar speaker cabinet from Headrush. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 8-inch size.",
   "metaTitle": "Headrush FRFR-108 MKII 8\" Speaker",
-  "metaDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit. 8-inch size. The Headrush FRFR-108 MKII 8\" Speaker is a multi-effects…",
+  "metaDescription": "Guitar speaker cabinet from Headrush. Turns an amp head’s output into sound in the room. 8-inch size. The Headrush FRFR-108 MKII 8\" Speaker is a guitar…",
   "content": [
    {
     "h2": "Headrush FRFR-108 MKII 8\" Speaker Overview",
-    "body": "The Headrush FRFR-108 MKII 8\" Speaker is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: 8-inch size."
+    "body": "The Headrush FRFR-108 MKII 8\" Speaker is a guitar speaker cabinet from Headrush. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 8-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Speaker Cabinet",
+      "body": "Turns an amp head’s output into sound in the room."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Shapes Your Tone",
+      "body": "Cabinet and speaker choice have a big effect on guitar sound."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Built to Tour",
+      "body": "Rugged construction for transport and stage use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For guitarists running an amp head or power amp."
    }
   ],
   "images": [
@@ -8331,19 +8331,19 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 Powercab 212 Plus 2x12\" Active Speaker System",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Guitar Speaker Cabinets",
   "price": 2706,
   "sku": "line6-powercab-212-plus",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. 12-inch size, 2x12 speaker configuration.",
-  "description": "The Line 6 Powercab 212 Plus 2x12\" Active Speaker System is a guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 12-inch size, 2x12 speaker configuration.",
+  "shortDescription": "Guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. 12-inch size, 2x12 speaker configuration.",
+  "description": "The Line 6 Powercab 212 Plus 2x12\" Active Speaker System is a guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 12-inch size, 2x12 speaker configuration.",
   "metaTitle": "Line 6 Powercab 212 Plus 2x12\" Active Speaker System",
-  "metaDescription": "Guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. 12-inch size, 2x12 speaker configuration.",
+  "metaDescription": "Guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. 12-inch size, 2x12 speaker configuration.",
   "content": [
    {
     "h2": "Line 6 Powercab 212 Plus 2x12\" Active Speaker System Overview",
-    "body": "The Line 6 Powercab 212 Plus 2x12\" Active Speaker System is a guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 12-inch size, 2x12 speaker configuration."
+    "body": "The Line 6 Powercab 212 Plus 2x12\" Active Speaker System is a guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 12-inch size, 2x12 speaker configuration."
    },
    {
     "h2": "Key Features",
@@ -8353,18 +8353,18 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
       "body": "12-inch size, 2x12 speaker configuration."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Shapes Your Tone",
+      "body": "Cabinet and speaker choice have a big effect on guitar sound."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Built to Tour",
+      "body": "Rugged construction for transport and stage use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitarists running an amp head or power amp."
    }
   ],
   "images": [
@@ -10041,40 +10041,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss JS10 eBand Audio Player w/Effects",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Practice & Portable Amps",
   "price": 714,
   "sku": "boss-js10-eband-audio-player-with-effects-for-guitarists-bassists-or-singers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss JS10 eBand Audio Player w/Effects is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Practice amplifier from Boss. Small enough for a desk, bedroom or travel bag.",
+  "description": "The Boss JS10 eBand Audio Player w/Effects is a practice amplifier from Boss. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models.",
   "metaTitle": "Boss JS10 eBand Audio Player w/Effects",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss JS10 eBand Audio Player w/Effects is an overdrive pedal from Boss. Adds…",
+  "metaDescription": "Practice amplifier from Boss. Small enough for a desk, bedroom or travel bag. The Boss JS10 eBand Audio Player w/Effects is a practice amplifier from Boss.…",
   "content": [
    {
     "h2": "Boss JS10 eBand Audio Player w/Effects Overview",
-    "body": "The Boss JS10 eBand Audio Player w/Effects is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss JS10 eBand Audio Player w/Effects is a practice amplifier from Boss. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Compact Size",
+      "body": "Small enough for a desk, bedroom or travel bag."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Practice Friendly",
+      "body": "Low volume options and headphone use on many models."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Easy Setup",
+      "body": "Plug in and start playing in seconds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For home practice, travel, beginners and quiet sessions."
    }
   ],
   "images": [
@@ -10806,40 +10806,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Synergy SYN-2 Rackmount Pre-Amp (Modules not included)",
   "brand": "Synergy Amps",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 1614,
   "sku": "synergy-syn-2-rackmount-pre-amp-modules-not-included",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Synergy Amps. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Synergy SYN-2 Rackmount Pre-Amp (Modules not included) is a guitar amplifier combo from Synergy Amps. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Amplifier accessory from Synergy Amps. Keeps your amplifier running, protected or under control.",
+  "description": "The Synergy SYN-2 Rackmount Pre-Amp (Modules not included) is an amplifier accessory from Synergy Amps. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Synergy SYN-2 Rackmount Pre-Amp (Modules not included)",
-  "metaDescription": "Guitar amplifier combo from Synergy Amps. Amplifier and speaker in one cabinet — plug in and play. The Synergy SYN-2 Rackmount Pre-Amp (Modules not…",
+  "metaDescription": "Amplifier accessory from Synergy Amps. Keeps your amplifier running, protected or under control. The Synergy SYN-2 Rackmount Pre-Amp (Modules not included)…",
   "content": [
    {
     "h2": "Synergy SYN-2 Rackmount Pre-Amp Overview",
-    "body": "The Synergy SYN-2 Rackmount Pre-Amp (Modules not included) is a guitar amplifier combo from Synergy Amps. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Synergy SYN-2 Rackmount Pre-Amp (Modules not included) is an amplifier accessory from Synergy Amps. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -10851,40 +10851,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Synergy SYN-1 Table-Top Pre-Amp (Modules not included)",
   "brand": "Synergy Amps",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 1044,
   "sku": "synergy-syn-1-table-top-pre-amp-modules-not-included",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Synergy Amps. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Synergy SYN-1 Table-Top Pre-Amp (Modules not included) is a guitar amplifier combo from Synergy Amps. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Amplifier accessory from Synergy Amps. Keeps your amplifier running, protected or under control.",
+  "description": "The Synergy SYN-1 Table-Top Pre-Amp (Modules not included) is an amplifier accessory from Synergy Amps. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Synergy SYN-1 Table-Top Pre-Amp (Modules not included)",
-  "metaDescription": "Guitar amplifier combo from Synergy Amps. Amplifier and speaker in one cabinet — plug in and play. The Synergy SYN-1 Table-Top Pre-Amp (Modules not…",
+  "metaDescription": "Amplifier accessory from Synergy Amps. Keeps your amplifier running, protected or under control. The Synergy SYN-1 Table-Top Pre-Amp (Modules not included)…",
   "content": [
    {
     "h2": "Synergy SYN-1 Table-Top Pre-Amp Overview",
-    "body": "The Synergy SYN-1 Table-Top Pre-Amp (Modules not included) is a guitar amplifier combo from Synergy Amps. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Synergy SYN-1 Table-Top Pre-Amp (Modules not included) is an amplifier accessory from Synergy Amps. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -11301,40 +11301,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Fryette Amplification LX-II Stereo 50w Valve Power Amp (GL240S-240VAU)",
   "brand": "Fryette Amplification",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Guitar Amp Heads",
   "price": 2849,
   "sku": "fryette-lx-ii",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. 50 W output.",
-  "description": "The Fryette Amplification LX-II Stereo 50w Valve Power Amp (GL240S-240VAU) is a guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 50 W output.",
+  "shortDescription": "Guitar amplifier head from Fryette Amplification. Pairs with a separate speaker cabinet of your choice. 50 W output.",
+  "description": "The Fryette Amplification LX-II Stereo 50w Valve Power Amp (GL240S-240VAU) is a guitar amplifier head from Fryette Amplification. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 50 W output.",
   "metaTitle": "Fryette Amplification LX-II Stereo 50w Valve Power Amp",
-  "metaDescription": "Guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. 50 W output.",
+  "metaDescription": "Guitar amplifier head from Fryette Amplification. Pairs with a separate speaker cabinet of your choice. 50 W output. The Fryette Amplification LX-II Stereo…",
   "content": [
    {
     "h2": "Fryette Amplification LX-II Stereo 50w Valve Power Amp Overview",
-    "body": "The Fryette Amplification LX-II Stereo 50w Valve Power Amp (GL240S-240VAU) is a guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 50 W output."
+    "body": "The Fryette Amplification LX-II Stereo 50w Valve Power Amp (GL240S-240VAU) is a guitar amplifier head from Fryette Amplification. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 50 W output."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Amp Head Design",
+      "body": "Pairs with a separate speaker cabinet of your choice."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Serious Tone",
+      "body": "Designed for players who want control over their core sound."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Stage Power",
+      "body": "Built for rehearsal rooms, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For gigging guitarists, recording sessions and tone chasers."
    }
   ],
   "images": [
@@ -13191,40 +13191,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Suhr PF100 Peter Frampton Signature 100w Amp",
   "brand": "Suhr",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Guitar Amp Heads",
   "price": 6649,
   "sku": "suhr-pf100-peter-frampton-signature-100w-amp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Suhr. Amplifier and speaker in one cabinet — plug in and play. 100 W output.",
-  "description": "The Suhr PF100 Peter Frampton Signature 100w Amp is a guitar amplifier combo from Suhr. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 100 W output.",
+  "shortDescription": "Guitar amplifier head from Suhr. Pairs with a separate speaker cabinet of your choice. 100 W output.",
+  "description": "The Suhr PF100 Peter Frampton Signature 100w Amp is a guitar amplifier head from Suhr. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 100 W output.",
   "metaTitle": "Suhr PF100 Peter Frampton Signature 100w Amp",
-  "metaDescription": "Guitar amplifier combo from Suhr. Amplifier and speaker in one cabinet — plug in and play. 100 W output. The Suhr PF100 Peter Frampton Signature 100w Amp is…",
+  "metaDescription": "Guitar amplifier head from Suhr. Pairs with a separate speaker cabinet of your choice. 100 W output. The Suhr PF100 Peter Frampton Signature 100w Amp is a…",
   "content": [
    {
     "h2": "Suhr PF100 Peter Frampton Signature 100w Amp Overview",
-    "body": "The Suhr PF100 Peter Frampton Signature 100w Amp is a guitar amplifier combo from Suhr. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 100 W output."
+    "body": "The Suhr PF100 Peter Frampton Signature 100w Amp is a guitar amplifier head from Suhr. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 100 W output."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Amp Head Design",
+      "body": "Pairs with a separate speaker cabinet of your choice."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Serious Tone",
+      "body": "Designed for players who want control over their core sound."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Stage Power",
+      "body": "Built for rehearsal rooms, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For gigging guitarists, recording sessions and tone chasers."
    }
   ],
   "images": [
@@ -18006,40 +18006,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Seymour Duncan Powerstage 200 Pedalboard Guitar Amplifier",
   "brand": "Seymour Duncan",
   "category": "amps-effects",
-  "subcategory": "Pedal Power, Boards & Cables",
+  "subcategory": "Guitar Amp Heads",
   "price": 914,
   "sku": "seymour-duncan-powerstage-200-pedalboard-guitar-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Pedalboard accessory from Seymour Duncan. Power, mount or connect your pedals neatly.",
-  "description": "The Seymour Duncan Powerstage 200 Pedalboard Guitar Amplifier is a pedalboard accessory from Seymour Duncan. Power, mount or connect your pedals neatly. Designed to reduce noise and failures.",
+  "shortDescription": "Guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice.",
+  "description": "The Seymour Duncan Powerstage 200 Pedalboard Guitar Amplifier is a guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound.",
   "metaTitle": "Seymour Duncan Powerstage 200 Pedalboard Guitar Amplifier",
-  "metaDescription": "Pedalboard accessory from Seymour Duncan. Power, mount or connect your pedals neatly. The Seymour Duncan Powerstage 200 Pedalboard Guitar Amplifier is a…",
+  "metaDescription": "Guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice. The Seymour Duncan Powerstage 200 Pedalboard Guitar…",
   "content": [
    {
     "h2": "Seymour Duncan Powerstage 200 Pedalboard Guitar Amplifier Overview",
-    "body": "The Seymour Duncan Powerstage 200 Pedalboard Guitar Amplifier is a pedalboard accessory from Seymour Duncan. Power, mount or connect your pedals neatly. Designed to reduce noise and failures."
+    "body": "The Seymour Duncan Powerstage 200 Pedalboard Guitar Amplifier is a guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Tidy Rig",
-      "body": "Power, mount or connect your pedals neatly."
+      "h3": "Amp Head Design",
+      "body": "Pairs with a separate speaker cabinet of your choice."
      },
      {
-      "h3": "Reliable Connection",
-      "body": "Designed to reduce noise and failures."
+      "h3": "Serious Tone",
+      "body": "Designed for players who want control over their core sound."
      },
      {
-      "h3": "Gig Ready",
-      "body": "Built for setting up and packing down quickly."
+      "h3": "Stage Power",
+      "body": "Built for rehearsal rooms, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitarists building a pedalboard."
+    "body": "For gigging guitarists, recording sessions and tone chasers."
    }
   ],
   "images": [
@@ -18096,40 +18096,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Suhr PT-15 I.R. Pete Thorn Signature Guitar Amp Head w/Integrated Reactive Load IR",
   "brand": "Suhr",
   "category": "amps-effects",
-  "subcategory": "Amp Accessories & Load Boxes",
+  "subcategory": "Guitar Amp Heads",
   "price": 5300,
   "sku": "suhr-pt15-ir",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Amplifier accessory from Suhr. Keeps your amplifier running, protected or under control.",
-  "description": "The Suhr PT-15 I.R. Pete Thorn Signature Guitar Amp Head w/Integrated Reactive Load IR is an amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
+  "shortDescription": "Guitar amplifier head from Suhr. Pairs with a separate speaker cabinet of your choice.",
+  "description": "The Suhr PT-15 I.R. Pete Thorn Signature Guitar Amp Head w/Integrated Reactive Load IR is a guitar amplifier head from Suhr. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound.",
   "metaTitle": "Suhr PT-15 I.R. Pete Thorn Signature Guitar Amp Head…",
-  "metaDescription": "Amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. The Suhr PT-15 I.R. Pete Thorn Signature Guitar Amp Head…",
+  "metaDescription": "Guitar amplifier head from Suhr. Pairs with a separate speaker cabinet of your choice. The Suhr PT-15 I.R. Pete Thorn Signature Guitar Amp Head w/Integrated…",
   "content": [
    {
     "h2": "Suhr PT-15 I.R. Pete Thorn Signature Guitar Amp Head w/Integrated Reactive Load IR Overview",
-    "body": "The Suhr PT-15 I.R. Pete Thorn Signature Guitar Amp Head w/Integrated Reactive Load IR is an amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
+    "body": "The Suhr PT-15 I.R. Pete Thorn Signature Guitar Amp Head w/Integrated Reactive Load IR is a guitar amplifier head from Suhr. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rig Essential",
-      "body": "Keeps your amplifier running, protected or under control."
+      "h3": "Amp Head Design",
+      "body": "Pairs with a separate speaker cabinet of your choice."
      },
      {
-      "h3": "Direct Fit",
-      "body": "Designed for the amp or use listed in the product name."
+      "h3": "Serious Tone",
+      "body": "Designed for players who want control over their core sound."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular use on stage and in the studio."
+      "h3": "Stage Power",
+      "body": "Built for rehearsal rooms, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitar and bass players maintaining or expanding their rig."
+    "body": "For gigging guitarists, recording sessions and tone chasers."
    }
   ],
   "images": [
@@ -23496,40 +23496,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Suhr 4x12 Guitar Cabinet - Black Tolex / Gold Logo - Celestion Greenback V30s",
   "brand": "Suhr",
   "category": "amps-effects",
-  "subcategory": "Amp Accessories & Load Boxes",
+  "subcategory": "Guitar Speaker Cabinets",
   "price": 2879,
   "sku": "suhr-4x12-guitar-cabinet-black-tolex-gold-logo-celestion-greenback-v30s",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. 4x12 speaker configuration.",
-  "description": "The Suhr 4x12 Guitar Cabinet - Black Tolex / Gold Logo - Celestion Greenback V30s is an amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 4x12 speaker configuration.",
+  "shortDescription": "Guitar speaker cabinet from Suhr. Turns an amp head’s output into sound in the room. 4x12 speaker configuration.",
+  "description": "The Suhr 4x12 Guitar Cabinet - Black Tolex / Gold Logo - Celestion Greenback V30s is a guitar speaker cabinet from Suhr. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 4x12 speaker configuration.",
   "metaTitle": "Suhr 4x12 Guitar Cabinet - Black Tolex / Gold Logo -…",
-  "metaDescription": "Amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. 4x12 speaker configuration. The Suhr 4x12 Guitar Cabinet - Black…",
+  "metaDescription": "Guitar speaker cabinet from Suhr. Turns an amp head’s output into sound in the room. 4x12 speaker configuration. The Suhr 4x12 Guitar Cabinet - Black Tolex…",
   "content": [
    {
     "h2": "Suhr 4x12 Guitar Cabinet - Black Tolex / Gold Logo - Celestion Greenback V30s Overview",
-    "body": "The Suhr 4x12 Guitar Cabinet - Black Tolex / Gold Logo - Celestion Greenback V30s is an amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 4x12 speaker configuration."
+    "body": "The Suhr 4x12 Guitar Cabinet - Black Tolex / Gold Logo - Celestion Greenback V30s is a guitar speaker cabinet from Suhr. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 4x12 speaker configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rig Essential",
-      "body": "Keeps your amplifier running, protected or under control."
+      "h3": "Speaker Cabinet",
+      "body": "Turns an amp head’s output into sound in the room."
      },
      {
-      "h3": "Direct Fit",
-      "body": "Designed for the amp or use listed in the product name."
+      "h3": "Shapes Your Tone",
+      "body": "Cabinet and speaker choice have a big effect on guitar sound."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular use on stage and in the studio."
+      "h3": "Built to Tour",
+      "body": "Rugged construction for transport and stage use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitar and bass players maintaining or expanding their rig."
+    "body": "For guitarists running an amp head or power amp."
    }
   ],
   "images": [
@@ -24081,19 +24081,19 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Suhr PT-15 1x12 Cabinet - Black (Celestion Creamback)",
   "brand": "Suhr",
   "category": "amps-effects",
-  "subcategory": "Amp Accessories & Load Boxes",
+  "subcategory": "Guitar Speaker Cabinets",
   "price": 1501,
   "sku": "suhr-pt-15-1x12-cabinet-black-celestion-creamback-one-only",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. 1x12 speaker configuration, Black (Celestion Creamback) finish.",
-  "description": "The Suhr PT-15 1x12 Cabinet - Black (Celestion Creamback) is an amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 1x12 speaker configuration, Black (Celestion Creamback) finish.",
+  "shortDescription": "Guitar speaker cabinet from Suhr. Turns an amp head’s output into sound in the room. 1x12 speaker configuration, Black (Celestion Creamback) finish.",
+  "description": "The Suhr PT-15 1x12 Cabinet - Black (Celestion Creamback) is a guitar speaker cabinet from Suhr. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 1x12 speaker configuration, Black (Celestion Creamback) finish.",
   "metaTitle": "Suhr PT-15 1x12 Cabinet - Black (Celestion Creamback)",
-  "metaDescription": "Amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. 1x12 speaker configuration, Black (Celestion Creamback) finish.",
+  "metaDescription": "Guitar speaker cabinet from Suhr. Turns an amp head’s output into sound in the room. 1x12 speaker configuration, Black (Celestion Creamback) finish.",
   "content": [
    {
     "h2": "Suhr PT-15 1x12 Cabinet - Black Overview",
-    "body": "The Suhr PT-15 1x12 Cabinet - Black (Celestion Creamback) is an amplifier accessory from Suhr. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 1x12 speaker configuration, Black (Celestion Creamback) finish."
+    "body": "The Suhr PT-15 1x12 Cabinet - Black (Celestion Creamback) is a guitar speaker cabinet from Suhr. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 1x12 speaker configuration, Black (Celestion Creamback) finish."
    },
    {
     "h2": "Key Features",
@@ -24103,18 +24103,18 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
       "body": "1x12 speaker configuration, Black (Celestion Creamback) finish."
      },
      {
-      "h3": "Direct Fit",
-      "body": "Designed for the amp or use listed in the product name."
+      "h3": "Shapes Your Tone",
+      "body": "Cabinet and speaker choice have a big effect on guitar sound."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular use on stage and in the studio."
+      "h3": "Built to Tour",
+      "body": "Rugged construction for transport and stage use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitar and bass players maintaining or expanding their rig."
+    "body": "For guitarists running an amp head or power amp."
    }
   ],
   "images": [
@@ -26016,40 +26016,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Friedman ASC-12 500W Active Modeler/Profiler Monitor",
   "brand": "Friedman Amplification",
   "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "subcategory": "Guitar Speaker Cabinets",
   "price": 2370,
   "sku": "friedman-asc-12",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Friedman Amplification. Amp, cab and effects models in a single unit. 500 W output.",
-  "description": "The Friedman ASC-12 500W Active Modeler/Profiler Monitor is a multi-effects processor from Friedman Amplification. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: 500 W output.",
+  "shortDescription": "Guitar speaker cabinet from Friedman Amplification. Turns an amp head’s output into sound in the room. 500 W output.",
+  "description": "The Friedman ASC-12 500W Active Modeler/Profiler Monitor is a guitar speaker cabinet from Friedman Amplification. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 500 W output.",
   "metaTitle": "Friedman ASC-12 500W Active Modeler/Profiler Monitor",
-  "metaDescription": "Multi-effects processor from Friedman Amplification. Amp, cab and effects models in a single unit. 500 W output. The Friedman ASC-12 500W Active…",
+  "metaDescription": "Guitar speaker cabinet from Friedman Amplification. Turns an amp head’s output into sound in the room. 500 W output. The Friedman ASC-12 500W Active…",
   "content": [
    {
     "h2": "Friedman ASC-12 500W Active Modeler/Profiler Monitor Overview",
-    "body": "The Friedman ASC-12 500W Active Modeler/Profiler Monitor is a multi-effects processor from Friedman Amplification. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: 500 W output."
+    "body": "The Friedman ASC-12 500W Active Modeler/Profiler Monitor is a guitar speaker cabinet from Friedman Amplification. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 500 W output."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Speaker Cabinet",
+      "body": "Turns an amp head’s output into sound in the room."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Shapes Your Tone",
+      "body": "Cabinet and speaker choice have a big effect on guitar sound."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Built to Tour",
+      "body": "Rugged construction for transport and stage use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For guitarists running an amp head or power amp."
    }
   ],
   "images": [
@@ -27501,40 +27501,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss KatanaGO Personal Headphone Guitar Amp (KTNGO2)",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Practice & Portable Amps",
   "price": 179,
   "sku": "boss-katanago-2-personal-headphone-guitar-amp-ktngo2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Boss. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Boss KatanaGO Personal Headphone Guitar Amp (KTNGO2) is a guitar amplifier combo from Boss. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Practice amplifier from Boss. Small enough for a desk, bedroom or travel bag.",
+  "description": "The Boss KatanaGO Personal Headphone Guitar Amp (KTNGO2) is a practice amplifier from Boss. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models.",
   "metaTitle": "Boss KatanaGO Personal Headphone Guitar Amp (KTNGO2)",
-  "metaDescription": "Guitar amplifier combo from Boss. Amplifier and speaker in one cabinet — plug in and play. The Boss KatanaGO Personal Headphone Guitar Amp (KTNGO2) is a…",
+  "metaDescription": "Practice amplifier from Boss. Small enough for a desk, bedroom or travel bag. The Boss KatanaGO Personal Headphone Guitar Amp (KTNGO2) is a practice…",
   "content": [
    {
     "h2": "Boss KatanaGO Personal Headphone Guitar Amp Overview",
-    "body": "The Boss KatanaGO Personal Headphone Guitar Amp (KTNGO2) is a guitar amplifier combo from Boss. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Boss KatanaGO Personal Headphone Guitar Amp (KTNGO2) is a practice amplifier from Boss. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Compact Size",
+      "body": "Small enough for a desk, bedroom or travel bag."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Practice Friendly",
+      "body": "Low volume options and headphone use on many models."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Easy Setup",
+      "body": "Plug in and start playing in seconds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For home practice, travel, beginners and quiet sessions."
    }
   ],
   "images": [
@@ -28131,40 +28131,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Hughes & Kettner AmpMan Modern 50w Power Amp Floor Unit",
   "brand": "Hughes & Kettner",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Guitar Amp Heads",
   "price": 379,
   "sku": "hughes-kettner-ampman-modern",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Hughes & Kettner. Amplifier and speaker in one cabinet — plug in and play. 50 W output.",
-  "description": "The Hughes & Kettner AmpMan Modern 50w Power Amp Floor Unit is a guitar amplifier combo from Hughes & Kettner. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 50 W output.",
+  "shortDescription": "Guitar amplifier head from Hughes & Kettner. Pairs with a separate speaker cabinet of your choice. 50 W output.",
+  "description": "The Hughes & Kettner AmpMan Modern 50w Power Amp Floor Unit is a guitar amplifier head from Hughes & Kettner. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 50 W output.",
   "metaTitle": "Hughes & Kettner AmpMan Modern 50w Power Amp Floor Unit",
-  "metaDescription": "Guitar amplifier combo from Hughes & Kettner. Amplifier and speaker in one cabinet — plug in and play. 50 W output. The Hughes & Kettner AmpMan Modern 50w…",
+  "metaDescription": "Guitar amplifier head from Hughes & Kettner. Pairs with a separate speaker cabinet of your choice. 50 W output. The Hughes & Kettner AmpMan Modern 50w Power…",
   "content": [
    {
     "h2": "Hughes & Kettner AmpMan Modern 50w Power Amp Floor Unit Overview",
-    "body": "The Hughes & Kettner AmpMan Modern 50w Power Amp Floor Unit is a guitar amplifier combo from Hughes & Kettner. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 50 W output."
+    "body": "The Hughes & Kettner AmpMan Modern 50w Power Amp Floor Unit is a guitar amplifier head from Hughes & Kettner. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 50 W output."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Amp Head Design",
+      "body": "Pairs with a separate speaker cabinet of your choice."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Serious Tone",
+      "body": "Designed for players who want control over their core sound."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Stage Power",
+      "body": "Built for rehearsal rooms, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For gigging guitarists, recording sessions and tone chasers."
    }
   ],
   "images": [
@@ -28221,40 +28221,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Seymour Duncan Powerstage 700 Amplifier",
   "brand": "Seymour Duncan",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Guitar Amp Heads",
   "price": 1363,
   "sku": "seymour-duncan-powerstage-700-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Seymour Duncan. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Seymour Duncan Powerstage 700 Amplifier is a guitar amplifier combo from Seymour Duncan. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice.",
+  "description": "The Seymour Duncan Powerstage 700 Amplifier is a guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound.",
   "metaTitle": "Seymour Duncan Powerstage 700 Amplifier",
-  "metaDescription": "Guitar amplifier combo from Seymour Duncan. Amplifier and speaker in one cabinet — plug in and play. The Seymour Duncan Powerstage 700 Amplifier is a guitar…",
+  "metaDescription": "Guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice. The Seymour Duncan Powerstage 700 Amplifier is a guitar…",
   "content": [
    {
     "h2": "Seymour Duncan Powerstage 700 Amplifier Overview",
-    "body": "The Seymour Duncan Powerstage 700 Amplifier is a guitar amplifier combo from Seymour Duncan. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Seymour Duncan Powerstage 700 Amplifier is a guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Amp Head Design",
+      "body": "Pairs with a separate speaker cabinet of your choice."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Serious Tone",
+      "body": "Designed for players who want control over their core sound."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Stage Power",
+      "body": "Built for rehearsal rooms, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For gigging guitarists, recording sessions and tone chasers."
    }
   ],
   "images": [
@@ -37985,41 +37985,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "alesis-strikeamp-12-mkii-powered-speaker-drum-amp",
   "name": "Alesis StrikeAmp 12 mkII Powered Speaker / Drum Amp",
   "brand": "Alesis",
-  "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "category": "dj-live-sound",
+  "subcategory": "PA Speakers & Subwoofers",
   "price": 555,
   "sku": "alesis-strikeamp-12-mkii-powered-speaker-drum-amp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Alesis. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Alesis StrikeAmp 12 mkII Powered Speaker / Drum Amp is a guitar amplifier combo from Alesis. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "PA speaker from Alesis. Delivers music and voice to an audience.",
+  "description": "The Alesis StrikeAmp 12 mkII Powered Speaker / Drum Amp is a PA speaker from Alesis. Delivers music and voice to an audience. As listed in the product name.",
   "metaTitle": "Alesis StrikeAmp 12 mkII Powered Speaker / Drum Amp",
-  "metaDescription": "Guitar amplifier combo from Alesis. Amplifier and speaker in one cabinet — plug in and play. The Alesis StrikeAmp 12 mkII Powered Speaker / Drum Amp is a…",
+  "metaDescription": "PA speaker from Alesis. Delivers music and voice to an audience. The Alesis StrikeAmp 12 mkII Powered Speaker / Drum Amp is a PA speaker from Alesis.…",
   "content": [
    {
     "h2": "Alesis StrikeAmp 12 mkII Powered Speaker / Drum Amp Overview",
-    "body": "The Alesis StrikeAmp 12 mkII Powered Speaker / Drum Amp is a guitar amplifier combo from Alesis. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Alesis StrikeAmp 12 mkII Powered Speaker / Drum Amp is a PA speaker from Alesis. Delivers music and voice to an audience. As listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Clear Projection",
+      "body": "Delivers music and voice to an audience."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Powered or Passive",
+      "body": "As listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Event Ready",
+      "body": "For bands, DJs, venues and functions."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For live music, events, worship and functions."
    }
   ],
   "images": [
@@ -38030,41 +38030,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "alesis-strikeamp-8-mkii-powered-speaker-drum-amp",
   "name": "Alesis StrikeAmp 8 mkII Powered Speaker / Drum Amp",
   "brand": "Alesis",
-  "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "category": "dj-live-sound",
+  "subcategory": "PA Speakers & Subwoofers",
   "price": 432,
   "sku": "alesis-strikeamp-8-mkii-powered-speaker-drum-amp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Alesis. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Alesis StrikeAmp 8 mkII Powered Speaker / Drum Amp is a guitar amplifier combo from Alesis. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "PA speaker from Alesis. Delivers music and voice to an audience.",
+  "description": "The Alesis StrikeAmp 8 mkII Powered Speaker / Drum Amp is a PA speaker from Alesis. Delivers music and voice to an audience. As listed in the product name.",
   "metaTitle": "Alesis StrikeAmp 8 mkII Powered Speaker / Drum Amp",
-  "metaDescription": "Guitar amplifier combo from Alesis. Amplifier and speaker in one cabinet — plug in and play. The Alesis StrikeAmp 8 mkII Powered Speaker / Drum Amp is a…",
+  "metaDescription": "PA speaker from Alesis. Delivers music and voice to an audience. The Alesis StrikeAmp 8 mkII Powered Speaker / Drum Amp is a PA speaker from Alesis.…",
   "content": [
    {
     "h2": "Alesis StrikeAmp 8 mkII Powered Speaker / Drum Amp Overview",
-    "body": "The Alesis StrikeAmp 8 mkII Powered Speaker / Drum Amp is a guitar amplifier combo from Alesis. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Alesis StrikeAmp 8 mkII Powered Speaker / Drum Amp is a PA speaker from Alesis. Delivers music and voice to an audience. As listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Clear Projection",
+      "body": "Delivers music and voice to an audience."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Powered or Passive",
+      "body": "As listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Event Ready",
+      "body": "For bands, DJs, venues and functions."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For live music, events, worship and functions."
    }
   ],
   "images": [
@@ -38481,40 +38481,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss Waza Tube Amp Expander Core",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 688,
   "sku": "boss-waza-tube-amp-expander-core",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Boss. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Boss Waza Tube Amp Expander Core is a guitar amplifier combo from Boss. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control.",
+  "description": "The Boss Waza Tube Amp Expander Core is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Boss Waza Tube Amp Expander Core",
-  "metaDescription": "Guitar amplifier combo from Boss. Amplifier and speaker in one cabinet — plug in and play. The Boss Waza Tube Amp Expander Core is a guitar amplifier combo…",
+  "metaDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control. The Boss Waza Tube Amp Expander Core is an amplifier accessory from…",
   "content": [
    {
     "h2": "Boss Waza Tube Amp Expander Core Overview",
-    "body": "The Boss Waza Tube Amp Expander Core is a guitar amplifier combo from Boss. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Boss Waza Tube Amp Expander Core is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -38616,40 +38616,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "NUX NU-X NSS-5 Solid Studio IR & Power Amp Simulator",
   "brand": "NUX",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 255,
   "sku": "nux-solid-studio-ir-power-amp-sim",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from NUX. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The NUX NU-X NSS-5 Solid Studio IR & Power Amp Simulator is a guitar amplifier combo from NUX. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Multi-effects processor from NUX. Amp, cab and effects models in a single unit.",
+  "description": "The NUX NU-X NSS-5 Solid Studio IR & Power Amp Simulator is a multi-effects processor from NUX. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "NUX NU-X NSS-5 Solid Studio IR & Power Amp Simulator",
-  "metaDescription": "Guitar amplifier combo from NUX. Amplifier and speaker in one cabinet — plug in and play. The NUX NU-X NSS-5 Solid Studio IR & Power Amp Simulator is a…",
+  "metaDescription": "Multi-effects processor from NUX. Amp, cab and effects models in a single unit. The NUX NU-X NSS-5 Solid Studio IR & Power Amp Simulator is a multi-effects…",
   "content": [
    {
     "h2": "NUX NU-X NSS-5 Solid Studio IR & Power Amp Simulator Overview",
-    "body": "The NUX NU-X NSS-5 Solid Studio IR & Power Amp Simulator is a guitar amplifier combo from NUX. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The NUX NU-X NSS-5 Solid Studio IR & Power Amp Simulator is a multi-effects processor from NUX. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -38931,40 +38931,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Universal Audio UAFX OX-Stomp Dynamic Speaker Emulator",
   "brand": "Universal Audio",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 670,
   "sku": "universal-audio-uafx-ox-stomp-dynamic-speaker-emulator",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Universal Audio. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Universal Audio UAFX OX-Stomp Dynamic Speaker Emulator is an overdrive pedal from Universal Audio. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Utility pedal from Universal Audio. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Universal Audio UAFX OX-Stomp Dynamic Speaker Emulator is an utility pedal from Universal Audio. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Universal Audio UAFX OX-Stomp Dynamic Speaker Emulator",
-  "metaDescription": "Overdrive pedal from Universal Audio. Adds warm, touch-sensitive breakup to your tone. The Universal Audio UAFX OX-Stomp Dynamic Speaker Emulator is an…",
+  "metaDescription": "Utility pedal from Universal Audio. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Universal Audio UAFX OX-Stomp Dynamic…",
   "content": [
    {
     "h2": "Universal Audio UAFX OX-Stomp Dynamic Speaker Emulator Overview",
-    "body": "The Universal Audio UAFX OX-Stomp Dynamic Speaker Emulator is an overdrive pedal from Universal Audio. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Universal Audio UAFX OX-Stomp Dynamic Speaker Emulator is an utility pedal from Universal Audio. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
       "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -39111,40 +39111,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss IR-200 Amp & IR Cabinet Simulator Pedal",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Guitar Speaker Cabinets",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 474,
   "sku": "boss-ir200-amp-and-ir-cab-sim-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar speaker cabinet from Boss. Turns an amp head’s output into sound in the room.",
-  "description": "The Boss IR-200 Amp & IR Cabinet Simulator Pedal is a guitar speaker cabinet from Boss. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound.",
+  "shortDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit.",
+  "description": "The Boss IR-200 Amp & IR Cabinet Simulator Pedal is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Boss IR-200 Amp & IR Cabinet Simulator Pedal",
-  "metaDescription": "Guitar speaker cabinet from Boss. Turns an amp head’s output into sound in the room. The Boss IR-200 Amp & IR Cabinet Simulator Pedal is a guitar speaker…",
+  "metaDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit. The Boss IR-200 Amp & IR Cabinet Simulator Pedal is a multi-effects…",
   "content": [
    {
     "h2": "Boss IR-200 Amp & IR Cabinet Simulator Pedal Overview",
-    "body": "The Boss IR-200 Amp & IR Cabinet Simulator Pedal is a guitar speaker cabinet from Boss. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound."
+    "body": "The Boss IR-200 Amp & IR Cabinet Simulator Pedal is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Speaker Cabinet",
-      "body": "Turns an amp head’s output into sound in the room."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Shapes Your Tone",
-      "body": "Cabinet and speaker choice have a big effect on guitar sound."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Built to Tour",
-      "body": "Rugged construction for transport and stage use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitarists running an amp head or power amp."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -39246,40 +39246,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Strymon Iridium Amp Modeller & Cab I.R. Pedal",
   "brand": "Strymon",
   "category": "amps-effects",
-  "subcategory": "Guitar Speaker Cabinets",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 573,
   "sku": "strymon-iridium",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar speaker cabinet from Strymon. Turns an amp head’s output into sound in the room.",
-  "description": "The Strymon Iridium Amp Modeller & Cab I.R. Pedal is a guitar speaker cabinet from Strymon. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound.",
+  "shortDescription": "Multi-effects processor from Strymon. Amp, cab and effects models in a single unit.",
+  "description": "The Strymon Iridium Amp Modeller & Cab I.R. Pedal is a multi-effects processor from Strymon. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Strymon Iridium Amp Modeller & Cab I.R. Pedal",
-  "metaDescription": "Guitar speaker cabinet from Strymon. Turns an amp head’s output into sound in the room. The Strymon Iridium Amp Modeller & Cab I.R. Pedal is a guitar…",
+  "metaDescription": "Multi-effects processor from Strymon. Amp, cab and effects models in a single unit. The Strymon Iridium Amp Modeller & Cab I.R. Pedal is a multi-effects…",
   "content": [
    {
     "h2": "Strymon Iridium Amp Modeller & Cab I.R. Pedal Overview",
-    "body": "The Strymon Iridium Amp Modeller & Cab I.R. Pedal is a guitar speaker cabinet from Strymon. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound."
+    "body": "The Strymon Iridium Amp Modeller & Cab I.R. Pedal is a multi-effects processor from Strymon. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Speaker Cabinet",
-      "body": "Turns an amp head’s output into sound in the room."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Shapes Your Tone",
-      "body": "Cabinet and speaker choice have a big effect on guitar sound."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Built to Tour",
-      "body": "Rugged construction for transport and stage use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitarists running an amp head or power amp."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -39381,40 +39381,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Radial JDX 48 Amplifier Direct Box",
   "brand": "Radial",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 366,
   "sku": "radial-jdx48",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Radial. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Radial JDX 48 Amplifier Direct Box is a guitar amplifier combo from Radial. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Utility pedal from Radial. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Radial JDX 48 Amplifier Direct Box is an utility pedal from Radial. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Radial JDX 48 Amplifier Direct Box",
-  "metaDescription": "Guitar amplifier combo from Radial. Amplifier and speaker in one cabinet — plug in and play. The Radial JDX 48 Amplifier Direct Box is a guitar amplifier…",
+  "metaDescription": "Utility pedal from Radial. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Radial JDX 48 Amplifier Direct Box is an utility…",
   "content": [
    {
     "h2": "Radial JDX 48 Amplifier Direct Box Overview",
-    "body": "The Radial JDX 48 Amplifier Direct Box is a guitar amplifier combo from Radial. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Radial JDX 48 Amplifier Direct Box is an utility pedal from Radial. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Pedalboard Ready",
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -39651,40 +39651,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Radial Tonebone JDX Direct Drive Amp Simulator/DI",
   "brand": "Radial",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 366,
   "sku": "radial-tonebone-jdx-direct-drive-amp-simulator-di",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Radial. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Radial Tonebone JDX Direct Drive Amp Simulator/DI is a guitar amplifier combo from Radial. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Utility pedal from Radial. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Radial Tonebone JDX Direct Drive Amp Simulator/DI is an utility pedal from Radial. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Radial Tonebone JDX Direct Drive Amp Simulator/DI",
-  "metaDescription": "Guitar amplifier combo from Radial. Amplifier and speaker in one cabinet — plug in and play. The Radial Tonebone JDX Direct Drive Amp Simulator/DI is a…",
+  "metaDescription": "Utility pedal from Radial. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Radial Tonebone JDX Direct Drive Amp Simulator/DI…",
   "content": [
    {
     "h2": "Radial Tonebone JDX Direct Drive Amp Simulator/DI Overview",
-    "body": "The Radial Tonebone JDX Direct Drive Amp Simulator/DI is a guitar amplifier combo from Radial. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Radial Tonebone JDX Direct Drive Amp Simulator/DI is an utility pedal from Radial. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Pedalboard Ready",
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -39741,40 +39741,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Lava Music Studio Bluetooth Foot Controller",
   "brand": "Lava Music",
   "category": "amps-effects",
-  "subcategory": "Practice & Portable Amps",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 142,
   "sku": "lava-music-studio-bluetooth-foot-controller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Practice amplifier from Lava Music. Small enough for a desk, bedroom or travel bag.",
-  "description": "The Lava Music Studio Bluetooth Foot Controller is a practice amplifier from Lava Music. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models.",
+  "shortDescription": "Amplifier accessory from Lava Music. Keeps your amplifier running, protected or under control.",
+  "description": "The Lava Music Studio Bluetooth Foot Controller is an amplifier accessory from Lava Music. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Lava Music Studio Bluetooth Foot Controller",
-  "metaDescription": "Practice amplifier from Lava Music. Small enough for a desk, bedroom or travel bag. The Lava Music Studio Bluetooth Foot Controller is a practice amplifier…",
+  "metaDescription": "Amplifier accessory from Lava Music. Keeps your amplifier running, protected or under control. The Lava Music Studio Bluetooth Foot Controller is an…",
   "content": [
    {
     "h2": "Lava Music Studio Bluetooth Foot Controller Overview",
-    "body": "The Lava Music Studio Bluetooth Foot Controller is a practice amplifier from Lava Music. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models."
+    "body": "The Lava Music Studio Bluetooth Foot Controller is an amplifier accessory from Lava Music. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Compact Size",
-      "body": "Small enough for a desk, bedroom or travel bag."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practice Friendly",
-      "body": "Low volume options and headphone use on many models."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Easy Setup",
-      "body": "Plug in and start playing in seconds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, travel, beginners and quiet sessions."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -40191,40 +40191,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss GA-FC EX Foot Controller for KTN amplifiers",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 220,
   "sku": "boss-gafc-ex-foot-controller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss GA-FC EX Foot Controller for KTN amplifiers is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control.",
+  "description": "The Boss GA-FC EX Foot Controller for KTN amplifiers is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Boss GA-FC EX Foot Controller for KTN amplifiers",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss GA-FC EX Foot Controller for KTN amplifiers is an overdrive pedal from…",
+  "metaDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control. The Boss GA-FC EX Foot Controller for KTN amplifiers is an…",
   "content": [
    {
     "h2": "Boss GA-FC EX Foot Controller for KTN amplifiers Overview",
-    "body": "The Boss GA-FC EX Foot Controller for KTN amplifiers is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss GA-FC EX Foot Controller for KTN amplifiers is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -40281,40 +40281,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Behringer FCB1010 MIDI Foot Controller",
   "brand": "Behringer",
   "category": "amps-effects",
-  "subcategory": "Compressors, EQ & Utility",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 246,
   "sku": "behringer-fcb1010-midi-foot-controller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Utility pedal from Behringer. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
-  "description": "The Behringer FCB1010 MIDI Foot Controller is an utility pedal from Behringer. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
+  "shortDescription": "Amplifier accessory from Behringer. Keeps your amplifier running, protected or under control.",
+  "description": "The Behringer FCB1010 MIDI Foot Controller is an amplifier accessory from Behringer. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Behringer FCB1010 MIDI Foot Controller",
-  "metaDescription": "Utility pedal from Behringer. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Behringer FCB1010 MIDI Foot Controller is an…",
+  "metaDescription": "Amplifier accessory from Behringer. Keeps your amplifier running, protected or under control. The Behringer FCB1010 MIDI Foot Controller is an amplifier…",
   "content": [
    {
     "h2": "Behringer FCB1010 MIDI Foot Controller Overview",
-    "body": "The Behringer FCB1010 MIDI Foot Controller is an utility pedal from Behringer. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
+    "body": "The Behringer FCB1010 MIDI Foot Controller is an amplifier accessory from Behringer. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rig Control",
-      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Transparent Workhorse",
-      "body": "Designed to support your tone rather than colour it."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "Compact and gig-tough."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For players fine-tuning a pedalboard."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -40776,40 +40776,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Fryette Cyclops Dual A/B Switcher for Instrument/Amp Signal Routing",
   "brand": "Fryette Amplification",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 379,
   "sku": "fryette-cyclops-dual-a-b-switcher-for-instrument-amp-signal-routing",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Fryette Cyclops Dual A/B Switcher for Instrument/Amp Signal Routing is a guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Utility pedal from Fryette Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Fryette Cyclops Dual A/B Switcher for Instrument/Amp Signal Routing is an utility pedal from Fryette Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Fryette Cyclops Dual A/B Switcher for Instrument/Amp…",
-  "metaDescription": "Guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. The Fryette Cyclops Dual A/B Switcher for…",
+  "metaDescription": "Utility pedal from Fryette Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Fryette Cyclops Dual A/B Switcher…",
   "content": [
    {
     "h2": "Fryette Cyclops Dual A/B Switcher for Instrument/Amp Signal Routing Overview",
-    "body": "The Fryette Cyclops Dual A/B Switcher for Instrument/Amp Signal Routing is a guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Fryette Cyclops Dual A/B Switcher for Instrument/Amp Signal Routing is an utility pedal from Fryette Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Pedalboard Ready",
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -40911,40 +40911,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "OnStage RS6000 Folding Tiltback Amp Stand (For Medium to Large Amps)",
   "brand": "On Stage",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 66,
   "sku": "on-stage-rs6000-folding-tiltback-amp-stand-for-medium-to-large-amps",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The OnStage RS6000 Folding Tiltback Amp Stand (For Medium to Large Amps) is a guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Amplifier accessory from On Stage. Keeps your amplifier running, protected or under control.",
+  "description": "The OnStage RS6000 Folding Tiltback Amp Stand (For Medium to Large Amps) is an amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "OnStage RS6000 Folding Tiltback Amp Stand",
-  "metaDescription": "Guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play. The OnStage RS6000 Folding Tiltback Amp Stand (For Medium to…",
+  "metaDescription": "Amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. The OnStage RS6000 Folding Tiltback Amp Stand (For Medium to…",
   "content": [
    {
     "h2": "OnStage RS6000 Folding Tiltback Amp Stand Overview",
-    "body": "The OnStage RS6000 Folding Tiltback Amp Stand (For Medium to Large Amps) is a guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The OnStage RS6000 Folding Tiltback Amp Stand (For Medium to Large Amps) is an amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -40956,40 +40956,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "OnStage RS4000 Small Tiltback Amp Stand (For Small Practice Amps)",
   "brand": "On Stage",
   "category": "amps-effects",
-  "subcategory": "Practice & Portable Amps",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 52,
   "sku": "on-stage-rs4000-small-tiltback-amp-stand-for-small-amps",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Practice amplifier from On Stage. Small enough for a desk, bedroom or travel bag.",
-  "description": "The OnStage RS4000 Small Tiltback Amp Stand (For Small Practice Amps) is a practice amplifier from On Stage. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models.",
+  "shortDescription": "Amplifier accessory from On Stage. Keeps your amplifier running, protected or under control.",
+  "description": "The OnStage RS4000 Small Tiltback Amp Stand (For Small Practice Amps) is an amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "OnStage RS4000 Small Tiltback Amp Stand",
-  "metaDescription": "Practice amplifier from On Stage. Small enough for a desk, bedroom or travel bag. The OnStage RS4000 Small Tiltback Amp Stand (For Small Practice Amps) is a…",
+  "metaDescription": "Amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. The OnStage RS4000 Small Tiltback Amp Stand (For Small Practice…",
   "content": [
    {
     "h2": "OnStage RS4000 Small Tiltback Amp Stand Overview",
-    "body": "The OnStage RS4000 Small Tiltback Amp Stand (For Small Practice Amps) is a practice amplifier from On Stage. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models."
+    "body": "The OnStage RS4000 Small Tiltback Amp Stand (For Small Practice Amps) is an amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Compact Size",
-      "body": "Small enough for a desk, bedroom or travel bag."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practice Friendly",
-      "body": "Low volume options and headphone use on many models."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Easy Setup",
-      "body": "Plug in and start playing in seconds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, travel, beginners and quiet sessions."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -41001,40 +41001,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "OnStage RS7000 Tiltback Amp Stand",
   "brand": "On Stage",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 75,
   "sku": "on-stage-rs7000-tiltback-amp-stand",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The OnStage RS7000 Tiltback Amp Stand is a guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Amplifier accessory from On Stage. Keeps your amplifier running, protected or under control.",
+  "description": "The OnStage RS7000 Tiltback Amp Stand is an amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "OnStage RS7000 Tiltback Amp Stand",
-  "metaDescription": "Guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play. The OnStage RS7000 Tiltback Amp Stand is a guitar amplifier…",
+  "metaDescription": "Amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. The OnStage RS7000 Tiltback Amp Stand is an amplifier accessory…",
   "content": [
    {
     "h2": "OnStage RS7000 Tiltback Amp Stand Overview",
-    "body": "The OnStage RS7000 Tiltback Amp Stand is a guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The OnStage RS7000 Tiltback Amp Stand is an amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -41271,40 +41271,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss GA-FC Foot Controller (GAFC)",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 175,
   "sku": "boss-ga-fc-foot-controller-gafc",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss GA-FC Foot Controller (GAFC) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control.",
+  "description": "The Boss GA-FC Foot Controller (GAFC) is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Boss GA-FC Foot Controller (GAFC)",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss GA-FC Foot Controller (GAFC) is an overdrive pedal from Boss. Adds…",
+  "metaDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control. The Boss GA-FC Foot Controller (GAFC) is an amplifier accessory…",
   "content": [
    {
     "h2": "Boss GA-FC Foot Controller Overview",
-    "body": "The Boss GA-FC Foot Controller (GAFC) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss GA-FC Foot Controller (GAFC) is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -41496,40 +41496,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "DRUMnBASE VPPA Pedal Amp BLR Black/Red Stage Mat - 80x60cm (290156)",
   "brand": "DRUMnBASE",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Heads",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 87,
   "sku": "drumnbase-vppa-pedal-amp-blr-black-red-stage-mat-80x60cm-290156",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. 80x60 drum size.",
-  "description": "The DRUMnBASE VPPA Pedal Amp BLR Black/Red Stage Mat - 80x60cm (290156) is a guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 80x60 drum size.",
+  "shortDescription": "Amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. 80x60 drum size.",
+  "description": "The DRUMnBASE VPPA Pedal Amp BLR Black/Red Stage Mat - 80x60cm (290156) is an amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 80x60 drum size.",
   "metaTitle": "DRUMnBASE VPPA Pedal Amp BLR Black/Red Stage Mat - 80x60cm",
-  "metaDescription": "Guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. 80x60 drum size. The DRUMnBASE VPPA Pedal Amp BLR Black/Red…",
+  "metaDescription": "Amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. 80x60 drum size. The DRUMnBASE VPPA Pedal Amp BLR Black/Red…",
   "content": [
    {
     "h2": "DRUMnBASE VPPA Pedal Amp BLR Black/Red Stage Mat - 80x60cm Overview",
-    "body": "The DRUMnBASE VPPA Pedal Amp BLR Black/Red Stage Mat - 80x60cm (290156) is a guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 80x60 drum size."
+    "body": "The DRUMnBASE VPPA Pedal Amp BLR Black/Red Stage Mat - 80x60cm (290156) is an amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 80x60 drum size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp Head Design",
-      "body": "Pairs with a separate speaker cabinet of your choice."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Serious Tone",
-      "body": "Designed for players who want control over their core sound."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Stage Power",
-      "body": "Built for rehearsal rooms, stages and studios."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging guitarists, recording sessions and tone chasers."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -41856,40 +41856,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "OnStage RS7500 Tiltback Tripod Amplifier Stand",
   "brand": "On Stage",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 52,
   "sku": "on-stage-rs7500-tiltback-tripod-amplifier-stand",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The OnStage RS7500 Tiltback Tripod Amplifier Stand is a guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Amplifier accessory from On Stage. Keeps your amplifier running, protected or under control.",
+  "description": "The OnStage RS7500 Tiltback Tripod Amplifier Stand is an amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "OnStage RS7500 Tiltback Tripod Amplifier Stand",
-  "metaDescription": "Guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play. The OnStage RS7500 Tiltback Tripod Amplifier Stand is a…",
+  "metaDescription": "Amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. The OnStage RS7500 Tiltback Tripod Amplifier Stand is an…",
   "content": [
    {
     "h2": "OnStage RS7500 Tiltback Tripod Amplifier Stand Overview",
-    "body": "The OnStage RS7500 Tiltback Tripod Amplifier Stand is a guitar amplifier combo from On Stage. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The OnStage RS7500 Tiltback Tripod Amplifier Stand is an amplifier accessory from On Stage. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -42486,40 +42486,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "AMS AM203 Heavy Duty Amp Stand",
   "brand": "AMS",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 56,
   "sku": "ams-am203-heavy-duty-amp-stand",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from AMS. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The AMS AM203 Heavy Duty Amp Stand is a guitar amplifier combo from AMS. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Amplifier accessory from AMS. Keeps your amplifier running, protected or under control.",
+  "description": "The AMS AM203 Heavy Duty Amp Stand is an amplifier accessory from AMS. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "AMS AM203 Heavy Duty Amp Stand",
-  "metaDescription": "Guitar amplifier combo from AMS. Amplifier and speaker in one cabinet — plug in and play. The AMS AM203 Heavy Duty Amp Stand is a guitar amplifier combo…",
+  "metaDescription": "Amplifier accessory from AMS. Keeps your amplifier running, protected or under control. The AMS AM203 Heavy Duty Amp Stand is an amplifier accessory from…",
   "content": [
    {
     "h2": "AMS AM203 Heavy Duty Amp Stand Overview",
-    "body": "The AMS AM203 Heavy Duty Amp Stand is a guitar amplifier combo from AMS. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The AMS AM203 Heavy Duty Amp Stand is an amplifier accessory from AMS. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -42981,40 +42981,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Tech 21 MIDI Mouse Foot Controller Pedal",
   "brand": "Tech 21",
   "category": "amps-effects",
-  "subcategory": "Compressors, EQ & Utility",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 237,
   "sku": "tech-21-midi-mouse-controller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Utility pedal from Tech 21. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
-  "description": "The Tech 21 MIDI Mouse Foot Controller Pedal is an utility pedal from Tech 21. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
+  "shortDescription": "Amplifier accessory from Tech 21. Keeps your amplifier running, protected or under control.",
+  "description": "The Tech 21 MIDI Mouse Foot Controller Pedal is an amplifier accessory from Tech 21. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Tech 21 MIDI Mouse Foot Controller Pedal",
-  "metaDescription": "Utility pedal from Tech 21. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Tech 21 MIDI Mouse Foot Controller Pedal is an…",
+  "metaDescription": "Amplifier accessory from Tech 21. Keeps your amplifier running, protected or under control. The Tech 21 MIDI Mouse Foot Controller Pedal is an amplifier…",
   "content": [
    {
     "h2": "Tech 21 MIDI Mouse Foot Controller Pedal Overview",
-    "body": "The Tech 21 MIDI Mouse Foot Controller Pedal is an utility pedal from Tech 21. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
+    "body": "The Tech 21 MIDI Mouse Foot Controller Pedal is an amplifier accessory from Tech 21. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rig Control",
-      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Transparent Workhorse",
-      "body": "Designed to support your tone rather than colour it."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "Compact and gig-tough."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For players fine-tuning a pedalboard."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -43476,40 +43476,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "DRUMnBASE VPPA Pedal Amp CLW Classic Worn Stage Mat - 80x60cm (290155)",
   "brand": "DRUMnBASE",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Heads",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 87,
   "sku": "drumnbase-vppa-pedal-amp-clw-classic-worn-stage-mat-80x60cm-290155",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. 80x60 drum size.",
-  "description": "The DRUMnBASE VPPA Pedal Amp CLW Classic Worn Stage Mat - 80x60cm (290155) is a guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 80x60 drum size.",
+  "shortDescription": "Amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. 80x60 drum size.",
+  "description": "The DRUMnBASE VPPA Pedal Amp CLW Classic Worn Stage Mat - 80x60cm (290155) is an amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 80x60 drum size.",
   "metaTitle": "DRUMnBASE VPPA Pedal Amp CLW Classic Worn Stage Mat -…",
-  "metaDescription": "Guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. 80x60 drum size. The DRUMnBASE VPPA Pedal Amp CLW Classic Worn…",
+  "metaDescription": "Amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. 80x60 drum size. The DRUMnBASE VPPA Pedal Amp CLW Classic Worn…",
   "content": [
    {
     "h2": "DRUMnBASE VPPA Pedal Amp CLW Classic Worn Stage Mat - 80x60cm Overview",
-    "body": "The DRUMnBASE VPPA Pedal Amp CLW Classic Worn Stage Mat - 80x60cm (290155) is a guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 80x60 drum size."
+    "body": "The DRUMnBASE VPPA Pedal Amp CLW Classic Worn Stage Mat - 80x60cm (290155) is an amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 80x60 drum size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp Head Design",
-      "body": "Pairs with a separate speaker cabinet of your choice."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Serious Tone",
-      "body": "Designed for players who want control over their core sound."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Stage Power",
-      "body": "Built for rehearsal rooms, stages and studios."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging guitarists, recording sessions and tone chasers."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -43521,40 +43521,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "DRUMnBASE VPPA Pedal Amp ORD Original Red Stage Mat - 80x60cm (290153)",
   "brand": "DRUMnBASE",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Heads",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 87,
   "sku": "drumnbase-vppa-pedal-amp-ord-original-red-stage-mat-80x60cm-290153",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. 80x60 drum size.",
-  "description": "The DRUMnBASE VPPA Pedal Amp ORD Original Red Stage Mat - 80x60cm (290153) is a guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 80x60 drum size.",
+  "shortDescription": "Amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. 80x60 drum size.",
+  "description": "The DRUMnBASE VPPA Pedal Amp ORD Original Red Stage Mat - 80x60cm (290153) is an amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 80x60 drum size.",
   "metaTitle": "DRUMnBASE VPPA Pedal Amp ORD Original Red Stage Mat -…",
-  "metaDescription": "Guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. 80x60 drum size. The DRUMnBASE VPPA Pedal Amp ORD Original Red…",
+  "metaDescription": "Amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. 80x60 drum size. The DRUMnBASE VPPA Pedal Amp ORD Original Red…",
   "content": [
    {
     "h2": "DRUMnBASE VPPA Pedal Amp ORD Original Red Stage Mat - 80x60cm Overview",
-    "body": "The DRUMnBASE VPPA Pedal Amp ORD Original Red Stage Mat - 80x60cm (290153) is a guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 80x60 drum size."
+    "body": "The DRUMnBASE VPPA Pedal Amp ORD Original Red Stage Mat - 80x60cm (290153) is an amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 80x60 drum size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp Head Design",
-      "body": "Pairs with a separate speaker cabinet of your choice."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Serious Tone",
-      "body": "Designed for players who want control over their core sound."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Stage Power",
-      "body": "Built for rehearsal rooms, stages and studios."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging guitarists, recording sessions and tone chasers."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -43566,40 +43566,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "DRUMnBASE VPPA Pedal Amp GRY Gray Stage Mat - 80x60cm (290154)",
   "brand": "DRUMnBASE",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Heads",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 87,
   "sku": "drumnbase-vppa-pedal-amp-gry-gray-stage-mat-80x60cm-290154",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. 80x60 drum size.",
-  "description": "The DRUMnBASE VPPA Pedal Amp GRY Gray Stage Mat - 80x60cm (290154) is a guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 80x60 drum size.",
+  "shortDescription": "Amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. 80x60 drum size.",
+  "description": "The DRUMnBASE VPPA Pedal Amp GRY Gray Stage Mat - 80x60cm (290154) is an amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 80x60 drum size.",
   "metaTitle": "DRUMnBASE VPPA Pedal Amp GRY Gray Stage Mat - 80x60cm",
-  "metaDescription": "Guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. 80x60 drum size. The DRUMnBASE VPPA Pedal Amp GRY Gray Stage Mat…",
+  "metaDescription": "Amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. 80x60 drum size. The DRUMnBASE VPPA Pedal Amp GRY Gray Stage…",
   "content": [
    {
     "h2": "DRUMnBASE VPPA Pedal Amp GRY Gray Stage Mat - 80x60cm Overview",
-    "body": "The DRUMnBASE VPPA Pedal Amp GRY Gray Stage Mat - 80x60cm (290154) is a guitar amplifier head from DRUMnBASE. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound. Key details from the model name: 80x60 drum size."
+    "body": "The DRUMnBASE VPPA Pedal Amp GRY Gray Stage Mat - 80x60cm (290154) is an amplifier accessory from DRUMnBASE. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 80x60 drum size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp Head Design",
-      "body": "Pairs with a separate speaker cabinet of your choice."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Serious Tone",
-      "body": "Designed for players who want control over their core sound."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Stage Power",
-      "body": "Built for rehearsal rooms, stages and studios."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging guitarists, recording sessions and tone chasers."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -43926,40 +43926,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Ashdown RM-Gigbag Carry Bag for Rootmaster Amp (Bag Only)",
   "brand": "Ashdown",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 94,
   "sku": "ashdown-rm-gigbag-carry-bag-for-rootmaster-amp-bag-only",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Ashdown. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Ashdown RM-Gigbag Carry Bag for Rootmaster Amp (Bag Only) is a guitar amplifier combo from Ashdown. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Amplifier accessory from Ashdown. Keeps your amplifier running, protected or under control.",
+  "description": "The Ashdown RM-Gigbag Carry Bag for Rootmaster Amp (Bag Only) is an amplifier accessory from Ashdown. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Ashdown RM-Gigbag Carry Bag for Rootmaster Amp (Bag Only)",
-  "metaDescription": "Guitar amplifier combo from Ashdown. Amplifier and speaker in one cabinet — plug in and play. The Ashdown RM-Gigbag Carry Bag for Rootmaster Amp (Bag Only)…",
+  "metaDescription": "Amplifier accessory from Ashdown. Keeps your amplifier running, protected or under control. The Ashdown RM-Gigbag Carry Bag for Rootmaster Amp (Bag Only) is…",
   "content": [
    {
     "h2": "Ashdown RM-Gigbag Carry Bag for Rootmaster Amp Overview",
-    "body": "The Ashdown RM-Gigbag Carry Bag for Rootmaster Amp (Bag Only) is a guitar amplifier combo from Ashdown. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Ashdown RM-Gigbag Carry Bag for Rootmaster Amp (Bag Only) is an amplifier accessory from Ashdown. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -43971,40 +43971,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Bat Cat Amplifiers Bad Cat Amp Head Padded Cover",
   "brand": "Bat Cat Amplifiers",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Heads",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 94,
   "sku": "bad-cat-amp-head-padded-cover",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier head from Bat Cat Amplifiers. Pairs with a separate speaker cabinet of your choice.",
-  "description": "The Bat Cat Amplifiers Bad Cat Amp Head Padded Cover is a guitar amplifier head from Bat Cat Amplifiers. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound.",
+  "shortDescription": "Amplifier accessory from Bat Cat Amplifiers. Keeps your amplifier running, protected or under control.",
+  "description": "The Bat Cat Amplifiers Bad Cat Amp Head Padded Cover is an amplifier accessory from Bat Cat Amplifiers. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Bat Cat Amplifiers Bad Cat Amp Head Padded Cover",
-  "metaDescription": "Guitar amplifier head from Bat Cat Amplifiers. Pairs with a separate speaker cabinet of your choice. The Bat Cat Amplifiers Bad Cat Amp Head Padded Cover is…",
+  "metaDescription": "Amplifier accessory from Bat Cat Amplifiers. Keeps your amplifier running, protected or under control. The Bat Cat Amplifiers Bad Cat Amp Head Padded Cover…",
   "content": [
    {
     "h2": "Bat Cat Amplifiers Bad Cat Amp Head Padded Cover Overview",
-    "body": "The Bat Cat Amplifiers Bad Cat Amp Head Padded Cover is a guitar amplifier head from Bat Cat Amplifiers. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound."
+    "body": "The Bat Cat Amplifiers Bad Cat Amp Head Padded Cover is an amplifier accessory from Bat Cat Amplifiers. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp Head Design",
-      "body": "Pairs with a separate speaker cabinet of your choice."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Serious Tone",
-      "body": "Designed for players who want control over their core sound."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Stage Power",
-      "body": "Built for rehearsal rooms, stages and studios."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging guitarists, recording sessions and tone chasers."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -44016,19 +44016,19 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Bat Cat Amplifiers Bad Cat 1x12\" Padded Cover",
   "brand": "Bat Cat Amplifiers",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 132,
   "sku": "bad-cat-1x12-padded-cover",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Bat Cat Amplifiers. Amplifier and speaker in one cabinet — plug in and play. 12-inch size, 1x12 speaker configuration.",
-  "description": "The Bat Cat Amplifiers Bad Cat 1x12\" Padded Cover is a guitar amplifier combo from Bat Cat Amplifiers. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 12-inch size, 1x12 speaker configuration.",
+  "shortDescription": "Amplifier accessory from Bat Cat Amplifiers. Keeps your amplifier running, protected or under control. 12-inch size, 1x12 speaker configuration.",
+  "description": "The Bat Cat Amplifiers Bad Cat 1x12\" Padded Cover is an amplifier accessory from Bat Cat Amplifiers. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 12-inch size, 1x12 speaker configuration.",
   "metaTitle": "Bat Cat Amplifiers Bad Cat 1x12\" Padded Cover",
-  "metaDescription": "Guitar amplifier combo from Bat Cat Amplifiers. Amplifier and speaker in one cabinet — plug in and play. 12-inch size, 1x12 speaker configuration.",
+  "metaDescription": "Amplifier accessory from Bat Cat Amplifiers. Keeps your amplifier running, protected or under control. 12-inch size, 1x12 speaker configuration.",
   "content": [
    {
     "h2": "Bat Cat Amplifiers Bad Cat 1x12\" Padded Cover Overview",
-    "body": "The Bat Cat Amplifiers Bad Cat 1x12\" Padded Cover is a guitar amplifier combo from Bat Cat Amplifiers. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 12-inch size, 1x12 speaker configuration."
+    "body": "The Bat Cat Amplifiers Bad Cat 1x12\" Padded Cover is an amplifier accessory from Bat Cat Amplifiers. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: 12-inch size, 1x12 speaker configuration."
    },
    {
     "h2": "Key Features",
@@ -44038,18 +44038,18 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
       "body": "12-inch size, 1x12 speaker configuration."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -44556,40 +44556,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Roland CB-CS2 Carry Bag for CUBE STREET EX (CBCS2)",
   "brand": "Roland",
   "category": "amps-effects",
-  "subcategory": "Practice & Portable Amps",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 133,
   "sku": "roland-cb-cs2-carry-bag-for-cube-street-ex-cbcs2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Practice amplifier from Roland. Small enough for a desk, bedroom or travel bag.",
-  "description": "The Roland CB-CS2 Carry Bag for CUBE STREET EX (CBCS2) is a practice amplifier from Roland. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models.",
+  "shortDescription": "Amplifier accessory from Roland. Keeps your amplifier running, protected or under control.",
+  "description": "The Roland CB-CS2 Carry Bag for CUBE STREET EX (CBCS2) is an amplifier accessory from Roland. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Roland CB-CS2 Carry Bag for CUBE STREET EX (CBCS2)",
-  "metaDescription": "Practice amplifier from Roland. Small enough for a desk, bedroom or travel bag. The Roland CB-CS2 Carry Bag for CUBE STREET EX (CBCS2) is a practice…",
+  "metaDescription": "Amplifier accessory from Roland. Keeps your amplifier running, protected or under control. The Roland CB-CS2 Carry Bag for CUBE STREET EX (CBCS2) is an…",
   "content": [
    {
     "h2": "Roland CB-CS2 Carry Bag for CUBE STREET EX Overview",
-    "body": "The Roland CB-CS2 Carry Bag for CUBE STREET EX (CBCS2) is a practice amplifier from Roland. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models."
+    "body": "The Roland CB-CS2 Carry Bag for CUBE STREET EX (CBCS2) is an amplifier accessory from Roland. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Compact Size",
-      "body": "Small enough for a desk, bedroom or travel bag."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practice Friendly",
-      "body": "Low volume options and headphone use on many models."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Easy Setup",
-      "body": "Plug in and start playing in seconds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, travel, beginners and quiet sessions."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -44601,40 +44601,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "AMS AM209 Low Amp Stand - Black",
   "brand": "AMS",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 84,
   "sku": "ams-am209-low-amp-stand-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from AMS. Amplifier and speaker in one cabinet — plug in and play. Black finish.",
-  "description": "The AMS AM209 Low Amp Stand - Black is a guitar amplifier combo from AMS. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: Black finish.",
+  "shortDescription": "Amplifier accessory from AMS. Keeps your amplifier running, protected or under control. Black finish.",
+  "description": "The AMS AM209 Low Amp Stand - Black is an amplifier accessory from AMS. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: Black finish.",
   "metaTitle": "AMS AM209 Low Amp Stand - Black",
-  "metaDescription": "Guitar amplifier combo from AMS. Amplifier and speaker in one cabinet — plug in and play. Black finish. The AMS AM209 Low Amp Stand - Black is a guitar…",
+  "metaDescription": "Amplifier accessory from AMS. Keeps your amplifier running, protected or under control. Black finish. The AMS AM209 Low Amp Stand - Black is an amplifier…",
   "content": [
    {
     "h2": "AMS AM209 Low Amp Stand - Black Overview",
-    "body": "The AMS AM209 Low Amp Stand - Black is a guitar amplifier combo from AMS. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: Black finish."
+    "body": "The AMS AM209 Low Amp Stand - Black is an amplifier accessory from AMS. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -44826,40 +44826,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Mesa Boogie MIDI Matrix Amp Controller",
   "brand": "Mesa Boogie",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 930,
   "sku": "mesa-boogie-midi-matrix-amp-controller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Mesa Boogie. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Mesa Boogie MIDI Matrix Amp Controller is a guitar amplifier combo from Mesa Boogie. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control.",
+  "description": "The Mesa Boogie MIDI Matrix Amp Controller is an amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Mesa Boogie MIDI Matrix Amp Controller",
-  "metaDescription": "Guitar amplifier combo from Mesa Boogie. Amplifier and speaker in one cabinet — plug in and play. The Mesa Boogie MIDI Matrix Amp Controller is a guitar…",
+  "metaDescription": "Amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control. The Mesa Boogie MIDI Matrix Amp Controller is an amplifier…",
   "content": [
    {
     "h2": "Mesa Boogie MIDI Matrix Amp Controller Overview",
-    "body": "The Mesa Boogie MIDI Matrix Amp Controller is a guitar amplifier combo from Mesa Boogie. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Mesa Boogie MIDI Matrix Amp Controller is an amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -46266,40 +46266,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Fryette Valvulator MINI Tube Buffer",
   "brand": "Fryette Amplification",
   "category": "amps-effects",
-  "subcategory": "Practice & Portable Amps",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 379,
   "sku": "fryette-valvulator-mini-tube-buffer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Practice amplifier from Fryette Amplification. Small enough for a desk, bedroom or travel bag.",
-  "description": "The Fryette Valvulator MINI Tube Buffer is a practice amplifier from Fryette Amplification. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models.",
+  "shortDescription": "Utility pedal from Fryette Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Fryette Valvulator MINI Tube Buffer is an utility pedal from Fryette Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Fryette Valvulator MINI Tube Buffer",
-  "metaDescription": "Practice amplifier from Fryette Amplification. Small enough for a desk, bedroom or travel bag. The Fryette Valvulator MINI Tube Buffer is a practice…",
+  "metaDescription": "Utility pedal from Fryette Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Fryette Valvulator MINI Tube Buffer…",
   "content": [
    {
     "h2": "Fryette Valvulator MINI Tube Buffer Overview",
-    "body": "The Fryette Valvulator MINI Tube Buffer is a practice amplifier from Fryette Amplification. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models."
+    "body": "The Fryette Valvulator MINI Tube Buffer is an utility pedal from Fryette Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Compact Size",
-      "body": "Small enough for a desk, bedroom or travel bag."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Practice Friendly",
-      "body": "Low volume options and headphone use on many models."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
-      "h3": "Easy Setup",
-      "body": "Plug in and start playing in seconds."
+      "h3": "Pedalboard Ready",
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, travel, beginners and quiet sessions."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -46356,40 +46356,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 Helix STADIUM Backpack",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 397,
   "sku": "line-6-helix-stadium-backpack",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit.",
-  "description": "The Line 6 Helix STADIUM Backpack is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
+  "shortDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control.",
+  "description": "The Line 6 Helix STADIUM Backpack is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Line 6 Helix STADIUM Backpack",
-  "metaDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit. The Line 6 Helix STADIUM Backpack is a multi-effects processor from Line…",
+  "metaDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. The Line 6 Helix STADIUM Backpack is an amplifier accessory from…",
   "content": [
    {
     "h2": "Line 6 Helix STADIUM Backpack Overview",
-    "body": "The Line 6 Helix STADIUM Backpack is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
+    "body": "The Line 6 Helix STADIUM Backpack is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -46401,40 +46401,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 EX2",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 282,
   "sku": "line-6-ex2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Line 6 EX2 is an overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control.",
+  "description": "The Line 6 EX2 is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Line 6 EX2",
-  "metaDescription": "Overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone. The Line 6 EX2 is an overdrive pedal from Line 6. Adds warm, touch-sensitive…",
+  "metaDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. The Line 6 EX2 is an amplifier accessory from Line 6. Keeps your…",
   "content": [
    {
     "h2": "Line 6 EX2 Overview",
-    "body": "The Line 6 EX2 is an overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Line 6 EX2 is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -46536,40 +46536,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 POD GO Multi Effects / Amp Modeller",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 767,
   "sku": "line-6-pod-go",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Line 6 POD GO Multi Effects / Amp Modeller is a guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit.",
+  "description": "The Line 6 POD GO Multi Effects / Amp Modeller is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Line 6 POD GO Multi Effects / Amp Modeller",
-  "metaDescription": "Guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. The Line 6 POD GO Multi Effects / Amp Modeller is a guitar…",
+  "metaDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit. The Line 6 POD GO Multi Effects / Amp Modeller is a multi-effects…",
   "content": [
    {
     "h2": "Line 6 POD GO Multi Effects / Amp Modeller Overview",
-    "body": "The Line 6 POD GO Multi Effects / Amp Modeller is a guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Line 6 POD GO Multi Effects / Amp Modeller is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -46671,40 +46671,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 Expand D10",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 426,
   "sku": "line-6-expand-d10",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Line 6 Expand D10 is an overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control.",
+  "description": "The Line 6 Expand D10 is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Line 6 Expand D10",
-  "metaDescription": "Overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone. The Line 6 Expand D10 is an overdrive pedal from Line 6. Adds warm,…",
+  "metaDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. The Line 6 Expand D10 is an amplifier accessory from Line 6.…",
   "content": [
    {
     "h2": "Line 6 Expand D10 Overview",
-    "body": "The Line 6 Expand D10 is an overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Line 6 Expand D10 is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -46806,40 +46806,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 Helix Backpack Bag For Helix Floorboard",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 352,
   "sku": "line-6-helix-backpack-bag-for-helix-floorboard",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit.",
-  "description": "The Line 6 Helix Backpack Bag For Helix Floorboard is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
+  "shortDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control.",
+  "description": "The Line 6 Helix Backpack Bag For Helix Floorboard is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Line 6 Helix Backpack Bag For Helix Floorboard",
-  "metaDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit. The Line 6 Helix Backpack Bag For Helix Floorboard is a multi-effects…",
+  "metaDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. The Line 6 Helix Backpack Bag For Helix Floorboard is an…",
   "content": [
    {
     "h2": "Line 6 Helix Backpack Bag For Helix Floorboard Overview",
-    "body": "The Line 6 Helix Backpack Bag For Helix Floorboard is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
+    "body": "The Line 6 Helix Backpack Bag For Helix Floorboard is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -46851,40 +46851,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 Powercab-112 Plus 1x12 Active Speaker System",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Guitar Speaker Cabinets",
   "price": 1412,
   "sku": "line-6-powercab112p",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. 1x12 speaker configuration.",
-  "description": "The Line 6 Powercab-112 Plus 1x12 Active Speaker System is a guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 1x12 speaker configuration.",
+  "shortDescription": "Guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. 1x12 speaker configuration.",
+  "description": "The Line 6 Powercab-112 Plus 1x12 Active Speaker System is a guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 1x12 speaker configuration.",
   "metaTitle": "Line 6 Powercab-112 Plus 1x12 Active Speaker System",
-  "metaDescription": "Guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. 1x12 speaker configuration.",
+  "metaDescription": "Guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. 1x12 speaker configuration. The Line 6 Powercab-112 Plus 1x12 Active…",
   "content": [
    {
     "h2": "Line 6 Powercab-112 Plus 1x12 Active Speaker System Overview",
-    "body": "The Line 6 Powercab-112 Plus 1x12 Active Speaker System is a guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 1x12 speaker configuration."
+    "body": "The Line 6 Powercab-112 Plus 1x12 Active Speaker System is a guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 1x12 speaker configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Speaker Cabinet",
+      "body": "Turns an amp head’s output into sound in the room."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Shapes Your Tone",
+      "body": "Cabinet and speaker choice have a big effect on guitar sound."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Built to Tour",
+      "body": "Rugged construction for transport and stage use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitarists running an amp head or power amp."
    }
   ],
   "images": [
@@ -46986,64 +46986,19 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 HX One Stereo Effect Pedal",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 397,
   "sku": "line-6-hx-one-stereo-effect-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Line 6 HX One Stereo Effect Pedal is an overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit.",
+  "description": "The Line 6 HX One Stereo Effect Pedal is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Line 6 HX One Stereo Effect Pedal",
-  "metaDescription": "Overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone. The Line 6 HX One Stereo Effect Pedal is an overdrive pedal from Line 6. Adds…",
+  "metaDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit. The Line 6 HX One Stereo Effect Pedal is a multi-effects processor from…",
   "content": [
    {
     "h2": "Line 6 HX One Stereo Effect Pedal Overview",
-    "body": "The Line 6 HX One Stereo Effect Pedal is an overdrive pedal from Line 6. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
-     },
-     {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
-     },
-     {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
-   }
-  ],
-  "images": [
-   "/images/products/amps-effects/line-6-hx-one-stereo-effect-pedal.webp"
-  ]
- },
- {
-  "slug": "line-6-dl4-mkii-delay-modeler-pedal",
-  "name": "Line 6 DL4-MKII Delay Modeler Pedal",
-  "brand": "Line 6",
-  "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
-  "price": 455,
-  "sku": "line-6-dl4-mkii-delay-modeler-pedal",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit.",
-  "description": "The Line 6 DL4-MKII Delay Modeler Pedal is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
-  "metaTitle": "Line 6 DL4-MKII Delay Modeler Pedal",
-  "metaDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit. The Line 6 DL4-MKII Delay Modeler Pedal is a multi-effects processor from…",
-  "content": [
-   {
-    "h2": "Line 6 DL4-MKII Delay Modeler Pedal Overview",
-    "body": "The Line 6 DL4-MKII Delay Modeler Pedal is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
+    "body": "The Line 6 HX One Stereo Effect Pedal is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
@@ -47065,6 +47020,51 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
    {
     "h2": "Ideal Applications",
     "body": "For gigging players, home recording and silent practice."
+   }
+  ],
+  "images": [
+   "/images/products/amps-effects/line-6-hx-one-stereo-effect-pedal.webp"
+  ]
+ },
+ {
+  "slug": "line-6-dl4-mkii-delay-modeler-pedal",
+  "name": "Line 6 DL4-MKII Delay Modeler Pedal",
+  "brand": "Line 6",
+  "category": "amps-effects",
+  "subcategory": "Delay & Reverb",
+  "price": 455,
+  "sku": "line-6-dl4-mkii-delay-modeler-pedal",
+  "stockShort": "In stock",
+  "imported": true,
+  "shortDescription": "Delay and reverb pedal from Line 6. Adds echoes and ambience to your sound.",
+  "description": "The Line 6 DL4-MKII Delay Modeler Pedal is a delay and reverb pedal from Line 6. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
+  "metaTitle": "Line 6 DL4-MKII Delay Modeler Pedal",
+  "metaDescription": "Delay and reverb pedal from Line 6. Adds echoes and ambience to your sound. The Line 6 DL4-MKII Delay Modeler Pedal is a delay and reverb pedal from Line 6.…",
+  "content": [
+   {
+    "h2": "Line 6 DL4-MKII Delay Modeler Pedal Overview",
+    "body": "The Line 6 DL4-MKII Delay Modeler Pedal is a delay and reverb pedal from Line 6. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
+   },
+   {
+    "h2": "Key Features",
+    "sub": [
+     {
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
+     },
+     {
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
+     },
+     {
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
+     }
+    ]
+   },
+   {
+    "h2": "Ideal Applications",
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [
@@ -47211,40 +47211,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 HELIX CONTROL Foot Controller for HELIX RACK",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 776,
   "sku": "line-6-helix-control-foot-controller-for-helix-rack",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit.",
-  "description": "The Line 6 HELIX CONTROL Foot Controller for HELIX RACK is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
+  "shortDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control.",
+  "description": "The Line 6 HELIX CONTROL Foot Controller for HELIX RACK is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Line 6 HELIX CONTROL Foot Controller for HELIX RACK",
-  "metaDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit. The Line 6 HELIX CONTROL Foot Controller for HELIX RACK is a…",
+  "metaDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. The Line 6 HELIX CONTROL Foot Controller for HELIX RACK is an…",
   "content": [
    {
     "h2": "Line 6 HELIX CONTROL Foot Controller for HELIX RACK Overview",
-    "body": "The Line 6 HELIX CONTROL Foot Controller for HELIX RACK is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
+    "body": "The Line 6 HELIX CONTROL Foot Controller for HELIX RACK is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -47256,40 +47256,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 POD GO Carry Bag",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 140,
   "sku": "line-6-pod-go-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit.",
-  "description": "The Line 6 POD GO Carry Bag is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
+  "shortDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control.",
+  "description": "The Line 6 POD GO Carry Bag is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Line 6 POD GO Carry Bag",
-  "metaDescription": "Multi-effects processor from Line 6. Amp, cab and effects models in a single unit. The Line 6 POD GO Carry Bag is a multi-effects processor from Line 6.…",
+  "metaDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. The Line 6 POD GO Carry Bag is an amplifier accessory from Line…",
   "content": [
    {
     "h2": "Line 6 POD GO Carry Bag Overview",
-    "body": "The Line 6 POD GO Carry Bag is a multi-effects processor from Line 6. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
+    "body": "The Line 6 POD GO Carry Bag is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -47301,40 +47301,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Line 6 Powercab-112 1x12 Active Speaker System",
   "brand": "Line 6",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Guitar Speaker Cabinets",
   "price": 1147,
   "sku": "line-6-powercab112",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. 1x12 speaker configuration.",
-  "description": "The Line 6 Powercab-112 1x12 Active Speaker System is a guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 1x12 speaker configuration.",
+  "shortDescription": "Guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. 1x12 speaker configuration.",
+  "description": "The Line 6 Powercab-112 1x12 Active Speaker System is a guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 1x12 speaker configuration.",
   "metaTitle": "Line 6 Powercab-112 1x12 Active Speaker System",
-  "metaDescription": "Guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. 1x12 speaker configuration.",
+  "metaDescription": "Guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. 1x12 speaker configuration. The Line 6 Powercab-112 1x12 Active…",
   "content": [
    {
     "h2": "Line 6 Powercab-112 1x12 Active Speaker System Overview",
-    "body": "The Line 6 Powercab-112 1x12 Active Speaker System is a guitar amplifier combo from Line 6. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 1x12 speaker configuration."
+    "body": "The Line 6 Powercab-112 1x12 Active Speaker System is a guitar speaker cabinet from Line 6. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound. Key details from the model name: 1x12 speaker configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Speaker Cabinet",
+      "body": "Turns an amp head’s output into sound in the room."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Shapes Your Tone",
+      "body": "Cabinet and speaker choice have a big effect on guitar sound."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Built to Tour",
+      "body": "Rugged construction for transport and stage use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitarists running an amp head or power amp."
    }
   ],
   "images": [
@@ -47345,41 +47345,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "behringer-powerplay-p2-in-ear-monitor-amplifier",
   "name": "Behringer Powerplay P2 In-Ear Monitor Amplifier",
   "brand": "Behringer",
-  "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "category": "dj-live-sound",
+  "subcategory": "In-Ear Monitoring",
   "price": 61,
   "sku": "behringer-p2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 2-inch size.",
-  "description": "The Behringer Powerplay P2 In-Ear Monitor Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 2-inch size.",
+  "shortDescription": "In-ear monitoring product from Behringer. A clear personal mix on stage. 2-inch size.",
+  "description": "The Behringer Powerplay P2 In-Ear Monitor Amplifier is an in-ear monitoring product from Behringer. A clear personal mix on stage. Lower stage volume than wedge monitors. Key details from the model name: 2-inch size.",
   "metaTitle": "Behringer Powerplay P2 In-Ear Monitor Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 2-inch size. The Behringer Powerplay P2 In-Ear Monitor…",
+  "metaDescription": "In-ear monitoring product from Behringer. A clear personal mix on stage. 2-inch size. The Behringer Powerplay P2 In-Ear Monitor Amplifier is an in-ear…",
   "content": [
    {
     "h2": "Behringer Powerplay P2 In-Ear Monitor Amplifier Overview",
-    "body": "The Behringer Powerplay P2 In-Ear Monitor Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 2-inch size."
+    "body": "The Behringer Powerplay P2 In-Ear Monitor Amplifier is an in-ear monitoring product from Behringer. A clear personal mix on stage. Lower stage volume than wedge monitors. Key details from the model name: 2-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Hear Yourself",
+      "body": "A clear personal mix on stage."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Protect Your Hearing",
+      "body": "Lower stage volume than wedge monitors."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Stage Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For singers, musicians and worship teams."
    }
   ],
   "images": [
@@ -47390,41 +47390,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "behringer-powerplay-p1-in-ear-monitor-amplifier",
   "name": "Behringer PowerPlay P1 In-Ear Monitor Amplifier",
   "brand": "Behringer",
-  "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "category": "dj-live-sound",
+  "subcategory": "In-Ear Monitoring",
   "price": 84,
   "sku": "behringer-powerplay-p1-in-ear-monitor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 1-inch size.",
-  "description": "The Behringer PowerPlay P1 In-Ear Monitor Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 1-inch size.",
+  "shortDescription": "In-ear monitoring product from Behringer. A clear personal mix on stage. 1-inch size.",
+  "description": "The Behringer PowerPlay P1 In-Ear Monitor Amplifier is an in-ear monitoring product from Behringer. A clear personal mix on stage. Lower stage volume than wedge monitors. Key details from the model name: 1-inch size.",
   "metaTitle": "Behringer PowerPlay P1 In-Ear Monitor Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 1-inch size. The Behringer PowerPlay P1 In-Ear Monitor…",
+  "metaDescription": "In-ear monitoring product from Behringer. A clear personal mix on stage. 1-inch size. The Behringer PowerPlay P1 In-Ear Monitor Amplifier is an in-ear…",
   "content": [
    {
     "h2": "Behringer PowerPlay P1 In-Ear Monitor Amplifier Overview",
-    "body": "The Behringer PowerPlay P1 In-Ear Monitor Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 1-inch size."
+    "body": "The Behringer PowerPlay P1 In-Ear Monitor Amplifier is an in-ear monitoring product from Behringer. A clear personal mix on stage. Lower stage volume than wedge monitors. Key details from the model name: 1-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Hear Yourself",
+      "body": "A clear personal mix on stage."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Protect Your Hearing",
+      "body": "Lower stage volume than wedge monitors."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Stage Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For singers, musicians and worship teams."
    }
   ],
   "images": [
@@ -48830,41 +48830,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "singular-sound-beatbuddy-2-drum-machine-pedal",
   "name": "Singular Sound BeatBuddy 2 Drum Machine Pedal",
   "brand": "Singular Sound (Beatbuddy)",
-  "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 794,
   "sku": "singular-sound-beatbuddy-2-drum-machine-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Singular Sound BeatBuddy 2 Drum Machine Pedal is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves.",
+  "description": "The Singular Sound BeatBuddy 2 Drum Machine Pedal is a groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Singular Sound BeatBuddy 2 Drum Machine Pedal",
-  "metaDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. The Singular Sound BeatBuddy 2 Drum Machine Pedal is an…",
+  "metaDescription": "Groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves. The Singular Sound BeatBuddy 2 Drum Machine Pedal is a groovebox from Singular…",
   "content": [
    {
     "h2": "Singular Sound BeatBuddy 2 Drum Machine Pedal Overview",
-    "body": "The Singular Sound BeatBuddy 2 Drum Machine Pedal is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Singular Sound BeatBuddy 2 Drum Machine Pedal is a groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -48875,41 +48875,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "singular-sound-beatbuddy-mini-2-drum-machine-pedal",
   "name": "Singular Sound BeatBuddy Mini 2 Drum Machine Pedal",
   "brand": "Singular Sound (Beatbuddy)",
-  "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 246,
   "sku": "beatbuddy-mini-2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Singular Sound BeatBuddy Mini 2 Drum Machine Pedal is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves.",
+  "description": "The Singular Sound BeatBuddy Mini 2 Drum Machine Pedal is a groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Singular Sound BeatBuddy Mini 2 Drum Machine Pedal",
-  "metaDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. The Singular Sound BeatBuddy Mini 2 Drum Machine Pedal is…",
+  "metaDescription": "Groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves. The Singular Sound BeatBuddy Mini 2 Drum Machine Pedal is a groovebox from…",
   "content": [
    {
     "h2": "Singular Sound BeatBuddy Mini 2 Drum Machine Pedal Overview",
-    "body": "The Singular Sound BeatBuddy Mini 2 Drum Machine Pedal is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Singular Sound BeatBuddy Mini 2 Drum Machine Pedal is a groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -48921,40 +48921,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "NUX NU-X Mini Core Series HOOK Drum & Loop Effects Pedal",
   "brand": "NUX",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Loopers",
   "price": 142,
   "sku": "nu-x-mini-core-series-hook-drum-loop-effects-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The NUX NU-X Mini Core Series HOOK Drum & Loop Effects Pedal is an overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Looper from NUX. Record and overdub phrases to build full arrangements live.",
+  "description": "The NUX NU-X Mini Core Series HOOK Drum & Loop Effects Pedal is a looper from NUX. Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts.",
   "metaTitle": "NUX NU-X Mini Core Series HOOK Drum & Loop Effects Pedal",
-  "metaDescription": "Overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. The NUX NU-X Mini Core Series HOOK Drum & Loop Effects Pedal is an overdrive…",
+  "metaDescription": "Looper from NUX. Record and overdub phrases to build full arrangements live. The NUX NU-X Mini Core Series HOOK Drum & Loop Effects Pedal is a looper from…",
   "content": [
    {
     "h2": "NUX NU-X Mini Core Series HOOK Drum & Loop Effects Pedal Overview",
-    "body": "The NUX NU-X Mini Core Series HOOK Drum & Loop Effects Pedal is an overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The NUX NU-X Mini Core Series HOOK Drum & Loop Effects Pedal is a looper from NUX. Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Layer Parts",
+      "body": "Record and overdub phrases to build full arrangements live."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Practice Tool",
+      "body": "Jam over your own rhythm parts."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Foot Control",
+      "body": "Hands-free operation on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For solo performers, buskers and practice."
    }
   ],
   "images": [
@@ -48965,41 +48965,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "polyend-step-pedal-format-drum-machine",
   "name": "Polyend STEP Pedal-Format Drum Machine",
   "brand": "Polyend",
-  "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 882,
   "sku": "polyend-step-pedal-format-drum-machine",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Polyend. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Polyend STEP Pedal-Format Drum Machine is an overdrive pedal from Polyend. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Groovebox from Polyend. Program drum patterns and grooves.",
+  "description": "The Polyend STEP Pedal-Format Drum Machine is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Polyend STEP Pedal-Format Drum Machine",
-  "metaDescription": "Overdrive pedal from Polyend. Adds warm, touch-sensitive breakup to your tone. The Polyend STEP Pedal-Format Drum Machine is an overdrive pedal from…",
+  "metaDescription": "Groovebox from Polyend. Program drum patterns and grooves. The Polyend STEP Pedal-Format Drum Machine is a groovebox from Polyend. Program drum patterns and…",
   "content": [
    {
     "h2": "Polyend STEP Pedal-Format Drum Machine Overview",
-    "body": "The Polyend STEP Pedal-Format Drum Machine is an overdrive pedal from Polyend. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Polyend STEP Pedal-Format Drum Machine is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -49100,41 +49100,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "singular-sound-beatbuddy-drum-machine-pedal",
   "name": "Singular Sound BeatBuddy Drum Machine Pedal",
   "brand": "Singular Sound (Beatbuddy)",
-  "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 597,
   "sku": "beatbuddy-drum-machine-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Singular Sound BeatBuddy Drum Machine Pedal is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves.",
+  "description": "The Singular Sound BeatBuddy Drum Machine Pedal is a groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Singular Sound BeatBuddy Drum Machine Pedal",
-  "metaDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. The Singular Sound BeatBuddy Drum Machine Pedal is an…",
+  "metaDescription": "Groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves. The Singular Sound BeatBuddy Drum Machine Pedal is a groovebox from Singular…",
   "content": [
    {
     "h2": "Singular Sound BeatBuddy Drum Machine Pedal Overview",
-    "body": "The Singular Sound BeatBuddy Drum Machine Pedal is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Singular Sound BeatBuddy Drum Machine Pedal is a groovebox from Singular Sound (Beatbuddy). Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -49145,41 +49145,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "moog-theremini-mini-theremin",
   "name": "Moog Theremini Mini Theremin",
   "brand": "Moog",
-  "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "category": "keys-synths",
+  "subcategory": "Synthesizers",
   "price": 644,
   "sku": "moog-theremini-mini-theremin",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Moog. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Moog Theremini Mini Theremin is an overdrive pedal from Moog. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Electronic instrument from Moog. Plays its own electronic sounds.",
+  "description": "The Moog Theremini Mini Theremin is an electronic instrument from Moog. Plays its own electronic sounds. Made for hands-on playing.",
   "metaTitle": "Moog Theremini Mini Theremin",
-  "metaDescription": "Overdrive pedal from Moog. Adds warm, touch-sensitive breakup to your tone. The Moog Theremini Mini Theremin is an overdrive pedal from Moog. Adds warm,…",
+  "metaDescription": "Electronic instrument from Moog. Plays its own electronic sounds. The Moog Theremini Mini Theremin is an electronic instrument from Moog. Plays its own…",
   "content": [
    {
     "h2": "Moog Theremini Mini Theremin Overview",
-    "body": "The Moog Theremini Mini Theremin is an overdrive pedal from Moog. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Moog Theremini Mini Theremin is an electronic instrument from Moog. Plays its own electronic sounds. Made for hands-on playing."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Electronic Voice",
+      "body": "Plays its own electronic sounds."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Made for hands-on playing."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For players, producers and collectors."
    }
   ],
   "images": [
@@ -49191,40 +49191,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Meris Enzo X Multi-voice Instrument Synthesizer Pedal",
   "brand": "Meris",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 882,
   "sku": "meris-enzo-x-multi-voice-instrument-synthesizer-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Meris Enzo X Multi-voice Instrument Synthesizer Pedal is an overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Meris Enzo X Multi-voice Instrument Synthesizer Pedal is a wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Meris Enzo X Multi-voice Instrument Synthesizer Pedal",
-  "metaDescription": "Overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. The Meris Enzo X Multi-voice Instrument Synthesizer Pedal is an overdrive pedal…",
+  "metaDescription": "Wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. The Meris Enzo X Multi-voice Instrument Synthesizer…",
   "content": [
    {
     "h2": "Meris Enzo X Multi-voice Instrument Synthesizer Pedal Overview",
-    "body": "The Meris Enzo X Multi-voice Instrument Synthesizer Pedal is an overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Meris Enzo X Multi-voice Instrument Synthesizer Pedal is a wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -49280,41 +49280,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "allen-and-heath-me-1-personal-mixer-me1",
   "name": "Allen and Heath ME-1 Personal Mixer (ME1)",
   "brand": "Allen and Heath",
-  "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "category": "dj-live-sound",
+  "subcategory": "In-Ear Monitoring",
   "price": 1015,
   "sku": "allen-and-heath-me-1-personal-mixer-for-a-h-digital-mixers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Allen and Heath. Amp, cab and effects models in a single unit.",
-  "description": "The Allen and Heath ME-1 Personal Mixer (ME1) is a multi-effects processor from Allen and Heath. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
+  "shortDescription": "In-ear monitoring product from Allen and Heath. A clear personal mix on stage.",
+  "description": "The Allen and Heath ME-1 Personal Mixer (ME1) is an in-ear monitoring product from Allen and Heath. A clear personal mix on stage. Lower stage volume than wedge monitors.",
   "metaTitle": "Allen and Heath ME-1 Personal Mixer (ME1)",
-  "metaDescription": "Multi-effects processor from Allen and Heath. Amp, cab and effects models in a single unit. The Allen and Heath ME-1 Personal Mixer (ME1) is a multi-effects…",
+  "metaDescription": "In-ear monitoring product from Allen and Heath. A clear personal mix on stage. The Allen and Heath ME-1 Personal Mixer (ME1) is an in-ear monitoring product…",
   "content": [
    {
     "h2": "Allen and Heath ME-1 Personal Mixer Overview",
-    "body": "The Allen and Heath ME-1 Personal Mixer (ME1) is a multi-effects processor from Allen and Heath. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
+    "body": "The Allen and Heath ME-1 Personal Mixer (ME1) is an in-ear monitoring product from Allen and Heath. A clear personal mix on stage. Lower stage volume than wedge monitors."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Hear Yourself",
+      "body": "A clear personal mix on stage."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Protect Your Hearing",
+      "body": "Lower stage volume than wedge monitors."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Stage Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For singers, musicians and worship teams."
    }
   ],
   "images": [
@@ -49326,40 +49326,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss SY-200 Guitar Synthesizer Pedal",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 521,
   "sku": "boss-sy-200-guitar-synthesizer-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss SY-200 Guitar Synthesizer Pedal is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Boss SY-200 Guitar Synthesizer Pedal is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Boss SY-200 Guitar Synthesizer Pedal",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss SY-200 Guitar Synthesizer Pedal is an overdrive pedal from Boss. Adds…",
+  "metaDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. The Boss SY-200 Guitar Synthesizer Pedal is a wah,…",
   "content": [
    {
     "h2": "Boss SY-200 Guitar Synthesizer Pedal Overview",
-    "body": "The Boss SY-200 Guitar Synthesizer Pedal is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss SY-200 Guitar Synthesizer Pedal is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -49416,40 +49416,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss SY-1 Synthesizer Effect Pedal",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 317,
   "sku": "boss-sy1",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss SY-1 Synthesizer Effect Pedal is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Boss SY-1 Synthesizer Effect Pedal is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Boss SY-1 Synthesizer Effect Pedal",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss SY-1 Synthesizer Effect Pedal is an overdrive pedal from Boss. Adds…",
+  "metaDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. The Boss SY-1 Synthesizer Effect Pedal is a wah,…",
   "content": [
    {
     "h2": "Boss SY-1 Synthesizer Effect Pedal Overview",
-    "body": "The Boss SY-1 Synthesizer Effect Pedal is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss SY-1 Synthesizer Effect Pedal is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -49461,40 +49461,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Pico Atomic Cluster Spectral Decomposer Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 282,
   "sku": "electro-harmonix-pico-atomic-cluster-spectral-decomposer-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix Pico Atomic Cluster Spectral Decomposer Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Electro Harmonix Pico Atomic Cluster Spectral Decomposer Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Electro Harmonix Pico Atomic Cluster Spectral Decomposer…",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix Pico Atomic Cluster Spectral Decomposer Pedal…",
+  "metaDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. The Electro Harmonix Pico Atomic Cluster…",
   "content": [
    {
     "h2": "Electro Harmonix Pico Atomic Cluster Spectral Decomposer Pedal Overview",
-    "body": "The Electro Harmonix Pico Atomic Cluster Spectral Decomposer Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix Pico Atomic Cluster Spectral Decomposer Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -49551,40 +49551,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Way Huge Atreides Analog Weirding Module Pedal",
   "brand": "Way Huge",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 346,
   "sku": "way-huge-atreides-analog-weirding-module-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Way Huge. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Way Huge Atreides Analog Weirding Module Pedal is an overdrive pedal from Way Huge. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Way Huge. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Way Huge Atreides Analog Weirding Module Pedal is a wah, filter or pitch effect from Way Huge. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Way Huge Atreides Analog Weirding Module Pedal",
-  "metaDescription": "Overdrive pedal from Way Huge. Adds warm, touch-sensitive breakup to your tone. The Way Huge Atreides Analog Weirding Module Pedal is an overdrive pedal…",
+  "metaDescription": "Wah, filter or pitch effect from Way Huge. Sweeping filters, octaves and pitch effects for standout parts. The Way Huge Atreides Analog Weirding Module…",
   "content": [
    {
     "h2": "Way Huge Atreides Analog Weirding Module Pedal Overview",
-    "body": "The Way Huge Atreides Analog Weirding Module Pedal is an overdrive pedal from Way Huge. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Way Huge Atreides Analog Weirding Module Pedal is a wah, filter or pitch effect from Way Huge. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -49596,40 +49596,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Frequency Analyzer Ring Modulator Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Modulation Pedals",
   "price": 337,
   "sku": "electro-harmonix-frequency-analyzer-ring-modulator-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix Frequency Analyzer Ring Modulator Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The Electro Harmonix Frequency Analyzer Ring Modulator Pedal is a modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "Electro Harmonix Frequency Analyzer Ring Modulator Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix Frequency Analyzer Ring Modulator Pedal is an…",
+  "metaDescription": "Modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone. The Electro Harmonix Frequency Analyzer Ring…",
   "content": [
    {
     "h2": "Electro Harmonix Frequency Analyzer Ring Modulator Pedal Overview",
-    "body": "The Electro Harmonix Frequency Analyzer Ring Modulator Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix Frequency Analyzer Ring Modulator Pedal is a modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -49641,40 +49641,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix KEY9 Electric Piano Machine",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 550,
   "sku": "electro-harmonix-key9",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix KEY9 Electric Piano Machine is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Electro Harmonix KEY9 Electric Piano Machine is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Electro Harmonix KEY9 Electric Piano Machine",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix KEY9 Electric Piano Machine is an overdrive…",
+  "metaDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. The Electro Harmonix KEY9 Electric Piano…",
   "content": [
    {
     "h2": "Electro Harmonix KEY9 Electric Piano Machine Overview",
-    "body": "The Electro Harmonix KEY9 Electric Piano Machine is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix KEY9 Electric Piano Machine is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -49731,40 +49731,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Meris Enzo Multi-Voice Instrument Synthesizer Pedal",
   "brand": "Meris",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 474,
   "sku": "meris-enzo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Meris Enzo Multi-Voice Instrument Synthesizer Pedal is an overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Meris Enzo Multi-Voice Instrument Synthesizer Pedal is a wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Meris Enzo Multi-Voice Instrument Synthesizer Pedal",
-  "metaDescription": "Overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. The Meris Enzo Multi-Voice Instrument Synthesizer Pedal is an overdrive pedal…",
+  "metaDescription": "Wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. The Meris Enzo Multi-Voice Instrument Synthesizer…",
   "content": [
    {
     "h2": "Meris Enzo Multi-Voice Instrument Synthesizer Pedal Overview",
-    "body": "The Meris Enzo Multi-Voice Instrument Synthesizer Pedal is an overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Meris Enzo Multi-Voice Instrument Synthesizer Pedal is a wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -49911,40 +49911,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Micro Synthesizer Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 702,
   "sku": "electro-harmonix-micro-synthesizer-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix Micro Synthesizer Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Electro Harmonix Micro Synthesizer Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Electro Harmonix Micro Synthesizer Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix Micro Synthesizer Pedal is an overdrive pedal…",
+  "metaDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. The Electro Harmonix Micro Synthesizer…",
   "content": [
    {
     "h2": "Electro Harmonix Micro Synthesizer Pedal Overview",
-    "body": "The Electro Harmonix Micro Synthesizer Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix Micro Synthesizer Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -50046,40 +50046,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix B9 Organ Machine Effects Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 550,
   "sku": "electro-harmonix-b9-organ-machine-effects-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix B9 Organ Machine Effects Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Electro Harmonix B9 Organ Machine Effects Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Electro Harmonix B9 Organ Machine Effects Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix B9 Organ Machine Effects Pedal is an overdrive…",
+  "metaDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. The Electro Harmonix B9 Organ Machine…",
   "content": [
    {
     "h2": "Electro Harmonix B9 Organ Machine Effects Pedal Overview",
-    "body": "The Electro Harmonix B9 Organ Machine Effects Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix B9 Organ Machine Effects Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -50091,40 +50091,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix C9 Organ Machine Effects Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 550,
   "sku": "electro-harmonix-c9-organ-machine-effects-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix C9 Organ Machine Effects Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Electro Harmonix C9 Organ Machine Effects Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Electro Harmonix C9 Organ Machine Effects Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix C9 Organ Machine Effects Pedal is an overdrive…",
+  "metaDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. The Electro Harmonix C9 Organ Machine…",
   "content": [
    {
     "h2": "Electro Harmonix C9 Organ Machine Effects Pedal Overview",
-    "body": "The Electro Harmonix C9 Organ Machine Effects Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix C9 Organ Machine Effects Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -50136,40 +50136,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Digitech DOD Gonkulator Ring-Modulator Pedal",
   "brand": "Digitech",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Modulation Pedals",
   "price": 282,
   "sku": "digitech-dod-gonkulator-ring-modulator-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Digitech DOD Gonkulator Ring-Modulator Pedal is an overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Modulation pedal from Digitech. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The Digitech DOD Gonkulator Ring-Modulator Pedal is a modulation pedal from Digitech. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "Digitech DOD Gonkulator Ring-Modulator Pedal",
-  "metaDescription": "Overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. The Digitech DOD Gonkulator Ring-Modulator Pedal is an overdrive pedal from…",
+  "metaDescription": "Modulation pedal from Digitech. Chorus, flange, phase or tremolo style effects add motion to your tone. The Digitech DOD Gonkulator Ring-Modulator Pedal is…",
   "content": [
    {
     "h2": "Digitech DOD Gonkulator Ring-Modulator Pedal Overview",
-    "body": "The Digitech DOD Gonkulator Ring-Modulator Pedal is an overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Digitech DOD Gonkulator Ring-Modulator Pedal is a modulation pedal from Digitech. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -50226,40 +50226,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss VO-1 Vocoder Pedal (VO1)",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 332,
   "sku": "boss-vo-1-vocoder-pedal-vo1",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss VO-1 Vocoder Pedal (VO1) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Boss VO-1 Vocoder Pedal (VO1) is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Boss VO-1 Vocoder Pedal (VO1)",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss VO-1 Vocoder Pedal (VO1) is an overdrive pedal from Boss. Adds warm,…",
+  "metaDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. The Boss VO-1 Vocoder Pedal (VO1) is a wah, filter or…",
   "content": [
    {
     "h2": "Boss VO-1 Vocoder Pedal Overview",
-    "body": "The Boss VO-1 Vocoder Pedal (VO1) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss VO-1 Vocoder Pedal (VO1) is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -50721,40 +50721,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Aguilar Octamizer DLX Pedal",
   "brand": "Aguilar",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 475,
   "sku": "aguilar-octamizer-dlx-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Aguilar. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Aguilar Octamizer DLX Pedal is an overdrive pedal from Aguilar. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Aguilar. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Aguilar Octamizer DLX Pedal is a wah, filter or pitch effect from Aguilar. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Aguilar Octamizer DLX Pedal",
-  "metaDescription": "Overdrive pedal from Aguilar. Adds warm, touch-sensitive breakup to your tone. The Aguilar Octamizer DLX Pedal is an overdrive pedal from Aguilar. Adds…",
+  "metaDescription": "Wah, filter or pitch effect from Aguilar. Sweeping filters, octaves and pitch effects for standout parts. The Aguilar Octamizer DLX Pedal is a wah, filter…",
   "content": [
    {
     "h2": "Aguilar Octamizer DLX Pedal Overview",
-    "body": "The Aguilar Octamizer DLX Pedal is an overdrive pedal from Aguilar. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Aguilar Octamizer DLX Pedal is a wah, filter or pitch effect from Aguilar. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -51261,40 +51261,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Behringer BM17 Frequency Box",
   "brand": "Behringer",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 198,
   "sku": "behringer-bm17-frequency-box",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Behringer. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Behringer BM17 Frequency Box is an overdrive pedal from Behringer. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Behringer. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Behringer BM17 Frequency Box is a wah, filter or pitch effect from Behringer. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Behringer BM17 Frequency Box",
-  "metaDescription": "Overdrive pedal from Behringer. Adds warm, touch-sensitive breakup to your tone. The Behringer BM17 Frequency Box is an overdrive pedal from Behringer. Adds…",
+  "metaDescription": "Wah, filter or pitch effect from Behringer. Sweeping filters, octaves and pitch effects for standout parts. The Behringer BM17 Frequency Box is a wah,…",
   "content": [
    {
     "h2": "Behringer BM17 Frequency Box Overview",
-    "body": "The Behringer BM17 Frequency Box is an overdrive pedal from Behringer. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Behringer BM17 Frequency Box is a wah, filter or pitch effect from Behringer. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -52026,40 +52026,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Behringer TM300 Tube Amp Modeler",
   "brand": "Behringer",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 52,
   "sku": "behringer-tm300-tube-amp-modeler",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Behringer TM300 Tube Amp Modeler is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Utility pedal from Behringer. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Behringer TM300 Tube Amp Modeler is an utility pedal from Behringer. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Behringer TM300 Tube Amp Modeler",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. The Behringer TM300 Tube Amp Modeler is a guitar amplifier…",
+  "metaDescription": "Utility pedal from Behringer. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Behringer TM300 Tube Amp Modeler is an utility…",
   "content": [
    {
     "h2": "Behringer TM300 Tube Amp Modeler Overview",
-    "body": "The Behringer TM300 Tube Amp Modeler is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Behringer TM300 Tube Amp Modeler is an utility pedal from Behringer. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Pedalboard Ready",
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -53331,40 +53331,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss CS-3 Compression Sustainer (CS3)",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 166,
   "sku": "boss-cs-3-compression-sustainer-cs3",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss CS-3 Compression Sustainer (CS3) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Utility pedal from Boss. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Boss CS-3 Compression Sustainer (CS3) is an utility pedal from Boss. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Boss CS-3 Compression Sustainer (CS3)",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss CS-3 Compression Sustainer (CS3) is an overdrive pedal from Boss. Adds…",
+  "metaDescription": "Utility pedal from Boss. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Boss CS-3 Compression Sustainer (CS3) is an utility…",
   "content": [
    {
     "h2": "Boss CS-3 Compression Sustainer Overview",
-    "body": "The Boss CS-3 Compression Sustainer (CS3) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss CS-3 Compression Sustainer (CS3) is an utility pedal from Boss. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
       "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -53916,40 +53916,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss EX4 Effects Expander",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 455,
   "sku": "boss-ex4-effects-expander",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss EX4 Effects Expander is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Utility pedal from Boss. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Boss EX4 Effects Expander is an utility pedal from Boss. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Boss EX4 Effects Expander",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss EX4 Effects Expander is an overdrive pedal from Boss. Adds warm,…",
+  "metaDescription": "Utility pedal from Boss. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Boss EX4 Effects Expander is an utility pedal from…",
   "content": [
    {
     "h2": "Boss EX4 Effects Expander Overview",
-    "body": "The Boss EX4 Effects Expander is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss EX4 Effects Expander is an utility pedal from Boss. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
       "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -54276,40 +54276,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss GX1 Guitar Effects Processor",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 325,
   "sku": "boss-gx1-guitar-effects-processor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss GX1 Guitar Effects Processor is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit.",
+  "description": "The Boss GX1 Guitar Effects Processor is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Boss GX1 Guitar Effects Processor",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss GX1 Guitar Effects Processor is an overdrive pedal from Boss. Adds…",
+  "metaDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit. The Boss GX1 Guitar Effects Processor is a multi-effects processor from…",
   "content": [
    {
     "h2": "Boss GX1 Guitar Effects Processor Overview",
-    "body": "The Boss GX1 Guitar Effects Processor is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss GX1 Guitar Effects Processor is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -54321,40 +54321,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss GX10 Guitar Effects Processor",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 474,
   "sku": "boss-gx10-guitar-effects-processor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss GX10 Guitar Effects Processor is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit.",
+  "description": "The Boss GX10 Guitar Effects Processor is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Boss GX10 Guitar Effects Processor",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss GX10 Guitar Effects Processor is an overdrive pedal from Boss. Adds…",
+  "metaDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit. The Boss GX10 Guitar Effects Processor is a multi-effects processor from…",
   "content": [
    {
     "h2": "Boss GX10 Guitar Effects Processor Overview",
-    "body": "The Boss GX10 Guitar Effects Processor is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss GX10 Guitar Effects Processor is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -55176,40 +55176,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss PS-6 Harmonist (PS6)",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 246,
   "sku": "boss-ps-6-harmonist-ps6",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss PS-6 Harmonist (PS6) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Boss PS-6 Harmonist (PS6) is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Boss PS-6 Harmonist (PS6)",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss PS-6 Harmonist (PS6) is an overdrive pedal from Boss. Adds warm,…",
+  "metaDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. The Boss PS-6 Harmonist (PS6) is a wah, filter or…",
   "content": [
    {
     "h2": "Boss PS-6 Harmonist Overview",
-    "body": "The Boss PS-6 Harmonist (PS6) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss PS-6 Harmonist (PS6) is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -55221,40 +55221,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss PSA240 Power Adapter",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Pedal Power, Boards & Cables",
   "price": 48,
   "sku": "boss-psa240-power-adapter",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss PSA240 Power Adapter is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Pedalboard accessory from Boss. Power, mount or connect your pedals neatly.",
+  "description": "The Boss PSA240 Power Adapter is a pedalboard accessory from Boss. Power, mount or connect your pedals neatly. Designed to reduce noise and failures.",
   "metaTitle": "Boss PSA240 Power Adapter",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss PSA240 Power Adapter is an overdrive pedal from Boss. Adds warm,…",
+  "metaDescription": "Pedalboard accessory from Boss. Power, mount or connect your pedals neatly. The Boss PSA240 Power Adapter is a pedalboard accessory from Boss. Power, mount…",
   "content": [
    {
     "h2": "Boss PSA240 Power Adapter Overview",
-    "body": "The Boss PSA240 Power Adapter is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss PSA240 Power Adapter is a pedalboard accessory from Boss. Power, mount or connect your pedals neatly. Designed to reduce noise and failures."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Tidy Rig",
+      "body": "Power, mount or connect your pedals neatly."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Reliable Connection",
+      "body": "Designed to reduce noise and failures."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Gig Ready",
+      "body": "Built for setting up and packing down quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists building a pedalboard."
    }
   ],
   "images": [
@@ -55311,40 +55311,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss PX-1 Plugout FX (PX1)",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 284,
   "sku": "boss-px-1-plugout-fx-px1",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss PX-1 Plugout FX (PX1) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit.",
+  "description": "The Boss PX-1 Plugout FX (PX1) is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Boss PX-1 Plugout FX (PX1)",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss PX-1 Plugout FX (PX1) is an overdrive pedal from Boss. Adds warm,…",
+  "metaDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit. The Boss PX-1 Plugout FX (PX1) is a multi-effects processor from Boss. Amp,…",
   "content": [
    {
     "h2": "Boss PX-1 Plugout FX Overview",
-    "body": "The Boss PX-1 Plugout FX (PX1) is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss PX-1 Plugout FX (PX1) is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -56076,40 +56076,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Roland Boss SL-2 Slicer Pedal",
   "brand": "Roland",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Modulation Pedals",
   "price": 243,
   "sku": "boss-sl-2-slicer-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Roland. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Roland Boss SL-2 Slicer Pedal is an overdrive pedal from Roland. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Modulation pedal from Roland. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The Roland Boss SL-2 Slicer Pedal is a modulation pedal from Roland. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "Roland Boss SL-2 Slicer Pedal",
-  "metaDescription": "Overdrive pedal from Roland. Adds warm, touch-sensitive breakup to your tone. The Roland Boss SL-2 Slicer Pedal is an overdrive pedal from Roland. Adds…",
+  "metaDescription": "Modulation pedal from Roland. Chorus, flange, phase or tremolo style effects add motion to your tone. The Roland Boss SL-2 Slicer Pedal is a modulation…",
   "content": [
    {
     "h2": "Roland Boss SL-2 Slicer Pedal Overview",
-    "body": "The Roland Boss SL-2 Slicer Pedal is an overdrive pedal from Roland. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Roland Boss SL-2 Slicer Pedal is a modulation pedal from Roland. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -56256,40 +56256,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss VG-800 V-Guitar Processor",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 882,
   "sku": "boss-vg-800-v-guitar-processor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss VG-800 V-Guitar Processor is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit.",
+  "description": "The Boss VG-800 V-Guitar Processor is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Boss VG-800 V-Guitar Processor",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss VG-800 V-Guitar Processor is an overdrive pedal from Boss. Adds warm,…",
+  "metaDescription": "Multi-effects processor from Boss. Amp, cab and effects models in a single unit. The Boss VG-800 V-Guitar Processor is a multi-effects processor from Boss.…",
   "content": [
    {
     "h2": "Boss VG-800 V-Guitar Processor Overview",
-    "body": "The Boss VG-800 V-Guitar Processor is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss VG-800 V-Guitar Processor is a multi-effects processor from Boss. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -56301,40 +56301,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss XS1 Compact Poly Shifter Pedal",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 284,
   "sku": "boss-xs1-compact-poly-shifter-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss XS1 Compact Poly Shifter Pedal is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Boss XS1 Compact Poly Shifter Pedal is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Boss XS1 Compact Poly Shifter Pedal",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss XS1 Compact Poly Shifter Pedal is an overdrive pedal from Boss. Adds…",
+  "metaDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. The Boss XS1 Compact Poly Shifter Pedal is a wah,…",
   "content": [
    {
     "h2": "Boss XS1 Compact Poly Shifter Pedal Overview",
-    "body": "The Boss XS1 Compact Poly Shifter Pedal is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss XS1 Compact Poly Shifter Pedal is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -56346,40 +56346,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Boss XS100 Poly Shifter Pedal",
   "brand": "Boss",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 451,
   "sku": "boss-xs100-poly-shifter-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Boss XS100 Poly Shifter Pedal is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Boss XS100 Poly Shifter Pedal is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Boss XS100 Poly Shifter Pedal",
-  "metaDescription": "Overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. The Boss XS100 Poly Shifter Pedal is an overdrive pedal from Boss. Adds warm,…",
+  "metaDescription": "Wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. The Boss XS100 Poly Shifter Pedal is a wah, filter or…",
   "content": [
    {
     "h2": "Boss XS100 Poly Shifter Pedal Overview",
-    "body": "The Boss XS100 Poly Shifter Pedal is an overdrive pedal from Boss. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Boss XS100 Poly Shifter Pedal is a wah, filter or pitch effect from Boss. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -56391,40 +56391,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Carson DC60PK Pedal DC Power Cables (10-pack)",
   "brand": "Carson Cable Co",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Pedal Power, Boards & Cables",
   "price": 13.2,
   "sku": "carson-dc60pk-pedal-dc-power-cables-10-pack",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Carson Cable Co. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Carson DC60PK Pedal DC Power Cables (10-pack) is an overdrive pedal from Carson Cable Co. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Pedalboard accessory from Carson Cable Co. Power, mount or connect your pedals neatly.",
+  "description": "The Carson DC60PK Pedal DC Power Cables (10-pack) is a pedalboard accessory from Carson Cable Co. Power, mount or connect your pedals neatly. Designed to reduce noise and failures.",
   "metaTitle": "Carson DC60PK Pedal DC Power Cables (10-pack)",
-  "metaDescription": "Overdrive pedal from Carson Cable Co. Adds warm, touch-sensitive breakup to your tone. The Carson DC60PK Pedal DC Power Cables (10-pack) is an overdrive…",
+  "metaDescription": "Pedalboard accessory from Carson Cable Co. Power, mount or connect your pedals neatly. The Carson DC60PK Pedal DC Power Cables (10-pack) is a pedalboard…",
   "content": [
    {
     "h2": "Carson DC60PK Pedal DC Power Cables Overview",
-    "body": "The Carson DC60PK Pedal DC Power Cables (10-pack) is an overdrive pedal from Carson Cable Co. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Carson DC60PK Pedal DC Power Cables (10-pack) is a pedalboard accessory from Carson Cable Co. Power, mount or connect your pedals neatly. Designed to reduce noise and failures."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Tidy Rig",
+      "body": "Power, mount or connect your pedals neatly."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Reliable Connection",
+      "body": "Designed to reduce noise and failures."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Gig Ready",
+      "body": "Built for setting up and packing down quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists building a pedalboard."
    }
   ],
   "images": [
@@ -56526,40 +56526,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Carson RPC18 18v DC Power Adaptor",
   "brand": "Carson Cable Co",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Pedal Power, Boards & Cables",
   "price": 22,
   "sku": "carson-18v-effect-pedal-power-supply",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Carson Cable Co. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Carson RPC18 18v DC Power Adaptor is an overdrive pedal from Carson Cable Co. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Pedalboard accessory from Carson Cable Co. Power, mount or connect your pedals neatly.",
+  "description": "The Carson RPC18 18v DC Power Adaptor is a pedalboard accessory from Carson Cable Co. Power, mount or connect your pedals neatly. Designed to reduce noise and failures.",
   "metaTitle": "Carson RPC18 18v DC Power Adaptor",
-  "metaDescription": "Overdrive pedal from Carson Cable Co. Adds warm, touch-sensitive breakup to your tone. The Carson RPC18 18v DC Power Adaptor is an overdrive pedal from…",
+  "metaDescription": "Pedalboard accessory from Carson Cable Co. Power, mount or connect your pedals neatly. The Carson RPC18 18v DC Power Adaptor is a pedalboard accessory from…",
   "content": [
    {
     "h2": "Carson RPC18 18v DC Power Adaptor Overview",
-    "body": "The Carson RPC18 18v DC Power Adaptor is an overdrive pedal from Carson Cable Co. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Carson RPC18 18v DC Power Adaptor is a pedalboard accessory from Carson Cable Co. Power, mount or connect your pedals neatly. Designed to reduce noise and failures."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Tidy Rig",
+      "body": "Power, mount or connect your pedals neatly."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Reliable Connection",
+      "body": "Designed to reduce noise and failures."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Gig Ready",
+      "body": "Built for setting up and packing down quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists building a pedalboard."
    }
   ],
   "images": [
@@ -57066,40 +57066,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Digitech DOD 250X Overdrive Preamp Pedal",
   "brand": "Digitech",
   "category": "amps-effects",
-  "subcategory": "Compressors, EQ & Utility",
+  "subcategory": "Overdrive Pedals",
   "price": 185,
   "sku": "dod-250x-overdrive-preamp-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Utility pedal from Digitech. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
-  "description": "The Digitech DOD 250X Overdrive Preamp Pedal is an utility pedal from Digitech. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
+  "shortDescription": "Overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone.",
+  "description": "The Digitech DOD 250X Overdrive Preamp Pedal is an overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
   "metaTitle": "Digitech DOD 250X Overdrive Preamp Pedal",
-  "metaDescription": "Utility pedal from Digitech. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Digitech DOD 250X Overdrive Preamp Pedal is an…",
+  "metaDescription": "Overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. The Digitech DOD 250X Overdrive Preamp Pedal is an overdrive pedal from…",
   "content": [
    {
     "h2": "Digitech DOD 250X Overdrive Preamp Pedal Overview",
-    "body": "The Digitech DOD 250X Overdrive Preamp Pedal is an utility pedal from Digitech. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
+    "body": "The Digitech DOD 250X Overdrive Preamp Pedal is an overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rig Control",
-      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
+      "h3": "Amp-Like Drive",
+      "body": "Adds warm, touch-sensitive breakup to your tone."
      },
      {
-      "h3": "Transparent Workhorse",
-      "body": "Designed to support your tone rather than colour it."
+      "h3": "Stackable",
+      "body": "Works with your amp’s own drive or other pedals."
      },
      {
       "h3": "Pedalboard Ready",
-      "body": "Compact and gig-tough."
+      "body": "A compact stompbox built for live use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For players fine-tuning a pedalboard."
+    "body": "For blues, rock, country and indie guitarists."
    }
   ],
   "images": [
@@ -57831,40 +57831,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Digitech FreqOut Natural Feedback Creator Pedal",
   "brand": "Digitech",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 290,
   "sku": "digitech-freqout-natural-feedback-creator-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Digitech FreqOut Natural Feedback Creator Pedal is an overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Digitech. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Digitech FreqOut Natural Feedback Creator Pedal is a wah, filter or pitch effect from Digitech. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Digitech FreqOut Natural Feedback Creator Pedal",
-  "metaDescription": "Overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. The Digitech FreqOut Natural Feedback Creator Pedal is an overdrive pedal…",
+  "metaDescription": "Wah, filter or pitch effect from Digitech. Sweeping filters, octaves and pitch effects for standout parts. The Digitech FreqOut Natural Feedback Creator…",
   "content": [
    {
     "h2": "Digitech FreqOut Natural Feedback Creator Pedal Overview",
-    "body": "The Digitech FreqOut Natural Feedback Creator Pedal is an overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Digitech FreqOut Natural Feedback Creator Pedal is a wah, filter or pitch effect from Digitech. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -58011,40 +58011,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Digitech Mosaic Polyphonic 12-String Effect Pedal",
   "brand": "Digitech",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 312,
   "sku": "digitech-mosaic-polyphonic-12-string-effect-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. 12-string configuration.",
-  "description": "The Digitech Mosaic Polyphonic 12-String Effect Pedal is an overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals. Key details from the model name: 12-string configuration.",
+  "shortDescription": "Wah, filter or pitch effect from Digitech. Sweeping filters, octaves and pitch effects for standout parts. 12-string configuration.",
+  "description": "The Digitech Mosaic Polyphonic 12-String Effect Pedal is a wah, filter or pitch effect from Digitech. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control. Key details from the model name: 12-string configuration.",
   "metaTitle": "Digitech Mosaic Polyphonic 12-String Effect Pedal",
-  "metaDescription": "Overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. 12-string configuration. The Digitech Mosaic Polyphonic 12-String Effect…",
+  "metaDescription": "Wah, filter or pitch effect from Digitech. Sweeping filters, octaves and pitch effects for standout parts. 12-string configuration.",
   "content": [
    {
     "h2": "Digitech Mosaic Polyphonic 12-String Effect Pedal Overview",
-    "body": "The Digitech Mosaic Polyphonic 12-String Effect Pedal is an overdrive pedal from Digitech. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals. Key details from the model name: 12-string configuration."
+    "body": "The Digitech Mosaic Polyphonic 12-String Effect Pedal is a wah, filter or pitch effect from Digitech. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control. Key details from the model name: 12-string configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -58911,40 +58911,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "EarthQuaker Devices Afterneath v3 Otherworldly Reverberator Pedal",
   "brand": "EarthQuaker Devices",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Delay & Reverb",
   "price": 379,
   "sku": "eqd-afterneath-v3",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The EarthQuaker Devices Afterneath v3 Otherworldly Reverberator Pedal is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound.",
+  "description": "The EarthQuaker Devices Afterneath v3 Otherworldly Reverberator Pedal is a delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
   "metaTitle": "EarthQuaker Devices Afterneath v3 Otherworldly…",
-  "metaDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. The EarthQuaker Devices Afterneath v3 Otherworldly Reverberator…",
+  "metaDescription": "Delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. The EarthQuaker Devices Afterneath v3 Otherworldly Reverberator…",
   "content": [
    {
     "h2": "EarthQuaker Devices Afterneath v3 Otherworldly Reverberator Pedal Overview",
-    "body": "The EarthQuaker Devices Afterneath v3 Otherworldly Reverberator Pedal is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The EarthQuaker Devices Afterneath v3 Otherworldly Reverberator Pedal is a delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [
@@ -59136,40 +59136,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "EarthQuaker Devices Data Corrupter Modulated Monophonic Harmonizing PLL Pedal",
   "brand": "EarthQuaker Devices",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 414,
   "sku": "eqd-data-corrupter",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The EarthQuaker Devices Data Corrupter Modulated Monophonic Harmonizing PLL Pedal is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from EarthQuaker Devices. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The EarthQuaker Devices Data Corrupter Modulated Monophonic Harmonizing PLL Pedal is a wah, filter or pitch effect from EarthQuaker Devices. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "EarthQuaker Devices Data Corrupter Modulated Monophonic…",
-  "metaDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. The EarthQuaker Devices Data Corrupter Modulated Monophonic…",
+  "metaDescription": "Wah, filter or pitch effect from EarthQuaker Devices. Sweeping filters, octaves and pitch effects for standout parts. The EarthQuaker Devices Data Corrupter…",
   "content": [
    {
     "h2": "EarthQuaker Devices Data Corrupter Modulated Monophonic Harmonizing PLL Pedal Overview",
-    "body": "The EarthQuaker Devices Data Corrupter Modulated Monophonic Harmonizing PLL Pedal is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The EarthQuaker Devices Data Corrupter Modulated Monophonic Harmonizing PLL Pedal is a wah, filter or pitch effect from EarthQuaker Devices. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -59496,40 +59496,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "EarthQuaker Devices Ledges Tri-Dimensional Reverberation Machine Pedal",
   "brand": "EarthQuaker Devices",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Delay & Reverb",
   "price": 282,
   "sku": "earthquaker-devices-ledges-tri-dimensional-reverberation-machine-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The EarthQuaker Devices Ledges Tri-Dimensional Reverberation Machine Pedal is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound.",
+  "description": "The EarthQuaker Devices Ledges Tri-Dimensional Reverberation Machine Pedal is a delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
   "metaTitle": "EarthQuaker Devices Ledges Tri-Dimensional Reverberation…",
-  "metaDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. The EarthQuaker Devices Ledges Tri-Dimensional Reverberation…",
+  "metaDescription": "Delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. The EarthQuaker Devices Ledges Tri-Dimensional Reverberation…",
   "content": [
    {
     "h2": "EarthQuaker Devices Ledges Tri-Dimensional Reverberation Machine Pedal Overview",
-    "body": "The EarthQuaker Devices Ledges Tri-Dimensional Reverberation Machine Pedal is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The EarthQuaker Devices Ledges Tri-Dimensional Reverberation Machine Pedal is a delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [
@@ -59946,40 +59946,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "EarthQuaker Devices x Sunn O))) Life Pedal V3",
   "brand": "EarthQuaker Devices",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Distortion Pedals",
   "price": 450,
   "sku": "earthquaker-devices-x-sunn-o-life-pedal-v3",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The EarthQuaker Devices x Sunn O))) Life Pedal V3 is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Distortion pedal from EarthQuaker Devices. More saturation and sustain for heavier styles.",
+  "description": "The EarthQuaker Devices x Sunn O))) Life Pedal V3 is a distortion pedal from EarthQuaker Devices. More saturation and sustain for heavier styles. Shape the gain and EQ to suit your rig.",
   "metaTitle": "EarthQuaker Devices x Sunn O))) Life Pedal V3",
-  "metaDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. The EarthQuaker Devices x Sunn O))) Life Pedal V3 is an overdrive…",
+  "metaDescription": "Distortion pedal from EarthQuaker Devices. More saturation and sustain for heavier styles. The EarthQuaker Devices x Sunn O))) Life Pedal V3 is a distortion…",
   "content": [
    {
     "h2": "EarthQuaker Devices x Sunn O))) Life Pedal V3 Overview",
-    "body": "The EarthQuaker Devices x Sunn O))) Life Pedal V3 is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The EarthQuaker Devices x Sunn O))) Life Pedal V3 is a distortion pedal from EarthQuaker Devices. More saturation and sustain for heavier styles. Shape the gain and EQ to suit your rig."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "High Gain",
+      "body": "More saturation and sustain for heavier styles."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Tone Control",
+      "body": "Shape the gain and EQ to suit your rig."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Road Tough",
+      "body": "Stompbox construction built for gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For rock and metal players."
    }
   ],
   "images": [
@@ -60216,40 +60216,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Earthquaker Devices SILOS Multi-Generational Time Reflection Device",
   "brand": "EarthQuaker Devices",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Delay & Reverb",
   "price": 301,
   "sku": "earthquaker-devices-silos-multi-generational-time-reflection-device",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Earthquaker Devices SILOS Multi-Generational Time Reflection Device is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound.",
+  "description": "The Earthquaker Devices SILOS Multi-Generational Time Reflection Device is a delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
   "metaTitle": "Earthquaker Devices SILOS Multi-Generational Time…",
-  "metaDescription": "Overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. The Earthquaker Devices SILOS Multi-Generational Time Reflection…",
+  "metaDescription": "Delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. The Earthquaker Devices SILOS Multi-Generational Time Reflection…",
   "content": [
    {
     "h2": "Earthquaker Devices SILOS Multi-Generational Time Reflection Device Overview",
-    "body": "The Earthquaker Devices SILOS Multi-Generational Time Reflection Device is an overdrive pedal from EarthQuaker Devices. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Earthquaker Devices SILOS Multi-Generational Time Reflection Device is a delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [
@@ -60531,40 +60531,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix 45000 Multi-Track Looping Recorder",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Loopers",
   "price": 1177,
   "sku": "electro-harmonix-45000-looper",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix 45000 Multi-Track Looping Recorder is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Looper from Electro Harmonix. Record and overdub phrases to build full arrangements live.",
+  "description": "The Electro Harmonix 45000 Multi-Track Looping Recorder is a looper from Electro Harmonix. Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts.",
   "metaTitle": "Electro Harmonix 45000 Multi-Track Looping Recorder",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix 45000 Multi-Track Looping Recorder is an…",
+  "metaDescription": "Looper from Electro Harmonix. Record and overdub phrases to build full arrangements live. The Electro Harmonix 45000 Multi-Track Looping Recorder is a…",
   "content": [
    {
     "h2": "Electro Harmonix 45000 Multi-Track Looping Recorder Overview",
-    "body": "The Electro Harmonix 45000 Multi-Track Looping Recorder is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix 45000 Multi-Track Looping Recorder is a looper from Electro Harmonix. Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Layer Parts",
+      "body": "Record and overdub phrases to build full arrangements live."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Practice Tool",
+      "body": "Jam over your own rhythm parts."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Foot Control",
+      "body": "Hands-free operation on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For solo performers, buskers and practice."
    }
   ],
   "images": [
@@ -60576,40 +60576,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix 95000 Performance Loop Laboratory Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Loopers",
   "price": 1310,
   "sku": "electro-harmonix-95000-looper",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix 95000 Performance Loop Laboratory Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Looper from Electro Harmonix. Record and overdub phrases to build full arrangements live.",
+  "description": "The Electro Harmonix 95000 Performance Loop Laboratory Pedal is a looper from Electro Harmonix. Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts.",
   "metaTitle": "Electro Harmonix 95000 Performance Loop Laboratory Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix 95000 Performance Loop Laboratory Pedal is an…",
+  "metaDescription": "Looper from Electro Harmonix. Record and overdub phrases to build full arrangements live. The Electro Harmonix 95000 Performance Loop Laboratory Pedal is a…",
   "content": [
    {
     "h2": "Electro Harmonix 95000 Performance Loop Laboratory Pedal Overview",
-    "body": "The Electro Harmonix 95000 Performance Loop Laboratory Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix 95000 Performance Loop Laboratory Pedal is a looper from Electro Harmonix. Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Layer Parts",
+      "body": "Record and overdub phrases to build full arrangements live."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Practice Tool",
+      "body": "Jam over your own rhythm parts."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Foot Control",
+      "body": "Hands-free operation on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For solo performers, buskers and practice."
    }
   ],
   "images": [
@@ -60846,40 +60846,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Big Muff Pi 2 Dual Op-Amp Fuzz",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Fuzz & Boost",
   "price": 264,
   "sku": "electro-harmonix-big-muff-pi-2-dual-op-amp-fuzz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Electro Harmonix. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Electro Harmonix Big Muff Pi 2 Dual Op-Amp Fuzz is a guitar amplifier combo from Electro Harmonix. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz.",
+  "description": "The Electro Harmonix Big Muff Pi 2 Dual Op-Amp Fuzz is a fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage.",
   "metaTitle": "Electro Harmonix Big Muff Pi 2 Dual Op-Amp Fuzz",
-  "metaDescription": "Guitar amplifier combo from Electro Harmonix. Amplifier and speaker in one cabinet — plug in and play. The Electro Harmonix Big Muff Pi 2 Dual Op-Amp Fuzz…",
+  "metaDescription": "Fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz. The Electro Harmonix Big Muff Pi 2 Dual Op-Amp Fuzz is a…",
   "content": [
    {
     "h2": "Electro Harmonix Big Muff Pi 2 Dual Op-Amp Fuzz Overview",
-    "body": "The Electro Harmonix Big Muff Pi 2 Dual Op-Amp Fuzz is a guitar amplifier combo from Electro Harmonix. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Electro Harmonix Big Muff Pi 2 Dual Op-Amp Fuzz is a fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Bold Character",
+      "body": "From clean volume boosts to thick, vintage-style fuzz."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Simple Controls",
+      "body": "Quick to dial in on stage."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Pedalboard Size",
+      "body": "Fits easily on a pedalboard."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitarists who want more push, sustain or grit."
    }
   ],
   "images": [
@@ -61656,40 +61656,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Good Vibes Analogue Modulator Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Modulation Pedals",
   "price": 356,
   "sku": "ehx-good-vibes",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix Good Vibes Analogue Modulator Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The Electro Harmonix Good Vibes Analogue Modulator Pedal is a modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "Electro Harmonix Good Vibes Analogue Modulator Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix Good Vibes Analogue Modulator Pedal is an…",
+  "metaDescription": "Modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone. The Electro Harmonix Good Vibes Analogue…",
   "content": [
    {
     "h2": "Electro Harmonix Good Vibes Analogue Modulator Pedal Overview",
-    "body": "The Electro Harmonix Good Vibes Analogue Modulator Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix Good Vibes Analogue Modulator Pedal is a modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -61971,40 +61971,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Intelligent Harmony Machine Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 489,
   "sku": "electro-harmonix-intelligent-harmony-machine-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix Intelligent Harmony Machine Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Electro Harmonix Intelligent Harmony Machine Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Electro Harmonix Intelligent Harmony Machine Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix Intelligent Harmony Machine Pedal is an…",
+  "metaDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. The Electro Harmonix Intelligent Harmony…",
   "content": [
    {
     "h2": "Electro Harmonix Intelligent Harmony Machine Pedal Overview",
-    "body": "The Electro Harmonix Intelligent Harmony Machine Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix Intelligent Harmony Machine Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -62016,40 +62016,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix J Mascis Signature Rams Head Big Muff Fuzz Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Heads",
+  "subcategory": "Fuzz & Boost",
   "price": 270,
   "sku": "electro-harmonix-j-mascis-signature-rams-head-big-muff-fuzz-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier head from Electro Harmonix. Pairs with a separate speaker cabinet of your choice.",
-  "description": "The Electro Harmonix J Mascis Signature Rams Head Big Muff Fuzz Pedal is a guitar amplifier head from Electro Harmonix. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound.",
+  "shortDescription": "Fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz.",
+  "description": "The Electro Harmonix J Mascis Signature Rams Head Big Muff Fuzz Pedal is a fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage.",
   "metaTitle": "Electro Harmonix J Mascis Signature Rams Head Big Muff…",
-  "metaDescription": "Guitar amplifier head from Electro Harmonix. Pairs with a separate speaker cabinet of your choice. The Electro Harmonix J Mascis Signature Rams Head Big…",
+  "metaDescription": "Fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz. The Electro Harmonix J Mascis Signature Rams Head Big…",
   "content": [
    {
     "h2": "Electro Harmonix J Mascis Signature Rams Head Big Muff Fuzz Pedal Overview",
-    "body": "The Electro Harmonix J Mascis Signature Rams Head Big Muff Fuzz Pedal is a guitar amplifier head from Electro Harmonix. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound."
+    "body": "The Electro Harmonix J Mascis Signature Rams Head Big Muff Fuzz Pedal is a fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp Head Design",
-      "body": "Pairs with a separate speaker cabinet of your choice."
+      "h3": "Bold Character",
+      "body": "From clean volume boosts to thick, vintage-style fuzz."
      },
      {
-      "h3": "Serious Tone",
-      "body": "Designed for players who want control over their core sound."
+      "h3": "Simple Controls",
+      "body": "Quick to dial in on stage."
      },
      {
-      "h3": "Stage Power",
-      "body": "Built for rehearsal rooms, stages and studios."
+      "h3": "Pedalboard Size",
+      "body": "Fits easily on a pedalboard."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging guitarists, recording sessions and tone chasers."
+    "body": "For guitarists who want more push, sustain or grit."
    }
   ],
   "images": [
@@ -62376,40 +62376,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Mainframe Bit Crusher Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 417,
   "sku": "electro-harmonix-mainframe-bit-crusher-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix Mainframe Bit Crusher Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Electro Harmonix Mainframe Bit Crusher Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Electro Harmonix Mainframe Bit Crusher Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix Mainframe Bit Crusher Pedal is an overdrive…",
+  "metaDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. The Electro Harmonix Mainframe Bit…",
   "content": [
    {
     "h2": "Electro Harmonix Mainframe Bit Crusher Pedal Overview",
-    "body": "The Electro Harmonix Mainframe Bit Crusher Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix Mainframe Bit Crusher Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -62601,40 +62601,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Mod Rex Polyrhythmic Modulator Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Modulation Pedals",
   "price": 512,
   "sku": "ehx-mod-rex",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix Mod Rex Polyrhythmic Modulator Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The Electro Harmonix Mod Rex Polyrhythmic Modulator Pedal is a modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "Electro Harmonix Mod Rex Polyrhythmic Modulator Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix Mod Rex Polyrhythmic Modulator Pedal is an…",
+  "metaDescription": "Modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone. The Electro Harmonix Mod Rex Polyrhythmic…",
   "content": [
    {
     "h2": "Electro Harmonix Mod Rex Polyrhythmic Modulator Pedal Overview",
-    "body": "The Electro Harmonix Mod Rex Polyrhythmic Modulator Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix Mod Rex Polyrhythmic Modulator Pedal is a modulation pedal from Electro Harmonix. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -62826,40 +62826,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Nano POG Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 493,
   "sku": "electro-harmonix-nano-pog-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix Nano POG Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Electro Harmonix Nano POG Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Electro Harmonix Nano POG Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix Nano POG Pedal is an overdrive pedal from…",
+  "metaDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. The Electro Harmonix Nano POG Pedal is a…",
   "content": [
    {
     "h2": "Electro Harmonix Nano POG Pedal Overview",
-    "body": "The Electro Harmonix Nano POG Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix Nano POG Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -63366,40 +63366,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix PICO Attack Decay Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 303,
   "sku": "electro-harmonix-pico-attack-decay-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Electro Harmonix PICO Attack Decay Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Electro Harmonix PICO Attack Decay Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Electro Harmonix PICO Attack Decay Pedal",
-  "metaDescription": "Overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. The Electro Harmonix PICO Attack Decay Pedal is an overdrive pedal…",
+  "metaDescription": "Wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. The Electro Harmonix PICO Attack Decay…",
   "content": [
    {
     "h2": "Electro Harmonix PICO Attack Decay Pedal Overview",
-    "body": "The Electro Harmonix PICO Attack Decay Pedal is an overdrive pedal from Electro Harmonix. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Electro Harmonix PICO Attack Decay Pedal is a wah, filter or pitch effect from Electro Harmonix. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -63861,40 +63861,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Pico Shimmer Cosmic Reverb",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Delay & Reverb",
   "price": 312,
   "sku": "electro-harmonix-pico-shimmer-cosmic-reverb",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Electro Harmonix. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Electro Harmonix Pico Shimmer Cosmic Reverb is a guitar amplifier combo from Electro Harmonix. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Delay and reverb pedal from Electro Harmonix. Adds echoes and ambience to your sound.",
+  "description": "The Electro Harmonix Pico Shimmer Cosmic Reverb is a delay and reverb pedal from Electro Harmonix. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
   "metaTitle": "Electro Harmonix Pico Shimmer Cosmic Reverb",
-  "metaDescription": "Guitar amplifier combo from Electro Harmonix. Amplifier and speaker in one cabinet — plug in and play. The Electro Harmonix Pico Shimmer Cosmic Reverb is a…",
+  "metaDescription": "Delay and reverb pedal from Electro Harmonix. Adds echoes and ambience to your sound. The Electro Harmonix Pico Shimmer Cosmic Reverb is a delay and reverb…",
   "content": [
    {
     "h2": "Electro Harmonix Pico Shimmer Cosmic Reverb Overview",
-    "body": "The Electro Harmonix Pico Shimmer Cosmic Reverb is a guitar amplifier combo from Electro Harmonix. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Electro Harmonix Pico Shimmer Cosmic Reverb is a delay and reverb pedal from Electro Harmonix. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [
@@ -64131,40 +64131,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Electro Harmonix Ram's Head Big Muff Fuzz/Distortion Pedal",
   "brand": "Electro Harmonix",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Heads",
+  "subcategory": "Fuzz & Boost",
   "price": 251,
   "sku": "electro-harmonix-ram-s-head-big-muff-fuzz-distortion-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier head from Electro Harmonix. Pairs with a separate speaker cabinet of your choice.",
-  "description": "The Electro Harmonix Ram's Head Big Muff Fuzz/Distortion Pedal is a guitar amplifier head from Electro Harmonix. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound.",
+  "shortDescription": "Fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz.",
+  "description": "The Electro Harmonix Ram's Head Big Muff Fuzz/Distortion Pedal is a fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage.",
   "metaTitle": "Electro Harmonix Ram's Head Big Muff Fuzz/Distortion Pedal",
-  "metaDescription": "Guitar amplifier head from Electro Harmonix. Pairs with a separate speaker cabinet of your choice. The Electro Harmonix Ram's Head Big Muff Fuzz/Distortion…",
+  "metaDescription": "Fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz. The Electro Harmonix Ram's Head Big Muff Fuzz/Distortion…",
   "content": [
    {
     "h2": "Electro Harmonix Ram's Head Big Muff Fuzz/Distortion Pedal Overview",
-    "body": "The Electro Harmonix Ram's Head Big Muff Fuzz/Distortion Pedal is a guitar amplifier head from Electro Harmonix. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound."
+    "body": "The Electro Harmonix Ram's Head Big Muff Fuzz/Distortion Pedal is a fuzz and boost pedal from Electro Harmonix. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp Head Design",
-      "body": "Pairs with a separate speaker cabinet of your choice."
+      "h3": "Bold Character",
+      "body": "From clean volume boosts to thick, vintage-style fuzz."
      },
      {
-      "h3": "Serious Tone",
-      "body": "Designed for players who want control over their core sound."
+      "h3": "Simple Controls",
+      "body": "Quick to dial in on stage."
      },
      {
-      "h3": "Stage Power",
-      "body": "Built for rehearsal rooms, stages and studios."
+      "h3": "Pedalboard Size",
+      "body": "Fits easily on a pedalboard."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging guitarists, recording sessions and tone chasers."
+    "body": "For guitarists who want more push, sustain or grit."
    }
   ],
   "images": [
@@ -65211,40 +65211,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Engl EP635 Fireball IR Pedal",
   "brand": "Engl",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Distortion Pedals",
   "price": 397,
   "sku": "engl-ep635-fireball-ir-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Engl. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Engl EP635 Fireball IR Pedal is an overdrive pedal from Engl. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Distortion pedal from Engl. More saturation and sustain for heavier styles.",
+  "description": "The Engl EP635 Fireball IR Pedal is a distortion pedal from Engl. More saturation and sustain for heavier styles. Shape the gain and EQ to suit your rig.",
   "metaTitle": "Engl EP635 Fireball IR Pedal",
-  "metaDescription": "Overdrive pedal from Engl. Adds warm, touch-sensitive breakup to your tone. The Engl EP635 Fireball IR Pedal is an overdrive pedal from Engl. Adds warm,…",
+  "metaDescription": "Distortion pedal from Engl. More saturation and sustain for heavier styles. The Engl EP635 Fireball IR Pedal is a distortion pedal from Engl. More…",
   "content": [
    {
     "h2": "Engl EP635 Fireball IR Pedal Overview",
-    "body": "The Engl EP635 Fireball IR Pedal is an overdrive pedal from Engl. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Engl EP635 Fireball IR Pedal is a distortion pedal from Engl. More saturation and sustain for heavier styles. Shape the gain and EQ to suit your rig."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "High Gain",
+      "body": "More saturation and sustain for heavier styles."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Tone Control",
+      "body": "Shape the gain and EQ to suit your rig."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Road Tough",
+      "body": "Stompbox construction built for gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For rock and metal players."
    }
   ],
   "images": [
@@ -66516,40 +66516,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Fender Tone Master Pro Guitar Effects Processor",
   "brand": "Fender",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 1994,
   "sku": "fender-tone-master-pro-guitar-effects-processor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Fender. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Fender Tone Master Pro Guitar Effects Processor is an overdrive pedal from Fender. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from Fender. Amp, cab and effects models in a single unit.",
+  "description": "The Fender Tone Master Pro Guitar Effects Processor is a multi-effects processor from Fender. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Fender Tone Master Pro Guitar Effects Processor",
-  "metaDescription": "Overdrive pedal from Fender. Adds warm, touch-sensitive breakup to your tone. The Fender Tone Master Pro Guitar Effects Processor is an overdrive pedal from…",
+  "metaDescription": "Multi-effects processor from Fender. Amp, cab and effects models in a single unit. The Fender Tone Master Pro Guitar Effects Processor is a multi-effects…",
   "content": [
    {
     "h2": "Fender Tone Master Pro Guitar Effects Processor Overview",
-    "body": "The Fender Tone Master Pro Guitar Effects Processor is an overdrive pedal from Fender. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Fender Tone Master Pro Guitar Effects Processor is a multi-effects processor from Fender. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -66831,40 +66831,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Fulltone CS MDV3 v2 Custom Shop Univibe Pedal in Wah Chassis",
   "brand": "Fulltone",
   "category": "amps-effects",
-  "subcategory": "Amp Accessories & Load Boxes",
+  "subcategory": "Modulation Pedals",
   "price": 740,
   "sku": "fulltone-cs-mdv3-v2-custom-shop-univibe-pedal-in-wah-chassis",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Amplifier accessory from Fulltone. Keeps your amplifier running, protected or under control.",
-  "description": "The Fulltone CS MDV3 v2 Custom Shop Univibe Pedal in Wah Chassis is an amplifier accessory from Fulltone. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
+  "shortDescription": "Modulation pedal from Fulltone. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The Fulltone CS MDV3 v2 Custom Shop Univibe Pedal in Wah Chassis is a modulation pedal from Fulltone. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "Fulltone CS MDV3 v2 Custom Shop Univibe Pedal in Wah Chassis",
-  "metaDescription": "Amplifier accessory from Fulltone. Keeps your amplifier running, protected or under control. The Fulltone CS MDV3 v2 Custom Shop Univibe Pedal in Wah…",
+  "metaDescription": "Modulation pedal from Fulltone. Chorus, flange, phase or tremolo style effects add motion to your tone. The Fulltone CS MDV3 v2 Custom Shop Univibe Pedal in…",
   "content": [
    {
     "h2": "Fulltone CS MDV3 v2 Custom Shop Univibe Pedal in Wah Chassis Overview",
-    "body": "The Fulltone CS MDV3 v2 Custom Shop Univibe Pedal in Wah Chassis is an amplifier accessory from Fulltone. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
+    "body": "The Fulltone CS MDV3 v2 Custom Shop Univibe Pedal in Wah Chassis is a modulation pedal from Fulltone. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rig Essential",
-      "body": "Keeps your amplifier running, protected or under control."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Direct Fit",
-      "body": "Designed for the amp or use listed in the product name."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular use on stage and in the studio."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitar and bass players maintaining or expanding their rig."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -67461,40 +67461,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Fulltone OF2 Octafuzz Pedal",
   "brand": "Fulltone",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Fuzz & Boost",
   "price": 361,
   "sku": "fulltone-of2-octafuzz-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Fulltone. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Fulltone OF2 Octafuzz Pedal is an overdrive pedal from Fulltone. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Fuzz and boost pedal from Fulltone. From clean volume boosts to thick, vintage-style fuzz.",
+  "description": "The Fulltone OF2 Octafuzz Pedal is a fuzz and boost pedal from Fulltone. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage.",
   "metaTitle": "Fulltone OF2 Octafuzz Pedal",
-  "metaDescription": "Overdrive pedal from Fulltone. Adds warm, touch-sensitive breakup to your tone. The Fulltone OF2 Octafuzz Pedal is an overdrive pedal from Fulltone. Adds…",
+  "metaDescription": "Fuzz and boost pedal from Fulltone. From clean volume boosts to thick, vintage-style fuzz. The Fulltone OF2 Octafuzz Pedal is a fuzz and boost pedal from…",
   "content": [
    {
     "h2": "Fulltone OF2 Octafuzz Pedal Overview",
-    "body": "The Fulltone OF2 Octafuzz Pedal is an overdrive pedal from Fulltone. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Fulltone OF2 Octafuzz Pedal is a fuzz and boost pedal from Fulltone. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Bold Character",
+      "body": "From clean volume boosts to thick, vintage-style fuzz."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Simple Controls",
+      "body": "Quick to dial in on stage."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Size",
+      "body": "Fits easily on a pedalboard."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists who want more push, sustain or grit."
    }
   ],
   "images": [
@@ -68001,40 +68001,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Headrush CORE Multi Effects / Amp Modeller",
   "brand": "Headrush",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 1519,
   "sku": "headrush-core-multi-effects-amp-modeller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Headrush. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Headrush CORE Multi Effects / Amp Modeller is a guitar amplifier combo from Headrush. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit.",
+  "description": "The Headrush CORE Multi Effects / Amp Modeller is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Headrush CORE Multi Effects / Amp Modeller",
-  "metaDescription": "Guitar amplifier combo from Headrush. Amplifier and speaker in one cabinet — plug in and play. The Headrush CORE Multi Effects / Amp Modeller is a guitar…",
+  "metaDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit. The Headrush CORE Multi Effects / Amp Modeller is a multi-effects…",
   "content": [
    {
     "h2": "Headrush CORE Multi Effects / Amp Modeller Overview",
-    "body": "The Headrush CORE Multi Effects / Amp Modeller is a guitar amplifier combo from Headrush. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Headrush CORE Multi Effects / Amp Modeller is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -68091,40 +68091,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Headrush PRIME Guitar FX / Amp Modeller / Vocal Processor",
   "brand": "Headrush",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Combos",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 2089,
   "sku": "headrush-prime-guitar-fx-amp-modeller-vocal-processor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Headrush. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Headrush PRIME Guitar FX / Amp Modeller / Vocal Processor is a guitar amplifier combo from Headrush. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit.",
+  "description": "The Headrush PRIME Guitar FX / Amp Modeller / Vocal Processor is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Headrush PRIME Guitar FX / Amp Modeller / Vocal Processor",
-  "metaDescription": "Guitar amplifier combo from Headrush. Amplifier and speaker in one cabinet — plug in and play. The Headrush PRIME Guitar FX / Amp Modeller / Vocal Processor…",
+  "metaDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit. The Headrush PRIME Guitar FX / Amp Modeller / Vocal Processor is a…",
   "content": [
    {
     "h2": "Headrush PRIME Guitar FX / Amp Modeller / Vocal Processor Overview",
-    "body": "The Headrush PRIME Guitar FX / Amp Modeller / Vocal Processor is a guitar amplifier combo from Headrush. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Headrush PRIME Guitar FX / Amp Modeller / Vocal Processor is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -68136,40 +68136,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Headrush Pedalboard Guitar Effects Processor",
   "brand": "Headrush",
   "category": "amps-effects",
-  "subcategory": "Pedal Power, Boards & Cables",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 1661,
   "sku": "headrush-pedalboard-guitar-effects-processor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Pedalboard accessory from Headrush. Power, mount or connect your pedals neatly.",
-  "description": "The Headrush Pedalboard Guitar Effects Processor is a pedalboard accessory from Headrush. Power, mount or connect your pedals neatly. Designed to reduce noise and failures.",
+  "shortDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit.",
+  "description": "The Headrush Pedalboard Guitar Effects Processor is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Headrush Pedalboard Guitar Effects Processor",
-  "metaDescription": "Pedalboard accessory from Headrush. Power, mount or connect your pedals neatly. The Headrush Pedalboard Guitar Effects Processor is a pedalboard accessory…",
+  "metaDescription": "Multi-effects processor from Headrush. Amp, cab and effects models in a single unit. The Headrush Pedalboard Guitar Effects Processor is a multi-effects…",
   "content": [
    {
     "h2": "Headrush Pedalboard Guitar Effects Processor Overview",
-    "body": "The Headrush Pedalboard Guitar Effects Processor is a pedalboard accessory from Headrush. Power, mount or connect your pedals neatly. Designed to reduce noise and failures."
+    "body": "The Headrush Pedalboard Guitar Effects Processor is a multi-effects processor from Headrush. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Tidy Rig",
-      "body": "Power, mount or connect your pedals neatly."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Reliable Connection",
-      "body": "Designed to reduce noise and failures."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Gig Ready",
-      "body": "Built for setting up and packing down quickly."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitarists building a pedalboard."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -68541,40 +68541,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Ibanez LD303 Multi Function Delayer Pedal",
   "brand": "Ibanez",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Delay & Reverb",
   "price": 352,
   "sku": "ibanez-ld303-multi-function-delayer-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Ibanez. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Ibanez LD303 Multi Function Delayer Pedal is an overdrive pedal from Ibanez. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Delay and reverb pedal from Ibanez. Adds echoes and ambience to your sound.",
+  "description": "The Ibanez LD303 Multi Function Delayer Pedal is a delay and reverb pedal from Ibanez. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
   "metaTitle": "Ibanez LD303 Multi Function Delayer Pedal",
-  "metaDescription": "Overdrive pedal from Ibanez. Adds warm, touch-sensitive breakup to your tone. The Ibanez LD303 Multi Function Delayer Pedal is an overdrive pedal from…",
+  "metaDescription": "Delay and reverb pedal from Ibanez. Adds echoes and ambience to your sound. The Ibanez LD303 Multi Function Delayer Pedal is a delay and reverb pedal from…",
   "content": [
    {
     "h2": "Ibanez LD303 Multi Function Delayer Pedal Overview",
-    "body": "The Ibanez LD303 Multi Function Delayer Pedal is an overdrive pedal from Ibanez. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Ibanez LD303 Multi Function Delayer Pedal is a delay and reverb pedal from Ibanez. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [
@@ -72366,40 +72366,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "MXR EVH Modern Hi Gain Pedal (EVHMHG)",
   "brand": "MXR",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Distortion Pedals",
   "price": 458,
   "sku": "mxr-evh-modern-hi-gain-pedal-evhmhg",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from MXR. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The MXR EVH Modern Hi Gain Pedal (EVHMHG) is an overdrive pedal from MXR. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Distortion pedal from MXR. More saturation and sustain for heavier styles.",
+  "description": "The MXR EVH Modern Hi Gain Pedal (EVHMHG) is a distortion pedal from MXR. More saturation and sustain for heavier styles. Shape the gain and EQ to suit your rig.",
   "metaTitle": "MXR EVH Modern Hi Gain Pedal (EVHMHG)",
-  "metaDescription": "Overdrive pedal from MXR. Adds warm, touch-sensitive breakup to your tone. The MXR EVH Modern Hi Gain Pedal (EVHMHG) is an overdrive pedal from MXR. Adds…",
+  "metaDescription": "Distortion pedal from MXR. More saturation and sustain for heavier styles. The MXR EVH Modern Hi Gain Pedal (EVHMHG) is a distortion pedal from MXR. More…",
   "content": [
    {
     "h2": "MXR EVH Modern Hi Gain Pedal Overview",
-    "body": "The MXR EVH Modern Hi Gain Pedal (EVHMHG) is an overdrive pedal from MXR. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The MXR EVH Modern Hi Gain Pedal (EVHMHG) is a distortion pedal from MXR. More saturation and sustain for heavier styles. Shape the gain and EQ to suit your rig."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "High Gain",
+      "body": "More saturation and sustain for heavier styles."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Tone Control",
+      "body": "Shape the gain and EQ to suit your rig."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Road Tough",
+      "body": "Stompbox construction built for gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For rock and metal players."
    }
   ],
   "images": [
@@ -74841,40 +74841,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Meris Ottobit Jr. Arcade Effect Pedal",
   "brand": "Meris",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 474,
   "sku": "meris-ottobit-jr",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Meris Ottobit Jr. Arcade Effect Pedal is an overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Meris Ottobit Jr. Arcade Effect Pedal is a wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Meris Ottobit Jr. Arcade Effect Pedal",
-  "metaDescription": "Overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. The Meris Ottobit Jr. Arcade Effect Pedal is an overdrive pedal from Meris.…",
+  "metaDescription": "Wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. The Meris Ottobit Jr. Arcade Effect Pedal is a wah,…",
   "content": [
    {
     "h2": "Meris Ottobit Jr. Arcade Effect Pedal Overview",
-    "body": "The Meris Ottobit Jr. Arcade Effect Pedal is an overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Meris Ottobit Jr. Arcade Effect Pedal is a wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -74886,40 +74886,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Meris Ottobit X Modular 80s Texture Engine - Black",
   "brand": "Meris",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 820,
   "sku": "meris-ottobit-x-modular-80s-texture-engine-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Black finish.",
-  "description": "The Meris Ottobit X Modular 80s Texture Engine - Black is an overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals. Key details from the model name: Black finish.",
+  "shortDescription": "Wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Black finish.",
+  "description": "The Meris Ottobit X Modular 80s Texture Engine - Black is a wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control. Key details from the model name: Black finish.",
   "metaTitle": "Meris Ottobit X Modular 80s Texture Engine - Black",
-  "metaDescription": "Overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Black finish. The Meris Ottobit X Modular 80s Texture Engine - Black is an…",
+  "metaDescription": "Wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Black finish. The Meris Ottobit X Modular 80s…",
   "content": [
    {
     "h2": "Meris Ottobit X Modular 80s Texture Engine - Black Overview",
-    "body": "The Meris Ottobit X Modular 80s Texture Engine - Black is an overdrive pedal from Meris. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals. Key details from the model name: Black finish."
+    "body": "The Meris Ottobit X Modular 80s Texture Engine - Black is a wah, filter or pitch effect from Meris. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -76056,40 +76056,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "NUX NU-X Monarch Series Dual Loop Stereo Pedal",
   "brand": "NUX",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 343,
   "sku": "nu-x-monarch-series-dual-loop-stereo-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The NUX NU-X Monarch Series Dual Loop Stereo Pedal is an overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Utility pedal from NUX. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The NUX NU-X Monarch Series Dual Loop Stereo Pedal is an utility pedal from NUX. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "NUX NU-X Monarch Series Dual Loop Stereo Pedal",
-  "metaDescription": "Overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. The NUX NU-X Monarch Series Dual Loop Stereo Pedal is an overdrive pedal from…",
+  "metaDescription": "Utility pedal from NUX. Compression, EQ, gating, buffering or switching to keep your rig in shape. The NUX NU-X Monarch Series Dual Loop Stereo Pedal is an…",
   "content": [
    {
     "h2": "NUX NU-X Monarch Series Dual Loop Stereo Pedal Overview",
-    "body": "The NUX NU-X Monarch Series Dual Loop Stereo Pedal is an overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The NUX NU-X Monarch Series Dual Loop Stereo Pedal is an utility pedal from NUX. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
       "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -76506,40 +76506,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "NUX NU-X NME-3 Cerberus Integrated Effects & Controller",
   "brand": "NUX",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 460,
   "sku": "nux-cerberus",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The NUX NU-X NME-3 Cerberus Integrated Effects & Controller is an overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from NUX. Amp, cab and effects models in a single unit.",
+  "description": "The NUX NU-X NME-3 Cerberus Integrated Effects & Controller is a multi-effects processor from NUX. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "NUX NU-X NME-3 Cerberus Integrated Effects & Controller",
-  "metaDescription": "Overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. The NUX NU-X NME-3 Cerberus Integrated Effects & Controller is an overdrive pedal…",
+  "metaDescription": "Multi-effects processor from NUX. Amp, cab and effects models in a single unit. The NUX NU-X NME-3 Cerberus Integrated Effects & Controller is a…",
   "content": [
    {
     "h2": "NUX NU-X NME-3 Cerberus Integrated Effects & Controller Overview",
-    "body": "The NUX NU-X NME-3 Cerberus Integrated Effects & Controller is an overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The NUX NU-X NME-3 Cerberus Integrated Effects & Controller is a multi-effects processor from NUX. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -76551,40 +76551,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "NUX NU-X NME-5 Trident Guitar Effects Processor",
   "brand": "NUX",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 617,
   "sku": "nux-nme-5-trident-guitar-effects-processor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The NUX NU-X NME-5 Trident Guitar Effects Processor is an overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from NUX. Amp, cab and effects models in a single unit.",
+  "description": "The NUX NU-X NME-5 Trident Guitar Effects Processor is a multi-effects processor from NUX. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "NUX NU-X NME-5 Trident Guitar Effects Processor",
-  "metaDescription": "Overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. The NUX NU-X NME-5 Trident Guitar Effects Processor is an overdrive pedal from…",
+  "metaDescription": "Multi-effects processor from NUX. Amp, cab and effects models in a single unit. The NUX NU-X NME-5 Trident Guitar Effects Processor is a multi-effects…",
   "content": [
    {
     "h2": "NUX NU-X NME-5 Trident Guitar Effects Processor Overview",
-    "body": "The NUX NU-X NME-5 Trident Guitar Effects Processor is an overdrive pedal from NUX. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The NUX NU-X NME-5 Trident Guitar Effects Processor is a multi-effects processor from NUX. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -77181,40 +77181,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Neural DSP Nano Cortex Digital Amp / Cab / Effects Processor",
   "brand": "Neural DSP",
   "category": "amps-effects",
-  "subcategory": "Guitar Speaker Cabinets",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 882,
   "sku": "neural-dsp-nano-cortex-digital-amp-cab-effects-processor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar speaker cabinet from Neural DSP. Turns an amp head’s output into sound in the room.",
-  "description": "The Neural DSP Nano Cortex Digital Amp / Cab / Effects Processor is a guitar speaker cabinet from Neural DSP. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound.",
+  "shortDescription": "Multi-effects processor from Neural DSP. Amp, cab and effects models in a single unit.",
+  "description": "The Neural DSP Nano Cortex Digital Amp / Cab / Effects Processor is a multi-effects processor from Neural DSP. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Neural DSP Nano Cortex Digital Amp / Cab / Effects Processor",
-  "metaDescription": "Guitar speaker cabinet from Neural DSP. Turns an amp head’s output into sound in the room. The Neural DSP Nano Cortex Digital Amp / Cab / Effects Processor…",
+  "metaDescription": "Multi-effects processor from Neural DSP. Amp, cab and effects models in a single unit. The Neural DSP Nano Cortex Digital Amp / Cab / Effects Processor is a…",
   "content": [
    {
     "h2": "Neural DSP Nano Cortex Digital Amp / Cab / Effects Processor Overview",
-    "body": "The Neural DSP Nano Cortex Digital Amp / Cab / Effects Processor is a guitar speaker cabinet from Neural DSP. Turns an amp head’s output into sound in the room. Cabinet and speaker choice have a big effect on guitar sound."
+    "body": "The Neural DSP Nano Cortex Digital Amp / Cab / Effects Processor is a multi-effects processor from Neural DSP. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Speaker Cabinet",
-      "body": "Turns an amp head’s output into sound in the room."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Shapes Your Tone",
-      "body": "Cabinet and speaker choice have a big effect on guitar sound."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Built to Tour",
-      "body": "Rugged construction for transport and stage use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitarists running an amp head or power amp."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -78306,40 +78306,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Orange Sustainer Pedal (Made in UK)",
   "brand": "Orange",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 352,
   "sku": "orange-sustainer-pedal-made-in-uk",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Orange. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Orange Sustainer Pedal (Made in UK) is an overdrive pedal from Orange. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Utility pedal from Orange. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Orange Sustainer Pedal (Made in UK) is an utility pedal from Orange. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Orange Sustainer Pedal (Made in UK)",
-  "metaDescription": "Overdrive pedal from Orange. Adds warm, touch-sensitive breakup to your tone. The Orange Sustainer Pedal (Made in UK) is an overdrive pedal from Orange.…",
+  "metaDescription": "Utility pedal from Orange. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Orange Sustainer Pedal (Made in UK) is an utility…",
   "content": [
    {
     "h2": "Orange Sustainer Pedal Overview",
-    "body": "The Orange Sustainer Pedal (Made in UK) is an overdrive pedal from Orange. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Orange Sustainer Pedal (Made in UK) is an utility pedal from Orange. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
       "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -79971,40 +79971,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Singular Sound AEROS Loop Studio",
   "brand": "Singular Sound (Beatbuddy)",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Loopers",
   "price": 927,
   "sku": "singular-sound-aeros-loop-studio",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Singular Sound AEROS Loop Studio is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Looper from Singular Sound (Beatbuddy). Record and overdub phrases to build full arrangements live.",
+  "description": "The Singular Sound AEROS Loop Studio is a looper from Singular Sound (Beatbuddy). Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts.",
   "metaTitle": "Singular Sound AEROS Loop Studio",
-  "metaDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. The Singular Sound AEROS Loop Studio is an overdrive pedal…",
+  "metaDescription": "Looper from Singular Sound (Beatbuddy). Record and overdub phrases to build full arrangements live. The Singular Sound AEROS Loop Studio is a looper from…",
   "content": [
    {
     "h2": "Singular Sound AEROS Loop Studio Overview",
-    "body": "The Singular Sound AEROS Loop Studio is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Singular Sound AEROS Loop Studio is a looper from Singular Sound (Beatbuddy). Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Layer Parts",
+      "body": "Record and overdub phrases to build full arrangements live."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Practice Tool",
+      "body": "Jam over your own rhythm parts."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Foot Control",
+      "body": "Hands-free operation on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For solo performers, buskers and practice."
    }
   ],
   "images": [
@@ -80016,40 +80016,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Singular Sound AEROS Loop Studio - Gold Edition",
   "brand": "Singular Sound (Beatbuddy)",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Loopers",
   "price": 1059,
   "sku": "singular-sound-aeros-loop-studio-gold-edition",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Gold Edition finish.",
-  "description": "The Singular Sound AEROS Loop Studio - Gold Edition is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals. Key details from the model name: Gold Edition finish.",
+  "shortDescription": "Looper from Singular Sound (Beatbuddy). Record and overdub phrases to build full arrangements live. Gold Edition finish.",
+  "description": "The Singular Sound AEROS Loop Studio - Gold Edition is a looper from Singular Sound (Beatbuddy). Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts. Key details from the model name: Gold Edition finish.",
   "metaTitle": "Singular Sound AEROS Loop Studio - Gold Edition",
-  "metaDescription": "Overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Gold Edition finish. The Singular Sound AEROS Loop Studio…",
+  "metaDescription": "Looper from Singular Sound (Beatbuddy). Record and overdub phrases to build full arrangements live. Gold Edition finish.",
   "content": [
    {
     "h2": "Singular Sound AEROS Loop Studio - Gold Edition Overview",
-    "body": "The Singular Sound AEROS Loop Studio - Gold Edition is an overdrive pedal from Singular Sound (Beatbuddy). Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals. Key details from the model name: Gold Edition finish."
+    "body": "The Singular Sound AEROS Loop Studio - Gold Edition is a looper from Singular Sound (Beatbuddy). Record and overdub phrases to build full arrangements live. Jam over your own rhythm parts. Key details from the model name: Gold Edition finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Layer Parts",
+      "body": "Record and overdub phrases to build full arrangements live."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Practice Tool",
+      "body": "Jam over your own rhythm parts."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Foot Control",
+      "body": "Hands-free operation on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For solo performers, buskers and practice."
    }
   ],
   "images": [
@@ -81186,40 +81186,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Strymon EC-1 Single Head dTape Echo Pedal",
   "brand": "Strymon",
   "category": "amps-effects",
-  "subcategory": "Guitar Amp Heads",
+  "subcategory": "Delay & Reverb",
   "price": 405,
   "sku": "strymon-ec-1-single-head-dtape-echo-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier head from Strymon. Pairs with a separate speaker cabinet of your choice.",
-  "description": "The Strymon EC-1 Single Head dTape Echo Pedal is a guitar amplifier head from Strymon. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound.",
+  "shortDescription": "Delay and reverb pedal from Strymon. Adds echoes and ambience to your sound.",
+  "description": "The Strymon EC-1 Single Head dTape Echo Pedal is a delay and reverb pedal from Strymon. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
   "metaTitle": "Strymon EC-1 Single Head dTape Echo Pedal",
-  "metaDescription": "Guitar amplifier head from Strymon. Pairs with a separate speaker cabinet of your choice. The Strymon EC-1 Single Head dTape Echo Pedal is a guitar…",
+  "metaDescription": "Delay and reverb pedal from Strymon. Adds echoes and ambience to your sound. The Strymon EC-1 Single Head dTape Echo Pedal is a delay and reverb pedal from…",
   "content": [
    {
     "h2": "Strymon EC-1 Single Head dTape Echo Pedal Overview",
-    "body": "The Strymon EC-1 Single Head dTape Echo Pedal is a guitar amplifier head from Strymon. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound."
+    "body": "The Strymon EC-1 Single Head dTape Echo Pedal is a delay and reverb pedal from Strymon. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp Head Design",
-      "body": "Pairs with a separate speaker cabinet of your choice."
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
      },
      {
-      "h3": "Serious Tone",
-      "body": "Designed for players who want control over their core sound."
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
      },
      {
-      "h3": "Stage Power",
-      "body": "Built for rehearsal rooms, stages and studios."
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging guitarists, recording sessions and tone chasers."
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [
@@ -81501,40 +81501,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Strymon NightSky Time-Warped Reverberator Pedal",
   "brand": "Strymon",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Delay & Reverb",
   "price": 640,
   "sku": "strymon-nightsky",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Strymon. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Strymon NightSky Time-Warped Reverberator Pedal is an overdrive pedal from Strymon. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Delay and reverb pedal from Strymon. Adds echoes and ambience to your sound.",
+  "description": "The Strymon NightSky Time-Warped Reverberator Pedal is a delay and reverb pedal from Strymon. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
   "metaTitle": "Strymon NightSky Time-Warped Reverberator Pedal",
-  "metaDescription": "Overdrive pedal from Strymon. Adds warm, touch-sensitive breakup to your tone. The Strymon NightSky Time-Warped Reverberator Pedal is an overdrive pedal…",
+  "metaDescription": "Delay and reverb pedal from Strymon. Adds echoes and ambience to your sound. The Strymon NightSky Time-Warped Reverberator Pedal is a delay and reverb pedal…",
   "content": [
    {
     "h2": "Strymon NightSky Time-Warped Reverberator Pedal Overview",
-    "body": "The Strymon NightSky Time-Warped Reverberator Pedal is an overdrive pedal from Strymon. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Strymon NightSky Time-Warped Reverberator Pedal is a delay and reverb pedal from Strymon. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [
@@ -81951,40 +81951,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Strymon ULTRAVIOLET Vintage Vibe Pedal",
   "brand": "Strymon",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Modulation Pedals",
   "price": 370,
   "sku": "strymon-ultraviolet-vintage-vibe-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Strymon. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Strymon ULTRAVIOLET Vintage Vibe Pedal is an overdrive pedal from Strymon. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Modulation pedal from Strymon. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The Strymon ULTRAVIOLET Vintage Vibe Pedal is a modulation pedal from Strymon. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "Strymon ULTRAVIOLET Vintage Vibe Pedal",
-  "metaDescription": "Overdrive pedal from Strymon. Adds warm, touch-sensitive breakup to your tone. The Strymon ULTRAVIOLET Vintage Vibe Pedal is an overdrive pedal from…",
+  "metaDescription": "Modulation pedal from Strymon. Chorus, flange, phase or tremolo style effects add motion to your tone. The Strymon ULTRAVIOLET Vintage Vibe Pedal is a…",
   "content": [
    {
     "h2": "Strymon ULTRAVIOLET Vintage Vibe Pedal Overview",
-    "body": "The Strymon ULTRAVIOLET Vintage Vibe Pedal is an overdrive pedal from Strymon. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Strymon ULTRAVIOLET Vintage Vibe Pedal is a modulation pedal from Strymon. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -83211,40 +83211,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "TC Electronic Brainwaves Pitch Shifter w/MASH Footswitch",
   "brand": "TC Electronic",
   "category": "amps-effects",
-  "subcategory": "Amp Accessories & Load Boxes",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 209,
   "sku": "tc-electronic-brainwaves-pitch-shifter-w-mash-footswitch",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Amplifier accessory from TC Electronic. Keeps your amplifier running, protected or under control.",
-  "description": "The TC Electronic Brainwaves Pitch Shifter w/MASH Footswitch is an amplifier accessory from TC Electronic. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
+  "shortDescription": "Wah, filter or pitch effect from TC Electronic. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The TC Electronic Brainwaves Pitch Shifter w/MASH Footswitch is a wah, filter or pitch effect from TC Electronic. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "TC Electronic Brainwaves Pitch Shifter w/MASH Footswitch",
-  "metaDescription": "Amplifier accessory from TC Electronic. Keeps your amplifier running, protected or under control. The TC Electronic Brainwaves Pitch Shifter w/MASH…",
+  "metaDescription": "Wah, filter or pitch effect from TC Electronic. Sweeping filters, octaves and pitch effects for standout parts. The TC Electronic Brainwaves Pitch Shifter…",
   "content": [
    {
     "h2": "TC Electronic Brainwaves Pitch Shifter w/MASH Footswitch Overview",
-    "body": "The TC Electronic Brainwaves Pitch Shifter w/MASH Footswitch is an amplifier accessory from TC Electronic. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
+    "body": "The TC Electronic Brainwaves Pitch Shifter w/MASH Footswitch is a wah, filter or pitch effect from TC Electronic. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rig Essential",
-      "body": "Keeps your amplifier running, protected or under control."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Direct Fit",
-      "body": "Designed for the amp or use listed in the product name."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for regular use on stage and in the studio."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitar and bass players maintaining or expanding their rig."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -84606,40 +84606,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "TC Electronic MIMIQ Doubler Effect Pedal",
   "brand": "TC Electronic",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Modulation Pedals",
   "price": 189,
   "sku": "tc-electronic-mimiq-doubler-effect-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The TC Electronic MIMIQ Doubler Effect Pedal is an overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Modulation pedal from TC Electronic. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The TC Electronic MIMIQ Doubler Effect Pedal is a modulation pedal from TC Electronic. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "TC Electronic MIMIQ Doubler Effect Pedal",
-  "metaDescription": "Overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone. The TC Electronic MIMIQ Doubler Effect Pedal is an overdrive pedal from…",
+  "metaDescription": "Modulation pedal from TC Electronic. Chorus, flange, phase or tremolo style effects add motion to your tone. The TC Electronic MIMIQ Doubler Effect Pedal is…",
   "content": [
    {
     "h2": "TC Electronic MIMIQ Doubler Effect Pedal Overview",
-    "body": "The TC Electronic MIMIQ Doubler Effect Pedal is an overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The TC Electronic MIMIQ Doubler Effect Pedal is a modulation pedal from TC Electronic. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -84696,40 +84696,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "TC Electronic Mimiq MINI Doubler Pedal",
   "brand": "TC Electronic",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Modulation Pedals",
   "price": 132,
   "sku": "tc-electronic-mimiq-mini-doubler-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The TC Electronic Mimiq MINI Doubler Pedal is an overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Modulation pedal from TC Electronic. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The TC Electronic Mimiq MINI Doubler Pedal is a modulation pedal from TC Electronic. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "TC Electronic Mimiq MINI Doubler Pedal",
-  "metaDescription": "Overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone. The TC Electronic Mimiq MINI Doubler Pedal is an overdrive pedal from…",
+  "metaDescription": "Modulation pedal from TC Electronic. Chorus, flange, phase or tremolo style effects add motion to your tone. The TC Electronic Mimiq MINI Doubler Pedal is a…",
   "content": [
    {
     "h2": "TC Electronic Mimiq MINI Doubler Pedal Overview",
-    "body": "The TC Electronic Mimiq MINI Doubler Pedal is an overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The TC Electronic Mimiq MINI Doubler Pedal is a modulation pedal from TC Electronic. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -85011,40 +85011,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "TC Electronic Plethora X3 TonePrint Pedalboard Effects Unit",
   "brand": "TC Electronic",
   "category": "amps-effects",
-  "subcategory": "Pedal Power, Boards & Cables",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 575,
   "sku": "tc-electronic-plethora-x3",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Pedalboard accessory from TC Electronic. Power, mount or connect your pedals neatly.",
-  "description": "The TC Electronic Plethora X3 TonePrint Pedalboard Effects Unit is a pedalboard accessory from TC Electronic. Power, mount or connect your pedals neatly. Designed to reduce noise and failures.",
+  "shortDescription": "Multi-effects processor from TC Electronic. Amp, cab and effects models in a single unit.",
+  "description": "The TC Electronic Plethora X3 TonePrint Pedalboard Effects Unit is a multi-effects processor from TC Electronic. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "TC Electronic Plethora X3 TonePrint Pedalboard Effects Unit",
-  "metaDescription": "Pedalboard accessory from TC Electronic. Power, mount or connect your pedals neatly. The TC Electronic Plethora X3 TonePrint Pedalboard Effects Unit is a…",
+  "metaDescription": "Multi-effects processor from TC Electronic. Amp, cab and effects models in a single unit. The TC Electronic Plethora X3 TonePrint Pedalboard Effects Unit is…",
   "content": [
    {
     "h2": "TC Electronic Plethora X3 TonePrint Pedalboard Effects Unit Overview",
-    "body": "The TC Electronic Plethora X3 TonePrint Pedalboard Effects Unit is a pedalboard accessory from TC Electronic. Power, mount or connect your pedals neatly. Designed to reduce noise and failures."
+    "body": "The TC Electronic Plethora X3 TonePrint Pedalboard Effects Unit is a multi-effects processor from TC Electronic. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Tidy Rig",
-      "body": "Power, mount or connect your pedals neatly."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Reliable Connection",
-      "body": "Designed to reduce noise and failures."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Gig Ready",
-      "body": "Built for setting up and packing down quickly."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitarists building a pedalboard."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -85101,40 +85101,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "TC Electronic Quintessence Harmonizer Pedal",
   "brand": "TC Electronic",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 200,
   "sku": "tc-electronic-quintessence-harmonizer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The TC Electronic Quintessence Harmonizer Pedal is an overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Wah, filter or pitch effect from TC Electronic. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The TC Electronic Quintessence Harmonizer Pedal is a wah, filter or pitch effect from TC Electronic. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "TC Electronic Quintessence Harmonizer Pedal",
-  "metaDescription": "Overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone. The TC Electronic Quintessence Harmonizer Pedal is an overdrive pedal…",
+  "metaDescription": "Wah, filter or pitch effect from TC Electronic. Sweeping filters, octaves and pitch effects for standout parts. The TC Electronic Quintessence Harmonizer…",
   "content": [
    {
     "h2": "TC Electronic Quintessence Harmonizer Pedal Overview",
-    "body": "The TC Electronic Quintessence Harmonizer Pedal is an overdrive pedal from TC Electronic. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The TC Electronic Quintessence Harmonizer Pedal is a wah, filter or pitch effect from TC Electronic. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -85866,40 +85866,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Tech 21 Character Plus Series Fuzzy Brit Pedal",
   "brand": "Tech 21",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Fuzz & Boost",
   "price": 437,
   "sku": "tech-21-character-plus-series-fuzzy-brit-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Tech 21. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Tech 21 Character Plus Series Fuzzy Brit Pedal is an overdrive pedal from Tech 21. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Fuzz and boost pedal from Tech 21. From clean volume boosts to thick, vintage-style fuzz.",
+  "description": "The Tech 21 Character Plus Series Fuzzy Brit Pedal is a fuzz and boost pedal from Tech 21. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage.",
   "metaTitle": "Tech 21 Character Plus Series Fuzzy Brit Pedal",
-  "metaDescription": "Overdrive pedal from Tech 21. Adds warm, touch-sensitive breakup to your tone. The Tech 21 Character Plus Series Fuzzy Brit Pedal is an overdrive pedal from…",
+  "metaDescription": "Fuzz and boost pedal from Tech 21. From clean volume boosts to thick, vintage-style fuzz. The Tech 21 Character Plus Series Fuzzy Brit Pedal is a fuzz and…",
   "content": [
    {
     "h2": "Tech 21 Character Plus Series Fuzzy Brit Pedal Overview",
-    "body": "The Tech 21 Character Plus Series Fuzzy Brit Pedal is an overdrive pedal from Tech 21. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Tech 21 Character Plus Series Fuzzy Brit Pedal is a fuzz and boost pedal from Tech 21. From clean volume boosts to thick, vintage-style fuzz. Quick to dial in on stage."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Bold Character",
+      "body": "From clean volume boosts to thick, vintage-style fuzz."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Simple Controls",
+      "body": "Quick to dial in on stage."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Size",
+      "body": "Fits easily on a pedalboard."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists who want more push, sustain or grit."
    }
   ],
   "images": [
@@ -86136,40 +86136,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Tech 21 Marty Friedman Signature SansAmp",
   "brand": "Tech 21",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Distortion Pedals",
   "price": 635,
   "sku": "tech-21-marty-friedman-signature-sansamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Tech 21. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Tech 21 Marty Friedman Signature SansAmp is an overdrive pedal from Tech 21. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Distortion pedal from Tech 21. More saturation and sustain for heavier styles.",
+  "description": "The Tech 21 Marty Friedman Signature SansAmp is a distortion pedal from Tech 21. More saturation and sustain for heavier styles. Shape the gain and EQ to suit your rig.",
   "metaTitle": "Tech 21 Marty Friedman Signature SansAmp",
-  "metaDescription": "Overdrive pedal from Tech 21. Adds warm, touch-sensitive breakup to your tone. The Tech 21 Marty Friedman Signature SansAmp is an overdrive pedal from Tech…",
+  "metaDescription": "Distortion pedal from Tech 21. More saturation and sustain for heavier styles. The Tech 21 Marty Friedman Signature SansAmp is a distortion pedal from Tech…",
   "content": [
    {
     "h2": "Tech 21 Marty Friedman Signature SansAmp Overview",
-    "body": "The Tech 21 Marty Friedman Signature SansAmp is an overdrive pedal from Tech 21. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Tech 21 Marty Friedman Signature SansAmp is a distortion pedal from Tech 21. More saturation and sustain for heavier styles. Shape the gain and EQ to suit your rig."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "High Gain",
+      "body": "More saturation and sustain for heavier styles."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Tone Control",
+      "body": "Shape the gain and EQ to suit your rig."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Road Tough",
+      "body": "Stompbox construction built for gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For rock and metal players."
    }
   ],
   "images": [
@@ -87171,40 +87171,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Universal Audio UAFX Golden Reverberator Pedal",
   "brand": "Universal Audio",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Delay & Reverb",
   "price": 721,
   "sku": "ua-golden-reverb",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Universal Audio. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Universal Audio UAFX Golden Reverberator Pedal is an overdrive pedal from Universal Audio. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Delay and reverb pedal from Universal Audio. Adds echoes and ambience to your sound.",
+  "description": "The Universal Audio UAFX Golden Reverberator Pedal is a delay and reverb pedal from Universal Audio. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
   "metaTitle": "Universal Audio UAFX Golden Reverberator Pedal",
-  "metaDescription": "Overdrive pedal from Universal Audio. Adds warm, touch-sensitive breakup to your tone. The Universal Audio UAFX Golden Reverberator Pedal is an overdrive…",
+  "metaDescription": "Delay and reverb pedal from Universal Audio. Adds echoes and ambience to your sound. The Universal Audio UAFX Golden Reverberator Pedal is a delay and…",
   "content": [
    {
     "h2": "Universal Audio UAFX Golden Reverberator Pedal Overview",
-    "body": "The Universal Audio UAFX Golden Reverberator Pedal is an overdrive pedal from Universal Audio. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Universal Audio UAFX Golden Reverberator Pedal is a delay and reverb pedal from Universal Audio. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [
@@ -90096,40 +90096,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Warm Audio RINGER BRINGER Ring Modulator Pedal",
   "brand": "Warm Audio",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Modulation Pedals",
   "price": 296,
   "sku": "warm-audio-ringer-bringer-ring-modulator-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Warm Audio. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Warm Audio RINGER BRINGER Ring Modulator Pedal is an overdrive pedal from Warm Audio. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Modulation pedal from Warm Audio. Chorus, flange, phase or tremolo style effects add motion to your tone.",
+  "description": "The Warm Audio RINGER BRINGER Ring Modulator Pedal is a modulation pedal from Warm Audio. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste.",
   "metaTitle": "Warm Audio RINGER BRINGER Ring Modulator Pedal",
-  "metaDescription": "Overdrive pedal from Warm Audio. Adds warm, touch-sensitive breakup to your tone. The Warm Audio RINGER BRINGER Ring Modulator Pedal is an overdrive pedal…",
+  "metaDescription": "Modulation pedal from Warm Audio. Chorus, flange, phase or tremolo style effects add motion to your tone. The Warm Audio RINGER BRINGER Ring Modulator Pedal…",
   "content": [
    {
     "h2": "Warm Audio RINGER BRINGER Ring Modulator Pedal Overview",
-    "body": "The Warm Audio RINGER BRINGER Ring Modulator Pedal is an overdrive pedal from Warm Audio. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Warm Audio RINGER BRINGER Ring Modulator Pedal is a modulation pedal from Warm Audio. Chorus, flange, phase or tremolo style effects add motion to your tone. Set speed and depth to taste."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Movement",
+      "body": "Chorus, flange, phase or tremolo style effects add motion to your tone."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Musical Controls",
+      "body": "Set speed and depth to taste."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Pedalboard Friendly",
+      "body": "Compact enclosure for live rigs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists, bassists and keyboard players."
    }
   ],
   "images": [
@@ -92031,40 +92031,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Zoom G2 FOUR Guitar Effects + Amp Simulator Pedal",
   "brand": "Zoom",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 345,
   "sku": "zoom-g2-four-guitar-effects-amp-simulator-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Zoom G2 FOUR Guitar Effects + Amp Simulator Pedal is an overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from Zoom. Amp, cab and effects models in a single unit.",
+  "description": "The Zoom G2 FOUR Guitar Effects + Amp Simulator Pedal is a multi-effects processor from Zoom. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Zoom G2 FOUR Guitar Effects + Amp Simulator Pedal",
-  "metaDescription": "Overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone. The Zoom G2 FOUR Guitar Effects + Amp Simulator Pedal is an overdrive pedal from…",
+  "metaDescription": "Multi-effects processor from Zoom. Amp, cab and effects models in a single unit. The Zoom G2 FOUR Guitar Effects + Amp Simulator Pedal is a multi-effects…",
   "content": [
    {
     "h2": "Zoom G2 FOUR Guitar Effects + Amp Simulator Pedal Overview",
-    "body": "The Zoom G2 FOUR Guitar Effects + Amp Simulator Pedal is an overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Zoom G2 FOUR Guitar Effects + Amp Simulator Pedal is a multi-effects processor from Zoom. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -92076,40 +92076,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Zoom G2X FOUR Guitar Effects + Amp Simulator Pedal",
   "brand": "Zoom",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 356,
   "sku": "zoom-g2x-four-guitar-effects-amp-simulator-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Zoom G2X FOUR Guitar Effects + Amp Simulator Pedal is an overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from Zoom. Amp, cab and effects models in a single unit.",
+  "description": "The Zoom G2X FOUR Guitar Effects + Amp Simulator Pedal is a multi-effects processor from Zoom. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Zoom G2X FOUR Guitar Effects + Amp Simulator Pedal",
-  "metaDescription": "Overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone. The Zoom G2X FOUR Guitar Effects + Amp Simulator Pedal is an overdrive pedal…",
+  "metaDescription": "Multi-effects processor from Zoom. Amp, cab and effects models in a single unit. The Zoom G2X FOUR Guitar Effects + Amp Simulator Pedal is a multi-effects…",
   "content": [
    {
     "h2": "Zoom G2X FOUR Guitar Effects + Amp Simulator Pedal Overview",
-    "body": "The Zoom G2X FOUR Guitar Effects + Amp Simulator Pedal is an overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Zoom G2X FOUR Guitar Effects + Amp Simulator Pedal is a multi-effects processor from Zoom. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -92121,40 +92121,40 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "name": "Zoom G6 Guitar Effects Processor",
   "brand": "Zoom",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Multi-Effects & Amp Modellers",
   "price": 529,
   "sku": "zoom-g6-effects-processor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Zoom G6 Guitar Effects Processor is an overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
+  "shortDescription": "Multi-effects processor from Zoom. Amp, cab and effects models in a single unit.",
+  "description": "The Zoom G6 Guitar Effects Processor is a multi-effects processor from Zoom. Amp, cab and effects models in a single unit. Save and recall sounds for every song.",
   "metaTitle": "Zoom G6 Guitar Effects Processor",
-  "metaDescription": "Overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone. The Zoom G6 Guitar Effects Processor is an overdrive pedal from Zoom. Adds warm,…",
+  "metaDescription": "Multi-effects processor from Zoom. Amp, cab and effects models in a single unit. The Zoom G6 Guitar Effects Processor is a multi-effects processor from…",
   "content": [
    {
     "h2": "Zoom G6 Guitar Effects Processor Overview",
-    "body": "The Zoom G6 Guitar Effects Processor is an overdrive pedal from Zoom. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "body": "The Zoom G6 Guitar Effects Processor is a multi-effects processor from Zoom. Amp, cab and effects models in a single unit. Save and recall sounds for every song."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Many Sounds in One",
+      "body": "Amp, cab and effects models in a single unit."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Presets",
+      "body": "Save and recall sounds for every song."
      },
      {
-      "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "h3": "Direct Recording",
+      "body": "Many models record straight to a computer."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For gigging players, home recording and silent practice."
    }
   ],
   "images": [
@@ -92390,41 +92390,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "casio-cs470p-wooden-stand-with-fixed-tri-pedal-board",
   "name": "Casio CS470P Wooden Stand with Fixed Tri-Pedal Board",
   "brand": "Casio",
-  "category": "amps-effects",
-  "subcategory": "Pedal Power, Boards & Cables",
+  "category": "keys-synths",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 325,
   "sku": "casio-cs470p-wooden-stand-with-fixed-tri-pedal-board",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Pedalboard accessory from Casio. Power, mount or connect your pedals neatly.",
-  "description": "The Casio CS470P Wooden Stand with Fixed Tri-Pedal Board is a pedalboard accessory from Casio. Power, mount or connect your pedals neatly. Designed to reduce noise and failures.",
+  "shortDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly.",
+  "description": "The Casio CS470P Wooden Stand with Fixed Tri-Pedal Board is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position.",
   "metaTitle": "Casio CS470P Wooden Stand with Fixed Tri-Pedal Board",
-  "metaDescription": "Pedalboard accessory from Casio. Power, mount or connect your pedals neatly. The Casio CS470P Wooden Stand with Fixed Tri-Pedal Board is a pedalboard…",
+  "metaDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. The Casio CS470P Wooden Stand with Fixed Tri-Pedal Board is a keyboard…",
   "content": [
    {
     "h2": "Casio CS470P Wooden Stand with Fixed Tri-Pedal Board Overview",
-    "body": "The Casio CS470P Wooden Stand with Fixed Tri-Pedal Board is a pedalboard accessory from Casio. Power, mount or connect your pedals neatly. Designed to reduce noise and failures."
+    "body": "The Casio CS470P Wooden Stand with Fixed Tri-Pedal Board is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Tidy Rig",
-      "body": "Power, mount or connect your pedals neatly."
+      "h3": "Proper Setup",
+      "body": "Gets your keyboard or piano set up correctly."
      },
      {
-      "h3": "Reliable Connection",
-      "body": "Designed to reduce noise and failures."
+      "h3": "Comfort",
+      "body": "Better posture and playing position."
      },
      {
-      "h3": "Gig Ready",
-      "body": "Built for setting up and packing down quickly."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For guitarists building a pedalboard."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -92435,41 +92435,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "kawai-gx-6-214cm-grand-piano-polished-ebony",
   "name": "Kawai GX-6 214cm Grand Piano - Polished Ebony",
   "brand": "Kawai",
-  "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "category": "keys-synths",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 72195,
   "sku": "kawai-gx-6-214cm-grand-piano-polished-ebony",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Kawai. Amp, cab and effects models in a single unit. Polished Ebony finish.",
-  "description": "The Kawai GX-6 214cm Grand Piano - Polished Ebony is a multi-effects processor from Kawai. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: Polished Ebony finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Polished Ebony finish.",
+  "description": "The Kawai GX-6 214cm Grand Piano - Polished Ebony is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish.",
   "metaTitle": "Kawai GX-6 214cm Grand Piano - Polished Ebony",
-  "metaDescription": "Multi-effects processor from Kawai. Amp, cab and effects models in a single unit. Polished Ebony finish. The Kawai GX-6 214cm Grand Piano - Polished Ebony…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Polished Ebony finish. The Kawai GX-6 214cm Grand Piano - Polished Ebony is a piano from…",
   "content": [
    {
     "h2": "Kawai GX-6 214cm Grand Piano - Polished Ebony Overview",
-    "body": "The Kawai GX-6 214cm Grand Piano - Polished Ebony is a multi-effects processor from Kawai. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: Polished Ebony finish."
+    "body": "The Kawai GX-6 214cm Grand Piano - Polished Ebony is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -92480,41 +92480,41 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "slug": "kawai-professional-series-gx-5-grand-piano-ebony-polish",
   "name": "Kawai Professional Series GX-5 Grand Piano - Ebony Polish",
   "brand": "Kawai",
-  "category": "amps-effects",
-  "subcategory": "Multi-Effects & Amp Modellers",
+  "category": "keys-synths",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 47495,
   "sku": "kawai-professional-series-gx-5-grand-piano-ebony-polish",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Multi-effects processor from Kawai. Amp, cab and effects models in a single unit. Ebony Polish finish.",
-  "description": "The Kawai Professional Series GX-5 Grand Piano - Ebony Polish is a multi-effects processor from Kawai. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: Ebony Polish finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Polish finish.",
+  "description": "The Kawai Professional Series GX-5 Grand Piano - Ebony Polish is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Polish finish.",
   "metaTitle": "Kawai Professional Series GX-5 Grand Piano - Ebony Polish",
-  "metaDescription": "Multi-effects processor from Kawai. Amp, cab and effects models in a single unit. Ebony Polish finish. The Kawai Professional Series GX-5 Grand Piano -…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Polish finish. The Kawai Professional Series GX-5 Grand Piano - Ebony Polish is a…",
   "content": [
    {
     "h2": "Kawai Professional Series GX-5 Grand Piano - Ebony Polish Overview",
-    "body": "The Kawai Professional Series GX-5 Grand Piano - Ebony Polish is a multi-effects processor from Kawai. Amp, cab and effects models in a single unit. Save and recall sounds for every song. Key details from the model name: Ebony Polish finish."
+    "body": "The Kawai Professional Series GX-5 Grand Piano - Ebony Polish is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Polish finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Many Sounds in One",
-      "body": "Amp, cab and effects models in a single unit."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Presets",
-      "body": "Save and recall sounds for every song."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Direct Recording",
-      "body": "Many models record straight to a computer."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, home recording and silent practice."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [

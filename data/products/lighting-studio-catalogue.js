@@ -8811,8 +8811,8 @@ export const LIGHTING_STUDIO_CATALOGUE_PRODUCTS = [
     "slug": "manfrotto-114-heavy-duty-cine-video-dolly-for-tripods-with-round-feet",
     "name": "Manfrotto 114 Heavy-Duty Cine/Video Dolly for Tripods with Round Feet",
     "brand": "Manfrotto",
-    "category": "lighting-studio",
-    "subcategory": "Stands & Grip",
+    "category": "video",
+    "subcategory": "Gimbals & Tripods",
     "price": 802,
     "sku": "manfrotto-114-heavy-duty-cine-video-dolly-for-tripods-with-round-feet",
     "stockShort": "In stock",
@@ -9771,39 +9771,39 @@ export const LIGHTING_STUDIO_CATALOGUE_PRODUCTS = [
     "name": "Westcott 5-In-1 40\" Reflector and Stand Kit",
     "brand": "Westcott",
     "category": "lighting-studio",
-    "subcategory": "Stands & Grip",
+    "subcategory": "Modifiers & Softboxes",
     "price": 160,
     "sku": "5-in-1-40-reflector-stand-kit",
     "stockShort": "In stock",
-    "shortDescription": "Light stand from Westcott for safe, flexible rigging of lights and modifiers.",
-    "description": "The Westcott 5-In-1 40\" Reflector and Stand Kit is a light stand from Westcott, built for safe, flexible rigging on set and in the studio.",
+    "shortDescription": "Reflector kit from Westcott, supplied with a stand. Bounce, soften or block light on location.",
+    "description": "The Westcott 5-In-1 40\" Reflector and Stand Kit is a reflector kit from Westcott, supplied with a stand to hold the reflector in place. Bounce, soften or block light on location and in the studio.",
     "metaTitle": "Westcott 5-In-1 40\" Reflector and Stand Kit",
-    "metaDescription": "Light stand from Westcott for safe, flexible rigging of lights and modifiers. The Westcott 5-In-1 40\" Reflector and Stand Kit is a light stand from…",
+    "metaDescription": "Reflector kit from Westcott, supplied with a stand. Bounce, soften or block light on location. The Westcott 5-In-1 40\" Reflector and Stand Kit is a…",
     "content": [
       {
         "h2": "Westcott 5-In-1 40\" Reflector and Stand Kit Overview",
-        "body": "The Westcott 5-In-1 40\" Reflector and Stand Kit is a light stand from Westcott, built for safe, flexible rigging on set and in the studio."
+        "body": "The Westcott 5-In-1 40\" Reflector and Stand Kit is a reflector kit from Westcott, supplied with a stand to hold the reflector in place. Bounce, soften or block light on location and in the studio."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Rugged Build",
-            "body": "Built for daily use on professional sets."
+            "h3": "Five Surfaces",
+            "body": "A 5-in-1 reflector, as listed in the product name."
           },
           {
-            "h3": "Flexible Rigging",
-            "body": "Position lights and modifiers exactly where needed."
+            "h3": "Stand Included",
+            "body": "Holds the reflector in place while you shoot."
           },
           {
-            "h3": "Secure Locking",
-            "body": "Holds equipment safely."
+            "h3": "40-Inch Size",
+            "body": "Suits portraits and small products."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For film sets, photo studios, events and broadcast."
+        "body": "For portrait, product and video shoots."
       }
     ],
     "images": [

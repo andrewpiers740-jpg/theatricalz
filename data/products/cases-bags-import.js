@@ -545,41 +545,41 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "slug": "moog-messenger-synthesizer",
   "name": "Moog Messenger Synthesizer",
   "brand": "Moog",
-  "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "category": "keys-synths",
+  "subcategory": "Synthesizers",
   "price": 1315,
   "sku": "moog-messenger-synthesizer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Moog. Get to your gear fast.",
-  "description": "The Moog Messenger Synthesizer is a camera bag from Moog. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Synthesizer from Moog. Create your own sounds from the ground up.",
+  "description": "The Moog Messenger Synthesizer is a synthesizer from Moog. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
   "metaTitle": "Moog Messenger Synthesizer",
-  "metaDescription": "Camera bag from Moog. Get to your gear fast. The Moog Messenger Synthesizer is a camera bag from Moog. Get to your gear fast. Pockets and dividers for kit.",
+  "metaDescription": "Synthesizer from Moog. Create your own sounds from the ground up. The Moog Messenger Synthesizer is a synthesizer from Moog. Create your own sounds from the…",
   "content": [
    {
     "h2": "Moog Messenger Synthesizer Overview",
-    "body": "The Moog Messenger Synthesizer is a camera bag from Moog. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Moog Messenger Synthesizer is a synthesizer from Moog. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Sound Design",
+      "body": "Create your own sounds from the ground up."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Expressive Control",
+      "body": "Knobs and keys for hands-on performance."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Studio and Stage",
+      "body": "For production and live sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For producers, keyboard players and sound designers."
    }
   ],
   "images": [
@@ -1130,41 +1130,41 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "slug": "manfrotto-pro-light-cineshield-camcorder-rain-cover-m-l",
   "name": "Manfrotto Pro Light Cineshield Camcorder Rain Cover (M/L)",
   "brand": "Manfrotto",
-  "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "category": "photography",
+  "subcategory": "Camera Accessories",
   "price": 207,
   "sku": "manfrotto-pro-light-cineshield-camcorder-rain-cover-m-l",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Manfrotto. Get to your gear fast.",
-  "description": "The Manfrotto Pro Light Cineshield Camcorder Rain Cover (M/L) is a camera bag from Manfrotto. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Camera accessory from Manfrotto. Keeps your camera kit working well.",
+  "description": "The Manfrotto Pro Light Cineshield Camcorder Rain Cover (M/L) is a camera accessory from Manfrotto. Keeps your camera kit working well. Designed for the gear listed in the name.",
   "metaTitle": "Manfrotto Pro Light Cineshield Camcorder Rain Cover (M/L)",
-  "metaDescription": "Camera bag from Manfrotto. Get to your gear fast. The Manfrotto Pro Light Cineshield Camcorder Rain Cover (M/L) is a camera bag from Manfrotto. Get to your…",
+  "metaDescription": "Camera accessory from Manfrotto. Keeps your camera kit working well. The Manfrotto Pro Light Cineshield Camcorder Rain Cover (M/L) is a camera accessory…",
   "content": [
    {
     "h2": "Manfrotto Pro Light Cineshield Camcorder Rain Cover Overview",
-    "body": "The Manfrotto Pro Light Cineshield Camcorder Rain Cover (M/L) is a camera bag from Manfrotto. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Manfrotto Pro Light Cineshield Camcorder Rain Cover (M/L) is a camera accessory from Manfrotto. Keeps your camera kit working well. Designed for the gear listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Camera Essential",
+      "body": "Keeps your camera kit working well."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Fit as Listed",
+      "body": "Designed for the gear listed in the name."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -1986,40 +1986,40 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "name": "Tenba Roadie V2 Spinner 21 International",
   "brand": "Tenba",
   "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "subcategory": "Wheeled Cases",
   "price": 619,
   "sku": "tenba-roadie-v2-spinner-21-international",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Tenba. Get to your gear fast.",
-  "description": "The Tenba Roadie V2 Spinner 21 International is a camera bag from Tenba. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Rolling case from Tenba. Roll heavy kits instead of carrying them.",
+  "description": "The Tenba Roadie V2 Spinner 21 International is a rolling case from Tenba. Roll heavy kits instead of carrying them. Keeps gear safe in transit.",
   "metaTitle": "Tenba Roadie V2 Spinner 21 International",
-  "metaDescription": "Camera bag from Tenba. Get to your gear fast. The Tenba Roadie V2 Spinner 21 International is a camera bag from Tenba. Get to your gear fast. Pockets and…",
+  "metaDescription": "Rolling case from Tenba. Roll heavy kits instead of carrying them. The Tenba Roadie V2 Spinner 21 International is a rolling case from Tenba. Roll heavy…",
   "content": [
    {
     "h2": "Tenba Roadie V2 Spinner 21 International Overview",
-    "body": "The Tenba Roadie V2 Spinner 21 International is a camera bag from Tenba. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Tenba Roadie V2 Spinner 21 International is a rolling case from Tenba. Roll heavy kits instead of carrying them. Keeps gear safe in transit."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Wheeled Transport",
+      "body": "Roll heavy kits instead of carrying them."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Protective Build",
+      "body": "Keeps gear safe in transit."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Organised Storage",
+      "body": "Dividers or foam on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For travelling photographers, filmmakers and crews."
    }
   ],
   "images": [
@@ -2706,40 +2706,40 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "name": "Gator GRC-Studio4GO-W ATA Style Case with Wheels for 4U Rack Mount Recording Device and a Laptop",
   "brand": "Gator Cases",
   "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "subcategory": "Hard Cases",
   "price": 527,
   "sku": "gator-grc-studio4go-w-ata-style-case-with-wheels-for-4u-rack-mount-recording-device-and-a-laptop",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Gator Cases. Get to your gear fast.",
-  "description": "The Gator GRC-Studio4GO-W ATA Style Case with Wheels for 4U Rack Mount Recording Device and a Laptop is a camera bag from Gator Cases. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Protective hard case from Gator Cases. Sealed against water and dust on rated models.",
+  "description": "The Gator GRC-Studio4GO-W ATA Style Case with Wheels for 4U Rack Mount Recording Device and a Laptop is a protective hard case from Gator Cases. Sealed against water and dust on rated models. Tough shell for transport.",
   "metaTitle": "Gator GRC-Studio4GO-W ATA Style Case with Wheels for 4U…",
-  "metaDescription": "Camera bag from Gator Cases. Get to your gear fast. The Gator GRC-Studio4GO-W ATA Style Case with Wheels for 4U Rack Mount Recording Device and a Laptop is…",
+  "metaDescription": "Protective hard case from Gator Cases. Sealed against water and dust on rated models. The Gator GRC-Studio4GO-W ATA Style Case with Wheels for 4U Rack Mount…",
   "content": [
    {
     "h2": "Gator GRC-Studio4GO-W ATA Style Case with Wheels for 4U Rack Mount Recording Device and a Laptop Overview",
-    "body": "The Gator GRC-Studio4GO-W ATA Style Case with Wheels for 4U Rack Mount Recording Device and a Laptop is a camera bag from Gator Cases. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Gator GRC-Studio4GO-W ATA Style Case with Wheels for 4U Rack Mount Recording Device and a Laptop is a protective hard case from Gator Cases. Sealed against water and dust on rated models. Tough shell for transport."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Waterproof Protection",
+      "body": "Sealed against water and dust on rated models."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Crushproof Build",
+      "body": "Tough shell for transport."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Custom Interior",
+      "body": "Foam or dividers for your gear."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For transporting cameras, lenses, lights and electronics."
    }
   ],
   "images": [
@@ -3876,40 +3876,40 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "name": "Langly x Leica Weekender Flight Bag with Camera Cube - Black",
   "brand": "Langly",
   "category": "cases-bags",
-  "subcategory": "Camera Backpacks",
+  "subcategory": "Shoulder & Sling Bags",
   "price": 379,
   "sku": "langly-x-leica-weekender-flight-bag-with-camera-cube-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera backpack from Langly. Spread the load across your back. Black finish.",
-  "description": "The Langly x Leica Weekender Flight Bag with Camera Cube - Black is a camera backpack from Langly. Spread the load across your back. Dividers for camera kit. Key details from the model name: Black finish.",
+  "shortDescription": "Camera bag from Langly. Get to your gear fast. Black finish.",
+  "description": "The Langly x Leica Weekender Flight Bag with Camera Cube - Black is a camera bag from Langly. Get to your gear fast. Pockets and dividers for kit. Key details from the model name: Black finish.",
   "metaTitle": "Langly x Leica Weekender Flight Bag with Camera Cube - Black",
-  "metaDescription": "Camera backpack from Langly. Spread the load across your back. Black finish. The Langly x Leica Weekender Flight Bag with Camera Cube - Black is a camera…",
+  "metaDescription": "Camera bag from Langly. Get to your gear fast. Black finish. The Langly x Leica Weekender Flight Bag with Camera Cube - Black is a camera bag from Langly.…",
   "content": [
    {
     "h2": "Langly x Leica Weekender Flight Bag with Camera Cube - Black Overview",
-    "body": "The Langly x Leica Weekender Flight Bag with Camera Cube - Black is a camera backpack from Langly. Spread the load across your back. Dividers for camera kit. Key details from the model name: Black finish."
+    "body": "The Langly x Leica Weekender Flight Bag with Camera Cube - Black is a camera bag from Langly. Get to your gear fast. Pockets and dividers for kit. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Carry Comfort",
-      "body": "Spread the load across your back."
+      "h3": "Quick Access",
+      "body": "Get to your gear fast."
      },
      {
-      "h3": "Organised Storage",
-      "body": "Dividers for camera kit."
+      "h3": "Organised",
+      "body": "Pockets and dividers for kit."
      },
      {
-      "h3": "Travel Ready",
-      "body": "Built for hiking and travel."
+      "h3": "Comfortable",
+      "body": "Easy to carry all day."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For photographers and creators."
    }
   ],
   "images": [
@@ -4371,40 +4371,40 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "name": "Vanguard Alta Fly 62T Trolley Bag",
   "brand": "Vanguard",
   "category": "cases-bags",
-  "subcategory": "Camera Backpacks",
+  "subcategory": "Wheeled Cases",
   "price": 559,
   "sku": "vanguard-alta-fly-62t-trolley-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera backpack from Vanguard. Spread the load across your back.",
-  "description": "The Vanguard Alta Fly 62T Trolley Bag is a camera backpack from Vanguard. Spread the load across your back. Dividers for camera kit.",
+  "shortDescription": "Rolling case from Vanguard. Roll heavy kits instead of carrying them.",
+  "description": "The Vanguard Alta Fly 62T Trolley Bag is a rolling case from Vanguard. Roll heavy kits instead of carrying them. Keeps gear safe in transit.",
   "metaTitle": "Vanguard Alta Fly 62T Trolley Bag",
-  "metaDescription": "Camera backpack from Vanguard. Spread the load across your back. The Vanguard Alta Fly 62T Trolley Bag is a camera backpack from Vanguard. Spread the load…",
+  "metaDescription": "Rolling case from Vanguard. Roll heavy kits instead of carrying them. The Vanguard Alta Fly 62T Trolley Bag is a rolling case from Vanguard. Roll heavy kits…",
   "content": [
    {
     "h2": "Vanguard Alta Fly 62T Trolley Bag Overview",
-    "body": "The Vanguard Alta Fly 62T Trolley Bag is a camera backpack from Vanguard. Spread the load across your back. Dividers for camera kit."
+    "body": "The Vanguard Alta Fly 62T Trolley Bag is a rolling case from Vanguard. Roll heavy kits instead of carrying them. Keeps gear safe in transit."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Carry Comfort",
-      "body": "Spread the load across your back."
+      "h3": "Wheeled Transport",
+      "body": "Roll heavy kits instead of carrying them."
+     },
+     {
+      "h3": "Protective Build",
+      "body": "Keeps gear safe in transit."
      },
      {
       "h3": "Organised Storage",
-      "body": "Dividers for camera kit."
-     },
-     {
-      "h3": "Travel Ready",
-      "body": "Built for hiking and travel."
+      "body": "Dividers or foam on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and filmmakers."
+    "body": "For travelling photographers, filmmakers and crews."
    }
   ],
   "images": [
@@ -5090,41 +5090,41 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "slug": "smallrig-3028c-sling-handle-for-dji-rs-2-rsc-2-rs-3-rs-3-pro-and-rs-3-mini",
   "name": "SmallRig 3028C Sling Handle for DJI RS 2, RSC 2, RS 3, RS 3 Pro & RS 3 Mini",
   "brand": "SmallRig",
-  "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "category": "video",
+  "subcategory": "Gimbals & Tripods",
   "price": 82,
   "sku": "smallrig-3028c-sling-handgrip-for-dji-rsc-2-rs-2-rs-3-mini-rs-3-rs-3-pro",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from SmallRig. Get to your gear fast.",
-  "description": "The SmallRig 3028C Sling Handle for DJI RS 2, RSC 2, RS 3, RS 3 Pro & RS 3 Mini is a camera bag from SmallRig. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Camera support product from SmallRig. Keeps the camera stable for smooth footage.",
+  "description": "The SmallRig 3028C Sling Handle for DJI RS 2, RSC 2, RS 3, RS 3 Pro & RS 3 Mini is a camera support product from SmallRig. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "SmallRig 3028C Sling Handle for DJI RS 2, RSC 2, RS 3, RS…",
-  "metaDescription": "Camera bag from SmallRig. Get to your gear fast. The SmallRig 3028C Sling Handle for DJI RS 2, RSC 2, RS 3, RS 3 Pro & RS 3 Mini is a camera bag from…",
+  "metaDescription": "Camera support product from SmallRig. Keeps the camera stable for smooth footage. The SmallRig 3028C Sling Handle for DJI RS 2, RSC 2, RS 3, RS 3 Pro & RS 3…",
   "content": [
    {
     "h2": "SmallRig 3028C Sling Handle for DJI RS 2, RSC 2, RS 3, RS 3 Pro & RS 3 Mini Overview",
-    "body": "The SmallRig 3028C Sling Handle for DJI RS 2, RSC 2, RS 3, RS 3 Pro & RS 3 Mini is a camera bag from SmallRig. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The SmallRig 3028C Sling Handle for DJI RS 2, RSC 2, RS 3, RS 3 Pro & RS 3 Mini is a camera support product from SmallRig. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Pro Support",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -5811,40 +5811,40 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "name": "Pelican M40 Waterproof Hard Micro Case (Black)",
   "brand": "Pelican",
   "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "subcategory": "Hard Cases",
   "price": 59,
   "sku": "pelican-m40-waterproof-hard-micro-case-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Pelican. Get to your gear fast.",
-  "description": "The Pelican M40 Waterproof Hard Micro Case (Black) is a camera bag from Pelican. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Protective hard case from Pelican. Sealed against water and dust on rated models.",
+  "description": "The Pelican M40 Waterproof Hard Micro Case (Black) is a protective hard case from Pelican. Sealed against water and dust on rated models. Tough shell for transport.",
   "metaTitle": "Pelican M40 Waterproof Hard Micro Case (Black)",
-  "metaDescription": "Camera bag from Pelican. Get to your gear fast. The Pelican M40 Waterproof Hard Micro Case (Black) is a camera bag from Pelican. Get to your gear fast.…",
+  "metaDescription": "Protective hard case from Pelican. Sealed against water and dust on rated models. The Pelican M40 Waterproof Hard Micro Case (Black) is a protective hard…",
   "content": [
    {
     "h2": "Pelican M40 Waterproof Hard Micro Case Overview",
-    "body": "The Pelican M40 Waterproof Hard Micro Case (Black) is a camera bag from Pelican. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Pelican M40 Waterproof Hard Micro Case (Black) is a protective hard case from Pelican. Sealed against water and dust on rated models. Tough shell for transport."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Waterproof Protection",
+      "body": "Sealed against water and dust on rated models."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Crushproof Build",
+      "body": "Tough shell for transport."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Custom Interior",
+      "body": "Foam or dividers for your gear."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For transporting cameras, lenses, lights and electronics."
    }
   ],
   "images": [
@@ -5901,40 +5901,40 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "name": "Pelican M40 Waterproof Hard Micro Case (Clear)",
   "brand": "Pelican",
   "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "subcategory": "Hard Cases",
   "price": 65,
   "sku": "pelican-m40-waterproof-hard-micro-case-clear",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Pelican. Get to your gear fast.",
-  "description": "The Pelican M40 Waterproof Hard Micro Case (Clear) is a camera bag from Pelican. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Protective hard case from Pelican. Sealed against water and dust on rated models.",
+  "description": "The Pelican M40 Waterproof Hard Micro Case (Clear) is a protective hard case from Pelican. Sealed against water and dust on rated models. Tough shell for transport.",
   "metaTitle": "Pelican M40 Waterproof Hard Micro Case (Clear)",
-  "metaDescription": "Camera bag from Pelican. Get to your gear fast. The Pelican M40 Waterproof Hard Micro Case (Clear) is a camera bag from Pelican. Get to your gear fast.…",
+  "metaDescription": "Protective hard case from Pelican. Sealed against water and dust on rated models. The Pelican M40 Waterproof Hard Micro Case (Clear) is a protective hard…",
   "content": [
    {
     "h2": "Pelican M40 Waterproof Hard Micro Case Overview",
-    "body": "The Pelican M40 Waterproof Hard Micro Case (Clear) is a camera bag from Pelican. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Pelican M40 Waterproof Hard Micro Case (Clear) is a protective hard case from Pelican. Sealed against water and dust on rated models. Tough shell for transport."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Waterproof Protection",
+      "body": "Sealed against water and dust on rated models."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Crushproof Build",
+      "body": "Tough shell for transport."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Custom Interior",
+      "body": "Foam or dividers for your gear."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For transporting cameras, lenses, lights and electronics."
    }
   ],
   "images": [
@@ -5991,40 +5991,40 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "name": "Pelican 1200 Case with Foam (Black)",
   "brand": "Pelican",
   "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "subcategory": "Hard Cases",
   "price": 128,
   "sku": "pelican-1200-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Pelican. Get to your gear fast.",
-  "description": "The Pelican 1200 Case with Foam (Black) is a camera bag from Pelican. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Protective hard case from Pelican. Sealed against water and dust on rated models.",
+  "description": "The Pelican 1200 Case with Foam (Black) is a protective hard case from Pelican. Sealed against water and dust on rated models. Tough shell for transport.",
   "metaTitle": "Pelican 1200 Case with Foam (Black)",
-  "metaDescription": "Camera bag from Pelican. Get to your gear fast. The Pelican 1200 Case with Foam (Black) is a camera bag from Pelican. Get to your gear fast. Pockets and…",
+  "metaDescription": "Protective hard case from Pelican. Sealed against water and dust on rated models. The Pelican 1200 Case with Foam (Black) is a protective hard case from…",
   "content": [
    {
     "h2": "Pelican 1200 Case with Foam Overview",
-    "body": "The Pelican 1200 Case with Foam (Black) is a camera bag from Pelican. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Pelican 1200 Case with Foam (Black) is a protective hard case from Pelican. Sealed against water and dust on rated models. Tough shell for transport."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Waterproof Protection",
+      "body": "Sealed against water and dust on rated models."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Crushproof Build",
+      "body": "Tough shell for transport."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Custom Interior",
+      "body": "Foam or dividers for your gear."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For transporting cameras, lenses, lights and electronics."
    }
   ],
   "images": [
@@ -6036,40 +6036,40 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "name": "Pelican 1170 Case with Foam (Black)",
   "brand": "Pelican",
   "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "subcategory": "Hard Cases",
   "price": 122,
   "sku": "pelican-1170-case-with-foam-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Pelican. Get to your gear fast.",
-  "description": "The Pelican 1170 Case with Foam (Black) is a camera bag from Pelican. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Protective hard case from Pelican. Sealed against water and dust on rated models.",
+  "description": "The Pelican 1170 Case with Foam (Black) is a protective hard case from Pelican. Sealed against water and dust on rated models. Tough shell for transport.",
   "metaTitle": "Pelican 1170 Case with Foam (Black)",
-  "metaDescription": "Camera bag from Pelican. Get to your gear fast. The Pelican 1170 Case with Foam (Black) is a camera bag from Pelican. Get to your gear fast. Pockets and…",
+  "metaDescription": "Protective hard case from Pelican. Sealed against water and dust on rated models. The Pelican 1170 Case with Foam (Black) is a protective hard case from…",
   "content": [
    {
     "h2": "Pelican 1170 Case with Foam Overview",
-    "body": "The Pelican 1170 Case with Foam (Black) is a camera bag from Pelican. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Pelican 1170 Case with Foam (Black) is a protective hard case from Pelican. Sealed against water and dust on rated models. Tough shell for transport."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Waterproof Protection",
+      "body": "Sealed against water and dust on rated models."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Crushproof Build",
+      "body": "Tough shell for transport."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Custom Interior",
+      "body": "Foam or dividers for your gear."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For transporting cameras, lenses, lights and electronics."
    }
   ],
   "images": [
@@ -6170,41 +6170,41 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "slug": "enlaps-tikee-4x-outdoor-time-lapse-camera-with-soft-case",
   "name": "Enlaps Tikee 4X Outdoor Time-Lapse Camera with Soft Case",
   "brand": "Enlaps",
-  "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "category": "radio-security",
+  "subcategory": "Security Cameras",
   "price": 2944,
   "sku": "enlaps-tikee-4x-outdoor-time-lapse-camera-with-soft-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Enlaps. Get to your gear fast.",
-  "description": "The Enlaps Tikee 4X Outdoor Time-Lapse Camera with Soft Case is a camera bag from Enlaps. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Time-lapse camera from Enlaps. Record projects over weeks or months.",
+  "description": "The Enlaps Tikee 4X Outdoor Time-Lapse Camera with Soft Case is a time-lapse camera from Enlaps. Record projects over weeks or months. Outdoor ready.",
   "metaTitle": "Enlaps Tikee 4X Outdoor Time-Lapse Camera with Soft Case",
-  "metaDescription": "Camera bag from Enlaps. Get to your gear fast. The Enlaps Tikee 4X Outdoor Time-Lapse Camera with Soft Case is a camera bag from Enlaps. Get to your gear…",
+  "metaDescription": "Time-lapse camera from Enlaps. Record projects over weeks or months. The Enlaps Tikee 4X Outdoor Time-Lapse Camera with Soft Case is a time-lapse camera…",
   "content": [
    {
     "h2": "Enlaps Tikee 4X Outdoor Time-Lapse Camera with Soft Case Overview",
-    "body": "The Enlaps Tikee 4X Outdoor Time-Lapse Camera with Soft Case is a camera bag from Enlaps. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Enlaps Tikee 4X Outdoor Time-Lapse Camera with Soft Case is a time-lapse camera from Enlaps. Record projects over weeks or months. Outdoor ready."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Long-Term Capture",
+      "body": "Record projects over weeks or months."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Weather Resistant",
+      "body": "Outdoor ready."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Easy Setup",
+      "body": "Simple installation."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For construction, events and nature projects."
    }
   ],
   "images": [
@@ -6215,41 +6215,41 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "slug": "prompter-people-promper-people-stagepro-presidential-pair-17in-hb-monitors-and-1",
   "name": "Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case",
   "brand": "Prompter People",
-  "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "category": "streaming-podcasting",
+  "subcategory": "Webcams & Streaming Kits",
   "price": 9499,
   "sku": "promper-people-stagepro-presidential-pair-17-hb-monitors-1690-hard-tavel-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Prompter People. Get to your gear fast. 17-inch size.",
-  "description": "The Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case is a camera bag from Prompter People. Get to your gear fast. Pockets and dividers for kit. Key details from the model name: 17-inch size.",
+  "shortDescription": "Teleprompter from Prompter People. Natural eye contact on camera. 17-inch size.",
+  "description": "The Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case is a teleprompter from Prompter People. Natural eye contact on camera. Works with your camera and device. Key details from the model name: 17-inch size.",
   "metaTitle": "Prompter People Promper People StagePro Presidential Pair…",
-  "metaDescription": "Camera bag from Prompter People. Get to your gear fast. 17-inch size. The Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690…",
+  "metaDescription": "Teleprompter from Prompter People. Natural eye contact on camera. 17-inch size. The Prompter People Promper People StagePro Presidential Pair 17\" HB…",
   "content": [
    {
     "h2": "Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case Overview",
-    "body": "The Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case is a camera bag from Prompter People. Get to your gear fast. Pockets and dividers for kit. Key details from the model name: 17-inch size."
+    "body": "The Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case is a teleprompter from Prompter People. Natural eye contact on camera. Works with your camera and device. Key details from the model name: 17-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Read While Looking at the Lens",
+      "body": "Natural eye contact on camera."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Easy Setup",
+      "body": "Works with your camera and device."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Portable",
+      "body": "Packs down for travel."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For presenters, YouTubers and corporate video."
    }
   ],
   "images": [
@@ -6261,40 +6261,40 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "name": "Thypoch Hard Case for 4 or 5 Simera-C Lenses (Silver)",
   "brand": "Thypoch",
   "category": "cases-bags",
-  "subcategory": "Shoulder & Sling Bags",
+  "subcategory": "Hard Cases",
   "price": 331,
   "sku": "thypoch-hard-case-for-4-or-5-simera-c-lenses-silver",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera bag from Thypoch. Get to your gear fast.",
-  "description": "The Thypoch Hard Case for 4 or 5 Simera-C Lenses (Silver) is a camera bag from Thypoch. Get to your gear fast. Pockets and dividers for kit.",
+  "shortDescription": "Protective hard case from Thypoch. Sealed against water and dust on rated models.",
+  "description": "The Thypoch Hard Case for 4 or 5 Simera-C Lenses (Silver) is a protective hard case from Thypoch. Sealed against water and dust on rated models. Tough shell for transport.",
   "metaTitle": "Thypoch Hard Case for 4 or 5 Simera-C Lenses (Silver)",
-  "metaDescription": "Camera bag from Thypoch. Get to your gear fast. The Thypoch Hard Case for 4 or 5 Simera-C Lenses (Silver) is a camera bag from Thypoch. Get to your gear…",
+  "metaDescription": "Protective hard case from Thypoch. Sealed against water and dust on rated models. The Thypoch Hard Case for 4 or 5 Simera-C Lenses (Silver) is a protective…",
   "content": [
    {
     "h2": "Thypoch Hard Case for 4 or 5 Simera-C Lenses Overview",
-    "body": "The Thypoch Hard Case for 4 or 5 Simera-C Lenses (Silver) is a camera bag from Thypoch. Get to your gear fast. Pockets and dividers for kit."
+    "body": "The Thypoch Hard Case for 4 or 5 Simera-C Lenses (Silver) is a protective hard case from Thypoch. Sealed against water and dust on rated models. Tough shell for transport."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quick Access",
-      "body": "Get to your gear fast."
+      "h3": "Waterproof Protection",
+      "body": "Sealed against water and dust on rated models."
      },
      {
-      "h3": "Organised",
-      "body": "Pockets and dividers for kit."
+      "h3": "Crushproof Build",
+      "body": "Tough shell for transport."
      },
      {
-      "h3": "Comfortable",
-      "body": "Easy to carry all day."
+      "h3": "Custom Interior",
+      "body": "Foam or dividers for your gear."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For photographers and creators."
+    "body": "For transporting cameras, lenses, lights and electronics."
    }
   ],
   "images": [

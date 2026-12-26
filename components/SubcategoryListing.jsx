@@ -4,10 +4,12 @@ import { SITE } from '@/config/site';
 import ProductCard from '@/components/ProductCard';
 import { cardProduct } from '@/lib/cardProduct';
 import JsonLd from '@/components/JsonLd';
+import CategoryGuide, { plainText } from '@/components/CategoryGuide';
 import { subSlug, PAGE_SIZE, rangePageHref } from '@/lib/subcategory';
 
+// `content` (config/subcategoryContent.js) is passed on page 1 only, so the guide and FAQ are not repeated on later pages.
 // One "range" (subcategory) of a category, e.g. /shop/audio-visual/fibre-ip-ndi/ — paginated at PAGE_SIZE products per page
-export default function SubcategoryListing({ category, sub, products, page = 1 }) {
+export default function SubcategoryListing({ category, sub, products, page = 1, content }) {
   const pages = Math.max(1, Math.ceil(products.length / PAGE_SIZE));
   const current = Math.min(Math.max(1, page), pages);
   const shown = products.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE);
@@ -23,9 +25,20 @@ export default function SubcategoryListing({ category, sub, products, page = 1 }
     ],
   };
 
+  const faqSchema = content && {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: content.faq.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: plainText(item.a) },
+    })),
+  };
+
   return (
     <>
       <JsonLd data={breadcrumb} />
+      {faqSchema && <JsonLd data={faqSchema} />}
       <div className="bg-slate-950 min-h-screen py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-8">
         <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs text-slate-400">
           <Link href="/" className="hover:text-amber-400 transition">Home</Link>
@@ -39,8 +52,9 @@ export default function SubcategoryListing({ category, sub, products, page = 1 }
 
         <div className="pb-6 border-b border-slate-800 space-y-3">
           <h1 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">
-            {sub}{current > 1 ? <span className="text-slate-500"> — Page {current}</span> : null}
+            {content?.h1 || sub}{current > 1 ? <span className="text-slate-500"> — Page {current}</span> : null}
           </h1>
+          {content && <p className="max-w-3xl text-sm text-slate-300 leading-relaxed">{content.intro}</p>}
           <p className="text-xs sm:text-sm text-slate-400">
             {products.length} {category.name} products{pages > 1 ? `, showing ${(current - 1) * PAGE_SIZE + 1}–${(current - 1) * PAGE_SIZE + shown.length}` : ''}. Prices in AUD including 10% GST.
           </p>
@@ -93,6 +107,8 @@ export default function SubcategoryListing({ category, sub, products, page = 1 }
             )}
           </nav>
         )}
+
+        {content && <CategoryGuide content={content} />}
       </div>
     </>
   );

@@ -6,40 +6,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Nord Piano Monitors/Speaker System - Pair",
   "brand": "Nord",
   "category": "keys-synths",
-  "subcategory": "Stage Pianos & Organs",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 901,
   "sku": "nord-piano-monitors",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Stage piano from Nord. Pianos, electric pianos and organs for the stage. Pair finish.",
-  "description": "The Nord Piano Monitors/Speaker System - Pair is a stage piano from Nord. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: Pair finish.",
+  "shortDescription": "Keyboard accessory from Nord. An add-on for your keyboard, piano or synth. Pair finish.",
+  "description": "The Nord Piano Monitors/Speaker System - Pair is a keyboard accessory from Nord. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name. Key details from the model name: Pair finish.",
   "metaTitle": "Nord Piano Monitors/Speaker System - Pair",
-  "metaDescription": "Stage piano from Nord. Pianos, electric pianos and organs for the stage. Pair finish. The Nord Piano Monitors/Speaker System - Pair is a stage piano from…",
+  "metaDescription": "Keyboard accessory from Nord. An add-on for your keyboard, piano or synth. Pair finish. The Nord Piano Monitors/Speaker System - Pair is a keyboard…",
   "content": [
    {
     "h2": "Nord Piano Monitors/Speaker System - Pair Overview",
-    "body": "The Nord Piano Monitors/Speaker System - Pair is a stage piano from Nord. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: Pair finish."
+    "body": "The Nord Piano Monitors/Speaker System - Pair is a keyboard accessory from Nord. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name. Key details from the model name: Pair finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Performance Sounds",
-      "body": "Pianos, electric pianos and organs for the stage."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Gig Ready",
-      "body": "Built to travel to gigs."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Hands-On Control",
-      "body": "Fast access to sounds during a show."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging keyboard players and worship teams."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -320,41 +320,41 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "slug": "line-6-fbv2-two-button-foot-controller",
   "name": "Line 6 FBV2 Two-Button Foot Controller",
   "brand": "Line 6",
-  "category": "keys-synths",
-  "subcategory": "MIDI Controllers",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 83,
   "sku": "line-6-fbv2-foot-controller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "MIDI controller from Line 6. Play and control your DAW and virtual instruments.",
-  "description": "The Line 6 FBV2 Two-Button Foot Controller is an MIDI controller from Line 6. Play and control your DAW and virtual instruments. USB connection to a computer.",
+  "shortDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control.",
+  "description": "The Line 6 FBV2 Two-Button Foot Controller is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Line 6 FBV2 Two-Button Foot Controller",
-  "metaDescription": "MIDI controller from Line 6. Play and control your DAW and virtual instruments. The Line 6 FBV2 Two-Button Foot Controller is an MIDI controller from Line…",
+  "metaDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. The Line 6 FBV2 Two-Button Foot Controller is an amplifier…",
   "content": [
    {
     "h2": "Line 6 FBV2 Two-Button Foot Controller Overview",
-    "body": "The Line 6 FBV2 Two-Button Foot Controller is an MIDI controller from Line 6. Play and control your DAW and virtual instruments. USB connection to a computer."
+    "body": "The Line 6 FBV2 Two-Button Foot Controller is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Control Your Software",
-      "body": "Play and control your DAW and virtual instruments."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Plug and Play",
-      "body": "USB connection to a computer."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Hands-On Workflow",
-      "body": "Keys, pads or knobs for faster production."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and live performers."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -546,40 +546,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Native Instruments Maschine Mikro Pad Controller (MK3)",
   "brand": "Native Instruments",
   "category": "keys-synths",
-  "subcategory": "Drum Machines, Samplers & Grooveboxes",
+  "subcategory": "MIDI Controllers",
   "price": 379,
   "sku": "ni-mikro-mk3",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Groovebox from Native Instruments. Program drum patterns and grooves.",
-  "description": "The Native Instruments Maschine Mikro Pad Controller (MK3) is a groovebox from Native Instruments. Program drum patterns and grooves. Play patterns live.",
+  "shortDescription": "MIDI controller from Native Instruments. Play and control your DAW and virtual instruments.",
+  "description": "The Native Instruments Maschine Mikro Pad Controller (MK3) is an MIDI controller from Native Instruments. Play and control your DAW and virtual instruments. USB connection to a computer.",
   "metaTitle": "Native Instruments Maschine Mikro Pad Controller (MK3)",
-  "metaDescription": "Groovebox from Native Instruments. Program drum patterns and grooves. The Native Instruments Maschine Mikro Pad Controller (MK3) is a groovebox from Native…",
+  "metaDescription": "MIDI controller from Native Instruments. Play and control your DAW and virtual instruments. The Native Instruments Maschine Mikro Pad Controller (MK3) is an…",
   "content": [
    {
     "h2": "Native Instruments Maschine Mikro Pad Controller Overview",
-    "body": "The Native Instruments Maschine Mikro Pad Controller (MK3) is a groovebox from Native Instruments. Program drum patterns and grooves. Play patterns live."
+    "body": "The Native Instruments Maschine Mikro Pad Controller (MK3) is an MIDI controller from Native Instruments. Play and control your DAW and virtual instruments. USB connection to a computer."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Beat Making",
-      "body": "Program drum patterns and grooves."
+      "h3": "Control Your Software",
+      "body": "Play and control your DAW and virtual instruments."
      },
      {
-      "h3": "Performance Ready",
-      "body": "Play patterns live."
+      "h3": "Plug and Play",
+      "body": "USB connection to a computer."
      },
      {
-      "h3": "Production Tool",
-      "body": "Write, sample and sequence ideas quickly."
+      "h3": "Hands-On Workflow",
+      "body": "Keys, pads or knobs for faster production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, live electronic acts and beat makers."
+    "body": "For home studios, producers and live performers."
    }
   ],
   "images": [
@@ -1311,40 +1311,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Arturia KeyStep MK2 Portable Controller/Sequencer Keyboard",
   "brand": "Arturia",
   "category": "keys-synths",
-  "subcategory": "Drum Machines, Samplers & Grooveboxes",
+  "subcategory": "MIDI Controllers",
   "price": 210,
   "sku": "arturia-keystep-mk2-portable-controller-sequencer-keyboard",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Groovebox from Arturia. Program drum patterns and grooves.",
-  "description": "The Arturia KeyStep MK2 Portable Controller/Sequencer Keyboard is a groovebox from Arturia. Program drum patterns and grooves. Play patterns live.",
+  "shortDescription": "MIDI controller from Arturia. Play and control your DAW and virtual instruments.",
+  "description": "The Arturia KeyStep MK2 Portable Controller/Sequencer Keyboard is an MIDI controller from Arturia. Play and control your DAW and virtual instruments. USB connection to a computer.",
   "metaTitle": "Arturia KeyStep MK2 Portable Controller/Sequencer Keyboard",
-  "metaDescription": "Groovebox from Arturia. Program drum patterns and grooves. The Arturia KeyStep MK2 Portable Controller/Sequencer Keyboard is a groovebox from Arturia.…",
+  "metaDescription": "MIDI controller from Arturia. Play and control your DAW and virtual instruments. The Arturia KeyStep MK2 Portable Controller/Sequencer Keyboard is an MIDI…",
   "content": [
    {
     "h2": "Arturia KeyStep MK2 Portable Controller/Sequencer Keyboard Overview",
-    "body": "The Arturia KeyStep MK2 Portable Controller/Sequencer Keyboard is a groovebox from Arturia. Program drum patterns and grooves. Play patterns live."
+    "body": "The Arturia KeyStep MK2 Portable Controller/Sequencer Keyboard is an MIDI controller from Arturia. Play and control your DAW and virtual instruments. USB connection to a computer."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Beat Making",
-      "body": "Program drum patterns and grooves."
+      "h3": "Control Your Software",
+      "body": "Play and control your DAW and virtual instruments."
      },
      {
-      "h3": "Performance Ready",
-      "body": "Play patterns live."
+      "h3": "Plug and Play",
+      "body": "USB connection to a computer."
      },
      {
-      "h3": "Production Tool",
-      "body": "Write, sample and sequence ideas quickly."
+      "h3": "Hands-On Workflow",
+      "body": "Keys, pads or knobs for faster production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, live electronic acts and beat makers."
+    "body": "For home studios, producers and live performers."
    }
   ],
   "images": [
@@ -5901,40 +5901,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Korg DRUMLOGUE Hybrid Drum Machine / Synth",
   "brand": "Korg",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 794,
   "sku": "korg-drumlogue-hybrid-drum-machine-synth",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Korg. Create your own sounds from the ground up.",
-  "description": "The Korg DRUMLOGUE Hybrid Drum Machine / Synth is a synthesizer from Korg. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Groovebox from Korg. Program drum patterns and grooves.",
+  "description": "The Korg DRUMLOGUE Hybrid Drum Machine / Synth is a groovebox from Korg. Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Korg DRUMLOGUE Hybrid Drum Machine / Synth",
-  "metaDescription": "Synthesizer from Korg. Create your own sounds from the ground up. The Korg DRUMLOGUE Hybrid Drum Machine / Synth is a synthesizer from Korg. Create your own…",
+  "metaDescription": "Groovebox from Korg. Program drum patterns and grooves. The Korg DRUMLOGUE Hybrid Drum Machine / Synth is a groovebox from Korg. Program drum patterns and…",
   "content": [
    {
     "h2": "Korg DRUMLOGUE Hybrid Drum Machine / Synth Overview",
-    "body": "The Korg DRUMLOGUE Hybrid Drum Machine / Synth is a synthesizer from Korg. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The Korg DRUMLOGUE Hybrid Drum Machine / Synth is a groovebox from Korg. Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -6666,40 +6666,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland MC-101 Groovebox Compact Live Sequencer/Synth",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 783,
   "sku": "roland-mc101",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Roland. Create your own sounds from the ground up.",
-  "description": "The Roland MC-101 Groovebox Compact Live Sequencer/Synth is a synthesizer from Roland. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Groovebox from Roland. Program drum patterns and grooves.",
+  "description": "The Roland MC-101 Groovebox Compact Live Sequencer/Synth is a groovebox from Roland. Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Roland MC-101 Groovebox Compact Live Sequencer/Synth",
-  "metaDescription": "Synthesizer from Roland. Create your own sounds from the ground up. The Roland MC-101 Groovebox Compact Live Sequencer/Synth is a synthesizer from Roland.…",
+  "metaDescription": "Groovebox from Roland. Program drum patterns and grooves. The Roland MC-101 Groovebox Compact Live Sequencer/Synth is a groovebox from Roland. Program drum…",
   "content": [
    {
     "h2": "Roland MC-101 Groovebox Compact Live Sequencer/Synth Overview",
-    "body": "The Roland MC-101 Groovebox Compact Live Sequencer/Synth is a synthesizer from Roland. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The Roland MC-101 Groovebox Compact Live Sequencer/Synth is a groovebox from Roland. Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -7386,40 +7386,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Behringer CHAOS Analog Random Sampler Eurorack Module",
   "brand": "Behringer",
   "category": "keys-synths",
-  "subcategory": "Drum Machines, Samplers & Grooveboxes",
+  "subcategory": "Eurorack & Modular",
   "price": 160,
   "sku": "behringer-chaos-analog-random-sampler-eurorack-module",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Groovebox from Behringer. Program drum patterns and grooves.",
-  "description": "The Behringer CHAOS Analog Random Sampler Eurorack Module is a groovebox from Behringer. Program drum patterns and grooves. Play patterns live.",
+  "shortDescription": "Modular synth module from Behringer. Patch your own signal path with cables.",
+  "description": "The Behringer CHAOS Analog Random Sampler Eurorack Module is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
   "metaTitle": "Behringer CHAOS Analog Random Sampler Eurorack Module",
-  "metaDescription": "Groovebox from Behringer. Program drum patterns and grooves. The Behringer CHAOS Analog Random Sampler Eurorack Module is a groovebox from Behringer.…",
+  "metaDescription": "Modular synth module from Behringer. Patch your own signal path with cables. The Behringer CHAOS Analog Random Sampler Eurorack Module is a modular synth…",
   "content": [
    {
     "h2": "Behringer CHAOS Analog Random Sampler Eurorack Module Overview",
-    "body": "The Behringer CHAOS Analog Random Sampler Eurorack Module is a groovebox from Behringer. Program drum patterns and grooves. Play patterns live."
+    "body": "The Behringer CHAOS Analog Random Sampler Eurorack Module is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Beat Making",
-      "body": "Program drum patterns and grooves."
+      "h3": "Modular Flexibility",
+      "body": "Patch your own signal path with cables."
      },
      {
-      "h3": "Performance Ready",
-      "body": "Play patterns live."
+      "h3": "Eurorack Format",
+      "body": "Fits standard Eurorack cases where listed."
      },
      {
-      "h3": "Production Tool",
-      "body": "Write, sample and sequence ideas quickly."
+      "h3": "Experimental Sounds",
+      "body": "Endless sound-design possibilities."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, live electronic acts and beat makers."
+    "body": "For modular synth builders and sound designers."
    }
   ],
   "images": [
@@ -8556,40 +8556,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Modal Cobalt 8M Virtual-Analogue Synthesiser Module",
   "brand": "Modal",
   "category": "keys-synths",
-  "subcategory": "Eurorack & Modular",
+  "subcategory": "Synthesizers",
   "price": 1147,
   "sku": "modal-cobalt-8m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Modular synth module from Modal. Patch your own signal path with cables.",
-  "description": "The Modal Cobalt 8M Virtual-Analogue Synthesiser Module is a modular synth module from Modal. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
+  "shortDescription": "Synthesizer from Modal. Create your own sounds from the ground up.",
+  "description": "The Modal Cobalt 8M Virtual-Analogue Synthesiser Module is a synthesizer from Modal. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
   "metaTitle": "Modal Cobalt 8M Virtual-Analogue Synthesiser Module",
-  "metaDescription": "Modular synth module from Modal. Patch your own signal path with cables. The Modal Cobalt 8M Virtual-Analogue Synthesiser Module is a modular synth module…",
+  "metaDescription": "Synthesizer from Modal. Create your own sounds from the ground up. The Modal Cobalt 8M Virtual-Analogue Synthesiser Module is a synthesizer from Modal.…",
   "content": [
    {
     "h2": "Modal Cobalt 8M Virtual-Analogue Synthesiser Module Overview",
-    "body": "The Modal Cobalt 8M Virtual-Analogue Synthesiser Module is a modular synth module from Modal. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
+    "body": "The Modal Cobalt 8M Virtual-Analogue Synthesiser Module is a synthesizer from Modal. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Modular Flexibility",
-      "body": "Patch your own signal path with cables."
+      "h3": "Sound Design",
+      "body": "Create your own sounds from the ground up."
      },
      {
-      "h3": "Eurorack Format",
-      "body": "Fits standard Eurorack cases where listed."
+      "h3": "Expressive Control",
+      "body": "Knobs and keys for hands-on performance."
      },
      {
-      "h3": "Experimental Sounds",
-      "body": "Endless sound-design possibilities."
+      "h3": "Studio and Stage",
+      "body": "For production and live sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For modular synth builders and sound designers."
+    "body": "For producers, keyboard players and sound designers."
    }
   ],
   "images": [
@@ -10401,40 +10401,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland AIRA Compact S-1 Tweak Synth",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Drum Machines, Samplers & Grooveboxes",
+  "subcategory": "Synthesizers",
   "price": 326,
   "sku": "roland-aira-compact-s-1-tweak-synth",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Groovebox from Roland. Program drum patterns and grooves.",
-  "description": "The Roland AIRA Compact S-1 Tweak Synth is a groovebox from Roland. Program drum patterns and grooves. Play patterns live.",
+  "shortDescription": "Synthesizer from Roland. Create your own sounds from the ground up.",
+  "description": "The Roland AIRA Compact S-1 Tweak Synth is a synthesizer from Roland. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
   "metaTitle": "Roland AIRA Compact S-1 Tweak Synth",
-  "metaDescription": "Groovebox from Roland. Program drum patterns and grooves. The Roland AIRA Compact S-1 Tweak Synth is a groovebox from Roland. Program drum patterns and…",
+  "metaDescription": "Synthesizer from Roland. Create your own sounds from the ground up. The Roland AIRA Compact S-1 Tweak Synth is a synthesizer from Roland. Create your own…",
   "content": [
    {
     "h2": "Roland AIRA Compact S-1 Tweak Synth Overview",
-    "body": "The Roland AIRA Compact S-1 Tweak Synth is a groovebox from Roland. Program drum patterns and grooves. Play patterns live."
+    "body": "The Roland AIRA Compact S-1 Tweak Synth is a synthesizer from Roland. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Beat Making",
-      "body": "Program drum patterns and grooves."
+      "h3": "Sound Design",
+      "body": "Create your own sounds from the ground up."
      },
      {
-      "h3": "Performance Ready",
-      "body": "Play patterns live."
+      "h3": "Expressive Control",
+      "body": "Knobs and keys for hands-on performance."
      },
      {
-      "h3": "Production Tool",
-      "body": "Write, sample and sequence ideas quickly."
+      "h3": "Studio and Stage",
+      "body": "For production and live sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, live electronic acts and beat makers."
+    "body": "For producers, keyboard players and sound designers."
    }
   ],
   "images": [
@@ -10446,40 +10446,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland AIRA Compact J-6 Chord Synthesizer",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Drum Machines, Samplers & Grooveboxes",
+  "subcategory": "Synthesizers",
   "price": 304,
   "sku": "roland-aira-compact-j-6-chord-synthesizer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Groovebox from Roland. Program drum patterns and grooves.",
-  "description": "The Roland AIRA Compact J-6 Chord Synthesizer is a groovebox from Roland. Program drum patterns and grooves. Play patterns live.",
+  "shortDescription": "Synthesizer from Roland. Create your own sounds from the ground up.",
+  "description": "The Roland AIRA Compact J-6 Chord Synthesizer is a synthesizer from Roland. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
   "metaTitle": "Roland AIRA Compact J-6 Chord Synthesizer",
-  "metaDescription": "Groovebox from Roland. Program drum patterns and grooves. The Roland AIRA Compact J-6 Chord Synthesizer is a groovebox from Roland. Program drum patterns…",
+  "metaDescription": "Synthesizer from Roland. Create your own sounds from the ground up. The Roland AIRA Compact J-6 Chord Synthesizer is a synthesizer from Roland. Create your…",
   "content": [
    {
     "h2": "Roland AIRA Compact J-6 Chord Synthesizer Overview",
-    "body": "The Roland AIRA Compact J-6 Chord Synthesizer is a groovebox from Roland. Program drum patterns and grooves. Play patterns live."
+    "body": "The Roland AIRA Compact J-6 Chord Synthesizer is a synthesizer from Roland. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Beat Making",
-      "body": "Program drum patterns and grooves."
+      "h3": "Sound Design",
+      "body": "Create your own sounds from the ground up."
      },
      {
-      "h3": "Performance Ready",
-      "body": "Play patterns live."
+      "h3": "Expressive Control",
+      "body": "Knobs and keys for hands-on performance."
      },
      {
-      "h3": "Production Tool",
-      "body": "Write, sample and sequence ideas quickly."
+      "h3": "Studio and Stage",
+      "body": "For production and live sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, live electronic acts and beat makers."
+    "body": "For producers, keyboard players and sound designers."
    }
   ],
   "images": [
@@ -10941,40 +10941,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha GENOS2 76-note Digital Workstation Keyboard",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Portable & Arranger Keyboards",
   "price": 6316,
   "sku": "yamaha-genos2-76-note-digital-workstation-keyboard",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up. 76-note keyboard.",
-  "description": "The Yamaha GENOS2 76-note Digital Workstation Keyboard is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance. Key details from the model name: 76-note keyboard.",
+  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. 76-note keyboard.",
+  "description": "The Yamaha GENOS2 76-note Digital Workstation Keyboard is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 76-note keyboard.",
   "metaTitle": "Yamaha GENOS2 76-note Digital Workstation Keyboard",
-  "metaDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up. 76-note keyboard. The Yamaha GENOS2 76-note Digital Workstation Keyboard is a…",
+  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. 76-note keyboard. The Yamaha GENOS2 76-note Digital Workstation Keyboard is a…",
   "content": [
    {
     "h2": "Yamaha GENOS2 76-note Digital Workstation Keyboard Overview",
-    "body": "The Yamaha GENOS2 76-note Digital Workstation Keyboard is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance. Key details from the model name: 76-note keyboard."
+    "body": "The Yamaha GENOS2 76-note Digital Workstation Keyboard is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 76-note keyboard."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Lots of Sounds",
+      "body": "Built-in voices and rhythms to play along with."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Lightweight",
+      "body": "Easy to move and set up."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Learning Features",
+      "body": "Great for practice and starting out."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For beginners, families, schools and entertainers."
    }
   ],
   "images": [
@@ -11796,40 +11796,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Polyend TRACKER MINI Portable Audio Workstation",
   "brand": "Polyend",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 1235,
   "sku": "polyend-tracker-mini-portable-audio-workstation",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Polyend. Create your own sounds from the ground up.",
-  "description": "The Polyend TRACKER MINI Portable Audio Workstation is a synthesizer from Polyend. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Groovebox from Polyend. Program drum patterns and grooves.",
+  "description": "The Polyend TRACKER MINI Portable Audio Workstation is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Polyend TRACKER MINI Portable Audio Workstation",
-  "metaDescription": "Synthesizer from Polyend. Create your own sounds from the ground up. The Polyend TRACKER MINI Portable Audio Workstation is a synthesizer from Polyend.…",
+  "metaDescription": "Groovebox from Polyend. Program drum patterns and grooves. The Polyend TRACKER MINI Portable Audio Workstation is a groovebox from Polyend. Program drum…",
   "content": [
    {
     "h2": "Polyend TRACKER MINI Portable Audio Workstation Overview",
-    "body": "The Polyend TRACKER MINI Portable Audio Workstation is a synthesizer from Polyend. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The Polyend TRACKER MINI Portable Audio Workstation is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -11841,40 +11841,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Polyend TRACKER+ Standalone Audio Workstation",
   "brand": "Polyend",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 1471,
   "sku": "polyend-tracker-standalone-audio-workstation",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Polyend. Create your own sounds from the ground up.",
-  "description": "The Polyend TRACKER+ Standalone Audio Workstation is a synthesizer from Polyend. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Groovebox from Polyend. Program drum patterns and grooves.",
+  "description": "The Polyend TRACKER+ Standalone Audio Workstation is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Polyend TRACKER+ Standalone Audio Workstation",
-  "metaDescription": "Synthesizer from Polyend. Create your own sounds from the ground up. The Polyend TRACKER+ Standalone Audio Workstation is a synthesizer from Polyend. Create…",
+  "metaDescription": "Groovebox from Polyend. Program drum patterns and grooves. The Polyend TRACKER+ Standalone Audio Workstation is a groovebox from Polyend. Program drum…",
   "content": [
    {
     "h2": "Polyend TRACKER+ Standalone Audio Workstation Overview",
-    "body": "The Polyend TRACKER+ Standalone Audio Workstation is a synthesizer from Polyend. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The Polyend TRACKER+ Standalone Audio Workstation is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -14676,40 +14676,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha PSRA5000 World Music Digital Keyboard Workstation",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Portable & Arranger Keyboards",
   "price": 3276,
   "sku": "yamaha-psra5000-world-music-digital-keyboard-workstation",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up.",
-  "description": "The Yamaha PSRA5000 World Music Digital Keyboard Workstation is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with.",
+  "description": "The Yamaha PSRA5000 World Music Digital Keyboard Workstation is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up.",
   "metaTitle": "Yamaha PSRA5000 World Music Digital Keyboard Workstation",
-  "metaDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up. The Yamaha PSRA5000 World Music Digital Keyboard Workstation is a synthesizer from…",
+  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. The Yamaha PSRA5000 World Music Digital Keyboard Workstation is a portable…",
   "content": [
    {
     "h2": "Yamaha PSRA5000 World Music Digital Keyboard Workstation Overview",
-    "body": "The Yamaha PSRA5000 World Music Digital Keyboard Workstation is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The Yamaha PSRA5000 World Music Digital Keyboard Workstation is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Lots of Sounds",
+      "body": "Built-in voices and rhythms to play along with."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Lightweight",
+      "body": "Easy to move and set up."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Learning Features",
+      "body": "Great for practice and starting out."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For beginners, families, schools and entertainers."
    }
   ],
   "images": [
@@ -18636,40 +18636,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha KS-SW100 Compact 8\" Subwoofer for Keyboard Instruments",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 237,
   "sku": "yamaha-kssw100",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. 8-inch size.",
-  "description": "The Yamaha KS-SW100 Compact 8\" Subwoofer for Keyboard Instruments is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 8-inch size.",
+  "shortDescription": "Keyboard accessory from Yamaha. An add-on for your keyboard, piano or synth. 8-inch size.",
+  "description": "The Yamaha KS-SW100 Compact 8\" Subwoofer for Keyboard Instruments is a keyboard accessory from Yamaha. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name. Key details from the model name: 8-inch size.",
   "metaTitle": "Yamaha KS-SW100 Compact 8\" Subwoofer for Keyboard…",
-  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. 8-inch size. The Yamaha KS-SW100 Compact 8\" Subwoofer for Keyboard…",
+  "metaDescription": "Keyboard accessory from Yamaha. An add-on for your keyboard, piano or synth. 8-inch size. The Yamaha KS-SW100 Compact 8\" Subwoofer for Keyboard Instruments…",
   "content": [
    {
     "h2": "Yamaha KS-SW100 Compact 8\" Subwoofer for Keyboard Instruments Overview",
-    "body": "The Yamaha KS-SW100 Compact 8\" Subwoofer for Keyboard Instruments is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 8-inch size."
+    "body": "The Yamaha KS-SW100 Compact 8\" Subwoofer for Keyboard Instruments is a keyboard accessory from Yamaha. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name. Key details from the model name: 8-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -18725,41 +18725,41 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "slug": "spl-2-control-monitor-and-headphone-controller",
   "name": "SPL 2 Control Monitor and Headphone Controller",
   "brand": "SPL",
-  "category": "keys-synths",
-  "subcategory": "MIDI Controllers",
+  "category": "music-audio",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 1412,
   "sku": "spl-2control",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "MIDI controller from SPL. Play and control your DAW and virtual instruments.",
-  "description": "The SPL 2 Control Monitor and Headphone Controller is an MIDI controller from SPL. Play and control your DAW and virtual instruments. USB connection to a computer.",
+  "shortDescription": "Studio accessory from SPL. Supports an efficient recording or production workflow.",
+  "description": "The SPL 2 Control Monitor and Headphone Controller is a studio accessory from SPL. Supports an efficient recording or production workflow. Solves an everyday studio need.",
   "metaTitle": "SPL 2 Control Monitor and Headphone Controller",
-  "metaDescription": "MIDI controller from SPL. Play and control your DAW and virtual instruments. The SPL 2 Control Monitor and Headphone Controller is an MIDI controller from…",
+  "metaDescription": "Studio accessory from SPL. Supports an efficient recording or production workflow. The SPL 2 Control Monitor and Headphone Controller is a studio accessory…",
   "content": [
    {
     "h2": "SPL 2 Control Monitor and Headphone Controller Overview",
-    "body": "The SPL 2 Control Monitor and Headphone Controller is an MIDI controller from SPL. Play and control your DAW and virtual instruments. USB connection to a computer."
+    "body": "The SPL 2 Control Monitor and Headphone Controller is a studio accessory from SPL. Supports an efficient recording or production workflow. Solves an everyday studio need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Control Your Software",
-      "body": "Play and control your DAW and virtual instruments."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Plug and Play",
-      "body": "USB connection to a computer."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Hands-On Workflow",
-      "body": "Keys, pads or knobs for faster production."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and live performers."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -18770,41 +18770,41 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "slug": "midas-cobalt-hypermac-to-usb3-converter",
   "name": "MIDAS COBALT HyperMac to USB3 Converter",
   "brand": "Midas",
-  "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "category": "cables-connectors",
+  "subcategory": "Adapters & Connectors",
   "price": 1324,
   "sku": "midas-cobalt-hypermac-to-usb3-converter",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Midas. Create your own sounds from the ground up.",
-  "description": "The MIDAS COBALT HyperMac to USB3 Converter is a synthesizer from Midas. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Adapter from Midas. Bridges different connectors and mounts.",
+  "description": "The MIDAS COBALT HyperMac to USB3 Converter is an adapter from Midas. Bridges different connectors and mounts. Connections as listed in the product name.",
   "metaTitle": "MIDAS COBALT HyperMac to USB3 Converter",
-  "metaDescription": "Synthesizer from Midas. Create your own sounds from the ground up. The MIDAS COBALT HyperMac to USB3 Converter is a synthesizer from Midas. Create your own…",
+  "metaDescription": "Adapter from Midas. Bridges different connectors and mounts. The MIDAS COBALT HyperMac to USB3 Converter is an adapter from Midas. Bridges different…",
   "content": [
    {
     "h2": "MIDAS COBALT HyperMac to USB3 Converter Overview",
-    "body": "The MIDAS COBALT HyperMac to USB3 Converter is a synthesizer from Midas. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The MIDAS COBALT HyperMac to USB3 Converter is an adapter from Midas. Bridges different connectors and mounts. Connections as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Connect Anything",
+      "body": "Bridges different connectors and mounts."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Fit as Listed",
+      "body": "Connections as listed in the product name."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Compact",
+      "body": "Small enough to keep in any kit."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For crews and engineers."
    }
   ],
   "images": [
@@ -19221,40 +19221,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "OnStage OSSR5 Synth Rack w/Transport Bag",
   "brand": "On Stage",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 246,
   "sku": "onstage-ossr5-synth-rack-w-transport-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from On Stage. Create your own sounds from the ground up.",
-  "description": "The OnStage OSSR5 Synth Rack w/Transport Bag is a synthesizer from On Stage. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Keyboard accessory from On Stage. Gets your keyboard or piano set up correctly.",
+  "description": "The OnStage OSSR5 Synth Rack w/Transport Bag is a keyboard accessory from On Stage. Gets your keyboard or piano set up correctly. Better posture and playing position.",
   "metaTitle": "OnStage OSSR5 Synth Rack w/Transport Bag",
-  "metaDescription": "Synthesizer from On Stage. Create your own sounds from the ground up. The OnStage OSSR5 Synth Rack w/Transport Bag is a synthesizer from On Stage. Create…",
+  "metaDescription": "Keyboard accessory from On Stage. Gets your keyboard or piano set up correctly. The OnStage OSSR5 Synth Rack w/Transport Bag is a keyboard accessory from On…",
   "content": [
    {
     "h2": "OnStage OSSR5 Synth Rack w/Transport Bag Overview",
-    "body": "The OnStage OSSR5 Synth Rack w/Transport Bag is a synthesizer from On Stage. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The OnStage OSSR5 Synth Rack w/Transport Bag is a keyboard accessory from On Stage. Gets your keyboard or piano set up correctly. Better posture and playing position."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Proper Setup",
+      "body": "Gets your keyboard or piano set up correctly."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Comfort",
+      "body": "Better posture and playing position."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -19355,20 +19355,20 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "slug": "remo-rhythm-club-6in-konga-rhythm-kids",
   "name": "Remo Rhythm Club 6\" Konga - Rhythm Kids",
   "brand": "Remo",
-  "category": "keys-synths",
-  "subcategory": "Drum Machines, Samplers & Grooveboxes",
+  "category": "drums-percussion",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 52,
   "sku": "remo-rhythm-club-6-konga-rhythm-kids",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Groovebox from Remo. Program drum patterns and grooves. 6-inch size, Rhythm Kids finish.",
-  "description": "The Remo Rhythm Club 6\" Konga - Rhythm Kids is a groovebox from Remo. Program drum patterns and grooves. Play patterns live. Key details from the model name: 6-inch size, Rhythm Kids finish.",
+  "shortDescription": "Percussion instrument from Remo. Adds texture and groove to any ensemble. 6-inch size, Rhythm Kids finish.",
+  "description": "The Remo Rhythm Club 6\" Konga - Rhythm Kids is a percussion instrument from Remo. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 6-inch size, Rhythm Kids finish.",
   "metaTitle": "Remo Rhythm Club 6\" Konga - Rhythm Kids",
-  "metaDescription": "Groovebox from Remo. Program drum patterns and grooves. 6-inch size, Rhythm Kids finish. The Remo Rhythm Club 6\" Konga - Rhythm Kids is a groovebox from…",
+  "metaDescription": "Percussion instrument from Remo. Adds texture and groove to any ensemble. 6-inch size, Rhythm Kids finish. The Remo Rhythm Club 6\" Konga - Rhythm Kids is a…",
   "content": [
    {
     "h2": "Remo Rhythm Club 6\" Konga - Rhythm Kids Overview",
-    "body": "The Remo Rhythm Club 6\" Konga - Rhythm Kids is a groovebox from Remo. Program drum patterns and grooves. Play patterns live. Key details from the model name: 6-inch size, Rhythm Kids finish."
+    "body": "The Remo Rhythm Club 6\" Konga - Rhythm Kids is a percussion instrument from Remo. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 6-inch size, Rhythm Kids finish."
    },
    {
     "h2": "Key Features",
@@ -19378,18 +19378,18 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
       "body": "6-inch size, Rhythm Kids finish."
      },
      {
-      "h3": "Performance Ready",
-      "body": "Play patterns live."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Production Tool",
-      "body": "Write, sample and sequence ideas quickly."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, live electronic acts and beat makers."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -19806,19 +19806,19 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Black",
   "brand": "Alesis",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1186,
   "sku": "alesis-recitalhome-88-key-contemporary-digital-piano-w-wood-stand-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Alesis. Gets your keyboard or piano set up correctly. 88-note keyboard, Black finish.",
-  "description": "The Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Black is a keyboard accessory from Alesis. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: 88-note keyboard, Black finish.",
+  "shortDescription": "Piano from Alesis. A keyboard action designed to feel like a piano. 88-note keyboard, Black finish.",
+  "description": "The Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Black is a piano from Alesis. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: 88-note keyboard, Black finish.",
   "metaTitle": "Alesis RECITALHOME 88-Key Contemporary Digital Piano…",
-  "metaDescription": "Keyboard accessory from Alesis. Gets your keyboard or piano set up correctly. 88-note keyboard, Black finish. The Alesis RECITALHOME 88-Key Contemporary…",
+  "metaDescription": "Piano from Alesis. A keyboard action designed to feel like a piano. 88-note keyboard, Black finish. The Alesis RECITALHOME 88-Key Contemporary Digital Piano…",
   "content": [
    {
     "h2": "Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Black Overview",
-    "body": "The Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Black is a keyboard accessory from Alesis. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: 88-note keyboard, Black finish."
+    "body": "The Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Black is a piano from Alesis. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: 88-note keyboard, Black finish."
    },
    {
     "h2": "Key Features",
@@ -19828,18 +19828,18 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
       "body": "88-note keyboard, Black finish."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -19851,19 +19851,19 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Turquoise",
   "brand": "Alesis",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1186,
   "sku": "alesis-recitalhome-88-key-contemporary-digital-piano-w-wood-stand-turquoise",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Alesis. Gets your keyboard or piano set up correctly. 88-note keyboard, Turquoise finish.",
-  "description": "The Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Turquoise is a keyboard accessory from Alesis. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: 88-note keyboard, Turquoise finish.",
+  "shortDescription": "Piano from Alesis. A keyboard action designed to feel like a piano. 88-note keyboard, Turquoise finish.",
+  "description": "The Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Turquoise is a piano from Alesis. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: 88-note keyboard, Turquoise finish.",
   "metaTitle": "Alesis RECITALHOME 88-Key Contemporary Digital Piano…",
-  "metaDescription": "Keyboard accessory from Alesis. Gets your keyboard or piano set up correctly. 88-note keyboard, Turquoise finish. The Alesis RECITALHOME 88-Key Contemporary…",
+  "metaDescription": "Piano from Alesis. A keyboard action designed to feel like a piano. 88-note keyboard, Turquoise finish. The Alesis RECITALHOME 88-Key Contemporary Digital…",
   "content": [
    {
     "h2": "Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Turquoise Overview",
-    "body": "The Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Turquoise is a keyboard accessory from Alesis. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: 88-note keyboard, Turquoise finish."
+    "body": "The Alesis RECITALHOME 88-Key Contemporary Digital Piano w/Wood Stand - Turquoise is a piano from Alesis. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: 88-note keyboard, Turquoise finish."
    },
    {
     "h2": "Key Features",
@@ -19873,18 +19873,18 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
       "body": "88-note keyboard, Turquoise finish."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -20211,40 +20211,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Artesia Pro DP-3+ RW Digital Piano w/Bench - Rosewood",
   "brand": "Artesia Pro",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1059,
   "sku": "artesia-pro-dp-3-rw-digital-piano-w-bench-rosewood",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Artesia Pro. Gets your keyboard or piano set up correctly. Rosewood finish.",
-  "description": "The Artesia Pro DP-3+ RW Digital Piano w/Bench - Rosewood is a keyboard accessory from Artesia Pro. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish.",
+  "shortDescription": "Piano from Artesia Pro. A keyboard action designed to feel like a piano. Rosewood finish.",
+  "description": "The Artesia Pro DP-3+ RW Digital Piano w/Bench - Rosewood is a piano from Artesia Pro. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish.",
   "metaTitle": "Artesia Pro DP-3+ RW Digital Piano w/Bench - Rosewood",
-  "metaDescription": "Keyboard accessory from Artesia Pro. Gets your keyboard or piano set up correctly. Rosewood finish. The Artesia Pro DP-3+ RW Digital Piano w/Bench -…",
+  "metaDescription": "Piano from Artesia Pro. A keyboard action designed to feel like a piano. Rosewood finish. The Artesia Pro DP-3+ RW Digital Piano w/Bench - Rosewood is a…",
   "content": [
    {
     "h2": "Artesia Pro DP-3+ RW Digital Piano w/Bench - Rosewood Overview",
-    "body": "The Artesia Pro DP-3+ RW Digital Piano w/Bench - Rosewood is a keyboard accessory from Artesia Pro. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish."
+    "body": "The Artesia Pro DP-3+ RW Digital Piano w/Bench - Rosewood is a piano from Artesia Pro. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -20616,40 +20616,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "BenQ PianoLight",
   "brand": "BenQ",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 379,
   "sku": "benq-pianolight",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from BenQ. Built-in voices and rhythms to play along with.",
-  "description": "The BenQ PianoLight is a portable keyboard from BenQ. Built-in voices and rhythms to play along with. Easy to move and set up.",
+  "shortDescription": "Keyboard accessory from BenQ. An add-on for your keyboard, piano or synth.",
+  "description": "The BenQ PianoLight is a keyboard accessory from BenQ. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "BenQ PianoLight",
-  "metaDescription": "Portable keyboard from BenQ. Built-in voices and rhythms to play along with. The BenQ PianoLight is a portable keyboard from BenQ. Built-in voices and…",
+  "metaDescription": "Keyboard accessory from BenQ. An add-on for your keyboard, piano or synth. The BenQ PianoLight is a keyboard accessory from BenQ. An add-on for your…",
   "content": [
    {
     "h2": "BenQ PianoLight Overview",
-    "body": "The BenQ PianoLight is a portable keyboard from BenQ. Built-in voices and rhythms to play along with. Easy to move and set up."
+    "body": "The BenQ PianoLight is a keyboard accessory from BenQ. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -22011,40 +22011,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Casio Celviano AP550BK Digital Piano w/Matching Bench - Black",
   "brand": "Casio",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 2469,
   "sku": "casio-celviano-ap550bk-digital-piano-w-matching-bench-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Black finish.",
-  "description": "The Casio Celviano AP550BK Digital Piano w/Matching Bench - Black is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish.",
+  "shortDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Black finish.",
+  "description": "The Casio Celviano AP550BK Digital Piano w/Matching Bench - Black is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish.",
   "metaTitle": "Casio Celviano AP550BK Digital Piano w/Matching Bench -…",
-  "metaDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Black finish. The Casio Celviano AP550BK Digital Piano w/Matching Bench - Black…",
+  "metaDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Black finish. The Casio Celviano AP550BK Digital Piano w/Matching Bench - Black is a…",
   "content": [
    {
     "h2": "Casio Celviano AP550BK Digital Piano w/Matching Bench - Black Overview",
-    "body": "The Casio Celviano AP550BK Digital Piano w/Matching Bench - Black is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish."
+    "body": "The Casio Celviano AP550BK Digital Piano w/Matching Bench - Black is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -22056,40 +22056,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Casio Celviano AP550BN Digital Piano w/Matching Bench - Brown",
   "brand": "Casio",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 2605,
   "sku": "casio-celviano-ap550bn-digital-piano-w-matching-bench-brown",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Brown finish.",
-  "description": "The Casio Celviano AP550BN Digital Piano w/Matching Bench - Brown is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Brown finish.",
+  "shortDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Brown finish.",
+  "description": "The Casio Celviano AP550BN Digital Piano w/Matching Bench - Brown is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Brown finish.",
   "metaTitle": "Casio Celviano AP550BN Digital Piano w/Matching Bench -…",
-  "metaDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Brown finish. The Casio Celviano AP550BN Digital Piano w/Matching Bench - Brown…",
+  "metaDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Brown finish. The Casio Celviano AP550BN Digital Piano w/Matching Bench - Brown is a…",
   "content": [
    {
     "h2": "Casio Celviano AP550BN Digital Piano w/Matching Bench - Brown Overview",
-    "body": "The Casio Celviano AP550BN Digital Piano w/Matching Bench - Brown is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Brown finish."
+    "body": "The Casio Celviano AP550BN Digital Piano w/Matching Bench - Brown is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Brown finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -22101,40 +22101,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Casio Celviano AP550WE Digital Piano w/Matching Bench - White",
   "brand": "Casio",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 2469,
   "sku": "casio-celviano-ap550we-digital-piano-w-matching-bench-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Casio Celviano AP550WE Digital Piano w/Matching Bench - White is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Casio. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Casio Celviano AP550WE Digital Piano w/Matching Bench - White is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Casio Celviano AP550WE Digital Piano w/Matching Bench -…",
-  "metaDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. White finish. The Casio Celviano AP550WE Digital Piano w/Matching Bench - White…",
+  "metaDescription": "Piano from Casio. A keyboard action designed to feel like a piano. White finish. The Casio Celviano AP550WE Digital Piano w/Matching Bench - White is a…",
   "content": [
    {
     "h2": "Casio Celviano AP550WE Digital Piano w/Matching Bench - White Overview",
-    "body": "The Casio Celviano AP550WE Digital Piano w/Matching Bench - White is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Casio Celviano AP550WE Digital Piano w/Matching Bench - White is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -22146,40 +22146,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Casio Celviano AP750BK Digital Piano w/Matching Bench - Black",
   "brand": "Casio",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 3073,
   "sku": "casio-celviano-ap750bk-digital-piano-w-matching-bench-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Black finish.",
-  "description": "The Casio Celviano AP750BK Digital Piano w/Matching Bench - Black is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish.",
+  "shortDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Black finish.",
+  "description": "The Casio Celviano AP750BK Digital Piano w/Matching Bench - Black is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish.",
   "metaTitle": "Casio Celviano AP750BK Digital Piano w/Matching Bench -…",
-  "metaDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Black finish. The Casio Celviano AP750BK Digital Piano w/Matching Bench - Black…",
+  "metaDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Black finish. The Casio Celviano AP750BK Digital Piano w/Matching Bench - Black is a…",
   "content": [
    {
     "h2": "Casio Celviano AP750BK Digital Piano w/Matching Bench - Black Overview",
-    "body": "The Casio Celviano AP750BK Digital Piano w/Matching Bench - Black is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish."
+    "body": "The Casio Celviano AP750BK Digital Piano w/Matching Bench - Black is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -22326,40 +22326,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - Black",
   "brand": "Casio",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 4063,
   "sku": "casio-gp310bk",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Black finish.",
-  "description": "The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - Black is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish.",
+  "shortDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Black finish.",
+  "description": "The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - Black is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish.",
   "metaTitle": "Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench -…",
-  "metaDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Black finish. The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench -…",
+  "metaDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Black finish. The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - Black is a…",
   "content": [
    {
     "h2": "Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - Black Overview",
-    "body": "The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - Black is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish."
+    "body": "The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - Black is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -22371,40 +22371,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - White",
   "brand": "Casio",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 4063,
   "sku": "casio-gp310we",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - White is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Casio. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - White is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench -…",
-  "metaDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. White finish. The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench -…",
+  "metaDescription": "Piano from Casio. A keyboard action designed to feel like a piano. White finish. The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - White is a…",
   "content": [
    {
     "h2": "Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - White Overview",
-    "body": "The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - White is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Casio GP-310 Grand Hybrid Digital Piano w/Matching Bench - White is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -22416,40 +22416,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Casio GP-510 Grand Hybrid Digital Piano w/Matching Bench - Black Polish",
   "brand": "Casio",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 5918,
   "sku": "casio-gp510bp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Black Polish finish.",
-  "description": "The Casio GP-510 Grand Hybrid Digital Piano w/Matching Bench - Black Polish is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black Polish finish.",
+  "shortDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Black Polish finish.",
+  "description": "The Casio GP-510 Grand Hybrid Digital Piano w/Matching Bench - Black Polish is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black Polish finish.",
   "metaTitle": "Casio GP-510 Grand Hybrid Digital Piano w/Matching Bench -…",
-  "metaDescription": "Keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Black Polish finish. The Casio GP-510 Grand Hybrid Digital Piano w/Matching…",
+  "metaDescription": "Piano from Casio. A keyboard action designed to feel like a piano. Black Polish finish. The Casio GP-510 Grand Hybrid Digital Piano w/Matching Bench - Black…",
   "content": [
    {
     "h2": "Casio GP-510 Grand Hybrid Digital Piano w/Matching Bench - Black Polish Overview",
-    "body": "The Casio GP-510 Grand Hybrid Digital Piano w/Matching Bench - Black Polish is a keyboard accessory from Casio. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black Polish finish."
+    "body": "The Casio GP-510 Grand Hybrid Digital Piano w/Matching Bench - Black Polish is a piano from Casio. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black Polish finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -23811,40 +23811,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Gravity KSX2T Tilting Tier For Gravity GKSX Keyboard Stands",
   "brand": "Gravity Stands",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 95,
   "sku": "gravity-ksx2t-tilting-tier-for-gravity-gksx-keyboard-stands",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from Gravity Stands. Built-in voices and rhythms to play along with.",
-  "description": "The Gravity KSX2T Tilting Tier For Gravity GKSX Keyboard Stands is a portable keyboard from Gravity Stands. Built-in voices and rhythms to play along with. Easy to move and set up.",
+  "shortDescription": "Keyboard accessory from Gravity Stands. Gets your keyboard or piano set up correctly.",
+  "description": "The Gravity KSX2T Tilting Tier For Gravity GKSX Keyboard Stands is a keyboard accessory from Gravity Stands. Gets your keyboard or piano set up correctly. Better posture and playing position.",
   "metaTitle": "Gravity KSX2T Tilting Tier For Gravity GKSX Keyboard Stands",
-  "metaDescription": "Portable keyboard from Gravity Stands. Built-in voices and rhythms to play along with. The Gravity KSX2T Tilting Tier For Gravity GKSX Keyboard Stands is a…",
+  "metaDescription": "Keyboard accessory from Gravity Stands. Gets your keyboard or piano set up correctly. The Gravity KSX2T Tilting Tier For Gravity GKSX Keyboard Stands is a…",
   "content": [
    {
     "h2": "Gravity KSX2T Tilting Tier For Gravity GKSX Keyboard Stands Overview",
-    "body": "The Gravity KSX2T Tilting Tier For Gravity GKSX Keyboard Stands is a portable keyboard from Gravity Stands. Built-in voices and rhythms to play along with. Easy to move and set up."
+    "body": "The Gravity KSX2T Tilting Tier For Gravity GKSX Keyboard Stands is a keyboard accessory from Gravity Stands. Gets your keyboard or piano set up correctly. Better posture and playing position."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Proper Setup",
+      "body": "Gets your keyboard or piano set up correctly."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Comfort",
+      "body": "Better posture and playing position."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -24216,19 +24216,64 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "K&M LED Piano Light w/Power (KM 12296 PS)",
   "brand": "K&M",
   "category": "keys-synths",
-  "subcategory": "Pianos & Digital Pianos",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 163,
   "sku": "k-m-led-piano-light-w-power-km-12296-ps",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Piano from K&M. A keyboard action designed to feel like a piano.",
-  "description": "The K&M LED Piano Light w/Power (KM 12296 PS) is a piano from K&M. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance.",
+  "shortDescription": "Keyboard accessory from K&M. An add-on for your keyboard, piano or synth.",
+  "description": "The K&M LED Piano Light w/Power (KM 12296 PS) is a keyboard accessory from K&M. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "K&M LED Piano Light w/Power (KM 12296 PS)",
-  "metaDescription": "Piano from K&M. A keyboard action designed to feel like a piano. The K&M LED Piano Light w/Power (KM 12296 PS) is a piano from K&M. A keyboard action…",
+  "metaDescription": "Keyboard accessory from K&M. An add-on for your keyboard, piano or synth. The K&M LED Piano Light w/Power (KM 12296 PS) is a keyboard accessory from K&M. An…",
   "content": [
    {
     "h2": "K&M LED Piano Light w/Power Overview",
-    "body": "The K&M LED Piano Light w/Power (KM 12296 PS) is a piano from K&M. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance."
+    "body": "The K&M LED Piano Light w/Power (KM 12296 PS) is a keyboard accessory from K&M. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
+   },
+   {
+    "h2": "Key Features",
+    "sub": [
+     {
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
+     },
+     {
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
+     },
+     {
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
+     }
+    ]
+   },
+   {
+    "h2": "Ideal Applications",
+    "body": "For pianists and keyboard players."
+   }
+  ],
+  "images": [
+   "/images/products/keys-synths/k-and-m-led-piano-light-w-power-km-12296-ps.webp"
+  ]
+ },
+ {
+  "slug": "kawai-ca501-es-concert-artist-digital-piano-w-matching-bench-ebony-satin",
+  "name": "Kawai CA501 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin",
+  "brand": "Kawai",
+  "category": "keys-synths",
+  "subcategory": "Pianos & Digital Pianos",
+  "price": 3324,
+  "sku": "kawai-ca501es-concert-artist-digital-piano-w-matching-bench-ebony-satin",
+  "stockShort": "In stock",
+  "imported": true,
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Satin finish.",
+  "description": "The Kawai CA501 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Satin finish.",
+  "metaTitle": "Kawai CA501 ES Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Satin finish. The Kawai CA501 ES Concert Artist Digital Piano w/Matching Bench -…",
+  "content": [
+   {
+    "h2": "Kawai CA501 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin Overview",
+    "body": "The Kawai CA501 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Satin finish."
    },
    {
     "h2": "Key Features",
@@ -24253,51 +24298,6 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
    }
   ],
   "images": [
-   "/images/products/keys-synths/k-and-m-led-piano-light-w-power-km-12296-ps.webp"
-  ]
- },
- {
-  "slug": "kawai-ca501-es-concert-artist-digital-piano-w-matching-bench-ebony-satin",
-  "name": "Kawai CA501 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin",
-  "brand": "Kawai",
-  "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
-  "price": 3324,
-  "sku": "kawai-ca501es-concert-artist-digital-piano-w-matching-bench-ebony-satin",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Satin finish.",
-  "description": "The Kawai CA501 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Satin finish.",
-  "metaTitle": "Kawai CA501 ES Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Satin finish. The Kawai CA501 ES Concert Artist Digital Piano w/Matching…",
-  "content": [
-   {
-    "h2": "Kawai CA501 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin Overview",
-    "body": "The Kawai CA501 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Satin finish."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
-     },
-     {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
-     },
-     {
-      "h3": "Durable",
-      "body": "Built for daily use."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
-   }
-  ],
-  "images": [
    "/images/products/keys-synths/kawai-ca501-es-concert-artist-digital-piano-w-matching-bench-ebony-satin.webp"
   ]
  },
@@ -24306,40 +24306,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CA501 R Concert Artist Digital Piano w/Matching Bench - Rosewood",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 3324,
   "sku": "kawai-ca501r-concert-artist-digital-piano-w-matching-bench-rosewood",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Rosewood finish.",
-  "description": "The Kawai CA501 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Rosewood finish.",
+  "description": "The Kawai CA501 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish.",
   "metaTitle": "Kawai CA501 R Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Rosewood finish. The Kawai CA501 R Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Rosewood finish. The Kawai CA501 R Concert Artist Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Kawai CA501 R Concert Artist Digital Piano w/Matching Bench - Rosewood Overview",
-    "body": "The Kawai CA501 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish."
+    "body": "The Kawai CA501 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24351,40 +24351,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CA501 WS Concert Artist Digital Piano w/Matching Bench - White Stain",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 3324,
   "sku": "kawai-ca501ws-concert-artist-digital-piano-w-matching-bench-white-stain",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. White Stain finish.",
-  "description": "The Kawai CA501 WS Concert Artist Digital Piano w/Matching Bench - White Stain is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White Stain finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. White Stain finish.",
+  "description": "The Kawai CA501 WS Concert Artist Digital Piano w/Matching Bench - White Stain is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White Stain finish.",
   "metaTitle": "Kawai CA501 WS Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. White Stain finish. The Kawai CA501 WS Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. White Stain finish. The Kawai CA501 WS Concert Artist Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Kawai CA501 WS Concert Artist Digital Piano w/Matching Bench - White Stain Overview",
-    "body": "The Kawai CA501 WS Concert Artist Digital Piano w/Matching Bench - White Stain is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White Stain finish."
+    "body": "The Kawai CA501 WS Concert Artist Digital Piano w/Matching Bench - White Stain is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White Stain finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24396,40 +24396,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CA701 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 4416,
   "sku": "kawai-ca701ep-concert-artist-digital-piano-w-matching-bench-ebony-polish",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Polish finish.",
-  "description": "The Kawai CA701 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Polish finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Polish finish.",
+  "description": "The Kawai CA701 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Polish finish.",
   "metaTitle": "Kawai CA701 EP Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Polish finish. The Kawai CA701 EP Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Polish finish. The Kawai CA701 EP Concert Artist Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Kawai CA701 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish Overview",
-    "body": "The Kawai CA701 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Polish finish."
+    "body": "The Kawai CA701 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Polish finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24441,40 +24441,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CA701 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 4084,
   "sku": "kawai-ca701es-concert-artist-digital-piano-w-matching-bench-ebony-satin",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Satin finish.",
-  "description": "The Kawai CA701 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Satin finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Satin finish.",
+  "description": "The Kawai CA701 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Satin finish.",
   "metaTitle": "Kawai CA701 ES Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Satin finish. The Kawai CA701 ES Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Satin finish. The Kawai CA701 ES Concert Artist Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Kawai CA701 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin Overview",
-    "body": "The Kawai CA701 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Satin finish."
+    "body": "The Kawai CA701 ES Concert Artist Digital Piano w/Matching Bench - Ebony Satin is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Satin finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24486,40 +24486,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CA701 R Concert Artist Digital Piano w/Matching Bench - Rosewood",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 4084,
   "sku": "kawai-ca701r-concert-artist-digital-piano-w-matching-bench-rosewood",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Rosewood finish.",
-  "description": "The Kawai CA701 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Rosewood finish.",
+  "description": "The Kawai CA701 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish.",
   "metaTitle": "Kawai CA701 R Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Rosewood finish. The Kawai CA701 R Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Rosewood finish. The Kawai CA701 R Concert Artist Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Kawai CA701 R Concert Artist Digital Piano w/Matching Bench - Rosewood Overview",
-    "body": "The Kawai CA701 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish."
+    "body": "The Kawai CA701 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24531,40 +24531,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CA901 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 5699,
   "sku": "kawai-ca901ep-concert-artist-digital-piano-w-matching-bench-ebony-polish",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Polish finish.",
-  "description": "The Kawai CA901 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Polish finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Polish finish.",
+  "description": "The Kawai CA901 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Polish finish.",
   "metaTitle": "Kawai CA901 EP Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Polish finish. The Kawai CA901 EP Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Polish finish. The Kawai CA901 EP Concert Artist Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Kawai CA901 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish Overview",
-    "body": "The Kawai CA901 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Polish finish."
+    "body": "The Kawai CA901 EP Concert Artist Digital Piano w/Matching Bench - Ebony Polish is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Polish finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24576,40 +24576,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CA901 MB Concert Artist Digital Piano w/Matching Bench - Modern Black",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 4745,
   "sku": "kawai-ca901mb-concert-artist-digital-piano-w-matching-bench-modern-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Modern Black finish.",
-  "description": "The Kawai CA901 MB Concert Artist Digital Piano w/Matching Bench - Modern Black is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Modern Black finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Modern Black finish.",
+  "description": "The Kawai CA901 MB Concert Artist Digital Piano w/Matching Bench - Modern Black is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Modern Black finish.",
   "metaTitle": "Kawai CA901 MB Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Modern Black finish. The Kawai CA901 MB Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Modern Black finish. The Kawai CA901 MB Concert Artist Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Kawai CA901 MB Concert Artist Digital Piano w/Matching Bench - Modern Black Overview",
-    "body": "The Kawai CA901 MB Concert Artist Digital Piano w/Matching Bench - Modern Black is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Modern Black finish."
+    "body": "The Kawai CA901 MB Concert Artist Digital Piano w/Matching Bench - Modern Black is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Modern Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24621,40 +24621,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CA901 R Concert Artist Digital Piano w/Matching Bench - Rosewood",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 4745,
   "sku": "kawai-ca901r-concert-artist-digital-piano-w-matching-bench-rosewood",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Rosewood finish.",
-  "description": "The Kawai CA901 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Rosewood finish.",
+  "description": "The Kawai CA901 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish.",
   "metaTitle": "Kawai CA901 R Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Rosewood finish. The Kawai CA901 R Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Rosewood finish. The Kawai CA901 R Concert Artist Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Kawai CA901 R Concert Artist Digital Piano w/Matching Bench - Rosewood Overview",
-    "body": "The Kawai CA901 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish."
+    "body": "The Kawai CA901 R Concert Artist Digital Piano w/Matching Bench - Rosewood is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24666,40 +24666,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CA901 WS Concert Artist Digital Piano w/Matching Bench - White Satin",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 4745,
   "sku": "kawai-ca901ws-concert-artist-digital-piano-w-matching-bench-white-satin",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. White Satin finish.",
-  "description": "The Kawai CA901 WS Concert Artist Digital Piano w/Matching Bench - White Satin is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White Satin finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. White Satin finish.",
+  "description": "The Kawai CA901 WS Concert Artist Digital Piano w/Matching Bench - White Satin is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White Satin finish.",
   "metaTitle": "Kawai CA901 WS Concert Artist Digital Piano w/Matching…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. White Satin finish. The Kawai CA901 WS Concert Artist Digital Piano w/Matching…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. White Satin finish. The Kawai CA901 WS Concert Artist Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Kawai CA901 WS Concert Artist Digital Piano w/Matching Bench - White Satin Overview",
-    "body": "The Kawai CA901 WS Concert Artist Digital Piano w/Matching Bench - White Satin is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White Satin finish."
+    "body": "The Kawai CA901 WS Concert Artist Digital Piano w/Matching Bench - White Satin is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White Satin finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24711,40 +24711,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CX202 Digital Piano w/Matching Bench - Ebony Satin (CX202ES)",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1424,
   "sku": "kawai-cx202es-digital-piano-w-matching-bench-ebony-satin",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly.",
-  "description": "The Kawai CX202 Digital Piano w/Matching Bench - Ebony Satin (CX202ES) is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano.",
+  "description": "The Kawai CX202 Digital Piano w/Matching Bench - Ebony Satin (CX202ES) is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance.",
   "metaTitle": "Kawai CX202 Digital Piano w/Matching Bench - Ebony Satin",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. The Kawai CX202 Digital Piano w/Matching Bench - Ebony Satin (CX202ES) is a…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. The Kawai CX202 Digital Piano w/Matching Bench - Ebony Satin (CX202ES) is a piano from…",
   "content": [
    {
     "h2": "Kawai CX202 Digital Piano w/Matching Bench - Ebony Satin Overview",
-    "body": "The Kawai CX202 Digital Piano w/Matching Bench - Ebony Satin (CX202ES) is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position."
+    "body": "The Kawai CX202 Digital Piano w/Matching Bench - Ebony Satin (CX202ES) is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24756,40 +24756,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CX202 Digital Piano w/Matching Bench - Rosewood (CX202R)",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1424,
   "sku": "kawai-cx202r-digital-piano-w-matching-bench-rosewood",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly.",
-  "description": "The Kawai CX202 Digital Piano w/Matching Bench - Rosewood (CX202R) is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano.",
+  "description": "The Kawai CX202 Digital Piano w/Matching Bench - Rosewood (CX202R) is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance.",
   "metaTitle": "Kawai CX202 Digital Piano w/Matching Bench - Rosewood",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. The Kawai CX202 Digital Piano w/Matching Bench - Rosewood (CX202R) is a…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. The Kawai CX202 Digital Piano w/Matching Bench - Rosewood (CX202R) is a piano from Kawai.…",
   "content": [
    {
     "h2": "Kawai CX202 Digital Piano w/Matching Bench - Rosewood Overview",
-    "body": "The Kawai CX202 Digital Piano w/Matching Bench - Rosewood (CX202R) is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position."
+    "body": "The Kawai CX202 Digital Piano w/Matching Bench - Rosewood (CX202R) is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24801,40 +24801,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai CX202 Digital Piano w/Matching Bench - White Satin (CX202WS)",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1424,
   "sku": "kawai-cx202ws-digital-piano-w-matching-bench-white-satin",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly.",
-  "description": "The Kawai CX202 Digital Piano w/Matching Bench - White Satin (CX202WS) is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano.",
+  "description": "The Kawai CX202 Digital Piano w/Matching Bench - White Satin (CX202WS) is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance.",
   "metaTitle": "Kawai CX202 Digital Piano w/Matching Bench - White Satin",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. The Kawai CX202 Digital Piano w/Matching Bench - White Satin (CX202WS) is a…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. The Kawai CX202 Digital Piano w/Matching Bench - White Satin (CX202WS) is a piano from…",
   "content": [
    {
     "h2": "Kawai CX202 Digital Piano w/Matching Bench - White Satin Overview",
-    "body": "The Kawai CX202 Digital Piano w/Matching Bench - White Satin (CX202WS) is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position."
+    "body": "The Kawai CX202 Digital Piano w/Matching Bench - White Satin (CX202WS) is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24846,40 +24846,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai DG30 Digital Grand Piano w/Matching Bench - Ebony Polish",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 6265,
   "sku": "kawai-dg30-digital-grand-piano",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Polish finish.",
-  "description": "The Kawai DG30 Digital Grand Piano w/Matching Bench - Ebony Polish is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Polish finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Polish finish.",
+  "description": "The Kawai DG30 Digital Grand Piano w/Matching Bench - Ebony Polish is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Polish finish.",
   "metaTitle": "Kawai DG30 Digital Grand Piano w/Matching Bench - Ebony…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Ebony Polish finish. The Kawai DG30 Digital Grand Piano w/Matching Bench -…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Ebony Polish finish. The Kawai DG30 Digital Grand Piano w/Matching Bench - Ebony Polish…",
   "content": [
    {
     "h2": "Kawai DG30 Digital Grand Piano w/Matching Bench - Ebony Polish Overview",
-    "body": "The Kawai DG30 Digital Grand Piano w/Matching Bench - Ebony Polish is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Ebony Polish finish."
+    "body": "The Kawai DG30 Digital Grand Piano w/Matching Bench - Ebony Polish is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Ebony Polish finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -24981,40 +24981,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai ES120SB KIT Digital Piano Set inc Stand + Pedal - Black",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 963,
   "sku": "kawai-es120sb-bundle",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Black finish.",
-  "description": "The Kawai ES120SB KIT Digital Piano Set inc Stand + Pedal - Black is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Black finish.",
+  "description": "The Kawai ES120SB KIT Digital Piano Set inc Stand + Pedal - Black is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish.",
   "metaTitle": "Kawai ES120SB KIT Digital Piano Set inc Stand + Pedal -…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Black finish. The Kawai ES120SB KIT Digital Piano Set inc Stand + Pedal - Black…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. Black finish. The Kawai ES120SB KIT Digital Piano Set inc Stand + Pedal - Black is a…",
   "content": [
    {
     "h2": "Kawai ES120SB KIT Digital Piano Set inc Stand + Pedal - Black Overview",
-    "body": "The Kawai ES120SB KIT Digital Piano Set inc Stand + Pedal - Black is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish."
+    "body": "The Kawai ES120SB KIT Digital Piano Set inc Stand + Pedal - Black is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -25026,40 +25026,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Kawai ES120SW KIT Digital Piano Set inc Stand + Pedal - White",
   "brand": "Kawai",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1035,
   "sku": "kawai-es120sw-bundle",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Kawai ES120SW KIT Digital Piano Set inc Stand + Pedal - White is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Kawai ES120SW KIT Digital Piano Set inc Stand + Pedal - White is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Kawai ES120SW KIT Digital Piano Set inc Stand + Pedal -…",
-  "metaDescription": "Keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. White finish. The Kawai ES120SW KIT Digital Piano Set inc Stand + Pedal - White…",
+  "metaDescription": "Piano from Kawai. A keyboard action designed to feel like a piano. White finish. The Kawai ES120SW KIT Digital Piano Set inc Stand + Pedal - White is a…",
   "content": [
    {
     "h2": "Kawai ES120SW KIT Digital Piano Set inc Stand + Pedal - White Overview",
-    "body": "The Kawai ES120SW KIT Digital Piano Set inc Stand + Pedal - White is a keyboard accessory from Kawai. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Kawai ES120SW KIT Digital Piano Set inc Stand + Pedal - White is a piano from Kawai. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -25881,40 +25881,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Korg B2+ SP Digital Piano w/Stand Pack - Black",
   "brand": "Korg",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1044,
   "sku": "korg-b2-digital-piano-w-stand-pack-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Korg. Gets your keyboard or piano set up correctly. Black finish.",
-  "description": "The Korg B2+ SP Digital Piano w/Stand Pack - Black is a keyboard accessory from Korg. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish.",
+  "shortDescription": "Piano from Korg. A keyboard action designed to feel like a piano. Black finish.",
+  "description": "The Korg B2+ SP Digital Piano w/Stand Pack - Black is a piano from Korg. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish.",
   "metaTitle": "Korg B2+ SP Digital Piano w/Stand Pack - Black",
-  "metaDescription": "Keyboard accessory from Korg. Gets your keyboard or piano set up correctly. Black finish. The Korg B2+ SP Digital Piano w/Stand Pack - Black is a keyboard…",
+  "metaDescription": "Piano from Korg. A keyboard action designed to feel like a piano. Black finish. The Korg B2+ SP Digital Piano w/Stand Pack - Black is a piano from Korg. A…",
   "content": [
    {
     "h2": "Korg B2+ SP Digital Piano w/Stand Pack - Black Overview",
-    "body": "The Korg B2+ SP Digital Piano w/Stand Pack - Black is a keyboard accessory from Korg. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish."
+    "body": "The Korg B2+ SP Digital Piano w/Stand Pack - Black is a piano from Korg. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -25926,40 +25926,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Korg B2+ SP Digital Piano w/Stand Pack - White",
   "brand": "Korg",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 970,
   "sku": "korg-b2-digital-piano-w-stand-pack-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Korg. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Korg B2+ SP Digital Piano w/Stand Pack - White is a keyboard accessory from Korg. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Korg. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Korg B2+ SP Digital Piano w/Stand Pack - White is a piano from Korg. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Korg B2+ SP Digital Piano w/Stand Pack - White",
-  "metaDescription": "Keyboard accessory from Korg. Gets your keyboard or piano set up correctly. White finish. The Korg B2+ SP Digital Piano w/Stand Pack - White is a keyboard…",
+  "metaDescription": "Piano from Korg. A keyboard action designed to feel like a piano. White finish. The Korg B2+ SP Digital Piano w/Stand Pack - White is a piano from Korg. A…",
   "content": [
    {
     "h2": "Korg B2+ SP Digital Piano w/Stand Pack - White Overview",
-    "body": "The Korg B2+ SP Digital Piano w/Stand Pack - White is a keyboard accessory from Korg. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Korg B2+ SP Digital Piano w/Stand Pack - White is a piano from Korg. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -27051,40 +27051,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Korg PaAS MK2 Speaker System for PA5X PA4X and PA3X",
   "brand": "Korg",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 1147,
   "sku": "korg-paas-mk2-speaker-system-for-pa5x-pa4x-and-pa3x",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from Korg. Built-in voices and rhythms to play along with.",
-  "description": "The Korg PaAS MK2 Speaker System for PA5X PA4X and PA3X is a portable keyboard from Korg. Built-in voices and rhythms to play along with. Easy to move and set up.",
+  "shortDescription": "Keyboard accessory from Korg. An add-on for your keyboard, piano or synth.",
+  "description": "The Korg PaAS MK2 Speaker System for PA5X PA4X and PA3X is a keyboard accessory from Korg. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Korg PaAS MK2 Speaker System for PA5X PA4X and PA3X",
-  "metaDescription": "Portable keyboard from Korg. Built-in voices and rhythms to play along with. The Korg PaAS MK2 Speaker System for PA5X PA4X and PA3X is a portable keyboard…",
+  "metaDescription": "Keyboard accessory from Korg. An add-on for your keyboard, piano or synth. The Korg PaAS MK2 Speaker System for PA5X PA4X and PA3X is a keyboard accessory…",
   "content": [
    {
     "h2": "Korg PaAS MK2 Speaker System for PA5X PA4X and PA3X Overview",
-    "body": "The Korg PaAS MK2 Speaker System for PA5X PA4X and PA3X is a portable keyboard from Korg. Built-in voices and rhythms to play along with. Easy to move and set up."
+    "body": "The Korg PaAS MK2 Speaker System for PA5X PA4X and PA3X is a keyboard accessory from Korg. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -27276,40 +27276,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Korg SV-2S Stage Vintage Piano w/Internal Speakers - 73-Note",
   "brand": "Korg",
   "category": "keys-synths",
-  "subcategory": "Pianos & Digital Pianos",
+  "subcategory": "Stage Pianos & Organs",
   "price": 3533,
   "sku": "korg-sv273s",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Piano from Korg. A keyboard action designed to feel like a piano. 73-note keyboard.",
-  "description": "The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 73-Note is a piano from Korg. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: 73-note keyboard.",
+  "shortDescription": "Stage piano from Korg. Pianos, electric pianos and organs for the stage. 73-note keyboard.",
+  "description": "The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 73-Note is a stage piano from Korg. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 73-note keyboard.",
   "metaTitle": "Korg SV-2S Stage Vintage Piano w/Internal Speakers - 73-Note",
-  "metaDescription": "Piano from Korg. A keyboard action designed to feel like a piano. 73-note keyboard. The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 73-Note is a…",
+  "metaDescription": "Stage piano from Korg. Pianos, electric pianos and organs for the stage. 73-note keyboard. The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 73-Note…",
   "content": [
    {
     "h2": "Korg SV-2S Stage Vintage Piano w/Internal Speakers - 73-Note Overview",
-    "body": "The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 73-Note is a piano from Korg. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: 73-note keyboard."
+    "body": "The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 73-Note is a stage piano from Korg. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 73-note keyboard."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Piano Feel",
-      "body": "A keyboard action designed to feel like a piano."
+      "h3": "Performance Sounds",
+      "body": "Pianos, electric pianos and organs for the stage."
      },
      {
-      "h3": "Rich Piano Sound",
-      "body": "Detailed piano tones for practice and performance."
+      "h3": "Gig Ready",
+      "body": "Built to travel to gigs."
      },
      {
-      "h3": "Home and Studio",
-      "body": "Suited to living rooms, classrooms and studios."
+      "h3": "Hands-On Control",
+      "body": "Fast access to sounds during a show."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, families, teachers and performers."
+    "body": "For gigging keyboard players and worship teams."
    }
   ],
   "images": [
@@ -27321,40 +27321,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Korg SV-2S Stage Vintage Piano w/Internal Speakers - 88-Note",
   "brand": "Korg",
   "category": "keys-synths",
-  "subcategory": "Pianos & Digital Pianos",
+  "subcategory": "Stage Pianos & Organs",
   "price": 3974,
   "sku": "korg-sv288s",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Piano from Korg. A keyboard action designed to feel like a piano. 88-note keyboard.",
-  "description": "The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 88-Note is a piano from Korg. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: 88-note keyboard.",
+  "shortDescription": "Stage piano from Korg. Pianos, electric pianos and organs for the stage. 88-note keyboard.",
+  "description": "The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 88-Note is a stage piano from Korg. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 88-note keyboard.",
   "metaTitle": "Korg SV-2S Stage Vintage Piano w/Internal Speakers - 88-Note",
-  "metaDescription": "Piano from Korg. A keyboard action designed to feel like a piano. 88-note keyboard. The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 88-Note is a…",
+  "metaDescription": "Stage piano from Korg. Pianos, electric pianos and organs for the stage. 88-note keyboard. The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 88-Note…",
   "content": [
    {
     "h2": "Korg SV-2S Stage Vintage Piano w/Internal Speakers - 88-Note Overview",
-    "body": "The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 88-Note is a piano from Korg. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: 88-note keyboard."
+    "body": "The Korg SV-2S Stage Vintage Piano w/Internal Speakers - 88-Note is a stage piano from Korg. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 88-note keyboard."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Piano Feel",
-      "body": "A keyboard action designed to feel like a piano."
+      "h3": "Performance Sounds",
+      "body": "Pianos, electric pianos and organs for the stage."
      },
      {
-      "h3": "Rich Piano Sound",
-      "body": "Detailed piano tones for practice and performance."
+      "h3": "Gig Ready",
+      "body": "Built to travel to gigs."
      },
      {
-      "h3": "Home and Studio",
-      "body": "Suited to living rooms, classrooms and studios."
+      "h3": "Hands-On Control",
+      "body": "Fast access to sounds during a show."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, families, teachers and performers."
+    "body": "For gigging keyboard players and worship teams."
    }
   ],
   "images": [
@@ -27366,40 +27366,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Korg XE20 88-Key Arranger Keyboard w/Stand",
   "brand": "Korg",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Portable & Arranger Keyboards",
   "price": 1614,
   "sku": "korg-xe20-88-key-arranger-keyboard-w-stand",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Korg. Gets your keyboard or piano set up correctly. 88-note keyboard.",
-  "description": "The Korg XE20 88-Key Arranger Keyboard w/Stand is a keyboard accessory from Korg. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: 88-note keyboard.",
+  "shortDescription": "Portable keyboard from Korg. Built-in voices and rhythms to play along with. 88-note keyboard.",
+  "description": "The Korg XE20 88-Key Arranger Keyboard w/Stand is a portable keyboard from Korg. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 88-note keyboard.",
   "metaTitle": "Korg XE20 88-Key Arranger Keyboard w/Stand",
-  "metaDescription": "Keyboard accessory from Korg. Gets your keyboard or piano set up correctly. 88-note keyboard. The Korg XE20 88-Key Arranger Keyboard w/Stand is a keyboard…",
+  "metaDescription": "Portable keyboard from Korg. Built-in voices and rhythms to play along with. 88-note keyboard. The Korg XE20 88-Key Arranger Keyboard w/Stand is a portable…",
   "content": [
    {
     "h2": "Korg XE20 88-Key Arranger Keyboard w/Stand Overview",
-    "body": "The Korg XE20 88-Key Arranger Keyboard w/Stand is a keyboard accessory from Korg. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: 88-note keyboard."
+    "body": "The Korg XE20 88-Key Arranger Keyboard w/Stand is a portable keyboard from Korg. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 88-note keyboard."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Lots of Sounds",
+      "body": "Built-in voices and rhythms to play along with."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Lightweight",
+      "body": "Easy to move and set up."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Learning Features",
+      "body": "Great for practice and starting out."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For beginners, families, schools and entertainers."
    }
   ],
   "images": [
@@ -27906,40 +27906,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Sheet Music Ladybug Hand Position Piano Toy",
   "brand": "Sheet Music",
   "category": "keys-synths",
-  "subcategory": "Pianos & Digital Pianos",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 5.28,
   "sku": "ladybug-hand-position-piano-toy",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Piano from Sheet Music. A keyboard action designed to feel like a piano.",
-  "description": "The Sheet Music Ladybug Hand Position Piano Toy is a piano from Sheet Music. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance.",
+  "shortDescription": "Keyboard accessory from Sheet Music. An add-on for your keyboard, piano or synth.",
+  "description": "The Sheet Music Ladybug Hand Position Piano Toy is a keyboard accessory from Sheet Music. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Sheet Music Ladybug Hand Position Piano Toy",
-  "metaDescription": "Piano from Sheet Music. A keyboard action designed to feel like a piano. The Sheet Music Ladybug Hand Position Piano Toy is a piano from Sheet Music. A…",
+  "metaDescription": "Keyboard accessory from Sheet Music. An add-on for your keyboard, piano or synth. The Sheet Music Ladybug Hand Position Piano Toy is a keyboard accessory…",
   "content": [
    {
     "h2": "Sheet Music Ladybug Hand Position Piano Toy Overview",
-    "body": "The Sheet Music Ladybug Hand Position Piano Toy is a piano from Sheet Music. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance."
+    "body": "The Sheet Music Ladybug Hand Position Piano Toy is a keyboard accessory from Sheet Music. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Piano Feel",
-      "body": "A keyboard action designed to feel like a piano."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Rich Piano Sound",
-      "body": "Detailed piano tones for practice and performance."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Home and Studio",
-      "body": "Suited to living rooms, classrooms and studios."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, families, teachers and performers."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -28176,40 +28176,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Music Nomad Piano ONE All-in-1 Cleaner, Polish, and Wax for Gloss Pianos",
   "brand": "Music Nomad",
   "category": "keys-synths",
-  "subcategory": "Pianos & Digital Pianos",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 16.77,
   "sku": "music-nomad-piano-one-all-in-1-cleaner-polish-and-wax-for-gloss-pianos",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Piano from Music Nomad. A keyboard action designed to feel like a piano.",
-  "description": "The Music Nomad Piano ONE All-in-1 Cleaner, Polish, and Wax for Gloss Pianos is a piano from Music Nomad. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance.",
+  "shortDescription": "Keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth.",
+  "description": "The Music Nomad Piano ONE All-in-1 Cleaner, Polish, and Wax for Gloss Pianos is a keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Music Nomad Piano ONE All-in-1 Cleaner, Polish, and Wax…",
-  "metaDescription": "Piano from Music Nomad. A keyboard action designed to feel like a piano. The Music Nomad Piano ONE All-in-1 Cleaner, Polish, and Wax for Gloss Pianos is a…",
+  "metaDescription": "Keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth. The Music Nomad Piano ONE All-in-1 Cleaner, Polish, and Wax for Gloss…",
   "content": [
    {
     "h2": "Music Nomad Piano ONE All-in-1 Cleaner, Polish, and Wax for Gloss Pianos Overview",
-    "body": "The Music Nomad Piano ONE All-in-1 Cleaner, Polish, and Wax for Gloss Pianos is a piano from Music Nomad. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance."
+    "body": "The Music Nomad Piano ONE All-in-1 Cleaner, Polish, and Wax for Gloss Pianos is a keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Piano Feel",
-      "body": "A keyboard action designed to feel like a piano."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Rich Piano Sound",
-      "body": "Detailed piano tones for practice and performance."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Home and Studio",
-      "body": "Suited to living rooms, classrooms and studios."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, families, teachers and performers."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -29526,40 +29526,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Onstage Support Arm Kit to suit KS7902/7903 stands (Single Unit)",
   "brand": "On Stage",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 35,
   "sku": "onstage-support-arm-kit-to-suit-ks7902-7903-stands-single-unit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from On Stage. Built-in voices and rhythms to play along with.",
-  "description": "The Onstage Support Arm Kit to suit KS7902/7903 stands (Single Unit) is a portable keyboard from On Stage. Built-in voices and rhythms to play along with. Easy to move and set up.",
+  "shortDescription": "Keyboard accessory from On Stage. Gets your keyboard or piano set up correctly.",
+  "description": "The Onstage Support Arm Kit to suit KS7902/7903 stands (Single Unit) is a keyboard accessory from On Stage. Gets your keyboard or piano set up correctly. Better posture and playing position.",
   "metaTitle": "Onstage Support Arm Kit to suit KS7902/7903 stands",
-  "metaDescription": "Portable keyboard from On Stage. Built-in voices and rhythms to play along with. The Onstage Support Arm Kit to suit KS7902/7903 stands (Single Unit) is a…",
+  "metaDescription": "Keyboard accessory from On Stage. Gets your keyboard or piano set up correctly. The Onstage Support Arm Kit to suit KS7902/7903 stands (Single Unit) is a…",
   "content": [
    {
     "h2": "Onstage Support Arm Kit to suit KS7902/7903 stands Overview",
-    "body": "The Onstage Support Arm Kit to suit KS7902/7903 stands (Single Unit) is a portable keyboard from On Stage. Built-in voices and rhythms to play along with. Easy to move and set up."
+    "body": "The Onstage Support Arm Kit to suit KS7902/7903 stands (Single Unit) is a keyboard accessory from On Stage. Gets your keyboard or piano set up correctly. Better posture and playing position."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Proper Setup",
+      "body": "Gets your keyboard or piano set up correctly."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Comfort",
+      "body": "Better posture and playing position."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -29661,40 +29661,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland F107BK Compact Digital Piano w/Matching Bench - Black",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1412,
   "sku": "roland-f107-bk",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Black finish.",
-  "description": "The Roland F107BK Compact Digital Piano w/Matching Bench - Black is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Black finish.",
+  "description": "The Roland F107BK Compact Digital Piano w/Matching Bench - Black is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish.",
   "metaTitle": "Roland F107BK Compact Digital Piano w/Matching Bench - Black",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Black finish. The Roland F107BK Compact Digital Piano w/Matching Bench - Black…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Black finish. The Roland F107BK Compact Digital Piano w/Matching Bench - Black is a…",
   "content": [
    {
     "h2": "Roland F107BK Compact Digital Piano w/Matching Bench - Black Overview",
-    "body": "The Roland F107BK Compact Digital Piano w/Matching Bench - Black is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish."
+    "body": "The Roland F107BK Compact Digital Piano w/Matching Bench - Black is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -29706,40 +29706,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland F701 Digital Piano w/Matching Bench - Contemporary Black",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1872,
   "sku": "roland-f701-cb",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Contemporary Black finish.",
-  "description": "The Roland F701 Digital Piano w/Matching Bench - Contemporary Black is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Contemporary Black finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Contemporary Black finish.",
+  "description": "The Roland F701 Digital Piano w/Matching Bench - Contemporary Black is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Contemporary Black finish.",
   "metaTitle": "Roland F701 Digital Piano w/Matching Bench - Contemporary…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Contemporary Black finish. The Roland F701 Digital Piano w/Matching Bench -…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Contemporary Black finish. The Roland F701 Digital Piano w/Matching Bench - Contemporary…",
   "content": [
    {
     "h2": "Roland F701 Digital Piano w/Matching Bench - Contemporary Black Overview",
-    "body": "The Roland F701 Digital Piano w/Matching Bench - Contemporary Black is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Contemporary Black finish."
+    "body": "The Roland F701 Digital Piano w/Matching Bench - Contemporary Black is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Contemporary Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -29751,40 +29751,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland F701 Digital Piano w/Matching Bench - White",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1872,
   "sku": "roland-f701-wh",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Roland F701 Digital Piano w/Matching Bench - White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Roland F701 Digital Piano w/Matching Bench - White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Roland F701 Digital Piano w/Matching Bench - White",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. White finish. The Roland F701 Digital Piano w/Matching Bench - White is a…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. White finish. The Roland F701 Digital Piano w/Matching Bench - White is a piano from…",
   "content": [
    {
     "h2": "Roland F701 Digital Piano w/Matching Bench - White Overview",
-    "body": "The Roland F701 Digital Piano w/Matching Bench - White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Roland F701 Digital Piano w/Matching Bench - White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30336,40 +30336,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland GP-3PE Compact Digital Grand Piano w/Matching Bench - Polished Ebony",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 4946,
   "sku": "roland-gp-3pe-compact-digital-grand-piano-w-matching-bench-polished-ebony",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish.",
-  "description": "The Roland GP-3PE Compact Digital Grand Piano w/Matching Bench - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish.",
+  "description": "The Roland GP-3PE Compact Digital Grand Piano w/Matching Bench - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish.",
   "metaTitle": "Roland GP-3PE Compact Digital Grand Piano w/Matching Bench…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish. The Roland GP-3PE Compact Digital Grand Piano…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish. The Roland GP-3PE Compact Digital Grand Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Roland GP-3PE Compact Digital Grand Piano w/Matching Bench - Polished Ebony Overview",
-    "body": "The Roland GP-3PE Compact Digital Grand Piano w/Matching Bench - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish."
+    "body": "The Roland GP-3PE Compact Digital Grand Piano w/Matching Bench - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30381,40 +30381,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland GP6PE Mini Digital Grand Piano w/Bench - Polished Ebony",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 8215,
   "sku": "roland-gp6pe-mini-digital-grand-piano-w-bench-polished-ebony",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish.",
-  "description": "The Roland GP6PE Mini Digital Grand Piano w/Bench - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish.",
+  "description": "The Roland GP6PE Mini Digital Grand Piano w/Bench - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish.",
   "metaTitle": "Roland GP6PE Mini Digital Grand Piano w/Bench - Polished…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish. The Roland GP6PE Mini Digital Grand Piano w/Bench -…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish. The Roland GP6PE Mini Digital Grand Piano w/Bench - Polished…",
   "content": [
    {
     "h2": "Roland GP6PE Mini Digital Grand Piano w/Bench - Polished Ebony Overview",
-    "body": "The Roland GP6PE Mini Digital Grand Piano w/Bench - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish."
+    "body": "The Roland GP6PE Mini Digital Grand Piano w/Bench - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30426,40 +30426,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland GP6PW Mini Digital Grand Piano w/Bench - Polished White",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 9099,
   "sku": "roland-gp6pw-mini-digital-grand-piano-w-bench-polished-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished White finish.",
-  "description": "The Roland GP6PW Mini Digital Grand Piano w/Bench - Polished White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished White finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished White finish.",
+  "description": "The Roland GP6PW Mini Digital Grand Piano w/Bench - Polished White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished White finish.",
   "metaTitle": "Roland GP6PW Mini Digital Grand Piano w/Bench - Polished…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished White finish. The Roland GP6PW Mini Digital Grand Piano w/Bench -…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished White finish. The Roland GP6PW Mini Digital Grand Piano w/Bench - Polished…",
   "content": [
    {
     "h2": "Roland GP6PW Mini Digital Grand Piano w/Bench - Polished White Overview",
-    "body": "The Roland GP6PW Mini Digital Grand Piano w/Bench - Polished White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished White finish."
+    "body": "The Roland GP6PW Mini Digital Grand Piano w/Bench - Polished White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30471,40 +30471,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland GP9MPE Mini Digital Grand Piano w/Moving Keys + Matching Bench - Polished Ebony",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 25649,
   "sku": "roland-gp9mpe-mini-digital-grand-piano-w-moving-keys-matching-bench-polished-ebony",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish.",
-  "description": "The Roland GP9MPE Mini Digital Grand Piano w/Moving Keys + Matching Bench - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish.",
+  "description": "The Roland GP9MPE Mini Digital Grand Piano w/Moving Keys + Matching Bench - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish.",
   "metaTitle": "Roland GP9MPE Mini Digital Grand Piano w/Moving Keys +…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish. The Roland GP9MPE Mini Digital Grand Piano w/Moving…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish. The Roland GP9MPE Mini Digital Grand Piano w/Moving Keys +…",
   "content": [
    {
     "h2": "Roland GP9MPE Mini Digital Grand Piano w/Moving Keys + Matching Bench - Polished Ebony Overview",
-    "body": "The Roland GP9MPE Mini Digital Grand Piano w/Moving Keys + Matching Bench - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish."
+    "body": "The Roland GP9MPE Mini Digital Grand Piano w/Moving Keys + Matching Bench - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30516,40 +30516,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland GP9PE Digital Baby Grand Piano w/Matching Stool - Polished Ebony",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 15018,
   "sku": "roland-gp9pe-mini-digital-grand-piano-w-matching-stool-polished-ebony",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish.",
-  "description": "The Roland GP9PE Digital Baby Grand Piano w/Matching Stool - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish.",
+  "description": "The Roland GP9PE Digital Baby Grand Piano w/Matching Stool - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish.",
   "metaTitle": "Roland GP9PE Digital Baby Grand Piano w/Matching Stool -…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish. The Roland GP9PE Digital Baby Grand Piano w/Matching…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish. The Roland GP9PE Digital Baby Grand Piano w/Matching Stool -…",
   "content": [
    {
     "h2": "Roland GP9PE Digital Baby Grand Piano w/Matching Stool - Polished Ebony Overview",
-    "body": "The Roland GP9PE Digital Baby Grand Piano w/Matching Stool - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish."
+    "body": "The Roland GP9PE Digital Baby Grand Piano w/Matching Stool - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30561,40 +30561,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland GP9PW Mini Digital Grand Piano w/Matching Stool - Polished White",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 17099,
   "sku": "roland-gp9pw-mini-digital-grand-piano-w-matching-stool-polished-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished White finish.",
-  "description": "The Roland GP9PW Mini Digital Grand Piano w/Matching Stool - Polished White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished White finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished White finish.",
+  "description": "The Roland GP9PW Mini Digital Grand Piano w/Matching Stool - Polished White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished White finish.",
   "metaTitle": "Roland GP9PW Mini Digital Grand Piano w/Matching Stool -…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished White finish. The Roland GP9PW Mini Digital Grand Piano w/Matching…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished White finish. The Roland GP9PW Mini Digital Grand Piano w/Matching Stool -…",
   "content": [
    {
     "h2": "Roland GP9PW Mini Digital Grand Piano w/Matching Stool - Polished White Overview",
-    "body": "The Roland GP9PW Mini Digital Grand Piano w/Matching Stool - Polished White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished White finish."
+    "body": "The Roland GP9PW Mini Digital Grand Piano w/Matching Stool - Polished White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30606,40 +30606,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland HP702 SuperNatural Digital Piano w/matching bench - Charcoal",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 2374,
   "sku": "roland-hp702ch",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Charcoal finish.",
-  "description": "The Roland HP702 SuperNatural Digital Piano w/matching bench - Charcoal is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Charcoal finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Charcoal finish.",
+  "description": "The Roland HP702 SuperNatural Digital Piano w/matching bench - Charcoal is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Charcoal finish.",
   "metaTitle": "Roland HP702 SuperNatural Digital Piano w/matching bench -…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Charcoal finish. The Roland HP702 SuperNatural Digital Piano w/matching bench…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Charcoal finish. The Roland HP702 SuperNatural Digital Piano w/matching bench - Charcoal…",
   "content": [
    {
     "h2": "Roland HP702 SuperNatural Digital Piano w/matching bench - Charcoal Overview",
-    "body": "The Roland HP702 SuperNatural Digital Piano w/matching bench - Charcoal is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Charcoal finish."
+    "body": "The Roland HP702 SuperNatural Digital Piano w/matching bench - Charcoal is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Charcoal finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30651,40 +30651,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland HP702 SuperNatural Digital Piano w/matching bench - Light Ash",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 2374,
   "sku": "roland-hp702la",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Light Ash finish.",
-  "description": "The Roland HP702 SuperNatural Digital Piano w/matching bench - Light Ash is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Light Ash finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Light Ash finish.",
+  "description": "The Roland HP702 SuperNatural Digital Piano w/matching bench - Light Ash is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Light Ash finish.",
   "metaTitle": "Roland HP702 SuperNatural Digital Piano w/matching bench -…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Light Ash finish. The Roland HP702 SuperNatural Digital Piano w/matching bench…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Light Ash finish. The Roland HP702 SuperNatural Digital Piano w/matching bench - Light…",
   "content": [
    {
     "h2": "Roland HP702 SuperNatural Digital Piano w/matching bench - Light Ash Overview",
-    "body": "The Roland HP702 SuperNatural Digital Piano w/matching bench - Light Ash is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Light Ash finish."
+    "body": "The Roland HP702 SuperNatural Digital Piano w/matching bench - Light Ash is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Light Ash finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30696,40 +30696,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland HP702 SuperNatural Digital Piano w/matching bench - White",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 2340,
   "sku": "roland-hp702wh",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Roland HP702 SuperNatural Digital Piano w/matching bench - White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Roland HP702 SuperNatural Digital Piano w/matching bench - White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Roland HP702 SuperNatural Digital Piano w/matching bench -…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. White finish. The Roland HP702 SuperNatural Digital Piano w/matching bench -…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. White finish. The Roland HP702 SuperNatural Digital Piano w/matching bench - White is a…",
   "content": [
    {
     "h2": "Roland HP702 SuperNatural Digital Piano w/matching bench - White Overview",
-    "body": "The Roland HP702 SuperNatural Digital Piano w/matching bench - White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Roland HP702 SuperNatural Digital Piano w/matching bench - White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30741,40 +30741,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland HP704 SuperNatural Digital Piano w/matching bench - Charcoal",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 3134,
   "sku": "roland-hp704ch",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Charcoal finish.",
-  "description": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Charcoal is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Charcoal finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Charcoal finish.",
+  "description": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Charcoal is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Charcoal finish.",
   "metaTitle": "Roland HP704 SuperNatural Digital Piano w/matching bench -…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Charcoal finish. The Roland HP704 SuperNatural Digital Piano w/matching bench…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Charcoal finish. The Roland HP704 SuperNatural Digital Piano w/matching bench - Charcoal…",
   "content": [
    {
     "h2": "Roland HP704 SuperNatural Digital Piano w/matching bench - Charcoal Overview",
-    "body": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Charcoal is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Charcoal finish."
+    "body": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Charcoal is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Charcoal finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30786,40 +30786,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland HP704 SuperNatural Digital Piano w/matching bench - Light Ash",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 3324,
   "sku": "roland-hp704la",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Light Ash finish.",
-  "description": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Light Ash is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Light Ash finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Light Ash finish.",
+  "description": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Light Ash is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Light Ash finish.",
   "metaTitle": "Roland HP704 SuperNatural Digital Piano w/matching bench -…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Light Ash finish. The Roland HP704 SuperNatural Digital Piano w/matching bench…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Light Ash finish. The Roland HP704 SuperNatural Digital Piano w/matching bench - Light…",
   "content": [
    {
     "h2": "Roland HP704 SuperNatural Digital Piano w/matching bench - Light Ash Overview",
-    "body": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Light Ash is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Light Ash finish."
+    "body": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Light Ash is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Light Ash finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30831,40 +30831,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland HP704 SuperNatural Digital Piano w/matching bench - Polished Ebony",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 3974,
   "sku": "roland-hp704pe",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish.",
-  "description": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish.",
+  "description": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish.",
   "metaTitle": "Roland HP704 SuperNatural Digital Piano w/matching bench -…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Polished Ebony finish. The Roland HP704 SuperNatural Digital Piano w/matching…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Polished Ebony finish. The Roland HP704 SuperNatural Digital Piano w/matching bench -…",
   "content": [
    {
     "h2": "Roland HP704 SuperNatural Digital Piano w/matching bench - Polished Ebony Overview",
-    "body": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Polished Ebony is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Polished Ebony finish."
+    "body": "The Roland HP704 SuperNatural Digital Piano w/matching bench - Polished Ebony is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Polished Ebony finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -30876,40 +30876,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland HP704 SuperNatural Digital Piano w/matching bench - White",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 3134,
   "sku": "roland-hp704wh",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Roland HP704 SuperNatural Digital Piano w/matching bench - White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Roland HP704 SuperNatural Digital Piano w/matching bench - White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Roland HP704 SuperNatural Digital Piano w/matching bench -…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. White finish. The Roland HP704 SuperNatural Digital Piano w/matching bench -…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. White finish. The Roland HP704 SuperNatural Digital Piano w/matching bench - White is a…",
   "content": [
    {
     "h2": "Roland HP704 SuperNatural Digital Piano w/matching bench - White Overview",
-    "body": "The Roland HP704 SuperNatural Digital Piano w/matching bench - White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Roland HP704 SuperNatural Digital Piano w/matching bench - White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -31866,40 +31866,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland RP107BK Digital Piano w/Bench - Black",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1329,
   "sku": "roland-rp107-bk",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Black finish.",
-  "description": "The Roland RP107BK Digital Piano w/Bench - Black is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Black finish.",
+  "description": "The Roland RP107BK Digital Piano w/Bench - Black is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish.",
   "metaTitle": "Roland RP107BK Digital Piano w/Bench - Black",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Black finish. The Roland RP107BK Digital Piano w/Bench - Black is a keyboard…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Black finish. The Roland RP107BK Digital Piano w/Bench - Black is a piano from Roland. A…",
   "content": [
    {
     "h2": "Roland RP107BK Digital Piano w/Bench - Black Overview",
-    "body": "The Roland RP107BK Digital Piano w/Bench - Black is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish."
+    "body": "The Roland RP107BK Digital Piano w/Bench - Black is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -31911,40 +31911,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland RP701 Digital Piano w/Matching Bench - Contemporary Black",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1899,
   "sku": "roland-rp701-cb",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Contemporary Black finish.",
-  "description": "The Roland RP701 Digital Piano w/Matching Bench - Contemporary Black is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Contemporary Black finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Contemporary Black finish.",
+  "description": "The Roland RP701 Digital Piano w/Matching Bench - Contemporary Black is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Contemporary Black finish.",
   "metaTitle": "Roland RP701 Digital Piano w/Matching Bench - Contemporary…",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Contemporary Black finish. The Roland RP701 Digital Piano w/Matching Bench -…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. Contemporary Black finish. The Roland RP701 Digital Piano w/Matching Bench -…",
   "content": [
    {
     "h2": "Roland RP701 Digital Piano w/Matching Bench - Contemporary Black Overview",
-    "body": "The Roland RP701 Digital Piano w/Matching Bench - Contemporary Black is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Contemporary Black finish."
+    "body": "The Roland RP701 Digital Piano w/Matching Bench - Contemporary Black is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Contemporary Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -31956,40 +31956,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland RP701 Digital Piano w/Matching Bench - White",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1899,
   "sku": "roland-rp701-wh",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Roland RP701 Digital Piano w/Matching Bench - White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Roland. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Roland RP701 Digital Piano w/Matching Bench - White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Roland RP701 Digital Piano w/Matching Bench - White",
-  "metaDescription": "Keyboard accessory from Roland. Gets your keyboard or piano set up correctly. White finish. The Roland RP701 Digital Piano w/Matching Bench - White is a…",
+  "metaDescription": "Piano from Roland. A keyboard action designed to feel like a piano. White finish. The Roland RP701 Digital Piano w/Matching Bench - White is a piano from…",
   "content": [
    {
     "h2": "Roland RP701 Digital Piano w/Matching Bench - White Overview",
-    "body": "The Roland RP701 Digital Piano w/Matching Bench - White is a keyboard accessory from Roland. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Roland RP701 Digital Piano w/Matching Bench - White is a piano from Roland. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -32001,40 +32001,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland VSTAGE76 Stage Keyboard - 76 keys",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Stage Pianos & Organs",
   "price": 4080,
   "sku": "roland-vstage76-stage-keyboard-76-keys",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from Roland. Built-in voices and rhythms to play along with. 76-note keyboard.",
-  "description": "The Roland VSTAGE76 Stage Keyboard - 76 keys is a portable keyboard from Roland. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 76-note keyboard.",
+  "shortDescription": "Stage piano from Roland. Pianos, electric pianos and organs for the stage. 76-note keyboard.",
+  "description": "The Roland VSTAGE76 Stage Keyboard - 76 keys is a stage piano from Roland. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 76-note keyboard.",
   "metaTitle": "Roland VSTAGE76 Stage Keyboard - 76 keys",
-  "metaDescription": "Portable keyboard from Roland. Built-in voices and rhythms to play along with. 76-note keyboard. The Roland VSTAGE76 Stage Keyboard - 76 keys is a portable…",
+  "metaDescription": "Stage piano from Roland. Pianos, electric pianos and organs for the stage. 76-note keyboard. The Roland VSTAGE76 Stage Keyboard - 76 keys is a stage piano…",
   "content": [
    {
     "h2": "Roland VSTAGE76 Stage Keyboard - 76 keys Overview",
-    "body": "The Roland VSTAGE76 Stage Keyboard - 76 keys is a portable keyboard from Roland. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 76-note keyboard."
+    "body": "The Roland VSTAGE76 Stage Keyboard - 76 keys is a stage piano from Roland. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 76-note keyboard."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Performance Sounds",
+      "body": "Pianos, electric pianos and organs for the stage."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Gig Ready",
+      "body": "Built to travel to gigs."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Hands-On Control",
+      "body": "Fast access to sounds during a show."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For gigging keyboard players and worship teams."
    }
   ],
   "images": [
@@ -32046,40 +32046,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Roland VSTAGE88 Stage Keyboard - 88 keys",
   "brand": "Roland",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Stage Pianos & Organs",
   "price": 5698,
   "sku": "roland-vstage88-stage-keyboard-88-keys",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from Roland. Built-in voices and rhythms to play along with. 88-note keyboard.",
-  "description": "The Roland VSTAGE88 Stage Keyboard - 88 keys is a portable keyboard from Roland. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 88-note keyboard.",
+  "shortDescription": "Stage piano from Roland. Pianos, electric pianos and organs for the stage. 88-note keyboard.",
+  "description": "The Roland VSTAGE88 Stage Keyboard - 88 keys is a stage piano from Roland. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 88-note keyboard.",
   "metaTitle": "Roland VSTAGE88 Stage Keyboard - 88 keys",
-  "metaDescription": "Portable keyboard from Roland. Built-in voices and rhythms to play along with. 88-note keyboard. The Roland VSTAGE88 Stage Keyboard - 88 keys is a portable…",
+  "metaDescription": "Stage piano from Roland. Pianos, electric pianos and organs for the stage. 88-note keyboard. The Roland VSTAGE88 Stage Keyboard - 88 keys is a stage piano…",
   "content": [
    {
     "h2": "Roland VSTAGE88 Stage Keyboard - 88 keys Overview",
-    "body": "The Roland VSTAGE88 Stage Keyboard - 88 keys is a portable keyboard from Roland. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 88-note keyboard."
+    "body": "The Roland VSTAGE88 Stage Keyboard - 88 keys is a stage piano from Roland. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 88-note keyboard."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Performance Sounds",
+      "body": "Pianos, electric pianos and organs for the stage."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Gig Ready",
+      "body": "Built to travel to gigs."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Hands-On Control",
+      "body": "Fast access to sounds during a show."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For gigging keyboard players and worship teams."
    }
   ],
   "images": [
@@ -32856,40 +32856,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha DGX-670B Portable Grand Piano w/Stand and Pedal Unit - Black",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1566,
   "sku": "yamaha-dgx670b",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Black finish.",
-  "description": "The Yamaha DGX-670B Portable Grand Piano w/Stand and Pedal Unit - Black is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish.",
+  "shortDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. Black finish.",
+  "description": "The Yamaha DGX-670B Portable Grand Piano w/Stand and Pedal Unit - Black is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish.",
   "metaTitle": "Yamaha DGX-670B Portable Grand Piano w/Stand and Pedal…",
-  "metaDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Black finish. The Yamaha DGX-670B Portable Grand Piano w/Stand and Pedal Unit…",
+  "metaDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. Black finish. The Yamaha DGX-670B Portable Grand Piano w/Stand and Pedal Unit - Black is…",
   "content": [
    {
     "h2": "Yamaha DGX-670B Portable Grand Piano w/Stand and Pedal Unit - Black Overview",
-    "body": "The Yamaha DGX-670B Portable Grand Piano w/Stand and Pedal Unit - Black is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish."
+    "body": "The Yamaha DGX-670B Portable Grand Piano w/Stand and Pedal Unit - Black is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -32901,40 +32901,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha DGX-670WH Portable Grand Piano w/Stand and Pedal Unit - White",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1566,
   "sku": "yamaha-dgx670wh",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Yamaha DGX-670WH Portable Grand Piano w/Stand and Pedal Unit - White is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Yamaha DGX-670WH Portable Grand Piano w/Stand and Pedal Unit - White is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Yamaha DGX-670WH Portable Grand Piano w/Stand and Pedal…",
-  "metaDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. White finish. The Yamaha DGX-670WH Portable Grand Piano w/Stand and Pedal Unit…",
+  "metaDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. White finish. The Yamaha DGX-670WH Portable Grand Piano w/Stand and Pedal Unit - White…",
   "content": [
    {
     "h2": "Yamaha DGX-670WH Portable Grand Piano w/Stand and Pedal Unit - White Overview",
-    "body": "The Yamaha DGX-670WH Portable Grand Piano w/Stand and Pedal Unit - White is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Yamaha DGX-670WH Portable Grand Piano w/Stand and Pedal Unit - White is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -32991,40 +32991,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha GNSMS01 Speaker System for GENOS",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 529,
   "sku": "yamaha-gnsms01",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with.",
-  "description": "The Yamaha GNSMS01 Speaker System for GENOS is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up.",
+  "shortDescription": "Keyboard accessory from Yamaha. An add-on for your keyboard, piano or synth.",
+  "description": "The Yamaha GNSMS01 Speaker System for GENOS is a keyboard accessory from Yamaha. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Yamaha GNSMS01 Speaker System for GENOS",
-  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. The Yamaha GNSMS01 Speaker System for GENOS is a portable keyboard from…",
+  "metaDescription": "Keyboard accessory from Yamaha. An add-on for your keyboard, piano or synth. The Yamaha GNSMS01 Speaker System for GENOS is a keyboard accessory from…",
   "content": [
    {
     "h2": "Yamaha GNSMS01 Speaker System for GENOS Overview",
-    "body": "The Yamaha GNSMS01 Speaker System for GENOS is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up."
+    "body": "The Yamaha GNSMS01 Speaker System for GENOS is a keyboard accessory from Yamaha. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -34161,40 +34161,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha PSRSX620 Digital Workstation / Arranger Keyboard",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Portable & Arranger Keyboards",
   "price": 1634,
   "sku": "yamaha-psrsx620-digital-workstation-arranger-keyboard",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up.",
-  "description": "The Yamaha PSRSX620 Digital Workstation / Arranger Keyboard is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with.",
+  "description": "The Yamaha PSRSX620 Digital Workstation / Arranger Keyboard is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up.",
   "metaTitle": "Yamaha PSRSX620 Digital Workstation / Arranger Keyboard",
-  "metaDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up. The Yamaha PSRSX620 Digital Workstation / Arranger Keyboard is a synthesizer from…",
+  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. The Yamaha PSRSX620 Digital Workstation / Arranger Keyboard is a portable…",
   "content": [
    {
     "h2": "Yamaha PSRSX620 Digital Workstation / Arranger Keyboard Overview",
-    "body": "The Yamaha PSRSX620 Digital Workstation / Arranger Keyboard is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The Yamaha PSRSX620 Digital Workstation / Arranger Keyboard is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Lots of Sounds",
+      "body": "Built-in voices and rhythms to play along with."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Lightweight",
+      "body": "Easy to move and set up."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Learning Features",
+      "body": "Great for practice and starting out."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For beginners, families, schools and entertainers."
    }
   ],
   "images": [
@@ -34206,40 +34206,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha PSRSX720+ Digital Workstation / Arranger Keyboard w/Bluetooth Audio Input",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Portable & Arranger Keyboards",
   "price": 2472,
   "sku": "yamaha-psrsx720-digital-workstation-arranger-keyboard-psrsx720-plus",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up.",
-  "description": "The Yamaha PSRSX720+ Digital Workstation / Arranger Keyboard w/Bluetooth Audio Input is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with.",
+  "description": "The Yamaha PSRSX720+ Digital Workstation / Arranger Keyboard w/Bluetooth Audio Input is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up.",
   "metaTitle": "Yamaha PSRSX720+ Digital Workstation / Arranger Keyboard…",
-  "metaDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up. The Yamaha PSRSX720+ Digital Workstation / Arranger Keyboard w/Bluetooth Audio Input is…",
+  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. The Yamaha PSRSX720+ Digital Workstation / Arranger Keyboard w/Bluetooth…",
   "content": [
    {
     "h2": "Yamaha PSRSX720+ Digital Workstation / Arranger Keyboard w/Bluetooth Audio Input Overview",
-    "body": "The Yamaha PSRSX720+ Digital Workstation / Arranger Keyboard w/Bluetooth Audio Input is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The Yamaha PSRSX720+ Digital Workstation / Arranger Keyboard w/Bluetooth Audio Input is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Lots of Sounds",
+      "body": "Built-in voices and rhythms to play along with."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Lightweight",
+      "body": "Easy to move and set up."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Learning Features",
+      "body": "Great for practice and starting out."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For beginners, families, schools and entertainers."
    }
   ],
   "images": [
@@ -34251,40 +34251,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha PSRSX920 Digital Workstation / Arranger Keyboard",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Synthesizers",
+  "subcategory": "Portable & Arranger Keyboards",
   "price": 3179,
   "sku": "yamaha-psrsx920-digital-workstation-arranger-keyboard",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up.",
-  "description": "The Yamaha PSRSX920 Digital Workstation / Arranger Keyboard is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
+  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with.",
+  "description": "The Yamaha PSRSX920 Digital Workstation / Arranger Keyboard is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up.",
   "metaTitle": "Yamaha PSRSX920 Digital Workstation / Arranger Keyboard",
-  "metaDescription": "Synthesizer from Yamaha. Create your own sounds from the ground up. The Yamaha PSRSX920 Digital Workstation / Arranger Keyboard is a synthesizer from…",
+  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. The Yamaha PSRSX920 Digital Workstation / Arranger Keyboard is a portable…",
   "content": [
    {
     "h2": "Yamaha PSRSX920 Digital Workstation / Arranger Keyboard Overview",
-    "body": "The Yamaha PSRSX920 Digital Workstation / Arranger Keyboard is a synthesizer from Yamaha. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
+    "body": "The Yamaha PSRSX920 Digital Workstation / Arranger Keyboard is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Sound Design",
-      "body": "Create your own sounds from the ground up."
+      "h3": "Lots of Sounds",
+      "body": "Built-in voices and rhythms to play along with."
      },
      {
-      "h3": "Expressive Control",
-      "body": "Knobs and keys for hands-on performance."
+      "h3": "Lightweight",
+      "body": "Easy to move and set up."
      },
      {
-      "h3": "Studio and Stage",
-      "body": "For production and live sets."
+      "h3": "Learning Features",
+      "body": "Great for practice and starting out."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For producers, keyboard players and sound designers."
+    "body": "For beginners, families, schools and entertainers."
    }
   ],
   "images": [
@@ -34476,40 +34476,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha YC61 Stage Keyboard w/61-note Semi-Weighted Waterfall Action",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Stage Pianos & Organs",
   "price": 2932,
   "sku": "yamaha-yc61-keyboard",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. 61-note keyboard.",
-  "description": "The Yamaha YC61 Stage Keyboard w/61-note Semi-Weighted Waterfall Action is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 61-note keyboard.",
+  "shortDescription": "Stage piano from Yamaha. Pianos, electric pianos and organs for the stage. 61-note keyboard.",
+  "description": "The Yamaha YC61 Stage Keyboard w/61-note Semi-Weighted Waterfall Action is a stage piano from Yamaha. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 61-note keyboard.",
   "metaTitle": "Yamaha YC61 Stage Keyboard w/61-note Semi-Weighted…",
-  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. 61-note keyboard. The Yamaha YC61 Stage Keyboard w/61-note Semi-Weighted…",
+  "metaDescription": "Stage piano from Yamaha. Pianos, electric pianos and organs for the stage. 61-note keyboard. The Yamaha YC61 Stage Keyboard w/61-note Semi-Weighted…",
   "content": [
    {
     "h2": "Yamaha YC61 Stage Keyboard w/61-note Semi-Weighted Waterfall Action Overview",
-    "body": "The Yamaha YC61 Stage Keyboard w/61-note Semi-Weighted Waterfall Action is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 61-note keyboard."
+    "body": "The Yamaha YC61 Stage Keyboard w/61-note Semi-Weighted Waterfall Action is a stage piano from Yamaha. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 61-note keyboard."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Performance Sounds",
+      "body": "Pianos, electric pianos and organs for the stage."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Gig Ready",
+      "body": "Built to travel to gigs."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Hands-On Control",
+      "body": "Fast access to sounds during a show."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For gigging keyboard players and worship teams."
    }
   ],
   "images": [
@@ -34521,40 +34521,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha YC73 Stage Keyboard w/73-key weighted keys",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Stage Pianos & Organs",
   "price": 3514,
   "sku": "yamaha-yc73-keyboard",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. 73-note keyboard.",
-  "description": "The Yamaha YC73 Stage Keyboard w/73-key weighted keys is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 73-note keyboard.",
+  "shortDescription": "Stage piano from Yamaha. Pianos, electric pianos and organs for the stage. 73-note keyboard.",
+  "description": "The Yamaha YC73 Stage Keyboard w/73-key weighted keys is a stage piano from Yamaha. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 73-note keyboard.",
   "metaTitle": "Yamaha YC73 Stage Keyboard w/73-key weighted keys",
-  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. 73-note keyboard. The Yamaha YC73 Stage Keyboard w/73-key weighted keys is a…",
+  "metaDescription": "Stage piano from Yamaha. Pianos, electric pianos and organs for the stage. 73-note keyboard. The Yamaha YC73 Stage Keyboard w/73-key weighted keys is a…",
   "content": [
    {
     "h2": "Yamaha YC73 Stage Keyboard w/73-key weighted keys Overview",
-    "body": "The Yamaha YC73 Stage Keyboard w/73-key weighted keys is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up. Key details from the model name: 73-note keyboard."
+    "body": "The Yamaha YC73 Stage Keyboard w/73-key weighted keys is a stage piano from Yamaha. Pianos, electric pianos and organs for the stage. Built to travel to gigs. Key details from the model name: 73-note keyboard."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Performance Sounds",
+      "body": "Pianos, electric pianos and organs for the stage."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Gig Ready",
+      "body": "Built to travel to gigs."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Hands-On Control",
+      "body": "Fast access to sounds during a show."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For gigging keyboard players and worship teams."
    }
   ],
   "images": [
@@ -34566,40 +34566,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha YC88 Stage Keyboard w/88 Natural Wood Weighted Keys",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Portable & Arranger Keyboards",
+  "subcategory": "Stage Pianos & Organs",
   "price": 3875,
   "sku": "yamaha-yc88-keyboard",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with.",
-  "description": "The Yamaha YC88 Stage Keyboard w/88 Natural Wood Weighted Keys is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up.",
+  "shortDescription": "Stage piano from Yamaha. Pianos, electric pianos and organs for the stage.",
+  "description": "The Yamaha YC88 Stage Keyboard w/88 Natural Wood Weighted Keys is a stage piano from Yamaha. Pianos, electric pianos and organs for the stage. Built to travel to gigs.",
   "metaTitle": "Yamaha YC88 Stage Keyboard w/88 Natural Wood Weighted Keys",
-  "metaDescription": "Portable keyboard from Yamaha. Built-in voices and rhythms to play along with. The Yamaha YC88 Stage Keyboard w/88 Natural Wood Weighted Keys is a portable…",
+  "metaDescription": "Stage piano from Yamaha. Pianos, electric pianos and organs for the stage. The Yamaha YC88 Stage Keyboard w/88 Natural Wood Weighted Keys is a stage piano…",
   "content": [
    {
     "h2": "Yamaha YC88 Stage Keyboard w/88 Natural Wood Weighted Keys Overview",
-    "body": "The Yamaha YC88 Stage Keyboard w/88 Natural Wood Weighted Keys is a portable keyboard from Yamaha. Built-in voices and rhythms to play along with. Easy to move and set up."
+    "body": "The Yamaha YC88 Stage Keyboard w/88 Natural Wood Weighted Keys is a stage piano from Yamaha. Pianos, electric pianos and organs for the stage. Built to travel to gigs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Lots of Sounds",
-      "body": "Built-in voices and rhythms to play along with."
+      "h3": "Performance Sounds",
+      "body": "Pianos, electric pianos and organs for the stage."
      },
      {
-      "h3": "Lightweight",
-      "body": "Easy to move and set up."
+      "h3": "Gig Ready",
+      "body": "Built to travel to gigs."
      },
      {
-      "h3": "Learning Features",
-      "body": "Great for practice and starting out."
+      "h3": "Hands-On Control",
+      "body": "Fast access to sounds during a show."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For beginners, families, schools and entertainers."
+    "body": "For gigging keyboard players and worship teams."
    }
   ],
   "images": [
@@ -34611,40 +34611,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha YDP 166 Digital Piano w/Matching Bench - Black (YDP166B)",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1762,
   "sku": "yamaha-ydp166b-digital-piano-w-matching-bench-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly.",
-  "description": "The Yamaha YDP 166 Digital Piano w/Matching Bench - Black (YDP166B) is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position.",
+  "shortDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano.",
+  "description": "The Yamaha YDP 166 Digital Piano w/Matching Bench - Black (YDP166B) is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance.",
   "metaTitle": "Yamaha YDP 166 Digital Piano w/Matching Bench - Black",
-  "metaDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. The Yamaha YDP 166 Digital Piano w/Matching Bench - Black (YDP166B) is a…",
+  "metaDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. The Yamaha YDP 166 Digital Piano w/Matching Bench - Black (YDP166B) is a piano from…",
   "content": [
    {
     "h2": "Yamaha YDP 166 Digital Piano w/Matching Bench - Black Overview",
-    "body": "The Yamaha YDP 166 Digital Piano w/Matching Bench - Black (YDP166B) is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position."
+    "body": "The Yamaha YDP 166 Digital Piano w/Matching Bench - Black (YDP166B) is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -34656,40 +34656,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha YDP-166 Digital Piano w/Matching Bench - White (YDP166WH)",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1895,
   "sku": "yamaha-ydp166wh-digital-piano-w-matching-bench-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly.",
-  "description": "The Yamaha YDP-166 Digital Piano w/Matching Bench - White (YDP166WH) is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position.",
+  "shortDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano.",
+  "description": "The Yamaha YDP-166 Digital Piano w/Matching Bench - White (YDP166WH) is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance.",
   "metaTitle": "Yamaha YDP-166 Digital Piano w/Matching Bench - White",
-  "metaDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. The Yamaha YDP-166 Digital Piano w/Matching Bench - White (YDP166WH) is a…",
+  "metaDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. The Yamaha YDP-166 Digital Piano w/Matching Bench - White (YDP166WH) is a piano from…",
   "content": [
    {
     "h2": "Yamaha YDP-166 Digital Piano w/Matching Bench - White Overview",
-    "body": "The Yamaha YDP-166 Digital Piano w/Matching Bench - White (YDP166WH) is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position."
+    "body": "The Yamaha YDP-166 Digital Piano w/Matching Bench - White (YDP166WH) is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -34701,40 +34701,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha YDP146B Digital Piano w/Matching Bench - Black",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1545,
   "sku": "yamaha-ydp146b-digital-piano-w-matching-bench-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Black finish.",
-  "description": "The Yamaha YDP146B Digital Piano w/Matching Bench - Black is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish.",
+  "shortDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. Black finish.",
+  "description": "The Yamaha YDP146B Digital Piano w/Matching Bench - Black is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish.",
   "metaTitle": "Yamaha YDP146B Digital Piano w/Matching Bench - Black",
-  "metaDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Black finish. The Yamaha YDP146B Digital Piano w/Matching Bench - Black is a…",
+  "metaDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. Black finish. The Yamaha YDP146B Digital Piano w/Matching Bench - Black is a piano from…",
   "content": [
    {
     "h2": "Yamaha YDP146B Digital Piano w/Matching Bench - Black Overview",
-    "body": "The Yamaha YDP146B Digital Piano w/Matching Bench - Black is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Black finish."
+    "body": "The Yamaha YDP146B Digital Piano w/Matching Bench - Black is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -34746,40 +34746,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha YDP146R Digital Piano w/Matching Bench - Rosewood",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1545,
   "sku": "yamaha-ydp146r-digital-piano-w-matching-bench-rosewood",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Rosewood finish.",
-  "description": "The Yamaha YDP146R Digital Piano w/Matching Bench - Rosewood is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish.",
+  "shortDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. Rosewood finish.",
+  "description": "The Yamaha YDP146R Digital Piano w/Matching Bench - Rosewood is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish.",
   "metaTitle": "Yamaha YDP146R Digital Piano w/Matching Bench - Rosewood",
-  "metaDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Rosewood finish. The Yamaha YDP146R Digital Piano w/Matching Bench - Rosewood…",
+  "metaDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. Rosewood finish. The Yamaha YDP146R Digital Piano w/Matching Bench - Rosewood is a piano…",
   "content": [
    {
     "h2": "Yamaha YDP146R Digital Piano w/Matching Bench - Rosewood Overview",
-    "body": "The Yamaha YDP146R Digital Piano w/Matching Bench - Rosewood is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: Rosewood finish."
+    "body": "The Yamaha YDP146R Digital Piano w/Matching Bench - Rosewood is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: Rosewood finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -34791,40 +34791,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha YDP146WH Digital Piano w/Matching Bench - White",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1661,
   "sku": "yamaha-ydp146wh-digital-piano-w-matching-bench-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. White finish.",
-  "description": "The Yamaha YDP146WH Digital Piano w/Matching Bench - White is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish.",
+  "shortDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. White finish.",
+  "description": "The Yamaha YDP146WH Digital Piano w/Matching Bench - White is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish.",
   "metaTitle": "Yamaha YDP146WH Digital Piano w/Matching Bench - White",
-  "metaDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. White finish. The Yamaha YDP146WH Digital Piano w/Matching Bench - White is a…",
+  "metaDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. White finish. The Yamaha YDP146WH Digital Piano w/Matching Bench - White is a piano from…",
   "content": [
    {
     "h2": "Yamaha YDP146WH Digital Piano w/Matching Bench - White Overview",
-    "body": "The Yamaha YDP146WH Digital Piano w/Matching Bench - White is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position. Key details from the model name: White finish."
+    "body": "The Yamaha YDP146WH Digital Piano w/Matching Bench - White is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -34836,40 +34836,40 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "name": "Yamaha YDP166 Digital Piano w/Matching Bench - Rosewood (YDP166R)",
   "brand": "Yamaha",
   "category": "keys-synths",
-  "subcategory": "Keyboard Stands, Benches & Pedals",
+  "subcategory": "Pianos & Digital Pianos",
   "price": 1762,
   "sku": "yamaha-ydp166r-digital-piano-w-matching-bench-rosewood",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly.",
-  "description": "The Yamaha YDP166 Digital Piano w/Matching Bench - Rosewood (YDP166R) is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position.",
+  "shortDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano.",
+  "description": "The Yamaha YDP166 Digital Piano w/Matching Bench - Rosewood (YDP166R) is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance.",
   "metaTitle": "Yamaha YDP166 Digital Piano w/Matching Bench - Rosewood",
-  "metaDescription": "Keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. The Yamaha YDP166 Digital Piano w/Matching Bench - Rosewood (YDP166R) is a…",
+  "metaDescription": "Piano from Yamaha. A keyboard action designed to feel like a piano. The Yamaha YDP166 Digital Piano w/Matching Bench - Rosewood (YDP166R) is a piano from…",
   "content": [
    {
     "h2": "Yamaha YDP166 Digital Piano w/Matching Bench - Rosewood Overview",
-    "body": "The Yamaha YDP166 Digital Piano w/Matching Bench - Rosewood (YDP166R) is a keyboard accessory from Yamaha. Gets your keyboard or piano set up correctly. Better posture and playing position."
+    "body": "The Yamaha YDP166 Digital Piano w/Matching Bench - Rosewood (YDP166R) is a piano from Yamaha. A keyboard action designed to feel like a piano. Detailed piano tones for practice and performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Proper Setup",
-      "body": "Gets your keyboard or piano set up correctly."
+      "h3": "Piano Feel",
+      "body": "A keyboard action designed to feel like a piano."
      },
      {
-      "h3": "Comfort",
-      "body": "Better posture and playing position."
+      "h3": "Rich Piano Sound",
+      "body": "Detailed piano tones for practice and performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for daily use."
+      "h3": "Home and Studio",
+      "body": "Suited to living rooms, classrooms and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For pianists and keyboard players."
+    "body": "For students, families, teachers and performers."
    }
   ],
   "images": [
@@ -35105,41 +35105,41 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "slug": "kondor-blue-angelbird-cfexpress-type-b-recording-module-black",
   "name": "Kondor Blue Angelbird CFexpress Type B Recording Module (Black)",
   "brand": "Kondor Blue",
-  "category": "keys-synths",
-  "subcategory": "Eurorack & Modular",
+  "category": "computers",
+  "subcategory": "Card Readers & Media",
   "price": 299,
   "sku": "angelbird-cfexpress-type-b-recording-module-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Modular synth module from Kondor Blue. Patch your own signal path with cables.",
-  "description": "The Kondor Blue Angelbird CFexpress Type B Recording Module (Black) is a modular synth module from Kondor Blue. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
+  "shortDescription": "Memory card or reader from Kondor Blue. Speed and capacity as listed in the product name.",
+  "description": "The Kondor Blue Angelbird CFexpress Type B Recording Module (Black) is a memory card or reader from Kondor Blue. Speed and capacity as listed in the product name. Built for professional cameras.",
   "metaTitle": "Kondor Blue Angelbird CFexpress Type B Recording Module",
-  "metaDescription": "Modular synth module from Kondor Blue. Patch your own signal path with cables. The Kondor Blue Angelbird CFexpress Type B Recording Module (Black) is a…",
+  "metaDescription": "Memory card or reader from Kondor Blue. Speed and capacity as listed in the product name. The Kondor Blue Angelbird CFexpress Type B Recording Module…",
   "content": [
    {
     "h2": "Kondor Blue Angelbird CFexpress Type B Recording Module Overview",
-    "body": "The Kondor Blue Angelbird CFexpress Type B Recording Module (Black) is a modular synth module from Kondor Blue. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
+    "body": "The Kondor Blue Angelbird CFexpress Type B Recording Module (Black) is a memory card or reader from Kondor Blue. Speed and capacity as listed in the product name. Built for professional cameras."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Modular Flexibility",
-      "body": "Patch your own signal path with cables."
+      "h3": "Fast Media",
+      "body": "Speed and capacity as listed in the product name."
      },
      {
-      "h3": "Eurorack Format",
-      "body": "Fits standard Eurorack cases where listed."
+      "h3": "Reliable Storage",
+      "body": "Built for professional cameras."
      },
      {
-      "h3": "Experimental Sounds",
-      "body": "Endless sound-design possibilities."
+      "h3": "Fit as Listed",
+      "body": "Check compatibility with your device."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For modular synth builders and sound designers."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -35150,41 +35150,41 @@ export const KEYS_SYNTHS_IMPORT_PRODUCTS = [
   "slug": "dji-rs-5-gimbal-combo-kit-with-ai-tracking-module-and-briefcase-handle",
   "name": "DJI RS 5 Gimbal Combo Kit with AI Tracking Module & Briefcase Handle",
   "brand": "DJI",
-  "category": "keys-synths",
-  "subcategory": "Eurorack & Modular",
+  "category": "video",
+  "subcategory": "Gimbals & Tripods",
   "price": 997,
   "sku": "dji-rs-5-gimbal-combo-kit-with-ai-tracking-module-briefcase-handle",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Modular synth module from DJI. Patch your own signal path with cables.",
-  "description": "The DJI RS 5 Gimbal Combo Kit with AI Tracking Module & Briefcase Handle is a modular synth module from DJI. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
+  "shortDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage.",
+  "description": "The DJI RS 5 Gimbal Combo Kit with AI Tracking Module & Briefcase Handle is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "DJI RS 5 Gimbal Combo Kit with AI Tracking Module &…",
-  "metaDescription": "Modular synth module from DJI. Patch your own signal path with cables. The DJI RS 5 Gimbal Combo Kit with AI Tracking Module & Briefcase Handle is a modular…",
+  "metaDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage. The DJI RS 5 Gimbal Combo Kit with AI Tracking Module & Briefcase Handle is a…",
   "content": [
    {
     "h2": "DJI RS 5 Gimbal Combo Kit with AI Tracking Module & Briefcase Handle Overview",
-    "body": "The DJI RS 5 Gimbal Combo Kit with AI Tracking Module & Briefcase Handle is a modular synth module from DJI. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
+    "body": "The DJI RS 5 Gimbal Combo Kit with AI Tracking Module & Briefcase Handle is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Modular Flexibility",
-      "body": "Patch your own signal path with cables."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Eurorack Format",
-      "body": "Fits standard Eurorack cases where listed."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Experimental Sounds",
-      "body": "Endless sound-design possibilities."
+      "h3": "Pro Support",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For modular synth builders and sound designers."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [

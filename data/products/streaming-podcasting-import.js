@@ -185,41 +185,41 @@ export const STREAMING_PODCASTING_IMPORT_PRODUCTS = [
   "slug": "zoom-p8-podtrak-podcast-studio-recorder",
   "name": "Zoom P8 Podtrak Podcast Studio Recorder",
   "brand": "Zoom",
-  "category": "streaming-podcasting",
-  "subcategory": "Webcams & Streaming Kits",
+  "category": "music-audio",
+  "subcategory": "Recorders & Mixers",
   "price": 759,
   "sku": "zoom-p8-podtrak-podcast-studio-recorder",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Streaming product from Zoom. Supports streaming and presenting.",
-  "description": "The Zoom P8 Podtrak Podcast Studio Recorder is a streaming product from Zoom. Supports streaming and presenting. Quick to install.",
+  "shortDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models.",
+  "description": "The Zoom P8 Podtrak Podcast Studio Recorder is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered.",
   "metaTitle": "Zoom P8 Podtrak Podcast Studio Recorder",
-  "metaDescription": "Streaming product from Zoom. Supports streaming and presenting. The Zoom P8 Podtrak Podcast Studio Recorder is a streaming product from Zoom. Supports…",
+  "metaDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models. The Zoom P8 Podtrak Podcast Studio Recorder is a portable audio…",
   "content": [
    {
     "h2": "Zoom P8 Podtrak Podcast Studio Recorder Overview",
-    "body": "The Zoom P8 Podtrak Podcast Studio Recorder is a streaming product from Zoom. Supports streaming and presenting. Quick to install."
+    "body": "The Zoom P8 Podtrak Podcast Studio Recorder is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Go Live",
-      "body": "Supports streaming and presenting."
+      "h3": "Multitrack Recording",
+      "body": "Record several sources at once on supported models."
      },
      {
-      "h3": "Easy Setup",
-      "body": "Quick to install."
+      "h3": "Field Ready",
+      "body": "Portable and battery powered."
      },
      {
-      "h3": "Professional Look",
-      "body": "Better production value for streams."
+      "h3": "High-Resolution Audio",
+      "body": "Professional-quality files for post-production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For streamers, churches, schools and businesses."
+    "body": "For film sound, podcasts, music and field recording."
    }
   ],
   "images": [
@@ -320,20 +320,20 @@ export const STREAMING_PODCASTING_IMPORT_PRODUCTS = [
   "slug": "panasonic-toughbook-55-mk3-14in-hd-laptop-with-i5-1345u-8gb-512gb-ssd-no-webcam",
   "name": "Panasonic Toughbook 55 Mk3 14\" HD Laptop with i5-1345U, 8GB, 512GB SSD - No Webcam",
   "brand": "Panasonic",
-  "category": "streaming-podcasting",
-  "subcategory": "Webcams & Streaming Kits",
+  "category": "computers",
+  "subcategory": "Laptops & Notebooks",
   "price": 3781,
   "sku": "panasonic-toughbook-55-mk3-14-hd-laptop-with-i5-1345u-8gb-512gb-ssd-no-webcam",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Streaming product from Panasonic. Supports streaming and presenting. 14-inch size, 8GB capacity.",
-  "description": "The Panasonic Toughbook 55 Mk3 14\" HD Laptop with i5-1345U, 8GB, 512GB SSD - No Webcam is a streaming product from Panasonic. Supports streaming and presenting. Quick to install. Key details from the model name: 14-inch size, 8GB capacity, No Webcam finish.",
+  "shortDescription": "Laptop from Panasonic. Processor, memory and storage as listed in the product name. 14-inch size, 8GB capacity.",
+  "description": "The Panasonic Toughbook 55 Mk3 14\" HD Laptop with i5-1345U, 8GB, 512GB SSD - No Webcam is a laptop from Panasonic. Processor, memory and storage as listed in the product name. Take your projects on the road. Key details from the model name: 14-inch size, 8GB capacity, No Webcam finish.",
   "metaTitle": "Panasonic Toughbook 55 Mk3 14\" HD Laptop with i5-1345U,…",
-  "metaDescription": "Streaming product from Panasonic. Supports streaming and presenting. 14-inch size, 8GB capacity. The Panasonic Toughbook 55 Mk3 14\" HD Laptop with i5-1345U,…",
+  "metaDescription": "Laptop from Panasonic. Processor, memory and storage as listed in the product name. 14-inch size, 8GB capacity. The Panasonic Toughbook 55 Mk3 14\" HD Laptop…",
   "content": [
    {
     "h2": "Panasonic Toughbook 55 Mk3 14\" HD Laptop with i5-1345U, 8GB, 512GB SSD - No Webcam Overview",
-    "body": "The Panasonic Toughbook 55 Mk3 14\" HD Laptop with i5-1345U, 8GB, 512GB SSD - No Webcam is a streaming product from Panasonic. Supports streaming and presenting. Quick to install. Key details from the model name: 14-inch size, 8GB capacity, No Webcam finish."
+    "body": "The Panasonic Toughbook 55 Mk3 14\" HD Laptop with i5-1345U, 8GB, 512GB SSD - No Webcam is a laptop from Panasonic. Processor, memory and storage as listed in the product name. Take your projects on the road. Key details from the model name: 14-inch size, 8GB capacity, No Webcam finish."
    },
    {
     "h2": "Key Features",
@@ -343,18 +343,18 @@ export const STREAMING_PODCASTING_IMPORT_PRODUCTS = [
       "body": "14-inch size, 8GB capacity, No Webcam finish."
      },
      {
-      "h3": "Easy Setup",
-      "body": "Quick to install."
+      "h3": "Work Anywhere",
+      "body": "Take your projects on the road."
      },
      {
-      "h3": "Professional Look",
-      "body": "Better production value for streams."
+      "h3": "Modern Connectivity",
+      "body": "Connects to displays and accessories."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For streamers, churches, schools and businesses."
+    "body": "For creators, students and professionals."
    }
   ],
   "images": [
@@ -686,35 +686,35 @@ export const STREAMING_PODCASTING_IMPORT_PRODUCTS = [
   "sku": "magewell-usb-capture-sdi-4k-plus",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Capture and streaming device from Magewell. Bring cameras into a computer or stream.",
-  "description": "The Magewell USB Capture SDI 4K Plus is a capture and streaming device from Magewell. Bring cameras into a computer or stream. Monitor in near real time.",
+  "shortDescription": "Video capture device from Magewell. Bring camera or console video into a computer.",
+  "description": "The Magewell USB Capture SDI 4K Plus is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time.",
   "metaTitle": "Magewell USB Capture SDI 4K Plus",
-  "metaDescription": "Capture and streaming device from Magewell. Bring cameras into a computer or stream. The Magewell USB Capture SDI 4K Plus is a capture and streaming device…",
+  "metaDescription": "Video capture device from Magewell. Bring camera or console video into a computer. The Magewell USB Capture SDI 4K Plus is a video capture device from…",
   "content": [
    {
     "h2": "Magewell USB Capture SDI 4K Plus Overview",
-    "body": "The Magewell USB Capture SDI 4K Plus is a capture and streaming device from Magewell. Bring cameras into a computer or stream. Monitor in near real time."
+    "body": "The Magewell USB Capture SDI 4K Plus is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Get Video In",
-      "body": "Bring cameras into a computer or stream."
+      "h3": "Capture Video",
+      "body": "Bring camera or console video into a computer."
      },
      {
       "h3": "Low Latency",
       "body": "Monitor in near real time."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for live production."
+      "h3": "Software Compatible",
+      "body": "Works with popular streaming and editing apps."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For streamers and broadcasters."
+    "body": "For streaming, recording and video conferencing."
    }
   ],
   "images": [
@@ -776,35 +776,35 @@ export const STREAMING_PODCASTING_IMPORT_PRODUCTS = [
   "sku": "magewell-usb-capture-sdi-plus-one-channel-2k-capture-device",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Capture and streaming device from Magewell. Bring cameras into a computer or stream.",
-  "description": "The Magewell USB Capture SDI Plus, One-Channel 2K Capture Device is a capture and streaming device from Magewell. Bring cameras into a computer or stream. Monitor in near real time.",
+  "shortDescription": "Video capture device from Magewell. Bring camera or console video into a computer.",
+  "description": "The Magewell USB Capture SDI Plus, One-Channel 2K Capture Device is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time.",
   "metaTitle": "Magewell USB Capture SDI Plus, One-Channel 2K Capture Device",
-  "metaDescription": "Capture and streaming device from Magewell. Bring cameras into a computer or stream. The Magewell USB Capture SDI Plus, One-Channel 2K Capture Device is a…",
+  "metaDescription": "Video capture device from Magewell. Bring camera or console video into a computer. The Magewell USB Capture SDI Plus, One-Channel 2K Capture Device is a…",
   "content": [
    {
     "h2": "Magewell USB Capture SDI Plus, One-Channel 2K Capture Device Overview",
-    "body": "The Magewell USB Capture SDI Plus, One-Channel 2K Capture Device is a capture and streaming device from Magewell. Bring cameras into a computer or stream. Monitor in near real time."
+    "body": "The Magewell USB Capture SDI Plus, One-Channel 2K Capture Device is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Get Video In",
-      "body": "Bring cameras into a computer or stream."
+      "h3": "Capture Video",
+      "body": "Bring camera or console video into a computer."
      },
      {
       "h3": "Low Latency",
       "body": "Monitor in near real time."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for live production."
+      "h3": "Software Compatible",
+      "body": "Works with popular streaming and editing apps."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For streamers and broadcasters."
+    "body": "For streaming, recording and video conferencing."
    }
   ],
   "images": [
@@ -1406,35 +1406,35 @@ export const STREAMING_PODCASTING_IMPORT_PRODUCTS = [
   "sku": "magewell-usb-capture-sdi-gen-2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Capture and streaming device from Magewell. Bring cameras into a computer or stream.",
-  "description": "The Magewell USB Capture SDI Gen 2 is a capture and streaming device from Magewell. Bring cameras into a computer or stream. Monitor in near real time.",
+  "shortDescription": "Video capture device from Magewell. Bring camera or console video into a computer.",
+  "description": "The Magewell USB Capture SDI Gen 2 is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time.",
   "metaTitle": "Magewell USB Capture SDI Gen 2",
-  "metaDescription": "Capture and streaming device from Magewell. Bring cameras into a computer or stream. The Magewell USB Capture SDI Gen 2 is a capture and streaming device…",
+  "metaDescription": "Video capture device from Magewell. Bring camera or console video into a computer. The Magewell USB Capture SDI Gen 2 is a video capture device from…",
   "content": [
    {
     "h2": "Magewell USB Capture SDI Gen 2 Overview",
-    "body": "The Magewell USB Capture SDI Gen 2 is a capture and streaming device from Magewell. Bring cameras into a computer or stream. Monitor in near real time."
+    "body": "The Magewell USB Capture SDI Gen 2 is a video capture device from Magewell. Bring camera or console video into a computer. Monitor in near real time."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Get Video In",
-      "body": "Bring cameras into a computer or stream."
+      "h3": "Capture Video",
+      "body": "Bring camera or console video into a computer."
      },
      {
       "h3": "Low Latency",
       "body": "Monitor in near real time."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for live production."
+      "h3": "Software Compatible",
+      "body": "Works with popular streaming and editing apps."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For streamers and broadcasters."
+    "body": "For streaming, recording and video conferencing."
    }
   ],
   "images": [

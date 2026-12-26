@@ -861,19 +861,19 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Warwick RockBass Streamer NT Fretless 4-String - Natural Transparent High Polish",
   "brand": "Warwick",
   "category": "guitars-basses",
-  "subcategory": "Electric Guitars",
+  "subcategory": "Bass Guitars",
   "price": 1519,
   "sku": "warwick-rockbass-streamer-nt-fretless-4-string-natural-transparent-high-polish",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electric guitar from Warwick. Electric pickups cover clean, crunch and high-gain sounds through an amp. 4-string configuration, Natural Transparent High Polish finish.",
-  "description": "The Warwick RockBass Streamer NT Fretless 4-String - Natural Transparent High Polish is an electric guitar from Warwick. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 4-string configuration, Natural Transparent High Polish finish.",
+  "shortDescription": "Bass guitar from Warwick. Delivers the foundation of the band’s groove. 4-string configuration, Natural Transparent High Polish finish.",
+  "description": "The Warwick RockBass Streamer NT Fretless 4-String - Natural Transparent High Polish is a bass guitar from Warwick. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique. Key details from the model name: 4-string configuration, Natural Transparent High Polish finish.",
   "metaTitle": "Warwick RockBass Streamer NT Fretless 4-String - Natural…",
-  "metaDescription": "Electric guitar from Warwick. Electric pickups cover clean, crunch and high-gain sounds through an amp. 4-string configuration, Natural Transparent High…",
+  "metaDescription": "Bass guitar from Warwick. Delivers the foundation of the band’s groove. 4-string configuration, Natural Transparent High Polish finish.",
   "content": [
    {
     "h2": "Warwick RockBass Streamer NT Fretless 4-String - Natural Transparent High Polish Overview",
-    "body": "The Warwick RockBass Streamer NT Fretless 4-String - Natural Transparent High Polish is an electric guitar from Warwick. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 4-string configuration, Natural Transparent High Polish finish."
+    "body": "The Warwick RockBass Streamer NT Fretless 4-String - Natural Transparent High Polish is a bass guitar from Warwick. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique. Key details from the model name: 4-string configuration, Natural Transparent High Polish finish."
    },
    {
     "h2": "Key Features",
@@ -883,18 +883,18 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
       "body": "4-string configuration, Natural Transparent High Polish finish."
      },
      {
-      "h3": "Fast Playability",
-      "body": "A neck designed for comfortable chords and lead playing."
+      "h3": "Playable Neck",
+      "body": "Comfortable for fingerstyle, pick and slap technique."
      },
      {
-      "h3": "Stage Ready",
-      "body": "Built for rehearsals, gigs and recording."
+      "h3": "Gig Ready",
+      "body": "Plugs into a bass amp, DI or interface."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rock, blues, pop, metal and jazz players at every level."
+    "body": "For band players, students, session work and recording."
    }
   ],
   "images": [
@@ -996,40 +996,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "ESP LTD Surveyor 204 - Red Burst",
   "brand": "ESP",
   "category": "guitars-basses",
-  "subcategory": "Electric Guitars",
+  "subcategory": "Bass Guitars",
   "price": 882,
   "sku": "esp-ltd-surveyor-204-red-burst",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electric guitar from ESP. Electric pickups cover clean, crunch and high-gain sounds through an amp. Red Burst finish.",
-  "description": "The ESP LTD Surveyor 204 - Red Burst is an electric guitar from ESP. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: Red Burst finish.",
+  "shortDescription": "Bass guitar from ESP. Delivers the foundation of the band’s groove. Red Burst finish.",
+  "description": "The ESP LTD Surveyor 204 - Red Burst is a bass guitar from ESP. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique. Key details from the model name: Red Burst finish.",
   "metaTitle": "ESP LTD Surveyor 204 - Red Burst",
-  "metaDescription": "Electric guitar from ESP. Electric pickups cover clean, crunch and high-gain sounds through an amp. Red Burst finish. The ESP LTD Surveyor 204 - Red Burst…",
+  "metaDescription": "Bass guitar from ESP. Delivers the foundation of the band’s groove. Red Burst finish. The ESP LTD Surveyor 204 - Red Burst is a bass guitar from ESP.…",
   "content": [
    {
     "h2": "ESP LTD Surveyor 204 - Red Burst Overview",
-    "body": "The ESP LTD Surveyor 204 - Red Burst is an electric guitar from ESP. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: Red Burst finish."
+    "body": "The ESP LTD Surveyor 204 - Red Burst is a bass guitar from ESP. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique. Key details from the model name: Red Burst finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Versatile Pickups",
-      "body": "Electric pickups cover clean, crunch and high-gain sounds through an amp."
+      "h3": "Solid Low End",
+      "body": "Delivers the foundation of the band’s groove."
      },
      {
-      "h3": "Fast Playability",
-      "body": "A neck designed for comfortable chords and lead playing."
+      "h3": "Playable Neck",
+      "body": "Comfortable for fingerstyle, pick and slap technique."
      },
      {
-      "h3": "Stage Ready",
-      "body": "Built for rehearsals, gigs and recording."
+      "h3": "Gig Ready",
+      "body": "Plugs into a bass amp, DI or interface."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rock, blues, pop, metal and jazz players at every level."
+    "body": "For band players, students, session work and recording."
    }
   ],
   "images": [
@@ -1536,19 +1536,19 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez SR1350B Premium Bass w/ Bag - Dual Mocha Burst Flat",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Electric Guitars",
+  "subcategory": "Bass Guitars",
   "price": 2421,
   "sku": "ibanez-sr1350b-premium-bass-w-bag-dual-mocha-burst-flat",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electric guitar from Ibanez. Electric pickups cover clean, crunch and high-gain sounds through an amp. Gig bag included, Dual Mocha Burst Flat finish.",
-  "description": "The Ibanez SR1350B Premium Bass w/ Bag - Dual Mocha Burst Flat is an electric guitar from Ibanez. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: gig bag included, Dual Mocha Burst Flat finish.",
+  "shortDescription": "Bass guitar from Ibanez. Delivers the foundation of the band’s groove. Gig bag included, Dual Mocha Burst Flat finish.",
+  "description": "The Ibanez SR1350B Premium Bass w/ Bag - Dual Mocha Burst Flat is a bass guitar from Ibanez. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique. Key details from the model name: gig bag included, Dual Mocha Burst Flat finish.",
   "metaTitle": "Ibanez SR1350B Premium Bass w/ Bag - Dual Mocha Burst Flat",
-  "metaDescription": "Electric guitar from Ibanez. Electric pickups cover clean, crunch and high-gain sounds through an amp. Gig bag included, Dual Mocha Burst Flat finish.",
+  "metaDescription": "Bass guitar from Ibanez. Delivers the foundation of the band’s groove. Gig bag included, Dual Mocha Burst Flat finish. The Ibanez SR1350B Premium Bass w/…",
   "content": [
    {
     "h2": "Ibanez SR1350B Premium Bass w/ Bag - Dual Mocha Burst Flat Overview",
-    "body": "The Ibanez SR1350B Premium Bass w/ Bag - Dual Mocha Burst Flat is an electric guitar from Ibanez. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: gig bag included, Dual Mocha Burst Flat finish."
+    "body": "The Ibanez SR1350B Premium Bass w/ Bag - Dual Mocha Burst Flat is a bass guitar from Ibanez. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique. Key details from the model name: gig bag included, Dual Mocha Burst Flat finish."
    },
    {
     "h2": "Key Features",
@@ -1558,18 +1558,18 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
       "body": "Gig bag included, Dual Mocha Burst Flat finish."
      },
      {
-      "h3": "Fast Playability",
-      "body": "A neck designed for comfortable chords and lead playing."
+      "h3": "Playable Neck",
+      "body": "Comfortable for fingerstyle, pick and slap technique."
      },
      {
-      "h3": "Stage Ready",
-      "body": "Built for rehearsals, gigs and recording."
+      "h3": "Gig Ready",
+      "body": "Plugs into a bass amp, DI or interface."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rock, blues, pop, metal and jazz players at every level."
+    "body": "For band players, students, session work and recording."
    }
   ],
   "images": [
@@ -4011,40 +4011,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Augustine Classical Guitar Strings - High Tension",
   "brand": "Augustine",
   "category": "guitars-basses",
-  "subcategory": "Classical & Nylon Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 22,
   "sku": "augustine-classical-guitar-strings-high-tension",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. High Tension finish.",
-  "description": "The Augustine Classical Guitar Strings - High Tension is a classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: High Tension finish.",
+  "shortDescription": "Guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. High Tension finish.",
+  "description": "The Augustine Classical Guitar Strings - High Tension is a guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: High Tension finish.",
   "metaTitle": "Augustine Classical Guitar Strings - High Tension",
-  "metaDescription": "Classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. High Tension finish.",
+  "metaDescription": "Guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. High Tension finish. The Augustine Classical Guitar Strings - High…",
   "content": [
    {
     "h2": "Augustine Classical Guitar Strings - High Tension Overview",
-    "body": "The Augustine Classical Guitar Strings - High Tension is a classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: High Tension finish."
+    "body": "The Augustine Classical Guitar Strings - High Tension is a guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: High Tension finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Warm Nylon Tone",
-      "body": "Nylon strings give the soft, rounded sound of classical and Latin music."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Wide Classical Neck",
-      "body": "A traditional neck profile for fingerstyle technique."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Gentle on Fingers",
-      "body": "Nylon strings are easier on beginners’ fingertips."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For classical students, flamenco and bossa players, and teachers."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -4056,40 +4056,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Augustine Classical Guitar Strings - Low Tension",
   "brand": "Augustine",
   "category": "guitars-basses",
-  "subcategory": "Classical & Nylon Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 19.42,
   "sku": "augustine-classical-guitar-strings-low-tension",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. Low Tension finish.",
-  "description": "The Augustine Classical Guitar Strings - Low Tension is a classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: Low Tension finish.",
+  "shortDescription": "Guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. Low Tension finish.",
+  "description": "The Augustine Classical Guitar Strings - Low Tension is a guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: Low Tension finish.",
   "metaTitle": "Augustine Classical Guitar Strings - Low Tension",
-  "metaDescription": "Classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. Low Tension finish.",
+  "metaDescription": "Guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. Low Tension finish. The Augustine Classical Guitar Strings - Low…",
   "content": [
    {
     "h2": "Augustine Classical Guitar Strings - Low Tension Overview",
-    "body": "The Augustine Classical Guitar Strings - Low Tension is a classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: Low Tension finish."
+    "body": "The Augustine Classical Guitar Strings - Low Tension is a guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: Low Tension finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Warm Nylon Tone",
-      "body": "Nylon strings give the soft, rounded sound of classical and Latin music."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Wide Classical Neck",
-      "body": "A traditional neck profile for fingerstyle technique."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Gentle on Fingers",
-      "body": "Nylon strings are easier on beginners’ fingertips."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For classical students, flamenco and bossa players, and teachers."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -4101,40 +4101,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Augustine Classical Guitar Strings - Medium Tension",
   "brand": "Augustine",
   "category": "guitars-basses",
-  "subcategory": "Classical & Nylon Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 22,
   "sku": "augustine-classical-guitar-strings-medium-tension",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. Medium Tension finish.",
-  "description": "The Augustine Classical Guitar Strings - Medium Tension is a classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: Medium Tension finish.",
+  "shortDescription": "Guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. Medium Tension finish.",
+  "description": "The Augustine Classical Guitar Strings - Medium Tension is a guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: Medium Tension finish.",
   "metaTitle": "Augustine Classical Guitar Strings - Medium Tension",
-  "metaDescription": "Classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. Medium Tension finish.",
+  "metaDescription": "Guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. Medium Tension finish. The Augustine Classical Guitar Strings -…",
   "content": [
    {
     "h2": "Augustine Classical Guitar Strings - Medium Tension Overview",
-    "body": "The Augustine Classical Guitar Strings - Medium Tension is a classical guitar from Augustine. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: Medium Tension finish."
+    "body": "The Augustine Classical Guitar Strings - Medium Tension is a guitar accessory from Augustine. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: Medium Tension finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Warm Nylon Tone",
-      "body": "Nylon strings give the soft, rounded sound of classical and Latin music."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Wide Classical Neck",
-      "body": "A traditional neck profile for fingerstyle technique."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Gentle on Fingers",
-      "body": "Nylon strings are easier on beginners’ fingertips."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For classical students, flamenco and bossa players, and teachers."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -10716,40 +10716,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Daddario D'Addario Acoustic Bass String Set - Long Scale 45-100 (EPBB170)",
   "brand": "Daddario",
   "category": "guitars-basses",
-  "subcategory": "Bass Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 75,
   "sku": "daddario-phosphor-bronze-acoustic-bass-string-set-long-scale-45-100-epbb170",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Bass guitar from Daddario. Delivers the foundation of the band’s groove.",
-  "description": "The Daddario D'Addario Acoustic Bass String Set - Long Scale 45-100 (EPBB170) is a bass guitar from Daddario. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique.",
+  "shortDescription": "Guitar accessory from Daddario. Keeps your instrument sounding and playing at its best.",
+  "description": "The Daddario D'Addario Acoustic Bass String Set - Long Scale 45-100 (EPBB170) is a guitar accessory from Daddario. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Daddario D'Addario Acoustic Bass String Set - Long Scale…",
-  "metaDescription": "Bass guitar from Daddario. Delivers the foundation of the band’s groove. The Daddario D'Addario Acoustic Bass String Set - Long Scale 45-100 (EPBB170) is a…",
+  "metaDescription": "Guitar accessory from Daddario. Keeps your instrument sounding and playing at its best. The Daddario D'Addario Acoustic Bass String Set - Long Scale 45-100…",
   "content": [
    {
     "h2": "Daddario D'Addario Acoustic Bass String Set - Long Scale 45-100 Overview",
-    "body": "The Daddario D'Addario Acoustic Bass String Set - Long Scale 45-100 (EPBB170) is a bass guitar from Daddario. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique."
+    "body": "The Daddario D'Addario Acoustic Bass String Set - Long Scale 45-100 (EPBB170) is a guitar accessory from Daddario. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Solid Low End",
-      "body": "Delivers the foundation of the band’s groove."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Playable Neck",
-      "body": "Comfortable for fingerstyle, pick and slap technique."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Gig Ready",
-      "body": "Plugs into a bass amp, DI or interface."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For band players, students, session work and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -17961,40 +17961,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Gator GTSA-GTRDREAD ATA Dreadnaught Guitar Case w/TSA Latches",
   "brand": "Gator",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Guitar Cases & Gig Bags",
   "price": 273,
   "sku": "gator-ata-molded-dreadnaught-guitar-case-w-tsa-latches",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Gator. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Gator GTSA-GTRDREAD ATA Dreadnaught Guitar Case w/TSA Latches is an acoustic guitar from Gator. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar case from Gator. Shields your instrument from knocks, dust and weather in transit.",
+  "description": "The Gator GTSA-GTRDREAD ATA Dreadnaught Guitar Case w/TSA Latches is a guitar case from Gator. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig.",
   "metaTitle": "Gator GTSA-GTRDREAD ATA Dreadnaught Guitar Case w/TSA…",
-  "metaDescription": "Acoustic guitar from Gator. Steel strings and a resonant wooden body for full, projecting sound. The Gator GTSA-GTRDREAD ATA Dreadnaught Guitar Case w/TSA…",
+  "metaDescription": "Guitar case from Gator. Shields your instrument from knocks, dust and weather in transit. The Gator GTSA-GTRDREAD ATA Dreadnaught Guitar Case w/TSA Latches…",
   "content": [
    {
     "h2": "Gator GTSA-GTRDREAD ATA Dreadnaught Guitar Case w/TSA Latches Overview",
-    "body": "The Gator GTSA-GTRDREAD ATA Dreadnaught Guitar Case w/TSA Latches is an acoustic guitar from Gator. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Gator GTSA-GTRDREAD ATA Dreadnaught Guitar Case w/TSA Latches is a guitar case from Gator. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Protection",
+      "body": "Shields your instrument from knocks, dust and weather in transit."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps make it easy to get to the gig."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Proper Fit",
+      "body": "Made for the guitar shape listed in the name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging players, students and touring musicians."
    }
   ],
   "images": [
@@ -23361,40 +23361,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez AAM54CEOPN Electric Acoustic Guitar - Open Pore Natural",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 521,
   "sku": "ibanez-aam54ceopn-electric-acoustic-guitar-open-pore-natural",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Open Pore Natural finish.",
-  "description": "The Ibanez AAM54CEOPN Electric Acoustic Guitar - Open Pore Natural is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Open Pore Natural finish.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Open Pore Natural finish.",
+  "description": "The Ibanez AAM54CEOPN Electric Acoustic Guitar - Open Pore Natural is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Open Pore Natural finish.",
   "metaTitle": "Ibanez AAM54CEOPN Electric Acoustic Guitar - Open Pore…",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Open Pore Natural finish.",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Open Pore Natural finish.",
   "content": [
    {
     "h2": "Ibanez AAM54CEOPN Electric Acoustic Guitar - Open Pore Natural Overview",
-    "body": "The Ibanez AAM54CEOPN Electric Acoustic Guitar - Open Pore Natural is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Open Pore Natural finish."
+    "body": "The Ibanez AAM54CEOPN Electric Acoustic Guitar - Open Pore Natural is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Open Pore Natural finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -23406,40 +23406,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez AAM70CETBN Electric Acoustic Guitar - Transparent Charcoal Burst Low Gloss Top / Natural Open pore Back and Sides",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 597,
   "sku": "ibanez-aam70cetbn-electric-acoustic-guitar-transparent-charcoal-burst-low-gloss-top-natural-open-pore-back-and-sides",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Ibanez AAM70CETBN Electric Acoustic Guitar - Transparent Charcoal Burst Low Gloss Top / Natural Open pore Back and Sides is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface.",
+  "description": "The Ibanez AAM70CETBN Electric Acoustic Guitar - Transparent Charcoal Burst Low Gloss Top / Natural Open pore Back and Sides is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged.",
   "metaTitle": "Ibanez AAM70CETBN Electric Acoustic Guitar - Transparent…",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. The Ibanez AAM70CETBN Electric Acoustic Guitar -…",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. The Ibanez AAM70CETBN Electric Acoustic Guitar…",
   "content": [
    {
     "h2": "Ibanez AAM70CETBN Electric Acoustic Guitar - Transparent Charcoal Burst Low Gloss Top / Natural Open pore Back and Sides Overview",
-    "body": "The Ibanez AAM70CETBN Electric Acoustic Guitar - Transparent Charcoal Burst Low Gloss Top / Natural Open pore Back and Sides is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Ibanez AAM70CETBN Electric Acoustic Guitar - Transparent Charcoal Burst Low Gloss Top / Natural Open pore Back and Sides is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -23496,40 +23496,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez AE100BUF Electric Acoustic Guitar - Burgundy Flat",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 616,
   "sku": "ibanez-ae100buf-electric-acoustic-guitar-burgundy-flat",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Burgundy Flat finish.",
-  "description": "The Ibanez AE100BUF Electric Acoustic Guitar - Burgundy Flat is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Burgundy Flat finish.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Burgundy Flat finish.",
+  "description": "The Ibanez AE100BUF Electric Acoustic Guitar - Burgundy Flat is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Burgundy Flat finish.",
   "metaTitle": "Ibanez AE100BUF Electric Acoustic Guitar - Burgundy Flat",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Burgundy Flat finish. The Ibanez AE100BUF Electric…",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Burgundy Flat finish.",
   "content": [
    {
     "h2": "Ibanez AE100BUF Electric Acoustic Guitar - Burgundy Flat Overview",
-    "body": "The Ibanez AE100BUF Electric Acoustic Guitar - Burgundy Flat is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Burgundy Flat finish."
+    "body": "The Ibanez AE100BUF Electric Acoustic Guitar - Burgundy Flat is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Burgundy Flat finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -23541,40 +23541,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez AE100DBF Electric Acoustic Guitar - Dark Tide Blue Flat",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 573,
   "sku": "ibanez-ae100dbf-electric-acoustic-guitar-dark-tide-blue-flat",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Dark Tide Blue Flat finish.",
-  "description": "The Ibanez AE100DBF Electric Acoustic Guitar - Dark Tide Blue Flat is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Dark Tide Blue Flat finish.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Dark Tide Blue Flat finish.",
+  "description": "The Ibanez AE100DBF Electric Acoustic Guitar - Dark Tide Blue Flat is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Dark Tide Blue Flat finish.",
   "metaTitle": "Ibanez AE100DBF Electric Acoustic Guitar - Dark Tide Blue…",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Dark Tide Blue Flat finish.",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Dark Tide Blue Flat finish.",
   "content": [
    {
     "h2": "Ibanez AE100DBF Electric Acoustic Guitar - Dark Tide Blue Flat Overview",
-    "body": "The Ibanez AE100DBF Electric Acoustic Guitar - Dark Tide Blue Flat is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Dark Tide Blue Flat finish."
+    "body": "The Ibanez AE100DBF Electric Acoustic Guitar - Dark Tide Blue Flat is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Dark Tide Blue Flat finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -23586,40 +23586,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez AE140WKH Electric Acoustic Guitar - Weathered Black",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 616,
   "sku": "ibanez-ae140wkh-electric-acoustic-guitar-weathered-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Weathered Black finish.",
-  "description": "The Ibanez AE140WKH Electric Acoustic Guitar - Weathered Black is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Weathered Black finish.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Weathered Black finish.",
+  "description": "The Ibanez AE140WKH Electric Acoustic Guitar - Weathered Black is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Weathered Black finish.",
   "metaTitle": "Ibanez AE140WKH Electric Acoustic Guitar - Weathered Black",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Weathered Black finish.",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Weathered Black finish.",
   "content": [
    {
     "h2": "Ibanez AE140WKH Electric Acoustic Guitar - Weathered Black Overview",
-    "body": "The Ibanez AE140WKH Electric Acoustic Guitar - Weathered Black is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Weathered Black finish."
+    "body": "The Ibanez AE140WKH Electric Acoustic Guitar - Weathered Black is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Weathered Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -23811,40 +23811,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez AE340FMHMHS Electric Acoustic Guitar - Mahogany Sunburst High Gloss",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 1310,
   "sku": "ibanez-ae340fmhmhs-electric-acoustic-guitar-mahogany-sunburst-high-gloss",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Mahogany Sunburst High Gloss finish.",
-  "description": "The Ibanez AE340FMHMHS Electric Acoustic Guitar - Mahogany Sunburst High Gloss is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Mahogany Sunburst High Gloss finish.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Mahogany Sunburst High Gloss finish.",
+  "description": "The Ibanez AE340FMHMHS Electric Acoustic Guitar - Mahogany Sunburst High Gloss is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Mahogany Sunburst High Gloss finish.",
   "metaTitle": "Ibanez AE340FMHMHS Electric Acoustic Guitar - Mahogany…",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Mahogany Sunburst High Gloss finish.",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Mahogany Sunburst High Gloss finish.",
   "content": [
    {
     "h2": "Ibanez AE340FMHMHS Electric Acoustic Guitar - Mahogany Sunburst High Gloss Overview",
-    "body": "The Ibanez AE340FMHMHS Electric Acoustic Guitar - Mahogany Sunburst High Gloss is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Mahogany Sunburst High Gloss finish."
+    "body": "The Ibanez AE340FMHMHS Electric Acoustic Guitar - Mahogany Sunburst High Gloss is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Mahogany Sunburst High Gloss finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -23856,40 +23856,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez AE390NTA Electric Acoustic Guitar - Natural High Gloss Top / Aqua Blue High Gloss Back and Sides",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 1424,
   "sku": "ibanez-ae390nta-electric-acoustic-guitar-natural-high-gloss-top-aqua-blue-high-gloss-back-and-sides",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Ibanez AE390NTA Electric Acoustic Guitar - Natural High Gloss Top / Aqua Blue High Gloss Back and Sides is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface.",
+  "description": "The Ibanez AE390NTA Electric Acoustic Guitar - Natural High Gloss Top / Aqua Blue High Gloss Back and Sides is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged.",
   "metaTitle": "Ibanez AE390NTA Electric Acoustic Guitar - Natural High…",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. The Ibanez AE390NTA Electric Acoustic Guitar - Natural…",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. The Ibanez AE390NTA Electric Acoustic Guitar -…",
   "content": [
    {
     "h2": "Ibanez AE390NTA Electric Acoustic Guitar - Natural High Gloss Top / Aqua Blue High Gloss Back and Sides Overview",
-    "body": "The Ibanez AE390NTA Electric Acoustic Guitar - Natural High Gloss Top / Aqua Blue High Gloss Back and Sides is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Ibanez AE390NTA Electric Acoustic Guitar - Natural High Gloss Top / Aqua Blue High Gloss Back and Sides is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -24891,40 +24891,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez AW247CEWKH Electric Acoustic Guitar - Weathered Black Open Pore",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 806,
   "sku": "ibanez-aw247cewkh-electric-acoustic-guitar-weathered-black-open-pore",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Weathered Black Open Pore finish.",
-  "description": "The Ibanez AW247CEWKH Electric Acoustic Guitar - Weathered Black Open Pore is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Weathered Black Open Pore finish.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Weathered Black Open Pore finish.",
+  "description": "The Ibanez AW247CEWKH Electric Acoustic Guitar - Weathered Black Open Pore is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Weathered Black Open Pore finish.",
   "metaTitle": "Ibanez AW247CEWKH Electric Acoustic Guitar - Weathered…",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Weathered Black Open Pore finish.",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Weathered Black Open Pore finish.",
   "content": [
    {
     "h2": "Ibanez AW247CEWKH Electric Acoustic Guitar - Weathered Black Open Pore Overview",
-    "body": "The Ibanez AW247CEWKH Electric Acoustic Guitar - Weathered Black Open Pore is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Weathered Black Open Pore finish."
+    "body": "The Ibanez AW247CEWKH Electric Acoustic Guitar - Weathered Black Open Pore is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Weathered Black Open Pore finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -26196,40 +26196,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez PF16MWCEOPN Electric Acoustic Guitar - Open Pore Natural",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 455,
   "sku": "ibanez-pf16mwceopn-electric-acoustic-guitar-open-pore-natural",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Open Pore Natural finish.",
-  "description": "The Ibanez PF16MWCEOPN Electric Acoustic Guitar - Open Pore Natural is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Open Pore Natural finish.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Open Pore Natural finish.",
+  "description": "The Ibanez PF16MWCEOPN Electric Acoustic Guitar - Open Pore Natural is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Open Pore Natural finish.",
   "metaTitle": "Ibanez PF16MWCEOPN Electric Acoustic Guitar - Open Pore…",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Open Pore Natural finish.",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Open Pore Natural finish.",
   "content": [
    {
     "h2": "Ibanez PF16MWCEOPN Electric Acoustic Guitar - Open Pore Natural Overview",
-    "body": "The Ibanez PF16MWCEOPN Electric Acoustic Guitar - Open Pore Natural is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Open Pore Natural finish."
+    "body": "The Ibanez PF16MWCEOPN Electric Acoustic Guitar - Open Pore Natural is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Open Pore Natural finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -26241,40 +26241,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez PF16MWCEWK Electric Acoustic Guitar - Weathered Black Open Pore",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 455,
   "sku": "ibanez-pf16mwcewk-electric-acoustic-guitar-weathered-black-open-pore",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Weathered Black Open Pore finish.",
-  "description": "The Ibanez PF16MWCEWK Electric Acoustic Guitar - Weathered Black Open Pore is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Weathered Black Open Pore finish.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Weathered Black Open Pore finish.",
+  "description": "The Ibanez PF16MWCEWK Electric Acoustic Guitar - Weathered Black Open Pore is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Weathered Black Open Pore finish.",
   "metaTitle": "Ibanez PF16MWCEWK Electric Acoustic Guitar - Weathered…",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Weathered Black Open Pore finish.",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Weathered Black Open Pore finish.",
   "content": [
    {
     "h2": "Ibanez PF16MWCEWK Electric Acoustic Guitar - Weathered Black Open Pore Overview",
-    "body": "The Ibanez PF16MWCEWK Electric Acoustic Guitar - Weathered Black Open Pore is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Weathered Black Open Pore finish."
+    "body": "The Ibanez PF16MWCEWK Electric Acoustic Guitar - Weathered Black Open Pore is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Weathered Black Open Pore finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -26286,40 +26286,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Ibanez PF16WCENT Electric Acoustic Guitar - Natural High Gloss",
   "brand": "Ibanez",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Acoustic-Electric Guitars",
   "price": 455,
   "sku": "ibanez-pf16wcent-electric-acoustic-guitar-natural-high-gloss",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Natural High Gloss finish.",
-  "description": "The Ibanez PF16WCENT Electric Acoustic Guitar - Natural High Gloss is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Natural High Gloss finish.",
+  "shortDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Natural High Gloss finish.",
+  "description": "The Ibanez PF16WCENT Electric Acoustic Guitar - Natural High Gloss is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Natural High Gloss finish.",
   "metaTitle": "Ibanez PF16WCENT Electric Acoustic Guitar - Natural High…",
-  "metaDescription": "Acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. Natural High Gloss finish.",
+  "metaDescription": "Acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Natural High Gloss finish.",
   "content": [
    {
     "h2": "Ibanez PF16WCENT Electric Acoustic Guitar - Natural High Gloss Overview",
-    "body": "The Ibanez PF16WCENT Electric Acoustic Guitar - Natural High Gloss is an acoustic guitar from Ibanez. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Natural High Gloss finish."
+    "body": "The Ibanez PF16WCENT Electric Acoustic Guitar - Natural High Gloss is an acoustic-electric guitar from Ibanez. Onboard pickup and preamp let you play through an amp, PA or interface. Keeps the natural tone of an acoustic body when played unplugged. Key details from the model name: Natural High Gloss finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Plug-In Ready",
+      "body": "Onboard pickup and preamp let you play through an amp, PA or interface."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Acoustic Voice",
+      "body": "Keeps the natural tone of an acoustic body when played unplugged."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Stage and Studio",
+      "body": "Equally at home on stage, in rehearsal and when recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging musicians, worship teams, buskers and home recording."
    }
   ],
   "images": [
@@ -30516,40 +30516,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Mammoth MAM BACK PACK Padded Backpack",
   "brand": "Mammoth",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Guitar Cases & Gig Bags",
   "price": 35,
   "sku": "mammoth-mam-back-pack",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Mammoth. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Mammoth MAM BACK PACK Padded Backpack is an acoustic guitar from Mammoth. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar case from Mammoth. Shields your instrument from knocks, dust and weather in transit.",
+  "description": "The Mammoth MAM BACK PACK Padded Backpack is a guitar case from Mammoth. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig.",
   "metaTitle": "Mammoth MAM BACK PACK Padded Backpack",
-  "metaDescription": "Acoustic guitar from Mammoth. Steel strings and a resonant wooden body for full, projecting sound. The Mammoth MAM BACK PACK Padded Backpack is an acoustic…",
+  "metaDescription": "Guitar case from Mammoth. Shields your instrument from knocks, dust and weather in transit. The Mammoth MAM BACK PACK Padded Backpack is a guitar case from…",
   "content": [
    {
     "h2": "Mammoth MAM BACK PACK Padded Backpack Overview",
-    "body": "The Mammoth MAM BACK PACK Padded Backpack is an acoustic guitar from Mammoth. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Mammoth MAM BACK PACK Padded Backpack is a guitar case from Mammoth. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Protection",
+      "body": "Shields your instrument from knocks, dust and weather in transit."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps make it easy to get to the gig."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Proper Fit",
+      "body": "Made for the guitar shape listed in the name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging players, students and touring musicians."
    }
   ],
   "images": [
@@ -31821,40 +31821,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 11-52 Custom Light (MA535T)",
   "brand": "Martin",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 22,
   "sku": "martin-authentic-acoustic-lifespan-2-0-92-8-phosphor-bronze-11-52-custom-light",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 11-52 Custom Light (MA535T) is an acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Martin. Keeps your instrument sounding and playing at its best.",
+  "description": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 11-52 Custom Light (MA535T) is a guitar accessory from Martin. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor…",
-  "metaDescription": "Acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound. The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor…",
+  "metaDescription": "Guitar accessory from Martin. Keeps your instrument sounding and playing at its best. The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze -…",
   "content": [
    {
     "h2": "Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 11-52 Custom Light Overview",
-    "body": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 11-52 Custom Light (MA535T) is an acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 11-52 Custom Light (MA535T) is a guitar accessory from Martin. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -31866,40 +31866,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 12-54 Light (MA540T)",
   "brand": "Martin",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 22,
   "sku": "martin-authentic-acoustic-lifespan-2-0-92-8-phosphor-bronze-12-54-light",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 12-54 Light (MA540T) is an acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Martin. Keeps your instrument sounding and playing at its best.",
+  "description": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 12-54 Light (MA540T) is a guitar accessory from Martin. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor…",
-  "metaDescription": "Acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound. The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor…",
+  "metaDescription": "Guitar accessory from Martin. Keeps your instrument sounding and playing at its best. The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze -…",
   "content": [
    {
     "h2": "Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 12-54 Light Overview",
-    "body": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 12-54 Light (MA540T) is an acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 12-54 Light (MA540T) is a guitar accessory from Martin. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -31911,40 +31911,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 13-56 Medium (MA550T)",
   "brand": "Martin",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 22,
   "sku": "martin-authentic-acoustic-lifespan-2-0-92-8-phosphor-bronze-13-56-medium",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 13-56 Medium (MA550T) is an acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Martin. Keeps your instrument sounding and playing at its best.",
+  "description": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 13-56 Medium (MA550T) is a guitar accessory from Martin. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor…",
-  "metaDescription": "Acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound. The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor…",
+  "metaDescription": "Guitar accessory from Martin. Keeps your instrument sounding and playing at its best. The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze -…",
   "content": [
    {
     "h2": "Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 13-56 Medium Overview",
-    "body": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 13-56 Medium (MA550T) is an acoustic guitar from Martin. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Martin Authentic Acoustic LifeSPan 2.0 92/8 Phosphor Bronze - 13-56 Medium (MA550T) is a guitar accessory from Martin. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -36591,40 +36591,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Mono M80 Tick V2 Accessory Case - Black",
   "brand": "Mono",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Guitar Cases & Gig Bags",
   "price": 101,
   "sku": "mono-m80-tick-guitar-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Mono. Steel strings and a resonant wooden body for full, projecting sound. Black finish.",
-  "description": "The Mono M80 Tick V2 Accessory Case - Black is an acoustic guitar from Mono. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Black finish.",
+  "shortDescription": "Guitar case from Mono. Shields your instrument from knocks, dust and weather in transit. Black finish.",
+  "description": "The Mono M80 Tick V2 Accessory Case - Black is a guitar case from Mono. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Black finish.",
   "metaTitle": "Mono M80 Tick V2 Accessory Case - Black",
-  "metaDescription": "Acoustic guitar from Mono. Steel strings and a resonant wooden body for full, projecting sound. Black finish. The Mono M80 Tick V2 Accessory Case - Black is…",
+  "metaDescription": "Guitar case from Mono. Shields your instrument from knocks, dust and weather in transit. Black finish. The Mono M80 Tick V2 Accessory Case - Black is a…",
   "content": [
    {
     "h2": "Mono M80 Tick V2 Accessory Case - Black Overview",
-    "body": "The Mono M80 Tick V2 Accessory Case - Black is an acoustic guitar from Mono. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Black finish."
+    "body": "The Mono M80 Tick V2 Accessory Case - Black is a guitar case from Mono. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Protection",
+      "body": "Shields your instrument from knocks, dust and weather in transit."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps make it easy to get to the gig."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Proper Fit",
+      "body": "Made for the guitar shape listed in the name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging players, students and touring musicians."
    }
   ],
   "images": [
@@ -36906,40 +36906,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Rotosound RCL4 Black/Silver Classical Guitar Strings",
   "brand": "Rotosound",
   "category": "guitars-basses",
-  "subcategory": "Classical & Nylon Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 32,
   "sku": "rotosound-rcl4",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Classical guitar from Rotosound. Nylon strings give the soft, rounded sound of classical and Latin music.",
-  "description": "The Rotosound RCL4 Black/Silver Classical Guitar Strings is a classical guitar from Rotosound. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique.",
+  "shortDescription": "Guitar accessory from Rotosound. Keeps your instrument sounding and playing at its best.",
+  "description": "The Rotosound RCL4 Black/Silver Classical Guitar Strings is a guitar accessory from Rotosound. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Rotosound RCL4 Black/Silver Classical Guitar Strings",
-  "metaDescription": "Classical guitar from Rotosound. Nylon strings give the soft, rounded sound of classical and Latin music. The Rotosound RCL4 Black/Silver Classical Guitar…",
+  "metaDescription": "Guitar accessory from Rotosound. Keeps your instrument sounding and playing at its best. The Rotosound RCL4 Black/Silver Classical Guitar Strings is a…",
   "content": [
    {
     "h2": "Rotosound RCL4 Black/Silver Classical Guitar Strings Overview",
-    "body": "The Rotosound RCL4 Black/Silver Classical Guitar Strings is a classical guitar from Rotosound. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique."
+    "body": "The Rotosound RCL4 Black/Silver Classical Guitar Strings is a guitar accessory from Rotosound. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Warm Nylon Tone",
-      "body": "Nylon strings give the soft, rounded sound of classical and Latin music."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Wide Classical Neck",
-      "body": "A traditional neck profile for fingerstyle technique."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Gentle on Fingers",
-      "body": "Nylon strings are easier on beginners’ fingertips."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For classical students, flamenco and bossa players, and teachers."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -36996,40 +36996,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "SKB Acoustic Dreadnought Guitar Case - Black (Guitar Not Included)",
   "brand": "SKB",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Guitar Cases & Gig Bags",
   "price": 175,
   "sku": "skb-acoustic-dreadnought-economy-guitar-case-black-guitar-not-included",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from SKB. Steel strings and a resonant wooden body for full, projecting sound. Black (Guitar Not Included) finish.",
-  "description": "The SKB Acoustic Dreadnought Guitar Case - Black (Guitar Not Included) is an acoustic guitar from SKB. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Black (Guitar Not Included) finish.",
+  "shortDescription": "Guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Black (Guitar Not Included) finish.",
+  "description": "The SKB Acoustic Dreadnought Guitar Case - Black (Guitar Not Included) is a guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Black (Guitar Not Included) finish.",
   "metaTitle": "SKB Acoustic Dreadnought Guitar Case - Black",
-  "metaDescription": "Acoustic guitar from SKB. Steel strings and a resonant wooden body for full, projecting sound. Black (Guitar Not Included) finish.",
+  "metaDescription": "Guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Black (Guitar Not Included) finish.",
   "content": [
    {
     "h2": "SKB Acoustic Dreadnought Guitar Case - Black Overview",
-    "body": "The SKB Acoustic Dreadnought Guitar Case - Black (Guitar Not Included) is an acoustic guitar from SKB. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Black (Guitar Not Included) finish."
+    "body": "The SKB Acoustic Dreadnought Guitar Case - Black (Guitar Not Included) is a guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Black (Guitar Not Included) finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Protection",
+      "body": "Shields your instrument from knocks, dust and weather in transit."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps make it easy to get to the gig."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Proper Fit",
+      "body": "Made for the guitar shape listed in the name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging players, students and touring musicians."
    }
   ],
   "images": [
@@ -37041,40 +37041,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "SKB Taylor GS Mini Acoustic Guitar Case - Black (Guitar not included)",
   "brand": "SKB",
   "category": "guitars-basses",
-  "subcategory": "Travel & Mini Guitars",
+  "subcategory": "Guitar Cases & Gig Bags",
   "price": 213,
   "sku": "skb-taylor-gs-mini-acoustic-hard-case-1skb-gsm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Compact guitar from SKB. A reduced size that is easy to carry and comfortable for smaller players. Black (Guitar not included) finish.",
-  "description": "The SKB Taylor GS Mini Acoustic Guitar Case - Black (Guitar not included) is a compact guitar from SKB. A reduced size that is easy to carry and comfortable for smaller players. A genuine acoustic voice in a portable package. Key details from the model name: Black (Guitar not included) finish.",
+  "shortDescription": "Guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Black (Guitar not included) finish.",
+  "description": "The SKB Taylor GS Mini Acoustic Guitar Case - Black (Guitar not included) is a guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Black (Guitar not included) finish.",
   "metaTitle": "SKB Taylor GS Mini Acoustic Guitar Case - Black",
-  "metaDescription": "Compact guitar from SKB. A reduced size that is easy to carry and comfortable for smaller players. Black (Guitar not included) finish.",
+  "metaDescription": "Guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Black (Guitar not included) finish.",
   "content": [
    {
     "h2": "SKB Taylor GS Mini Acoustic Guitar Case - Black Overview",
-    "body": "The SKB Taylor GS Mini Acoustic Guitar Case - Black (Guitar not included) is a compact guitar from SKB. A reduced size that is easy to carry and comfortable for smaller players. A genuine acoustic voice in a portable package. Key details from the model name: Black (Guitar not included) finish."
+    "body": "The SKB Taylor GS Mini Acoustic Guitar Case - Black (Guitar not included) is a guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Black (Guitar not included) finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Smaller Body",
-      "body": "A reduced size that is easy to carry and comfortable for smaller players."
+      "h3": "Protection",
+      "body": "Shields your instrument from knocks, dust and weather in transit."
      },
      {
-      "h3": "Real Guitar Sound",
-      "body": "A genuine acoustic voice in a portable package."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps make it easy to get to the gig."
      },
      {
-      "h3": "Travel Friendly",
-      "body": "Fits in a car boot, overhead locker or a corner of the room."
+      "h3": "Proper Fit",
+      "body": "Made for the guitar shape listed in the name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For travel, children, couch practice and songwriting on the go."
+    "body": "For gigging players, students and touring musicians."
    }
   ],
   "images": [
@@ -37086,40 +37086,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "SKB Thin-line Acoustic/Classical Guitar Case - Black (Guitar Not Included)",
   "brand": "SKB",
   "category": "guitars-basses",
-  "subcategory": "Classical & Nylon Guitars",
+  "subcategory": "Guitar Cases & Gig Bags",
   "price": 175,
   "sku": "skb-thin-line-acoustic-classical-economy-guitar-case-black-guitar-not-included",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Classical guitar from SKB. Nylon strings give the soft, rounded sound of classical and Latin music. Black (Guitar Not Included) finish.",
-  "description": "The SKB Thin-line Acoustic/Classical Guitar Case - Black (Guitar Not Included) is a classical guitar from SKB. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: Black (Guitar Not Included) finish.",
+  "shortDescription": "Guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Black (Guitar Not Included) finish.",
+  "description": "The SKB Thin-line Acoustic/Classical Guitar Case - Black (Guitar Not Included) is a guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Black (Guitar Not Included) finish.",
   "metaTitle": "SKB Thin-line Acoustic/Classical Guitar Case - Black",
-  "metaDescription": "Classical guitar from SKB. Nylon strings give the soft, rounded sound of classical and Latin music. Black (Guitar Not Included) finish.",
+  "metaDescription": "Guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Black (Guitar Not Included) finish.",
   "content": [
    {
     "h2": "SKB Thin-line Acoustic/Classical Guitar Case - Black Overview",
-    "body": "The SKB Thin-line Acoustic/Classical Guitar Case - Black (Guitar Not Included) is a classical guitar from SKB. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: Black (Guitar Not Included) finish."
+    "body": "The SKB Thin-line Acoustic/Classical Guitar Case - Black (Guitar Not Included) is a guitar case from SKB. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Black (Guitar Not Included) finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Warm Nylon Tone",
-      "body": "Nylon strings give the soft, rounded sound of classical and Latin music."
+      "h3": "Protection",
+      "body": "Shields your instrument from knocks, dust and weather in transit."
      },
      {
-      "h3": "Wide Classical Neck",
-      "body": "A traditional neck profile for fingerstyle technique."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps make it easy to get to the gig."
      },
      {
-      "h3": "Gentle on Fingers",
-      "body": "Nylon strings are easier on beginners’ fingertips."
+      "h3": "Proper Fit",
+      "body": "Made for the guitar shape listed in the name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For classical students, flamenco and bossa players, and teachers."
+    "body": "For gigging players, students and touring musicians."
    }
   ],
   "images": [
@@ -40371,40 +40371,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Stringjoy Foxwoods | Light Gauge (12-54) Coated Phosphor Bronze Acoustic Guitar Strings",
   "brand": "Stringjoy",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 30,
   "sku": "stringjoy-foxwoods-light-gauge-12-54-coated-phosphor-bronze-acoustic-guitar-strings",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Stringjoy Foxwoods | Light Gauge (12-54) Coated Phosphor Bronze Acoustic Guitar Strings is an acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best.",
+  "description": "The Stringjoy Foxwoods | Light Gauge (12-54) Coated Phosphor Bronze Acoustic Guitar Strings is a guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Stringjoy Foxwoods | Light Gauge (12-54) Coated Phosphor…",
-  "metaDescription": "Acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. The Stringjoy Foxwoods | Light Gauge (12-54) Coated…",
+  "metaDescription": "Guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. The Stringjoy Foxwoods | Light Gauge (12-54) Coated Phosphor Bronze…",
   "content": [
    {
     "h2": "Stringjoy Foxwoods | Light Gauge (12-54) Coated Phosphor Bronze Acoustic Guitar Strings Overview",
-    "body": "The Stringjoy Foxwoods | Light Gauge (12-54) Coated Phosphor Bronze Acoustic Guitar Strings is an acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Stringjoy Foxwoods | Light Gauge (12-54) Coated Phosphor Bronze Acoustic Guitar Strings is a guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -40416,40 +40416,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Stringjoy Foxwoods | Medium Gauge (13-56) Coated Phosphor Bronze Acoustic Guitar Strings",
   "brand": "Stringjoy",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 30,
   "sku": "stringjoy-foxwoods-medium-gauge-13-56-coated-phosphor-bronze-acoustic-guitar-strings",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Stringjoy Foxwoods | Medium Gauge (13-56) Coated Phosphor Bronze Acoustic Guitar Strings is an acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best.",
+  "description": "The Stringjoy Foxwoods | Medium Gauge (13-56) Coated Phosphor Bronze Acoustic Guitar Strings is a guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Stringjoy Foxwoods | Medium Gauge (13-56) Coated Phosphor…",
-  "metaDescription": "Acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. The Stringjoy Foxwoods | Medium Gauge (13-56) Coated…",
+  "metaDescription": "Guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. The Stringjoy Foxwoods | Medium Gauge (13-56) Coated Phosphor…",
   "content": [
    {
     "h2": "Stringjoy Foxwoods | Medium Gauge (13-56) Coated Phosphor Bronze Acoustic Guitar Strings Overview",
-    "body": "The Stringjoy Foxwoods | Medium Gauge (13-56) Coated Phosphor Bronze Acoustic Guitar Strings is an acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Stringjoy Foxwoods | Medium Gauge (13-56) Coated Phosphor Bronze Acoustic Guitar Strings is a guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -40461,40 +40461,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Stringjoy Foxwoods | Super Light Gauge (11-52) Coated Phosphor Bronze Acoustic Guitar Strings",
   "brand": "Stringjoy",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 30,
   "sku": "stringjoy-foxwoods-super-light-gauge-11-52-coated-phosphor-bronze-acoustic-guitar-strings",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Stringjoy Foxwoods | Super Light Gauge (11-52) Coated Phosphor Bronze Acoustic Guitar Strings is an acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best.",
+  "description": "The Stringjoy Foxwoods | Super Light Gauge (11-52) Coated Phosphor Bronze Acoustic Guitar Strings is a guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Stringjoy Foxwoods | Super Light Gauge (11-52) Coated…",
-  "metaDescription": "Acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. The Stringjoy Foxwoods | Super Light Gauge (11-52)…",
+  "metaDescription": "Guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. The Stringjoy Foxwoods | Super Light Gauge (11-52) Coated Phosphor…",
   "content": [
    {
     "h2": "Stringjoy Foxwoods | Super Light Gauge (11-52) Coated Phosphor Bronze Acoustic Guitar Strings Overview",
-    "body": "The Stringjoy Foxwoods | Super Light Gauge (11-52) Coated Phosphor Bronze Acoustic Guitar Strings is an acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Stringjoy Foxwoods | Super Light Gauge (11-52) Coated Phosphor Bronze Acoustic Guitar Strings is a guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -40506,40 +40506,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Stringjoy Naturals | Nashville Tuning (12-28) Phosphor Bronze Acoustic Guitar Strings",
   "brand": "Stringjoy",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 26,
   "sku": "stringjoy-naturals-nashville-tuning-12-28-phosphor-bronze-acoustic-guitar-strings",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Stringjoy Naturals | Nashville Tuning (12-28) Phosphor Bronze Acoustic Guitar Strings is an acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best.",
+  "description": "The Stringjoy Naturals | Nashville Tuning (12-28) Phosphor Bronze Acoustic Guitar Strings is a guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Stringjoy Naturals | Nashville Tuning (12-28) Phosphor…",
-  "metaDescription": "Acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. The Stringjoy Naturals | Nashville Tuning (12-28)…",
+  "metaDescription": "Guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. The Stringjoy Naturals | Nashville Tuning (12-28) Phosphor Bronze…",
   "content": [
    {
     "h2": "Stringjoy Naturals | Nashville Tuning (12-28) Phosphor Bronze Acoustic Guitar Strings Overview",
-    "body": "The Stringjoy Naturals | Nashville Tuning (12-28) Phosphor Bronze Acoustic Guitar Strings is an acoustic guitar from Stringjoy. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Stringjoy Naturals | Nashville Tuning (12-28) Phosphor Bronze Acoustic Guitar Strings is a guitar accessory from Stringjoy. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -44196,40 +44196,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Taylor Aerocase for GA/GP/DN models - Choc Brown",
   "brand": "Taylor",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Guitar Cases & Gig Bags",
   "price": 237,
   "sku": "taylor-aerocase-for-ga-gp-dn-models-choc-brown",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. Choc Brown finish.",
-  "description": "The Taylor Aerocase for GA/GP/DN models - Choc Brown is an acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Choc Brown finish.",
+  "shortDescription": "Guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Choc Brown finish.",
+  "description": "The Taylor Aerocase for GA/GP/DN models - Choc Brown is a guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Choc Brown finish.",
   "metaTitle": "Taylor Aerocase for GA/GP/DN models - Choc Brown",
-  "metaDescription": "Acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. Choc Brown finish. The Taylor Aerocase for GA/GP/DN models…",
+  "metaDescription": "Guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Choc Brown finish. The Taylor Aerocase for GA/GP/DN models - Choc…",
   "content": [
    {
     "h2": "Taylor Aerocase for GA/GP/DN models - Choc Brown Overview",
-    "body": "The Taylor Aerocase for GA/GP/DN models - Choc Brown is an acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Choc Brown finish."
+    "body": "The Taylor Aerocase for GA/GP/DN models - Choc Brown is a guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Choc Brown finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Protection",
+      "body": "Shields your instrument from knocks, dust and weather in transit."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps make it easy to get to the gig."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Proper Fit",
+      "body": "Made for the guitar shape listed in the name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging players, students and touring musicians."
    }
   ],
   "images": [
@@ -44241,40 +44241,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Taylor Aerocase for Grand Theatre models - Choc Brown",
   "brand": "Taylor",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Guitar Cases & Gig Bags",
   "price": 255,
   "sku": "taylor-aerocase-for-grand-theatre-models-choc-brown",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. Choc Brown finish.",
-  "description": "The Taylor Aerocase for Grand Theatre models - Choc Brown is an acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Choc Brown finish.",
+  "shortDescription": "Guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Choc Brown finish.",
+  "description": "The Taylor Aerocase for Grand Theatre models - Choc Brown is a guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Choc Brown finish.",
   "metaTitle": "Taylor Aerocase for Grand Theatre models - Choc Brown",
-  "metaDescription": "Acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. Choc Brown finish. The Taylor Aerocase for Grand Theatre…",
+  "metaDescription": "Guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Choc Brown finish. The Taylor Aerocase for Grand Theatre models -…",
   "content": [
    {
     "h2": "Taylor Aerocase for Grand Theatre models - Choc Brown Overview",
-    "body": "The Taylor Aerocase for Grand Theatre models - Choc Brown is an acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: Choc Brown finish."
+    "body": "The Taylor Aerocase for Grand Theatre models - Choc Brown is a guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig. Key details from the model name: Choc Brown finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Protection",
+      "body": "Shields your instrument from knocks, dust and weather in transit."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps make it easy to get to the gig."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Proper Fit",
+      "body": "Made for the guitar shape listed in the name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging players, students and touring musicians."
    }
   ],
   "images": [
@@ -44286,40 +44286,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Taylor Aerocase to suit Grand Concert Models (5402-54)",
   "brand": "Taylor",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Guitar Cases & Gig Bags",
   "price": 237,
   "sku": "taylor-aerocase-to-suit-grand-concert-models-5402-54",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Taylor Aerocase to suit Grand Concert Models (5402-54) is an acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit.",
+  "description": "The Taylor Aerocase to suit Grand Concert Models (5402-54) is a guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig.",
   "metaTitle": "Taylor Aerocase to suit Grand Concert Models (5402-54)",
-  "metaDescription": "Acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. The Taylor Aerocase to suit Grand Concert Models (5402-54)…",
+  "metaDescription": "Guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. The Taylor Aerocase to suit Grand Concert Models (5402-54) is a…",
   "content": [
    {
     "h2": "Taylor Aerocase to suit Grand Concert Models Overview",
-    "body": "The Taylor Aerocase to suit Grand Concert Models (5402-54) is an acoustic guitar from Taylor. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Taylor Aerocase to suit Grand Concert Models (5402-54) is a guitar case from Taylor. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Protection",
+      "body": "Shields your instrument from knocks, dust and weather in transit."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps make it easy to get to the gig."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Proper Fit",
+      "body": "Made for the guitar shape listed in the name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For gigging players, students and touring musicians."
    }
   ],
   "images": [
@@ -46446,40 +46446,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Thomastik Plectrum 12-String Acoustic Guitar Strings - 10-41",
   "brand": "Thomastik",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 72,
   "sku": "thomastic-plectrum-12-string-acoustic-guitar-strings-10-41",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. 12-string configuration.",
-  "description": "The Thomastik Plectrum 12-String Acoustic Guitar Strings - 10-41 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: 12-string configuration.",
+  "shortDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. 12-string configuration.",
+  "description": "The Thomastik Plectrum 12-String Acoustic Guitar Strings - 10-41 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: 12-string configuration.",
   "metaTitle": "Thomastik Plectrum 12-String Acoustic Guitar Strings - 10-41",
-  "metaDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. 12-string configuration.",
+  "metaDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. 12-string configuration. The Thomastik Plectrum 12-String Acoustic…",
   "content": [
    {
     "h2": "Thomastik Plectrum 12-String Acoustic Guitar Strings - 10-41 Overview",
-    "body": "The Thomastik Plectrum 12-String Acoustic Guitar Strings - 10-41 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: 12-string configuration."
+    "body": "The Thomastik Plectrum 12-String Acoustic Guitar Strings - 10-41 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: 12-string configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -46491,40 +46491,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Thomastik Plectrum 12-String Acoustic Guitar Strings - 11-50",
   "brand": "Thomastik",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 72,
   "sku": "thomastik-plectrum-12-string-acoustic-guitar-strings-11-50",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. 12-string configuration.",
-  "description": "The Thomastik Plectrum 12-String Acoustic Guitar Strings - 11-50 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: 12-string configuration.",
+  "shortDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. 12-string configuration.",
+  "description": "The Thomastik Plectrum 12-String Acoustic Guitar Strings - 11-50 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: 12-string configuration.",
   "metaTitle": "Thomastik Plectrum 12-String Acoustic Guitar Strings - 11-50",
-  "metaDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. 12-string configuration.",
+  "metaDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. 12-string configuration. The Thomastik Plectrum 12-String Acoustic…",
   "content": [
    {
     "h2": "Thomastik Plectrum 12-String Acoustic Guitar Strings - 11-50 Overview",
-    "body": "The Thomastik Plectrum 12-String Acoustic Guitar Strings - 11-50 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle. Key details from the model name: 12-string configuration."
+    "body": "The Thomastik Plectrum 12-String Acoustic Guitar Strings - 11-50 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs. Key details from the model name: 12-string configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -46536,40 +46536,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 10-41",
   "brand": "Thomastik",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 42,
   "sku": "thomastik-plectrum-phosphor-bronze-acoustic-guitar-strings-10-41",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 10-41 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best.",
+  "description": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 10-41 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings…",
-  "metaDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. The Thomastik Plectrum Phosphor Bronze Acoustic Guitar…",
+  "metaDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings -…",
   "content": [
    {
     "h2": "Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 10-41 Overview",
-    "body": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 10-41 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 10-41 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -46581,40 +46581,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 11-50",
   "brand": "Thomastik",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 42,
   "sku": "thomastik-plectrum-phosphor-bronze-acoustic-guitar-strings-11-50",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 11-50 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best.",
+  "description": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 11-50 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings…",
-  "metaDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. The Thomastik Plectrum Phosphor Bronze Acoustic Guitar…",
+  "metaDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings -…",
   "content": [
    {
     "h2": "Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 11-50 Overview",
-    "body": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 11-50 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 11-50 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -46626,40 +46626,40 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "name": "Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 12-59",
   "brand": "Thomastik",
   "category": "guitars-basses",
-  "subcategory": "Acoustic Guitars",
+  "subcategory": "Strings & Guitar Accessories",
   "price": 42,
   "sku": "thomastik-plectrum-phosphor-bronze-acoustic-guitar-strings-12-59",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound.",
-  "description": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 12-59 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle.",
+  "shortDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best.",
+  "description": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 12-59 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs.",
   "metaTitle": "Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings…",
-  "metaDescription": "Acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. The Thomastik Plectrum Phosphor Bronze Acoustic Guitar…",
+  "metaDescription": "Guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings -…",
   "content": [
    {
     "h2": "Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 12-59 Overview",
-    "body": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 12-59 is an acoustic guitar from Thomastik. Steel strings and a resonant wooden body for full, projecting sound. A neck and setup suited to strumming and fingerstyle."
+    "body": "The Thomastik Plectrum Phosphor Bronze Acoustic Guitar Strings - 12-59 is a guitar accessory from Thomastik. Keeps your instrument sounding and playing at its best. An everyday item every guitarist needs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Natural Acoustic Tone",
-      "body": "Steel strings and a resonant wooden body for full, projecting sound."
+      "h3": "Fresh Tone",
+      "body": "Keeps your instrument sounding and playing at its best."
      },
      {
-      "h3": "Comfortable Playability",
-      "body": "A neck and setup suited to strumming and fingerstyle."
+      "h3": "Player Essential",
+      "body": "An everyday item every guitarist needs."
      },
      {
-      "h3": "Ready to Play",
-      "body": "Plays unplugged anywhere, from the lounge room to the campfire."
+      "h3": "Reliable Quality",
+      "body": "From an established music-accessory brand."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For songwriters, students, gigging players and recording."
+    "body": "For guitarists restringing, practising and gigging."
    }
   ],
   "images": [
@@ -54500,20 +54500,20 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "fender-68-custom-deluxe-reverb-1x12in-guitar-amp",
   "name": "Fender 68 Custom Deluxe Reverb 1x12\" Guitar Amp",
   "brand": "Fender",
-  "category": "guitars-basses",
-  "subcategory": "Electric Guitars",
+  "category": "amps-effects",
+  "subcategory": "Guitar Amp Combos",
   "price": 1895,
   "sku": "fender-2274003000",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 12-inch size, 1x12 speaker configuration.",
-  "description": "The Fender 68 Custom Deluxe Reverb 1x12\" Guitar Amp is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 12-inch size, 1x12 speaker configuration, 1x12 drum size.",
+  "shortDescription": "Guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. 12-inch size, 1x12 speaker configuration.",
+  "description": "The Fender 68 Custom Deluxe Reverb 1x12\" Guitar Amp is a guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 12-inch size, 1x12 speaker configuration, 1x12 drum size.",
   "metaTitle": "Fender 68 Custom Deluxe Reverb 1x12\" Guitar Amp",
-  "metaDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 12-inch size, 1x12 speaker configuration.",
+  "metaDescription": "Guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. 12-inch size, 1x12 speaker configuration.",
   "content": [
    {
     "h2": "Fender 68 Custom Deluxe Reverb 1x12\" Guitar Amp Overview",
-    "body": "The Fender 68 Custom Deluxe Reverb 1x12\" Guitar Amp is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 12-inch size, 1x12 speaker configuration, 1x12 drum size."
+    "body": "The Fender 68 Custom Deluxe Reverb 1x12\" Guitar Amp is a guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 12-inch size, 1x12 speaker configuration, 1x12 drum size."
    },
    {
     "h2": "Key Features",
@@ -54523,18 +54523,18 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
       "body": "12-inch size, 1x12 speaker configuration, 1x12 drum size."
      },
      {
-      "h3": "Fast Playability",
-      "body": "A neck designed for comfortable chords and lead playing."
+      "h3": "Gig and Rehearsal Volume",
+      "body": "Enough level for practice, rehearsal and stage use, depending on model."
      },
      {
-      "h3": "Stage Ready",
-      "body": "Built for rehearsals, gigs and recording."
+      "h3": "Tone Shaping",
+      "body": "Front-panel controls to dial in clean and driven sounds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rock, blues, pop, metal and jazz players at every level."
+    "body": "For rehearsals, gigs, recording and home practice."
    }
   ],
   "images": [
@@ -54545,41 +54545,41 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "fender-blues-junior-iv-15w-guitar-amp-combo",
   "name": "Fender Blues Junior IV 15w Guitar Amp Combo",
   "brand": "Fender",
-  "category": "guitars-basses",
-  "subcategory": "Electric Guitars",
+  "category": "amps-effects",
+  "subcategory": "Guitar Amp Combos",
   "price": 1022,
   "sku": "fender-2231503000",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 15 W output.",
-  "description": "The Fender Blues Junior IV 15w Guitar Amp Combo is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 15 W output.",
+  "shortDescription": "Guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. 15 W output.",
+  "description": "The Fender Blues Junior IV 15w Guitar Amp Combo is a guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 15 W output.",
   "metaTitle": "Fender Blues Junior IV 15w Guitar Amp Combo",
-  "metaDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 15 W output. The Fender Blues Junior IV 15w Guitar…",
+  "metaDescription": "Guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. 15 W output. The Fender Blues Junior IV 15w Guitar Amp Combo is…",
   "content": [
    {
     "h2": "Fender Blues Junior IV 15w Guitar Amp Combo Overview",
-    "body": "The Fender Blues Junior IV 15w Guitar Amp Combo is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 15 W output."
+    "body": "The Fender Blues Junior IV 15w Guitar Amp Combo is a guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 15 W output."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Versatile Pickups",
-      "body": "Electric pickups cover clean, crunch and high-gain sounds through an amp."
+      "h3": "All-in-One",
+      "body": "Amplifier and speaker in one cabinet — plug in and play."
      },
      {
-      "h3": "Fast Playability",
-      "body": "A neck designed for comfortable chords and lead playing."
+      "h3": "Gig and Rehearsal Volume",
+      "body": "Enough level for practice, rehearsal and stage use, depending on model."
      },
      {
-      "h3": "Stage Ready",
-      "body": "Built for rehearsals, gigs and recording."
+      "h3": "Tone Shaping",
+      "body": "Front-panel controls to dial in clean and driven sounds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rock, blues, pop, metal and jazz players at every level."
+    "body": "For rehearsals, gigs, recording and home practice."
    }
   ],
   "images": [
@@ -54590,20 +54590,20 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "fender-champion-40-1x12in-guitar-amp-combo",
   "name": "Fender Champion 40 1x12\" Guitar Amp Combo",
   "brand": "Fender",
-  "category": "guitars-basses",
-  "subcategory": "Electric Guitars",
+  "category": "amps-effects",
+  "subcategory": "Guitar Amp Combos",
   "price": 360,
   "sku": "fender-champion-40",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 12-inch size, 1x12 speaker configuration.",
-  "description": "The Fender Champion 40 1x12\" Guitar Amp Combo is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 12-inch size, 1x12 speaker configuration.",
+  "shortDescription": "Guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. 12-inch size, 1x12 speaker configuration.",
+  "description": "The Fender Champion 40 1x12\" Guitar Amp Combo is a guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 12-inch size, 1x12 speaker configuration.",
   "metaTitle": "Fender Champion 40 1x12\" Guitar Amp Combo",
-  "metaDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 12-inch size, 1x12 speaker configuration.",
+  "metaDescription": "Guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. 12-inch size, 1x12 speaker configuration.",
   "content": [
    {
     "h2": "Fender Champion 40 1x12\" Guitar Amp Combo Overview",
-    "body": "The Fender Champion 40 1x12\" Guitar Amp Combo is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 12-inch size, 1x12 speaker configuration."
+    "body": "The Fender Champion 40 1x12\" Guitar Amp Combo is a guitar amplifier combo from Fender. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 12-inch size, 1x12 speaker configuration."
    },
    {
     "h2": "Key Features",
@@ -54613,18 +54613,18 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
       "body": "12-inch size, 1x12 speaker configuration."
      },
      {
-      "h3": "Fast Playability",
-      "body": "A neck designed for comfortable chords and lead playing."
+      "h3": "Gig and Rehearsal Volume",
+      "body": "Enough level for practice, rehearsal and stage use, depending on model."
      },
      {
-      "h3": "Stage Ready",
-      "body": "Built for rehearsals, gigs and recording."
+      "h3": "Tone Shaping",
+      "body": "Front-panel controls to dial in clean and driven sounds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rock, blues, pop, metal and jazz players at every level."
+    "body": "For rehearsals, gigs, recording and home practice."
    }
   ],
   "images": [
@@ -54635,20 +54635,20 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "fender-rumble-25-v3-1x8in-bass-combo",
   "name": "Fender Rumble 25 V3 1x8\" Bass Combo",
   "brand": "Fender",
-  "category": "guitars-basses",
-  "subcategory": "Electric Guitars",
+  "category": "amps-effects",
+  "subcategory": "Bass Amplifiers",
   "price": 187,
   "sku": "fender-rumble-25-bass-combo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 8-inch size, 1x8 speaker configuration.",
-  "description": "The Fender Rumble 25 V3 1x8\" Bass Combo is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 8-inch size, 1x8 speaker configuration.",
+  "shortDescription": "Bass amplifier from Fender. Designed to reproduce bass frequencies clearly. 8-inch size, 1x8 speaker configuration.",
+  "description": "The Fender Rumble 25 V3 1x8\" Bass Combo is a bass amplifier from Fender. Designed to reproduce bass frequencies clearly. EQ to shape the sound for the room and the style. Key details from the model name: 8-inch size, 1x8 speaker configuration.",
   "metaTitle": "Fender Rumble 25 V3 1x8\" Bass Combo",
-  "metaDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 8-inch size, 1x8 speaker configuration.",
+  "metaDescription": "Bass amplifier from Fender. Designed to reproduce bass frequencies clearly. 8-inch size, 1x8 speaker configuration. The Fender Rumble 25 V3 1x8\" Bass Combo…",
   "content": [
    {
     "h2": "Fender Rumble 25 V3 1x8\" Bass Combo Overview",
-    "body": "The Fender Rumble 25 V3 1x8\" Bass Combo is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 8-inch size, 1x8 speaker configuration."
+    "body": "The Fender Rumble 25 V3 1x8\" Bass Combo is a bass amplifier from Fender. Designed to reproduce bass frequencies clearly. EQ to shape the sound for the room and the style. Key details from the model name: 8-inch size, 1x8 speaker configuration."
    },
    {
     "h2": "Key Features",
@@ -54658,18 +54658,18 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
       "body": "8-inch size, 1x8 speaker configuration."
      },
      {
-      "h3": "Fast Playability",
-      "body": "A neck designed for comfortable chords and lead playing."
+      "h3": "Tone Controls",
+      "body": "EQ to shape the sound for the room and the style."
      },
      {
-      "h3": "Stage Ready",
-      "body": "Built for rehearsals, gigs and recording."
+      "h3": "Gig Ready",
+      "body": "Suited to practice, rehearsal and live use, depending on model."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rock, blues, pop, metal and jazz players at every level."
+    "body": "For bass players at home, in rehearsal and on stage."
    }
   ],
   "images": [
@@ -54680,20 +54680,20 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "fender-rumble-200-v3-1x15in-bass-combo",
   "name": "Fender Rumble 200 V3 1x15\" Bass Combo",
   "brand": "Fender",
-  "category": "guitars-basses",
-  "subcategory": "Electric Guitars",
+  "category": "amps-effects",
+  "subcategory": "Bass Amplifiers",
   "price": 794,
   "sku": "fender-rumble-200-bass-combo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 15-inch size, 1x15 speaker configuration.",
-  "description": "The Fender Rumble 200 V3 1x15\" Bass Combo is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 15-inch size, 1x15 speaker configuration.",
+  "shortDescription": "Bass amplifier from Fender. Designed to reproduce bass frequencies clearly. 15-inch size, 1x15 speaker configuration.",
+  "description": "The Fender Rumble 200 V3 1x15\" Bass Combo is a bass amplifier from Fender. Designed to reproduce bass frequencies clearly. EQ to shape the sound for the room and the style. Key details from the model name: 15-inch size, 1x15 speaker configuration.",
   "metaTitle": "Fender Rumble 200 V3 1x15\" Bass Combo",
-  "metaDescription": "Electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. 15-inch size, 1x15 speaker configuration.",
+  "metaDescription": "Bass amplifier from Fender. Designed to reproduce bass frequencies clearly. 15-inch size, 1x15 speaker configuration. The Fender Rumble 200 V3 1x15\" Bass…",
   "content": [
    {
     "h2": "Fender Rumble 200 V3 1x15\" Bass Combo Overview",
-    "body": "The Fender Rumble 200 V3 1x15\" Bass Combo is an electric guitar from Fender. Electric pickups cover clean, crunch and high-gain sounds through an amp. A neck designed for comfortable chords and lead playing. Key details from the model name: 15-inch size, 1x15 speaker configuration."
+    "body": "The Fender Rumble 200 V3 1x15\" Bass Combo is a bass amplifier from Fender. Designed to reproduce bass frequencies clearly. EQ to shape the sound for the room and the style. Key details from the model name: 15-inch size, 1x15 speaker configuration."
    },
    {
     "h2": "Key Features",
@@ -54703,18 +54703,18 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
       "body": "15-inch size, 1x15 speaker configuration."
      },
      {
-      "h3": "Fast Playability",
-      "body": "A neck designed for comfortable chords and lead playing."
+      "h3": "Tone Controls",
+      "body": "EQ to shape the sound for the room and the style."
      },
      {
-      "h3": "Stage Ready",
-      "body": "Built for rehearsals, gigs and recording."
+      "h3": "Gig Ready",
+      "body": "Suited to practice, rehearsal and live use, depending on model."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rock, blues, pop, metal and jazz players at every level."
+    "body": "For bass players at home, in rehearsal and on stage."
    }
   ],
   "images": [
@@ -54725,20 +54725,20 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "fender-rumble-2x10in-v3-bass-cabinet",
   "name": "Fender Rumble 2x10\" v3 Bass Cabinet",
   "brand": "Fender",
-  "category": "guitars-basses",
-  "subcategory": "Bass Guitars",
+  "category": "amps-effects",
+  "subcategory": "Bass Cabinets",
   "price": 683,
   "sku": "fender-rumble-210-cabinet",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Bass guitar from Fender. Delivers the foundation of the band’s groove. 10-inch size, 2x10 speaker configuration.",
-  "description": "The Fender Rumble 2x10\" v3 Bass Cabinet is a bass guitar from Fender. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique. Key details from the model name: 10-inch size, 2x10 speaker configuration.",
+  "shortDescription": "Bass speaker cabinet from Fender. Speakers chosen for clean, tight low end. 10-inch size, 2x10 speaker configuration.",
+  "description": "The Fender Rumble 2x10\" v3 Bass Cabinet is a bass speaker cabinet from Fender. Speakers chosen for clean, tight low end. Connects to a bass amp head. Key details from the model name: 10-inch size, 2x10 speaker configuration.",
   "metaTitle": "Fender Rumble 2x10\" v3 Bass Cabinet",
-  "metaDescription": "Bass guitar from Fender. Delivers the foundation of the band’s groove. 10-inch size, 2x10 speaker configuration. The Fender Rumble 2x10\" v3 Bass Cabinet is…",
+  "metaDescription": "Bass speaker cabinet from Fender. Speakers chosen for clean, tight low end. 10-inch size, 2x10 speaker configuration. The Fender Rumble 2x10\" v3 Bass…",
   "content": [
    {
     "h2": "Fender Rumble 2x10\" v3 Bass Cabinet Overview",
-    "body": "The Fender Rumble 2x10\" v3 Bass Cabinet is a bass guitar from Fender. Delivers the foundation of the band’s groove. Comfortable for fingerstyle, pick and slap technique. Key details from the model name: 10-inch size, 2x10 speaker configuration."
+    "body": "The Fender Rumble 2x10\" v3 Bass Cabinet is a bass speaker cabinet from Fender. Speakers chosen for clean, tight low end. Connects to a bass amp head. Key details from the model name: 10-inch size, 2x10 speaker configuration."
    },
    {
     "h2": "Key Features",
@@ -54748,18 +54748,18 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
       "body": "10-inch size, 2x10 speaker configuration."
      },
      {
-      "h3": "Playable Neck",
-      "body": "Comfortable for fingerstyle, pick and slap technique."
+      "h3": "Pairs With Heads",
+      "body": "Connects to a bass amp head."
      },
      {
-      "h3": "Gig Ready",
-      "body": "Plugs into a bass amp, DI or interface."
+      "h3": "Road Worthy",
+      "body": "Built for transport and stage use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For band players, students, session work and recording."
+    "body": "For bassists building or expanding a rig."
    }
   ],
   "images": [
@@ -54770,41 +54770,41 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "vox-v-uke-50-ukulele-50-uke-amp",
   "name": "Vox V-UKE-50 Ukulele 50 Uke amp",
   "brand": "Vox",
-  "category": "guitars-basses",
-  "subcategory": "Ukuleles, Mandolins & Banjos",
+  "category": "amps-effects",
+  "subcategory": "Practice & Portable Amps",
   "price": 440,
   "sku": "vox-v-uke-50-ukulele-50-uke-amp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Folk string instrument from Vox. A characterful sound that stands out in any mix.",
-  "description": "The Vox V-UKE-50 Ukulele 50 Uke amp is a folk string instrument from Vox. A characterful sound that stands out in any mix. Compact and easy to take to sessions and jams.",
+  "shortDescription": "Practice amplifier from Vox. Small enough for a desk, bedroom or travel bag.",
+  "description": "The Vox V-UKE-50 Ukulele 50 Uke amp is a practice amplifier from Vox. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models.",
   "metaTitle": "Vox V-UKE-50 Ukulele 50 Uke amp",
-  "metaDescription": "Folk string instrument from Vox. A characterful sound that stands out in any mix. The Vox V-UKE-50 Ukulele 50 Uke amp is a folk string instrument from Vox.…",
+  "metaDescription": "Practice amplifier from Vox. Small enough for a desk, bedroom or travel bag. The Vox V-UKE-50 Ukulele 50 Uke amp is a practice amplifier from Vox. Small…",
   "content": [
    {
     "h2": "Vox V-UKE-50 Ukulele 50 Uke amp Overview",
-    "body": "The Vox V-UKE-50 Ukulele 50 Uke amp is a folk string instrument from Vox. A characterful sound that stands out in any mix. Compact and easy to take to sessions and jams."
+    "body": "The Vox V-UKE-50 Ukulele 50 Uke amp is a practice amplifier from Vox. Small enough for a desk, bedroom or travel bag. Low volume options and headphone use on many models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Distinctive Voice",
-      "body": "A characterful sound that stands out in any mix."
+      "h3": "Compact Size",
+      "body": "Small enough for a desk, bedroom or travel bag."
      },
      {
-      "h3": "Portable",
-      "body": "Compact and easy to take to sessions and jams."
+      "h3": "Practice Friendly",
+      "body": "Low volume options and headphone use on many models."
      },
      {
-      "h3": "Easy to Start",
-      "body": "A friendly instrument for new and experienced players alike."
+      "h3": "Easy Setup",
+      "body": "Plug in and start playing in seconds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For folk, bluegrass, roots and acoustic music."
+    "body": "For home practice, travel, beginners and quiet sessions."
    }
   ],
   "images": [
@@ -55715,41 +55715,41 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "protec-bassoon-reed-case-holds-5-reeds-a253",
   "name": "Protec Bassoon Reed Case - Holds 5 Reeds (A253)",
   "brand": "Pro Tec",
-  "category": "guitars-basses",
-  "subcategory": "Guitar Cases & Gig Bags",
+  "category": "brass-woodwind",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 45,
   "sku": "protec-bassoon-reed-case-hold-5-reeds-a253",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit.",
-  "description": "The Protec Bassoon Reed Case - Holds 5 Reeds (A253) is a guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig.",
+  "shortDescription": "Wind instrument accessory from Pro Tec. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Protec Bassoon Reed Case - Holds 5 Reeds (A253) is a wind instrument accessory from Pro Tec. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Protec Bassoon Reed Case - Holds 5 Reeds (A253)",
-  "metaDescription": "Guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. The Protec Bassoon Reed Case - Holds 5 Reeds (A253) is a guitar…",
+  "metaDescription": "Wind instrument accessory from Pro Tec. Reeds, oils and care items keep your instrument performing. The Protec Bassoon Reed Case - Holds 5 Reeds (A253) is a…",
   "content": [
    {
     "h2": "Protec Bassoon Reed Case - Holds 5 Reeds Overview",
-    "body": "The Protec Bassoon Reed Case - Holds 5 Reeds (A253) is a guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig."
+    "body": "The Protec Bassoon Reed Case - Holds 5 Reeds (A253) is a wind instrument accessory from Pro Tec. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Shields your instrument from knocks, dust and weather in transit."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps make it easy to get to the gig."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the guitar shape listed in the name."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, students and touring musicians."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -55760,41 +55760,41 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "protec-pb317-pro-pac-bassoon-case",
   "name": "ProTec PB317 Pro Pac Bassoon Case",
   "brand": "Pro Tec",
-  "category": "guitars-basses",
-  "subcategory": "Guitar Cases & Gig Bags",
+  "category": "brass-woodwind",
+  "subcategory": "Instrument Cases & Gig Bags",
   "price": 360,
   "sku": "protec-pb317-pro-pac-bassoon-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit.",
-  "description": "The ProTec PB317 Pro Pac Bassoon Case is a guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig.",
+  "shortDescription": "Instrument case from Pro Tec. Guards your instrument from knocks and weather.",
+  "description": "The ProTec PB317 Pro Pac Bassoon Case is an instrument case from Pro Tec. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
   "metaTitle": "ProTec PB317 Pro Pac Bassoon Case",
-  "metaDescription": "Guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. The ProTec PB317 Pro Pac Bassoon Case is a guitar case from Pro…",
+  "metaDescription": "Instrument case from Pro Tec. Guards your instrument from knocks and weather. The ProTec PB317 Pro Pac Bassoon Case is an instrument case from Pro Tec.…",
   "content": [
    {
     "h2": "ProTec PB317 Pro Pac Bassoon Case Overview",
-    "body": "The ProTec PB317 Pro Pac Bassoon Case is a guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig."
+    "body": "The ProTec PB317 Pro Pac Bassoon Case is an instrument case from Pro Tec. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
       "h3": "Protection",
-      "body": "Shields your instrument from knocks, dust and weather in transit."
+      "body": "Guards your instrument from knocks and weather."
      },
      {
       "h3": "Carry Comfort",
-      "body": "Handles and straps make it easy to get to the gig."
+      "body": "Handles and straps for getting to rehearsal."
      },
      {
       "h3": "Proper Fit",
-      "body": "Made for the guitar shape listed in the name."
+      "body": "Made for the instrument listed in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, students and touring musicians."
+    "body": "For students, band members and touring musicians."
    }
   ],
   "images": [
@@ -55805,41 +55805,41 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "protec-bass-trombone-gig-bag-explorer-series-c245x",
   "name": "PROTEC Bass Trombone Gig Bag Explorer Series (C245X)",
   "brand": "Pro Tec",
-  "category": "guitars-basses",
-  "subcategory": "Guitar Cases & Gig Bags",
+  "category": "brass-woodwind",
+  "subcategory": "Instrument Cases & Gig Bags",
   "price": 204,
   "sku": "protec-bass-trombone-gig-bag-explorer-series-c245x",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit.",
-  "description": "The PROTEC Bass Trombone Gig Bag Explorer Series (C245X) is a guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig.",
+  "shortDescription": "Instrument case from Pro Tec. Guards your instrument from knocks and weather.",
+  "description": "The PROTEC Bass Trombone Gig Bag Explorer Series (C245X) is an instrument case from Pro Tec. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
   "metaTitle": "PROTEC Bass Trombone Gig Bag Explorer Series (C245X)",
-  "metaDescription": "Guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. The PROTEC Bass Trombone Gig Bag Explorer Series (C245X) is a…",
+  "metaDescription": "Instrument case from Pro Tec. Guards your instrument from knocks and weather. The PROTEC Bass Trombone Gig Bag Explorer Series (C245X) is an instrument case…",
   "content": [
    {
     "h2": "PROTEC Bass Trombone Gig Bag Explorer Series Overview",
-    "body": "The PROTEC Bass Trombone Gig Bag Explorer Series (C245X) is a guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig."
+    "body": "The PROTEC Bass Trombone Gig Bag Explorer Series (C245X) is an instrument case from Pro Tec. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
       "h3": "Protection",
-      "body": "Shields your instrument from knocks, dust and weather in transit."
+      "body": "Guards your instrument from knocks and weather."
      },
      {
       "h3": "Carry Comfort",
-      "body": "Handles and straps make it easy to get to the gig."
+      "body": "Handles and straps for getting to rehearsal."
      },
      {
       "h3": "Proper Fit",
-      "body": "Made for the guitar shape listed in the name."
+      "body": "Made for the instrument listed in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, students and touring musicians."
+    "body": "For students, band members and touring musicians."
    }
   ],
   "images": [
@@ -55850,41 +55850,41 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "protec-bass-clarinet-pro-pac-case-pb319",
   "name": "Protec Bass Clarinet Pro Pac Case PB319",
   "brand": "Pro Tec",
-  "category": "guitars-basses",
-  "subcategory": "Guitar Cases & Gig Bags",
+  "category": "brass-woodwind",
+  "subcategory": "Instrument Cases & Gig Bags",
   "price": 341,
   "sku": "protec-bass-clarinet-pro-pac-case-pb319",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit.",
-  "description": "The Protec Bass Clarinet Pro Pac Case PB319 is a guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig.",
+  "shortDescription": "Instrument case from Pro Tec. Guards your instrument from knocks and weather.",
+  "description": "The Protec Bass Clarinet Pro Pac Case PB319 is an instrument case from Pro Tec. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
   "metaTitle": "Protec Bass Clarinet Pro Pac Case PB319",
-  "metaDescription": "Guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. The Protec Bass Clarinet Pro Pac Case PB319 is a guitar case…",
+  "metaDescription": "Instrument case from Pro Tec. Guards your instrument from knocks and weather. The Protec Bass Clarinet Pro Pac Case PB319 is an instrument case from Pro…",
   "content": [
    {
     "h2": "Protec Bass Clarinet Pro Pac Case PB319 Overview",
-    "body": "The Protec Bass Clarinet Pro Pac Case PB319 is a guitar case from Pro Tec. Shields your instrument from knocks, dust and weather in transit. Handles and straps make it easy to get to the gig."
+    "body": "The Protec Bass Clarinet Pro Pac Case PB319 is an instrument case from Pro Tec. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
       "h3": "Protection",
-      "body": "Shields your instrument from knocks, dust and weather in transit."
+      "body": "Guards your instrument from knocks and weather."
      },
      {
       "h3": "Carry Comfort",
-      "body": "Handles and straps make it easy to get to the gig."
+      "body": "Handles and straps for getting to rehearsal."
      },
      {
       "h3": "Proper Fit",
-      "body": "Made for the guitar shape listed in the name."
+      "body": "Made for the instrument listed in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For gigging players, students and touring musicians."
+    "body": "For students, band members and touring musicians."
    }
   ],
   "images": [
@@ -55895,41 +55895,41 @@ export const GUITARS_BASSES_IMPORT_PRODUCTS = [
   "slug": "earthquaker-devices-time-shadows-v2-subharmonic-multi-delay-resonator-pedal",
   "name": "EarthQuaker Devices Time Shadows v2 Subharmonic Multi-Delay Resonator Pedal",
   "brand": "EarthQuaker Devices",
-  "category": "guitars-basses",
-  "subcategory": "Ukuleles, Mandolins & Banjos",
+  "category": "amps-effects",
+  "subcategory": "Delay & Reverb",
   "price": 325,
   "sku": "earthquaker-devices-time-shadows-v2-subharmonic-multi-delay-resonator-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Folk string instrument from EarthQuaker Devices. A characterful sound that stands out in any mix.",
-  "description": "The EarthQuaker Devices Time Shadows v2 Subharmonic Multi-Delay Resonator Pedal is a folk string instrument from EarthQuaker Devices. A characterful sound that stands out in any mix. Compact and easy to take to sessions and jams.",
+  "shortDescription": "Delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound.",
+  "description": "The EarthQuaker Devices Time Shadows v2 Subharmonic Multi-Delay Resonator Pedal is a delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails.",
   "metaTitle": "EarthQuaker Devices Time Shadows v2 Subharmonic…",
-  "metaDescription": "Folk string instrument from EarthQuaker Devices. A characterful sound that stands out in any mix. The EarthQuaker Devices Time Shadows v2 Subharmonic…",
+  "metaDescription": "Delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. The EarthQuaker Devices Time Shadows v2 Subharmonic Multi-Delay…",
   "content": [
    {
     "h2": "EarthQuaker Devices Time Shadows v2 Subharmonic Multi-Delay Resonator Pedal Overview",
-    "body": "The EarthQuaker Devices Time Shadows v2 Subharmonic Multi-Delay Resonator Pedal is a folk string instrument from EarthQuaker Devices. A characterful sound that stands out in any mix. Compact and easy to take to sessions and jams."
+    "body": "The EarthQuaker Devices Time Shadows v2 Subharmonic Multi-Delay Resonator Pedal is a delay and reverb pedal from EarthQuaker Devices. Adds echoes and ambience to your sound. From subtle room sounds to long, atmospheric trails."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Distinctive Voice",
-      "body": "A characterful sound that stands out in any mix."
+      "h3": "Space and Depth",
+      "body": "Adds echoes and ambience to your sound."
      },
      {
-      "h3": "Portable",
-      "body": "Compact and easy to take to sessions and jams."
+      "h3": "Creative Range",
+      "body": "From subtle room sounds to long, atmospheric trails."
      },
      {
-      "h3": "Easy to Start",
-      "body": "A friendly instrument for new and experienced players alike."
+      "h3": "Live Ready",
+      "body": "Built to be switched on stage."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For folk, bluegrass, roots and acoustic music."
+    "body": "For guitarists and keyboard players building ambience."
    }
   ],
   "images": [

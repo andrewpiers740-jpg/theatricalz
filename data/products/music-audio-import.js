@@ -5,41 +5,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "peavey-nashville-112-pedal-steel-guitar-amp-combo",
   "name": "Peavey Nashville 112 Pedal Steel / Guitar Amp Combo",
   "brand": "Peavey",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Guitar Amp Combos",
   "price": 1234,
   "sku": "peavey-nashville-112-pedal-steel-guitar-amp-combo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Peavey. Supports an efficient recording or production workflow.",
-  "description": "The Peavey Nashville 112 Pedal Steel / Guitar Amp Combo is a studio accessory from Peavey. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play.",
+  "description": "The Peavey Nashville 112 Pedal Steel / Guitar Amp Combo is a guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
   "metaTitle": "Peavey Nashville 112 Pedal Steel / Guitar Amp Combo",
-  "metaDescription": "Studio accessory from Peavey. Supports an efficient recording or production workflow. The Peavey Nashville 112 Pedal Steel / Guitar Amp Combo is a studio…",
+  "metaDescription": "Guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. The Peavey Nashville 112 Pedal Steel / Guitar Amp Combo is a…",
   "content": [
    {
     "h2": "Peavey Nashville 112 Pedal Steel / Guitar Amp Combo Overview",
-    "body": "The Peavey Nashville 112 Pedal Steel / Guitar Amp Combo is a studio accessory from Peavey. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Peavey Nashville 112 Pedal Steel / Guitar Amp Combo is a guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "All-in-One",
+      "body": "Amplifier and speaker in one cabinet — plug in and play."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Gig and Rehearsal Volume",
+      "body": "Enough level for practice, rehearsal and stage use, depending on model."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Tone Shaping",
+      "body": "Front-panel controls to dial in clean and driven sounds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For rehearsals, gigs, recording and home practice."
    }
   ],
   "images": [
@@ -50,41 +50,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "peavey-nashville-session-115-200w-pedal-steel-guitar-amp-combo",
   "name": "Peavey Nashville Session 115 200w Pedal Steel Guitar Amp Combo",
   "brand": "Peavey",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Guitar Amp Combos",
   "price": 2231,
   "sku": "peavey-nashville-session-115-200w-pedal-steel-guitar-amp-combo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Peavey. Supports an efficient recording or production workflow. 200 W output.",
-  "description": "The Peavey Nashville Session 115 200w Pedal Steel Guitar Amp Combo is a studio accessory from Peavey. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 200 W output.",
+  "shortDescription": "Guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. 200 W output.",
+  "description": "The Peavey Nashville Session 115 200w Pedal Steel Guitar Amp Combo is a guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 200 W output.",
   "metaTitle": "Peavey Nashville Session 115 200w Pedal Steel Guitar Amp…",
-  "metaDescription": "Studio accessory from Peavey. Supports an efficient recording or production workflow. 200 W output. The Peavey Nashville Session 115 200w Pedal Steel Guitar…",
+  "metaDescription": "Guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. 200 W output. The Peavey Nashville Session 115 200w Pedal Steel…",
   "content": [
    {
     "h2": "Peavey Nashville Session 115 200w Pedal Steel Guitar Amp Combo Overview",
-    "body": "The Peavey Nashville Session 115 200w Pedal Steel Guitar Amp Combo is a studio accessory from Peavey. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 200 W output."
+    "body": "The Peavey Nashville Session 115 200w Pedal Steel Guitar Amp Combo is a guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 200 W output."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "All-in-One",
+      "body": "Amplifier and speaker in one cabinet — plug in and play."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Gig and Rehearsal Volume",
+      "body": "Enough level for practice, rehearsal and stage use, depending on model."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Tone Shaping",
+      "body": "Front-panel controls to dial in clean and driven sounds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For rehearsals, gigs, recording and home practice."
    }
   ],
   "images": [
@@ -95,41 +95,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "peavey-nashville-session-112-200w-pedal-steel-guitar-amp-combo",
   "name": "Peavey Nashville Session 112 200w Pedal Steel Guitar Amp Combo",
   "brand": "Peavey",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Guitar Amp Combos",
   "price": 1756,
   "sku": "peavey-nashville-session-112-200w-pedal-steel-guitar-amp-combo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Peavey. Supports an efficient recording or production workflow. 200 W output.",
-  "description": "The Peavey Nashville Session 112 200w Pedal Steel Guitar Amp Combo is a studio accessory from Peavey. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 200 W output.",
+  "shortDescription": "Guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. 200 W output.",
+  "description": "The Peavey Nashville Session 112 200w Pedal Steel Guitar Amp Combo is a guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 200 W output.",
   "metaTitle": "Peavey Nashville Session 112 200w Pedal Steel Guitar Amp…",
-  "metaDescription": "Studio accessory from Peavey. Supports an efficient recording or production workflow. 200 W output. The Peavey Nashville Session 112 200w Pedal Steel Guitar…",
+  "metaDescription": "Guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. 200 W output. The Peavey Nashville Session 112 200w Pedal Steel…",
   "content": [
    {
     "h2": "Peavey Nashville Session 112 200w Pedal Steel Guitar Amp Combo Overview",
-    "body": "The Peavey Nashville Session 112 200w Pedal Steel Guitar Amp Combo is a studio accessory from Peavey. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 200 W output."
+    "body": "The Peavey Nashville Session 112 200w Pedal Steel Guitar Amp Combo is a guitar amplifier combo from Peavey. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 200 W output."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "All-in-One",
+      "body": "Amplifier and speaker in one cabinet — plug in and play."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Gig and Rehearsal Volume",
+      "body": "Enough level for practice, rehearsal and stage use, depending on model."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Tone Shaping",
+      "body": "Front-panel controls to dial in clean and driven sounds."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For rehearsals, gigs, recording and home practice."
    }
   ],
   "images": [
@@ -185,41 +185,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "orange-pedal-baby-100-class-a-b-power-amplifier",
   "name": "Orange Pedal Baby 100 Class A/B Power Amplifier",
   "brand": "Orange",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Guitar Amp Heads",
   "price": 679,
   "sku": "orange-pedal-baby",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Orange. Supports an efficient recording or production workflow.",
-  "description": "The Orange Pedal Baby 100 Class A/B Power Amplifier is a studio accessory from Orange. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Guitar amplifier head from Orange. Pairs with a separate speaker cabinet of your choice.",
+  "description": "The Orange Pedal Baby 100 Class A/B Power Amplifier is a guitar amplifier head from Orange. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound.",
   "metaTitle": "Orange Pedal Baby 100 Class A/B Power Amplifier",
-  "metaDescription": "Studio accessory from Orange. Supports an efficient recording or production workflow. The Orange Pedal Baby 100 Class A/B Power Amplifier is a studio…",
+  "metaDescription": "Guitar amplifier head from Orange. Pairs with a separate speaker cabinet of your choice. The Orange Pedal Baby 100 Class A/B Power Amplifier is a guitar…",
   "content": [
    {
     "h2": "Orange Pedal Baby 100 Class A/B Power Amplifier Overview",
-    "body": "The Orange Pedal Baby 100 Class A/B Power Amplifier is a studio accessory from Orange. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Orange Pedal Baby 100 Class A/B Power Amplifier is a guitar amplifier head from Orange. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Amp Head Design",
+      "body": "Pairs with a separate speaker cabinet of your choice."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Serious Tone",
+      "body": "Designed for players who want control over their core sound."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stage Power",
+      "body": "Built for rehearsal rooms, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For gigging guitarists, recording sessions and tone chasers."
    }
   ],
   "images": [
@@ -230,41 +230,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "seymour-duncan-powerstage-100-stereo-pedalboard-amplifier",
   "name": "Seymour Duncan Powerstage 100 STEREO Pedalboard Amplifier",
   "brand": "Seymour Duncan",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Guitar Amp Heads",
   "price": 993,
   "sku": "seymour-duncan-powerstage-100-stereo-pedalboard-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Seymour Duncan. Supports an efficient recording or production workflow.",
-  "description": "The Seymour Duncan Powerstage 100 STEREO Pedalboard Amplifier is a studio accessory from Seymour Duncan. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice.",
+  "description": "The Seymour Duncan Powerstage 100 STEREO Pedalboard Amplifier is a guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound.",
   "metaTitle": "Seymour Duncan Powerstage 100 STEREO Pedalboard Amplifier",
-  "metaDescription": "Studio accessory from Seymour Duncan. Supports an efficient recording or production workflow. The Seymour Duncan Powerstage 100 STEREO Pedalboard Amplifier…",
+  "metaDescription": "Guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice. The Seymour Duncan Powerstage 100 STEREO Pedalboard…",
   "content": [
    {
     "h2": "Seymour Duncan Powerstage 100 STEREO Pedalboard Amplifier Overview",
-    "body": "The Seymour Duncan Powerstage 100 STEREO Pedalboard Amplifier is a studio accessory from Seymour Duncan. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Seymour Duncan Powerstage 100 STEREO Pedalboard Amplifier is a guitar amplifier head from Seymour Duncan. Pairs with a separate speaker cabinet of your choice. Designed for players who want control over their core sound."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Amp Head Design",
+      "body": "Pairs with a separate speaker cabinet of your choice."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Serious Tone",
+      "body": "Designed for players who want control over their core sound."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stage Power",
+      "body": "Built for rehearsal rooms, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For gigging guitarists, recording sessions and tone chasers."
    }
   ],
   "images": [
@@ -275,41 +275,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "alesis-nitroamp-70w-compact-mountable-drum-monitor",
   "name": "Alesis NITROAMP 70w Compact Mountable Drum Monitor",
   "brand": "Alesis",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "dj-live-sound",
+  "subcategory": "PA Speakers & Subwoofers",
   "price": 149,
   "sku": "alesis-nitroamp-70w-compact-mountable-drum-monitor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Alesis. Supports an efficient recording or production workflow. 70 W output.",
-  "description": "The Alesis NITROAMP 70w Compact Mountable Drum Monitor is a studio accessory from Alesis. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 70 W output.",
+  "shortDescription": "PA speaker from Alesis. Delivers music and voice to an audience. 70 W output.",
+  "description": "The Alesis NITROAMP 70w Compact Mountable Drum Monitor is a PA speaker from Alesis. Delivers music and voice to an audience. As listed in the product name. Key details from the model name: 70 W output.",
   "metaTitle": "Alesis NITROAMP 70w Compact Mountable Drum Monitor",
-  "metaDescription": "Studio accessory from Alesis. Supports an efficient recording or production workflow. 70 W output. The Alesis NITROAMP 70w Compact Mountable Drum Monitor is…",
+  "metaDescription": "PA speaker from Alesis. Delivers music and voice to an audience. 70 W output. The Alesis NITROAMP 70w Compact Mountable Drum Monitor is a PA speaker from…",
   "content": [
    {
     "h2": "Alesis NITROAMP 70w Compact Mountable Drum Monitor Overview",
-    "body": "The Alesis NITROAMP 70w Compact Mountable Drum Monitor is a studio accessory from Alesis. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 70 W output."
+    "body": "The Alesis NITROAMP 70w Compact Mountable Drum Monitor is a PA speaker from Alesis. Delivers music and voice to an audience. As listed in the product name. Key details from the model name: 70 W output."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Clear Projection",
+      "body": "Delivers music and voice to an audience."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Powered or Passive",
+      "body": "As listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Event Ready",
+      "body": "For bands, DJs, venues and functions."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For live music, events, worship and functions."
    }
   ],
   "images": [
@@ -320,41 +320,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "alesis-nitroamp-pro-8-compact-drum-monitor",
   "name": "Alesis NitroAmp PRO 8” Compact Drum Monitor",
   "brand": "Alesis",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "dj-live-sound",
+  "subcategory": "PA Speakers & Subwoofers",
   "price": 220,
   "sku": "alesis-nitroamp-pro-8-compact-drum-monitor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Alesis. Supports an efficient recording or production workflow. 8-inch size.",
-  "description": "The Alesis NitroAmp PRO 8” Compact Drum Monitor is a studio accessory from Alesis. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 8-inch size.",
+  "shortDescription": "PA speaker from Alesis. Delivers music and voice to an audience. 8-inch size.",
+  "description": "The Alesis NitroAmp PRO 8” Compact Drum Monitor is a PA speaker from Alesis. Delivers music and voice to an audience. As listed in the product name. Key details from the model name: 8-inch size.",
   "metaTitle": "Alesis NitroAmp PRO 8” Compact Drum Monitor",
-  "metaDescription": "Studio accessory from Alesis. Supports an efficient recording or production workflow. 8-inch size. The Alesis NitroAmp PRO 8” Compact Drum Monitor is a…",
+  "metaDescription": "PA speaker from Alesis. Delivers music and voice to an audience. 8-inch size. The Alesis NitroAmp PRO 8” Compact Drum Monitor is a PA speaker from Alesis.…",
   "content": [
    {
     "h2": "Alesis NitroAmp PRO 8” Compact Drum Monitor Overview",
-    "body": "The Alesis NitroAmp PRO 8” Compact Drum Monitor is a studio accessory from Alesis. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 8-inch size."
+    "body": "The Alesis NitroAmp PRO 8” Compact Drum Monitor is a PA speaker from Alesis. Delivers music and voice to an audience. As listed in the product name. Key details from the model name: 8-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Clear Projection",
+      "body": "Delivers music and voice to an audience."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Powered or Passive",
+      "body": "As listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Event Ready",
+      "body": "For bands, DJs, venues and functions."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For live music, events, worship and functions."
    }
   ],
   "images": [
@@ -365,41 +365,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "ampete-8fx-effects-loop-switching",
   "name": "Ampete 8FX Effects Loop Switching",
   "brand": "Ampete",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 1424,
   "sku": "ampete-8fx-effects-loop-switching",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Ampete. Supports an efficient recording or production workflow.",
-  "description": "The Ampete 8FX Effects Loop Switching is a studio accessory from Ampete. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Utility pedal from Ampete. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Ampete 8FX Effects Loop Switching is an utility pedal from Ampete. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Ampete 8FX Effects Loop Switching",
-  "metaDescription": "Studio accessory from Ampete. Supports an efficient recording or production workflow. The Ampete 8FX Effects Loop Switching is a studio accessory from…",
+  "metaDescription": "Utility pedal from Ampete. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Ampete 8FX Effects Loop Switching is an utility…",
   "content": [
    {
     "h2": "Ampete 8FX Effects Loop Switching Overview",
-    "body": "The Ampete 8FX Effects Loop Switching is a studio accessory from Ampete. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Ampete 8FX Effects Loop Switching is an utility pedal from Ampete. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Pedalboard Ready",
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -455,41 +455,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "boss-bt-dual-bluetooth-midi-adaptor",
   "name": "Boss BT-DUAL Bluetooth / MIDI Adaptor",
   "brand": "Boss",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 78,
   "sku": "boss-btdual-adaptor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Boss. Supports an efficient recording or production workflow.",
-  "description": "The Boss BT-DUAL Bluetooth / MIDI Adaptor is a studio accessory from Boss. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control.",
+  "description": "The Boss BT-DUAL Bluetooth / MIDI Adaptor is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Boss BT-DUAL Bluetooth / MIDI Adaptor",
-  "metaDescription": "Studio accessory from Boss. Supports an efficient recording or production workflow. The Boss BT-DUAL Bluetooth / MIDI Adaptor is a studio accessory from…",
+  "metaDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control. The Boss BT-DUAL Bluetooth / MIDI Adaptor is an amplifier accessory…",
   "content": [
    {
     "h2": "Boss BT-DUAL Bluetooth / MIDI Adaptor Overview",
-    "body": "The Boss BT-DUAL Bluetooth / MIDI Adaptor is a studio accessory from Boss. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Boss BT-DUAL Bluetooth / MIDI Adaptor is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -500,41 +500,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "yamaha-yw10t-2-4ghz-wireless-transmitter-for-yamaha-thr-ii-series",
   "name": "Yamaha YW10T 2.4GHz Wireless Transmitter for Yamaha THR-II Series",
   "brand": "Yamaha",
-  "category": "music-audio",
-  "subcategory": "Wireless Systems",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 202,
   "sku": "yamaha-yw10t-2-4ghz-wireless-transmitter-for-yamaha-thr-ii-series",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wireless audio system from Yamaha. Move freely without cables.",
-  "description": "The Yamaha YW10T 2.4GHz Wireless Transmitter for Yamaha THR-II Series is a wireless audio system from Yamaha. Move freely without cables. Stable digital or UHF transmission, depending on model.",
+  "shortDescription": "Amplifier accessory from Yamaha. Keeps your amplifier running, protected or under control.",
+  "description": "The Yamaha YW10T 2.4GHz Wireless Transmitter for Yamaha THR-II Series is an amplifier accessory from Yamaha. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Yamaha YW10T 2.4GHz Wireless Transmitter for Yamaha THR-II…",
-  "metaDescription": "Wireless audio system from Yamaha. Move freely without cables. The Yamaha YW10T 2.4GHz Wireless Transmitter for Yamaha THR-II Series is a wireless audio…",
+  "metaDescription": "Amplifier accessory from Yamaha. Keeps your amplifier running, protected or under control. The Yamaha YW10T 2.4GHz Wireless Transmitter for Yamaha THR-II…",
   "content": [
    {
     "h2": "Yamaha YW10T 2.4GHz Wireless Transmitter for Yamaha THR-II Series Overview",
-    "body": "The Yamaha YW10T 2.4GHz Wireless Transmitter for Yamaha THR-II Series is a wireless audio system from Yamaha. Move freely without cables. Stable digital or UHF transmission, depending on model."
+    "body": "The Yamaha YW10T 2.4GHz Wireless Transmitter for Yamaha THR-II Series is an amplifier accessory from Yamaha. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Wireless Freedom",
-      "body": "Move freely without cables."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Reliable Link",
-      "body": "Stable digital or UHF transmission, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Professional Use",
-      "body": "Built for stage, broadcast and film."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For presenters, performers and film crews."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -545,41 +545,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "mogami-gold-studio-microphone-cable-xlr-6ft",
   "name": "Mogami Gold Studio Microphone Cable XLR - 6ft",
   "brand": "Mogami",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "cables-connectors",
+  "subcategory": "Audio Cables",
   "price": 86,
   "sku": "mogami-studio-microphone-cable-xlr-6ft",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Mogami. Captures the nuance of vocals and instruments.",
-  "description": "The Mogami Gold Studio Microphone Cable XLR - 6ft is a studio microphone from Mogami. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Audio cable from Mogami. Reliable audio connection.",
+  "description": "The Mogami Gold Studio Microphone Cable XLR - 6ft is an audio cable from Mogami. Reliable audio connection. Length as listed in the product name.",
   "metaTitle": "Mogami Gold Studio Microphone Cable XLR - 6ft",
-  "metaDescription": "Studio microphone from Mogami. Captures the nuance of vocals and instruments. The Mogami Gold Studio Microphone Cable XLR - 6ft is a studio microphone from…",
+  "metaDescription": "Audio cable from Mogami. Reliable audio connection. The Mogami Gold Studio Microphone Cable XLR - 6ft is an audio cable from Mogami. Reliable audio…",
   "content": [
    {
     "h2": "Mogami Gold Studio Microphone Cable XLR - 6ft Overview",
-    "body": "The Mogami Gold Studio Microphone Cable XLR - 6ft is a studio microphone from Mogami. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Mogami Gold Studio Microphone Cable XLR - 6ft is an audio cable from Mogami. Reliable audio connection. Length as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Clean Signal",
+      "body": "Reliable audio connection."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Pro Build",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For musicians, engineers and crews."
    }
   ],
   "images": [
@@ -590,41 +590,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "fryette-amplification-power-station-carry-bag",
   "name": "Fryette Amplification Power Station Carry Bag",
   "brand": "Fryette Amplification",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 151,
   "sku": "fryette-101-00024",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Fryette Amplification. Supports an efficient recording or production workflow.",
-  "description": "The Fryette Amplification Power Station Carry Bag is a studio accessory from Fryette Amplification. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Amplifier accessory from Fryette Amplification. Keeps your amplifier running, protected or under control.",
+  "description": "The Fryette Amplification Power Station Carry Bag is an amplifier accessory from Fryette Amplification. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Fryette Amplification Power Station Carry Bag",
-  "metaDescription": "Studio accessory from Fryette Amplification. Supports an efficient recording or production workflow. The Fryette Amplification Power Station Carry Bag is a…",
+  "metaDescription": "Amplifier accessory from Fryette Amplification. Keeps your amplifier running, protected or under control. The Fryette Amplification Power Station Carry Bag…",
   "content": [
    {
     "h2": "Fryette Amplification Power Station Carry Bag Overview",
-    "body": "The Fryette Amplification Power Station Carry Bag is a studio accessory from Fryette Amplification. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Fryette Amplification Power Station Carry Bag is an amplifier accessory from Fryette Amplification. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -635,41 +635,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roland-psb240a-ac-power-adaptor",
   "name": "Roland PSB240A AC Power Adaptor",
   "brand": "Roland",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Pedal Power, Boards & Cables",
   "price": 61,
   "sku": "roland-psb-240a-ac-power-adaptor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow.",
-  "description": "The Roland PSB240A AC Power Adaptor is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Pedalboard accessory from Roland. Power, mount or connect your pedals neatly.",
+  "description": "The Roland PSB240A AC Power Adaptor is a pedalboard accessory from Roland. Power, mount or connect your pedals neatly. Designed to reduce noise and failures.",
   "metaTitle": "Roland PSB240A AC Power Adaptor",
-  "metaDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow. The Roland PSB240A AC Power Adaptor is a studio accessory from Roland.…",
+  "metaDescription": "Pedalboard accessory from Roland. Power, mount or connect your pedals neatly. The Roland PSB240A AC Power Adaptor is a pedalboard accessory from Roland.…",
   "content": [
    {
     "h2": "Roland PSB240A AC Power Adaptor Overview",
-    "body": "The Roland PSB240A AC Power Adaptor is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Roland PSB240A AC Power Adaptor is a pedalboard accessory from Roland. Power, mount or connect your pedals neatly. Designed to reduce noise and failures."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Tidy Rig",
+      "body": "Power, mount or connect your pedals neatly."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Reliable Connection",
+      "body": "Designed to reduce noise and failures."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Gig Ready",
+      "body": "Built for setting up and packing down quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For guitarists building a pedalboard."
    }
   ],
   "images": [
@@ -680,41 +680,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "ampeg-venture-v3-carry-bag",
   "name": "Ampeg VENTURE V3 Carry Bag",
   "brand": "Ampeg",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 132,
   "sku": "ampeg-venture-v3-carry-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Ampeg. Supports an efficient recording or production workflow.",
-  "description": "The Ampeg VENTURE V3 Carry Bag is a studio accessory from Ampeg. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Amplifier accessory from Ampeg. Keeps your amplifier running, protected or under control.",
+  "description": "The Ampeg VENTURE V3 Carry Bag is an amplifier accessory from Ampeg. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Ampeg VENTURE V3 Carry Bag",
-  "metaDescription": "Studio accessory from Ampeg. Supports an efficient recording or production workflow. The Ampeg VENTURE V3 Carry Bag is a studio accessory from Ampeg.…",
+  "metaDescription": "Amplifier accessory from Ampeg. Keeps your amplifier running, protected or under control. The Ampeg VENTURE V3 Carry Bag is an amplifier accessory from…",
   "content": [
    {
     "h2": "Ampeg VENTURE V3 Carry Bag Overview",
-    "body": "The Ampeg VENTURE V3 Carry Bag is a studio accessory from Ampeg. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Ampeg VENTURE V3 Carry Bag is an amplifier accessory from Ampeg. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -726,40 +726,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix ADX-CABGRABXL Mic Clamp for Large Guitar amps & cabs",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 122,
   "sku": "audix-adx-cabgrabxl-mic-clamp-for-large-guitar-amps-cabs",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments.",
-  "description": "The Audix ADX-CABGRABXL Mic Clamp for Large Guitar amps & cabs is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from Audix. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Audix ADX-CABGRABXL Mic Clamp for Large Guitar amps & cabs is a studio accessory from Audix. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Audix ADX-CABGRABXL Mic Clamp for Large Guitar amps & cabs",
-  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. The Audix ADX-CABGRABXL Mic Clamp for Large Guitar amps & cabs is a studio…",
+  "metaDescription": "Studio accessory from Audix. Positions mics and speakers or treats the room for better sound. The Audix ADX-CABGRABXL Mic Clamp for Large Guitar amps & cabs…",
   "content": [
    {
     "h2": "Audix ADX-CABGRABXL Mic Clamp for Large Guitar amps & cabs Overview",
-    "body": "The Audix ADX-CABGRABXL Mic Clamp for Large Guitar amps & cabs is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Audix ADX-CABGRABXL Mic Clamp for Large Guitar amps & cabs is a studio accessory from Audix. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -771,40 +771,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix ADX-CABGRAB1 Mic Clamp for Guitar amps & cabs",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 105,
   "sku": "audix-adx-cabgrab1-mic-clamp-for-guitar-amps-cabs",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments.",
-  "description": "The Audix ADX-CABGRAB1 Mic Clamp for Guitar amps & cabs is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from Audix. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Audix ADX-CABGRAB1 Mic Clamp for Guitar amps & cabs is a studio accessory from Audix. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Audix ADX-CABGRAB1 Mic Clamp for Guitar amps & cabs",
-  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. The Audix ADX-CABGRAB1 Mic Clamp for Guitar amps & cabs is a studio microphone…",
+  "metaDescription": "Studio accessory from Audix. Positions mics and speakers or treats the room for better sound. The Audix ADX-CABGRAB1 Mic Clamp for Guitar amps & cabs is a…",
   "content": [
    {
     "h2": "Audix ADX-CABGRAB1 Mic Clamp for Guitar amps & cabs Overview",
-    "body": "The Audix ADX-CABGRAB1 Mic Clamp for Guitar amps & cabs is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Audix ADX-CABGRAB1 Mic Clamp for Guitar amps & cabs is a studio accessory from Audix. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -815,41 +815,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "orange-valve-tester-mkii",
   "name": "Orange Valve Tester MKII",
   "brand": "Orange",
-  "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 1614,
   "sku": "orange-valve-tester-mkii-special-order",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Orange. Shapes and controls your sound at the recording stage.",
-  "description": "The Orange Valve Tester MKII is a studio processor from Orange. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Amplifier accessory from Orange. Keeps your amplifier running, protected or under control.",
+  "description": "The Orange Valve Tester MKII is an amplifier accessory from Orange. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Orange Valve Tester MKII",
-  "metaDescription": "Studio processor from Orange. Shapes and controls your sound at the recording stage. The Orange Valve Tester MKII is a studio processor from Orange. Shapes…",
+  "metaDescription": "Amplifier accessory from Orange. Keeps your amplifier running, protected or under control. The Orange Valve Tester MKII is an amplifier accessory from…",
   "content": [
    {
     "h2": "Orange Valve Tester MKII Overview",
-    "body": "The Orange Valve Tester MKII is a studio processor from Orange. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Orange Valve Tester MKII is an amplifier accessory from Orange. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -860,41 +860,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "boss-cb-ktngo-carry-case-for-katana-go",
   "name": "Boss CB-KTNGO Carry Case for KATANA:GO",
   "brand": "Boss",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 30,
   "sku": "boss-cb-ktngo-carry-case-for-katana-go",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Boss. Supports an efficient recording or production workflow.",
-  "description": "The Boss CB-KTNGO Carry Case for KATANA:GO is a studio accessory from Boss. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control.",
+  "description": "The Boss CB-KTNGO Carry Case for KATANA:GO is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Boss CB-KTNGO Carry Case for KATANA:GO",
-  "metaDescription": "Studio accessory from Boss. Supports an efficient recording or production workflow. The Boss CB-KTNGO Carry Case for KATANA:GO is a studio accessory from…",
+  "metaDescription": "Amplifier accessory from Boss. Keeps your amplifier running, protected or under control. The Boss CB-KTNGO Carry Case for KATANA:GO is an amplifier…",
   "content": [
    {
     "h2": "Boss CB-KTNGO Carry Case for KATANA:GO Overview",
-    "body": "The Boss CB-KTNGO Carry Case for KATANA:GO is a studio accessory from Boss. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Boss CB-KTNGO Carry Case for KATANA:GO is an amplifier accessory from Boss. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -905,41 +905,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "ampeg-venture-v12-carry-bag",
   "name": "Ampeg VENTURE V12 Carry Bag",
   "brand": "Ampeg",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 175,
   "sku": "ampeg-venture-v12-carry-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Ampeg. Supports an efficient recording or production workflow.",
-  "description": "The Ampeg VENTURE V12 Carry Bag is a studio accessory from Ampeg. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Amplifier accessory from Ampeg. Keeps your amplifier running, protected or under control.",
+  "description": "The Ampeg VENTURE V12 Carry Bag is an amplifier accessory from Ampeg. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Ampeg VENTURE V12 Carry Bag",
-  "metaDescription": "Studio accessory from Ampeg. Supports an efficient recording or production workflow. The Ampeg VENTURE V12 Carry Bag is a studio accessory from Ampeg.…",
+  "metaDescription": "Amplifier accessory from Ampeg. Keeps your amplifier running, protected or under control. The Ampeg VENTURE V12 Carry Bag is an amplifier accessory from…",
   "content": [
    {
     "h2": "Ampeg VENTURE V12 Carry Bag Overview",
-    "body": "The Ampeg VENTURE V12 Carry Bag is a studio accessory from Ampeg. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Ampeg VENTURE V12 Carry Bag is an amplifier accessory from Ampeg. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -950,41 +950,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roland-wztcsv-steve-vai-waza-amp-tone-capsule-clearance-stock",
   "name": "Roland WZTCSV Steve Vai Waza Amp Tone Capsule (Clearance Stock)",
   "brand": "Roland",
-  "category": "music-audio",
-  "subcategory": "Wireless Systems",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 190,
   "sku": "roland-wztcsv-steve-vai-waza-amp-tone-capsule-clearance",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wireless audio system from Roland. Move freely without cables.",
-  "description": "The Roland WZTCSV Steve Vai Waza Amp Tone Capsule (Clearance Stock) is a wireless audio system from Roland. Move freely without cables. Stable digital or UHF transmission, depending on model.",
+  "shortDescription": "Amplifier accessory from Roland. Keeps your amplifier running, protected or under control.",
+  "description": "The Roland WZTCSV Steve Vai Waza Amp Tone Capsule (Clearance Stock) is an amplifier accessory from Roland. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Roland WZTCSV Steve Vai Waza Amp Tone Capsule",
-  "metaDescription": "Wireless audio system from Roland. Move freely without cables. The Roland WZTCSV Steve Vai Waza Amp Tone Capsule (Clearance Stock) is a wireless audio…",
+  "metaDescription": "Amplifier accessory from Roland. Keeps your amplifier running, protected or under control. The Roland WZTCSV Steve Vai Waza Amp Tone Capsule (Clearance…",
   "content": [
    {
     "h2": "Roland WZTCSV Steve Vai Waza Amp Tone Capsule Overview",
-    "body": "The Roland WZTCSV Steve Vai Waza Amp Tone Capsule (Clearance Stock) is a wireless audio system from Roland. Move freely without cables. Stable digital or UHF transmission, depending on model."
+    "body": "The Roland WZTCSV Steve Vai Waza Amp Tone Capsule (Clearance Stock) is an amplifier accessory from Roland. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Wireless Freedom",
-      "body": "Move freely without cables."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Reliable Link",
-      "body": "Stable digital or UHF transmission, depending on model."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Professional Use",
-      "body": "Built for stage, broadcast and film."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For presenters, performers and film crews."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -996,40 +996,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "sE Electronics guitaRF reflexion filter/mic stand",
   "brand": "SE Electronics",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 352,
   "sku": "se-electronics-guitarf-reflexion-filter-mic-stand",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from SE Electronics. Captures the nuance of vocals and instruments.",
-  "description": "The sE Electronics guitaRF reflexion filter/mic stand is a studio microphone from SE Electronics. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from SE Electronics. Positions mics and speakers or treats the room for better sound.",
+  "description": "The sE Electronics guitaRF reflexion filter/mic stand is a studio accessory from SE Electronics. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "sE Electronics guitaRF reflexion filter/mic stand",
-  "metaDescription": "Studio microphone from SE Electronics. Captures the nuance of vocals and instruments. The sE Electronics guitaRF reflexion filter/mic stand is a studio…",
+  "metaDescription": "Studio accessory from SE Electronics. Positions mics and speakers or treats the room for better sound. The sE Electronics guitaRF reflexion filter/mic stand…",
   "content": [
    {
     "h2": "sE Electronics guitaRF reflexion filter/mic stand Overview",
-    "body": "The sE Electronics guitaRF reflexion filter/mic stand is a studio microphone from SE Electronics. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The sE Electronics guitaRF reflexion filter/mic stand is a studio accessory from SE Electronics. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -1040,41 +1040,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "mesa-boogie-subway-wd-800-2-button-eq-mute-switch",
   "name": "Mesa Boogie Subway WD-800 2-Button EQ/Mute Switch",
   "brand": "Mesa Boogie",
-  "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 132,
   "sku": "mesa-boogie-subway-wd-800-2-button-eq-mute-switch-special-order",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Mesa Boogie. Shapes and controls your sound at the recording stage.",
-  "description": "The Mesa Boogie Subway WD-800 2-Button EQ/Mute Switch is a studio processor from Mesa Boogie. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control.",
+  "description": "The Mesa Boogie Subway WD-800 2-Button EQ/Mute Switch is an amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Mesa Boogie Subway WD-800 2-Button EQ/Mute Switch",
-  "metaDescription": "Studio processor from Mesa Boogie. Shapes and controls your sound at the recording stage. The Mesa Boogie Subway WD-800 2-Button EQ/Mute Switch is a studio…",
+  "metaDescription": "Amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control. The Mesa Boogie Subway WD-800 2-Button EQ/Mute Switch is an…",
   "content": [
    {
     "h2": "Mesa Boogie Subway WD-800 2-Button EQ/Mute Switch Overview",
-    "body": "The Mesa Boogie Subway WD-800 2-Button EQ/Mute Switch is a studio processor from Mesa Boogie. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Mesa Boogie Subway WD-800 2-Button EQ/Mute Switch is an amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -1085,41 +1085,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "mesa-boogie-str-448-6l6-matched-pair-tubes-valves",
   "name": "Mesa Boogie STR-448 6L6 Matched Pair Tubes / Valves",
   "brand": "Mesa Boogie",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 360,
   "sku": "mesa-boogie-str-448-6l6-matched-pair-tubes-valves",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Mesa Boogie. Supports an efficient recording or production workflow.",
-  "description": "The Mesa Boogie STR-448 6L6 Matched Pair Tubes / Valves is a studio accessory from Mesa Boogie. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control.",
+  "description": "The Mesa Boogie STR-448 6L6 Matched Pair Tubes / Valves is an amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Mesa Boogie STR-448 6L6 Matched Pair Tubes / Valves",
-  "metaDescription": "Studio accessory from Mesa Boogie. Supports an efficient recording or production workflow. The Mesa Boogie STR-448 6L6 Matched Pair Tubes / Valves is a…",
+  "metaDescription": "Amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control. The Mesa Boogie STR-448 6L6 Matched Pair Tubes / Valves is…",
   "content": [
    {
     "h2": "Mesa Boogie STR-448 6L6 Matched Pair Tubes / Valves Overview",
-    "body": "The Mesa Boogie STR-448 6L6 Matched Pair Tubes / Valves is a studio accessory from Mesa Boogie. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Mesa Boogie STR-448 6L6 Matched Pair Tubes / Valves is an amplifier accessory from Mesa Boogie. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -1130,41 +1130,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "friedman-ir-x-dual-tube-high-voltage-preamp-pedal",
   "name": "Friedman IR-X Dual Tube High Voltage Preamp Pedal",
   "brand": "Friedman Amplification",
-  "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "category": "amps-effects",
+  "subcategory": "Compressors, EQ & Utility",
   "price": 854,
   "sku": "friedman-ir-x-dual-tube-high-voltage-preamp-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Friedman Amplification. Shapes and controls your sound at the recording stage.",
-  "description": "The Friedman IR-X Dual Tube High Voltage Preamp Pedal is a studio processor from Friedman Amplification. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Utility pedal from Friedman Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape.",
+  "description": "The Friedman IR-X Dual Tube High Voltage Preamp Pedal is an utility pedal from Friedman Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it.",
   "metaTitle": "Friedman IR-X Dual Tube High Voltage Preamp Pedal",
-  "metaDescription": "Studio processor from Friedman Amplification. Shapes and controls your sound at the recording stage. The Friedman IR-X Dual Tube High Voltage Preamp Pedal…",
+  "metaDescription": "Utility pedal from Friedman Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape. The Friedman IR-X Dual Tube High…",
   "content": [
    {
     "h2": "Friedman IR-X Dual Tube High Voltage Preamp Pedal Overview",
-    "body": "The Friedman IR-X Dual Tube High Voltage Preamp Pedal is a studio processor from Friedman Amplification. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Friedman IR-X Dual Tube High Voltage Preamp Pedal is an utility pedal from Friedman Amplification. Compression, EQ, gating, buffering or switching to keep your rig in shape. Designed to support your tone rather than colour it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Rig Control",
+      "body": "Compression, EQ, gating, buffering or switching to keep your rig in shape."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Transparent Workhorse",
+      "body": "Designed to support your tone rather than colour it."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Pedalboard Ready",
+      "body": "Compact and gig-tough."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For players fine-tuning a pedalboard."
    }
   ],
   "images": [
@@ -1175,41 +1175,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "line-6-powercab-112-112-plus-cover",
   "name": "Line 6 Powercab 112/112 Plus Cover",
   "brand": "Line 6",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "amps-effects",
+  "subcategory": "Amp Accessories & Load Boxes",
   "price": 149,
   "sku": "line6-powercab-cover",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Line 6. Supports an efficient recording or production workflow.",
-  "description": "The Line 6 Powercab 112/112 Plus Cover is a studio accessory from Line 6. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control.",
+  "description": "The Line 6 Powercab 112/112 Plus Cover is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name.",
   "metaTitle": "Line 6 Powercab 112/112 Plus Cover",
-  "metaDescription": "Studio accessory from Line 6. Supports an efficient recording or production workflow. The Line 6 Powercab 112/112 Plus Cover is a studio accessory from Line…",
+  "metaDescription": "Amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. The Line 6 Powercab 112/112 Plus Cover is an amplifier accessory…",
   "content": [
    {
     "h2": "Line 6 Powercab 112/112 Plus Cover Overview",
-    "body": "The Line 6 Powercab 112/112 Plus Cover is a studio accessory from Line 6. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Line 6 Powercab 112/112 Plus Cover is an amplifier accessory from Line 6. Keeps your amplifier running, protected or under control. Designed for the amp or use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rig Essential",
+      "body": "Keeps your amplifier running, protected or under control."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Direct Fit",
+      "body": "Designed for the amp or use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Reliable",
+      "body": "Built for regular use on stage and in the studio."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For guitar and bass players maintaining or expanding their rig."
    }
   ],
   "images": [
@@ -1400,41 +1400,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "native-instruments-traktor-z1-mk2-mixer",
   "name": "Native Instruments Traktor Z1 MK2 Mixer",
   "brand": "Native Instruments",
-  "category": "music-audio",
-  "subcategory": "Recorders & Mixers",
+  "category": "dj-live-sound",
+  "subcategory": "DJ Controllers & Mixers",
   "price": 350,
   "sku": "native-instruments-traktor-z1-mk2-mixer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Recorder or mixer from Native Instruments. Record and blend audio sources.",
-  "description": "The Native Instruments Traktor Z1 MK2 Mixer is a recorder or mixer from Native Instruments. Record and blend audio sources. Many models run on batteries for location use.",
+  "shortDescription": "DJ controller or mixer from Native Instruments. Blend tracks with hands-on controls.",
+  "description": "The Native Instruments Traktor Z1 MK2 Mixer is a DJ controller or mixer from Native Instruments. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model.",
   "metaTitle": "Native Instruments Traktor Z1 MK2 Mixer",
-  "metaDescription": "Recorder or mixer from Native Instruments. Record and blend audio sources. The Native Instruments Traktor Z1 MK2 Mixer is a recorder or mixer from Native…",
+  "metaDescription": "DJ controller or mixer from Native Instruments. Blend tracks with hands-on controls. The Native Instruments Traktor Z1 MK2 Mixer is a DJ controller or mixer…",
   "content": [
    {
     "h2": "Native Instruments Traktor Z1 MK2 Mixer Overview",
-    "body": "The Native Instruments Traktor Z1 MK2 Mixer is a recorder or mixer from Native Instruments. Record and blend audio sources. Many models run on batteries for location use."
+    "body": "The Native Instruments Traktor Z1 MK2 Mixer is a DJ controller or mixer from Native Instruments. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Capture and Mix",
-      "body": "Record and blend audio sources."
+      "h3": "Mix Live",
+      "body": "Blend tracks with hands-on controls."
      },
      {
-      "h3": "Portable Options",
-      "body": "Many models run on batteries for location use."
+      "h3": "Software Ready",
+      "body": "Works with popular DJ software or as a standalone system, depending on model."
      },
      {
-      "h3": "Computer Friendly",
-      "body": "USB connection on many models."
+      "h3": "Club Workflow",
+      "body": "Layout familiar to working DJs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, bands, filmmakers and field recordists."
+    "body": "For mobile DJs, club DJs and beginners."
    }
   ],
   "images": [
@@ -1445,41 +1445,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "alphatheta-euphonia-professional-rotary-mixer",
   "name": "AlphaTheta euphonia Professional Rotary Mixer",
   "brand": "AlphaTheta",
-  "category": "music-audio",
-  "subcategory": "Recorders & Mixers",
+  "category": "dj-live-sound",
+  "subcategory": "DJ Controllers & Mixers",
   "price": 6269,
   "sku": "alphatheta-euphonia-professional-rotary-mixer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Recorder or mixer from AlphaTheta. Record and blend audio sources.",
-  "description": "The AlphaTheta euphonia Professional Rotary Mixer is a recorder or mixer from AlphaTheta. Record and blend audio sources. Many models run on batteries for location use.",
+  "shortDescription": "DJ controller or mixer from AlphaTheta. Blend tracks with hands-on controls.",
+  "description": "The AlphaTheta euphonia Professional Rotary Mixer is a DJ controller or mixer from AlphaTheta. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model.",
   "metaTitle": "AlphaTheta euphonia Professional Rotary Mixer",
-  "metaDescription": "Recorder or mixer from AlphaTheta. Record and blend audio sources. The AlphaTheta euphonia Professional Rotary Mixer is a recorder or mixer from AlphaTheta.…",
+  "metaDescription": "DJ controller or mixer from AlphaTheta. Blend tracks with hands-on controls. The AlphaTheta euphonia Professional Rotary Mixer is a DJ controller or mixer…",
   "content": [
    {
     "h2": "AlphaTheta euphonia Professional Rotary Mixer Overview",
-    "body": "The AlphaTheta euphonia Professional Rotary Mixer is a recorder or mixer from AlphaTheta. Record and blend audio sources. Many models run on batteries for location use."
+    "body": "The AlphaTheta euphonia Professional Rotary Mixer is a DJ controller or mixer from AlphaTheta. Blend tracks with hands-on controls. Works with popular DJ software or as a standalone system, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Capture and Mix",
-      "body": "Record and blend audio sources."
+      "h3": "Mix Live",
+      "body": "Blend tracks with hands-on controls."
      },
      {
-      "h3": "Portable Options",
-      "body": "Many models run on batteries for location use."
+      "h3": "Software Ready",
+      "body": "Works with popular DJ software or as a standalone system, depending on model."
      },
      {
-      "h3": "Computer Friendly",
-      "body": "USB connection on many models."
+      "h3": "Club Workflow",
+      "body": "Layout familiar to working DJs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, bands, filmmakers and field recordists."
+    "body": "For mobile DJs, club DJs and beginners."
    }
   ],
   "images": [
@@ -1535,41 +1535,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "korg-sequenz-mp-large-msg-carry-bag-for-medium-korg-synths",
   "name": "Korg / Sequenz MP-LARGE-MSG Carry Bag for Medium Korg Synths",
   "brand": "Korg",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 94,
   "sku": "korg-sequenz-mp-large-msg-carry-bag-for-medium-korg-synths",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Korg. Supports an efficient recording or production workflow.",
-  "description": "The Korg / Sequenz MP-LARGE-MSG Carry Bag for Medium Korg Synths is a studio accessory from Korg. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Keyboard accessory from Korg. An add-on for your keyboard, piano or synth.",
+  "description": "The Korg / Sequenz MP-LARGE-MSG Carry Bag for Medium Korg Synths is a keyboard accessory from Korg. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Korg / Sequenz MP-LARGE-MSG Carry Bag for Medium Korg Synths",
-  "metaDescription": "Studio accessory from Korg. Supports an efficient recording or production workflow. The Korg / Sequenz MP-LARGE-MSG Carry Bag for Medium Korg Synths is a…",
+  "metaDescription": "Keyboard accessory from Korg. An add-on for your keyboard, piano or synth. The Korg / Sequenz MP-LARGE-MSG Carry Bag for Medium Korg Synths is a keyboard…",
   "content": [
    {
     "h2": "Korg / Sequenz MP-LARGE-MSG Carry Bag for Medium Korg Synths Overview",
-    "body": "The Korg / Sequenz MP-LARGE-MSG Carry Bag for Medium Korg Synths is a studio accessory from Korg. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Korg / Sequenz MP-LARGE-MSG Carry Bag for Medium Korg Synths is a keyboard accessory from Korg. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -1715,41 +1715,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "udg-gear-ultimate-starter-bag-for-vinyl-records-accessories",
   "name": "UDG Gear Ultimate Starter Bag for Vinyl Records/Accessories",
   "brand": "UDG",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "dj-live-sound",
+  "subcategory": "DJ Headphones & Accessories",
   "price": 113,
   "sku": "udg-starterbag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from UDG. Supports an efficient recording or production workflow.",
-  "description": "The UDG Gear Ultimate Starter Bag for Vinyl Records/Accessories is a studio accessory from UDG. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "DJ case or bag from UDG. Protects your DJ gear in transit.",
+  "description": "The UDG Gear Ultimate Starter Bag for Vinyl Records/Accessories is a DJ case or bag from UDG. Protects your DJ gear in transit. Made for the gear listed in the product name.",
   "metaTitle": "UDG Gear Ultimate Starter Bag for Vinyl Records/Accessories",
-  "metaDescription": "Studio accessory from UDG. Supports an efficient recording or production workflow. The UDG Gear Ultimate Starter Bag for Vinyl Records/Accessories is a…",
+  "metaDescription": "DJ case or bag from UDG. Protects your DJ gear in transit. The UDG Gear Ultimate Starter Bag for Vinyl Records/Accessories is a DJ case or bag from UDG.…",
   "content": [
    {
     "h2": "UDG Gear Ultimate Starter Bag for Vinyl Records/Accessories Overview",
-    "body": "The UDG Gear Ultimate Starter Bag for Vinyl Records/Accessories is a studio accessory from UDG. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The UDG Gear Ultimate Starter Bag for Vinyl Records/Accessories is a DJ case or bag from UDG. Protects your DJ gear in transit. Made for the gear listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Protection",
+      "body": "Protects your DJ gear in transit."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Proper Fit",
+      "body": "Made for the gear listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Gig Ready",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mobile, club and touring DJs."
    }
   ],
   "images": [
@@ -1760,41 +1760,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "music-nomad-6-in-1-vinyl-record-care-kit",
   "name": "Music Nomad 6-in-1 Vinyl Record Care Kit",
   "brand": "Music Nomad",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "dj-live-sound",
+  "subcategory": "Turntables & Media Players",
   "price": 39,
   "sku": "music-nomad-6-in-1-vinyl-record-care-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Music Nomad. Supports an efficient recording or production workflow.",
-  "description": "The Music Nomad 6-in-1 Vinyl Record Care Kit is a studio accessory from Music Nomad. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Record care product from Music Nomad. Cleans dust and dirt from vinyl records.",
+  "description": "The Music Nomad 6-in-1 Vinyl Record Care Kit is a record care product from Music Nomad. Cleans dust and dirt from vinyl records. Helps protect your records and stylus.",
   "metaTitle": "Music Nomad 6-in-1 Vinyl Record Care Kit",
-  "metaDescription": "Studio accessory from Music Nomad. Supports an efficient recording or production workflow. The Music Nomad 6-in-1 Vinyl Record Care Kit is a studio…",
+  "metaDescription": "Record care product from Music Nomad. Cleans dust and dirt from vinyl records. The Music Nomad 6-in-1 Vinyl Record Care Kit is a record care product from…",
   "content": [
    {
     "h2": "Music Nomad 6-in-1 Vinyl Record Care Kit Overview",
-    "body": "The Music Nomad 6-in-1 Vinyl Record Care Kit is a studio accessory from Music Nomad. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Music Nomad 6-in-1 Vinyl Record Care Kit is a record care product from Music Nomad. Cleans dust and dirt from vinyl records. Helps protect your records and stylus."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Cleaner Records",
+      "body": "Cleans dust and dirt from vinyl records."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Protects Your Collection",
+      "body": "Helps protect your records and stylus."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For record collectors, DJs and home listeners."
    }
   ],
   "images": [
@@ -1805,41 +1805,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "audio-technica-at634a-record-cleaning-fluid",
   "name": "Audio Technica AT634a Record Cleaning Fluid",
   "brand": "Audio Technica",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "dj-live-sound",
+  "subcategory": "Turntables & Media Players",
   "price": 17.62,
   "sku": "audio-technica-at634a-record-cleaning-fluid",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Audio Technica. Supports an efficient recording or production workflow.",
-  "description": "The Audio Technica AT634a Record Cleaning Fluid is a studio accessory from Audio Technica. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Record care product from Audio Technica. Cleans dust and dirt from vinyl records.",
+  "description": "The Audio Technica AT634a Record Cleaning Fluid is a record care product from Audio Technica. Cleans dust and dirt from vinyl records. Helps protect your records and stylus.",
   "metaTitle": "Audio Technica AT634a Record Cleaning Fluid",
-  "metaDescription": "Studio accessory from Audio Technica. Supports an efficient recording or production workflow. The Audio Technica AT634a Record Cleaning Fluid is a studio…",
+  "metaDescription": "Record care product from Audio Technica. Cleans dust and dirt from vinyl records. The Audio Technica AT634a Record Cleaning Fluid is a record care product…",
   "content": [
    {
     "h2": "Audio Technica AT634a Record Cleaning Fluid Overview",
-    "body": "The Audio Technica AT634a Record Cleaning Fluid is a studio accessory from Audio Technica. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Audio Technica AT634a Record Cleaning Fluid is a record care product from Audio Technica. Cleans dust and dirt from vinyl records. Helps protect your records and stylus."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Cleaner Records",
+      "body": "Cleans dust and dirt from vinyl records."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Protects Your Collection",
+      "body": "Helps protect your records and stylus."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For record collectors, DJs and home listeners."
    }
   ],
   "images": [
@@ -1850,41 +1850,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "novation-launch-control-xl-3-control-surface",
   "name": "Novation Launch Control XL 3 Control Surface",
   "brand": "Novation",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "MIDI Controllers",
   "price": 282,
   "sku": "novation-launch-control-xl-3-control-surface",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Novation. Supports an efficient recording or production workflow.",
-  "description": "The Novation Launch Control XL 3 Control Surface is a studio accessory from Novation. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "MIDI controller from Novation. Play and control your DAW and virtual instruments.",
+  "description": "The Novation Launch Control XL 3 Control Surface is an MIDI controller from Novation. Play and control your DAW and virtual instruments. USB connection to a computer.",
   "metaTitle": "Novation Launch Control XL 3 Control Surface",
-  "metaDescription": "Studio accessory from Novation. Supports an efficient recording or production workflow. The Novation Launch Control XL 3 Control Surface is a studio…",
+  "metaDescription": "MIDI controller from Novation. Play and control your DAW and virtual instruments. The Novation Launch Control XL 3 Control Surface is an MIDI controller…",
   "content": [
    {
     "h2": "Novation Launch Control XL 3 Control Surface Overview",
-    "body": "The Novation Launch Control XL 3 Control Surface is a studio accessory from Novation. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Novation Launch Control XL 3 Control Surface is an MIDI controller from Novation. Play and control your DAW and virtual instruments. USB connection to a computer."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Control Your Software",
+      "body": "Play and control your DAW and virtual instruments."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Plug and Play",
+      "body": "USB connection to a computer."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Hands-On Workflow",
+      "body": "Keys, pads or knobs for faster production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, producers and live performers."
    }
   ],
   "images": [
@@ -1940,41 +1940,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "korg-electribe-2-music-production-station-blue",
   "name": "Korg Electribe 2 Music Production Station - Blue",
   "brand": "Korg",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 750,
   "sku": "korg-electribe-2-music-production-station-blue",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Korg. Supports an efficient recording or production workflow. Blue finish.",
-  "description": "The Korg Electribe 2 Music Production Station - Blue is a studio accessory from Korg. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Blue finish.",
+  "shortDescription": "Groovebox from Korg. Program drum patterns and grooves. Blue finish.",
+  "description": "The Korg Electribe 2 Music Production Station - Blue is a groovebox from Korg. Program drum patterns and grooves. Play patterns live. Key details from the model name: Blue finish.",
   "metaTitle": "Korg Electribe 2 Music Production Station - Blue",
-  "metaDescription": "Studio accessory from Korg. Supports an efficient recording or production workflow. Blue finish. The Korg Electribe 2 Music Production Station - Blue is a…",
+  "metaDescription": "Groovebox from Korg. Program drum patterns and grooves. Blue finish. The Korg Electribe 2 Music Production Station - Blue is a groovebox from Korg. Program…",
   "content": [
    {
     "h2": "Korg Electribe 2 Music Production Station - Blue Overview",
-    "body": "The Korg Electribe 2 Music Production Station - Blue is a studio accessory from Korg. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Blue finish."
+    "body": "The Korg Electribe 2 Music Production Station - Blue is a groovebox from Korg. Program drum patterns and grooves. Play patterns live. Key details from the model name: Blue finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -2030,41 +2030,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roland-boutique-dk-01-docking-case-for-boutique-modules-dk01",
   "name": "Roland Boutique DK-01 Docking Case for Boutique Modules (DK01)",
   "brand": "Roland",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 122,
   "sku": "roland-boutique-dk-01-docking-case-for-boutique-modules-dk01",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow.",
-  "description": "The Roland Boutique DK-01 Docking Case for Boutique Modules (DK01) is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Keyboard accessory from Roland. An add-on for your keyboard, piano or synth.",
+  "description": "The Roland Boutique DK-01 Docking Case for Boutique Modules (DK01) is a keyboard accessory from Roland. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Roland Boutique DK-01 Docking Case for Boutique Modules",
-  "metaDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow. The Roland Boutique DK-01 Docking Case for Boutique Modules (DK01) is…",
+  "metaDescription": "Keyboard accessory from Roland. An add-on for your keyboard, piano or synth. The Roland Boutique DK-01 Docking Case for Boutique Modules (DK01) is a…",
   "content": [
    {
     "h2": "Roland Boutique DK-01 Docking Case for Boutique Modules Overview",
-    "body": "The Roland Boutique DK-01 Docking Case for Boutique Modules (DK01) is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Roland Boutique DK-01 Docking Case for Boutique Modules (DK01) is a keyboard accessory from Roland. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -2075,41 +2075,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "suzuki-om108-omnichord",
   "name": "Suzuki OM108 Omnichord",
   "brand": "Suzuki",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Synthesizers",
   "price": 1135,
   "sku": "suzuki-om-108-omnichord",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Suzuki. Supports an efficient recording or production workflow.",
-  "description": "The Suzuki OM108 Omnichord is a studio accessory from Suzuki. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Electronic instrument from Suzuki. Plays its own electronic sounds.",
+  "description": "The Suzuki OM108 Omnichord is an electronic instrument from Suzuki. Plays its own electronic sounds. Made for hands-on playing.",
   "metaTitle": "Suzuki OM108 Omnichord",
-  "metaDescription": "Studio accessory from Suzuki. Supports an efficient recording or production workflow. The Suzuki OM108 Omnichord is a studio accessory from Suzuki. Supports…",
+  "metaDescription": "Electronic instrument from Suzuki. Plays its own electronic sounds. The Suzuki OM108 Omnichord is an electronic instrument from Suzuki. Plays its own…",
   "content": [
    {
     "h2": "Suzuki OM108 Omnichord Overview",
-    "body": "The Suzuki OM108 Omnichord is a studio accessory from Suzuki. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Suzuki OM108 Omnichord is an electronic instrument from Suzuki. Plays its own electronic sounds. Made for hands-on playing."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Electronic Voice",
+      "body": "Plays its own electronic sounds."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Hands-On",
+      "body": "Made for hands-on playing."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For players, producers and collectors."
    }
   ],
   "images": [
@@ -2120,41 +2120,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "stylophone-stylosette-touch-keyboard-x-cassette",
   "name": "Stylophone Stylosette Touch Keyboard x Cassette",
   "brand": "Stylophone",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Synthesizers",
   "price": 85,
   "sku": "stylophone-stylosette-touch-keyboard-x-cassette",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Stylophone. Supports an efficient recording or production workflow.",
-  "description": "The Stylophone Stylosette Touch Keyboard x Cassette is a studio accessory from Stylophone. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Electronic instrument from Stylophone. Plays its own electronic sounds.",
+  "description": "The Stylophone Stylosette Touch Keyboard x Cassette is an electronic instrument from Stylophone. Plays its own electronic sounds. Made for hands-on playing.",
   "metaTitle": "Stylophone Stylosette Touch Keyboard x Cassette",
-  "metaDescription": "Studio accessory from Stylophone. Supports an efficient recording or production workflow. The Stylophone Stylosette Touch Keyboard x Cassette is a studio…",
+  "metaDescription": "Electronic instrument from Stylophone. Plays its own electronic sounds. The Stylophone Stylosette Touch Keyboard x Cassette is an electronic instrument from…",
   "content": [
    {
     "h2": "Stylophone Stylosette Touch Keyboard x Cassette Overview",
-    "body": "The Stylophone Stylosette Touch Keyboard x Cassette is a studio accessory from Stylophone. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Stylophone Stylosette Touch Keyboard x Cassette is an electronic instrument from Stylophone. Plays its own electronic sounds. Made for hands-on playing."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Electronic Voice",
+      "body": "Plays its own electronic sounds."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Hands-On",
+      "body": "Made for hands-on playing."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For players, producers and collectors."
    }
   ],
   "images": [
@@ -2210,41 +2210,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roland-boutique-k-25m-keyboard-unit-k25m",
   "name": "Roland Boutique K-25m Keyboard Unit (K25M)",
   "brand": "Roland",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 193,
   "sku": "roland-k-25m-keyboard-unit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow.",
-  "description": "The Roland Boutique K-25m Keyboard Unit (K25M) is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Keyboard accessory from Roland. An add-on for your keyboard, piano or synth.",
+  "description": "The Roland Boutique K-25m Keyboard Unit (K25M) is a keyboard accessory from Roland. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Roland Boutique K-25m Keyboard Unit (K25M)",
-  "metaDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow. The Roland Boutique K-25m Keyboard Unit (K25M) is a studio accessory…",
+  "metaDescription": "Keyboard accessory from Roland. An add-on for your keyboard, piano or synth. The Roland Boutique K-25m Keyboard Unit (K25M) is a keyboard accessory from…",
   "content": [
    {
     "h2": "Roland Boutique K-25m Keyboard Unit Overview",
-    "body": "The Roland Boutique K-25m Keyboard Unit (K25M) is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Roland Boutique K-25m Keyboard Unit (K25M) is a keyboard accessory from Roland. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -2255,41 +2255,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "asm-leviasynth-keyboard",
   "name": "ASM LeviaSynth Keyboard",
   "brand": "ASM",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Synthesizers",
   "price": 3709,
   "sku": "asm-levia-keyboard",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from ASM. Supports an efficient recording or production workflow.",
-  "description": "The ASM LeviaSynth Keyboard is a studio accessory from ASM. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Synthesizer from ASM. Create your own sounds from the ground up.",
+  "description": "The ASM LeviaSynth Keyboard is a synthesizer from ASM. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
   "metaTitle": "ASM LeviaSynth Keyboard",
-  "metaDescription": "Studio accessory from ASM. Supports an efficient recording or production workflow. The ASM LeviaSynth Keyboard is a studio accessory from ASM. Supports an…",
+  "metaDescription": "Synthesizer from ASM. Create your own sounds from the ground up. The ASM LeviaSynth Keyboard is a synthesizer from ASM. Create your own sounds from the…",
   "content": [
    {
     "h2": "ASM LeviaSynth Keyboard Overview",
-    "body": "The ASM LeviaSynth Keyboard is a studio accessory from ASM. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The ASM LeviaSynth Keyboard is a synthesizer from ASM. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Sound Design",
+      "body": "Create your own sounds from the ground up."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Expressive Control",
+      "body": "Knobs and keys for hands-on performance."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio and Stage",
+      "body": "For production and live sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For producers, keyboard players and sound designers."
    }
   ],
   "images": [
@@ -2300,41 +2300,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "stylophone-cpm-df-8-analog-dynamic-multi-filter",
   "name": "Stylophone CPM DF-8 Analog Dynamic Multi-filter",
   "brand": "Stylophone",
-  "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "category": "amps-effects",
+  "subcategory": "Wah, Filter & Pitch",
   "price": 522,
   "sku": "stylophone-cpm-df-8-analog-dynamic-multi-filter",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Stylophone. Focuses on close sources and ignores reflections.",
-  "description": "The Stylophone CPM DF-8 Analog Dynamic Multi-filter is a dynamic microphone from Stylophone. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wah, filter or pitch effect from Stylophone. Sweeping filters, octaves and pitch effects for standout parts.",
+  "description": "The Stylophone CPM DF-8 Analog Dynamic Multi-filter is a wah, filter or pitch effect from Stylophone. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control.",
   "metaTitle": "Stylophone CPM DF-8 Analog Dynamic Multi-filter",
-  "metaDescription": "Dynamic microphone from Stylophone. Focuses on close sources and ignores reflections. The Stylophone CPM DF-8 Analog Dynamic Multi-filter is a dynamic…",
+  "metaDescription": "Wah, filter or pitch effect from Stylophone. Sweeping filters, octaves and pitch effects for standout parts. The Stylophone CPM DF-8 Analog Dynamic…",
   "content": [
    {
     "h2": "Stylophone CPM DF-8 Analog Dynamic Multi-filter Overview",
-    "body": "The Stylophone CPM DF-8 Analog Dynamic Multi-filter is a dynamic microphone from Stylophone. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Stylophone CPM DF-8 Analog Dynamic Multi-filter is a wah, filter or pitch effect from Stylophone. Sweeping filters, octaves and pitch effects for standout parts. Responds to your playing or foot control."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Expressive Sounds",
+      "body": "Sweeping filters, octaves and pitch effects for standout parts."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Hands-On",
+      "body": "Responds to your playing or foot control."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Stage Built",
+      "body": "Made for regular gigging."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For creative guitarists and bassists."
    }
   ],
   "images": [
@@ -2390,41 +2390,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roland-wc-1-wireless-cloud-adaptor-for-roland-cloud-connect",
   "name": "Roland WC-1 Wireless Cloud Adaptor (for Roland Cloud Connect)",
   "brand": "Roland",
-  "category": "music-audio",
-  "subcategory": "Wireless Systems",
+  "category": "keys-synths",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 154,
   "sku": "roland-wc-1-wireless-cloud-adaptor-for-roland-cloud-connect",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wireless audio system from Roland. Move freely without cables.",
-  "description": "The Roland WC-1 Wireless Cloud Adaptor (for Roland Cloud Connect) is a wireless audio system from Roland. Move freely without cables. Stable digital or UHF transmission, depending on model.",
+  "shortDescription": "Keyboard accessory from Roland. An add-on for your keyboard, piano or synth.",
+  "description": "The Roland WC-1 Wireless Cloud Adaptor (for Roland Cloud Connect) is a keyboard accessory from Roland. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Roland WC-1 Wireless Cloud Adaptor",
-  "metaDescription": "Wireless audio system from Roland. Move freely without cables. The Roland WC-1 Wireless Cloud Adaptor (for Roland Cloud Connect) is a wireless audio system…",
+  "metaDescription": "Keyboard accessory from Roland. An add-on for your keyboard, piano or synth. The Roland WC-1 Wireless Cloud Adaptor (for Roland Cloud Connect) is a keyboard…",
   "content": [
    {
     "h2": "Roland WC-1 Wireless Cloud Adaptor Overview",
-    "body": "The Roland WC-1 Wireless Cloud Adaptor (for Roland Cloud Connect) is a wireless audio system from Roland. Move freely without cables. Stable digital or UHF transmission, depending on model."
+    "body": "The Roland WC-1 Wireless Cloud Adaptor (for Roland Cloud Connect) is a keyboard accessory from Roland. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Wireless Freedom",
-      "body": "Move freely without cables."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Reliable Link",
-      "body": "Stable digital or UHF transmission, depending on model."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Professional Use",
-      "body": "Built for stage, broadcast and film."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For presenters, performers and film crews."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -2435,41 +2435,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roland-ea7-expandable-arranger-keyboard-e-a7",
   "name": "Roland EA7 Expandable Arranger Keyboard (E-A7)",
   "brand": "Roland",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Portable & Arranger Keyboards",
   "price": 2465,
   "sku": "roland-ea7-expandable-arranger-keyboard-e-a7",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow.",
-  "description": "The Roland EA7 Expandable Arranger Keyboard (E-A7) is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Portable keyboard from Roland. Built-in voices and rhythms to play along with.",
+  "description": "The Roland EA7 Expandable Arranger Keyboard (E-A7) is a portable keyboard from Roland. Built-in voices and rhythms to play along with. Easy to move and set up.",
   "metaTitle": "Roland EA7 Expandable Arranger Keyboard (E-A7)",
-  "metaDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow. The Roland EA7 Expandable Arranger Keyboard (E-A7) is a studio…",
+  "metaDescription": "Portable keyboard from Roland. Built-in voices and rhythms to play along with. The Roland EA7 Expandable Arranger Keyboard (E-A7) is a portable keyboard…",
   "content": [
    {
     "h2": "Roland EA7 Expandable Arranger Keyboard Overview",
-    "body": "The Roland EA7 Expandable Arranger Keyboard (E-A7) is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Roland EA7 Expandable Arranger Keyboard (E-A7) is a portable keyboard from Roland. Built-in voices and rhythms to play along with. Easy to move and set up."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Lots of Sounds",
+      "body": "Built-in voices and rhythms to play along with."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Lightweight",
+      "body": "Easy to move and set up."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Learning Features",
+      "body": "Great for practice and starting out."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For beginners, families, schools and entertainers."
    }
   ],
   "images": [
@@ -2480,41 +2480,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "behringer-filtamp-eurorack-module-1006",
   "name": "Behringer FILTAMP Eurorack Module 1006",
   "brand": "Behringer",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Eurorack & Modular",
   "price": 65,
   "sku": "behringer-1006-filtamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow.",
-  "description": "The Behringer FILTAMP Eurorack Module 1006 is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Modular synth module from Behringer. Patch your own signal path with cables.",
+  "description": "The Behringer FILTAMP Eurorack Module 1006 is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
   "metaTitle": "Behringer FILTAMP Eurorack Module 1006",
-  "metaDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow. The Behringer FILTAMP Eurorack Module 1006 is a studio accessory…",
+  "metaDescription": "Modular synth module from Behringer. Patch your own signal path with cables. The Behringer FILTAMP Eurorack Module 1006 is a modular synth module from…",
   "content": [
    {
     "h2": "Behringer FILTAMP Eurorack Module 1006 Overview",
-    "body": "The Behringer FILTAMP Eurorack Module 1006 is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Behringer FILTAMP Eurorack Module 1006 is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Modular Flexibility",
+      "body": "Patch your own signal path with cables."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Eurorack Format",
+      "body": "Fits standard Eurorack cases where listed."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Experimental Sounds",
+      "body": "Endless sound-design possibilities."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For modular synth builders and sound designers."
    }
   ],
   "images": [
@@ -2525,41 +2525,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "behringer-modamp-eurorack-module-1005",
   "name": "Behringer MODAMP Eurorack Module 1005",
   "brand": "Behringer",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Eurorack & Modular",
   "price": 65,
   "sku": "behringer-1005-modamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow.",
-  "description": "The Behringer MODAMP Eurorack Module 1005 is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Modular synth module from Behringer. Patch your own signal path with cables.",
+  "description": "The Behringer MODAMP Eurorack Module 1005 is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
   "metaTitle": "Behringer MODAMP Eurorack Module 1005",
-  "metaDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow. The Behringer MODAMP Eurorack Module 1005 is a studio accessory…",
+  "metaDescription": "Modular synth module from Behringer. Patch your own signal path with cables. The Behringer MODAMP Eurorack Module 1005 is a modular synth module from…",
   "content": [
    {
     "h2": "Behringer MODAMP Eurorack Module 1005 Overview",
-    "body": "The Behringer MODAMP Eurorack Module 1005 is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Behringer MODAMP Eurorack Module 1005 is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Modular Flexibility",
+      "body": "Patch your own signal path with cables."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Eurorack Format",
+      "body": "Fits standard Eurorack cases where listed."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Experimental Sounds",
+      "body": "Endless sound-design possibilities."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For modular synth builders and sound designers."
    }
   ],
   "images": [
@@ -2570,41 +2570,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "behringer-cp3a-m-legendary-analog-mixer-utility-eurorack-module",
   "name": "Behringer CP3A-M Legendary Analog Mixer/Utility Eurorack Module",
   "brand": "Behringer",
-  "category": "music-audio",
-  "subcategory": "Recorders & Mixers",
+  "category": "keys-synths",
+  "subcategory": "Eurorack & Modular",
   "price": 56,
   "sku": "behringer-cp3a-m-legendary-analog-mixer-utility-eurorack-module",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Recorder or mixer from Behringer. Record and blend audio sources.",
-  "description": "The Behringer CP3A-M Legendary Analog Mixer/Utility Eurorack Module is a recorder or mixer from Behringer. Record and blend audio sources. Many models run on batteries for location use.",
+  "shortDescription": "Modular synth module from Behringer. Patch your own signal path with cables.",
+  "description": "The Behringer CP3A-M Legendary Analog Mixer/Utility Eurorack Module is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
   "metaTitle": "Behringer CP3A-M Legendary Analog Mixer/Utility Eurorack…",
-  "metaDescription": "Recorder or mixer from Behringer. Record and blend audio sources. The Behringer CP3A-M Legendary Analog Mixer/Utility Eurorack Module is a recorder or mixer…",
+  "metaDescription": "Modular synth module from Behringer. Patch your own signal path with cables. The Behringer CP3A-M Legendary Analog Mixer/Utility Eurorack Module is a…",
   "content": [
    {
     "h2": "Behringer CP3A-M Legendary Analog Mixer/Utility Eurorack Module Overview",
-    "body": "The Behringer CP3A-M Legendary Analog Mixer/Utility Eurorack Module is a recorder or mixer from Behringer. Record and blend audio sources. Many models run on batteries for location use."
+    "body": "The Behringer CP3A-M Legendary Analog Mixer/Utility Eurorack Module is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Capture and Mix",
-      "body": "Record and blend audio sources."
+      "h3": "Modular Flexibility",
+      "body": "Patch your own signal path with cables."
      },
      {
-      "h3": "Portable Options",
-      "body": "Many models run on batteries for location use."
+      "h3": "Eurorack Format",
+      "body": "Fits standard Eurorack cases where listed."
      },
      {
-      "h3": "Computer Friendly",
-      "body": "USB connection on many models."
+      "h3": "Experimental Sounds",
+      "body": "Endless sound-design possibilities."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, bands, filmmakers and field recordists."
+    "body": "For modular synth builders and sound designers."
    }
   ],
   "images": [
@@ -2615,41 +2615,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "1010music-1010-music-bitbox-micro-compact-sampling-module-eurorack-module",
   "name": "1010music 1010 Music Bitbox Micro - Compact Sampling Module (Eurorack Module)",
   "brand": "1010music",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Eurorack & Modular",
   "price": 776,
   "sku": "1010-music-bitbox-micro-compact-sampling-module-eurorack-module",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from 1010music. Supports an efficient recording or production workflow.",
-  "description": "The 1010music 1010 Music Bitbox Micro - Compact Sampling Module (Eurorack Module) is a studio accessory from 1010music. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Modular synth module from 1010music. Patch your own signal path with cables.",
+  "description": "The 1010music 1010 Music Bitbox Micro - Compact Sampling Module (Eurorack Module) is a modular synth module from 1010music. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
   "metaTitle": "1010music 1010 Music Bitbox Micro - Compact Sampling Module",
-  "metaDescription": "Studio accessory from 1010music. Supports an efficient recording or production workflow. The 1010music 1010 Music Bitbox Micro - Compact Sampling Module…",
+  "metaDescription": "Modular synth module from 1010music. Patch your own signal path with cables. The 1010music 1010 Music Bitbox Micro - Compact Sampling Module (Eurorack…",
   "content": [
    {
     "h2": "1010music 1010 Music Bitbox Micro - Compact Sampling Module Overview",
-    "body": "The 1010music 1010 Music Bitbox Micro - Compact Sampling Module (Eurorack Module) is a studio accessory from 1010music. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The 1010music 1010 Music Bitbox Micro - Compact Sampling Module (Eurorack Module) is a modular synth module from 1010music. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Modular Flexibility",
+      "body": "Patch your own signal path with cables."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Eurorack Format",
+      "body": "Fits standard Eurorack cases where listed."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Experimental Sounds",
+      "body": "Endless sound-design possibilities."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For modular synth builders and sound designers."
    }
   ],
   "images": [
@@ -2660,41 +2660,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "1010music-1010-music-bitbox-mk2-intuitive-sampling-module-eurorack-module",
   "name": "1010music 1010 Music Bitbox Mk2 Intuitive Sampling Module (Eurorack Module)",
   "brand": "1010music",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Eurorack & Modular",
   "price": 1024,
   "sku": "1010-music-bitbox-mk2-intuitive-sampling-module-eurorack-module",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from 1010music. Supports an efficient recording or production workflow.",
-  "description": "The 1010music 1010 Music Bitbox Mk2 Intuitive Sampling Module (Eurorack Module) is a studio accessory from 1010music. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Modular synth module from 1010music. Patch your own signal path with cables.",
+  "description": "The 1010music 1010 Music Bitbox Mk2 Intuitive Sampling Module (Eurorack Module) is a modular synth module from 1010music. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
   "metaTitle": "1010music 1010 Music Bitbox Mk2 Intuitive Sampling Module",
-  "metaDescription": "Studio accessory from 1010music. Supports an efficient recording or production workflow. The 1010music 1010 Music Bitbox Mk2 Intuitive Sampling Module…",
+  "metaDescription": "Modular synth module from 1010music. Patch your own signal path with cables. The 1010music 1010 Music Bitbox Mk2 Intuitive Sampling Module (Eurorack Module)…",
   "content": [
    {
     "h2": "1010music 1010 Music Bitbox Mk2 Intuitive Sampling Module Overview",
-    "body": "The 1010music 1010 Music Bitbox Mk2 Intuitive Sampling Module (Eurorack Module) is a studio accessory from 1010music. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The 1010music 1010 Music Bitbox Mk2 Intuitive Sampling Module (Eurorack Module) is a modular synth module from 1010music. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Modular Flexibility",
+      "body": "Patch your own signal path with cables."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Eurorack Format",
+      "body": "Fits standard Eurorack cases where listed."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Experimental Sounds",
+      "body": "Endless sound-design possibilities."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For modular synth builders and sound designers."
    }
   ],
   "images": [
@@ -4551,40 +4551,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "IK Multimedia iRig PRE2 XLR Microphone Interface / Preamp",
   "brand": "IK Multimedia",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Audio Interfaces",
   "price": 113,
   "sku": "ik-multimedia-irig-pre2-xlr-microphone-interface-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from IK Multimedia. Captures the nuance of vocals and instruments.",
-  "description": "The IK Multimedia iRig PRE2 XLR Microphone Interface / Preamp is a studio microphone from IK Multimedia. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Audio interface from IK Multimedia. Clean preamps for microphones and instruments.",
+  "description": "The IK Multimedia iRig PRE2 XLR Microphone Interface / Preamp is an audio interface from IK Multimedia. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "IK Multimedia iRig PRE2 XLR Microphone Interface / Preamp",
-  "metaDescription": "Studio microphone from IK Multimedia. Captures the nuance of vocals and instruments. The IK Multimedia iRig PRE2 XLR Microphone Interface / Preamp is a…",
+  "metaDescription": "Audio interface from IK Multimedia. Clean preamps for microphones and instruments. The IK Multimedia iRig PRE2 XLR Microphone Interface / Preamp is an audio…",
   "content": [
    {
     "h2": "IK Multimedia iRig PRE2 XLR Microphone Interface / Preamp Overview",
-    "body": "The IK Multimedia iRig PRE2 XLR Microphone Interface / Preamp is a studio microphone from IK Multimedia. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The IK Multimedia iRig PRE2 XLR Microphone Interface / Preamp is an audio interface from IK Multimedia. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -5226,40 +5226,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio UA Volt 1 Gen 2 2-in/2-out USB w/ 1 Mic Preamp & 1 Guitar Input (MAC/WIN)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Audio Interfaces",
   "price": 228,
   "sku": "ua-volt-1-gen-2-2-in-2-out-usb-w-1-mic-preamp-1-guitar-input-mac-win",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage.",
-  "description": "The Universal Audio UA Volt 1 Gen 2 2-in/2-out USB w/ 1 Mic Preamp & 1 Guitar Input (MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
+  "description": "The Universal Audio UA Volt 1 Gen 2 2-in/2-out USB w/ 1 Mic Preamp & 1 Guitar Input (MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Universal Audio UA Volt 1 Gen 2 2-in/2-out USB w/ 1 Mic…",
-  "metaDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage. The Universal Audio UA Volt 1 Gen 2 2-in/2-out USB w/ 1 Mic…",
+  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio UA Volt 1 Gen 2 2-in/2-out USB w/ 1 Mic Preamp & 1…",
   "content": [
    {
     "h2": "Universal Audio UA Volt 1 Gen 2 2-in/2-out USB w/ 1 Mic Preamp & 1 Guitar Input Overview",
-    "body": "The Universal Audio UA Volt 1 Gen 2 2-in/2-out USB w/ 1 Mic Preamp & 1 Guitar Input (MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Universal Audio UA Volt 1 Gen 2 2-in/2-out USB w/ 1 Mic Preamp & 1 Guitar Input (MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -5991,40 +5991,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Fender Quantum LT2 Creator Bundle w/ Interface, Heaphones & Microphone",
   "brand": "Fender Studio",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Audio Interfaces",
   "price": 322,
   "sku": "fender-quantum-lt2-creator-bundle-w-interface-heaphones-microphone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Fender Studio. Captures the nuance of vocals and instruments.",
-  "description": "The Fender Quantum LT2 Creator Bundle w/ Interface, Heaphones & Microphone is a studio microphone from Fender Studio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Audio interface from Fender Studio. Clean preamps for microphones and instruments.",
+  "description": "The Fender Quantum LT2 Creator Bundle w/ Interface, Heaphones & Microphone is an audio interface from Fender Studio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Fender Quantum LT2 Creator Bundle w/ Interface, Heaphones…",
-  "metaDescription": "Studio microphone from Fender Studio. Captures the nuance of vocals and instruments. The Fender Quantum LT2 Creator Bundle w/ Interface, Heaphones &…",
+  "metaDescription": "Audio interface from Fender Studio. Clean preamps for microphones and instruments. The Fender Quantum LT2 Creator Bundle w/ Interface, Heaphones &…",
   "content": [
    {
     "h2": "Fender Quantum LT2 Creator Bundle w/ Interface, Heaphones & Microphone Overview",
-    "body": "The Fender Quantum LT2 Creator Bundle w/ Interface, Heaphones & Microphone is a studio microphone from Fender Studio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Fender Quantum LT2 Creator Bundle w/ Interface, Heaphones & Microphone is an audio interface from Fender Studio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -6620,41 +6620,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "korg-pianorec-digital-piano-recording-tool",
   "name": "Korg PianoRec Digital Piano Recording Tool",
   "brand": "Korg",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 105,
   "sku": "korg-pianorec-digital-piano-recording-tool",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Korg. Supports an efficient recording or production workflow.",
-  "description": "The Korg PianoRec Digital Piano Recording Tool is a studio accessory from Korg. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Keyboard accessory from Korg. An add-on for your keyboard, piano or synth.",
+  "description": "The Korg PianoRec Digital Piano Recording Tool is a keyboard accessory from Korg. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Korg PianoRec Digital Piano Recording Tool",
-  "metaDescription": "Studio accessory from Korg. Supports an efficient recording or production workflow. The Korg PianoRec Digital Piano Recording Tool is a studio accessory…",
+  "metaDescription": "Keyboard accessory from Korg. An add-on for your keyboard, piano or synth. The Korg PianoRec Digital Piano Recording Tool is a keyboard accessory from Korg.…",
   "content": [
    {
     "h2": "Korg PianoRec Digital Piano Recording Tool Overview",
-    "body": "The Korg PianoRec Digital Piano Recording Tool is a studio accessory from Korg. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Korg PianoRec Digital Piano Recording Tool is a keyboard accessory from Korg. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -6666,40 +6666,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio UA Apollo x16 Gen 2 ULT (Rack/TB3/MAC/WIN)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Audio Interfaces",
   "price": 8929,
   "sku": "universal-audio-ua-apollo-x16-gen-2-ult-rack-tb3-mac-win",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage.",
-  "description": "The Universal Audio UA Apollo x16 Gen 2 ULT (Rack/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
+  "description": "The Universal Audio UA Apollo x16 Gen 2 ULT (Rack/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Universal Audio UA Apollo x16 Gen 2 ULT (Rack/TB3/MAC/WIN)",
-  "metaDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage. The Universal Audio UA Apollo x16 Gen 2 ULT (Rack/TB3/MAC/WIN)…",
+  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio UA Apollo x16 Gen 2 ULT (Rack/TB3/MAC/WIN) is an…",
   "content": [
    {
     "h2": "Universal Audio UA Apollo x16 Gen 2 ULT Overview",
-    "body": "The Universal Audio UA Apollo x16 Gen 2 ULT (Rack/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Universal Audio UA Apollo x16 Gen 2 ULT (Rack/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -6711,40 +6711,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio UA Apollo x8p Gen 2 STU (Rack/TB3/MAC/WIN)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Audio Interfaces",
   "price": 6649,
   "sku": "universal-audio-ua-apollo-x8p-gen-2-stu-rack-tb3-mac-win",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage.",
-  "description": "The Universal Audio UA Apollo x8p Gen 2 STU (Rack/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
+  "description": "The Universal Audio UA Apollo x8p Gen 2 STU (Rack/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Universal Audio UA Apollo x8p Gen 2 STU (Rack/TB3/MAC/WIN)",
-  "metaDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage. The Universal Audio UA Apollo x8p Gen 2 STU (Rack/TB3/MAC/WIN)…",
+  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio UA Apollo x8p Gen 2 STU (Rack/TB3/MAC/WIN) is an…",
   "content": [
    {
     "h2": "Universal Audio UA Apollo x8p Gen 2 STU Overview",
-    "body": "The Universal Audio UA Apollo x8p Gen 2 STU (Rack/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Universal Audio UA Apollo x8p Gen 2 STU (Rack/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -6756,40 +6756,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio UA Apollo x8 Gen 2 STU (Rack/TB3/MAC/WIN)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Audio Interfaces",
   "price": 5699,
   "sku": "universal-audio-ua-apollo-x8-gen-2-stu-rack-tb3-mac-win",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage.",
-  "description": "The Universal Audio UA Apollo x8 Gen 2 STU (Rack/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
+  "description": "The Universal Audio UA Apollo x8 Gen 2 STU (Rack/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Universal Audio UA Apollo x8 Gen 2 STU (Rack/TB3/MAC/WIN)",
-  "metaDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage. The Universal Audio UA Apollo x8 Gen 2 STU (Rack/TB3/MAC/WIN)…",
+  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio UA Apollo x8 Gen 2 STU (Rack/TB3/MAC/WIN) is an…",
   "content": [
    {
     "h2": "Universal Audio UA Apollo x8 Gen 2 STU Overview",
-    "body": "The Universal Audio UA Apollo x8 Gen 2 STU (Rack/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Universal Audio UA Apollo x8 Gen 2 STU (Rack/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -6801,40 +6801,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio UA Apollo x6 Gen 2 STU (Rack/TB3/MAC/WIN)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Audio Interfaces",
   "price": 4681,
   "sku": "universal-audio-ua-apollo-x6-gen-2-stu-rack-tb3-mac-win",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage.",
-  "description": "The Universal Audio UA Apollo x6 Gen 2 STU (Rack/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
+  "description": "The Universal Audio UA Apollo x6 Gen 2 STU (Rack/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Universal Audio UA Apollo x6 Gen 2 STU (Rack/TB3/MAC/WIN)",
-  "metaDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage. The Universal Audio UA Apollo x6 Gen 2 STU (Rack/TB3/MAC/WIN)…",
+  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio UA Apollo x6 Gen 2 STU (Rack/TB3/MAC/WIN) is an…",
   "content": [
    {
     "h2": "Universal Audio UA Apollo x6 Gen 2 STU Overview",
-    "body": "The Universal Audio UA Apollo x6 Gen 2 STU (Rack/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Universal Audio UA Apollo x6 Gen 2 STU (Rack/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -6846,40 +6846,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio UA Apollo x4 Gen 2 STU (Desktop/TB3/MAC/WIN)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Audio Interfaces",
   "price": 4084,
   "sku": "universal-audio-ua-apollo-x4-gen-2-stu-desktop-tb3-mac-win",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage.",
-  "description": "The Universal Audio UA Apollo x4 Gen 2 STU (Desktop/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
+  "description": "The Universal Audio UA Apollo x4 Gen 2 STU (Desktop/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Universal Audio UA Apollo x4 Gen 2 STU (Desktop/TB3/MAC/WIN)",
-  "metaDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage. The Universal Audio UA Apollo x4 Gen 2 STU…",
+  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio UA Apollo x4 Gen 2 STU (Desktop/TB3/MAC/WIN) is an…",
   "content": [
    {
     "h2": "Universal Audio UA Apollo x4 Gen 2 STU Overview",
-    "body": "The Universal Audio UA Apollo x4 Gen 2 STU (Desktop/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Universal Audio UA Apollo x4 Gen 2 STU (Desktop/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -6891,40 +6891,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio UA Apollo Twin X QUAD Gen 2 STU (Desktop/TB3/MAC/WIN)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Audio Interfaces",
   "price": 3134,
   "sku": "universal-audio-ua-apollo-twin-x-quad-gen-2-stu-desktop-tb3-mac-win",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage.",
-  "description": "The Universal Audio UA Apollo Twin X QUAD Gen 2 STU (Desktop/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
+  "description": "The Universal Audio UA Apollo Twin X QUAD Gen 2 STU (Desktop/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Universal Audio UA Apollo Twin X QUAD Gen 2 STU",
-  "metaDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage. The Universal Audio UA Apollo Twin X QUAD Gen 2 STU…",
+  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio UA Apollo Twin X QUAD Gen 2 STU…",
   "content": [
    {
     "h2": "Universal Audio UA Apollo Twin X QUAD Gen 2 STU Overview",
-    "body": "The Universal Audio UA Apollo Twin X QUAD Gen 2 STU (Desktop/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Universal Audio UA Apollo Twin X QUAD Gen 2 STU (Desktop/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -6936,40 +6936,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio UA Apollo Twin X DUO Gen 2 STU (Desktop/TB3/MAC/WIN)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Audio Interfaces",
   "price": 2659,
   "sku": "universal-audio-ua-apollo-twin-x-duo-gen-2-stu-desktop-tb3-mac-win",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage.",
-  "description": "The Universal Audio UA Apollo Twin X DUO Gen 2 STU (Desktop/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
+  "description": "The Universal Audio UA Apollo Twin X DUO Gen 2 STU (Desktop/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Universal Audio UA Apollo Twin X DUO Gen 2 STU",
-  "metaDescription": "Studio processor from Universal Audio. Shapes and controls your sound at the recording stage. The Universal Audio UA Apollo Twin X DUO Gen 2 STU…",
+  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio UA Apollo Twin X DUO Gen 2 STU…",
   "content": [
    {
     "h2": "Universal Audio UA Apollo Twin X DUO Gen 2 STU Overview",
-    "body": "The Universal Audio UA Apollo Twin X DUO Gen 2 STU (Desktop/TB3/MAC/WIN) is a studio processor from Universal Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The Universal Audio UA Apollo Twin X DUO Gen 2 STU (Desktop/TB3/MAC/WIN) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -8286,40 +8286,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Focusrite Clarett+ Octopre 8ch ADAT Microphone Preamp",
   "brand": "Focusrite",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 1253,
   "sku": "focusrite-clarett-octopre-8ch-adat-microphone-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments.",
-  "description": "The Focusrite Clarett+ Octopre 8ch ADAT Microphone Preamp is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage.",
+  "description": "The Focusrite Clarett+ Octopre 8ch ADAT Microphone Preamp is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Focusrite Clarett+ Octopre 8ch ADAT Microphone Preamp",
-  "metaDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments. The Focusrite Clarett+ Octopre 8ch ADAT Microphone Preamp is a studio…",
+  "metaDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage. The Focusrite Clarett+ Octopre 8ch ADAT Microphone Preamp is a…",
   "content": [
    {
     "h2": "Focusrite Clarett+ Octopre 8ch ADAT Microphone Preamp Overview",
-    "body": "The Focusrite Clarett+ Octopre 8ch ADAT Microphone Preamp is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Focusrite Clarett+ Octopre 8ch ADAT Microphone Preamp is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -8871,40 +8871,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "M-Audio AIR 192|4 USB Vocal Studio Pro PACKAGE",
   "brand": "M-Audio",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Audio Interfaces",
   "price": 379,
   "sku": "m-audio-air-192-4-usb-vocal-studio-pro-package",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from M-Audio. Supports an efficient recording or production workflow.",
-  "description": "The M-Audio AIR 192|4 USB Vocal Studio Pro PACKAGE is a studio accessory from M-Audio. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Audio interface from M-Audio. Clean preamps for microphones and instruments.",
+  "description": "The M-Audio AIR 192|4 USB Vocal Studio Pro PACKAGE is an audio interface from M-Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "M-Audio AIR 192|4 USB Vocal Studio Pro PACKAGE",
-  "metaDescription": "Studio accessory from M-Audio. Supports an efficient recording or production workflow. The M-Audio AIR 192|4 USB Vocal Studio Pro PACKAGE is a studio…",
+  "metaDescription": "Audio interface from M-Audio. Clean preamps for microphones and instruments. The M-Audio AIR 192|4 USB Vocal Studio Pro PACKAGE is an audio interface from…",
   "content": [
    {
     "h2": "M-Audio AIR 192|4 USB Vocal Studio Pro PACKAGE Overview",
-    "body": "The M-Audio AIR 192|4 USB Vocal Studio Pro PACKAGE is a studio accessory from M-Audio. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The M-Audio AIR 192|4 USB Vocal Studio Pro PACKAGE is an audio interface from M-Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -9456,40 +9456,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "IK Multimedia iRig HD2",
   "brand": "IK Multimedia",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Audio Interfaces",
   "price": 189,
   "sku": "ik-multimedia-irig-hd2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from IK Multimedia. Supports an efficient recording or production workflow.",
-  "description": "The IK Multimedia iRig HD2 is a studio accessory from IK Multimedia. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Audio interface from IK Multimedia. Clean preamps for microphones and instruments.",
+  "description": "The IK Multimedia iRig HD2 is an audio interface from IK Multimedia. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "IK Multimedia iRig HD2",
-  "metaDescription": "Studio accessory from IK Multimedia. Supports an efficient recording or production workflow. The IK Multimedia iRig HD2 is a studio accessory from IK…",
+  "metaDescription": "Audio interface from IK Multimedia. Clean preamps for microphones and instruments. The IK Multimedia iRig HD2 is an audio interface from IK Multimedia.…",
   "content": [
    {
     "h2": "IK Multimedia iRig HD2 Overview",
-    "body": "The IK Multimedia iRig HD2 is a studio accessory from IK Multimedia. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The IK Multimedia iRig HD2 is an audio interface from IK Multimedia. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -9681,40 +9681,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio Thunderbolt Satellite OCTO - UAD-2 DSP Accelerator (Thunderbolt)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Audio Interfaces",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 2089,
   "sku": "ua-thunderbolt-satellite-octo-uad-2-dsp-accelerator-mac-thunderbolt-only",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
-  "description": "The Universal Audio Thunderbolt Satellite OCTO - UAD-2 DSP Accelerator (Thunderbolt) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
+  "shortDescription": "Studio accessory from Universal Audio. Supports an efficient recording or production workflow.",
+  "description": "The Universal Audio Thunderbolt Satellite OCTO - UAD-2 DSP Accelerator (Thunderbolt) is a studio accessory from Universal Audio. Supports an efficient recording or production workflow. Solves an everyday studio need.",
   "metaTitle": "Universal Audio Thunderbolt Satellite OCTO - UAD-2 DSP…",
-  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio Thunderbolt Satellite OCTO - UAD-2 DSP Accelerator…",
+  "metaDescription": "Studio accessory from Universal Audio. Supports an efficient recording or production workflow. The Universal Audio Thunderbolt Satellite OCTO - UAD-2 DSP…",
   "content": [
    {
     "h2": "Universal Audio Thunderbolt Satellite OCTO - UAD-2 DSP Accelerator Overview",
-    "body": "The Universal Audio Thunderbolt Satellite OCTO - UAD-2 DSP Accelerator (Thunderbolt) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
+    "body": "The Universal Audio Thunderbolt Satellite OCTO - UAD-2 DSP Accelerator (Thunderbolt) is a studio accessory from Universal Audio. Supports an efficient recording or production workflow. Solves an everyday studio need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -9726,40 +9726,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio Thunderbolt Satellite QUAD - UAD-2 DSP Accelerator (Thunderbolt)",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Audio Interfaces",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 1501,
   "sku": "ua-thunderbolt-satellite-quad-uad-2-dsp-accelerator-mac-thunderbolt-only",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments.",
-  "description": "The Universal Audio Thunderbolt Satellite QUAD - UAD-2 DSP Accelerator (Thunderbolt) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
+  "shortDescription": "Studio accessory from Universal Audio. Supports an efficient recording or production workflow.",
+  "description": "The Universal Audio Thunderbolt Satellite QUAD - UAD-2 DSP Accelerator (Thunderbolt) is a studio accessory from Universal Audio. Supports an efficient recording or production workflow. Solves an everyday studio need.",
   "metaTitle": "Universal Audio Thunderbolt Satellite QUAD - UAD-2 DSP…",
-  "metaDescription": "Audio interface from Universal Audio. Clean preamps for microphones and instruments. The Universal Audio Thunderbolt Satellite QUAD - UAD-2 DSP Accelerator…",
+  "metaDescription": "Studio accessory from Universal Audio. Supports an efficient recording or production workflow. The Universal Audio Thunderbolt Satellite QUAD - UAD-2 DSP…",
   "content": [
    {
     "h2": "Universal Audio Thunderbolt Satellite QUAD - UAD-2 DSP Accelerator Overview",
-    "body": "The Universal Audio Thunderbolt Satellite QUAD - UAD-2 DSP Accelerator (Thunderbolt) is an audio interface from Universal Audio. Clean preamps for microphones and instruments. Connects to a computer for recording."
+    "body": "The Universal Audio Thunderbolt Satellite QUAD - UAD-2 DSP Accelerator (Thunderbolt) is a studio accessory from Universal Audio. Supports an efficient recording or production workflow. Solves an everyday studio need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -11436,40 +11436,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "PreSonus Eris Pro 8 Active 8 inch Coax Monitor (single)",
   "brand": "Presonus",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 577,
   "sku": "presonus-eris-pro-8-active-8-inch-coax-monitors-w-mounting-threads-single",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. 8-inch size.",
-  "description": "The PreSonus Eris Pro 8 Active 8 inch Coax Monitor (single) is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 8-inch size.",
+  "shortDescription": "Studio monitor from Presonus. Hear your mix as it really is. 8-inch size.",
+  "description": "The PreSonus Eris Pro 8 Active 8 inch Coax Monitor (single) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 8-inch size.",
   "metaTitle": "PreSonus Eris Pro 8 Active 8 inch Coax Monitor (single)",
-  "metaDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. 8-inch size. The PreSonus Eris Pro 8 Active 8 inch Coax Monitor…",
+  "metaDescription": "Studio monitor from Presonus. Hear your mix as it really is. 8-inch size. The PreSonus Eris Pro 8 Active 8 inch Coax Monitor (single) is a studio monitor…",
   "content": [
    {
     "h2": "PreSonus Eris Pro 8 Active 8 inch Coax Monitor Overview",
-    "body": "The PreSonus Eris Pro 8 Active 8 inch Coax Monitor (single) is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 8-inch size."
+    "body": "The PreSonus Eris Pro 8 Active 8 inch Coax Monitor (single) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 8-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -11481,40 +11481,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "PreSonus Eris Pro 6 Active 6 inch Coax Monitor (single)",
   "brand": "Presonus",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 569,
   "sku": "presonus-eris-pro-6-active-6-inch-coax-monitors-w-mounting-threads-single",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. 6-inch size.",
-  "description": "The PreSonus Eris Pro 6 Active 6 inch Coax Monitor (single) is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 6-inch size.",
+  "shortDescription": "Studio monitor from Presonus. Hear your mix as it really is. 6-inch size.",
+  "description": "The PreSonus Eris Pro 6 Active 6 inch Coax Monitor (single) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 6-inch size.",
   "metaTitle": "PreSonus Eris Pro 6 Active 6 inch Coax Monitor (single)",
-  "metaDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. 6-inch size. The PreSonus Eris Pro 6 Active 6 inch Coax Monitor…",
+  "metaDescription": "Studio monitor from Presonus. Hear your mix as it really is. 6-inch size. The PreSonus Eris Pro 6 Active 6 inch Coax Monitor (single) is a studio monitor…",
   "content": [
    {
     "h2": "PreSonus Eris Pro 6 Active 6 inch Coax Monitor Overview",
-    "body": "The PreSonus Eris Pro 6 Active 6 inch Coax Monitor (single) is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 6-inch size."
+    "body": "The PreSonus Eris Pro 6 Active 6 inch Coax Monitor (single) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 6-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -14766,40 +14766,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "ADAM Audio D3V Active Desktop Monitor System - Black",
   "brand": "ADAM",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 414,
   "sku": "adam-audio-d3v-active-desktop-monitor-system-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from ADAM. Supports an efficient recording or production workflow. Black finish.",
-  "description": "The ADAM Audio D3V Active Desktop Monitor System - Black is a studio accessory from ADAM. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Black finish.",
+  "shortDescription": "Studio monitor from ADAM. Hear your mix as it really is. Black finish.",
+  "description": "The ADAM Audio D3V Active Desktop Monitor System - Black is a studio monitor from ADAM. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Black finish.",
   "metaTitle": "ADAM Audio D3V Active Desktop Monitor System - Black",
-  "metaDescription": "Studio accessory from ADAM. Supports an efficient recording or production workflow. Black finish. The ADAM Audio D3V Active Desktop Monitor System - Black…",
+  "metaDescription": "Studio monitor from ADAM. Hear your mix as it really is. Black finish. The ADAM Audio D3V Active Desktop Monitor System - Black is a studio monitor from…",
   "content": [
    {
     "h2": "ADAM Audio D3V Active Desktop Monitor System - Black Overview",
-    "body": "The ADAM Audio D3V Active Desktop Monitor System - Black is a studio accessory from ADAM. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Black finish."
+    "body": "The ADAM Audio D3V Active Desktop Monitor System - Black is a studio monitor from ADAM. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -14901,19 +14901,19 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - Black",
   "brand": "Pioneer",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 303,
   "sku": "pioneer-dm-40dbt-4-compact-monitor-speakers-w-bluetooth-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Pioneer. Supports an efficient recording or production workflow. 4-inch size, Black finish.",
-  "description": "The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - Black is a studio accessory from Pioneer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 4-inch size, Black finish.",
+  "shortDescription": "Studio monitor from Pioneer. Hear your mix as it really is. 4-inch size, Black finish.",
+  "description": "The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - Black is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 4-inch size, Black finish.",
   "metaTitle": "Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth -…",
-  "metaDescription": "Studio accessory from Pioneer. Supports an efficient recording or production workflow. 4-inch size, Black finish. The Pioneer DM-40DBT 4\" Compact Monitor…",
+  "metaDescription": "Studio monitor from Pioneer. Hear your mix as it really is. 4-inch size, Black finish. The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - Black…",
   "content": [
    {
     "h2": "Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - Black Overview",
-    "body": "The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - Black is a studio accessory from Pioneer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 4-inch size, Black finish."
+    "body": "The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - Black is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 4-inch size, Black finish."
    },
    {
     "h2": "Key Features",
@@ -14923,18 +14923,18 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
       "body": "4-inch size, Black finish."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -15216,40 +15216,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "ADAM Audio D3V Active Desktop Monitor System - White",
   "brand": "ADAM",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 414,
   "sku": "adam-audio-d3v-active-desktop-monitor-system-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from ADAM. Supports an efficient recording or production workflow. White finish.",
-  "description": "The ADAM Audio D3V Active Desktop Monitor System - White is a studio accessory from ADAM. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: White finish.",
+  "shortDescription": "Studio monitor from ADAM. Hear your mix as it really is. White finish.",
+  "description": "The ADAM Audio D3V Active Desktop Monitor System - White is a studio monitor from ADAM. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: White finish.",
   "metaTitle": "ADAM Audio D3V Active Desktop Monitor System - White",
-  "metaDescription": "Studio accessory from ADAM. Supports an efficient recording or production workflow. White finish. The ADAM Audio D3V Active Desktop Monitor System - White…",
+  "metaDescription": "Studio monitor from ADAM. Hear your mix as it really is. White finish. The ADAM Audio D3V Active Desktop Monitor System - White is a studio monitor from…",
   "content": [
    {
     "h2": "ADAM Audio D3V Active Desktop Monitor System - White Overview",
-    "body": "The ADAM Audio D3V Active Desktop Monitor System - White is a studio accessory from ADAM. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: White finish."
+    "body": "The ADAM Audio D3V Active Desktop Monitor System - White is a studio monitor from ADAM. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -15351,40 +15351,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "PreSonus Eris 3.5 2ND GEN 3.5 inch Active Media Reference Monitors (PAIR)",
   "brand": "Presonus",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 190,
   "sku": "presonus-eris-3-5-2nd-gen-3-5-inch-active-media-reference-monitors-pair",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. 3.5-inch size.",
-  "description": "The PreSonus Eris 3.5 2ND GEN 3.5 inch Active Media Reference Monitors (PAIR) is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 3.5-inch size.",
+  "shortDescription": "Studio monitor from Presonus. Hear your mix as it really is. 3.5-inch size.",
+  "description": "The PreSonus Eris 3.5 2ND GEN 3.5 inch Active Media Reference Monitors (PAIR) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 3.5-inch size.",
   "metaTitle": "PreSonus Eris 3.5 2ND GEN 3.5 inch Active Media Reference…",
-  "metaDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. 3.5-inch size. The PreSonus Eris 3.5 2ND GEN 3.5 inch Active Media…",
+  "metaDescription": "Studio monitor from Presonus. Hear your mix as it really is. 3.5-inch size. The PreSonus Eris 3.5 2ND GEN 3.5 inch Active Media Reference Monitors (PAIR) is…",
   "content": [
    {
     "h2": "PreSonus Eris 3.5 2ND GEN 3.5 inch Active Media Reference Monitors Overview",
-    "body": "The PreSonus Eris 3.5 2ND GEN 3.5 inch Active Media Reference Monitors (PAIR) is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 3.5-inch size."
+    "body": "The PreSonus Eris 3.5 2ND GEN 3.5 inch Active Media Reference Monitors (PAIR) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 3.5-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -15711,40 +15711,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "M-Audio BX4 D3 4.5in Multimedia Reference Monitors (Pair)",
   "brand": "M-Audio",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 220,
   "sku": "maudio-bx4-d3",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from M-Audio. Supports an efficient recording or production workflow. 4.5-inch size.",
-  "description": "The M-Audio BX4 D3 4.5in Multimedia Reference Monitors (Pair) is a studio accessory from M-Audio. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 4.5-inch size.",
+  "shortDescription": "Studio monitor from M-Audio. Hear your mix as it really is. 4.5-inch size.",
+  "description": "The M-Audio BX4 D3 4.5in Multimedia Reference Monitors (Pair) is a studio monitor from M-Audio. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 4.5-inch size.",
   "metaTitle": "M-Audio BX4 D3 4.5in Multimedia Reference Monitors (Pair)",
-  "metaDescription": "Studio accessory from M-Audio. Supports an efficient recording or production workflow. 4.5-inch size. The M-Audio BX4 D3 4.5in Multimedia Reference Monitors…",
+  "metaDescription": "Studio monitor from M-Audio. Hear your mix as it really is. 4.5-inch size. The M-Audio BX4 D3 4.5in Multimedia Reference Monitors (Pair) is a studio monitor…",
   "content": [
    {
     "h2": "M-Audio BX4 D3 4.5in Multimedia Reference Monitors Overview",
-    "body": "The M-Audio BX4 D3 4.5in Multimedia Reference Monitors (Pair) is a studio accessory from M-Audio. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 4.5-inch size."
+    "body": "The M-Audio BX4 D3 4.5in Multimedia Reference Monitors (Pair) is a studio monitor from M-Audio. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 4.5-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -15756,40 +15756,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "M-Audio BX3 D3 3.5\" Multimedia Reference Monitors (Pair)",
   "brand": "M-Audio",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 167,
   "sku": "maudio-bx3-d3",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from M-Audio. Supports an efficient recording or production workflow. 3.5-inch size.",
-  "description": "The M-Audio BX3 D3 3.5\" Multimedia Reference Monitors (Pair) is a studio accessory from M-Audio. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 3.5-inch size.",
+  "shortDescription": "Studio monitor from M-Audio. Hear your mix as it really is. 3.5-inch size.",
+  "description": "The M-Audio BX3 D3 3.5\" Multimedia Reference Monitors (Pair) is a studio monitor from M-Audio. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 3.5-inch size.",
   "metaTitle": "M-Audio BX3 D3 3.5\" Multimedia Reference Monitors (Pair)",
-  "metaDescription": "Studio accessory from M-Audio. Supports an efficient recording or production workflow. 3.5-inch size. The M-Audio BX3 D3 3.5\" Multimedia Reference Monitors…",
+  "metaDescription": "Studio monitor from M-Audio. Hear your mix as it really is. 3.5-inch size. The M-Audio BX3 D3 3.5\" Multimedia Reference Monitors (Pair) is a studio monitor…",
   "content": [
    {
     "h2": "M-Audio BX3 D3 3.5\" Multimedia Reference Monitors Overview",
-    "body": "The M-Audio BX3 D3 3.5\" Multimedia Reference Monitors (Pair) is a studio accessory from M-Audio. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 3.5-inch size."
+    "body": "The M-Audio BX3 D3 3.5\" Multimedia Reference Monitors (Pair) is a studio monitor from M-Audio. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 3.5-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -15801,40 +15801,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Behringer 1C-BK Passive Monitor Speakers (Pair)",
   "brand": "Behringer",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 227,
   "sku": "behringer-1c-bk-monitor-speakers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow.",
-  "description": "The Behringer 1C-BK Passive Monitor Speakers (Pair) is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Studio monitor from Behringer. Hear your mix as it really is.",
+  "description": "The Behringer 1C-BK Passive Monitor Speakers (Pair) is a studio monitor from Behringer. Hear your mix as it really is. Built-in amplification on powered models.",
   "metaTitle": "Behringer 1C-BK Passive Monitor Speakers (Pair)",
-  "metaDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow. The Behringer 1C-BK Passive Monitor Speakers (Pair) is a studio…",
+  "metaDescription": "Studio monitor from Behringer. Hear your mix as it really is. The Behringer 1C-BK Passive Monitor Speakers (Pair) is a studio monitor from Behringer. Hear…",
   "content": [
    {
     "h2": "Behringer 1C-BK Passive Monitor Speakers Overview",
-    "body": "The Behringer 1C-BK Passive Monitor Speakers (Pair) is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Behringer 1C-BK Passive Monitor Speakers (Pair) is a studio monitor from Behringer. Hear your mix as it really is. Built-in amplification on powered models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -15846,40 +15846,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "IK iLoud Micro Monitors Pro Black - Pair w/ARC Mic",
   "brand": "IK Multimedia",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 909,
   "sku": "ik-iloud-micro-monitors-pro-black-pair-w-arc-mic",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from IK Multimedia. Captures the nuance of vocals and instruments. Pair w/ARC Mic finish.",
-  "description": "The IK iLoud Micro Monitors Pro Black - Pair w/ARC Mic is a studio microphone from IK Multimedia. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: Pair w/ARC Mic finish.",
+  "shortDescription": "Studio monitor from IK Multimedia. Hear your mix as it really is. Pair w/ARC Mic finish.",
+  "description": "The IK iLoud Micro Monitors Pro Black - Pair w/ARC Mic is a studio monitor from IK Multimedia. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Pair w/ARC Mic finish.",
   "metaTitle": "IK iLoud Micro Monitors Pro Black - Pair w/ARC Mic",
-  "metaDescription": "Studio microphone from IK Multimedia. Captures the nuance of vocals and instruments. Pair w/ARC Mic finish. The IK iLoud Micro Monitors Pro Black - Pair…",
+  "metaDescription": "Studio monitor from IK Multimedia. Hear your mix as it really is. Pair w/ARC Mic finish. The IK iLoud Micro Monitors Pro Black - Pair w/ARC Mic is a studio…",
   "content": [
    {
     "h2": "IK iLoud Micro Monitors Pro Black - Pair w/ARC Mic Overview",
-    "body": "The IK iLoud Micro Monitors Pro Black - Pair w/ARC Mic is a studio microphone from IK Multimedia. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: Pair w/ARC Mic finish."
+    "body": "The IK iLoud Micro Monitors Pro Black - Pair w/ARC Mic is a studio monitor from IK Multimedia. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Pair w/ARC Mic finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -17330,41 +17330,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "jands-shure-brh50m-dual-sided-lightweight-broadcast-headset-w-dynamic-mic-less-c",
   "name": "Jands Shure BRH50M Dual-Sided Lightweight Broadcast Headset w/Dynamic Mic less Cable",
   "brand": "Jands",
-  "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "category": "radio-security",
+  "subcategory": "Headsets & Accessories",
   "price": 679,
   "sku": "shure-brh50m-dual-sided-lightweight-broadcast-headset-w-dynamic-mic-less-cable",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Jands. Better sound than a built-in camera mic.",
-  "description": "The Jands Shure BRH50M Dual-Sided Lightweight Broadcast Headset w/Dynamic Mic less Cable is a video microphone from Jands. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Headset from Jands. Focused voice pickup.",
+  "description": "The Jands Shure BRH50M Dual-Sided Lightweight Broadcast Headset w/Dynamic Mic less Cable is a headset from Jands. Focused voice pickup. Designed for long shifts.",
   "metaTitle": "Jands Shure BRH50M Dual-Sided Lightweight Broadcast…",
-  "metaDescription": "Video microphone from Jands. Better sound than a built-in camera mic. The Jands Shure BRH50M Dual-Sided Lightweight Broadcast Headset w/Dynamic Mic less…",
+  "metaDescription": "Headset from Jands. Focused voice pickup. The Jands Shure BRH50M Dual-Sided Lightweight Broadcast Headset w/Dynamic Mic less Cable is a headset from Jands.…",
   "content": [
    {
     "h2": "Jands Shure BRH50M Dual-Sided Lightweight Broadcast Headset w/Dynamic Mic less Cable Overview",
-    "body": "The Jands Shure BRH50M Dual-Sided Lightweight Broadcast Headset w/Dynamic Mic less Cable is a video microphone from Jands. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Jands Shure BRH50M Dual-Sided Lightweight Broadcast Headset w/Dynamic Mic less Cable is a headset from Jands. Focused voice pickup. Designed for long shifts."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Clear Communication",
+      "body": "Focused voice pickup."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Comfortable",
+      "body": "Designed for long shifts."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For broadcast, events and communications."
    }
   ],
   "images": [
@@ -19131,40 +19131,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Palmer MONICON L G2 Active / Passive Monitor Controller - Large",
   "brand": "Palmer",
   "category": "music-audio",
-  "subcategory": "Audio Interfaces",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 284,
   "sku": "palmer-monicon-l-g2-active-passive-monitor-controller-large",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Audio interface from Palmer. Clean preamps for microphones and instruments. Large finish.",
-  "description": "The Palmer MONICON L G2 Active / Passive Monitor Controller - Large is an audio interface from Palmer. Clean preamps for microphones and instruments. Connects to a computer for recording. Key details from the model name: Large finish.",
+  "shortDescription": "Studio accessory from Palmer. Supports an efficient recording or production workflow. Large finish.",
+  "description": "The Palmer MONICON L G2 Active / Passive Monitor Controller - Large is a studio accessory from Palmer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Large finish.",
   "metaTitle": "Palmer MONICON L G2 Active / Passive Monitor Controller -…",
-  "metaDescription": "Audio interface from Palmer. Clean preamps for microphones and instruments. Large finish. The Palmer MONICON L G2 Active / Passive Monitor Controller -…",
+  "metaDescription": "Studio accessory from Palmer. Supports an efficient recording or production workflow. Large finish. The Palmer MONICON L G2 Active / Passive Monitor…",
   "content": [
    {
     "h2": "Palmer MONICON L G2 Active / Passive Monitor Controller - Large Overview",
-    "body": "The Palmer MONICON L G2 Active / Passive Monitor Controller - Large is an audio interface from Palmer. Clean preamps for microphones and instruments. Connects to a computer for recording. Key details from the model name: Large finish."
+    "body": "The Palmer MONICON L G2 Active / Passive Monitor Controller - Large is a studio accessory from Palmer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Large finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -19176,40 +19176,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Palmer MONICON M G2 Passive Monitor Controller - Medium",
   "brand": "Palmer",
   "category": "music-audio",
-  "subcategory": "Audio Interfaces",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 132,
   "sku": "palmer-monicon-m-g2-passive-monitor-controller-medium",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Audio interface from Palmer. Clean preamps for microphones and instruments. Medium finish.",
-  "description": "The Palmer MONICON M G2 Passive Monitor Controller - Medium is an audio interface from Palmer. Clean preamps for microphones and instruments. Connects to a computer for recording. Key details from the model name: Medium finish.",
+  "shortDescription": "Studio accessory from Palmer. Supports an efficient recording or production workflow. Medium finish.",
+  "description": "The Palmer MONICON M G2 Passive Monitor Controller - Medium is a studio accessory from Palmer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Medium finish.",
   "metaTitle": "Palmer MONICON M G2 Passive Monitor Controller - Medium",
-  "metaDescription": "Audio interface from Palmer. Clean preamps for microphones and instruments. Medium finish. The Palmer MONICON M G2 Passive Monitor Controller - Medium is an…",
+  "metaDescription": "Studio accessory from Palmer. Supports an efficient recording or production workflow. Medium finish. The Palmer MONICON M G2 Passive Monitor Controller -…",
   "content": [
    {
     "h2": "Palmer MONICON M G2 Passive Monitor Controller - Medium Overview",
-    "body": "The Palmer MONICON M G2 Passive Monitor Controller - Medium is an audio interface from Palmer. Clean preamps for microphones and instruments. Connects to a computer for recording. Key details from the model name: Medium finish."
+    "body": "The Palmer MONICON M G2 Passive Monitor Controller - Medium is a studio accessory from Palmer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Medium finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -19221,40 +19221,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Palmer MONICON S G2 Passive Monitor Controller - Small",
   "brand": "Palmer",
   "category": "music-audio",
-  "subcategory": "Audio Interfaces",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 69,
   "sku": "palmer-monicon-s-g2-passive-monitor-controller-small",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Audio interface from Palmer. Clean preamps for microphones and instruments. Small finish.",
-  "description": "The Palmer MONICON S G2 Passive Monitor Controller - Small is an audio interface from Palmer. Clean preamps for microphones and instruments. Connects to a computer for recording. Key details from the model name: Small finish.",
+  "shortDescription": "Studio accessory from Palmer. Supports an efficient recording or production workflow. Small finish.",
+  "description": "The Palmer MONICON S G2 Passive Monitor Controller - Small is a studio accessory from Palmer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Small finish.",
   "metaTitle": "Palmer MONICON S G2 Passive Monitor Controller - Small",
-  "metaDescription": "Audio interface from Palmer. Clean preamps for microphones and instruments. Small finish. The Palmer MONICON S G2 Passive Monitor Controller - Small is an…",
+  "metaDescription": "Studio accessory from Palmer. Supports an efficient recording or production workflow. Small finish. The Palmer MONICON S G2 Passive Monitor Controller -…",
   "content": [
    {
     "h2": "Palmer MONICON S G2 Passive Monitor Controller - Small Overview",
-    "body": "The Palmer MONICON S G2 Passive Monitor Controller - Small is an audio interface from Palmer. Clean preamps for microphones and instruments. Connects to a computer for recording. Key details from the model name: Small finish."
+    "body": "The Palmer MONICON S G2 Passive Monitor Controller - Small is a studio accessory from Palmer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Small finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -19356,40 +19356,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Xvive More You 2X Expansion Unit",
   "brand": "Xvive",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Audio Interfaces",
   "price": 317,
   "sku": "xvive-more-you-2x-expansion-unit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Xvive. Supports an efficient recording or production workflow.",
-  "description": "The Xvive More You 2X Expansion Unit is a studio accessory from Xvive. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Audio interface from Xvive. Clean preamps for microphones and instruments.",
+  "description": "The Xvive More You 2X Expansion Unit is an audio interface from Xvive. Clean preamps for microphones and instruments. Connects to a computer for recording.",
   "metaTitle": "Xvive More You 2X Expansion Unit",
-  "metaDescription": "Studio accessory from Xvive. Supports an efficient recording or production workflow. The Xvive More You 2X Expansion Unit is a studio accessory from Xvive.…",
+  "metaDescription": "Audio interface from Xvive. Clean preamps for microphones and instruments. The Xvive More You 2X Expansion Unit is an audio interface from Xvive. Clean…",
   "content": [
    {
     "h2": "Xvive More You 2X Expansion Unit Overview",
-    "body": "The Xvive More You 2X Expansion Unit is a studio accessory from Xvive. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Xvive More You 2X Expansion Unit is an audio interface from Xvive. Clean preamps for microphones and instruments. Connects to a computer for recording."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Mic Preamps",
+      "body": "Clean preamps for microphones and instruments."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Computer Recording",
+      "body": "Connects to a computer for recording."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Monitoring",
+      "body": "Headphone and speaker outputs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -19626,40 +19626,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Behringer Monitor1 Passive Stereo Monitor",
   "brand": "Behringer",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 61,
   "sku": "behringer-monitor1-passive-stereo-monitor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow.",
-  "description": "The Behringer Monitor1 Passive Stereo Monitor is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Studio monitor from Behringer. Hear your mix as it really is.",
+  "description": "The Behringer Monitor1 Passive Stereo Monitor is a studio monitor from Behringer. Hear your mix as it really is. Built-in amplification on powered models.",
   "metaTitle": "Behringer Monitor1 Passive Stereo Monitor",
-  "metaDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow. The Behringer Monitor1 Passive Stereo Monitor is a studio accessory…",
+  "metaDescription": "Studio monitor from Behringer. Hear your mix as it really is. The Behringer Monitor1 Passive Stereo Monitor is a studio monitor from Behringer. Hear your…",
   "content": [
    {
     "h2": "Behringer Monitor1 Passive Stereo Monitor Overview",
-    "body": "The Behringer Monitor1 Passive Stereo Monitor is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Behringer Monitor1 Passive Stereo Monitor is a studio monitor from Behringer. Hear your mix as it really is. Built-in amplification on powered models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -19716,40 +19716,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Behringer Xenyx CONTROL2USB Studio Monitor Controller",
   "brand": "Behringer",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 293,
   "sku": "behringer-xenyx-control2usb-studio-monitor-controller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from Behringer. Hear your mix as it really is.",
-  "description": "The Behringer Xenyx CONTROL2USB Studio Monitor Controller is a studio monitor from Behringer. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow.",
+  "description": "The Behringer Xenyx CONTROL2USB Studio Monitor Controller is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need.",
   "metaTitle": "Behringer Xenyx CONTROL2USB Studio Monitor Controller",
-  "metaDescription": "Studio monitor from Behringer. Hear your mix as it really is. The Behringer Xenyx CONTROL2USB Studio Monitor Controller is a studio monitor from Behringer.…",
+  "metaDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow. The Behringer Xenyx CONTROL2USB Studio Monitor Controller is a…",
   "content": [
    {
     "h2": "Behringer Xenyx CONTROL2USB Studio Monitor Controller Overview",
-    "body": "The Behringer Xenyx CONTROL2USB Studio Monitor Controller is a studio monitor from Behringer. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The Behringer Xenyx CONTROL2USB Studio Monitor Controller is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -19851,40 +19851,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "PreSonus Central Station Plus Monitoring System",
   "brand": "Presonus",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 1063,
   "sku": "presonus-central-station-plus-monitoring-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from Presonus. Hear your mix as it really is.",
-  "description": "The PreSonus Central Station Plus Monitoring System is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow.",
+  "description": "The PreSonus Central Station Plus Monitoring System is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need.",
   "metaTitle": "PreSonus Central Station Plus Monitoring System",
-  "metaDescription": "Studio monitor from Presonus. Hear your mix as it really is. The PreSonus Central Station Plus Monitoring System is a studio monitor from Presonus. Hear…",
+  "metaDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. The PreSonus Central Station Plus Monitoring System is a studio…",
   "content": [
    {
     "h2": "PreSonus Central Station Plus Monitoring System Overview",
-    "body": "The PreSonus Central Station Plus Monitoring System is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The PreSonus Central Station Plus Monitoring System is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -19940,41 +19940,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "ld-systems-u306-in-ear-monitoring-system-655-679-mhz",
   "name": "LD Systems U306 In-Ear Monitoring System 655-679 Mhz",
   "brand": "LD Systems",
-  "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "category": "dj-live-sound",
+  "subcategory": "In-Ear Monitoring",
   "price": 352,
   "sku": "ld-systems-u306-in-ear-monitoring-system-655-679-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from LD Systems. Hear your mix as it really is. 306-inch size.",
-  "description": "The LD Systems U306 In-Ear Monitoring System 655-679 Mhz is a studio monitor from LD Systems. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 306-inch size.",
+  "shortDescription": "In-ear monitoring product from LD Systems. A clear personal mix on stage. 306-inch size.",
+  "description": "The LD Systems U306 In-Ear Monitoring System 655-679 Mhz is an in-ear monitoring product from LD Systems. A clear personal mix on stage. Lower stage volume than wedge monitors. Key details from the model name: 306-inch size.",
   "metaTitle": "LD Systems U306 In-Ear Monitoring System 655-679 Mhz",
-  "metaDescription": "Studio monitor from LD Systems. Hear your mix as it really is. 306-inch size. The LD Systems U306 In-Ear Monitoring System 655-679 Mhz is a studio monitor…",
+  "metaDescription": "In-ear monitoring product from LD Systems. A clear personal mix on stage. 306-inch size. The LD Systems U306 In-Ear Monitoring System 655-679 Mhz is an…",
   "content": [
    {
     "h2": "LD Systems U306 In-Ear Monitoring System 655-679 Mhz Overview",
-    "body": "The LD Systems U306 In-Ear Monitoring System 655-679 Mhz is a studio monitor from LD Systems. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 306-inch size."
+    "body": "The LD Systems U306 In-Ear Monitoring System 655-679 Mhz is an in-ear monitoring product from LD Systems. A clear personal mix on stage. Lower stage volume than wedge monitors. Key details from the model name: 306-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Hear Yourself",
+      "body": "A clear personal mix on stage."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Protect Your Hearing",
+      "body": "Lower stage volume than wedge monitors."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Stage Ready",
+      "body": "Built for performance."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For singers, musicians and worship teams."
    }
   ],
   "images": [
@@ -19985,41 +19985,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "nux-nu-x-c7rc-5-8-ghz-stereo-wireless-in-ear-monitoring-system",
   "name": "NUX NU-X C7RC 5.8 GHz Stereo Wireless In-Ear Monitoring System",
   "brand": "NUX",
-  "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "category": "dj-live-sound",
+  "subcategory": "In-Ear Monitoring",
   "price": 264,
   "sku": "nu-x-c7rc-5-8-ghz-stereo-wireless-in-ear-monitoring-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from NUX. Hear your mix as it really is.",
-  "description": "The NUX NU-X C7RC 5.8 GHz Stereo Wireless In-Ear Monitoring System is a studio monitor from NUX. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "In-ear monitoring product from NUX. A clear personal mix on stage.",
+  "description": "The NUX NU-X C7RC 5.8 GHz Stereo Wireless In-Ear Monitoring System is an in-ear monitoring product from NUX. A clear personal mix on stage. Lower stage volume than wedge monitors.",
   "metaTitle": "NUX NU-X C7RC 5.8 GHz Stereo Wireless In-Ear Monitoring…",
-  "metaDescription": "Studio monitor from NUX. Hear your mix as it really is. The NUX NU-X C7RC 5.8 GHz Stereo Wireless In-Ear Monitoring System is a studio monitor from NUX.…",
+  "metaDescription": "In-ear monitoring product from NUX. A clear personal mix on stage. The NUX NU-X C7RC 5.8 GHz Stereo Wireless In-Ear Monitoring System is an in-ear…",
   "content": [
    {
     "h2": "NUX NU-X C7RC 5.8 GHz Stereo Wireless In-Ear Monitoring System Overview",
-    "body": "The NUX NU-X C7RC 5.8 GHz Stereo Wireless In-Ear Monitoring System is a studio monitor from NUX. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The NUX NU-X C7RC 5.8 GHz Stereo Wireless In-Ear Monitoring System is an in-ear monitoring product from NUX. A clear personal mix on stage. Lower stage volume than wedge monitors."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Hear Yourself",
+      "body": "A clear personal mix on stage."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Protect Your Hearing",
+      "body": "Lower stage volume than wedge monitors."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Stage Ready",
+      "body": "Built for performance."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For singers, musicians and worship teams."
    }
   ],
   "images": [
@@ -20030,41 +20030,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "nux-nu-x-b-7pro-2-4-ghz-professional-personal-wireless-in-ear-monitoring-system",
   "name": "NUX NU-X B-7PRO 2.4 GHz Professional Personal Wireless In-Ear Monitoring System",
   "brand": "NUX",
-  "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "category": "dj-live-sound",
+  "subcategory": "In-Ear Monitoring",
   "price": 485,
   "sku": "nu-x-b-7pro-2-4-ghz-professional-personal-wireless-in-ear-monitoring-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from NUX. Hear your mix as it really is.",
-  "description": "The NUX NU-X B-7PRO 2.4 GHz Professional Personal Wireless In-Ear Monitoring System is a studio monitor from NUX. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "In-ear monitoring product from NUX. A clear personal mix on stage.",
+  "description": "The NUX NU-X B-7PRO 2.4 GHz Professional Personal Wireless In-Ear Monitoring System is an in-ear monitoring product from NUX. A clear personal mix on stage. Lower stage volume than wedge monitors.",
   "metaTitle": "NUX NU-X B-7PRO 2.4 GHz Professional Personal Wireless…",
-  "metaDescription": "Studio monitor from NUX. Hear your mix as it really is. The NUX NU-X B-7PRO 2.4 GHz Professional Personal Wireless In-Ear Monitoring System is a studio…",
+  "metaDescription": "In-ear monitoring product from NUX. A clear personal mix on stage. The NUX NU-X B-7PRO 2.4 GHz Professional Personal Wireless In-Ear Monitoring System is an…",
   "content": [
    {
     "h2": "NUX NU-X B-7PRO 2.4 GHz Professional Personal Wireless In-Ear Monitoring System Overview",
-    "body": "The NUX NU-X B-7PRO 2.4 GHz Professional Personal Wireless In-Ear Monitoring System is a studio monitor from NUX. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The NUX NU-X B-7PRO 2.4 GHz Professional Personal Wireless In-Ear Monitoring System is an in-ear monitoring product from NUX. A clear personal mix on stage. Lower stage volume than wedge monitors."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Hear Yourself",
+      "body": "A clear personal mix on stage."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Protect Your Hearing",
+      "body": "Lower stage volume than wedge monitors."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Stage Ready",
+      "body": "Built for performance."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For singers, musicians and worship teams."
    }
   ],
   "images": [
@@ -20075,41 +20075,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "nux-nu-x-c7rcx4-stereo-5-8-ghz-wireless-in-ear-monitoring-system-4-receivers",
   "name": "NUX NU-X C7RCX4 Stereo 5.8 GHz Wireless In-Ear Monitoring System (4-Receivers)",
   "brand": "NUX",
-  "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "category": "dj-live-sound",
+  "subcategory": "In-Ear Monitoring",
   "price": 550,
   "sku": "nu-x-c7rcx4-stereo-5-8-ghz-wireless-in-ear-monitoring-system-4-receivers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from NUX. Hear your mix as it really is.",
-  "description": "The NUX NU-X C7RCX4 Stereo 5.8 GHz Wireless In-Ear Monitoring System (4-Receivers) is a studio monitor from NUX. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "In-ear monitoring product from NUX. A clear personal mix on stage.",
+  "description": "The NUX NU-X C7RCX4 Stereo 5.8 GHz Wireless In-Ear Monitoring System (4-Receivers) is an in-ear monitoring product from NUX. A clear personal mix on stage. Lower stage volume than wedge monitors.",
   "metaTitle": "NUX NU-X C7RCX4 Stereo 5.8 GHz Wireless In-Ear Monitoring…",
-  "metaDescription": "Studio monitor from NUX. Hear your mix as it really is. The NUX NU-X C7RCX4 Stereo 5.8 GHz Wireless In-Ear Monitoring System (4-Receivers) is a studio…",
+  "metaDescription": "In-ear monitoring product from NUX. A clear personal mix on stage. The NUX NU-X C7RCX4 Stereo 5.8 GHz Wireless In-Ear Monitoring System (4-Receivers) is an…",
   "content": [
    {
     "h2": "NUX NU-X C7RCX4 Stereo 5.8 GHz Wireless In-Ear Monitoring System Overview",
-    "body": "The NUX NU-X C7RCX4 Stereo 5.8 GHz Wireless In-Ear Monitoring System (4-Receivers) is a studio monitor from NUX. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The NUX NU-X C7RCX4 Stereo 5.8 GHz Wireless In-Ear Monitoring System (4-Receivers) is an in-ear monitoring product from NUX. A clear personal mix on stage. Lower stage volume than wedge monitors."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Hear Yourself",
+      "body": "A clear personal mix on stage."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Protect Your Hearing",
+      "body": "Lower stage volume than wedge monitors."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Stage Ready",
+      "body": "Built for performance."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For singers, musicians and worship teams."
    }
   ],
   "images": [
@@ -20120,41 +20120,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "ld-systems-u506-in-ear-monitoring-system-with-earphones-655-679-mhz",
   "name": "LD Systems U506 In-Ear Monitoring System with Earphones 655-679 Mhz",
   "brand": "LD Systems",
-  "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "category": "dj-live-sound",
+  "subcategory": "In-Ear Monitoring",
   "price": 794,
   "sku": "ld-systems-u506-in-ear-monitoring-system-with-earphones-655-679-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from LD Systems. Hear your mix as it really is. 506-inch size.",
-  "description": "The LD Systems U506 In-Ear Monitoring System with Earphones 655-679 Mhz is a studio monitor from LD Systems. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 506-inch size.",
+  "shortDescription": "In-ear monitoring product from LD Systems. A clear personal mix on stage. 506-inch size.",
+  "description": "The LD Systems U506 In-Ear Monitoring System with Earphones 655-679 Mhz is an in-ear monitoring product from LD Systems. A clear personal mix on stage. Lower stage volume than wedge monitors. Key details from the model name: 506-inch size.",
   "metaTitle": "LD Systems U506 In-Ear Monitoring System with Earphones…",
-  "metaDescription": "Studio monitor from LD Systems. Hear your mix as it really is. 506-inch size. The LD Systems U506 In-Ear Monitoring System with Earphones 655-679 Mhz is a…",
+  "metaDescription": "In-ear monitoring product from LD Systems. A clear personal mix on stage. 506-inch size. The LD Systems U506 In-Ear Monitoring System with Earphones 655-679…",
   "content": [
    {
     "h2": "LD Systems U506 In-Ear Monitoring System with Earphones 655-679 Mhz Overview",
-    "body": "The LD Systems U506 In-Ear Monitoring System with Earphones 655-679 Mhz is a studio monitor from LD Systems. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 506-inch size."
+    "body": "The LD Systems U506 In-Ear Monitoring System with Earphones 655-679 Mhz is an in-ear monitoring product from LD Systems. A clear personal mix on stage. Lower stage volume than wedge monitors. Key details from the model name: 506-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Hear Yourself",
+      "body": "A clear personal mix on stage."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Protect Your Hearing",
+      "body": "Lower stage volume than wedge monitors."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Stage Ready",
+      "body": "Built for performance."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For singers, musicians and worship teams."
    }
   ],
   "images": [
@@ -20841,19 +20841,19 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - White",
   "brand": "Pioneer",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 282,
   "sku": "pioneer-dm-40bt-4-compact-monitor-speakers-w-bluetooth-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Pioneer. Supports an efficient recording or production workflow. 4-inch size, White finish.",
-  "description": "The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - White is a studio accessory from Pioneer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 4-inch size, White finish.",
+  "shortDescription": "Studio monitor from Pioneer. Hear your mix as it really is. 4-inch size, White finish.",
+  "description": "The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - White is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 4-inch size, White finish.",
   "metaTitle": "Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth -…",
-  "metaDescription": "Studio accessory from Pioneer. Supports an efficient recording or production workflow. 4-inch size, White finish. The Pioneer DM-40DBT 4\" Compact Monitor…",
+  "metaDescription": "Studio monitor from Pioneer. Hear your mix as it really is. 4-inch size, White finish. The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - White…",
   "content": [
    {
     "h2": "Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - White Overview",
-    "body": "The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - White is a studio accessory from Pioneer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 4-inch size, White finish."
+    "body": "The Pioneer DM-40DBT 4\" Compact Monitor Speakers w/Bluetooth - White is a studio monitor from Pioneer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 4-inch size, White finish."
    },
    {
     "h2": "Key Features",
@@ -20863,18 +20863,18 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
       "body": "4-inch size, White finish."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -20885,41 +20885,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roland-verselab-mv-1-song-production-studio",
   "name": "Roland VERSELAB MV-1 Song Production Studio",
   "brand": "Roland",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 927,
   "sku": "roland-mv1-verselab",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow.",
-  "description": "The Roland VERSELAB MV-1 Song Production Studio is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Groovebox from Roland. Program drum patterns and grooves.",
+  "description": "The Roland VERSELAB MV-1 Song Production Studio is a groovebox from Roland. Program drum patterns and grooves. Play patterns live.",
   "metaTitle": "Roland VERSELAB MV-1 Song Production Studio",
-  "metaDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow. The Roland VERSELAB MV-1 Song Production Studio is a studio accessory…",
+  "metaDescription": "Groovebox from Roland. Program drum patterns and grooves. The Roland VERSELAB MV-1 Song Production Studio is a groovebox from Roland. Program drum patterns…",
   "content": [
    {
     "h2": "Roland VERSELAB MV-1 Song Production Studio Overview",
-    "body": "The Roland VERSELAB MV-1 Song Production Studio is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Roland VERSELAB MV-1 Song Production Studio is a groovebox from Roland. Program drum patterns and grooves. Play patterns live."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -20975,41 +20975,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roland-fd8-hi-hat-control-pedal",
   "name": "Roland FD8 Hi Hat Control Pedal",
   "brand": "Roland",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 251,
   "sku": "roland-fd8-hi-hat-control-pedal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow.",
-  "description": "The Roland FD8 Hi Hat Control Pedal is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples.",
+  "description": "The Roland FD8 Hi Hat Control Pedal is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Roland FD8 Hi Hat Control Pedal",
-  "metaDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow. The Roland FD8 Hi Hat Control Pedal is a studio accessory from Roland.…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. The Roland FD8 Hi Hat Control Pedal is an electronic percussion pad from Roland.…",
   "content": [
    {
     "h2": "Roland FD8 Hi Hat Control Pedal Overview",
-    "body": "The Roland FD8 Hi Hat Control Pedal is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Roland FD8 Hi Hat Control Pedal is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -21020,41 +21020,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "yamaha-kp65-kick-pad-to-suit-dtx",
   "name": "Yamaha KP65 Kick Pad to suit DTX",
   "brand": "Yamaha",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 122,
   "sku": "yamaha-kp65-kick-pad-to-suit-dtx",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Yamaha. Supports an efficient recording or production workflow.",
-  "description": "The Yamaha KP65 Kick Pad to suit DTX is a studio accessory from Yamaha. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples.",
+  "description": "The Yamaha KP65 Kick Pad to suit DTX is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Yamaha KP65 Kick Pad to suit DTX",
-  "metaDescription": "Studio accessory from Yamaha. Supports an efficient recording or production workflow. The Yamaha KP65 Kick Pad to suit DTX is a studio accessory from…",
+  "metaDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples. The Yamaha KP65 Kick Pad to suit DTX is an electronic percussion pad from Yamaha.…",
   "content": [
    {
     "h2": "Yamaha KP65 Kick Pad to suit DTX Overview",
-    "body": "The Yamaha KP65 Kick Pad to suit DTX is a studio accessory from Yamaha. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Yamaha KP65 Kick Pad to suit DTX is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -21065,41 +21065,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roland-kd20ms-midnight-sparkle-20in-kick-drum-pad",
   "name": "Roland KD20MS Midnight Sparkle 20\" Kick Drum Pad",
   "brand": "Roland",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 1709,
   "sku": "roland-kd20ms-midnight-sparkle-20-kick-drum-pad",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow. 20-inch size.",
-  "description": "The Roland KD20MS Midnight Sparkle 20\" Kick Drum Pad is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 20-inch size.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. 20-inch size.",
+  "description": "The Roland KD20MS Midnight Sparkle 20\" Kick Drum Pad is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 20-inch size.",
   "metaTitle": "Roland KD20MS Midnight Sparkle 20\" Kick Drum Pad",
-  "metaDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow. 20-inch size. The Roland KD20MS Midnight Sparkle 20\" Kick Drum Pad is…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. 20-inch size. The Roland KD20MS Midnight Sparkle 20\" Kick Drum Pad is an electronic…",
   "content": [
    {
     "h2": "Roland KD20MS Midnight Sparkle 20\" Kick Drum Pad Overview",
-    "body": "The Roland KD20MS Midnight Sparkle 20\" Kick Drum Pad is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 20-inch size."
+    "body": "The Roland KD20MS Midnight Sparkle 20\" Kick Drum Pad is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 20-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -21156,40 +21156,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "IsoAcoustics Iso-Puck Mini Pack (8 Per Pack)",
   "brand": "ISO Acoustics",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 156,
   "sku": "isoacoustics-iso-puck-mini-pack-8-per-pack",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from ISO Acoustics. Supports an efficient recording or production workflow.",
-  "description": "The IsoAcoustics Iso-Puck Mini Pack (8 Per Pack) is a studio accessory from ISO Acoustics. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound.",
+  "description": "The IsoAcoustics Iso-Puck Mini Pack (8 Per Pack) is a studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "IsoAcoustics Iso-Puck Mini Pack (8 Per Pack)",
-  "metaDescription": "Studio accessory from ISO Acoustics. Supports an efficient recording or production workflow. The IsoAcoustics Iso-Puck Mini Pack (8 Per Pack) is a studio…",
+  "metaDescription": "Studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound. The IsoAcoustics Iso-Puck Mini Pack (8 Per Pack) is a…",
   "content": [
    {
     "h2": "IsoAcoustics Iso-Puck Mini Pack Overview",
-    "body": "The IsoAcoustics Iso-Puck Mini Pack (8 Per Pack) is a studio accessory from ISO Acoustics. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The IsoAcoustics Iso-Puck Mini Pack (8 Per Pack) is a studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
-     },
-     {
-      "h3": "Durable",
+      "h3": "Sturdy",
       "body": "Built for regular use."
+     },
+     {
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -21246,40 +21246,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "IsoAcoustics Iso-Puck 76 (2 per Pack)",
   "brand": "ISO Acoustics",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 119,
   "sku": "isoacoustics-iso-puck-76-2-per-pack",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from ISO Acoustics. Supports an efficient recording or production workflow.",
-  "description": "The IsoAcoustics Iso-Puck 76 (2 per Pack) is a studio accessory from ISO Acoustics. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound.",
+  "description": "The IsoAcoustics Iso-Puck 76 (2 per Pack) is a studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "IsoAcoustics Iso-Puck 76 (2 per Pack)",
-  "metaDescription": "Studio accessory from ISO Acoustics. Supports an efficient recording or production workflow. The IsoAcoustics Iso-Puck 76 (2 per Pack) is a studio accessory…",
+  "metaDescription": "Studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound. The IsoAcoustics Iso-Puck 76 (2 per Pack) is a studio…",
   "content": [
    {
     "h2": "IsoAcoustics Iso-Puck 76 Overview",
-    "body": "The IsoAcoustics Iso-Puck 76 (2 per Pack) is a studio accessory from ISO Acoustics. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The IsoAcoustics Iso-Puck 76 (2 per Pack) is a studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
-     },
-     {
-      "h3": "Durable",
+      "h3": "Sturdy",
       "body": "Built for regular use."
+     },
+     {
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -21291,40 +21291,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Onstage OSSMS6600P Studio Monitor Stands w/Hex Base",
   "brand": "On Stage",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 204,
   "sku": "onstage-ossms6600p-studio-monitor-stands-w-hex-base",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from On Stage. Hear your mix as it really is.",
-  "description": "The Onstage OSSMS6600P Studio Monitor Stands w/Hex Base is a studio monitor from On Stage. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "Studio accessory from On Stage. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Onstage OSSMS6600P Studio Monitor Stands w/Hex Base is a studio accessory from On Stage. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Onstage OSSMS6600P Studio Monitor Stands w/Hex Base",
-  "metaDescription": "Studio monitor from On Stage. Hear your mix as it really is. The Onstage OSSMS6600P Studio Monitor Stands w/Hex Base is a studio monitor from On Stage. Hear…",
+  "metaDescription": "Studio accessory from On Stage. Positions mics and speakers or treats the room for better sound. The Onstage OSSMS6600P Studio Monitor Stands w/Hex Base is…",
   "content": [
    {
     "h2": "Onstage OSSMS6600P Studio Monitor Stands w/Hex Base Overview",
-    "body": "The Onstage OSSMS6600P Studio Monitor Stands w/Hex Base is a studio monitor from On Stage. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The Onstage OSSMS6600P Studio Monitor Stands w/Hex Base is a studio accessory from On Stage. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -21336,40 +21336,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "OnStage Studio Monitor stands (pair)",
   "brand": "On Stage",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 145,
   "sku": "studio-monitor-stand-pair",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from On Stage. Hear your mix as it really is.",
-  "description": "The OnStage Studio Monitor stands (pair) is a studio monitor from On Stage. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "Studio accessory from On Stage. Positions mics and speakers or treats the room for better sound.",
+  "description": "The OnStage Studio Monitor stands (pair) is a studio accessory from On Stage. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "OnStage Studio Monitor stands (pair)",
-  "metaDescription": "Studio monitor from On Stage. Hear your mix as it really is. The OnStage Studio Monitor stands (pair) is a studio monitor from On Stage. Hear your mix as it…",
+  "metaDescription": "Studio accessory from On Stage. Positions mics and speakers or treats the room for better sound. The OnStage Studio Monitor stands (pair) is a studio…",
   "content": [
    {
     "h2": "OnStage Studio Monitor stands Overview",
-    "body": "The OnStage Studio Monitor stands (pair) is a studio monitor from On Stage. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The OnStage Studio Monitor stands (pair) is a studio accessory from On Stage. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -21426,40 +21426,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Gator Clamp-on Studio Monitor Stands - Pair (GFWSPKSTMNDSKCMP)",
   "brand": "Gator",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 160,
   "sku": "gator-clamp-on-studio-monitor-stands-pair-gfwspkstmndskcmp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from Gator. Hear your mix as it really is. Pair (GFWSPKSTMNDSKCMP) finish.",
-  "description": "The Gator Clamp-on Studio Monitor Stands - Pair (GFWSPKSTMNDSKCMP) is a studio monitor from Gator. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Pair (GFWSPKSTMNDSKCMP) finish.",
+  "shortDescription": "Studio accessory from Gator. Positions mics and speakers or treats the room for better sound. Pair (GFWSPKSTMNDSKCMP) finish.",
+  "description": "The Gator Clamp-on Studio Monitor Stands - Pair (GFWSPKSTMNDSKCMP) is a studio accessory from Gator. Positions mics and speakers or treats the room for better sound. Built for regular use. Key details from the model name: Pair (GFWSPKSTMNDSKCMP) finish.",
   "metaTitle": "Gator Clamp-on Studio Monitor Stands - Pair",
-  "metaDescription": "Studio monitor from Gator. Hear your mix as it really is. Pair (GFWSPKSTMNDSKCMP) finish. The Gator Clamp-on Studio Monitor Stands - Pair (GFWSPKSTMNDSKCMP)…",
+  "metaDescription": "Studio accessory from Gator. Positions mics and speakers or treats the room for better sound. Pair (GFWSPKSTMNDSKCMP) finish.",
   "content": [
    {
     "h2": "Gator Clamp-on Studio Monitor Stands - Pair Overview",
-    "body": "The Gator Clamp-on Studio Monitor Stands - Pair (GFWSPKSTMNDSKCMP) is a studio monitor from Gator. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Pair (GFWSPKSTMNDSKCMP) finish."
+    "body": "The Gator Clamp-on Studio Monitor Stands - Pair (GFWSPKSTMNDSKCMP) is a studio accessory from Gator. Positions mics and speakers or treats the room for better sound. Built for regular use. Key details from the model name: Pair (GFWSPKSTMNDSKCMP) finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -21471,40 +21471,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Gravity SP3202 Height Adjustable Studio Monitor Speaker Stand (Single)",
   "brand": "Gravity Stands",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 140,
   "sku": "gravity-sp3202-height-adjustable-studio-monitor-speaker-stand-single",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from Gravity Stands. Hear your mix as it really is.",
-  "description": "The Gravity SP3202 Height Adjustable Studio Monitor Speaker Stand (Single) is a studio monitor from Gravity Stands. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "Studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Gravity SP3202 Height Adjustable Studio Monitor Speaker Stand (Single) is a studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Gravity SP3202 Height Adjustable Studio Monitor Speaker…",
-  "metaDescription": "Studio monitor from Gravity Stands. Hear your mix as it really is. The Gravity SP3202 Height Adjustable Studio Monitor Speaker Stand (Single) is a studio…",
+  "metaDescription": "Studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound. The Gravity SP3202 Height Adjustable Studio Monitor…",
   "content": [
    {
     "h2": "Gravity SP3202 Height Adjustable Studio Monitor Speaker Stand Overview",
-    "body": "The Gravity SP3202 Height Adjustable Studio Monitor Speaker Stand (Single) is a studio monitor from Gravity Stands. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The Gravity SP3202 Height Adjustable Studio Monitor Speaker Stand (Single) is a studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -21516,40 +21516,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Gravity SP3102 Table-Top Adjustable Studio Monitor Stand (Single)",
   "brand": "Gravity Stands",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 84,
   "sku": "gravity-sp3102-table-top-adjustable-studio-monitor-stand-single",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from Gravity Stands. Hear your mix as it really is.",
-  "description": "The Gravity SP3102 Table-Top Adjustable Studio Monitor Stand (Single) is a studio monitor from Gravity Stands. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "Studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Gravity SP3102 Table-Top Adjustable Studio Monitor Stand (Single) is a studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Gravity SP3102 Table-Top Adjustable Studio Monitor Stand",
-  "metaDescription": "Studio monitor from Gravity Stands. Hear your mix as it really is. The Gravity SP3102 Table-Top Adjustable Studio Monitor Stand (Single) is a studio monitor…",
+  "metaDescription": "Studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound. The Gravity SP3102 Table-Top Adjustable Studio…",
   "content": [
    {
     "h2": "Gravity SP3102 Table-Top Adjustable Studio Monitor Stand Overview",
-    "body": "The Gravity SP3102 Table-Top Adjustable Studio Monitor Stand (Single) is a studio monitor from Gravity Stands. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The Gravity SP3102 Table-Top Adjustable Studio Monitor Stand (Single) is a studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -21561,40 +21561,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "IsoAcoustics Desktop Studio Monitor Isolation Stands",
   "brand": "ISO Acoustics",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 189,
   "sku": "iso-155",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from ISO Acoustics. Hear your mix as it really is.",
-  "description": "The IsoAcoustics Desktop Studio Monitor Isolation Stands is a studio monitor from ISO Acoustics. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "Studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound.",
+  "description": "The IsoAcoustics Desktop Studio Monitor Isolation Stands is a studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "IsoAcoustics Desktop Studio Monitor Isolation Stands",
-  "metaDescription": "Studio monitor from ISO Acoustics. Hear your mix as it really is. The IsoAcoustics Desktop Studio Monitor Isolation Stands is a studio monitor from ISO…",
+  "metaDescription": "Studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound. The IsoAcoustics Desktop Studio Monitor Isolation…",
   "content": [
    {
     "h2": "IsoAcoustics Desktop Studio Monitor Isolation Stands Overview",
-    "body": "The IsoAcoustics Desktop Studio Monitor Isolation Stands is a studio monitor from ISO Acoustics. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The IsoAcoustics Desktop Studio Monitor Isolation Stands is a studio accessory from ISO Acoustics. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -21651,40 +21651,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Gator Desktop Studio Monitor Stand - Pair (GFWSPKSTMNDSK)",
   "brand": "Gator",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 149,
   "sku": "gator-desktop-studio-monitor-stand-pair-gfwspkstmndsk",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from Gator. Hear your mix as it really is. Pair (GFWSPKSTMNDSK) finish.",
-  "description": "The Gator Desktop Studio Monitor Stand - Pair (GFWSPKSTMNDSK) is a studio monitor from Gator. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Pair (GFWSPKSTMNDSK) finish.",
+  "shortDescription": "Studio accessory from Gator. Positions mics and speakers or treats the room for better sound. Pair (GFWSPKSTMNDSK) finish.",
+  "description": "The Gator Desktop Studio Monitor Stand - Pair (GFWSPKSTMNDSK) is a studio accessory from Gator. Positions mics and speakers or treats the room for better sound. Built for regular use. Key details from the model name: Pair (GFWSPKSTMNDSK) finish.",
   "metaTitle": "Gator Desktop Studio Monitor Stand - Pair (GFWSPKSTMNDSK)",
-  "metaDescription": "Studio monitor from Gator. Hear your mix as it really is. Pair (GFWSPKSTMNDSK) finish. The Gator Desktop Studio Monitor Stand - Pair (GFWSPKSTMNDSK) is a…",
+  "metaDescription": "Studio accessory from Gator. Positions mics and speakers or treats the room for better sound. Pair (GFWSPKSTMNDSK) finish.",
   "content": [
    {
     "h2": "Gator Desktop Studio Monitor Stand - Pair Overview",
-    "body": "The Gator Desktop Studio Monitor Stand - Pair (GFWSPKSTMNDSK) is a studio monitor from Gator. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Pair (GFWSPKSTMNDSK) finish."
+    "body": "The Gator Desktop Studio Monitor Stand - Pair (GFWSPKSTMNDSK) is a studio accessory from Gator. Positions mics and speakers or treats the room for better sound. Built for regular use. Key details from the model name: Pair (GFWSPKSTMNDSK) finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -21785,41 +21785,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "efnote-pro-500-series-electronic-drum-kit-w-hardware",
   "name": "EFNOTE PRO 500 Series Electronic Drum Kit w/Hardware",
   "brand": "EFNOTE",
-  "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "category": "drums-percussion",
+  "subcategory": "Electronic Drum Kits",
   "price": 6625,
   "sku": "ef-note-pro-500-standard-electronic-drum-kit-w-hardware",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from EFNOTE. Shapes and controls your sound at the recording stage.",
-  "description": "The EFNOTE PRO 500 Series Electronic Drum Kit w/Hardware is a studio processor from EFNOTE. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
+  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others.",
+  "description": "The EFNOTE PRO 500 Series Electronic Drum Kit w/Hardware is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features.",
   "metaTitle": "EFNOTE PRO 500 Series Electronic Drum Kit w/Hardware",
-  "metaDescription": "Studio processor from EFNOTE. Shapes and controls your sound at the recording stage. The EFNOTE PRO 500 Series Electronic Drum Kit w/Hardware is a studio…",
+  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. The EFNOTE PRO 500 Series Electronic Drum Kit w/Hardware is an electronic…",
   "content": [
    {
     "h2": "EFNOTE PRO 500 Series Electronic Drum Kit w/Hardware Overview",
-    "body": "The EFNOTE PRO 500 Series Electronic Drum Kit w/Hardware is a studio processor from EFNOTE. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+    "body": "The EFNOTE PRO 500 Series Electronic Drum Kit w/Hardware is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Quiet Practice",
+      "body": "Play with headphones without disturbing others."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Built-In Sounds",
+      "body": "A drum module with kits and training features."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Recording Friendly",
+      "body": "Connects to a computer on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home practice, students and studio work."
    }
   ],
   "images": [
@@ -21830,41 +21830,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sabian-effeks-clap",
   "name": "Sabian Effeks Clap",
   "brand": "Sabian",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 759,
   "sku": "sabian-effeks-clap",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow.",
-  "description": "The Sabian Effeks Clap is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour.",
+  "description": "The Sabian Effeks Clap is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides.",
   "metaTitle": "Sabian Effeks Clap",
-  "metaDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. The Sabian Effeks Clap is a studio accessory from Sabian. Supports an…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. The Sabian Effeks Clap is an effects cymbal from Sabian. Short splashes,…",
   "content": [
    {
     "h2": "Sabian Effeks Clap Overview",
-    "body": "The Sabian Effeks Clap is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Sabian Effeks Clap is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -21875,41 +21875,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sabian-s12cs-12in-stratus-cirro-stax",
   "name": "Sabian S12CS 12\" Stratus Cirro Stax",
   "brand": "Sabian",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 531,
   "sku": "sabian-s12cs-12-stratus-cirro-stax",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 12-inch size.",
-  "description": "The Sabian S12CS 12\" Stratus Cirro Stax is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 12-inch size.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 12-inch size.",
+  "description": "The Sabian S12CS 12\" Stratus Cirro Stax is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 12-inch size.",
   "metaTitle": "Sabian S12CS 12\" Stratus Cirro Stax",
-  "metaDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 12-inch size. The Sabian S12CS 12\" Stratus Cirro Stax is a studio…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 12-inch size. The Sabian S12CS 12\" Stratus Cirro Stax is an effects cymbal…",
   "content": [
    {
     "h2": "Sabian S12CS 12\" Stratus Cirro Stax Overview",
-    "body": "The Sabian S12CS 12\" Stratus Cirro Stax is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 12-inch size."
+    "body": "The Sabian S12CS 12\" Stratus Cirro Stax is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 12-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -21920,41 +21920,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sabian-s14asx-14in-stratus-alto-stax",
   "name": "Sabian S14ASX 14\" Stratus Alto Stax",
   "brand": "Sabian",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 529,
   "sku": "sabian-s14asx-14-stratus-alto-stax",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 14-inch size.",
-  "description": "The Sabian S14ASX 14\" Stratus Alto Stax is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 14-inch size.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 14-inch size.",
+  "description": "The Sabian S14ASX 14\" Stratus Alto Stax is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 14-inch size.",
   "metaTitle": "Sabian S14ASX 14\" Stratus Alto Stax",
-  "metaDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 14-inch size. The Sabian S14ASX 14\" Stratus Alto Stax is a studio…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 14-inch size. The Sabian S14ASX 14\" Stratus Alto Stax is an effects cymbal…",
   "content": [
    {
     "h2": "Sabian S14ASX 14\" Stratus Alto Stax Overview",
-    "body": "The Sabian S14ASX 14\" Stratus Alto Stax is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 14-inch size."
+    "body": "The Sabian S14ASX 14\" Stratus Alto Stax is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 14-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -21965,41 +21965,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sabian-s14ze-14in-stratus-zero",
   "name": "Sabian S14ZE 14\" Stratus Zero",
   "brand": "Sabian",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 308,
   "sku": "sabian-s14ze-14-stratus-zero",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 14-inch size.",
-  "description": "The Sabian S14ZE 14\" Stratus Zero is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 14-inch size.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 14-inch size.",
+  "description": "The Sabian S14ZE 14\" Stratus Zero is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 14-inch size.",
   "metaTitle": "Sabian S14ZE 14\" Stratus Zero",
-  "metaDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 14-inch size. The Sabian S14ZE 14\" Stratus Zero is a studio accessory…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 14-inch size. The Sabian S14ZE 14\" Stratus Zero is an effects cymbal from…",
   "content": [
    {
     "h2": "Sabian S14ZE 14\" Stratus Zero Overview",
-    "body": "The Sabian S14ZE 14\" Stratus Zero is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 14-inch size."
+    "body": "The Sabian S14ZE 14\" Stratus Zero is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 14-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -22010,41 +22010,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sabian-19in-aax-x-treme-chinese-21986x",
   "name": "Sabian 19\" AAX X-Treme Chinese (21986X)",
   "brand": "Sabian",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 556,
   "sku": "sabian-21986x",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 19-inch size.",
-  "description": "The Sabian 19\" AAX X-Treme Chinese (21986X) is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 19-inch size.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 19-inch size.",
+  "description": "The Sabian 19\" AAX X-Treme Chinese (21986X) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 19-inch size.",
   "metaTitle": "Sabian 19\" AAX X-Treme Chinese (21986X)",
-  "metaDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 19-inch size. The Sabian 19\" AAX X-Treme Chinese (21986X) is a studio…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 19-inch size. The Sabian 19\" AAX X-Treme Chinese (21986X) is an effects…",
   "content": [
    {
     "h2": "Sabian 19\" AAX X-Treme Chinese Overview",
-    "body": "The Sabian 19\" AAX X-Treme Chinese (21986X) is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 19-inch size."
+    "body": "The Sabian 19\" AAX X-Treme Chinese (21986X) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 19-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -22055,41 +22055,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sabian-hhx-22in-omni-122omx",
   "name": "Sabian HHX 22\" Omni (122OMX)",
   "brand": "Sabian",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 828,
   "sku": "sabian-hhx-22-omni",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 22-inch size.",
-  "description": "The Sabian HHX 22\" Omni (122OMX) is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 22-inch size.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 22-inch size.",
+  "description": "The Sabian HHX 22\" Omni (122OMX) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 22-inch size.",
   "metaTitle": "Sabian HHX 22\" Omni (122OMX)",
-  "metaDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 22-inch size. The Sabian HHX 22\" Omni (122OMX) is a studio accessory…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 22-inch size. The Sabian HHX 22\" Omni (122OMX) is an effects cymbal from…",
   "content": [
    {
     "h2": "Sabian HHX 22\" Omni Overview",
-    "body": "The Sabian HHX 22\" Omni (122OMX) is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 22-inch size."
+    "body": "The Sabian HHX 22\" Omni (122OMX) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 22-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -22100,41 +22100,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sabian-aax-22in-omni-222omx",
   "name": "Sabian Aax 22\" Omni (222OMX)",
   "brand": "Sabian",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 715,
   "sku": "sabian-aax-22-omni",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 22-inch size.",
-  "description": "The Sabian Aax 22\" Omni (222OMX) is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 22-inch size.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 22-inch size.",
+  "description": "The Sabian Aax 22\" Omni (222OMX) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 22-inch size.",
   "metaTitle": "Sabian Aax 22\" Omni (222OMX)",
-  "metaDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 22-inch size. The Sabian Aax 22\" Omni (222OMX) is a studio accessory…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 22-inch size. The Sabian Aax 22\" Omni (222OMX) is an effects cymbal from…",
   "content": [
    {
     "h2": "Sabian Aax 22\" Omni Overview",
-    "body": "The Sabian Aax 22\" Omni (222OMX) is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 22-inch size."
+    "body": "The Sabian Aax 22\" Omni (222OMX) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 22-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -22145,41 +22145,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sabian-aax-18in-omni-218omx",
   "name": "Sabian Aax 18\" Omni (218OMX)",
   "brand": "Sabian",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 519,
   "sku": "sabian-aax-18-omni",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 18-inch size.",
-  "description": "The Sabian Aax 18\" Omni (218OMX) is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 18-inch size.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 18-inch size.",
+  "description": "The Sabian Aax 18\" Omni (218OMX) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 18-inch size.",
   "metaTitle": "Sabian Aax 18\" Omni (218OMX)",
-  "metaDescription": "Studio accessory from Sabian. Supports an efficient recording or production workflow. 18-inch size. The Sabian Aax 18\" Omni (218OMX) is a studio accessory…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 18-inch size. The Sabian Aax 18\" Omni (218OMX) is an effects cymbal from…",
   "content": [
    {
     "h2": "Sabian Aax 18\" Omni Overview",
-    "body": "The Sabian Aax 18\" Omni (218OMX) is a studio accessory from Sabian. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 18-inch size."
+    "body": "The Sabian Aax 18\" Omni (218OMX) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 18-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -22190,41 +22190,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-stewart-copeland-standard-vhscstd",
   "name": "Vater Stewart Copeland Standard (VHSCSTD)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 25,
   "sku": "vater-the-stewar-copeland-standard-drum-sticks-vp-vhscstd",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Stewart Copeland Standard (VHSCSTD) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Stewart Copeland Standard (VHSCSTD) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Stewart Copeland Standard (VHSCSTD)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Stewart Copeland Standard (VHSCSTD) is a studio accessory…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Stewart Copeland Standard (VHSCSTD) is a set of drumsticks or mallets…",
   "content": [
    {
     "h2": "Vater Stewart Copeland Standard Overview",
-    "body": "The Vater Stewart Copeland Standard (VHSCSTD) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Stewart Copeland Standard (VHSCSTD) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22235,41 +22235,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-vinnie-colaiuta-signature-model-vhvcw",
   "name": "Vater Vinnie Colaiuta Signature Model (VHVCW)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 26,
   "sku": "vater-vhvcw-vinnie-colaiuta-signature-drum-sticks",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Vinnie Colaiuta Signature Model (VHVCW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Vinnie Colaiuta Signature Model (VHVCW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Vinnie Colaiuta Signature Model (VHVCW)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Vinnie Colaiuta Signature Model (VHVCW) is a studio accessory…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Vinnie Colaiuta Signature Model (VHVCW) is a set of drumsticks or mallets…",
   "content": [
    {
     "h2": "Vater Vinnie Colaiuta Signature Model Overview",
-    "body": "The Vater Vinnie Colaiuta Signature Model (VHVCW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Vinnie Colaiuta Signature Model (VHVCW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22280,41 +22280,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-sugar-maple-phat-ride-vsmptrw",
   "name": "Vater Sugar Maple Phat Ride (VSMPTRW)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 22,
   "sku": "vater-sugar-maple-phat-ride-drumsticks-wood-tip-vp-vsmptrw",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Sugar Maple Phat Ride (VSMPTRW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Sugar Maple Phat Ride (VSMPTRW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Sugar Maple Phat Ride (VSMPTRW)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Sugar Maple Phat Ride (VSMPTRW) is a studio accessory from…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Sugar Maple Phat Ride (VSMPTRW) is a set of drumsticks or mallets from…",
   "content": [
    {
     "h2": "Vater Sugar Maple Phat Ride Overview",
-    "body": "The Vater Sugar Maple Phat Ride (VSMPTRW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Sugar Maple Phat Ride (VSMPTRW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22325,41 +22325,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-chad-smith-funk-blaster-vhchadw",
   "name": "Vater Chad Smith Funk Blaster (VHCHADW)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 25,
   "sku": "vater-funk-blaster-chad-smith-signature-drum-sticks-vp-vhchadw",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Chad Smith Funk Blaster (VHCHADW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Chad Smith Funk Blaster (VHCHADW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Chad Smith Funk Blaster (VHCHADW)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Chad Smith Funk Blaster (VHCHADW) is a studio accessory from…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Chad Smith Funk Blaster (VHCHADW) is a set of drumsticks or mallets from…",
   "content": [
    {
     "h2": "Vater Chad Smith Funk Blaster Overview",
-    "body": "The Vater Chad Smith Funk Blaster (VHCHADW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Chad Smith Funk Blaster (VHCHADW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22370,41 +22370,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-fusion-wood-tip-vhfw",
   "name": "Vater Fusion Wood Tip (VHFW)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 22,
   "sku": "vater-fusion-wood-tip-drumsticks",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Fusion Wood Tip (VHFW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Fusion Wood Tip (VHFW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Fusion Wood Tip (VHFW)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Fusion Wood Tip (VHFW) is a studio accessory from Vater.…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Fusion Wood Tip (VHFW) is a set of drumsticks or mallets from Vater.…",
   "content": [
    {
     "h2": "Vater Fusion Wood Tip Overview",
-    "body": "The Vater Fusion Wood Tip (VHFW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Fusion Wood Tip (VHFW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22415,41 +22415,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "meinl-sb1-2-samba-beater-aluminum-pair-2in",
   "name": "Meinl SB1-2 Samba Beater - Aluminum - Pair - 2\"",
   "brand": "Meinl",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 114,
   "sku": "meinl-sb1-2-samba-beater-aluminum-pair-2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Meinl. Supports an efficient recording or production workflow. 2-inch size.",
-  "description": "The Meinl SB1-2 Samba Beater - Aluminum - Pair - 2\" is a studio accessory from Meinl. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 2-inch size.",
+  "shortDescription": "Set of drumsticks or mallets from Meinl. Shaped for control and comfort. 2-inch size.",
+  "description": "The Meinl SB1-2 Samba Beater - Aluminum - Pair - 2\" is a set of drumsticks or mallets from Meinl. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 2-inch size.",
   "metaTitle": "Meinl SB1-2 Samba Beater - Aluminum - Pair - 2\"",
-  "metaDescription": "Studio accessory from Meinl. Supports an efficient recording or production workflow. 2-inch size. The Meinl SB1-2 Samba Beater - Aluminum - Pair - 2\" is a…",
+  "metaDescription": "Set of drumsticks or mallets from Meinl. Shaped for control and comfort. 2-inch size. The Meinl SB1-2 Samba Beater - Aluminum - Pair - 2\" is a set of…",
   "content": [
    {
     "h2": "Meinl SB1-2 Samba Beater - Aluminum - Pair - 2\" Overview",
-    "body": "The Meinl SB1-2 Samba Beater - Aluminum - Pair - 2\" is a studio accessory from Meinl. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 2-inch size."
+    "body": "The Meinl SB1-2 Samba Beater - Aluminum - Pair - 2\" is a set of drumsticks or mallets from Meinl. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 2-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22460,41 +22460,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-little-monster-vblm",
   "name": "Vater Little Monster (VBLM)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 59,
   "sku": "vater-little-monster-brushes-vp-vblm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Little Monster (VBLM) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Little Monster (VBLM) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Little Monster (VBLM)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Little Monster (VBLM) is a studio accessory from Vater.…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Little Monster (VBLM) is a set of drumsticks or mallets from Vater.…",
   "content": [
    {
     "h2": "Vater Little Monster Overview",
-    "body": "The Vater Little Monster (VBLM) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Little Monster (VBLM) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22505,41 +22505,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-brush-retractable-vwtr",
   "name": "Vater Brush Retractable (VWTR)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 66,
   "sku": "vater-retractable-wire-brushes-vp-vwtr",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Brush Retractable (VWTR) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Brush Retractable (VWTR) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Brush Retractable (VWTR)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Brush Retractable (VWTR) is a studio accessory from Vater.…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Brush Retractable (VWTR) is a set of drumsticks or mallets from Vater.…",
   "content": [
    {
     "h2": "Vater Brush Retractable Overview",
-    "body": "The Vater Brush Retractable (VWTR) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Brush Retractable (VWTR) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22550,41 +22550,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-whip-vwhp",
   "name": "Vater Whip (VWHP)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 58,
   "sku": "vater-whip-drum-sticks-brushes-vp-vwhp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Whip (VWHP) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Whip (VWHP) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Whip (VWHP)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Whip (VWHP) is a studio accessory from Vater. Supports an…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Whip (VWHP) is a set of drumsticks or mallets from Vater. Shaped for…",
   "content": [
    {
     "h2": "Vater Whip Overview",
-    "body": "The Vater Whip (VWHP) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Whip (VWHP) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22595,41 +22595,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-sugar-maple-classics-8d-jazz-wood-vsmc8djw",
   "name": "Vater Sugar Maple Classics 8D Jazz Wood (VSMC8DJW)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 24,
   "sku": "vater-sugar-maple-classic-8d-jazz-drumsticks-wood-tip-vp-vsmc8djw",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Sugar Maple Classics 8D Jazz Wood (VSMC8DJW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Sugar Maple Classics 8D Jazz Wood (VSMC8DJW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Sugar Maple Classics 8D Jazz Wood (VSMC8DJW)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Sugar Maple Classics 8D Jazz Wood (VSMC8DJW) is a studio…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Sugar Maple Classics 8D Jazz Wood (VSMC8DJW) is a set of drumsticks or…",
   "content": [
    {
     "h2": "Vater Sugar Maple Classics 8D Jazz Wood Overview",
-    "body": "The Vater Sugar Maple Classics 8D Jazz Wood (VSMC8DJW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Sugar Maple Classics 8D Jazz Wood (VSMC8DJW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22640,41 +22640,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-sugar-maple-classics-big-band-nylon-vsmcbbn",
   "name": "Vater Sugar Maple Classics Big Band Nylon (VSMCBBN)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 23,
   "sku": "vater-sugar-maple-classic-big-band-drumsticks-nylon-tip-vp-vsmcbbn",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Sugar Maple Classics Big Band Nylon (VSMCBBN) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Sugar Maple Classics Big Band Nylon (VSMCBBN) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Sugar Maple Classics Big Band Nylon (VSMCBBN)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Sugar Maple Classics Big Band Nylon (VSMCBBN) is a studio…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Sugar Maple Classics Big Band Nylon (VSMCBBN) is a set of drumsticks or…",
   "content": [
    {
     "h2": "Vater Sugar Maple Classics Big Band Nylon Overview",
-    "body": "The Vater Sugar Maple Classics Big Band Nylon (VSMCBBN) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Sugar Maple Classics Big Band Nylon (VSMCBBN) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22685,41 +22685,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-sugar-maple-classics-big-band-wood-vsmcbbw",
   "name": "Vater Sugar Maple Classics Big Band Wood (VSMCBBW)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 24,
   "sku": "vater-sugar-maple-classic-big-band-drumsticks-wood-tip-vp-vsmcbbw",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater Sugar Maple Classics Big Band Wood (VSMCBBW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Sugar Maple Classics Big Band Wood (VSMCBBW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Sugar Maple Classics Big Band Wood (VSMCBBW)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater Sugar Maple Classics Big Band Wood (VSMCBBW) is a studio…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Sugar Maple Classics Big Band Wood (VSMCBBW) is a set of drumsticks or…",
   "content": [
    {
     "h2": "Vater Sugar Maple Classics Big Band Wood Overview",
-    "body": "The Vater Sugar Maple Classics Big Band Wood (VSMCBBW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater Sugar Maple Classics Big Band Wood (VSMCBBW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22730,41 +22730,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "vater-3a-wood-tip-vh3aw",
   "name": "Vater 3A Wood Tip (VH3AW)",
   "brand": "Vater",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drumsticks & Mallets",
   "price": 22,
   "sku": "vater-fatback-3a-drum-sticks-wood-tip-vp-vh3aw",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow.",
-  "description": "The Vater 3A Wood Tip (VH3AW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater 3A Wood Tip (VH3AW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater 3A Wood Tip (VH3AW)",
-  "metaDescription": "Studio accessory from Vater. Supports an efficient recording or production workflow. The Vater 3A Wood Tip (VH3AW) is a studio accessory from Vater.…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater 3A Wood Tip (VH3AW) is a set of drumsticks or mallets from Vater. Shaped…",
   "content": [
    {
     "h2": "Vater 3A Wood Tip Overview",
-    "body": "The Vater 3A Wood Tip (VH3AW) is a studio accessory from Vater. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Vater 3A Wood Tip (VH3AW) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -22775,41 +22775,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "dw-9000x-innerlock-cable-system-dwsmilcs",
   "name": "DW 9000X Innerlock Cable System (DWSMILCS)",
   "brand": "DW",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Stands & Hardware",
   "price": 151,
   "sku": "dw-9000x-innerlock-cable-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from DW. Supports an efficient recording or production workflow.",
-  "description": "The DW 9000X Innerlock Cable System (DWSMILCS) is a studio accessory from DW. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Drum hardware item from DW. Holds drums or cymbals securely.",
+  "description": "The DW 9000X Innerlock Cable System (DWSMILCS) is a drum hardware item from DW. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "DW 9000X Innerlock Cable System (DWSMILCS)",
-  "metaDescription": "Studio accessory from DW. Supports an efficient recording or production workflow. The DW 9000X Innerlock Cable System (DWSMILCS) is a studio accessory from…",
+  "metaDescription": "Drum hardware item from DW. Holds drums or cymbals securely. The DW 9000X Innerlock Cable System (DWSMILCS) is a drum hardware item from DW. Holds drums or…",
   "content": [
    {
     "h2": "DW 9000X Innerlock Cable System Overview",
-    "body": "The DW 9000X Innerlock Cable System (DWSMILCS) is a studio accessory from DW. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The DW 9000X Innerlock Cable System (DWSMILCS) is a drum hardware item from DW. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Adjustable",
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -22820,41 +22820,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "pearl-ax25l-adapter-ax-25l",
   "name": "Pearl AX25L Adapter (AX-25L)",
   "brand": "Pearl Drums",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Stands & Hardware",
   "price": 84,
   "sku": "pearl-ax25l-adapter-ax-25l",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Pearl Drums. Supports an efficient recording or production workflow.",
-  "description": "The Pearl AX25L Adapter (AX-25L) is a studio accessory from Pearl Drums. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely.",
+  "description": "The Pearl AX25L Adapter (AX-25L) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Pearl AX25L Adapter (AX-25L)",
-  "metaDescription": "Studio accessory from Pearl Drums. Supports an efficient recording or production workflow. The Pearl AX25L Adapter (AX-25L) is a studio accessory from Pearl…",
+  "metaDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely. The Pearl AX25L Adapter (AX-25L) is a drum hardware item from Pearl Drums. Holds drums…",
   "content": [
    {
     "h2": "Pearl AX25L Adapter Overview",
-    "body": "The Pearl AX25L Adapter (AX-25L) is a studio accessory from Pearl Drums. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Pearl AX25L Adapter (AX-25L) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Adjustable",
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -22865,41 +22865,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "pearl-ax25-adapter-ax-25",
   "name": "Pearl AX25 Adapter (AX-25)",
   "brand": "Pearl Drums",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Stands & Hardware",
   "price": 81,
   "sku": "pearl-ax25-adapter-ax-25",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Pearl Drums. Supports an efficient recording or production workflow.",
-  "description": "The Pearl AX25 Adapter (AX-25) is a studio accessory from Pearl Drums. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely.",
+  "description": "The Pearl AX25 Adapter (AX-25) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Pearl AX25 Adapter (AX-25)",
-  "metaDescription": "Studio accessory from Pearl Drums. Supports an efficient recording or production workflow. The Pearl AX25 Adapter (AX-25) is a studio accessory from Pearl…",
+  "metaDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely. The Pearl AX25 Adapter (AX-25) is a drum hardware item from Pearl Drums. Holds drums…",
   "content": [
    {
     "h2": "Pearl AX25 Adapter Overview",
-    "body": "The Pearl AX25 Adapter (AX-25) is a studio accessory from Pearl Drums. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Pearl AX25 Adapter (AX-25) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Adjustable",
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -22910,41 +22910,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "pearl-adp20-adapter-adp-20",
   "name": "Pearl ADP20 Adapter (ADP-20)",
   "brand": "Pearl Drums",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Stands & Hardware",
   "price": 52,
   "sku": "pearl-adp20-adapter-adp-20",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Pearl Drums. Supports an efficient recording or production workflow.",
-  "description": "The Pearl ADP20 Adapter (ADP-20) is a studio accessory from Pearl Drums. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely.",
+  "description": "The Pearl ADP20 Adapter (ADP-20) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Pearl ADP20 Adapter (ADP-20)",
-  "metaDescription": "Studio accessory from Pearl Drums. Supports an efficient recording or production workflow. The Pearl ADP20 Adapter (ADP-20) is a studio accessory from Pearl…",
+  "metaDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely. The Pearl ADP20 Adapter (ADP-20) is a drum hardware item from Pearl Drums. Holds drums…",
   "content": [
    {
     "h2": "Pearl ADP20 Adapter Overview",
-    "body": "The Pearl ADP20 Adapter (ADP-20) is a studio accessory from Pearl Drums. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Pearl ADP20 Adapter (ADP-20) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Adjustable",
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -22955,41 +22955,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "roc-n-soc-nitro-rider-w-round-blue-seat-rns-nr-r-b",
   "name": "Roc-N-Soc Nitro Rider w/Round Blue Seat (RNS-NR R-B)",
   "brand": "Roc-N-Soc",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Drum Thrones",
   "price": 564,
   "sku": "roc-n-soc-nitro-rider-w-round-blue-seat-rns-nr-r-b",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Roc-N-Soc. Supports an efficient recording or production workflow.",
-  "description": "The Roc-N-Soc Nitro Rider w/Round Blue Seat (RNS-NR R-B) is a studio accessory from Roc-N-Soc. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Drum throne from Roc-N-Soc. Support for long practice sessions and gigs.",
+  "description": "The Roc-N-Soc Nitro Rider w/Round Blue Seat (RNS-NR R-B) is a drum throne from Roc-N-Soc. Support for long practice sessions and gigs. Set the right playing height.",
   "metaTitle": "Roc-N-Soc Nitro Rider w/Round Blue Seat (RNS-NR R-B)",
-  "metaDescription": "Studio accessory from Roc-N-Soc. Supports an efficient recording or production workflow. The Roc-N-Soc Nitro Rider w/Round Blue Seat (RNS-NR R-B) is a…",
+  "metaDescription": "Drum throne from Roc-N-Soc. Support for long practice sessions and gigs. The Roc-N-Soc Nitro Rider w/Round Blue Seat (RNS-NR R-B) is a drum throne from…",
   "content": [
    {
     "h2": "Roc-N-Soc Nitro Rider w/Round Blue Seat Overview",
-    "body": "The Roc-N-Soc Nitro Rider w/Round Blue Seat (RNS-NR R-B) is a studio accessory from Roc-N-Soc. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Roc-N-Soc Nitro Rider w/Round Blue Seat (RNS-NR R-B) is a drum throne from Roc-N-Soc. Support for long practice sessions and gigs. Set the right playing height."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Comfortable Seat",
+      "body": "Support for long practice sessions and gigs."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Height Adjustment",
+      "body": "Set the right playing height."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stable Base",
+      "body": "Steady legs for confident playing."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For drummers at every level."
    }
   ],
   "images": [
@@ -23000,41 +23000,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "ams-powerbeat-11in-vibraslap",
   "name": "AMS Powerbeat 11\" Vibraslap",
   "brand": "AMS",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 33,
   "sku": "cpk-11-vibraslap",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from AMS. Supports an efficient recording or production workflow. 11-inch size.",
-  "description": "The AMS Powerbeat 11\" Vibraslap is a studio accessory from AMS. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 11-inch size.",
+  "shortDescription": "Percussion instrument from AMS. Adds texture and groove to any ensemble. 11-inch size.",
+  "description": "The AMS Powerbeat 11\" Vibraslap is a percussion instrument from AMS. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 11-inch size.",
   "metaTitle": "AMS Powerbeat 11\" Vibraslap",
-  "metaDescription": "Studio accessory from AMS. Supports an efficient recording or production workflow. 11-inch size. The AMS Powerbeat 11\" Vibraslap is a studio accessory from…",
+  "metaDescription": "Percussion instrument from AMS. Adds texture and groove to any ensemble. 11-inch size. The AMS Powerbeat 11\" Vibraslap is a percussion instrument from AMS.…",
   "content": [
    {
     "h2": "AMS Powerbeat 11\" Vibraslap Overview",
-    "body": "The AMS Powerbeat 11\" Vibraslap is a studio accessory from AMS. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 11-inch size."
+    "body": "The AMS Powerbeat 11\" Vibraslap is a percussion instrument from AMS. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 11-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -23045,41 +23045,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "ams-hand-sleigh-bells-plastic-handle",
   "name": "AMS Hand/Sleigh Bells - Plastic Handle",
   "brand": "AMS",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 6.13,
   "sku": "ams-hand-sleigh-bells",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from AMS. Supports an efficient recording or production workflow. Plastic Handle finish.",
-  "description": "The AMS Hand/Sleigh Bells - Plastic Handle is a studio accessory from AMS. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Plastic Handle finish.",
+  "shortDescription": "Percussion instrument from AMS. Adds texture and groove to any ensemble. Plastic Handle finish.",
+  "description": "The AMS Hand/Sleigh Bells - Plastic Handle is a percussion instrument from AMS. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: Plastic Handle finish.",
   "metaTitle": "AMS Hand/Sleigh Bells - Plastic Handle",
-  "metaDescription": "Studio accessory from AMS. Supports an efficient recording or production workflow. Plastic Handle finish. The AMS Hand/Sleigh Bells - Plastic Handle is a…",
+  "metaDescription": "Percussion instrument from AMS. Adds texture and groove to any ensemble. Plastic Handle finish. The AMS Hand/Sleigh Bells - Plastic Handle is a percussion…",
   "content": [
    {
     "h2": "AMS Hand/Sleigh Bells - Plastic Handle Overview",
-    "body": "The AMS Hand/Sleigh Bells - Plastic Handle is a studio accessory from AMS. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Plastic Handle finish."
+    "body": "The AMS Hand/Sleigh Bells - Plastic Handle is a percussion instrument from AMS. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: Plastic Handle finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -23090,20 +23090,20 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "toca-duro-50in-curved-didgeridoo-tribal-sun",
   "name": "Toca Duro 50\" Curved Didgeridoo - Tribal Sun",
   "brand": "Toca",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "brass-woodwind",
+  "subcategory": "Recorders, Folk & Digital Wind",
   "price": 70,
   "sku": "toca-didgcts",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 50-inch size, Tribal Sun finish.",
-  "description": "The Toca Duro 50\" Curved Didgeridoo - Tribal Sun is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 50-inch size, Tribal Sun finish.",
+  "shortDescription": "Wind instrument from Toca. A friendly way into wind playing. 50-inch size, Tribal Sun finish.",
+  "description": "The Toca Duro 50\" Curved Didgeridoo - Tribal Sun is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 50-inch size, Tribal Sun finish.",
   "metaTitle": "Toca Duro 50\" Curved Didgeridoo - Tribal Sun",
-  "metaDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 50-inch size, Tribal Sun finish. The Toca Duro 50\" Curved Didgeridoo -…",
+  "metaDescription": "Wind instrument from Toca. A friendly way into wind playing. 50-inch size, Tribal Sun finish. The Toca Duro 50\" Curved Didgeridoo - Tribal Sun is a wind…",
   "content": [
    {
     "h2": "Toca Duro 50\" Curved Didgeridoo - Tribal Sun Overview",
-    "body": "The Toca Duro 50\" Curved Didgeridoo - Tribal Sun is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 50-inch size, Tribal Sun finish."
+    "body": "The Toca Duro 50\" Curved Didgeridoo - Tribal Sun is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 50-inch size, Tribal Sun finish."
    },
    {
     "h2": "Key Features",
@@ -23113,18 +23113,18 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
       "body": "50-inch size, Tribal Sun finish."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Portable",
+      "body": "Light and easy to carry."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Fun to Play",
+      "body": "Great for classrooms and home."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For students, classrooms and hobby players."
    }
   ],
   "images": [
@@ -23135,20 +23135,20 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "toca-duro-48in-didgeridoo-small",
   "name": "Toca Duro 48\" Didgeridoo - Small",
   "brand": "Toca",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "brass-woodwind",
+  "subcategory": "Recorders, Folk & Digital Wind",
   "price": 75,
   "sku": "toca-didgdurosm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 48-inch size, Small finish.",
-  "description": "The Toca Duro 48\" Didgeridoo - Small is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 48-inch size, Small finish.",
+  "shortDescription": "Wind instrument from Toca. A friendly way into wind playing. 48-inch size, Small finish.",
+  "description": "The Toca Duro 48\" Didgeridoo - Small is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 48-inch size, Small finish.",
   "metaTitle": "Toca Duro 48\" Didgeridoo - Small",
-  "metaDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 48-inch size, Small finish. The Toca Duro 48\" Didgeridoo - Small is a…",
+  "metaDescription": "Wind instrument from Toca. A friendly way into wind playing. 48-inch size, Small finish. The Toca Duro 48\" Didgeridoo - Small is a wind instrument from…",
   "content": [
    {
     "h2": "Toca Duro 48\" Didgeridoo - Small Overview",
-    "body": "The Toca Duro 48\" Didgeridoo - Small is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 48-inch size, Small finish."
+    "body": "The Toca Duro 48\" Didgeridoo - Small is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 48-inch size, Small finish."
    },
    {
     "h2": "Key Features",
@@ -23158,18 +23158,18 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
       "body": "48-inch size, Small finish."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Portable",
+      "body": "Light and easy to carry."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Fun to Play",
+      "body": "Great for classrooms and home."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For students, classrooms and hobby players."
    }
   ],
   "images": [
@@ -23180,41 +23180,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "suzuki-mpp-8-p-tunes",
   "name": "Suzuki MPP-8 P-Tunes",
   "brand": "Suzuki",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "drums-percussion",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 122,
   "sku": "suzuki-mpp-8-p-tunes",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Suzuki. Supports an efficient recording or production workflow.",
-  "description": "The Suzuki MPP-8 P-Tunes is a studio accessory from Suzuki. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Percussion instrument from Suzuki. Adds texture and groove to any ensemble.",
+  "description": "The Suzuki MPP-8 P-Tunes is a percussion instrument from Suzuki. Adds texture and groove to any ensemble. Enjoyable for beginners and pros.",
   "metaTitle": "Suzuki MPP-8 P-Tunes",
-  "metaDescription": "Studio accessory from Suzuki. Supports an efficient recording or production workflow. The Suzuki MPP-8 P-Tunes is a studio accessory from Suzuki. Supports…",
+  "metaDescription": "Percussion instrument from Suzuki. Adds texture and groove to any ensemble. The Suzuki MPP-8 P-Tunes is a percussion instrument from Suzuki. Adds texture…",
   "content": [
    {
     "h2": "Suzuki MPP-8 P-Tunes Overview",
-    "body": "The Suzuki MPP-8 P-Tunes is a studio accessory from Suzuki. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Suzuki MPP-8 P-Tunes is a percussion instrument from Suzuki. Adds texture and groove to any ensemble. Enjoyable for beginners and pros."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -23225,20 +23225,20 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "toca-duro-51in-didgeridoo-black-w-artwork",
   "name": "Toca Duro 51\" Didgeridoo - Black w/Artwork",
   "brand": "Toca",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "brass-woodwind",
+  "subcategory": "Recorders, Folk & Digital Wind",
   "price": 70,
   "sku": "toca-duro-51-didgeridoo-black-w-artwork",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 51-inch size, Black w/Artwork finish.",
-  "description": "The Toca Duro 51\" Didgeridoo - Black w/Artwork is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 51-inch size, Black w/Artwork finish.",
+  "shortDescription": "Wind instrument from Toca. A friendly way into wind playing. 51-inch size, Black w/Artwork finish.",
+  "description": "The Toca Duro 51\" Didgeridoo - Black w/Artwork is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 51-inch size, Black w/Artwork finish.",
   "metaTitle": "Toca Duro 51\" Didgeridoo - Black w/Artwork",
-  "metaDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 51-inch size, Black w/Artwork finish.",
+  "metaDescription": "Wind instrument from Toca. A friendly way into wind playing. 51-inch size, Black w/Artwork finish. The Toca Duro 51\" Didgeridoo - Black w/Artwork is a wind…",
   "content": [
    {
     "h2": "Toca Duro 51\" Didgeridoo - Black w/Artwork Overview",
-    "body": "The Toca Duro 51\" Didgeridoo - Black w/Artwork is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 51-inch size, Black w/Artwork finish."
+    "body": "The Toca Duro 51\" Didgeridoo - Black w/Artwork is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 51-inch size, Black w/Artwork finish."
    },
    {
     "h2": "Key Features",
@@ -23248,18 +23248,18 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
       "body": "51-inch size, Black w/Artwork finish."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Portable",
+      "body": "Light and easy to carry."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Fun to Play",
+      "body": "Great for classrooms and home."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For students, classrooms and hobby players."
    }
   ],
   "images": [
@@ -23270,20 +23270,20 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "toca-freestyle-curved-50in-didgeridoo-spider-design",
   "name": "Toca Freestyle Curved 50\" Didgeridoo - Spider Design",
   "brand": "Toca",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "brass-woodwind",
+  "subcategory": "Recorders, Folk & Digital Wind",
   "price": 70,
   "sku": "toca-freestyle-curved-50-didgeridoo-spider-design",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 50-inch size, Spider Design finish.",
-  "description": "The Toca Freestyle Curved 50\" Didgeridoo - Spider Design is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 50-inch size, Spider Design finish.",
+  "shortDescription": "Wind instrument from Toca. A friendly way into wind playing. 50-inch size, Spider Design finish.",
+  "description": "The Toca Freestyle Curved 50\" Didgeridoo - Spider Design is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 50-inch size, Spider Design finish.",
   "metaTitle": "Toca Freestyle Curved 50\" Didgeridoo - Spider Design",
-  "metaDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 50-inch size, Spider Design finish. The Toca Freestyle Curved 50\"…",
+  "metaDescription": "Wind instrument from Toca. A friendly way into wind playing. 50-inch size, Spider Design finish. The Toca Freestyle Curved 50\" Didgeridoo - Spider Design is…",
   "content": [
    {
     "h2": "Toca Freestyle Curved 50\" Didgeridoo - Spider Design Overview",
-    "body": "The Toca Freestyle Curved 50\" Didgeridoo - Spider Design is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 50-inch size, Spider Design finish."
+    "body": "The Toca Freestyle Curved 50\" Didgeridoo - Spider Design is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 50-inch size, Spider Design finish."
    },
    {
     "h2": "Key Features",
@@ -23293,18 +23293,18 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
       "body": "50-inch size, Spider Design finish."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Portable",
+      "body": "Light and easy to carry."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Fun to Play",
+      "body": "Great for classrooms and home."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For students, classrooms and hobby players."
    }
   ],
   "images": [
@@ -23315,20 +23315,20 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "toca-duro-49in-synthetic-didgeridoo-orange-swirl",
   "name": "Toca Duro 49\" Synthetic Didgeridoo - Orange Swirl",
   "brand": "Toca",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "brass-woodwind",
+  "subcategory": "Recorders, Folk & Digital Wind",
   "price": 70,
   "sku": "toca-duro-49-synthetic-didgeridoo-orange-swirl",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 49-inch size, Orange Swirl finish.",
-  "description": "The Toca Duro 49\" Synthetic Didgeridoo - Orange Swirl is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 49-inch size, Orange Swirl finish.",
+  "shortDescription": "Wind instrument from Toca. A friendly way into wind playing. 49-inch size, Orange Swirl finish.",
+  "description": "The Toca Duro 49\" Synthetic Didgeridoo - Orange Swirl is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 49-inch size, Orange Swirl finish.",
   "metaTitle": "Toca Duro 49\" Synthetic Didgeridoo - Orange Swirl",
-  "metaDescription": "Studio accessory from Toca. Supports an efficient recording or production workflow. 49-inch size, Orange Swirl finish. The Toca Duro 49\" Synthetic…",
+  "metaDescription": "Wind instrument from Toca. A friendly way into wind playing. 49-inch size, Orange Swirl finish. The Toca Duro 49\" Synthetic Didgeridoo - Orange Swirl is a…",
   "content": [
    {
     "h2": "Toca Duro 49\" Synthetic Didgeridoo - Orange Swirl Overview",
-    "body": "The Toca Duro 49\" Synthetic Didgeridoo - Orange Swirl is a studio accessory from Toca. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 49-inch size, Orange Swirl finish."
+    "body": "The Toca Duro 49\" Synthetic Didgeridoo - Orange Swirl is a wind instrument from Toca. A friendly way into wind playing. Light and easy to carry. Key details from the model name: 49-inch size, Orange Swirl finish."
    },
    {
     "h2": "Key Features",
@@ -23338,18 +23338,18 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
       "body": "49-inch size, Orange Swirl finish."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Portable",
+      "body": "Light and easy to carry."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Fun to Play",
+      "body": "Great for classrooms and home."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For students, classrooms and hobby players."
    }
   ],
   "images": [
@@ -23406,40 +23406,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix D2 Trio Mic Pack (3x D2 Mic + Mounts)",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Instrument & Drum Mics",
   "price": 711,
   "sku": "audix-d2-trio-mic-pack-3x-d2-mic-mounts",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments.",
-  "description": "The Audix D2 Trio Mic Pack (3x D2 Mic + Mounts) is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments.",
+  "description": "The Audix D2 Trio Mic Pack (3x D2 Mic + Mounts) is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources.",
   "metaTitle": "Audix D2 Trio Mic Pack (3x D2 Mic + Mounts)",
-  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. The Audix D2 Trio Mic Pack (3x D2 Mic + Mounts) is a studio microphone from…",
+  "metaDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. The Audix D2 Trio Mic Pack (3x D2 Mic + Mounts) is an instrument…",
   "content": [
    {
     "h2": "Audix D2 Trio Mic Pack Overview",
-    "body": "The Audix D2 Trio Mic Pack (3x D2 Mic + Mounts) is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Audix D2 Trio Mic Pack (3x D2 Mic + Mounts) is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -23676,40 +23676,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix ADX-STE8 Premium 8 Piece Studio Microphone Package",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Instrument & Drum Mics",
   "price": 4749,
   "sku": "audix-adx-ste8-premium-8-piece-studio-microphone-package",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. 8-piece configuration.",
-  "description": "The Audix ADX-STE8 Premium 8 Piece Studio Microphone Package is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 8-piece configuration.",
+  "shortDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. 8-piece configuration.",
+  "description": "The Audix ADX-STE8 Premium 8 Piece Studio Microphone Package is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources. Key details from the model name: 8-piece configuration.",
   "metaTitle": "Audix ADX-STE8 Premium 8 Piece Studio Microphone Package",
-  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. 8-piece configuration. The Audix ADX-STE8 Premium 8 Piece Studio Microphone…",
+  "metaDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. 8-piece configuration. The Audix ADX-STE8 Premium 8 Piece Studio…",
   "content": [
    {
     "h2": "Audix ADX-STE8 Premium 8 Piece Studio Microphone Package Overview",
-    "body": "The Audix ADX-STE8 Premium 8 Piece Studio Microphone Package is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 8-piece configuration."
+    "body": "The Audix ADX-STE8 Premium 8 Piece Studio Microphone Package is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources. Key details from the model name: 8-piece configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -24441,40 +24441,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audient NERO Desktop Monitor Controller",
   "brand": "Audient",
   "category": "music-audio",
-  "subcategory": "Audio Interfaces",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 711,
   "sku": "audient-nero",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Audio interface from Audient. Clean preamps for microphones and instruments.",
-  "description": "The Audient NERO Desktop Monitor Controller is an audio interface from Audient. Clean preamps for microphones and instruments. Connects to a computer for recording.",
+  "shortDescription": "Studio accessory from Audient. Supports an efficient recording or production workflow.",
+  "description": "The Audient NERO Desktop Monitor Controller is a studio accessory from Audient. Supports an efficient recording or production workflow. Solves an everyday studio need.",
   "metaTitle": "Audient NERO Desktop Monitor Controller",
-  "metaDescription": "Audio interface from Audient. Clean preamps for microphones and instruments. The Audient NERO Desktop Monitor Controller is an audio interface from Audient.…",
+  "metaDescription": "Studio accessory from Audient. Supports an efficient recording or production workflow. The Audient NERO Desktop Monitor Controller is a studio accessory…",
   "content": [
    {
     "h2": "Audient NERO Desktop Monitor Controller Overview",
-    "body": "The Audient NERO Desktop Monitor Controller is an audio interface from Audient. Clean preamps for microphones and instruments. Connects to a computer for recording."
+    "body": "The Audient NERO Desktop Monitor Controller is a studio accessory from Audient. Supports an efficient recording or production workflow. Solves an everyday studio need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -25566,40 +25566,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix ADX-ADX10-FL Minature Condenser Microphone w/ Flute Clip",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Instrument & Drum Mics",
   "price": 352,
   "sku": "audix-adx-adx10-fl-minature-condenser-microphone-w-flute-clip",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments.",
-  "description": "The Audix ADX-ADX10-FL Minature Condenser Microphone w/ Flute Clip is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments.",
+  "description": "The Audix ADX-ADX10-FL Minature Condenser Microphone w/ Flute Clip is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources.",
   "metaTitle": "Audix ADX-ADX10-FL Minature Condenser Microphone w/ Flute…",
-  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. The Audix ADX-ADX10-FL Minature Condenser Microphone w/ Flute Clip is a studio…",
+  "metaDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. The Audix ADX-ADX10-FL Minature Condenser Microphone w/ Flute Clip is an…",
   "content": [
    {
     "h2": "Audix ADX-ADX10-FL Minature Condenser Microphone w/ Flute Clip Overview",
-    "body": "The Audix ADX-ADX10-FL Minature Condenser Microphone w/ Flute Clip is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Audix ADX-ADX10-FL Minature Condenser Microphone w/ Flute Clip is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -25611,40 +25611,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix ADX-ADX20I Minature Condenser for Brass & Woodwind",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Instrument & Drum Mics",
   "price": 352,
   "sku": "audix-adx-adx20i-minature-condenser-for-brass-woodwind",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments.",
-  "description": "The Audix ADX-ADX20I Minature Condenser for Brass & Woodwind is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments.",
+  "description": "The Audix ADX-ADX20I Minature Condenser for Brass & Woodwind is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources.",
   "metaTitle": "Audix ADX-ADX20I Minature Condenser for Brass & Woodwind",
-  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. The Audix ADX-ADX20I Minature Condenser for Brass & Woodwind is a studio…",
+  "metaDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. The Audix ADX-ADX20I Minature Condenser for Brass & Woodwind is an…",
   "content": [
    {
     "h2": "Audix ADX-ADX20I Minature Condenser for Brass & Woodwind Overview",
-    "body": "The Audix ADX-ADX20I Minature Condenser for Brass & Woodwind is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Audix ADX-ADX20I Minature Condenser for Brass & Woodwind is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -25656,40 +25656,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix ADX-ADX20IP Minature Condenser for Brass & Woodwind",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Instrument & Drum Mics",
   "price": 474,
   "sku": "audix-adx-adx20ip-minature-condenser-for-brass-woodwind",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments.",
-  "description": "The Audix ADX-ADX20IP Minature Condenser for Brass & Woodwind is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments.",
+  "description": "The Audix ADX-ADX20IP Minature Condenser for Brass & Woodwind is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources.",
   "metaTitle": "Audix ADX-ADX20IP Minature Condenser for Brass & Woodwind",
-  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. The Audix ADX-ADX20IP Minature Condenser for Brass & Woodwind is a studio…",
+  "metaDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. The Audix ADX-ADX20IP Minature Condenser for Brass & Woodwind is an…",
   "content": [
    {
     "h2": "Audix ADX-ADX20IP Minature Condenser for Brass & Woodwind Overview",
-    "body": "The Audix ADX-ADX20IP Minature Condenser for Brass & Woodwind is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Audix ADX-ADX20IP Minature Condenser for Brass & Woodwind is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -25746,40 +25746,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix ADX-ADX40-HC Hanging Choir Mic w/ hypercaridoid capsule",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Wireless Systems",
+  "subcategory": "Studio Condenser & Ribbon Mics",
   "price": 422,
   "sku": "audix-adx-adx40-hc-hanging-choir-mic-w-hypercaridoid-capsule",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wireless audio system from Audix. Move freely without cables.",
-  "description": "The Audix ADX-ADX40-HC Hanging Choir Mic w/ hypercaridoid capsule is a wireless audio system from Audix. Move freely without cables. Stable digital or UHF transmission, depending on model.",
+  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments.",
+  "description": "The Audix ADX-ADX40-HC Hanging Choir Mic w/ hypercaridoid capsule is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
   "metaTitle": "Audix ADX-ADX40-HC Hanging Choir Mic w/ hypercaridoid…",
-  "metaDescription": "Wireless audio system from Audix. Move freely without cables. The Audix ADX-ADX40-HC Hanging Choir Mic w/ hypercaridoid capsule is a wireless audio system…",
+  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. The Audix ADX-ADX40-HC Hanging Choir Mic w/ hypercaridoid capsule is a studio…",
   "content": [
    {
     "h2": "Audix ADX-ADX40-HC Hanging Choir Mic w/ hypercaridoid capsule Overview",
-    "body": "The Audix ADX-ADX40-HC Hanging Choir Mic w/ hypercaridoid capsule is a wireless audio system from Audix. Move freely without cables. Stable digital or UHF transmission, depending on model."
+    "body": "The Audix ADX-ADX40-HC Hanging Choir Mic w/ hypercaridoid capsule is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Wireless Freedom",
-      "body": "Move freely without cables."
+      "h3": "Detailed Sound",
+      "body": "Captures the nuance of vocals and instruments."
      },
      {
-      "h3": "Reliable Link",
-      "body": "Stable digital or UHF transmission, depending on model."
+      "h3": "Studio Performance",
+      "body": "Designed for recording in treated rooms."
      },
      {
-      "h3": "Professional Use",
-      "body": "Built for stage, broadcast and film."
+      "h3": "Versatile",
+      "body": "Vocals, voice-over and instruments."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For presenters, performers and film crews."
+    "body": "For home studios, commercial studios and voice-over."
    }
   ],
   "images": [
@@ -25836,40 +25836,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix ADX-ADX40W-HC Hanging Choir Mic w/ hypercaridoid capsule - White",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Wireless Systems",
+  "subcategory": "Studio Condenser & Ribbon Mics",
   "price": 502,
   "sku": "audix-adx-adx40w-hc-hanging-choir-mic-w-hypercaridoid-capsule-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wireless audio system from Audix. Move freely without cables. White finish.",
-  "description": "The Audix ADX-ADX40W-HC Hanging Choir Mic w/ hypercaridoid capsule - White is a wireless audio system from Audix. Move freely without cables. Stable digital or UHF transmission, depending on model. Key details from the model name: White finish.",
+  "shortDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. White finish.",
+  "description": "The Audix ADX-ADX40W-HC Hanging Choir Mic w/ hypercaridoid capsule - White is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: White finish.",
   "metaTitle": "Audix ADX-ADX40W-HC Hanging Choir Mic w/ hypercaridoid…",
-  "metaDescription": "Wireless audio system from Audix. Move freely without cables. White finish. The Audix ADX-ADX40W-HC Hanging Choir Mic w/ hypercaridoid capsule - White is a…",
+  "metaDescription": "Studio microphone from Audix. Captures the nuance of vocals and instruments. White finish. The Audix ADX-ADX40W-HC Hanging Choir Mic w/ hypercaridoid…",
   "content": [
    {
     "h2": "Audix ADX-ADX40W-HC Hanging Choir Mic w/ hypercaridoid capsule - White Overview",
-    "body": "The Audix ADX-ADX40W-HC Hanging Choir Mic w/ hypercaridoid capsule - White is a wireless audio system from Audix. Move freely without cables. Stable digital or UHF transmission, depending on model. Key details from the model name: White finish."
+    "body": "The Audix ADX-ADX40W-HC Hanging Choir Mic w/ hypercaridoid capsule - White is a studio microphone from Audix. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Wireless Freedom",
-      "body": "Move freely without cables."
+      "h3": "Detailed Sound",
+      "body": "Captures the nuance of vocals and instruments."
      },
      {
-      "h3": "Reliable Link",
-      "body": "Stable digital or UHF transmission, depending on model."
+      "h3": "Studio Performance",
+      "body": "Designed for recording in treated rooms."
      },
      {
-      "h3": "Professional Use",
-      "body": "Built for stage, broadcast and film."
+      "h3": "Versatile",
+      "body": "Vocals, voice-over and instruments."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For presenters, performers and film crews."
+    "body": "For home studios, commercial studios and voice-over."
    }
   ],
   "images": [
@@ -25926,40 +25926,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audix ADX-D2 Professional Dynamic Inst Mic for Toms & Horns",
   "brand": "Audix",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Instrument & Drum Mics",
   "price": 334,
   "sku": "audix-d2-dynamic-instrument-microphone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Audix. Focuses on close sources and ignores reflections.",
-  "description": "The Audix ADX-D2 Professional Dynamic Inst Mic for Toms & Horns is a dynamic microphone from Audix. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments.",
+  "description": "The Audix ADX-D2 Professional Dynamic Inst Mic for Toms & Horns is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources.",
   "metaTitle": "Audix ADX-D2 Professional Dynamic Inst Mic for Toms & Horns",
-  "metaDescription": "Dynamic microphone from Audix. Focuses on close sources and ignores reflections. The Audix ADX-D2 Professional Dynamic Inst Mic for Toms & Horns is a…",
+  "metaDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. The Audix ADX-D2 Professional Dynamic Inst Mic for Toms & Horns is an…",
   "content": [
    {
     "h2": "Audix ADX-D2 Professional Dynamic Inst Mic for Toms & Horns Overview",
-    "body": "The Audix ADX-D2 Professional Dynamic Inst Mic for Toms & Horns is a dynamic microphone from Audix. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Audix ADX-D2 Professional Dynamic Inst Mic for Toms & Horns is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -27051,40 +27051,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Avid CarbonPre 8-Channel ADAT Microphone Preamp",
   "brand": "Avid",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 5034,
   "sku": "avid-carbonpre-8-channel-adat-microphone-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Avid. Captures the nuance of vocals and instruments.",
-  "description": "The Avid CarbonPre 8-Channel ADAT Microphone Preamp is a studio microphone from Avid. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Avid. Shapes and controls your sound at the recording stage.",
+  "description": "The Avid CarbonPre 8-Channel ADAT Microphone Preamp is a studio processor from Avid. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Avid CarbonPre 8-Channel ADAT Microphone Preamp",
-  "metaDescription": "Studio microphone from Avid. Captures the nuance of vocals and instruments. The Avid CarbonPre 8-Channel ADAT Microphone Preamp is a studio microphone from…",
+  "metaDescription": "Studio processor from Avid. Shapes and controls your sound at the recording stage. The Avid CarbonPre 8-Channel ADAT Microphone Preamp is a studio processor…",
   "content": [
    {
     "h2": "Avid CarbonPre 8-Channel ADAT Microphone Preamp Overview",
-    "body": "The Avid CarbonPre 8-Channel ADAT Microphone Preamp is a studio microphone from Avid. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Avid CarbonPre 8-Channel ADAT Microphone Preamp is a studio processor from Avid. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -28266,19 +28266,64 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Behringer Spring Reverberation Unit Type 646",
   "brand": "Behringer",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Preamps & Outboard",
   "price": 312,
   "sku": "behringer-spring-reverberation-unit-type-636",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow.",
-  "description": "The Behringer Spring Reverberation Unit Type 646 is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Studio processor from Behringer. Shapes and controls your sound at the recording stage.",
+  "description": "The Behringer Spring Reverberation Unit Type 646 is a studio processor from Behringer. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Behringer Spring Reverberation Unit Type 646",
-  "metaDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow. The Behringer Spring Reverberation Unit Type 646 is a studio…",
+  "metaDescription": "Studio processor from Behringer. Shapes and controls your sound at the recording stage. The Behringer Spring Reverberation Unit Type 646 is a studio…",
   "content": [
    {
     "h2": "Behringer Spring Reverberation Unit Type 646 Overview",
-    "body": "The Behringer Spring Reverberation Unit Type 646 is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Behringer Spring Reverberation Unit Type 646 is a studio processor from Behringer. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
+   },
+   {
+    "h2": "Key Features",
+    "sub": [
+     {
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
+     },
+     {
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
+     },
+     {
+      "h3": "Quality Build",
+      "body": "Built for professional use."
+     }
+    ]
+   },
+   {
+    "h2": "Ideal Applications",
+    "body": "For studios and engineers."
+   }
+  ],
+  "images": [
+   "/images/products/music-audio/behringer-spring-reverberation-unit-type-646.webp"
+  ]
+ },
+ {
+  "slug": "behringer-studio-m-passive-monitor-controller",
+  "name": "Behringer Studio M Passive Monitor Controller",
+  "brand": "Behringer",
+  "category": "music-audio",
+  "subcategory": "Studio Furniture & Accessories",
+  "price": 103,
+  "sku": "behringer-studio-m-passive-monitor-controller",
+  "stockShort": "In stock",
+  "imported": true,
+  "shortDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow.",
+  "description": "The Behringer Studio M Passive Monitor Controller is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "metaTitle": "Behringer Studio M Passive Monitor Controller",
+  "metaDescription": "Studio accessory from Behringer. Supports an efficient recording or production workflow. The Behringer Studio M Passive Monitor Controller is a studio…",
+  "content": [
+   {
+    "h2": "Behringer Studio M Passive Monitor Controller Overview",
+    "body": "The Behringer Studio M Passive Monitor Controller is a studio accessory from Behringer. Supports an efficient recording or production workflow. Solves an everyday studio need."
    },
    {
     "h2": "Key Features",
@@ -28300,51 +28345,6 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
    {
     "h2": "Ideal Applications",
     "body": "For home studios, producers and musicians."
-   }
-  ],
-  "images": [
-   "/images/products/music-audio/behringer-spring-reverberation-unit-type-646.webp"
-  ]
- },
- {
-  "slug": "behringer-studio-m-passive-monitor-controller",
-  "name": "Behringer Studio M Passive Monitor Controller",
-  "brand": "Behringer",
-  "category": "music-audio",
-  "subcategory": "Audio Interfaces",
-  "price": 103,
-  "sku": "behringer-studio-m-passive-monitor-controller",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Audio interface from Behringer. Clean preamps for microphones and instruments.",
-  "description": "The Behringer Studio M Passive Monitor Controller is an audio interface from Behringer. Clean preamps for microphones and instruments. Connects to a computer for recording.",
-  "metaTitle": "Behringer Studio M Passive Monitor Controller",
-  "metaDescription": "Audio interface from Behringer. Clean preamps for microphones and instruments. The Behringer Studio M Passive Monitor Controller is an audio interface from…",
-  "content": [
-   {
-    "h2": "Behringer Studio M Passive Monitor Controller Overview",
-    "body": "The Behringer Studio M Passive Monitor Controller is an audio interface from Behringer. Clean preamps for microphones and instruments. Connects to a computer for recording."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
-     },
-     {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
-     },
-     {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
    }
   ],
   "images": [
@@ -28896,40 +28896,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Focusrite ISA ONE Microphone Preamp",
   "brand": "Focusrite",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 968,
   "sku": "focusrite-isa-one-microphone-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments.",
-  "description": "The Focusrite ISA ONE Microphone Preamp is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage.",
+  "description": "The Focusrite ISA ONE Microphone Preamp is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Focusrite ISA ONE Microphone Preamp",
-  "metaDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments. The Focusrite ISA ONE Microphone Preamp is a studio microphone from…",
+  "metaDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage. The Focusrite ISA ONE Microphone Preamp is a studio processor from…",
   "content": [
    {
     "h2": "Focusrite ISA ONE Microphone Preamp Overview",
-    "body": "The Focusrite ISA ONE Microphone Preamp is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Focusrite ISA ONE Microphone Preamp is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -28941,40 +28941,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Focusrite ISA TWO 2ch Microphone Preamp",
   "brand": "Focusrite",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 1471,
   "sku": "focusrite-isa-two-2ch-microphone-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments.",
-  "description": "The Focusrite ISA TWO 2ch Microphone Preamp is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage.",
+  "description": "The Focusrite ISA TWO 2ch Microphone Preamp is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Focusrite ISA TWO 2ch Microphone Preamp",
-  "metaDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments. The Focusrite ISA TWO 2ch Microphone Preamp is a studio microphone from…",
+  "metaDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage. The Focusrite ISA TWO 2ch Microphone Preamp is a studio processor…",
   "content": [
    {
     "h2": "Focusrite ISA TWO 2ch Microphone Preamp Overview",
-    "body": "The Focusrite ISA TWO 2ch Microphone Preamp is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Focusrite ISA TWO 2ch Microphone Preamp is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -28986,40 +28986,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Focusrite ISA428 MKII 4ch Microphone Preamp",
   "brand": "Focusrite",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 3324,
   "sku": "focusrite-isa428-mkii-4ch-microphone-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments.",
-  "description": "The Focusrite ISA428 MKII 4ch Microphone Preamp is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage.",
+  "description": "The Focusrite ISA428 MKII 4ch Microphone Preamp is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Focusrite ISA428 MKII 4ch Microphone Preamp",
-  "metaDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments. The Focusrite ISA428 MKII 4ch Microphone Preamp is a studio microphone from…",
+  "metaDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage. The Focusrite ISA428 MKII 4ch Microphone Preamp is a studio…",
   "content": [
    {
     "h2": "Focusrite ISA428 MKII 4ch Microphone Preamp Overview",
-    "body": "The Focusrite ISA428 MKII 4ch Microphone Preamp is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Focusrite ISA428 MKII 4ch Microphone Preamp is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -29031,40 +29031,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Focusrite Scarlett Octopre 8ch Microphone Preamp w/ADAT",
   "brand": "Focusrite",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 778,
   "sku": "focusrite-scarlett-octopre-8ch-microphone-preamp-w-adat",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments.",
-  "description": "The Focusrite Scarlett Octopre 8ch Microphone Preamp w/ADAT is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage.",
+  "description": "The Focusrite Scarlett Octopre 8ch Microphone Preamp w/ADAT is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Focusrite Scarlett Octopre 8ch Microphone Preamp w/ADAT",
-  "metaDescription": "Studio microphone from Focusrite. Captures the nuance of vocals and instruments. The Focusrite Scarlett Octopre 8ch Microphone Preamp w/ADAT is a studio…",
+  "metaDescription": "Studio processor from Focusrite. Shapes and controls your sound at the recording stage. The Focusrite Scarlett Octopre 8ch Microphone Preamp w/ADAT is a…",
   "content": [
    {
     "h2": "Focusrite Scarlett Octopre 8ch Microphone Preamp w/ADAT Overview",
-    "body": "The Focusrite Scarlett Octopre 8ch Microphone Preamp w/ADAT is a studio microphone from Focusrite. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Focusrite Scarlett Octopre 8ch Microphone Preamp w/ADAT is a studio processor from Focusrite. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -29166,40 +29166,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Gator Elite Series Furniture 10U Rack - Brown",
   "brand": "Gator",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 299,
   "sku": "gator-gfwelitedeskrkbrn",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Gator. Shapes and controls your sound at the recording stage. Brown finish.",
-  "description": "The Gator Elite Series Furniture 10U Rack - Brown is a studio processor from Gator. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs. Key details from the model name: Brown finish.",
+  "shortDescription": "Studio accessory from Gator. Supports an efficient recording or production workflow. Brown finish.",
+  "description": "The Gator Elite Series Furniture 10U Rack - Brown is a studio accessory from Gator. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Brown finish.",
   "metaTitle": "Gator Elite Series Furniture 10U Rack - Brown",
-  "metaDescription": "Studio processor from Gator. Shapes and controls your sound at the recording stage. Brown finish. The Gator Elite Series Furniture 10U Rack - Brown is a…",
+  "metaDescription": "Studio accessory from Gator. Supports an efficient recording or production workflow. Brown finish. The Gator Elite Series Furniture 10U Rack - Brown is a…",
   "content": [
    {
     "h2": "Gator Elite Series Furniture 10U Rack - Brown Overview",
-    "body": "The Gator Elite Series Furniture 10U Rack - Brown is a studio processor from Gator. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs. Key details from the model name: Brown finish."
+    "body": "The Gator Elite Series Furniture 10U Rack - Brown is a studio accessory from Gator. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Brown finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -29301,40 +29301,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Gator Frameworks 12U Studio Rack - Black",
   "brand": "Gator",
   "category": "music-audio",
-  "subcategory": "Preamps & Outboard",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 322,
   "sku": "gator-frameworks-12u-studio-rack-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio processor from Gator. Shapes and controls your sound at the recording stage. Black finish.",
-  "description": "The Gator Frameworks 12U Studio Rack - Black is a studio processor from Gator. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs. Key details from the model name: Black finish.",
+  "shortDescription": "Studio accessory from Gator. Supports an efficient recording or production workflow. Black finish.",
+  "description": "The Gator Frameworks 12U Studio Rack - Black is a studio accessory from Gator. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Black finish.",
   "metaTitle": "Gator Frameworks 12U Studio Rack - Black",
-  "metaDescription": "Studio processor from Gator. Shapes and controls your sound at the recording stage. Black finish. The Gator Frameworks 12U Studio Rack - Black is a studio…",
+  "metaDescription": "Studio accessory from Gator. Supports an efficient recording or production workflow. Black finish. The Gator Frameworks 12U Studio Rack - Black is a studio…",
   "content": [
    {
     "h2": "Gator Frameworks 12U Studio Rack - Black Overview",
-    "body": "The Gator Frameworks 12U Studio Rack - Black is a studio processor from Gator. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs. Key details from the model name: Black finish."
+    "body": "The Gator Frameworks 12U Studio Rack - Black is a studio accessory from Gator. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Character",
-      "body": "Shapes and controls your sound at the recording stage."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Pro Connections",
-      "body": "Studio-standard inputs and outputs."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Quality Build",
-      "body": "Built for professional use."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and engineers."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -29571,40 +29571,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Hercules DG107B Universal Podcast Mic / Cam Arm Stand",
   "brand": "Hercules",
   "category": "music-audio",
-  "subcategory": "USB & Broadcast Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 78,
   "sku": "hercules-dg107b-universal-podcast-mic-cam-arm-stand",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "USB and broadcast microphone from Hercules. Plugs into a computer or interface, depending on model.",
-  "description": "The Hercules DG107B Universal Podcast Mic / Cam Arm Stand is an USB and broadcast microphone from Hercules. Plugs into a computer or interface, depending on model. Tuned for speech.",
+  "shortDescription": "Studio accessory from Hercules. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Hercules DG107B Universal Podcast Mic / Cam Arm Stand is a studio accessory from Hercules. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Hercules DG107B Universal Podcast Mic / Cam Arm Stand",
-  "metaDescription": "USB and broadcast microphone from Hercules. Plugs into a computer or interface, depending on model. The Hercules DG107B Universal Podcast Mic / Cam Arm…",
+  "metaDescription": "Studio accessory from Hercules. Positions mics and speakers or treats the room for better sound. The Hercules DG107B Universal Podcast Mic / Cam Arm Stand…",
   "content": [
    {
     "h2": "Hercules DG107B Universal Podcast Mic / Cam Arm Stand Overview",
-    "body": "The Hercules DG107B Universal Podcast Mic / Cam Arm Stand is an USB and broadcast microphone from Hercules. Plugs into a computer or interface, depending on model. Tuned for speech."
+    "body": "The Hercules DG107B Universal Podcast Mic / Cam Arm Stand is a studio accessory from Hercules. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Easy Connection",
-      "body": "Plugs into a computer or interface, depending on model."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Voice Focused",
-      "body": "Tuned for speech."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Desk Friendly",
-      "body": "Designed for desk and arm mounting."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, streamers and online presenters."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -30066,40 +30066,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Lewitt Audio LCT 240 PRO Vocal Set (inc Shockmount + Filter)",
   "brand": "Lewitt Audio",
   "category": "music-audio",
-  "subcategory": "Stands, Mounts & Acoustic Treatment",
+  "subcategory": "Studio Condenser & Ribbon Mics",
   "price": 175,
   "sku": "lewitt-audio-lct-240-pro-vocal-set",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Lewitt Audio. Positions mics and speakers or treats the room for better sound.",
-  "description": "The Lewitt Audio LCT 240 PRO Vocal Set (inc Shockmount + Filter) is a studio accessory from Lewitt Audio. Positions mics and speakers or treats the room for better sound. Built for regular use.",
+  "shortDescription": "Studio microphone from Lewitt Audio. Captures the nuance of vocals and instruments.",
+  "description": "The Lewitt Audio LCT 240 PRO Vocal Set (inc Shockmount + Filter) is a studio microphone from Lewitt Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
   "metaTitle": "Lewitt Audio LCT 240 PRO Vocal Set (inc Shockmount + Filter)",
-  "metaDescription": "Studio accessory from Lewitt Audio. Positions mics and speakers or treats the room for better sound. The Lewitt Audio LCT 240 PRO Vocal Set (inc Shockmount…",
+  "metaDescription": "Studio microphone from Lewitt Audio. Captures the nuance of vocals and instruments. The Lewitt Audio LCT 240 PRO Vocal Set (inc Shockmount + Filter) is a…",
   "content": [
    {
     "h2": "Lewitt Audio LCT 240 PRO Vocal Set Overview",
-    "body": "The Lewitt Audio LCT 240 PRO Vocal Set (inc Shockmount + Filter) is a studio accessory from Lewitt Audio. Positions mics and speakers or treats the room for better sound. Built for regular use."
+    "body": "The Lewitt Audio LCT 240 PRO Vocal Set (inc Shockmount + Filter) is a studio microphone from Lewitt Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Better Setup",
-      "body": "Positions mics and speakers or treats the room for better sound."
+      "h3": "Detailed Sound",
+      "body": "Captures the nuance of vocals and instruments."
      },
      {
-      "h3": "Sturdy",
-      "body": "Built for regular use."
+      "h3": "Studio Performance",
+      "body": "Designed for recording in treated rooms."
      },
      {
-      "h3": "Easy Install",
-      "body": "Simple to set up."
+      "h3": "Versatile",
+      "body": "Vocals, voice-over and instruments."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and stages."
+    "body": "For home studios, commercial studios and voice-over."
    }
   ],
   "images": [
@@ -32271,40 +32271,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Palmer MONICON XL - Active Studio Monitor Controller",
   "brand": "Palmer",
   "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 759,
   "sku": "palmer-monicon-xl-active-studio-monitor-controller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from Palmer. Hear your mix as it really is. Active Studio Monitor Controller finish.",
-  "description": "The Palmer MONICON XL - Active Studio Monitor Controller is a studio monitor from Palmer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Active Studio Monitor Controller finish.",
+  "shortDescription": "Studio accessory from Palmer. Supports an efficient recording or production workflow. Active Studio Monitor Controller finish.",
+  "description": "The Palmer MONICON XL - Active Studio Monitor Controller is a studio accessory from Palmer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Active Studio Monitor Controller finish.",
   "metaTitle": "Palmer MONICON XL - Active Studio Monitor Controller",
-  "metaDescription": "Studio monitor from Palmer. Hear your mix as it really is. Active Studio Monitor Controller finish. The Palmer MONICON XL - Active Studio Monitor Controller…",
+  "metaDescription": "Studio accessory from Palmer. Supports an efficient recording or production workflow. Active Studio Monitor Controller finish.",
   "content": [
    {
     "h2": "Palmer MONICON XL - Active Studio Monitor Controller Overview",
-    "body": "The Palmer MONICON XL - Active Studio Monitor Controller is a studio monitor from Palmer. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: Active Studio Monitor Controller finish."
+    "body": "The Palmer MONICON XL - Active Studio Monitor Controller is a studio accessory from Palmer. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Active Studio Monitor Controller finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -32406,40 +32406,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Presonus MicroStation BT Monitor Controller w/Bluetooth",
   "brand": "Presonus",
   "category": "music-audio",
-  "subcategory": "Audio Interfaces",
+  "subcategory": "Studio Furniture & Accessories",
   "price": 185,
   "sku": "presonus-microstation-bt",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Audio interface from Presonus. Clean preamps for microphones and instruments.",
-  "description": "The Presonus MicroStation BT Monitor Controller w/Bluetooth is an audio interface from Presonus. Clean preamps for microphones and instruments. Connects to a computer for recording.",
+  "shortDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow.",
+  "description": "The Presonus MicroStation BT Monitor Controller w/Bluetooth is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need.",
   "metaTitle": "Presonus MicroStation BT Monitor Controller w/Bluetooth",
-  "metaDescription": "Audio interface from Presonus. Clean preamps for microphones and instruments. The Presonus MicroStation BT Monitor Controller w/Bluetooth is an audio…",
+  "metaDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. The Presonus MicroStation BT Monitor Controller w/Bluetooth is a…",
   "content": [
    {
     "h2": "Presonus MicroStation BT Monitor Controller w/Bluetooth Overview",
-    "body": "The Presonus MicroStation BT Monitor Controller w/Bluetooth is an audio interface from Presonus. Clean preamps for microphones and instruments. Connects to a computer for recording."
+    "body": "The Presonus MicroStation BT Monitor Controller w/Bluetooth is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
+      "h3": "Studio Essential",
+      "body": "Supports an efficient recording or production workflow."
      },
      {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
+      "h3": "Practical",
+      "body": "Solves an everyday studio need."
      },
      {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
+    "body": "For home studios, producers and musicians."
    }
   ],
   "images": [
@@ -34026,40 +34026,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Rode NT45-O Omni-Directional Capsule",
   "brand": "RODE",
   "category": "music-audio",
-  "subcategory": "Wireless Systems",
+  "subcategory": "Studio Condenser & Ribbon Mics",
   "price": 180,
   "sku": "rode-nt45o",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wireless audio system from RODE. Move freely without cables.",
-  "description": "The Rode NT45-O Omni-Directional Capsule is a wireless audio system from RODE. Move freely without cables. Stable digital or UHF transmission, depending on model.",
+  "shortDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments.",
+  "description": "The Rode NT45-O Omni-Directional Capsule is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
   "metaTitle": "Rode NT45-O Omni-Directional Capsule",
-  "metaDescription": "Wireless audio system from RODE. Move freely without cables. The Rode NT45-O Omni-Directional Capsule is a wireless audio system from RODE. Move freely…",
+  "metaDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments. The Rode NT45-O Omni-Directional Capsule is a studio microphone from RODE.…",
   "content": [
    {
     "h2": "Rode NT45-O Omni-Directional Capsule Overview",
-    "body": "The Rode NT45-O Omni-Directional Capsule is a wireless audio system from RODE. Move freely without cables. Stable digital or UHF transmission, depending on model."
+    "body": "The Rode NT45-O Omni-Directional Capsule is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Wireless Freedom",
-      "body": "Move freely without cables."
+      "h3": "Detailed Sound",
+      "body": "Captures the nuance of vocals and instruments."
      },
      {
-      "h3": "Reliable Link",
-      "body": "Stable digital or UHF transmission, depending on model."
+      "h3": "Studio Performance",
+      "body": "Designed for recording in treated rooms."
      },
      {
-      "h3": "Professional Use",
-      "body": "Built for stage, broadcast and film."
+      "h3": "Versatile",
+      "body": "Vocals, voice-over and instruments."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For presenters, performers and film crews."
+    "body": "For home studios, commercial studios and voice-over."
    }
   ],
   "images": [
@@ -34116,40 +34116,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Rode NTG4+ Directional Condenser Microphone",
   "brand": "RODE",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Shotgun, Camera & Lavalier Mics",
   "price": 579,
   "sku": "rode-ntg4plus",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments.",
-  "description": "The Rode NTG4+ Directional Condenser Microphone is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Video microphone from RODE. Better sound than a built-in camera mic.",
+  "description": "The Rode NTG4+ Directional Condenser Microphone is a video microphone from RODE. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
   "metaTitle": "Rode NTG4+ Directional Condenser Microphone",
-  "metaDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments. The Rode NTG4+ Directional Condenser Microphone is a studio microphone from…",
+  "metaDescription": "Video microphone from RODE. Better sound than a built-in camera mic. The Rode NTG4+ Directional Condenser Microphone is a video microphone from RODE. Better…",
   "content": [
    {
     "h2": "Rode NTG4+ Directional Condenser Microphone Overview",
-    "body": "The Rode NTG4+ Directional Condenser Microphone is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Rode NTG4+ Directional Condenser Microphone is a video microphone from RODE. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Clear Dialogue",
+      "body": "Better sound than a built-in camera mic."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Easy Mounting",
+      "body": "Camera, boom or clothing mounting, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact",
+      "body": "Easy to carry on shoots."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers, journalists and content creators."
    }
   ],
   "images": [
@@ -34881,40 +34881,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Rode WIME Ultra Compact Wireless Microphone System",
   "brand": "RODE",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Wireless Systems",
   "price": 203,
   "sku": "rode-wime-ultra-compact-wireless-microphone-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments.",
-  "description": "The Rode WIME Ultra Compact Wireless Microphone System is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Wireless microphone system from RODE. Record without cables between talent and camera.",
+  "description": "The Rode WIME Ultra Compact Wireless Microphone System is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Rode WIME Ultra Compact Wireless Microphone System",
-  "metaDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments. The Rode WIME Ultra Compact Wireless Microphone System is a studio microphone…",
+  "metaDescription": "Wireless microphone system from RODE. Record without cables between talent and camera. The Rode WIME Ultra Compact Wireless Microphone System is a wireless…",
   "content": [
    {
     "h2": "Rode WIME Ultra Compact Wireless Microphone System Overview",
-    "body": "The Rode WIME Ultra Compact Wireless Microphone System is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Rode WIME Ultra Compact Wireless Microphone System is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -34926,40 +34926,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Roland GO:LIVECAST Live Streaming Studio for Smartphones",
   "brand": "Roland",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Recorders & Mixers",
   "price": 322,
   "sku": "roland-go-livecast",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow.",
-  "description": "The Roland GO:LIVECAST Live Streaming Studio for Smartphones is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Recorder or mixer from Roland. Record and blend audio sources.",
+  "description": "The Roland GO:LIVECAST Live Streaming Studio for Smartphones is a recorder or mixer from Roland. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "Roland GO:LIVECAST Live Streaming Studio for Smartphones",
-  "metaDescription": "Studio accessory from Roland. Supports an efficient recording or production workflow. The Roland GO:LIVECAST Live Streaming Studio for Smartphones is a…",
+  "metaDescription": "Recorder or mixer from Roland. Record and blend audio sources. The Roland GO:LIVECAST Live Streaming Studio for Smartphones is a recorder or mixer from…",
   "content": [
    {
     "h2": "Roland GO:LIVECAST Live Streaming Studio for Smartphones Overview",
-    "body": "The Roland GO:LIVECAST Live Streaming Studio for Smartphones is a studio accessory from Roland. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Roland GO:LIVECAST Live Streaming Studio for Smartphones is a recorder or mixer from Roland. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -35106,40 +35106,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "SE T1 Matched Pair – Case & Mounts Included",
   "brand": "SE Electronics",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Condenser & Ribbon Mics",
   "price": 1148,
   "sku": "se-t1-matched-pair-case-mounts-included",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from SE Electronics. Supports an efficient recording or production workflow.",
-  "description": "The SE T1 Matched Pair – Case & Mounts Included is a studio accessory from SE Electronics. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Studio microphone from SE Electronics. Captures the nuance of vocals and instruments.",
+  "description": "The SE T1 Matched Pair – Case & Mounts Included is a studio microphone from SE Electronics. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
   "metaTitle": "SE T1 Matched Pair – Case & Mounts Included",
-  "metaDescription": "Studio accessory from SE Electronics. Supports an efficient recording or production workflow. The SE T1 Matched Pair – Case & Mounts Included is a studio…",
+  "metaDescription": "Studio microphone from SE Electronics. Captures the nuance of vocals and instruments. The SE T1 Matched Pair – Case & Mounts Included is a studio microphone…",
   "content": [
    {
     "h2": "SE T1 Matched Pair – Case & Mounts Included Overview",
-    "body": "The SE T1 Matched Pair – Case & Mounts Included is a studio accessory from SE Electronics. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The SE T1 Matched Pair – Case & Mounts Included is a studio microphone from SE Electronics. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Detailed Sound",
+      "body": "Captures the nuance of vocals and instruments."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Studio Performance",
+      "body": "Designed for recording in treated rooms."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Versatile",
+      "body": "Vocals, voice-over and instruments."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, commercial studios and voice-over."
    }
   ],
   "images": [
@@ -35331,40 +35331,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sebatron THORAX Valve Microphone Preamp w/Compressor",
   "brand": "Sebatron",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 2090,
   "sku": "sebatron-thorax-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sebatron. Captures the nuance of vocals and instruments.",
-  "description": "The Sebatron THORAX Valve Microphone Preamp w/Compressor is a studio microphone from Sebatron. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Sebatron. Shapes and controls your sound at the recording stage.",
+  "description": "The Sebatron THORAX Valve Microphone Preamp w/Compressor is a studio processor from Sebatron. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Sebatron THORAX Valve Microphone Preamp w/Compressor",
-  "metaDescription": "Studio microphone from Sebatron. Captures the nuance of vocals and instruments. The Sebatron THORAX Valve Microphone Preamp w/Compressor is a studio…",
+  "metaDescription": "Studio processor from Sebatron. Shapes and controls your sound at the recording stage. The Sebatron THORAX Valve Microphone Preamp w/Compressor is a studio…",
   "content": [
    {
     "h2": "Sebatron THORAX Valve Microphone Preamp w/Compressor Overview",
-    "body": "The Sebatron THORAX Valve Microphone Preamp w/Compressor is a studio microphone from Sebatron. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sebatron THORAX Valve Microphone Preamp w/Compressor is a studio processor from Sebatron. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -35376,40 +35376,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sebatron VMPQuadPlus 4-ch Valve Microphone Preamp",
   "brand": "Sebatron",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 2090,
   "sku": "sebatron-vmpquadplus-4-ch-valve-microphone-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sebatron. Captures the nuance of vocals and instruments.",
-  "description": "The Sebatron VMPQuadPlus 4-ch Valve Microphone Preamp is a studio microphone from Sebatron. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Sebatron. Shapes and controls your sound at the recording stage.",
+  "description": "The Sebatron VMPQuadPlus 4-ch Valve Microphone Preamp is a studio processor from Sebatron. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Sebatron VMPQuadPlus 4-ch Valve Microphone Preamp",
-  "metaDescription": "Studio microphone from Sebatron. Captures the nuance of vocals and instruments. The Sebatron VMPQuadPlus 4-ch Valve Microphone Preamp is a studio microphone…",
+  "metaDescription": "Studio processor from Sebatron. Shapes and controls your sound at the recording stage. The Sebatron VMPQuadPlus 4-ch Valve Microphone Preamp is a studio…",
   "content": [
    {
     "h2": "Sebatron VMPQuadPlus 4-ch Valve Microphone Preamp Overview",
-    "body": "The Sebatron VMPQuadPlus 4-ch Valve Microphone Preamp is a studio microphone from Sebatron. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sebatron VMPQuadPlus 4-ch Valve Microphone Preamp is a studio processor from Sebatron. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -35511,40 +35511,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser MKE 200 Directional Camera Microphone",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Shotgun, Camera & Lavalier Mics",
   "price": 144,
   "sku": "sennheiser-mke-200-directional-camera-microphone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments.",
-  "description": "The Sennheiser MKE 200 Directional Camera Microphone is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
+  "description": "The Sennheiser MKE 200 Directional Camera Microphone is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
   "metaTitle": "Sennheiser MKE 200 Directional Camera Microphone",
-  "metaDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments. The Sennheiser MKE 200 Directional Camera Microphone is a studio…",
+  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser MKE 200 Directional Camera Microphone is a video microphone from…",
   "content": [
    {
     "h2": "Sennheiser MKE 200 Directional Camera Microphone Overview",
-    "body": "The Sennheiser MKE 200 Directional Camera Microphone is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sennheiser MKE 200 Directional Camera Microphone is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Clear Dialogue",
+      "body": "Better sound than a built-in camera mic."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Easy Mounting",
+      "body": "Camera, boom or clothing mounting, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact",
+      "body": "Easy to carry on shoots."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers, journalists and content creators."
    }
   ],
   "images": [
@@ -35916,40 +35916,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Shure BETA-98HC Condenser Clip-On Instrument Mic",
   "brand": "Shure",
   "category": "music-audio",
-  "subcategory": "Stands, Mounts & Acoustic Treatment",
+  "subcategory": "Instrument & Drum Mics",
   "price": 405,
   "sku": "shure-beta-98hc-condenser-clip-on-instrument-mic",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Shure. Positions mics and speakers or treats the room for better sound.",
-  "description": "The Shure BETA-98HC Condenser Clip-On Instrument Mic is a studio accessory from Shure. Positions mics and speakers or treats the room for better sound. Built for regular use.",
+  "shortDescription": "Instrument microphone from Shure. Tailored for drums, amps or acoustic instruments.",
+  "description": "The Shure BETA-98HC Condenser Clip-On Instrument Mic is an instrument microphone from Shure. Tailored for drums, amps or acoustic instruments. Copes with loud sources.",
   "metaTitle": "Shure BETA-98HC Condenser Clip-On Instrument Mic",
-  "metaDescription": "Studio accessory from Shure. Positions mics and speakers or treats the room for better sound. The Shure BETA-98HC Condenser Clip-On Instrument Mic is a…",
+  "metaDescription": "Instrument microphone from Shure. Tailored for drums, amps or acoustic instruments. The Shure BETA-98HC Condenser Clip-On Instrument Mic is an instrument…",
   "content": [
    {
     "h2": "Shure BETA-98HC Condenser Clip-On Instrument Mic Overview",
-    "body": "The Shure BETA-98HC Condenser Clip-On Instrument Mic is a studio accessory from Shure. Positions mics and speakers or treats the room for better sound. Built for regular use."
+    "body": "The Shure BETA-98HC Condenser Clip-On Instrument Mic is an instrument microphone from Shure. Tailored for drums, amps or acoustic instruments. Copes with loud sources."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Better Setup",
-      "body": "Positions mics and speakers or treats the room for better sound."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Sturdy",
-      "body": "Built for regular use."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Easy Install",
-      "body": "Simple to set up."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and stages."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -36096,40 +36096,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Shure KSM42 Large Dual-Diaphragm Vocal Microphone",
   "brand": "Shure",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Studio Condenser & Ribbon Mics",
   "price": 1804,
   "sku": "shure-ksm42-large-dual-diaphragm-vocal-microphone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections.",
-  "description": "The Shure KSM42 Large Dual-Diaphragm Vocal Microphone is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Studio microphone from Shure. Captures the nuance of vocals and instruments.",
+  "description": "The Shure KSM42 Large Dual-Diaphragm Vocal Microphone is a studio microphone from Shure. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
   "metaTitle": "Shure KSM42 Large Dual-Diaphragm Vocal Microphone",
-  "metaDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections. The Shure KSM42 Large Dual-Diaphragm Vocal Microphone is a dynamic…",
+  "metaDescription": "Studio microphone from Shure. Captures the nuance of vocals and instruments. The Shure KSM42 Large Dual-Diaphragm Vocal Microphone is a studio microphone…",
   "content": [
    {
     "h2": "Shure KSM42 Large Dual-Diaphragm Vocal Microphone Overview",
-    "body": "The Shure KSM42 Large Dual-Diaphragm Vocal Microphone is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Shure KSM42 Large Dual-Diaphragm Vocal Microphone is a studio microphone from Shure. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Detailed Sound",
+      "body": "Captures the nuance of vocals and instruments."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Studio Performance",
+      "body": "Designed for recording in treated rooms."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Versatile",
+      "body": "Vocals, voice-over and instruments."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For home studios, commercial studios and voice-over."
    }
   ],
   "images": [
@@ -36906,40 +36906,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Shure WL93 Sub-Mini Omni Condenser Mic w/TA4F Conn.",
   "brand": "Shure",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Shotgun, Camera & Lavalier Mics",
   "price": 149,
   "sku": "shure-wl93-sub-mini-omni-condenser-mic-w-ta4f-conn",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Shure. Captures the nuance of vocals and instruments.",
-  "description": "The Shure WL93 Sub-Mini Omni Condenser Mic w/TA4F Conn. is a studio microphone from Shure. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Video microphone from Shure. Better sound than a built-in camera mic.",
+  "description": "The Shure WL93 Sub-Mini Omni Condenser Mic w/TA4F Conn. is a video microphone from Shure. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
   "metaTitle": "Shure WL93 Sub-Mini Omni Condenser Mic w/TA4F Conn.",
-  "metaDescription": "Studio microphone from Shure. Captures the nuance of vocals and instruments. The Shure WL93 Sub-Mini Omni Condenser Mic w/TA4F Conn. is a studio microphone…",
+  "metaDescription": "Video microphone from Shure. Better sound than a built-in camera mic. The Shure WL93 Sub-Mini Omni Condenser Mic w/TA4F Conn. is a video microphone from…",
   "content": [
    {
     "h2": "Shure WL93 Sub-Mini Omni Condenser Mic w/TA4F Conn. Overview",
-    "body": "The Shure WL93 Sub-Mini Omni Condenser Mic w/TA4F Conn. is a studio microphone from Shure. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Shure WL93 Sub-Mini Omni Condenser Mic w/TA4F Conn. is a video microphone from Shure. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Clear Dialogue",
+      "body": "Better sound than a built-in camera mic."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Easy Mounting",
+      "body": "Camera, boom or clothing mounting, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact",
+      "body": "Easy to carry on shoots."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers, journalists and content creators."
    }
   ],
   "images": [
@@ -37221,40 +37221,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Solid State Logic (SSL) Harrison 32Classic MS Mix Strip",
   "brand": "Solid State Logic",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Preamps & Outboard",
   "price": 3214,
   "sku": "solid-state-logic-ssl-harrison-32classic-ms-mix-strip",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Solid State Logic. Supports an efficient recording or production workflow.",
-  "description": "The Solid State Logic (SSL) Harrison 32Classic MS Mix Strip is a studio accessory from Solid State Logic. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Studio processor from Solid State Logic. Shapes and controls your sound at the recording stage.",
+  "description": "The Solid State Logic (SSL) Harrison 32Classic MS Mix Strip is a studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Solid State Logic (SSL) Harrison 32Classic MS Mix Strip",
-  "metaDescription": "Studio accessory from Solid State Logic. Supports an efficient recording or production workflow. The Solid State Logic (SSL) Harrison 32Classic MS Mix Strip…",
+  "metaDescription": "Studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. The Solid State Logic (SSL) Harrison 32Classic MS Mix Strip…",
   "content": [
    {
     "h2": "Solid State Logic (SSL) Harrison 32Classic MS Mix Strip Overview",
-    "body": "The Solid State Logic (SSL) Harrison 32Classic MS Mix Strip is a studio accessory from Solid State Logic. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Solid State Logic (SSL) Harrison 32Classic MS Mix Strip is a studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -37266,40 +37266,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Solid State Logic (SSL) PureDrive OctoMic Pre",
   "brand": "Solid State Logic",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Preamps & Outboard",
   "price": 3618,
   "sku": "solid-state-logic-ssl-puredrive-octomic-pre",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Solid State Logic. Supports an efficient recording or production workflow.",
-  "description": "The Solid State Logic (SSL) PureDrive OctoMic Pre is a studio accessory from Solid State Logic. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Studio processor from Solid State Logic. Shapes and controls your sound at the recording stage.",
+  "description": "The Solid State Logic (SSL) PureDrive OctoMic Pre is a studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Solid State Logic (SSL) PureDrive OctoMic Pre",
-  "metaDescription": "Studio accessory from Solid State Logic. Supports an efficient recording or production workflow. The Solid State Logic (SSL) PureDrive OctoMic Pre is a…",
+  "metaDescription": "Studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. The Solid State Logic (SSL) PureDrive OctoMic Pre is a…",
   "content": [
    {
     "h2": "Solid State Logic (SSL) PureDrive OctoMic Pre Overview",
-    "body": "The Solid State Logic (SSL) PureDrive OctoMic Pre is a studio accessory from Solid State Logic. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Solid State Logic (SSL) PureDrive OctoMic Pre is a studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -37311,40 +37311,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Solid State Logic (SSL) PureDrive Quad Mic Pre",
   "brand": "Solid State Logic",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 1994,
   "sku": "solid-state-logic-ssl-puredrive-quad-mic-pre",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Solid State Logic. Captures the nuance of vocals and instruments.",
-  "description": "The Solid State Logic (SSL) PureDrive Quad Mic Pre is a studio microphone from Solid State Logic. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Solid State Logic. Shapes and controls your sound at the recording stage.",
+  "description": "The Solid State Logic (SSL) PureDrive Quad Mic Pre is a studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Solid State Logic (SSL) PureDrive Quad Mic Pre",
-  "metaDescription": "Studio microphone from Solid State Logic. Captures the nuance of vocals and instruments. The Solid State Logic (SSL) PureDrive Quad Mic Pre is a studio…",
+  "metaDescription": "Studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. The Solid State Logic (SSL) PureDrive Quad Mic Pre is a…",
   "content": [
    {
     "h2": "Solid State Logic (SSL) PureDrive Quad Mic Pre Overview",
-    "body": "The Solid State Logic (SSL) PureDrive Quad Mic Pre is a studio microphone from Solid State Logic. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Solid State Logic (SSL) PureDrive Quad Mic Pre is a studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -37401,40 +37401,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Solid State Logic (SSL) VHD+ 500 series Microphone Preamp",
   "brand": "Solid State Logic",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 997,
   "sku": "ssl-vhd-plus-pre-500",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Solid State Logic. Captures the nuance of vocals and instruments.",
-  "description": "The Solid State Logic (SSL) VHD+ 500 series Microphone Preamp is a studio microphone from Solid State Logic. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Solid State Logic. Shapes and controls your sound at the recording stage.",
+  "description": "The Solid State Logic (SSL) VHD+ 500 series Microphone Preamp is a studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Solid State Logic (SSL) VHD+ 500 series Microphone Preamp",
-  "metaDescription": "Studio microphone from Solid State Logic. Captures the nuance of vocals and instruments. The Solid State Logic (SSL) VHD+ 500 series Microphone Preamp is a…",
+  "metaDescription": "Studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. The Solid State Logic (SSL) VHD+ 500 series Microphone…",
   "content": [
    {
     "h2": "Solid State Logic (SSL) VHD+ 500 series Microphone Preamp Overview",
-    "body": "The Solid State Logic (SSL) VHD+ 500 series Microphone Preamp is a studio microphone from Solid State Logic. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Solid State Logic (SSL) VHD+ 500 series Microphone Preamp is a studio processor from Solid State Logic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -37491,40 +37491,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "TASCAM DR-07XP 2ch Portable 32-bit Handheld Recorder w/USB-C + Adjustable Mics",
   "brand": "Tascam",
   "category": "music-audio",
-  "subcategory": "USB & Broadcast Mics",
+  "subcategory": "Recorders & Mixers",
   "price": 282,
   "sku": "tascam-dr-07xp-2ch-portable-32-bit-handheld-recorder-w-usb-c-adjustable-mics",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "USB and broadcast microphone from Tascam. Plugs into a computer or interface, depending on model.",
-  "description": "The TASCAM DR-07XP 2ch Portable 32-bit Handheld Recorder w/USB-C + Adjustable Mics is an USB and broadcast microphone from Tascam. Plugs into a computer or interface, depending on model. Tuned for speech.",
+  "shortDescription": "Recorder or mixer from Tascam. Record and blend audio sources.",
+  "description": "The TASCAM DR-07XP 2ch Portable 32-bit Handheld Recorder w/USB-C + Adjustable Mics is a recorder or mixer from Tascam. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "TASCAM DR-07XP 2ch Portable 32-bit Handheld Recorder…",
-  "metaDescription": "USB and broadcast microphone from Tascam. Plugs into a computer or interface, depending on model. The TASCAM DR-07XP 2ch Portable 32-bit Handheld Recorder…",
+  "metaDescription": "Recorder or mixer from Tascam. Record and blend audio sources. The TASCAM DR-07XP 2ch Portable 32-bit Handheld Recorder w/USB-C + Adjustable Mics is a…",
   "content": [
    {
     "h2": "TASCAM DR-07XP 2ch Portable 32-bit Handheld Recorder w/USB-C + Adjustable Mics Overview",
-    "body": "The TASCAM DR-07XP 2ch Portable 32-bit Handheld Recorder w/USB-C + Adjustable Mics is an USB and broadcast microphone from Tascam. Plugs into a computer or interface, depending on model. Tuned for speech."
+    "body": "The TASCAM DR-07XP 2ch Portable 32-bit Handheld Recorder w/USB-C + Adjustable Mics is a recorder or mixer from Tascam. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Easy Connection",
-      "body": "Plugs into a computer or interface, depending on model."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Voice Focused",
-      "body": "Tuned for speech."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Desk Friendly",
-      "body": "Designed for desk and arm mounting."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, streamers and online presenters."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -37536,40 +37536,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "TC Electronic CLARITY M STEREO Stereo Audio Meter w/7\" High Res Display and USB",
   "brand": "TC Electronic",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Preamps & Outboard",
   "price": 436,
   "sku": "tc-electronic-clarity-m-stereo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from TC Electronic. Supports an efficient recording or production workflow. 7-inch size.",
-  "description": "The TC Electronic CLARITY M STEREO Stereo Audio Meter w/7\" High Res Display and USB is a studio accessory from TC Electronic. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 7-inch size.",
+  "shortDescription": "Studio processor from TC Electronic. Shapes and controls your sound at the recording stage. 7-inch size.",
+  "description": "The TC Electronic CLARITY M STEREO Stereo Audio Meter w/7\" High Res Display and USB is a studio processor from TC Electronic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs. Key details from the model name: 7-inch size.",
   "metaTitle": "TC Electronic CLARITY M STEREO Stereo Audio Meter w/7\"…",
-  "metaDescription": "Studio accessory from TC Electronic. Supports an efficient recording or production workflow. 7-inch size. The TC Electronic CLARITY M STEREO Stereo Audio…",
+  "metaDescription": "Studio processor from TC Electronic. Shapes and controls your sound at the recording stage. 7-inch size. The TC Electronic CLARITY M STEREO Stereo Audio…",
   "content": [
    {
     "h2": "TC Electronic CLARITY M STEREO Stereo Audio Meter w/7\" High Res Display and USB Overview",
-    "body": "The TC Electronic CLARITY M STEREO Stereo Audio Meter w/7\" High Res Display and USB is a studio accessory from TC Electronic. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: 7-inch size."
+    "body": "The TC Electronic CLARITY M STEREO Stereo Audio Meter w/7\" High Res Display and USB is a studio processor from TC Electronic. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs. Key details from the model name: 7-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -37986,40 +37986,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Universal Audio SC-1 Standard Condenser Mic",
   "brand": "Universal Audio",
   "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "subcategory": "Studio Condenser & Ribbon Mics",
   "price": 820,
   "sku": "universal-audio-sc-1-standard-condenser-mic",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Universal Audio. Supports an efficient recording or production workflow.",
-  "description": "The Universal Audio SC-1 Standard Condenser Mic is a studio accessory from Universal Audio. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "Studio microphone from Universal Audio. Captures the nuance of vocals and instruments.",
+  "description": "The Universal Audio SC-1 Standard Condenser Mic is a studio microphone from Universal Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
   "metaTitle": "Universal Audio SC-1 Standard Condenser Mic",
-  "metaDescription": "Studio accessory from Universal Audio. Supports an efficient recording or production workflow. The Universal Audio SC-1 Standard Condenser Mic is a studio…",
+  "metaDescription": "Studio microphone from Universal Audio. Captures the nuance of vocals and instruments. The Universal Audio SC-1 Standard Condenser Mic is a studio…",
   "content": [
    {
     "h2": "Universal Audio SC-1 Standard Condenser Mic Overview",
-    "body": "The Universal Audio SC-1 Standard Condenser Mic is a studio accessory from Universal Audio. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Universal Audio SC-1 Standard Condenser Mic is a studio microphone from Universal Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Detailed Sound",
+      "body": "Captures the nuance of vocals and instruments."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Studio Performance",
+      "body": "Designed for recording in treated rooms."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Versatile",
+      "body": "Vocals, voice-over and instruments."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, commercial studios and voice-over."
    }
   ],
   "images": [
@@ -38886,40 +38886,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Warm Audio WA-WL Warm Lifter Inline Active Microphone Preamp",
   "brand": "Warm Audio",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 184,
   "sku": "warm-audio-wa-wl-warm-lifter-inline-active-microphone-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Warm Audio. Captures the nuance of vocals and instruments.",
-  "description": "The Warm Audio WA-WL Warm Lifter Inline Active Microphone Preamp is a studio microphone from Warm Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Warm Audio. Shapes and controls your sound at the recording stage.",
+  "description": "The Warm Audio WA-WL Warm Lifter Inline Active Microphone Preamp is a studio processor from Warm Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Warm Audio WA-WL Warm Lifter Inline Active Microphone Preamp",
-  "metaDescription": "Studio microphone from Warm Audio. Captures the nuance of vocals and instruments. The Warm Audio WA-WL Warm Lifter Inline Active Microphone Preamp is a…",
+  "metaDescription": "Studio processor from Warm Audio. Shapes and controls your sound at the recording stage. The Warm Audio WA-WL Warm Lifter Inline Active Microphone Preamp is…",
   "content": [
    {
     "h2": "Warm Audio WA-WL Warm Lifter Inline Active Microphone Preamp Overview",
-    "body": "The Warm Audio WA-WL Warm Lifter Inline Active Microphone Preamp is a studio microphone from Warm Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Warm Audio WA-WL Warm Lifter Inline Active Microphone Preamp is a studio processor from Warm Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -39876,40 +39876,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Warm Audio x Sound Techniques JUDE Dual Channel / Stereo Microphone Preamp",
   "brand": "Warm Audio",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 1994,
   "sku": "warm-audio-x-sound-techniques-jude-dual-channel-stereo-microphone-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Warm Audio. Captures the nuance of vocals and instruments.",
-  "description": "The Warm Audio x Sound Techniques JUDE Dual Channel / Stereo Microphone Preamp is a studio microphone from Warm Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Warm Audio. Shapes and controls your sound at the recording stage.",
+  "description": "The Warm Audio x Sound Techniques JUDE Dual Channel / Stereo Microphone Preamp is a studio processor from Warm Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Warm Audio x Sound Techniques JUDE Dual Channel / Stereo…",
-  "metaDescription": "Studio microphone from Warm Audio. Captures the nuance of vocals and instruments. The Warm Audio x Sound Techniques JUDE Dual Channel / Stereo Microphone…",
+  "metaDescription": "Studio processor from Warm Audio. Shapes and controls your sound at the recording stage. The Warm Audio x Sound Techniques JUDE Dual Channel / Stereo…",
   "content": [
    {
     "h2": "Warm Audio x Sound Techniques JUDE Dual Channel / Stereo Microphone Preamp Overview",
-    "body": "The Warm Audio x Sound Techniques JUDE Dual Channel / Stereo Microphone Preamp is a studio microphone from Warm Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Warm Audio x Sound Techniques JUDE Dual Channel / Stereo Microphone Preamp is a studio processor from Warm Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -39921,40 +39921,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Warm Audio x Sound Techniques JUDE Single Channel Microphone Preamp",
   "brand": "Warm Audio",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 1091,
   "sku": "warm-audio-x-sound-techniques-jude-single-channel-microphone-preamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Warm Audio. Captures the nuance of vocals and instruments.",
-  "description": "The Warm Audio x Sound Techniques JUDE Single Channel Microphone Preamp is a studio microphone from Warm Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Warm Audio. Shapes and controls your sound at the recording stage.",
+  "description": "The Warm Audio x Sound Techniques JUDE Single Channel Microphone Preamp is a studio processor from Warm Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Warm Audio x Sound Techniques JUDE Single Channel…",
-  "metaDescription": "Studio microphone from Warm Audio. Captures the nuance of vocals and instruments. The Warm Audio x Sound Techniques JUDE Single Channel Microphone Preamp is…",
+  "metaDescription": "Studio processor from Warm Audio. Shapes and controls your sound at the recording stage. The Warm Audio x Sound Techniques JUDE Single Channel Microphone…",
   "content": [
    {
     "h2": "Warm Audio x Sound Techniques JUDE Single Channel Microphone Preamp Overview",
-    "body": "The Warm Audio x Sound Techniques JUDE Single Channel Microphone Preamp is a studio microphone from Warm Audio. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Warm Audio x Sound Techniques JUDE Single Channel Microphone Preamp is a studio processor from Warm Audio. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -39966,40 +39966,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "AMS Xtreme MA341 Desktop Microphone Stand",
   "brand": "AMS",
   "category": "music-audio",
-  "subcategory": "USB & Broadcast Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 12.32,
   "sku": "xtreme-ma341-desktop-microphone-stand",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "USB and broadcast microphone from AMS. Plugs into a computer or interface, depending on model.",
-  "description": "The AMS Xtreme MA341 Desktop Microphone Stand is an USB and broadcast microphone from AMS. Plugs into a computer or interface, depending on model. Tuned for speech.",
+  "shortDescription": "Studio accessory from AMS. Positions mics and speakers or treats the room for better sound.",
+  "description": "The AMS Xtreme MA341 Desktop Microphone Stand is a studio accessory from AMS. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "AMS Xtreme MA341 Desktop Microphone Stand",
-  "metaDescription": "USB and broadcast microphone from AMS. Plugs into a computer or interface, depending on model. The AMS Xtreme MA341 Desktop Microphone Stand is an USB and…",
+  "metaDescription": "Studio accessory from AMS. Positions mics and speakers or treats the room for better sound. The AMS Xtreme MA341 Desktop Microphone Stand is a studio…",
   "content": [
    {
     "h2": "AMS Xtreme MA341 Desktop Microphone Stand Overview",
-    "body": "The AMS Xtreme MA341 Desktop Microphone Stand is an USB and broadcast microphone from AMS. Plugs into a computer or interface, depending on model. Tuned for speech."
+    "body": "The AMS Xtreme MA341 Desktop Microphone Stand is a studio accessory from AMS. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Easy Connection",
-      "body": "Plugs into a computer or interface, depending on model."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Voice Focused",
-      "body": "Tuned for speech."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Desk Friendly",
-      "body": "Designed for desk and arm mounting."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, streamers and online presenters."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -40011,40 +40011,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Xvive P2 Microphone Preamp Booster",
   "brand": "Xvive",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 308,
   "sku": "xvive-p2-microphone-preamp-booster",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Xvive. Captures the nuance of vocals and instruments.",
-  "description": "The Xvive P2 Microphone Preamp Booster is a studio microphone from Xvive. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Xvive. Shapes and controls your sound at the recording stage.",
+  "description": "The Xvive P2 Microphone Preamp Booster is a studio processor from Xvive. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Xvive P2 Microphone Preamp Booster",
-  "metaDescription": "Studio microphone from Xvive. Captures the nuance of vocals and instruments. The Xvive P2 Microphone Preamp Booster is a studio microphone from Xvive.…",
+  "metaDescription": "Studio processor from Xvive. Shapes and controls your sound at the recording stage. The Xvive P2 Microphone Preamp Booster is a studio processor from Xvive.…",
   "content": [
    {
     "h2": "Xvive P2 Microphone Preamp Booster Overview",
-    "body": "The Xvive P2 Microphone Preamp Booster is a studio microphone from Xvive. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Xvive P2 Microphone Preamp Booster is a studio processor from Xvive. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -41226,40 +41226,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Zoom M2 MicTrak Handheld Mic / Portable Recorder",
   "brand": "Zoom",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Recorders & Mixers",
   "price": 291,
   "sku": "zoom-m2-mictrack-portable-recorder",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Zoom. Focuses on close sources and ignores reflections.",
-  "description": "The Zoom M2 MicTrak Handheld Mic / Portable Recorder is a dynamic microphone from Zoom. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Recorder or mixer from Zoom. Record and blend audio sources.",
+  "description": "The Zoom M2 MicTrak Handheld Mic / Portable Recorder is a recorder or mixer from Zoom. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "Zoom M2 MicTrak Handheld Mic / Portable Recorder",
-  "metaDescription": "Dynamic microphone from Zoom. Focuses on close sources and ignores reflections. The Zoom M2 MicTrak Handheld Mic / Portable Recorder is a dynamic microphone…",
+  "metaDescription": "Recorder or mixer from Zoom. Record and blend audio sources. The Zoom M2 MicTrak Handheld Mic / Portable Recorder is a recorder or mixer from Zoom. Record…",
   "content": [
    {
     "h2": "Zoom M2 MicTrak Handheld Mic / Portable Recorder Overview",
-    "body": "The Zoom M2 MicTrak Handheld Mic / Portable Recorder is a dynamic microphone from Zoom. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Zoom M2 MicTrak Handheld Mic / Portable Recorder is a recorder or mixer from Zoom. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -41271,40 +41271,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Zoom M3 MicTrak Shotgun Mic / Portable Recorder",
   "brand": "Zoom",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Recorders & Mixers",
   "price": 302,
   "sku": "zoom-m3-mictrack-portable-recorder",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Zoom. Better sound than a built-in camera mic.",
-  "description": "The Zoom M3 MicTrak Shotgun Mic / Portable Recorder is a video microphone from Zoom. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Recorder or mixer from Zoom. Record and blend audio sources.",
+  "description": "The Zoom M3 MicTrak Shotgun Mic / Portable Recorder is a recorder or mixer from Zoom. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "Zoom M3 MicTrak Shotgun Mic / Portable Recorder",
-  "metaDescription": "Video microphone from Zoom. Better sound than a built-in camera mic. The Zoom M3 MicTrak Shotgun Mic / Portable Recorder is a video microphone from Zoom.…",
+  "metaDescription": "Recorder or mixer from Zoom. Record and blend audio sources. The Zoom M3 MicTrak Shotgun Mic / Portable Recorder is a recorder or mixer from Zoom. Record…",
   "content": [
    {
     "h2": "Zoom M3 MicTrak Shotgun Mic / Portable Recorder Overview",
-    "body": "The Zoom M3 MicTrak Shotgun Mic / Portable Recorder is a video microphone from Zoom. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Zoom M3 MicTrak Shotgun Mic / Portable Recorder is a recorder or mixer from Zoom. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -41990,41 +41990,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "ld-anny10-hhd2-b5-system-10in-pa-w-2-x-handheld-mics-584-608-mhz",
   "name": "LD ANNY10 HHD2 B5 SYSTEM - 10\" PA w/ 2 x Handheld Mics (584 - 608 MHz",
   "brand": "LD Systems",
-  "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "category": "dj-live-sound",
+  "subcategory": "Column & Portable PA",
   "price": 1895,
   "sku": "ld-anny10-hhd2-b5-system-10-pa-w-2-x-handheld-mics-584-608-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from LD Systems. Focuses on close sources and ignores reflections. 10-inch size.",
-  "description": "The LD ANNY10 HHD2 B5 SYSTEM - 10\" PA w/ 2 x Handheld Mics (584 - 608 MHz is a dynamic microphone from LD Systems. Focuses on close sources and ignores reflections. Handles live use and travel. Key details from the model name: 10-inch size.",
+  "shortDescription": "Portable PA system from LD Systems. All-in-one sound that sets up in minutes. 10-inch size.",
+  "description": "The LD ANNY10 HHD2 B5 SYSTEM - 10\" PA w/ 2 x Handheld Mics (584 - 608 MHz is a portable PA system from LD Systems. All-in-one sound that sets up in minutes. Even sound for small to medium audiences. Key details from the model name: 10-inch size.",
   "metaTitle": "LD ANNY10 HHD2 B5 SYSTEM - 10\" PA w/ 2 x Handheld Mics…",
-  "metaDescription": "Dynamic microphone from LD Systems. Focuses on close sources and ignores reflections. 10-inch size. The LD ANNY10 HHD2 B5 SYSTEM - 10\" PA w/ 2 x Handheld…",
+  "metaDescription": "Portable PA system from LD Systems. All-in-one sound that sets up in minutes. 10-inch size. The LD ANNY10 HHD2 B5 SYSTEM - 10\" PA w/ 2 x Handheld Mics (584…",
   "content": [
    {
     "h2": "LD ANNY10 HHD2 B5 SYSTEM - 10\" PA w/ 2 x Handheld Mics (584 - 608 MHz Overview",
-    "body": "The LD ANNY10 HHD2 B5 SYSTEM - 10\" PA w/ 2 x Handheld Mics (584 - 608 MHz is a dynamic microphone from LD Systems. Focuses on close sources and ignores reflections. Handles live use and travel. Key details from the model name: 10-inch size."
+    "body": "The LD ANNY10 HHD2 B5 SYSTEM - 10\" PA w/ 2 x Handheld Mics (584 - 608 MHz is a portable PA system from LD Systems. All-in-one sound that sets up in minutes. Even sound for small to medium audiences. Key details from the model name: 10-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Fast Setup",
+      "body": "All-in-one sound that sets up in minutes."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Wide Coverage",
+      "body": "Even sound for small to medium audiences."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Built-In Mixing",
+      "body": "Inputs for mics and instruments on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For solo performers, presenters, DJs and functions."
    }
   ],
   "images": [
@@ -42035,41 +42035,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "canon-eos-r6-v-body-limited-ed-kit-w-r-de-wireless-go-gen-3-microphone",
   "name": "Canon EOS R6 V Body Limited Ed Kit w/ RØDE Wireless GO (Gen 3) Microphone",
   "brand": "Canon",
-  "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "category": "photography",
+  "subcategory": "Mirrorless Cameras",
   "price": 3025,
   "sku": "canon-eos-r6-v-body-limited-ed-kit-w-rode-wireless-go-gen-3-microphone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Canon. Better sound than a built-in camera mic.",
-  "description": "The Canon EOS R6 V Body Limited Ed Kit w/ RØDE Wireless GO (Gen 3) Microphone is a video microphone from Canon. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Camera from Canon. Sharp stills and video.",
+  "description": "The Canon EOS R6 V Body Limited Ed Kit w/ RØDE Wireless GO (Gen 3) Microphone is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable.",
   "metaTitle": "Canon EOS R6 V Body Limited Ed Kit w/ RØDE Wireless GO…",
-  "metaDescription": "Video microphone from Canon. Better sound than a built-in camera mic. The Canon EOS R6 V Body Limited Ed Kit w/ RØDE Wireless GO (Gen 3) Microphone is a…",
+  "metaDescription": "Camera from Canon. Sharp stills and video. The Canon EOS R6 V Body Limited Ed Kit w/ RØDE Wireless GO (Gen 3) Microphone is a camera from Canon. Sharp…",
   "content": [
    {
     "h2": "Canon EOS R6 V Body Limited Ed Kit w/ RØDE Wireless GO (Gen 3) Microphone Overview",
-    "body": "The Canon EOS R6 V Body Limited Ed Kit w/ RØDE Wireless GO (Gen 3) Microphone is a video microphone from Canon. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Canon EOS R6 V Body Limited Ed Kit w/ RØDE Wireless GO (Gen 3) Microphone is a camera from Canon. Sharp stills and video. Use the lens system listed where applicable."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Image Quality",
+      "body": "Sharp stills and video."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Interchangeable Lenses",
+      "body": "Use the lens system listed where applicable."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Creator Friendly",
+      "body": "Designed for photo and video."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For photographers and content creators."
    }
   ],
   "images": [
@@ -42081,40 +42081,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "RODE Wireless GO III 2-Person Compact Digital Wireless Microphone System/Recorder (Gen 3)",
   "brand": "RODE",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 265,
   "sku": "rode-wireless-go-iii-compact-wireless-microphone-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from RODE. Better sound than a built-in camera mic.",
-  "description": "The RODE Wireless GO III 2-Person Compact Digital Wireless Microphone System/Recorder (Gen 3) is a video microphone from RODE. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from RODE. Record without cables between talent and camera.",
+  "description": "The RODE Wireless GO III 2-Person Compact Digital Wireless Microphone System/Recorder (Gen 3) is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "RODE Wireless GO III 2-Person Compact Digital Wireless…",
-  "metaDescription": "Video microphone from RODE. Better sound than a built-in camera mic. The RODE Wireless GO III 2-Person Compact Digital Wireless Microphone System/Recorder…",
+  "metaDescription": "Wireless microphone system from RODE. Record without cables between talent and camera. The RODE Wireless GO III 2-Person Compact Digital Wireless Microphone…",
   "content": [
    {
     "h2": "RODE Wireless GO III 2-Person Compact Digital Wireless Microphone System/Recorder Overview",
-    "body": "The RODE Wireless GO III 2-Person Compact Digital Wireless Microphone System/Recorder (Gen 3) is a video microphone from RODE. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The RODE Wireless GO III 2-Person Compact Digital Wireless Microphone System/Recorder (Gen 3) is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -42126,40 +42126,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "RODE Wireless PRO 2-Person Clip-On Wireless Microphone System/Recorder with Lavaliers",
   "brand": "RODE",
   "category": "music-audio",
-  "subcategory": "Instrument & Drum Mics",
+  "subcategory": "Wireless Systems",
   "price": 413,
   "sku": "rode-wireless-pro-compact-wireless-microphone-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument microphone from RODE. Tailored for drums, amps or acoustic instruments.",
-  "description": "The RODE Wireless PRO 2-Person Clip-On Wireless Microphone System/Recorder with Lavaliers is an instrument microphone from RODE. Tailored for drums, amps or acoustic instruments. Copes with loud sources.",
+  "shortDescription": "Wireless microphone system from RODE. Record without cables between talent and camera.",
+  "description": "The RODE Wireless PRO 2-Person Clip-On Wireless Microphone System/Recorder with Lavaliers is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "RODE Wireless PRO 2-Person Clip-On Wireless Microphone…",
-  "metaDescription": "Instrument microphone from RODE. Tailored for drums, amps or acoustic instruments. The RODE Wireless PRO 2-Person Clip-On Wireless Microphone…",
+  "metaDescription": "Wireless microphone system from RODE. Record without cables between talent and camera. The RODE Wireless PRO 2-Person Clip-On Wireless Microphone…",
   "content": [
    {
     "h2": "RODE Wireless PRO 2-Person Clip-On Wireless Microphone System/Recorder with Lavaliers Overview",
-    "body": "The RODE Wireless PRO 2-Person Clip-On Wireless Microphone System/Recorder with Lavaliers is an instrument microphone from RODE. Tailored for drums, amps or acoustic instruments. Copes with loud sources."
+    "body": "The RODE Wireless PRO 2-Person Clip-On Wireless Microphone System/Recorder with Lavaliers is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Made for Instruments",
-      "body": "Tailored for drums, amps or acoustic instruments."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Handles High Levels",
-      "body": "Copes with loud sources."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live sound and recording."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, engineers and bands."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -42171,40 +42171,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "RODE Wireless ME Ultra-Compact Digital Wireless Microphone System",
   "brand": "RODE",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Wireless Systems",
   "price": 219,
   "sku": "rode-wireless-me-ultra-compact-digital-wireless-microphone-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments.",
-  "description": "The RODE Wireless ME Ultra-Compact Digital Wireless Microphone System is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Wireless microphone system from RODE. Record without cables between talent and camera.",
+  "description": "The RODE Wireless ME Ultra-Compact Digital Wireless Microphone System is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "RODE Wireless ME Ultra-Compact Digital Wireless Microphone…",
-  "metaDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments. The RODE Wireless ME Ultra-Compact Digital Wireless Microphone System is a…",
+  "metaDescription": "Wireless microphone system from RODE. Record without cables between talent and camera. The RODE Wireless ME Ultra-Compact Digital Wireless Microphone System…",
   "content": [
    {
     "h2": "RODE Wireless ME Ultra-Compact Digital Wireless Microphone System Overview",
-    "body": "The RODE Wireless ME Ultra-Compact Digital Wireless Microphone System is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The RODE Wireless ME Ultra-Compact Digital Wireless Microphone System is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -42350,41 +42350,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "smallrig-3989-ad-100-freeblazer-heavy-duty-carbon-fiber-tripod-system",
   "name": "SmallRig 3989 AD-100 FreeBlazer Heavy-Duty Carbon Fiber Tripod System",
   "brand": "SmallRig",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "video",
+  "subcategory": "Gimbals & Tripods",
   "price": 579,
   "sku": "smallrig-3989-ad-100-freeblazer-heavy-duty-carbon-fiber-tripod-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from SmallRig. Captures the nuance of vocals and instruments.",
-  "description": "The SmallRig 3989 AD-100 FreeBlazer Heavy-Duty Carbon Fiber Tripod System is a studio microphone from SmallRig. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Camera support product from SmallRig. Keeps the camera stable for smooth footage.",
+  "description": "The SmallRig 3989 AD-100 FreeBlazer Heavy-Duty Carbon Fiber Tripod System is a camera support product from SmallRig. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "SmallRig 3989 AD-100 FreeBlazer Heavy-Duty Carbon Fiber…",
-  "metaDescription": "Studio microphone from SmallRig. Captures the nuance of vocals and instruments. The SmallRig 3989 AD-100 FreeBlazer Heavy-Duty Carbon Fiber Tripod System is…",
+  "metaDescription": "Camera support product from SmallRig. Keeps the camera stable for smooth footage. The SmallRig 3989 AD-100 FreeBlazer Heavy-Duty Carbon Fiber Tripod System…",
   "content": [
    {
     "h2": "SmallRig 3989 AD-100 FreeBlazer Heavy-Duty Carbon Fiber Tripod System Overview",
-    "body": "The SmallRig 3989 AD-100 FreeBlazer Heavy-Duty Carbon Fiber Tripod System is a studio microphone from SmallRig. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The SmallRig 3989 AD-100 FreeBlazer Heavy-Duty Carbon Fiber Tripod System is a camera support product from SmallRig. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Pro Support",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -42486,40 +42486,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "RODE Boompole (3m)",
   "brand": "RODE",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 213,
   "sku": "rode-boompole-3m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments.",
-  "description": "The RODE Boompole (3m) is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from RODE. Positions mics and speakers or treats the room for better sound.",
+  "description": "The RODE Boompole (3m) is a studio accessory from RODE. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "RODE Boompole (3m)",
-  "metaDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments. The RODE Boompole (3m) is a studio microphone from RODE. Captures the nuance of…",
+  "metaDescription": "Studio accessory from RODE. Positions mics and speakers or treats the room for better sound. The RODE Boompole (3m) is a studio accessory from RODE.…",
   "content": [
    {
     "h2": "RODE Boompole Overview",
-    "body": "The RODE Boompole (3m) is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The RODE Boompole (3m) is a studio accessory from RODE. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -42621,40 +42621,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Zoom H5 4-Input / 4-Track Portable Handy Recorder with Interchangeable X/Y Mic Capsule",
   "brand": "Zoom",
   "category": "music-audio",
-  "subcategory": "Wireless Systems",
+  "subcategory": "Recorders & Mixers",
   "price": 401,
   "sku": "zoom-h5-4-input-4-track-portable-handy-recorder-with-interchangeable-x-y-mic-capsule",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wireless audio system from Zoom. Move freely without cables.",
-  "description": "The Zoom H5 4-Input / 4-Track Portable Handy Recorder with Interchangeable X/Y Mic Capsule is a wireless audio system from Zoom. Move freely without cables. Stable digital or UHF transmission, depending on model.",
+  "shortDescription": "Recorder or mixer from Zoom. Record and blend audio sources.",
+  "description": "The Zoom H5 4-Input / 4-Track Portable Handy Recorder with Interchangeable X/Y Mic Capsule is a recorder or mixer from Zoom. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "Zoom H5 4-Input / 4-Track Portable Handy Recorder with…",
-  "metaDescription": "Wireless audio system from Zoom. Move freely without cables. The Zoom H5 4-Input / 4-Track Portable Handy Recorder with Interchangeable X/Y Mic Capsule is a…",
+  "metaDescription": "Recorder or mixer from Zoom. Record and blend audio sources. The Zoom H5 4-Input / 4-Track Portable Handy Recorder with Interchangeable X/Y Mic Capsule is a…",
   "content": [
    {
     "h2": "Zoom H5 4-Input / 4-Track Portable Handy Recorder with Interchangeable X/Y Mic Capsule Overview",
-    "body": "The Zoom H5 4-Input / 4-Track Portable Handy Recorder with Interchangeable X/Y Mic Capsule is a wireless audio system from Zoom. Move freely without cables. Stable digital or UHF transmission, depending on model."
+    "body": "The Zoom H5 4-Input / 4-Track Portable Handy Recorder with Interchangeable X/Y Mic Capsule is a recorder or mixer from Zoom. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Wireless Freedom",
-      "body": "Move freely without cables."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Reliable Link",
-      "body": "Stable digital or UHF transmission, depending on model."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Professional Use",
-      "body": "Built for stage, broadcast and film."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For presenters, performers and film crews."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -42981,40 +42981,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "DJI Mic 3 2-Person Compact Wireless Microphone System/Recorder for Camera & Smartphone",
   "brand": "DJI",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 426,
   "sku": "dji-mic-3-2-person-compact-wireless-microphone-system-recorder-for-camera-smartphone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from DJI. Better sound than a built-in camera mic.",
-  "description": "The DJI Mic 3 2-Person Compact Wireless Microphone System/Recorder for Camera & Smartphone is a video microphone from DJI. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from DJI. Record without cables between talent and camera.",
+  "description": "The DJI Mic 3 2-Person Compact Wireless Microphone System/Recorder for Camera & Smartphone is a wireless microphone system from DJI. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "DJI Mic 3 2-Person Compact Wireless Microphone…",
-  "metaDescription": "Video microphone from DJI. Better sound than a built-in camera mic. The DJI Mic 3 2-Person Compact Wireless Microphone System/Recorder for Camera &…",
+  "metaDescription": "Wireless microphone system from DJI. Record without cables between talent and camera. The DJI Mic 3 2-Person Compact Wireless Microphone System/Recorder for…",
   "content": [
    {
     "h2": "DJI Mic 3 2-Person Compact Wireless Microphone System/Recorder for Camera & Smartphone Overview",
-    "body": "The DJI Mic 3 2-Person Compact Wireless Microphone System/Recorder for Camera & Smartphone is a video microphone from DJI. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The DJI Mic 3 2-Person Compact Wireless Microphone System/Recorder for Camera & Smartphone is a wireless microphone system from DJI. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -43295,41 +43295,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sennheiser-hmd-300-x3k1-dual-ear-around-ear-broadcast-headset-with-dynamic-mic-a",
   "name": "Sennheiser HMD 300 X3K1 Dual-Ear Around-Ear Broadcast Headset with Dynamic Mic and Cable",
   "brand": "Sennheiser",
-  "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "category": "radio-security",
+  "subcategory": "Headsets & Accessories",
   "price": 533,
   "sku": "sennheiser-hmd-300-x3k1-dual-ear-around-ear-broadcast-headset-with-dynamic-mic-and-cable",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
-  "description": "The Sennheiser HMD 300 X3K1 Dual-Ear Around-Ear Broadcast Headset with Dynamic Mic and Cable is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Headset from Sennheiser. Focused voice pickup.",
+  "description": "The Sennheiser HMD 300 X3K1 Dual-Ear Around-Ear Broadcast Headset with Dynamic Mic and Cable is a headset from Sennheiser. Focused voice pickup. Designed for long shifts.",
   "metaTitle": "Sennheiser HMD 300 X3K1 Dual-Ear Around-Ear Broadcast…",
-  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser HMD 300 X3K1 Dual-Ear Around-Ear Broadcast Headset with Dynamic…",
+  "metaDescription": "Headset from Sennheiser. Focused voice pickup. The Sennheiser HMD 300 X3K1 Dual-Ear Around-Ear Broadcast Headset with Dynamic Mic and Cable is a headset…",
   "content": [
    {
     "h2": "Sennheiser HMD 300 X3K1 Dual-Ear Around-Ear Broadcast Headset with Dynamic Mic and Cable Overview",
-    "body": "The Sennheiser HMD 300 X3K1 Dual-Ear Around-Ear Broadcast Headset with Dynamic Mic and Cable is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Sennheiser HMD 300 X3K1 Dual-Ear Around-Ear Broadcast Headset with Dynamic Mic and Cable is a headset from Sennheiser. Focused voice pickup. Designed for long shifts."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Clear Communication",
+      "body": "Focused voice pickup."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Comfortable",
+      "body": "Designed for long shifts."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For broadcast, events and communications."
    }
   ],
   "images": [
@@ -43521,40 +43521,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "RODE Boompole Pro - Carbon Fibre (3m)",
   "brand": "RODE",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 410,
   "sku": "rode-boompole-pro-carbon-fibre-3m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments.",
-  "description": "The RODE Boompole Pro - Carbon Fibre (3m) is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from RODE. Positions mics and speakers or treats the room for better sound.",
+  "description": "The RODE Boompole Pro - Carbon Fibre (3m) is a studio accessory from RODE. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "RODE Boompole Pro - Carbon Fibre (3m)",
-  "metaDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments. The RODE Boompole Pro - Carbon Fibre (3m) is a studio microphone from RODE.…",
+  "metaDescription": "Studio accessory from RODE. Positions mics and speakers or treats the room for better sound. The RODE Boompole Pro - Carbon Fibre (3m) is a studio accessory…",
   "content": [
    {
     "h2": "RODE Boompole Pro - Carbon Fibre Overview",
-    "body": "The RODE Boompole Pro - Carbon Fibre (3m) is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The RODE Boompole Pro - Carbon Fibre (3m) is a studio accessory from RODE. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -43566,40 +43566,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser EW-DP 835 SET Camera-Mount Digital Wireless Handheld Microphone System (R1-6: 520 to 576 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 920,
   "sku": "sennheiser-ew-dp-835-set-camera-mount-digital-wireless-handheld-microphone-system-r1-6-520-to-576-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
-  "description": "The Sennheiser EW-DP 835 SET Camera-Mount Digital Wireless Handheld Microphone System (R1-6: 520 to 576 MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser EW-DP 835 SET Camera-Mount Digital Wireless Handheld Microphone System (R1-6: 520 to 576 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser EW-DP 835 SET Camera-Mount Digital Wireless…",
-  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser EW-DP 835 SET Camera-Mount Digital Wireless Handheld Microphone…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser EW-DP 835 SET Camera-Mount Digital Wireless…",
   "content": [
    {
     "h2": "Sennheiser EW-DP 835 SET Camera-Mount Digital Wireless Handheld Microphone System Overview",
-    "body": "The Sennheiser EW-DP 835 SET Camera-Mount Digital Wireless Handheld Microphone System (R1-6: 520 to 576 MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Sennheiser EW-DP 835 SET Camera-Mount Digital Wireless Handheld Microphone System (R1-6: 520 to 576 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -43611,40 +43611,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Instamic Pro Plus C Microphone and Recorder (Stereo/Mono)",
   "brand": "Instamic",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Recorders & Mixers",
   "price": 331,
   "sku": "instamic-pro-plus-c-microphone-and-recorder-stereo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Instamic. Captures the nuance of vocals and instruments.",
-  "description": "The Instamic Pro Plus C Microphone and Recorder (Stereo/Mono) is a studio microphone from Instamic. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Recorder or mixer from Instamic. Record and blend audio sources.",
+  "description": "The Instamic Pro Plus C Microphone and Recorder (Stereo/Mono) is a recorder or mixer from Instamic. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "Instamic Pro Plus C Microphone and Recorder (Stereo/Mono)",
-  "metaDescription": "Studio microphone from Instamic. Captures the nuance of vocals and instruments. The Instamic Pro Plus C Microphone and Recorder (Stereo/Mono) is a studio…",
+  "metaDescription": "Recorder or mixer from Instamic. Record and blend audio sources. The Instamic Pro Plus C Microphone and Recorder (Stereo/Mono) is a recorder or mixer from…",
   "content": [
    {
     "h2": "Instamic Pro Plus C Microphone and Recorder Overview",
-    "body": "The Instamic Pro Plus C Microphone and Recorder (Stereo/Mono) is a studio microphone from Instamic. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Instamic Pro Plus C Microphone and Recorder (Stereo/Mono) is a recorder or mixer from Instamic. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -43881,40 +43881,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (R1-6: 520 to 576 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 399,
   "sku": "sennheiser-ew-d-skm-s-digital-wireless-handheld-transmitter-with-mute-switch-no-mic-capsule-r1-6-520-to-576-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
-  "description": "The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (R1-6: 520 to 576 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (R1-6: 520 to 576 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser EW-D SKM-S Digital Wireless Handheld…",
-  "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter…",
   "content": [
    {
     "h2": "Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule Overview",
-    "body": "The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (R1-6: 520 to 576 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (R1-6: 520 to 576 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -43926,40 +43926,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser XSW 2-835-A Wireless Handheld Microphone System with e835 Capsule (A: 548 to 572 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 597,
   "sku": "sennheiser-xsw-2-835-a-wireless-handheld-microphone-system-with-e835-capsule-a-548-to-572-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
-  "description": "The Sennheiser XSW 2-835-A Wireless Handheld Microphone System with e835 Capsule (A: 548 to 572 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser XSW 2-835-A Wireless Handheld Microphone System with e835 Capsule (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser XSW 2-835-A Wireless Handheld Microphone System…",
-  "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser XSW 2-835-A Wireless Handheld Microphone System with…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser XSW 2-835-A Wireless Handheld Microphone System…",
   "content": [
    {
     "h2": "Sennheiser XSW 2-835-A Wireless Handheld Microphone System with e835 Capsule Overview",
-    "body": "The Sennheiser XSW 2-835-A Wireless Handheld Microphone System with e835 Capsule (A: 548 to 572 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Sennheiser XSW 2-835-A Wireless Handheld Microphone System with e835 Capsule (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -44286,40 +44286,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "K&M 210/2 Heavy Duty Microphone Boom Stand (Black)",
   "brand": "K&M",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 190,
   "sku": "k-m-210-2-heavy-duty-microphone-boom-stand-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments.",
-  "description": "The K&M 210/2 Heavy Duty Microphone Boom Stand (Black) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound.",
+  "description": "The K&M 210/2 Heavy Duty Microphone Boom Stand (Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "K&M 210/2 Heavy Duty Microphone Boom Stand (Black)",
-  "metaDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments. The K&M 210/2 Heavy Duty Microphone Boom Stand (Black) is a studio microphone…",
+  "metaDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound. The K&M 210/2 Heavy Duty Microphone Boom Stand (Black) is a…",
   "content": [
    {
     "h2": "K&M 210/2 Heavy Duty Microphone Boom Stand Overview",
-    "body": "The K&M 210/2 Heavy Duty Microphone Boom Stand (Black) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The K&M 210/2 Heavy Duty Microphone Boom Stand (Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -44375,41 +44375,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "tascam-cd-400u-cd-sd-usb-player-with-bluetooth-and-am-fm-tuner",
   "name": "TASCAM CD-400U CD/SD/USB Player with Bluetooth and AM/FM Tuner",
   "brand": "Tascam",
-  "category": "music-audio",
-  "subcategory": "USB & Broadcast Mics",
+  "category": "dj-live-sound",
+  "subcategory": "Turntables & Media Players",
   "price": 959,
   "sku": "tascam-cd-400u-cd-sd-usb-player-with-bluetooth-and-am-fm-tuner",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "USB and broadcast microphone from Tascam. Plugs into a computer or interface, depending on model.",
-  "description": "The TASCAM CD-400U CD/SD/USB Player with Bluetooth and AM/FM Tuner is an USB and broadcast microphone from Tascam. Plugs into a computer or interface, depending on model. Tuned for speech.",
+  "shortDescription": "DJ deck or media player from Tascam. Spin vinyl or digital files.",
+  "description": "The TASCAM CD-400U CD/SD/USB Player with Bluetooth and AM/FM Tuner is a DJ deck or media player from Tascam. Spin vinyl or digital files. Pitch and control for mixing, depending on model.",
   "metaTitle": "TASCAM CD-400U CD/SD/USB Player with Bluetooth and AM/FM…",
-  "metaDescription": "USB and broadcast microphone from Tascam. Plugs into a computer or interface, depending on model. The TASCAM CD-400U CD/SD/USB Player with Bluetooth and…",
+  "metaDescription": "DJ deck or media player from Tascam. Spin vinyl or digital files. The TASCAM CD-400U CD/SD/USB Player with Bluetooth and AM/FM Tuner is a DJ deck or media…",
   "content": [
    {
     "h2": "TASCAM CD-400U CD/SD/USB Player with Bluetooth and AM/FM Tuner Overview",
-    "body": "The TASCAM CD-400U CD/SD/USB Player with Bluetooth and AM/FM Tuner is an USB and broadcast microphone from Tascam. Plugs into a computer or interface, depending on model. Tuned for speech."
+    "body": "The TASCAM CD-400U CD/SD/USB Player with Bluetooth and AM/FM Tuner is a DJ deck or media player from Tascam. Spin vinyl or digital files. Pitch and control for mixing, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Easy Connection",
-      "body": "Plugs into a computer or interface, depending on model."
+      "h3": "Play Your Music",
+      "body": "Spin vinyl or digital files."
      },
      {
-      "h3": "Voice Focused",
-      "body": "Tuned for speech."
+      "h3": "DJ Performance",
+      "body": "Pitch and control for mixing, depending on model."
      },
      {
-      "h3": "Desk Friendly",
-      "body": "Designed for desk and arm mounting."
+      "h3": "Solid Build",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, streamers and online presenters."
+    "body": "For DJs, collectors and venues."
    }
   ],
   "images": [
@@ -44421,40 +44421,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser EW-DX SKM Digital Wireless Handheld Transmitter with No Mic Capsule (R1-9: 520 to 607 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 664,
   "sku": "sennheiser-ew-dx-skm-digital-wireless-handheld-transmitter-with-no-mic-capsule-r1-9-520-to-607-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
-  "description": "The Sennheiser EW-DX SKM Digital Wireless Handheld Transmitter with No Mic Capsule (R1-9: 520 to 607 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser EW-DX SKM Digital Wireless Handheld Transmitter with No Mic Capsule (R1-9: 520 to 607 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser EW-DX SKM Digital Wireless Handheld Transmitter…",
-  "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser EW-DX SKM Digital Wireless Handheld Transmitter with No…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser EW-DX SKM Digital Wireless Handheld Transmitter…",
   "content": [
    {
     "h2": "Sennheiser EW-DX SKM Digital Wireless Handheld Transmitter with No Mic Capsule Overview",
-    "body": "The Sennheiser EW-DX SKM Digital Wireless Handheld Transmitter with No Mic Capsule (R1-9: 520 to 607 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Sennheiser EW-DX SKM Digital Wireless Handheld Transmitter with No Mic Capsule (R1-9: 520 to 607 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -44466,40 +44466,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Instamic Pro Plus C Microphone and Recorder (Mono)",
   "brand": "Instamic",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Recorders & Mixers",
   "price": 312,
   "sku": "instamic-pro-plus-c-microphone-and-recorder-mono",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Instamic. Captures the nuance of vocals and instruments.",
-  "description": "The Instamic Pro Plus C Microphone and Recorder (Mono) is a studio microphone from Instamic. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Recorder or mixer from Instamic. Record and blend audio sources.",
+  "description": "The Instamic Pro Plus C Microphone and Recorder (Mono) is a recorder or mixer from Instamic. Record and blend audio sources. Many models run on batteries for location use.",
   "metaTitle": "Instamic Pro Plus C Microphone and Recorder (Mono)",
-  "metaDescription": "Studio microphone from Instamic. Captures the nuance of vocals and instruments. The Instamic Pro Plus C Microphone and Recorder (Mono) is a studio…",
+  "metaDescription": "Recorder or mixer from Instamic. Record and blend audio sources. The Instamic Pro Plus C Microphone and Recorder (Mono) is a recorder or mixer from…",
   "content": [
    {
     "h2": "Instamic Pro Plus C Microphone and Recorder Overview",
-    "body": "The Instamic Pro Plus C Microphone and Recorder (Mono) is a studio microphone from Instamic. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Instamic Pro Plus C Microphone and Recorder (Mono) is a recorder or mixer from Instamic. Record and blend audio sources. Many models run on batteries for location use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Capture and Mix",
+      "body": "Record and blend audio sources."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Portable Options",
+      "body": "Many models run on batteries for location use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Computer Friendly",
+      "body": "USB connection on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For podcasters, bands, filmmakers and field recordists."
    }
   ],
   "images": [
@@ -44556,40 +44556,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Deity Microphones Theos DXTX Plug-On XLR Transmitter (Global)",
   "brand": "Deity Microphones",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Wireless Systems",
   "price": 788,
   "sku": "deity-microphones-theos-dxtx-plug-on-xlr-transmitter-global",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Deity Microphones. Captures the nuance of vocals and instruments.",
-  "description": "The Deity Microphones Theos DXTX Plug-On XLR Transmitter (Global) is a studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Wireless microphone system from Deity Microphones. Record without cables between talent and camera.",
+  "description": "The Deity Microphones Theos DXTX Plug-On XLR Transmitter (Global) is a wireless microphone system from Deity Microphones. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Deity Microphones Theos DXTX Plug-On XLR Transmitter",
-  "metaDescription": "Studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. The Deity Microphones Theos DXTX Plug-On XLR Transmitter (Global)…",
+  "metaDescription": "Wireless microphone system from Deity Microphones. Record without cables between talent and camera. The Deity Microphones Theos DXTX Plug-On XLR Transmitter…",
   "content": [
    {
     "h2": "Deity Microphones Theos DXTX Plug-On XLR Transmitter Overview",
-    "body": "The Deity Microphones Theos DXTX Plug-On XLR Transmitter (Global) is a studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Deity Microphones Theos DXTX Plug-On XLR Transmitter (Global) is a wireless microphone system from Deity Microphones. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -44781,40 +44781,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Black",
   "brand": "Gravity",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 360,
   "sku": "gravity-stands-universal-laptop-stand-with-adjustable-holding-pins-and-steel-base-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Gravity. Captures the nuance of vocals and instruments.",
-  "description": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Black is a studio microphone from Gravity. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Black is a studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Gravity Stands Universal Laptop Stand with Adjustable…",
-  "metaDescription": "Studio microphone from Gravity. Captures the nuance of vocals and instruments. The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and…",
+  "metaDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. The Gravity Stands Universal Laptop Stand with Adjustable…",
   "content": [
    {
     "h2": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Black Overview",
-    "body": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Black is a studio microphone from Gravity. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Black is a studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -44871,40 +44871,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R4-9: 552 to 608MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 1234,
   "sku": "sennheiser-ew-dp-eng-set-camera-mount-digital-wireless-combo-microphone-system-s4-7-630-to-662mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
-  "description": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R4-9: 552 to 608MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R4-9: 552 to 608MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless…",
-  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless…",
   "content": [
    {
     "h2": "Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System Overview",
-    "body": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R4-9: 552 to 608MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R4-9: 552 to 608MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -44916,40 +44916,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (S4-7: 630 to 662MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 1234,
   "sku": "sennheiser-evolution-wireless-digital-ew-dp-eng-wireless-lavalier-and-plug-on-transmitter-set-s1-7-602-662mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
-  "description": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (S4-7: 630 to 662MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (S4-7: 630 to 662MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless…",
-  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless…",
   "content": [
    {
     "h2": "Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System Overview",
-    "body": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (S4-7: 630 to 662MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (S4-7: 630 to 662MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -44960,41 +44960,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "rode-rodecaster-backpack-for-rodecaster-series-audio-interfaces-and-accessories",
   "name": "RODE RODECaster Backpack for RODECaster Series Audio Interfaces and Accessories",
   "brand": "RODE",
-  "category": "music-audio",
-  "subcategory": "Recorders & Mixers",
+  "category": "cases-bags",
+  "subcategory": "Shoulder & Sling Bags",
   "price": 217,
   "sku": "rode-rodecaster-backpack-for-rodecaster-series-audio-interfaces-and-accessories",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Recorder or mixer from RODE. Record and blend audio sources.",
-  "description": "The RODE RODECaster Backpack for RODECaster Series Audio Interfaces and Accessories is a recorder or mixer from RODE. Record and blend audio sources. Many models run on batteries for location use.",
+  "shortDescription": "Camera bag from RODE. Get to your gear fast.",
+  "description": "The RODE RODECaster Backpack for RODECaster Series Audio Interfaces and Accessories is a camera bag from RODE. Get to your gear fast. Pockets and dividers for kit.",
   "metaTitle": "RODE RODECaster Backpack for RODECaster Series Audio…",
-  "metaDescription": "Recorder or mixer from RODE. Record and blend audio sources. The RODE RODECaster Backpack for RODECaster Series Audio Interfaces and Accessories is a…",
+  "metaDescription": "Camera bag from RODE. Get to your gear fast. The RODE RODECaster Backpack for RODECaster Series Audio Interfaces and Accessories is a camera bag from RODE.…",
   "content": [
    {
     "h2": "RODE RODECaster Backpack for RODECaster Series Audio Interfaces and Accessories Overview",
-    "body": "The RODE RODECaster Backpack for RODECaster Series Audio Interfaces and Accessories is a recorder or mixer from RODE. Record and blend audio sources. Many models run on batteries for location use."
+    "body": "The RODE RODECaster Backpack for RODECaster Series Audio Interfaces and Accessories is a camera bag from RODE. Get to your gear fast. Pockets and dividers for kit."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Capture and Mix",
-      "body": "Record and blend audio sources."
+      "h3": "Quick Access",
+      "body": "Get to your gear fast."
      },
      {
-      "h3": "Portable Options",
-      "body": "Many models run on batteries for location use."
+      "h3": "Organised",
+      "body": "Pockets and dividers for kit."
      },
      {
-      "h3": "Computer Friendly",
-      "body": "USB connection on many models."
+      "h3": "Comfortable",
+      "body": "Easy to carry all day."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, bands, filmmakers and field recordists."
+    "body": "For photographers and creators."
    }
   ],
   "images": [
@@ -45140,41 +45140,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "behringer-x32-40-channel-25-bus-digital-mixing-console",
   "name": "Behringer X32 40-Channel, 25-Bus Digital Mixing Console",
   "brand": "Behringer",
-  "category": "music-audio",
-  "subcategory": "Recorders & Mixers",
+  "category": "dj-live-sound",
+  "subcategory": "Live Mixers",
   "price": 2326,
   "sku": "behringer-x32-40-channel-25-bus-digital-mixing-console",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Recorder or mixer from Behringer. Record and blend audio sources.",
-  "description": "The Behringer X32 40-Channel, 25-Bus Digital Mixing Console is a recorder or mixer from Behringer. Record and blend audio sources. Many models run on batteries for location use.",
+  "shortDescription": "Live sound mixer from Behringer. Mix microphones and instruments for an audience.",
+  "description": "The Behringer X32 40-Channel, 25-Bus Digital Mixing Console is a live sound mixer from Behringer. Mix microphones and instruments for an audience. Shape the sound of every channel.",
   "metaTitle": "Behringer X32 40-Channel, 25-Bus Digital Mixing Console",
-  "metaDescription": "Recorder or mixer from Behringer. Record and blend audio sources. The Behringer X32 40-Channel, 25-Bus Digital Mixing Console is a recorder or mixer from…",
+  "metaDescription": "Live sound mixer from Behringer. Mix microphones and instruments for an audience. The Behringer X32 40-Channel, 25-Bus Digital Mixing Console is a live…",
   "content": [
    {
     "h2": "Behringer X32 40-Channel, 25-Bus Digital Mixing Console Overview",
-    "body": "The Behringer X32 40-Channel, 25-Bus Digital Mixing Console is a recorder or mixer from Behringer. Record and blend audio sources. Many models run on batteries for location use."
+    "body": "The Behringer X32 40-Channel, 25-Bus Digital Mixing Console is a live sound mixer from Behringer. Mix microphones and instruments for an audience. Shape the sound of every channel."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Capture and Mix",
-      "body": "Record and blend audio sources."
+      "h3": "Multiple Inputs",
+      "body": "Mix microphones and instruments for an audience."
      },
      {
-      "h3": "Portable Options",
-      "body": "Many models run on batteries for location use."
+      "h3": "Effects and EQ",
+      "body": "Shape the sound of every channel."
      },
      {
-      "h3": "Computer Friendly",
-      "body": "USB connection on many models."
+      "h3": "Recording Options",
+      "body": "USB recording on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, bands, filmmakers and field recordists."
+    "body": "For bands, churches, venues and events."
    }
   ],
   "images": [
@@ -45320,41 +45320,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "tascam-ca-xlr2d-c-xlr-microphone-adapter-kit-for-canon-cameras",
   "name": "Tascam CA-XLR2d-C XLR Microphone Adapter Kit for Canon Cameras",
   "brand": "Tascam",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "cables-connectors",
+  "subcategory": "Adapters & Connectors",
   "price": 726,
   "sku": "tascam-ca-xlr2d-c-xlr-microphone-adapter-kit-for-canon-cameras",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Tascam. Captures the nuance of vocals and instruments.",
-  "description": "The Tascam CA-XLR2d-C XLR Microphone Adapter Kit for Canon Cameras is a studio microphone from Tascam. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Adapter from Tascam. Bridges different connectors and mounts.",
+  "description": "The Tascam CA-XLR2d-C XLR Microphone Adapter Kit for Canon Cameras is an adapter from Tascam. Bridges different connectors and mounts. Connections as listed in the product name.",
   "metaTitle": "Tascam CA-XLR2d-C XLR Microphone Adapter Kit for Canon…",
-  "metaDescription": "Studio microphone from Tascam. Captures the nuance of vocals and instruments. The Tascam CA-XLR2d-C XLR Microphone Adapter Kit for Canon Cameras is a studio…",
+  "metaDescription": "Adapter from Tascam. Bridges different connectors and mounts. The Tascam CA-XLR2d-C XLR Microphone Adapter Kit for Canon Cameras is an adapter from Tascam.…",
   "content": [
    {
     "h2": "Tascam CA-XLR2d-C XLR Microphone Adapter Kit for Canon Cameras Overview",
-    "body": "The Tascam CA-XLR2d-C XLR Microphone Adapter Kit for Canon Cameras is a studio microphone from Tascam. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Tascam CA-XLR2d-C XLR Microphone Adapter Kit for Canon Cameras is an adapter from Tascam. Bridges different connectors and mounts. Connections as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Connect Anything",
+      "body": "Bridges different connectors and mounts."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Fit as Listed",
+      "body": "Connections as listed in the product name."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact",
+      "body": "Small enough to keep in any kit."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For crews and engineers."
    }
   ],
   "images": [
@@ -45366,40 +45366,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser XSW2-ME2 Wireless Lavalier Microphone System (A: 548 to 572 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 635,
   "sku": "sennheiser-xsw2-me2-wireless-lavalier-microphone-system-a-548-to-572-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
-  "description": "The Sennheiser XSW2-ME2 Wireless Lavalier Microphone System (A: 548 to 572 MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser XSW2-ME2 Wireless Lavalier Microphone System (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser XSW2-ME2 Wireless Lavalier Microphone System",
-  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser XSW2-ME2 Wireless Lavalier Microphone System (A: 548 to 572 MHz)…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser XSW2-ME2 Wireless Lavalier Microphone System (A:…",
   "content": [
    {
     "h2": "Sennheiser XSW2-ME2 Wireless Lavalier Microphone System Overview",
-    "body": "The Sennheiser XSW2-ME2 Wireless Lavalier Microphone System (A: 548 to 572 MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Sennheiser XSW2-ME2 Wireless Lavalier Microphone System (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -45501,40 +45501,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sony UWP-D26 Camera-Mount Wireless Combo Microphone System (638 to 694 MHz)",
   "brand": "Sony",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 1374,
   "sku": "sony-uwp-d26-camera-mount-wireless-combo-microphone-system-638-to-694-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Sony. Better sound than a built-in camera mic.",
-  "description": "The Sony UWP-D26 Camera-Mount Wireless Combo Microphone System (638 to 694 MHz) is a video microphone from Sony. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Sony. Record without cables between talent and camera.",
+  "description": "The Sony UWP-D26 Camera-Mount Wireless Combo Microphone System (638 to 694 MHz) is a wireless microphone system from Sony. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sony UWP-D26 Camera-Mount Wireless Combo Microphone System",
-  "metaDescription": "Video microphone from Sony. Better sound than a built-in camera mic. The Sony UWP-D26 Camera-Mount Wireless Combo Microphone System (638 to 694 MHz) is a…",
+  "metaDescription": "Wireless microphone system from Sony. Record without cables between talent and camera. The Sony UWP-D26 Camera-Mount Wireless Combo Microphone System (638…",
   "content": [
    {
     "h2": "Sony UWP-D26 Camera-Mount Wireless Combo Microphone System Overview",
-    "body": "The Sony UWP-D26 Camera-Mount Wireless Combo Microphone System (638 to 694 MHz) is a video microphone from Sony. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Sony UWP-D26 Camera-Mount Wireless Combo Microphone System (638 to 694 MHz) is a wireless microphone system from Sony. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -45546,40 +45546,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser Speechline weighted heavy duty gooseneck mic base XLR 3 with configurable switch On-Off BLACK",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 293,
   "sku": "sennheiser-speechline-weighted-heavy-duty-gooseneck-mic-base-xlr-3-with-configurable-switch-on-off-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments.",
-  "description": "The Sennheiser Speechline weighted heavy duty gooseneck mic base XLR 3 with configurable switch On-Off BLACK is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from Sennheiser. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Sennheiser Speechline weighted heavy duty gooseneck mic base XLR 3 with configurable switch On-Off BLACK is a studio accessory from Sennheiser. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Sennheiser Speechline weighted heavy duty gooseneck mic…",
-  "metaDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments. The Sennheiser Speechline weighted heavy duty gooseneck mic base XLR 3…",
+  "metaDescription": "Studio accessory from Sennheiser. Positions mics and speakers or treats the room for better sound. The Sennheiser Speechline weighted heavy duty gooseneck…",
   "content": [
    {
     "h2": "Sennheiser Speechline weighted heavy duty gooseneck mic base XLR 3 with configurable switch On-Off BLACK Overview",
-    "body": "The Sennheiser Speechline weighted heavy duty gooseneck mic base XLR 3 with configurable switch On-Off BLACK is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sennheiser Speechline weighted heavy duty gooseneck mic base XLR 3 with configurable switch On-Off BLACK is a studio accessory from Sennheiser. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -45681,40 +45681,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "K&M 21021 Tripod Microphone Stand with Boom (1m to 2m, Black)",
   "brand": "K&M",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 278,
   "sku": "k-m-21021-tripod-microphone-stand-with-boom-1m-to-2m-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments. 1m length.",
-  "description": "The K&M 21021 Tripod Microphone Stand with Boom (1m to 2m, Black) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 1m length.",
+  "shortDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound. 1m length.",
+  "description": "The K&M 21021 Tripod Microphone Stand with Boom (1m to 2m, Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use. Key details from the model name: 1m length.",
   "metaTitle": "K&M 21021 Tripod Microphone Stand with Boom",
-  "metaDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments. 1m length. The K&M 21021 Tripod Microphone Stand with Boom (1m to 2m, Black) is a…",
+  "metaDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound. 1m length. The K&M 21021 Tripod Microphone Stand with Boom (1m…",
   "content": [
    {
     "h2": "K&M 21021 Tripod Microphone Stand with Boom Overview",
-    "body": "The K&M 21021 Tripod Microphone Stand with Boom (1m to 2m, Black) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 1m length."
+    "body": "The K&M 21021 Tripod Microphone Stand with Boom (1m to 2m, Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use. Key details from the model name: 1m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -45906,40 +45906,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "PreSonus ERIS 3.5 2nd Gen 3.5\" Active Media Reference Monitors (PAIR)",
   "brand": "Presonus",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 190,
   "sku": "presonus-eris-3-5-2nd-gen-3-5-active-media-reference-monitors-pair",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Presonus. Captures the nuance of vocals and instruments. 3.5-inch size.",
-  "description": "The PreSonus ERIS 3.5 2nd Gen 3.5\" Active Media Reference Monitors (PAIR) is a studio microphone from Presonus. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 3.5-inch size.",
+  "shortDescription": "Studio monitor from Presonus. Hear your mix as it really is. 3.5-inch size.",
+  "description": "The PreSonus ERIS 3.5 2nd Gen 3.5\" Active Media Reference Monitors (PAIR) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 3.5-inch size.",
   "metaTitle": "PreSonus ERIS 3.5 2nd Gen 3.5\" Active Media Reference…",
-  "metaDescription": "Studio microphone from Presonus. Captures the nuance of vocals and instruments. 3.5-inch size. The PreSonus ERIS 3.5 2nd Gen 3.5\" Active Media Reference…",
+  "metaDescription": "Studio monitor from Presonus. Hear your mix as it really is. 3.5-inch size. The PreSonus ERIS 3.5 2nd Gen 3.5\" Active Media Reference Monitors (PAIR) is a…",
   "content": [
    {
     "h2": "PreSonus ERIS 3.5 2nd Gen 3.5\" Active Media Reference Monitors Overview",
-    "body": "The PreSonus ERIS 3.5 2nd Gen 3.5\" Active Media Reference Monitors (PAIR) is a studio microphone from Presonus. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 3.5-inch size."
+    "body": "The PreSonus ERIS 3.5 2nd Gen 3.5\" Active Media Reference Monitors (PAIR) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 3.5-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -45951,40 +45951,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "PreSonus ERIS 5BT 2nd Gen 5.25\" Active Bluetooth Media Reference Monitors (Pair)",
   "brand": "Presonus",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 364,
   "sku": "presonus-eris-5bt-2nd-gen-5-25-active-bluetooth-media-reference-monitors-pair",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Presonus. Captures the nuance of vocals and instruments. 5.25-inch size.",
-  "description": "The PreSonus ERIS 5BT 2nd Gen 5.25\" Active Bluetooth Media Reference Monitors (Pair) is a studio microphone from Presonus. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 5.25-inch size.",
+  "shortDescription": "Studio monitor from Presonus. Hear your mix as it really is. 5.25-inch size.",
+  "description": "The PreSonus ERIS 5BT 2nd Gen 5.25\" Active Bluetooth Media Reference Monitors (Pair) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 5.25-inch size.",
   "metaTitle": "PreSonus ERIS 5BT 2nd Gen 5.25\" Active Bluetooth Media…",
-  "metaDescription": "Studio microphone from Presonus. Captures the nuance of vocals and instruments. 5.25-inch size. The PreSonus ERIS 5BT 2nd Gen 5.25\" Active Bluetooth Media…",
+  "metaDescription": "Studio monitor from Presonus. Hear your mix as it really is. 5.25-inch size. The PreSonus ERIS 5BT 2nd Gen 5.25\" Active Bluetooth Media Reference Monitors…",
   "content": [
    {
     "h2": "PreSonus ERIS 5BT 2nd Gen 5.25\" Active Bluetooth Media Reference Monitors Overview",
-    "body": "The PreSonus ERIS 5BT 2nd Gen 5.25\" Active Bluetooth Media Reference Monitors (Pair) is a studio microphone from Presonus. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 5.25-inch size."
+    "body": "The PreSonus ERIS 5BT 2nd Gen 5.25\" Active Bluetooth Media Reference Monitors (Pair) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 5.25-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -45996,40 +45996,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser XSW 1-825 Dual-B Set with Two 825 Handheld Microphones (B: 614 to 638 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 797,
   "sku": "sennheiser-xsw-1-825-dual-b-set-with-two-825-handheld-microphones-b-614-to-638-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
-  "description": "The Sennheiser XSW 1-825 Dual-B Set with Two 825 Handheld Microphones (B: 614 to 638 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser XSW 1-825 Dual-B Set with Two 825 Handheld Microphones (B: 614 to 638 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser XSW 1-825 Dual-B Set with Two 825 Handheld…",
-  "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser XSW 1-825 Dual-B Set with Two 825 Handheld Microphones…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser XSW 1-825 Dual-B Set with Two 825 Handheld…",
   "content": [
    {
     "h2": "Sennheiser XSW 1-825 Dual-B Set with Two 825 Handheld Microphones Overview",
-    "body": "The Sennheiser XSW 1-825 Dual-B Set with Two 825 Handheld Microphones (B: 614 to 638 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Sennheiser XSW 1-825 Dual-B Set with Two 825 Handheld Microphones (B: 614 to 638 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -46175,41 +46175,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "presonus-faderport-usb-daw-controller",
   "name": "Presonus FaderPort USB DAW controller",
   "brand": "Presonus",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "MIDI Controllers",
   "price": 338,
   "sku": "presonus-faderport-usb-daw-controller",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow.",
-  "description": "The Presonus FaderPort USB DAW controller is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need.",
+  "shortDescription": "MIDI controller from Presonus. Play and control your DAW and virtual instruments.",
+  "description": "The Presonus FaderPort USB DAW controller is an MIDI controller from Presonus. Play and control your DAW and virtual instruments. USB connection to a computer.",
   "metaTitle": "Presonus FaderPort USB DAW controller",
-  "metaDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. The Presonus FaderPort USB DAW controller is a studio accessory from…",
+  "metaDescription": "MIDI controller from Presonus. Play and control your DAW and virtual instruments. The Presonus FaderPort USB DAW controller is an MIDI controller from…",
   "content": [
    {
     "h2": "Presonus FaderPort USB DAW controller Overview",
-    "body": "The Presonus FaderPort USB DAW controller is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need."
+    "body": "The Presonus FaderPort USB DAW controller is an MIDI controller from Presonus. Play and control your DAW and virtual instruments. USB connection to a computer."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Control Your Software",
+      "body": "Play and control your DAW and virtual instruments."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Plug and Play",
+      "body": "USB connection to a computer."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Hands-On Workflow",
+      "body": "Keys, pads or knobs for faster production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, producers and live performers."
    }
   ],
   "images": [
@@ -46311,40 +46311,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base",
   "brand": "Gravity",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 379,
   "sku": "gravity-stands-universal-laptop-stand-with-adjustable-holding-pins-and-steel-base",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Gravity. Captures the nuance of vocals and instruments.",
-  "description": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base is a studio microphone from Gravity. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base is a studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Gravity Stands Universal Laptop Stand with Adjustable…",
-  "metaDescription": "Studio microphone from Gravity. Captures the nuance of vocals and instruments. The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and…",
+  "metaDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. The Gravity Stands Universal Laptop Stand with Adjustable…",
   "content": [
    {
     "h2": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Overview",
-    "body": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base is a studio microphone from Gravity. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base is a studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -46355,41 +46355,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sony-fx2-digital-cinema-camera",
   "name": "Sony FX2 Digital Cinema Camera",
   "brand": "Sony",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "video",
+  "subcategory": "Cinema Cameras",
   "price": 4304,
   "sku": "sony-fx2-digital-cinema-camera",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sony. Captures the nuance of vocals and instruments.",
-  "description": "The Sony FX2 Digital Cinema Camera is a studio microphone from Sony. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Cinema camera from Sony. Professional image quality for film and video.",
+  "description": "The Sony FX2 Digital Cinema Camera is a cinema camera from Sony. Professional image quality for film and video. Designed for professional recording formats.",
   "metaTitle": "Sony FX2 Digital Cinema Camera",
-  "metaDescription": "Studio microphone from Sony. Captures the nuance of vocals and instruments. The Sony FX2 Digital Cinema Camera is a studio microphone from Sony. Captures…",
+  "metaDescription": "Cinema camera from Sony. Professional image quality for film and video. The Sony FX2 Digital Cinema Camera is a cinema camera from Sony. Professional image…",
   "content": [
    {
     "h2": "Sony FX2 Digital Cinema Camera Overview",
-    "body": "The Sony FX2 Digital Cinema Camera is a studio microphone from Sony. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sony FX2 Digital Cinema Camera is a cinema camera from Sony. Professional image quality for film and video. Designed for professional recording formats."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Cinematic Image",
+      "body": "Professional image quality for film and video."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Workflow",
+      "body": "Designed for professional recording formats."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Expandable",
+      "body": "Rig with monitors, audio and power."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers, broadcasters and production companies."
    }
   ],
   "images": [
@@ -46626,40 +46626,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "RODE Wireless ME Dual Compact Digital Wireless Microphone System (White)",
   "brand": "RODE",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Wireless Systems",
   "price": 279,
   "sku": "rode-wireless-me-dual-compact-digital-wireless-microphone-system-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments.",
-  "description": "The RODE Wireless ME Dual Compact Digital Wireless Microphone System (White) is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Wireless microphone system from RODE. Record without cables between talent and camera.",
+  "description": "The RODE Wireless ME Dual Compact Digital Wireless Microphone System (White) is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "RODE Wireless ME Dual Compact Digital Wireless Microphone…",
-  "metaDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments. The RODE Wireless ME Dual Compact Digital Wireless Microphone System (White) is…",
+  "metaDescription": "Wireless microphone system from RODE. Record without cables between talent and camera. The RODE Wireless ME Dual Compact Digital Wireless Microphone System…",
   "content": [
    {
     "h2": "RODE Wireless ME Dual Compact Digital Wireless Microphone System Overview",
-    "body": "The RODE Wireless ME Dual Compact Digital Wireless Microphone System (White) is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The RODE Wireless ME Dual Compact Digital Wireless Microphone System (White) is a wireless microphone system from RODE. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -46670,41 +46670,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "orca-or-270-sound-bag-for-sound-devices-mixpre-3-6",
   "name": "ORCA OR-270 Sound Bag for Sound Devices MixPre-3/6",
   "brand": "ORCA",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "cases-bags",
+  "subcategory": "Shoulder & Sling Bags",
   "price": 417,
   "sku": "orca-or-270-sound-bag-for-sound-devices-mixpre-3-6",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from ORCA. Captures the nuance of vocals and instruments.",
-  "description": "The ORCA OR-270 Sound Bag for Sound Devices MixPre-3/6 is a studio microphone from ORCA. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Camera bag from ORCA. Get to your gear fast.",
+  "description": "The ORCA OR-270 Sound Bag for Sound Devices MixPre-3/6 is a camera bag from ORCA. Get to your gear fast. Pockets and dividers for kit.",
   "metaTitle": "ORCA OR-270 Sound Bag for Sound Devices MixPre-3/6",
-  "metaDescription": "Studio microphone from ORCA. Captures the nuance of vocals and instruments. The ORCA OR-270 Sound Bag for Sound Devices MixPre-3/6 is a studio microphone…",
+  "metaDescription": "Camera bag from ORCA. Get to your gear fast. The ORCA OR-270 Sound Bag for Sound Devices MixPre-3/6 is a camera bag from ORCA. Get to your gear fast.…",
   "content": [
    {
     "h2": "ORCA OR-270 Sound Bag for Sound Devices MixPre-3/6 Overview",
-    "body": "The ORCA OR-270 Sound Bag for Sound Devices MixPre-3/6 is a studio microphone from ORCA. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The ORCA OR-270 Sound Bag for Sound Devices MixPre-3/6 is a camera bag from ORCA. Get to your gear fast. Pockets and dividers for kit."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Quick Access",
+      "body": "Get to your gear fast."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Organised",
+      "body": "Pockets and dividers for kit."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Comfortable",
+      "body": "Easy to carry all day."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For photographers and creators."
    }
   ],
   "images": [
@@ -46761,40 +46761,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R1-6: 520 to 576 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 1234,
   "sku": "sennheiser-ew-dp-eng-set-camera-mount-digital-wireless-combo-microphone-system-r1-6-520-to-576-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
-  "description": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R1-6: 520 to 576 MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R1-6: 520 to 576 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless…",
-  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless…",
   "content": [
    {
     "h2": "Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System Overview",
-    "body": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R1-6: 520 to 576 MHz) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Sennheiser EW-DP ENG SET Camera-Mount Digital Wireless Combo Microphone System (R1-6: 520 to 576 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -46805,41 +46805,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "datavideo-dac-80-audio-isolation-transformer",
   "name": "Datavideo DAC-80 Audio Isolation Transformer",
   "brand": "DataVideo",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "audio-visual",
+  "subcategory": "Audio Interfaces & Processing",
   "price": 237,
   "sku": "datavideo-dac-80-audio-isolation-transformer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from DataVideo. Captures the nuance of vocals and instruments.",
-  "description": "The Datavideo DAC-80 Audio Isolation Transformer is a studio microphone from DataVideo. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Audio isolation transformer from DataVideo. Removes hum and buzz caused by ground loops.",
+  "description": "The Datavideo DAC-80 Audio Isolation Transformer is an audio isolation transformer from DataVideo. Removes hum and buzz caused by ground loops. Sits in line between two pieces of audio gear.",
   "metaTitle": "Datavideo DAC-80 Audio Isolation Transformer",
-  "metaDescription": "Studio microphone from DataVideo. Captures the nuance of vocals and instruments. The Datavideo DAC-80 Audio Isolation Transformer is a studio microphone…",
+  "metaDescription": "Audio isolation transformer from DataVideo. Removes hum and buzz caused by ground loops. The Datavideo DAC-80 Audio Isolation Transformer is an audio…",
   "content": [
    {
     "h2": "Datavideo DAC-80 Audio Isolation Transformer Overview",
-    "body": "The Datavideo DAC-80 Audio Isolation Transformer is a studio microphone from DataVideo. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Datavideo DAC-80 Audio Isolation Transformer is an audio isolation transformer from DataVideo. Removes hum and buzz caused by ground loops. Sits in line between two pieces of audio gear."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Cleaner Audio",
+      "body": "Removes hum and buzz caused by ground loops."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "In-Line Use",
+      "body": "Sits in line between two pieces of audio gear."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For AV installs, studios and live production."
    }
   ],
   "images": [
@@ -46896,40 +46896,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser XSW-D XLR Base Set - Wireless System (No Microphone included)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Wireless Systems",
   "price": 452,
   "sku": "sennheiser-xsw-d-xlr-base-set-wireless-system-no-microphone-included",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments.",
-  "description": "The Sennheiser XSW-D XLR Base Set - Wireless System (No Microphone included) is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser XSW-D XLR Base Set - Wireless System (No Microphone included) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser XSW-D XLR Base Set - Wireless System",
-  "metaDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments. The Sennheiser XSW-D XLR Base Set - Wireless System (No Microphone…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser XSW-D XLR Base Set - Wireless System (No…",
   "content": [
    {
     "h2": "Sennheiser XSW-D XLR Base Set - Wireless System Overview",
-    "body": "The Sennheiser XSW-D XLR Base Set - Wireless System (No Microphone included) is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sennheiser XSW-D XLR Base Set - Wireless System (No Microphone included) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -46941,40 +46941,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser HSP Essential Omnidirectional Neckworn Microphone with 3.5mm Connector (Black)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Shotgun, Camera & Lavalier Mics",
   "price": 399,
   "sku": "sennheiser-hsp-essential-omnidirectional-neckworn-microphone-with-3-5mm-connector-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments.",
-  "description": "The Sennheiser HSP Essential Omnidirectional Neckworn Microphone with 3.5mm Connector (Black) is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
+  "description": "The Sennheiser HSP Essential Omnidirectional Neckworn Microphone with 3.5mm Connector (Black) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
   "metaTitle": "Sennheiser HSP Essential Omnidirectional Neckworn…",
-  "metaDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments. The Sennheiser HSP Essential Omnidirectional Neckworn Microphone with…",
+  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser HSP Essential Omnidirectional Neckworn Microphone with 3.5mm…",
   "content": [
    {
     "h2": "Sennheiser HSP Essential Omnidirectional Neckworn Microphone with 3.5mm Connector Overview",
-    "body": "The Sennheiser HSP Essential Omnidirectional Neckworn Microphone with 3.5mm Connector (Black) is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sennheiser HSP Essential Omnidirectional Neckworn Microphone with 3.5mm Connector (Black) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Clear Dialogue",
+      "body": "Better sound than a built-in camera mic."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Easy Mounting",
+      "body": "Camera, boom or clothing mounting, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact",
+      "body": "Easy to carry on shoots."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers, journalists and content creators."
    }
   ],
   "images": [
@@ -46986,40 +46986,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser MKE Essential Omnidirectional Microphone with 3.5mm Connector (Black)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Shotgun, Camera & Lavalier Mics",
   "price": 327,
   "sku": "sennheiser-mke-essential-omnidirectional-microphone-with-3-5mm-connector-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments.",
-  "description": "The Sennheiser MKE Essential Omnidirectional Microphone with 3.5mm Connector (Black) is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
+  "description": "The Sennheiser MKE Essential Omnidirectional Microphone with 3.5mm Connector (Black) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
   "metaTitle": "Sennheiser MKE Essential Omnidirectional Microphone with…",
-  "metaDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments. The Sennheiser MKE Essential Omnidirectional Microphone with 3.5mm…",
+  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser MKE Essential Omnidirectional Microphone with 3.5mm Connector…",
   "content": [
    {
     "h2": "Sennheiser MKE Essential Omnidirectional Microphone with 3.5mm Connector Overview",
-    "body": "The Sennheiser MKE Essential Omnidirectional Microphone with 3.5mm Connector (Black) is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sennheiser MKE Essential Omnidirectional Microphone with 3.5mm Connector (Black) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Clear Dialogue",
+      "body": "Better sound than a built-in camera mic."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Easy Mounting",
+      "body": "Camera, boom or clothing mounting, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact",
+      "body": "Easy to carry on shoots."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers, journalists and content creators."
    }
   ],
   "images": [
@@ -47030,41 +47030,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sennheiser-ew-iemg4-twin-b-twin-wireless-in-ear-monitoring-system-b-band-626-668",
   "name": "Sennheiser EW IEMG4-TWIN-B - Twin Wireless In-Ear Monitoring System (B Band 626 - 668 MHz)",
   "brand": "Sennheiser",
-  "category": "music-audio",
-  "subcategory": "Studio Monitors & Subwoofers",
+  "category": "dj-live-sound",
+  "subcategory": "In-Ear Monitoring",
   "price": 2146,
   "sku": "sennheiser-ew-iemg4-twin-b-twin-wireless-in-ear-monitoring-system-b-band-626-668-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio monitor from Sennheiser. Hear your mix as it really is.",
-  "description": "The Sennheiser EW IEMG4-TWIN-B - Twin Wireless In-Ear Monitoring System (B Band 626 - 668 MHz) is a studio monitor from Sennheiser. Hear your mix as it really is. Built-in amplification on powered models.",
+  "shortDescription": "In-ear monitoring product from Sennheiser. A clear personal mix on stage.",
+  "description": "The Sennheiser EW IEMG4-TWIN-B - Twin Wireless In-Ear Monitoring System (B Band 626 - 668 MHz) is an in-ear monitoring product from Sennheiser. A clear personal mix on stage. Lower stage volume than wedge monitors.",
   "metaTitle": "Sennheiser EW IEMG4-TWIN-B - Twin Wireless In-Ear…",
-  "metaDescription": "Studio monitor from Sennheiser. Hear your mix as it really is. The Sennheiser EW IEMG4-TWIN-B - Twin Wireless In-Ear Monitoring System (B Band 626 - 668…",
+  "metaDescription": "In-ear monitoring product from Sennheiser. A clear personal mix on stage. The Sennheiser EW IEMG4-TWIN-B - Twin Wireless In-Ear Monitoring System (B Band…",
   "content": [
    {
     "h2": "Sennheiser EW IEMG4-TWIN-B - Twin Wireless In-Ear Monitoring System Overview",
-    "body": "The Sennheiser EW IEMG4-TWIN-B - Twin Wireless In-Ear Monitoring System (B Band 626 - 668 MHz) is a studio monitor from Sennheiser. Hear your mix as it really is. Built-in amplification on powered models."
+    "body": "The Sennheiser EW IEMG4-TWIN-B - Twin Wireless In-Ear Monitoring System (B Band 626 - 668 MHz) is an in-ear monitoring product from Sennheiser. A clear personal mix on stage. Lower stage volume than wedge monitors."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Accurate Sound",
-      "body": "Hear your mix as it really is."
+      "h3": "Hear Yourself",
+      "body": "A clear personal mix on stage."
      },
      {
-      "h3": "Active Design",
-      "body": "Built-in amplification on powered models."
+      "h3": "Protect Your Hearing",
+      "body": "Lower stage volume than wedge monitors."
      },
      {
-      "h3": "Studio Ready",
-      "body": "Designed for near-field listening."
+      "h3": "Stage Ready",
+      "body": "Built for performance."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For mixing, music production and video editing."
+    "body": "For singers, musicians and worship teams."
    }
   ],
   "images": [
@@ -47166,40 +47166,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Chiayo 16 Ch Handheld Mic 650Mhz SQ5116-6",
   "brand": "Chiayo",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 293,
   "sku": "chiayo-16-ch-handheld-mic-650mhz-sq5116-6",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Chiayo. Focuses on close sources and ignores reflections.",
-  "description": "The Chiayo 16 Ch Handheld Mic 650Mhz SQ5116-6 is a dynamic microphone from Chiayo. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Chiayo. Record without cables between talent and camera.",
+  "description": "The Chiayo 16 Ch Handheld Mic 650Mhz SQ5116-6 is a wireless microphone system from Chiayo. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Chiayo 16 Ch Handheld Mic 650Mhz SQ5116-6",
-  "metaDescription": "Dynamic microphone from Chiayo. Focuses on close sources and ignores reflections. The Chiayo 16 Ch Handheld Mic 650Mhz SQ5116-6 is a dynamic microphone from…",
+  "metaDescription": "Wireless microphone system from Chiayo. Record without cables between talent and camera. The Chiayo 16 Ch Handheld Mic 650Mhz SQ5116-6 is a wireless…",
   "content": [
    {
     "h2": "Chiayo 16 Ch Handheld Mic 650Mhz SQ5116-6 Overview",
-    "body": "The Chiayo 16 Ch Handheld Mic 650Mhz SQ5116-6 is a dynamic microphone from Chiayo. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Chiayo 16 Ch Handheld Mic 650Mhz SQ5116-6 is a wireless microphone system from Chiayo. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -47210,41 +47210,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "aja-12gm-12g-sdi-to-from-sdi-muxer-demuxer-2",
   "name": "AJA 12GM 12G-SDI to/from SDI Muxer/DeMuxer",
   "brand": "AJA",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "audio-visual",
+  "subcategory": "Converters & Mini Converters",
   "price": 2219,
   "sku": "aja-12gm-12g-sdi-to-from-sdi-muxer-demuxer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from AJA. Captures the nuance of vocals and instruments.",
-  "description": "The AJA 12GM 12G-SDI to/from SDI Muxer/DeMuxer is a studio microphone from AJA. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Video converter from AJA. Converts between the signals listed in the product name.",
+  "description": "The AJA 12GM 12G-SDI to/from SDI Muxer/DeMuxer is a video converter from AJA. Converts between the signals listed in the product name. Made for broadcast, AV and live production.",
   "metaTitle": "AJA 12GM 12G-SDI to/from SDI Muxer/DeMuxer",
-  "metaDescription": "Studio microphone from AJA. Captures the nuance of vocals and instruments. The AJA 12GM 12G-SDI to/from SDI Muxer/DeMuxer is a studio microphone from AJA.…",
+  "metaDescription": "Video converter from AJA. Converts between the signals listed in the product name. The AJA 12GM 12G-SDI to/from SDI Muxer/DeMuxer is a video converter from…",
   "content": [
    {
     "h2": "AJA 12GM 12G-SDI to/from SDI Muxer/DeMuxer Overview",
-    "body": "The AJA 12GM 12G-SDI to/from SDI Muxer/DeMuxer is a studio microphone from AJA. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The AJA 12GM 12G-SDI to/from SDI Muxer/DeMuxer is a video converter from AJA. Converts between the signals listed in the product name. Made for broadcast, AV and live production."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Signal Conversion",
+      "body": "Converts between the signals listed in the product name."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Production Ready",
+      "body": "Made for broadcast, AV and live production."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For broadcast crews, AV installers and live events."
    }
   ],
   "images": [
@@ -47256,40 +47256,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser XSW 1-825 Dual-A Set with Two 825 Handheld Microphones (A: 548 to 572 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 797,
   "sku": "sennheiser-xsw-1-825-dual-a-set-with-two-825-handheld-microphones-a-548-to-572-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
-  "description": "The Sennheiser XSW 1-825 Dual-A Set with Two 825 Handheld Microphones (A: 548 to 572 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser XSW 1-825 Dual-A Set with Two 825 Handheld Microphones (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser XSW 1-825 Dual-A Set with Two 825 Handheld…",
-  "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser XSW 1-825 Dual-A Set with Two 825 Handheld Microphones…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser XSW 1-825 Dual-A Set with Two 825 Handheld…",
   "content": [
    {
     "h2": "Sennheiser XSW 1-825 Dual-A Set with Two 825 Handheld Microphones Overview",
-    "body": "The Sennheiser XSW 1-825 Dual-A Set with Two 825 Handheld Microphones (A: 548 to 572 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Sennheiser XSW 1-825 Dual-A Set with Two 825 Handheld Microphones (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -47391,40 +47391,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser MZH3062 Blk Double Section Gooseneck Mount for ME34, ME35 and ME36 Microphone Capsules (60cm)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 398,
   "sku": "sennheiser-mzh3062-blk-double-section-gooseneck-mount-for-me34-me35-and-me36-microphone-capsules60cm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments.",
-  "description": "The Sennheiser MZH3062 Blk Double Section Gooseneck Mount for ME34, ME35 and ME36 Microphone Capsules (60cm) is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from Sennheiser. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Sennheiser MZH3062 Blk Double Section Gooseneck Mount for ME34, ME35 and ME36 Microphone Capsules (60cm) is a studio accessory from Sennheiser. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Sennheiser MZH3062 Blk Double Section Gooseneck Mount for…",
-  "metaDescription": "Studio microphone from Sennheiser. Captures the nuance of vocals and instruments. The Sennheiser MZH3062 Blk Double Section Gooseneck Mount for ME34, ME35…",
+  "metaDescription": "Studio accessory from Sennheiser. Positions mics and speakers or treats the room for better sound. The Sennheiser MZH3062 Blk Double Section Gooseneck Mount…",
   "content": [
    {
     "h2": "Sennheiser MZH3062 Blk Double Section Gooseneck Mount for ME34, ME35 and ME36 Microphone Capsules Overview",
-    "body": "The Sennheiser MZH3062 Blk Double Section Gooseneck Mount for ME34, ME35 and ME36 Microphone Capsules (60cm) is a studio microphone from Sennheiser. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sennheiser MZH3062 Blk Double Section Gooseneck Mount for ME34, ME35 and ME36 Microphone Capsules (60cm) is a studio accessory from Sennheiser. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -47481,40 +47481,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser AVX-MKE2 SET Digital Camera-Mount Wireless Omni Lavalier Microphone System",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 1329,
   "sku": "sennheiser-avx-mke2-set-digital-camera-mount-wireless-omni-lavalier-microphone-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
-  "description": "The Sennheiser AVX-MKE2 SET Digital Camera-Mount Wireless Omni Lavalier Microphone System is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser AVX-MKE2 SET Digital Camera-Mount Wireless Omni Lavalier Microphone System is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser AVX-MKE2 SET Digital Camera-Mount Wireless Omni…",
-  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser AVX-MKE2 SET Digital Camera-Mount Wireless Omni Lavalier…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser AVX-MKE2 SET Digital Camera-Mount Wireless Omni…",
   "content": [
    {
     "h2": "Sennheiser AVX-MKE2 SET Digital Camera-Mount Wireless Omni Lavalier Microphone System Overview",
-    "body": "The Sennheiser AVX-MKE2 SET Digital Camera-Mount Wireless Omni Lavalier Microphone System is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Sennheiser AVX-MKE2 SET Digital Camera-Mount Wireless Omni Lavalier Microphone System is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -47570,41 +47570,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "chiayo-coach-400-40-watt-portable-pa-system",
   "name": "Chiayo Coach 400 - 40 Watt Portable PA System",
   "brand": "Chiayo",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "dj-live-sound",
+  "subcategory": "Column & Portable PA",
   "price": 531,
   "sku": "chiayo-coach-400-40-watt-portable-pa-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Chiayo. Captures the nuance of vocals and instruments. 40 W output.",
-  "description": "The Chiayo Coach 400 - 40 Watt Portable PA System is a studio microphone from Chiayo. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 40 W output.",
+  "shortDescription": "Portable PA system from Chiayo. All-in-one sound that sets up in minutes. 40 W output.",
+  "description": "The Chiayo Coach 400 - 40 Watt Portable PA System is a portable PA system from Chiayo. All-in-one sound that sets up in minutes. Even sound for small to medium audiences. Key details from the model name: 40 W output.",
   "metaTitle": "Chiayo Coach 400 - 40 Watt Portable PA System",
-  "metaDescription": "Studio microphone from Chiayo. Captures the nuance of vocals and instruments. 40 W output. The Chiayo Coach 400 - 40 Watt Portable PA System is a studio…",
+  "metaDescription": "Portable PA system from Chiayo. All-in-one sound that sets up in minutes. 40 W output. The Chiayo Coach 400 - 40 Watt Portable PA System is a portable PA…",
   "content": [
    {
     "h2": "Chiayo Coach 400 - 40 Watt Portable PA System Overview",
-    "body": "The Chiayo Coach 400 - 40 Watt Portable PA System is a studio microphone from Chiayo. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 40 W output."
+    "body": "The Chiayo Coach 400 - 40 Watt Portable PA System is a portable PA system from Chiayo. All-in-one sound that sets up in minutes. Even sound for small to medium audiences. Key details from the model name: 40 W output."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Fast Setup",
+      "body": "All-in-one sound that sets up in minutes."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Wide Coverage",
+      "body": "Even sound for small to medium audiences."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Built-In Mixing",
+      "body": "Inputs for mics and instruments on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For solo performers, presenters, DJs and functions."
    }
   ],
   "images": [
@@ -47661,40 +47661,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Presonus TubePre V2 - Tube Microphone Preamplifier",
   "brand": "Presonus",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 284,
   "sku": "presonus-tubepre-v2-tube-microphone-preamplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Presonus. Captures the nuance of vocals and instruments. Tube Microphone Preamplifier finish.",
-  "description": "The Presonus TubePre V2 - Tube Microphone Preamplifier is a studio microphone from Presonus. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: Tube Microphone Preamplifier finish.",
+  "shortDescription": "Studio processor from Presonus. Shapes and controls your sound at the recording stage. Tube Microphone Preamplifier finish.",
+  "description": "The Presonus TubePre V2 - Tube Microphone Preamplifier is a studio processor from Presonus. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs. Key details from the model name: Tube Microphone Preamplifier finish.",
   "metaTitle": "Presonus TubePre V2 - Tube Microphone Preamplifier",
-  "metaDescription": "Studio microphone from Presonus. Captures the nuance of vocals and instruments. Tube Microphone Preamplifier finish. The Presonus TubePre V2 - Tube…",
+  "metaDescription": "Studio processor from Presonus. Shapes and controls your sound at the recording stage. Tube Microphone Preamplifier finish.",
   "content": [
    {
     "h2": "Presonus TubePre V2 - Tube Microphone Preamplifier Overview",
-    "body": "The Presonus TubePre V2 - Tube Microphone Preamplifier is a studio microphone from Presonus. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: Tube Microphone Preamplifier finish."
+    "body": "The Presonus TubePre V2 - Tube Microphone Preamplifier is a studio processor from Presonus. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs. Key details from the model name: Tube Microphone Preamplifier finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -47706,40 +47706,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "K&M 21338 Distance Rod with Hand Crank (104cm to 160cm)",
   "brand": "K&M",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 434,
   "sku": "k-m-21338-distance-rod-with-hand-crank-104cm-to-160cm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments.",
-  "description": "The K&M 21338 Distance Rod with Hand Crank (104cm to 160cm) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound.",
+  "description": "The K&M 21338 Distance Rod with Hand Crank (104cm to 160cm) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "K&M 21338 Distance Rod with Hand Crank (104cm to 160cm)",
-  "metaDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments. The K&M 21338 Distance Rod with Hand Crank (104cm to 160cm) is a studio…",
+  "metaDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound. The K&M 21338 Distance Rod with Hand Crank (104cm to 160cm) is a…",
   "content": [
    {
     "h2": "K&M 21338 Distance Rod with Hand Crank Overview",
-    "body": "The K&M 21338 Distance Rod with Hand Crank (104cm to 160cm) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The K&M 21338 Distance Rod with Hand Crank (104cm to 160cm) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -47751,40 +47751,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "K&M 18866 Support Arm Set B with Tilt for Spider Pro (Black)",
   "brand": "K&M",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 205,
   "sku": "k-m-18866-support-arm-set-b-with-tilt-for-spider-pro-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments.",
-  "description": "The K&M 18866 Support Arm Set B with Tilt for Spider Pro (Black) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound.",
+  "description": "The K&M 18866 Support Arm Set B with Tilt for Spider Pro (Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "K&M 18866 Support Arm Set B with Tilt for Spider Pro (Black)",
-  "metaDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments. The K&M 18866 Support Arm Set B with Tilt for Spider Pro (Black) is a studio…",
+  "metaDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound. The K&M 18866 Support Arm Set B with Tilt for Spider Pro (Black)…",
   "content": [
    {
     "h2": "K&M 18866 Support Arm Set B with Tilt for Spider Pro Overview",
-    "body": "The K&M 18866 Support Arm Set B with Tilt for Spider Pro (Black) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The K&M 18866 Support Arm Set B with Tilt for Spider Pro (Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -47841,40 +47841,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Behringer Composer Pro-XL MDX2600 V2 2-Channel Expander/Gate/Compressor",
   "brand": "Behringer",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Preamps & Outboard",
   "price": 265,
   "sku": "behringer-composer-pro-xl-mdx2600-v2-2-channel-expander-gate-compressor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Behringer. Captures the nuance of vocals and instruments.",
-  "description": "The Behringer Composer Pro-XL MDX2600 V2 2-Channel Expander/Gate/Compressor is a studio microphone from Behringer. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio processor from Behringer. Shapes and controls your sound at the recording stage.",
+  "description": "The Behringer Composer Pro-XL MDX2600 V2 2-Channel Expander/Gate/Compressor is a studio processor from Behringer. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs.",
   "metaTitle": "Behringer Composer Pro-XL MDX2600 V2 2-Channel…",
-  "metaDescription": "Studio microphone from Behringer. Captures the nuance of vocals and instruments. The Behringer Composer Pro-XL MDX2600 V2 2-Channel Expander/Gate/Compressor…",
+  "metaDescription": "Studio processor from Behringer. Shapes and controls your sound at the recording stage. The Behringer Composer Pro-XL MDX2600 V2 2-Channel…",
   "content": [
    {
     "h2": "Behringer Composer Pro-XL MDX2600 V2 2-Channel Expander/Gate/Compressor Overview",
-    "body": "The Behringer Composer Pro-XL MDX2600 V2 2-Channel Expander/Gate/Compressor is a studio microphone from Behringer. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Behringer Composer Pro-XL MDX2600 V2 2-Channel Expander/Gate/Compressor is a studio processor from Behringer. Shapes and controls your sound at the recording stage. Studio-standard inputs and outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Studio Character",
+      "body": "Shapes and controls your sound at the recording stage."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Pro Connections",
+      "body": "Studio-standard inputs and outputs."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Quality Build",
+      "body": "Built for professional use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For studios and engineers."
    }
   ],
   "images": [
@@ -47931,40 +47931,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "PreSonus ERIS 4.5BT 2nd Gen 4\" Active Bluetooth Media Reference Monitors (Pair)",
   "brand": "Presonus",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 341,
   "sku": "presonus-eris-4-5bt-2nd-gen-4-active-bluetooth-media-reference-monitors-pair",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Presonus. Captures the nuance of vocals and instruments. 4-inch size.",
-  "description": "The PreSonus ERIS 4.5BT 2nd Gen 4\" Active Bluetooth Media Reference Monitors (Pair) is a studio microphone from Presonus. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 4-inch size.",
+  "shortDescription": "Studio monitor from Presonus. Hear your mix as it really is. 4-inch size.",
+  "description": "The PreSonus ERIS 4.5BT 2nd Gen 4\" Active Bluetooth Media Reference Monitors (Pair) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 4-inch size.",
   "metaTitle": "PreSonus ERIS 4.5BT 2nd Gen 4\" Active Bluetooth Media…",
-  "metaDescription": "Studio microphone from Presonus. Captures the nuance of vocals and instruments. 4-inch size. The PreSonus ERIS 4.5BT 2nd Gen 4\" Active Bluetooth Media…",
+  "metaDescription": "Studio monitor from Presonus. Hear your mix as it really is. 4-inch size. The PreSonus ERIS 4.5BT 2nd Gen 4\" Active Bluetooth Media Reference Monitors…",
   "content": [
    {
     "h2": "PreSonus ERIS 4.5BT 2nd Gen 4\" Active Bluetooth Media Reference Monitors Overview",
-    "body": "The PreSonus ERIS 4.5BT 2nd Gen 4\" Active Bluetooth Media Reference Monitors (Pair) is a studio microphone from Presonus. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 4-inch size."
+    "body": "The PreSonus ERIS 4.5BT 2nd Gen 4\" Active Bluetooth Media Reference Monitors (Pair) is a studio monitor from Presonus. Hear your mix as it really is. Built-in amplification on powered models. Key details from the model name: 4-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Accurate Sound",
+      "body": "Hear your mix as it really is."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Active Design",
+      "body": "Built-in amplification on powered models."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Studio Ready",
+      "body": "Designed for near-field listening."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For mixing, music production and video editing."
    }
   ],
   "images": [
@@ -48111,40 +48111,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Shure GLXD24R+ Dual-Band Wireless Vocal Rack System with SM58 Microphone",
   "brand": "Shure",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 1243,
   "sku": "shure-glxd24r-dual-band-wireless-vocal-rack-system-with-sm58-microphone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections.",
-  "description": "The Shure GLXD24R+ Dual-Band Wireless Vocal Rack System with SM58 Microphone is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Shure. Record without cables between talent and camera.",
+  "description": "The Shure GLXD24R+ Dual-Band Wireless Vocal Rack System with SM58 Microphone is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Shure GLXD24R+ Dual-Band Wireless Vocal Rack System with…",
-  "metaDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections. The Shure GLXD24R+ Dual-Band Wireless Vocal Rack System with SM58…",
+  "metaDescription": "Wireless microphone system from Shure. Record without cables between talent and camera. The Shure GLXD24R+ Dual-Band Wireless Vocal Rack System with SM58…",
   "content": [
    {
     "h2": "Shure GLXD24R+ Dual-Band Wireless Vocal Rack System with SM58 Microphone Overview",
-    "body": "The Shure GLXD24R+ Dual-Band Wireless Vocal Rack System with SM58 Microphone is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Shure GLXD24R+ Dual-Band Wireless Vocal Rack System with SM58 Microphone is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -48155,41 +48155,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "presonus-faderport-16-advanced-daw-control",
   "name": "Presonus FaderPort 16 - Advanced DAW Control",
   "brand": "Presonus",
-  "category": "music-audio",
-  "subcategory": "Studio Furniture & Accessories",
+  "category": "keys-synths",
+  "subcategory": "MIDI Controllers",
   "price": 1649,
   "sku": "presonus-faderport-16-advanced-daw-control",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. Advanced DAW Control finish.",
-  "description": "The Presonus FaderPort 16 - Advanced DAW Control is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Advanced DAW Control finish.",
+  "shortDescription": "MIDI controller from Presonus. Play and control your DAW and virtual instruments. Advanced DAW Control finish.",
+  "description": "The Presonus FaderPort 16 - Advanced DAW Control is an MIDI controller from Presonus. Play and control your DAW and virtual instruments. USB connection to a computer. Key details from the model name: Advanced DAW Control finish.",
   "metaTitle": "Presonus FaderPort 16 - Advanced DAW Control",
-  "metaDescription": "Studio accessory from Presonus. Supports an efficient recording or production workflow. Advanced DAW Control finish. The Presonus FaderPort 16 - Advanced…",
+  "metaDescription": "MIDI controller from Presonus. Play and control your DAW and virtual instruments. Advanced DAW Control finish. The Presonus FaderPort 16 - Advanced DAW…",
   "content": [
    {
     "h2": "Presonus FaderPort 16 - Advanced DAW Control Overview",
-    "body": "The Presonus FaderPort 16 - Advanced DAW Control is a studio accessory from Presonus. Supports an efficient recording or production workflow. Solves an everyday studio need. Key details from the model name: Advanced DAW Control finish."
+    "body": "The Presonus FaderPort 16 - Advanced DAW Control is an MIDI controller from Presonus. Play and control your DAW and virtual instruments. USB connection to a computer. Key details from the model name: Advanced DAW Control finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Studio Essential",
-      "body": "Supports an efficient recording or production workflow."
+      "h3": "Control Your Software",
+      "body": "Play and control your DAW and virtual instruments."
      },
      {
-      "h3": "Practical",
-      "body": "Solves an everyday studio need."
+      "h3": "Plug and Play",
+      "body": "USB connection to a computer."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Hands-On Workflow",
+      "body": "Keys, pads or knobs for faster production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, producers and musicians."
+    "body": "For home studios, producers and live performers."
    }
   ],
   "images": [
@@ -48200,41 +48200,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "rode-7-port-multi-adapter-hub-with-charging-and-sd-slots",
   "name": "RODE 7-Port Multi-Adapter Hub with Charging and SD Slots",
   "brand": "RODE",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "cables-connectors",
+  "subcategory": "Adapters & Connectors",
   "price": 198,
   "sku": "rode-7-port-multi-adapter-hub-with-charging-and-sd-slots",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments.",
-  "description": "The RODE 7-Port Multi-Adapter Hub with Charging and SD Slots is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Adapter from RODE. Bridges different connectors and mounts.",
+  "description": "The RODE 7-Port Multi-Adapter Hub with Charging and SD Slots is an adapter from RODE. Bridges different connectors and mounts. Connections as listed in the product name.",
   "metaTitle": "RODE 7-Port Multi-Adapter Hub with Charging and SD Slots",
-  "metaDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments. The RODE 7-Port Multi-Adapter Hub with Charging and SD Slots is a studio…",
+  "metaDescription": "Adapter from RODE. Bridges different connectors and mounts. The RODE 7-Port Multi-Adapter Hub with Charging and SD Slots is an adapter from RODE. Bridges…",
   "content": [
    {
     "h2": "RODE 7-Port Multi-Adapter Hub with Charging and SD Slots Overview",
-    "body": "The RODE 7-Port Multi-Adapter Hub with Charging and SD Slots is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The RODE 7-Port Multi-Adapter Hub with Charging and SD Slots is an adapter from RODE. Bridges different connectors and mounts. Connections as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Connect Anything",
+      "body": "Bridges different connectors and mounts."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Fit as Listed",
+      "body": "Connections as listed in the product name."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact",
+      "body": "Small enough to keep in any kit."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For crews and engineers."
    }
   ],
   "images": [
@@ -48245,41 +48245,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "sennheiser-hmd-300-s-single-ear-over-ear-broadcast-headset-with-dynamic-micropho",
   "name": "Sennheiser HMD 300 S Single-Ear Over-Ear Broadcast Headset with Dynamic Microphone (No Cable)",
   "brand": "Sennheiser",
-  "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "category": "radio-security",
+  "subcategory": "Headsets & Accessories",
   "price": 379,
   "sku": "sennheiser-hmd-300-s-single-ear-over-ear-broadcast-headset-with-dynamic-microphone-no-cable",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic.",
-  "description": "The Sennheiser HMD 300 S Single-Ear Over-Ear Broadcast Headset with Dynamic Microphone (No Cable) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Headset from Sennheiser. Focused voice pickup.",
+  "description": "The Sennheiser HMD 300 S Single-Ear Over-Ear Broadcast Headset with Dynamic Microphone (No Cable) is a headset from Sennheiser. Focused voice pickup. Designed for long shifts.",
   "metaTitle": "Sennheiser HMD 300 S Single-Ear Over-Ear Broadcast Headset…",
-  "metaDescription": "Video microphone from Sennheiser. Better sound than a built-in camera mic. The Sennheiser HMD 300 S Single-Ear Over-Ear Broadcast Headset with Dynamic…",
+  "metaDescription": "Headset from Sennheiser. Focused voice pickup. The Sennheiser HMD 300 S Single-Ear Over-Ear Broadcast Headset with Dynamic Microphone (No Cable) is a…",
   "content": [
    {
     "h2": "Sennheiser HMD 300 S Single-Ear Over-Ear Broadcast Headset with Dynamic Microphone Overview",
-    "body": "The Sennheiser HMD 300 S Single-Ear Over-Ear Broadcast Headset with Dynamic Microphone (No Cable) is a video microphone from Sennheiser. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Sennheiser HMD 300 S Single-Ear Over-Ear Broadcast Headset with Dynamic Microphone (No Cable) is a headset from Sennheiser. Focused voice pickup. Designed for long shifts."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Clear Communication",
+      "body": "Focused voice pickup."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Comfortable",
+      "body": "Designed for long shifts."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For broadcast, events and communications."
    }
   ],
   "images": [
@@ -48291,40 +48291,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (S1-7: 606.2 to 662 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 399,
   "sku": "sennheiser-ew-d-skm-s-digital-wireless-handheld-transmitter-with-mute-switch-no-mic-capsule-s1-7-606-2-to-662-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
-  "description": "The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (S1-7: 606.2 to 662 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (S1-7: 606.2 to 662 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser EW-D SKM-S Digital Wireless Handheld…",
-  "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter…",
   "content": [
    {
     "h2": "Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule Overview",
-    "body": "The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (S1-7: 606.2 to 662 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Sennheiser EW-D SKM-S Digital Wireless Handheld Transmitter with Mute Switch, No Mic Capsule (S1-7: 606.2 to 662 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -48336,40 +48336,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser Evolution Wireless Digital EW-DP 835 Handheld Microphone Set (R4-9: 552 - 607.8 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 921,
   "sku": "sennheiser-evolution-wireless-digital-ew-dp-835-handheld-microphone-set-r4-9-552-607-8-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
-  "description": "The Sennheiser Evolution Wireless Digital EW-DP 835 Handheld Microphone Set (R4-9: 552 - 607.8 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser Evolution Wireless Digital EW-DP 835 Handheld Microphone Set (R4-9: 552 - 607.8 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser Evolution Wireless Digital EW-DP 835 Handheld…",
-  "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser Evolution Wireless Digital EW-DP 835 Handheld…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser Evolution Wireless Digital EW-DP 835 Handheld…",
   "content": [
    {
     "h2": "Sennheiser Evolution Wireless Digital EW-DP 835 Handheld Microphone Set Overview",
-    "body": "The Sennheiser Evolution Wireless Digital EW-DP 835 Handheld Microphone Set (R4-9: 552 - 607.8 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Sennheiser Evolution Wireless Digital EW-DP 835 Handheld Microphone Set (R4-9: 552 - 607.8 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -48381,40 +48381,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Mountson Ceiling Mount for Sonos Era 100 / Era 300",
   "brand": "Mountson",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 218,
   "sku": "mountson-ceiling-mount-for-sonos-era-100-era-300",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Mountson. Captures the nuance of vocals and instruments.",
-  "description": "The Mountson Ceiling Mount for Sonos Era 100 / Era 300 is a studio microphone from Mountson. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from Mountson. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Mountson Ceiling Mount for Sonos Era 100 / Era 300 is a studio accessory from Mountson. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Mountson Ceiling Mount for Sonos Era 100 / Era 300",
-  "metaDescription": "Studio microphone from Mountson. Captures the nuance of vocals and instruments. The Mountson Ceiling Mount for Sonos Era 100 / Era 300 is a studio…",
+  "metaDescription": "Studio accessory from Mountson. Positions mics and speakers or treats the room for better sound. The Mountson Ceiling Mount for Sonos Era 100 / Era 300 is a…",
   "content": [
    {
     "h2": "Mountson Ceiling Mount for Sonos Era 100 / Era 300 Overview",
-    "body": "The Mountson Ceiling Mount for Sonos Era 100 / Era 300 is a studio microphone from Mountson. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Mountson Ceiling Mount for Sonos Era 100 / Era 300 is a studio accessory from Mountson. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -48606,40 +48606,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sonos Era 100 Pro Surface Mount (Pair) - White",
   "brand": "Sonos",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 247,
   "sku": "sonos-era-100-pro-surface-mount-pair-white",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sonos. Captures the nuance of vocals and instruments. White finish.",
-  "description": "The Sonos Era 100 Pro Surface Mount (Pair) - White is a studio microphone from Sonos. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: White finish.",
+  "shortDescription": "Studio accessory from Sonos. Positions mics and speakers or treats the room for better sound. White finish.",
+  "description": "The Sonos Era 100 Pro Surface Mount (Pair) - White is a studio accessory from Sonos. Positions mics and speakers or treats the room for better sound. Built for regular use. Key details from the model name: White finish.",
   "metaTitle": "Sonos Era 100 Pro Surface Mount (Pair) - White",
-  "metaDescription": "Studio microphone from Sonos. Captures the nuance of vocals and instruments. White finish. The Sonos Era 100 Pro Surface Mount (Pair) - White is a studio…",
+  "metaDescription": "Studio accessory from Sonos. Positions mics and speakers or treats the room for better sound. White finish. The Sonos Era 100 Pro Surface Mount (Pair) -…",
   "content": [
    {
     "h2": "Sonos Era 100 Pro Surface Mount (Pair) - White Overview",
-    "body": "The Sonos Era 100 Pro Surface Mount (Pair) - White is a studio microphone from Sonos. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: White finish."
+    "body": "The Sonos Era 100 Pro Surface Mount (Pair) - White is a studio accessory from Sonos. Positions mics and speakers or treats the room for better sound. Built for regular use. Key details from the model name: White finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -48695,41 +48695,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "shure-sb900c-lithium-ion-rechargeable-battery",
   "name": "Shure SB900C Lithium-Ion Rechargeable Battery",
   "brand": "Shure",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "video",
+  "subcategory": "Batteries & Power",
   "price": 251,
   "sku": "shure-sb900c-lithium-ion-rechargeable-battery",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Shure. Captures the nuance of vocals and instruments.",
-  "description": "The Shure SB900C Lithium-Ion Rechargeable Battery is a studio microphone from Shure. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Battery and power product from Shure. Powers cameras, lights or monitors on location.",
+  "description": "The Shure SB900C Lithium-Ion Rechargeable Battery is a battery and power product from Shure. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
   "metaTitle": "Shure SB900C Lithium-Ion Rechargeable Battery",
-  "metaDescription": "Studio microphone from Shure. Captures the nuance of vocals and instruments. The Shure SB900C Lithium-Ion Rechargeable Battery is a studio microphone from…",
+  "metaDescription": "Battery and power product from Shure. Powers cameras, lights or monitors on location. The Shure SB900C Lithium-Ion Rechargeable Battery is a battery and…",
   "content": [
    {
     "h2": "Shure SB900C Lithium-Ion Rechargeable Battery Overview",
-    "body": "The Shure SB900C Lithium-Ion Rechargeable Battery is a studio microphone from Shure. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Shure SB900C Lithium-Ion Rechargeable Battery is a battery and power product from Shure. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Keep Shooting",
+      "body": "Powers cameras, lights or monitors on location."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Fit as Listed",
+      "body": "Designed for the mount or device listed in the product name."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Reliable",
+      "body": "Built for professional crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For film crews, photographers and content creators."
    }
   ],
   "images": [
@@ -48741,40 +48741,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sonos Era 100 (Black)",
   "brand": "Sonos",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Studio Monitors & Subwoofers",
   "price": 303,
   "sku": "sonos-move-2-black-1",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Sonos. Captures the nuance of vocals and instruments.",
-  "description": "The Sonos Era 100 (Black) is a studio microphone from Sonos. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Wireless speaker from Sonos. Streams music around your home or studio.",
+  "description": "The Sonos Era 100 (Black) is a wireless speaker from Sonos. Streams music around your home or studio. Built-in amplification, so no separate amp is needed.",
   "metaTitle": "Sonos Era 100 (Black)",
-  "metaDescription": "Studio microphone from Sonos. Captures the nuance of vocals and instruments. The Sonos Era 100 (Black) is a studio microphone from Sonos. Captures the…",
+  "metaDescription": "Wireless speaker from Sonos. Streams music around your home or studio. The Sonos Era 100 (Black) is a wireless speaker from Sonos. Streams music around your…",
   "content": [
    {
     "h2": "Sonos Era 100 Overview",
-    "body": "The Sonos Era 100 (Black) is a studio microphone from Sonos. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Sonos Era 100 (Black) is a wireless speaker from Sonos. Streams music around your home or studio. Built-in amplification, so no separate amp is needed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Wireless Listening",
+      "body": "Streams music around your home or studio."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "All-in-One",
+      "body": "Built-in amplification, so no separate amp is needed."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For homes, offices and studios."
    }
   ],
   "images": [
@@ -48876,40 +48876,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Shure SLXD2/SM58 Digital Handheld Wireless Microphone Transmitter with SM58 Capsule (L51: 632-696MHz)",
   "brand": "Shure",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 616,
   "sku": "shure-slxd2-sm58-digital-handheld-wireless-microphone-transmitter-with-sm58-capsule-l51-632-696mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections.",
-  "description": "The Shure SLXD2/SM58 Digital Handheld Wireless Microphone Transmitter with SM58 Capsule (L51: 632-696MHz) is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Shure. Record without cables between talent and camera.",
+  "description": "The Shure SLXD2/SM58 Digital Handheld Wireless Microphone Transmitter with SM58 Capsule (L51: 632-696MHz) is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Shure SLXD2/SM58 Digital Handheld Wireless Microphone…",
-  "metaDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections. The Shure SLXD2/SM58 Digital Handheld Wireless Microphone Transmitter with…",
+  "metaDescription": "Wireless microphone system from Shure. Record without cables between talent and camera. The Shure SLXD2/SM58 Digital Handheld Wireless Microphone…",
   "content": [
    {
     "h2": "Shure SLXD2/SM58 Digital Handheld Wireless Microphone Transmitter with SM58 Capsule Overview",
-    "body": "The Shure SLXD2/SM58 Digital Handheld Wireless Microphone Transmitter with SM58 Capsule (L51: 632-696MHz) is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Shure SLXD2/SM58 Digital Handheld Wireless Microphone Transmitter with SM58 Capsule (L51: 632-696MHz) is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -48921,40 +48921,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Audio-Technica Consumer ATH-M50xBT2 Wireless Over-Ear Headphones (Black)",
   "brand": "Audio Technica",
   "category": "music-audio",
-  "subcategory": "Wireless Systems",
+  "subcategory": "Studio Headphones",
   "price": 331,
   "sku": "audio-technica-consumer-ath-m50xbt2-wireless-over-ear-headphones-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wireless audio system from Audio Technica. Move freely without cables.",
-  "description": "The Audio-Technica Consumer ATH-M50xBT2 Wireless Over-Ear Headphones (Black) is a wireless audio system from Audio Technica. Move freely without cables. Stable digital or UHF transmission, depending on model.",
+  "shortDescription": "Pair of headphones from Audio Technica. Hear the detail for recording and mixing.",
+  "description": "The Audio-Technica Consumer ATH-M50xBT2 Wireless Over-Ear Headphones (Black) is a pair of headphones from Audio Technica. Hear the detail for recording and mixing. Designed for long sessions.",
   "metaTitle": "Audio-Technica Consumer ATH-M50xBT2 Wireless Over-Ear…",
-  "metaDescription": "Wireless audio system from Audio Technica. Move freely without cables. The Audio-Technica Consumer ATH-M50xBT2 Wireless Over-Ear Headphones (Black) is a…",
+  "metaDescription": "Pair of headphones from Audio Technica. Hear the detail for recording and mixing. The Audio-Technica Consumer ATH-M50xBT2 Wireless Over-Ear Headphones…",
   "content": [
    {
     "h2": "Audio-Technica Consumer ATH-M50xBT2 Wireless Over-Ear Headphones Overview",
-    "body": "The Audio-Technica Consumer ATH-M50xBT2 Wireless Over-Ear Headphones (Black) is a wireless audio system from Audio Technica. Move freely without cables. Stable digital or UHF transmission, depending on model."
+    "body": "The Audio-Technica Consumer ATH-M50xBT2 Wireless Over-Ear Headphones (Black) is a pair of headphones from Audio Technica. Hear the detail for recording and mixing. Designed for long sessions."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Wireless Freedom",
-      "body": "Move freely without cables."
+      "h3": "Detailed Monitoring",
+      "body": "Hear the detail for recording and mixing."
      },
      {
-      "h3": "Reliable Link",
-      "body": "Stable digital or UHF transmission, depending on model."
+      "h3": "Comfortable Fit",
+      "body": "Designed for long sessions."
      },
      {
-      "h3": "Professional Use",
-      "body": "Built for stage, broadcast and film."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For presenters, performers and film crews."
+    "body": "For recording, mixing, DJing and listening."
    }
   ],
   "images": [
@@ -48966,40 +48966,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Shure BLX2/PG58 Handheld Wireless Microphone Transmitter with PG58 Capsule (K14: 614 to 638 MHz)",
   "brand": "Shure",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 379,
   "sku": "shure-blx2-pg58-handheld-wireless-microphone-transmitter-with-pg58-capsule-k14-614-to-638-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections.",
-  "description": "The Shure BLX2/PG58 Handheld Wireless Microphone Transmitter with PG58 Capsule (K14: 614 to 638 MHz) is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Shure. Record without cables between talent and camera.",
+  "description": "The Shure BLX2/PG58 Handheld Wireless Microphone Transmitter with PG58 Capsule (K14: 614 to 638 MHz) is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Shure BLX2/PG58 Handheld Wireless Microphone Transmitter…",
-  "metaDescription": "Dynamic microphone from Shure. Focuses on close sources and ignores reflections. The Shure BLX2/PG58 Handheld Wireless Microphone Transmitter with PG58…",
+  "metaDescription": "Wireless microphone system from Shure. Record without cables between talent and camera. The Shure BLX2/PG58 Handheld Wireless Microphone Transmitter with…",
   "content": [
    {
     "h2": "Shure BLX2/PG58 Handheld Wireless Microphone Transmitter with PG58 Capsule Overview",
-    "body": "The Shure BLX2/PG58 Handheld Wireless Microphone Transmitter with PG58 Capsule (K14: 614 to 638 MHz) is a dynamic microphone from Shure. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Shure BLX2/PG58 Handheld Wireless Microphone Transmitter with PG58 Capsule (K14: 614 to 638 MHz) is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -49101,40 +49101,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Chiayo 16 Ch Handheld Mic 520Mhz SQ5116-5A",
   "brand": "Chiayo",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 293,
   "sku": "chiayo-16-ch-handheld-mic-520mhz-sq5116-5a",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Chiayo. Focuses on close sources and ignores reflections.",
-  "description": "The Chiayo 16 Ch Handheld Mic 520Mhz SQ5116-5A is a dynamic microphone from Chiayo. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Chiayo. Record without cables between talent and camera.",
+  "description": "The Chiayo 16 Ch Handheld Mic 520Mhz SQ5116-5A is a wireless microphone system from Chiayo. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Chiayo 16 Ch Handheld Mic 520Mhz SQ5116-5A",
-  "metaDescription": "Dynamic microphone from Chiayo. Focuses on close sources and ignores reflections. The Chiayo 16 Ch Handheld Mic 520Mhz SQ5116-5A is a dynamic microphone…",
+  "metaDescription": "Wireless microphone system from Chiayo. Record without cables between talent and camera. The Chiayo 16 Ch Handheld Mic 520Mhz SQ5116-5A is a wireless…",
   "content": [
    {
     "h2": "Chiayo 16 Ch Handheld Mic 520Mhz SQ5116-5A Overview",
-    "body": "The Chiayo 16 Ch Handheld Mic 520Mhz SQ5116-5A is a dynamic microphone from Chiayo. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Chiayo 16 Ch Handheld Mic 520Mhz SQ5116-5A is a wireless microphone system from Chiayo. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -49146,40 +49146,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "K&M 27500 Microphone Stand with Gooseneck (Black)",
   "brand": "K&M",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 361,
   "sku": "k-m-27500-microphone-stand-with-gooseneck-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments.",
-  "description": "The K&M 27500 Microphone Stand with Gooseneck (Black) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound.",
+  "description": "The K&M 27500 Microphone Stand with Gooseneck (Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "K&M 27500 Microphone Stand with Gooseneck (Black)",
-  "metaDescription": "Studio microphone from K&M. Captures the nuance of vocals and instruments. The K&M 27500 Microphone Stand with Gooseneck (Black) is a studio microphone from…",
+  "metaDescription": "Studio accessory from K&M. Positions mics and speakers or treats the room for better sound. The K&M 27500 Microphone Stand with Gooseneck (Black) is a…",
   "content": [
    {
     "h2": "K&M 27500 Microphone Stand with Gooseneck Overview",
-    "body": "The K&M 27500 Microphone Stand with Gooseneck (Black) is a studio microphone from K&M. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The K&M 27500 Microphone Stand with Gooseneck (Black) is a studio accessory from K&M. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -49280,41 +49280,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "deity-microphones-tc-1-wireless-bluetooth-timecode-generator-box-3-pack-kit",
   "name": "Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box (3-Pack Kit)",
   "brand": "Deity Microphones",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "video",
+  "subcategory": "Timecode, Audio & Sync",
   "price": 639,
   "sku": "deity-microphones-tc-1-wireless-bluetooth-timecode-generator-box-3-pack-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Deity Microphones. Captures the nuance of vocals and instruments.",
-  "description": "The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box (3-Pack Kit) is a studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned.",
+  "description": "The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box (3-Pack Kit) is a sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned. Quick to rig on set.",
   "metaTitle": "Deity Microphones TC-1 Wireless Bluetooth Timecode…",
-  "metaDescription": "Studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator…",
+  "metaDescription": "Sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned. The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box…",
   "content": [
    {
     "h2": "Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box Overview",
-    "body": "The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box (3-Pack Kit) is a studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box (3-Pack Kit) is a sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned. Quick to rig on set."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Stay in Sync",
+      "body": "Keeps cameras and audio aligned."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Simple Setup",
+      "body": "Quick to rig on set."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Reliable",
+      "body": "Built for production use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers and sound recordists."
    }
   ],
   "images": [
@@ -49325,41 +49325,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "smallrig-bsm2352-shotgun-microphone-holder-cold-shoe",
   "name": "SmallRig BSM2352 Shotgun Microphone Holder (Cold Shoe)",
   "brand": "SmallRig",
-  "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "category": "streaming-podcasting",
+  "subcategory": "Boom Arms & Mounts",
   "price": 62,
   "sku": "smallrig-bsm2352-shotgun-microphone-holder-cold-shoe",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from SmallRig. Better sound than a built-in camera mic.",
-  "description": "The SmallRig BSM2352 Shotgun Microphone Holder (Cold Shoe) is a video microphone from SmallRig. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Shock mount from SmallRig. Reduces handling and desk noise.",
+  "description": "The SmallRig BSM2352 Shotgun Microphone Holder (Cold Shoe) is a shock mount from SmallRig. Reduces handling and desk noise. Keeps the microphone steady.",
   "metaTitle": "SmallRig BSM2352 Shotgun Microphone Holder (Cold Shoe)",
-  "metaDescription": "Video microphone from SmallRig. Better sound than a built-in camera mic. The SmallRig BSM2352 Shotgun Microphone Holder (Cold Shoe) is a video microphone…",
+  "metaDescription": "Shock mount from SmallRig. Reduces handling and desk noise. The SmallRig BSM2352 Shotgun Microphone Holder (Cold Shoe) is a shock mount from SmallRig.…",
   "content": [
    {
     "h2": "SmallRig BSM2352 Shotgun Microphone Holder Overview",
-    "body": "The SmallRig BSM2352 Shotgun Microphone Holder (Cold Shoe) is a video microphone from SmallRig. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The SmallRig BSM2352 Shotgun Microphone Holder (Cold Shoe) is a shock mount from SmallRig. Reduces handling and desk noise. Keeps the microphone steady."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Isolation",
+      "body": "Reduces handling and desk noise."
+     },
+     {
+      "h3": "Secure Hold",
+      "body": "Keeps the microphone steady."
      },
      {
       "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
-     },
-     {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "body": "Fits standard threads."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For studios and on-camera setups."
    }
   ],
   "images": [
@@ -49415,41 +49415,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "behringer-x-air-xr-18-18-channel-multi-channel-usb-audio-interface",
   "name": "Behringer X Air XR 18 18-Channel Multi-Channel USB Audio Interface",
   "brand": "Behringer",
-  "category": "music-audio",
-  "subcategory": "Recorders & Mixers",
+  "category": "dj-live-sound",
+  "subcategory": "Live Mixers",
   "price": 711,
   "sku": "behringer-x-air-xr-18-18-channel-multi-channel-usb-audio-interface",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Recorder or mixer from Behringer. Record and blend audio sources.",
-  "description": "The Behringer X Air XR 18 18-Channel Multi-Channel USB Audio Interface is a recorder or mixer from Behringer. Record and blend audio sources. Many models run on batteries for location use.",
+  "shortDescription": "Live sound mixer from Behringer. Mix microphones and instruments for an audience.",
+  "description": "The Behringer X Air XR 18 18-Channel Multi-Channel USB Audio Interface is a live sound mixer from Behringer. Mix microphones and instruments for an audience. Shape the sound of every channel.",
   "metaTitle": "Behringer X Air XR 18 18-Channel Multi-Channel USB Audio…",
-  "metaDescription": "Recorder or mixer from Behringer. Record and blend audio sources. The Behringer X Air XR 18 18-Channel Multi-Channel USB Audio Interface is a recorder or…",
+  "metaDescription": "Live sound mixer from Behringer. Mix microphones and instruments for an audience. The Behringer X Air XR 18 18-Channel Multi-Channel USB Audio Interface is…",
   "content": [
    {
     "h2": "Behringer X Air XR 18 18-Channel Multi-Channel USB Audio Interface Overview",
-    "body": "The Behringer X Air XR 18 18-Channel Multi-Channel USB Audio Interface is a recorder or mixer from Behringer. Record and blend audio sources. Many models run on batteries for location use."
+    "body": "The Behringer X Air XR 18 18-Channel Multi-Channel USB Audio Interface is a live sound mixer from Behringer. Mix microphones and instruments for an audience. Shape the sound of every channel."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Capture and Mix",
-      "body": "Record and blend audio sources."
+      "h3": "Multiple Inputs",
+      "body": "Mix microphones and instruments for an audience."
      },
      {
-      "h3": "Portable Options",
-      "body": "Many models run on batteries for location use."
+      "h3": "Effects and EQ",
+      "body": "Shape the sound of every channel."
      },
      {
-      "h3": "Computer Friendly",
-      "body": "USB connection on many models."
+      "h3": "Recording Options",
+      "body": "USB recording on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, bands, filmmakers and field recordists."
+    "body": "For bands, churches, venues and events."
    }
   ],
   "images": [
@@ -49461,40 +49461,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Hollyland LARK MAX 2 Combo 4-Person Wireless Microphone System for Cameras and Mobile Devices",
   "brand": "Hollyland",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 478,
   "sku": "hollyland-lark-max-2-combo-4-person-wireless-microphone-system-for-cameras-and-mobile-devices-space-grey-2-4-ghz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Hollyland. Better sound than a built-in camera mic.",
-  "description": "The Hollyland LARK MAX 2 Combo 4-Person Wireless Microphone System for Cameras and Mobile Devices is a video microphone from Hollyland. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Hollyland. Record without cables between talent and camera.",
+  "description": "The Hollyland LARK MAX 2 Combo 4-Person Wireless Microphone System for Cameras and Mobile Devices is a wireless microphone system from Hollyland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Hollyland LARK MAX 2 Combo 4-Person Wireless Microphone…",
-  "metaDescription": "Video microphone from Hollyland. Better sound than a built-in camera mic. The Hollyland LARK MAX 2 Combo 4-Person Wireless Microphone System for Cameras and…",
+  "metaDescription": "Wireless microphone system from Hollyland. Record without cables between talent and camera. The Hollyland LARK MAX 2 Combo 4-Person Wireless Microphone…",
   "content": [
    {
     "h2": "Hollyland LARK MAX 2 Combo 4-Person Wireless Microphone System for Cameras and Mobile Devices Overview",
-    "body": "The Hollyland LARK MAX 2 Combo 4-Person Wireless Microphone System for Cameras and Mobile Devices is a video microphone from Hollyland. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Hollyland LARK MAX 2 Combo 4-Person Wireless Microphone System for Cameras and Mobile Devices is a wireless microphone system from Hollyland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -49506,40 +49506,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with USB-C Connector for Mobile Devices",
   "brand": "Hollyland",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 48,
   "sku": "hollyland-lark-a1-mini-duo-2-person-wireless-microphone-system-with-usb-c-connector-for-mobile-devices",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Hollyland. Better sound than a built-in camera mic.",
-  "description": "The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with USB-C Connector for Mobile Devices is a video microphone from Hollyland. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Hollyland. Record without cables between talent and camera.",
+  "description": "The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with USB-C Connector for Mobile Devices is a wireless microphone system from Hollyland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone…",
-  "metaDescription": "Video microphone from Hollyland. Better sound than a built-in camera mic. The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with USB-C…",
+  "metaDescription": "Wireless microphone system from Hollyland. Record without cables between talent and camera. The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone…",
   "content": [
    {
     "h2": "Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with USB-C Connector for Mobile Devices Overview",
-    "body": "The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with USB-C Connector for Mobile Devices is a video microphone from Hollyland. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with USB-C Connector for Mobile Devices is a wireless microphone system from Hollyland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -49551,40 +49551,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Hollyland LARK MAX 2 Ultimate Combo 2-Person Wireless Microphone System for Cameras and Mobile Devices",
   "brand": "Hollyland",
   "category": "music-audio",
-  "subcategory": "Shotgun, Camera & Lavalier Mics",
+  "subcategory": "Wireless Systems",
   "price": 405,
   "sku": "hollyland-lark-max-2-ultimate-combo-2-person-wireless-microphone-system-for-cameras-and-mobile-devices",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video microphone from Hollyland. Better sound than a built-in camera mic.",
-  "description": "The Hollyland LARK MAX 2 Ultimate Combo 2-Person Wireless Microphone System for Cameras and Mobile Devices is a video microphone from Hollyland. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model.",
+  "shortDescription": "Wireless microphone system from Hollyland. Record without cables between talent and camera.",
+  "description": "The Hollyland LARK MAX 2 Ultimate Combo 2-Person Wireless Microphone System for Cameras and Mobile Devices is a wireless microphone system from Hollyland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Hollyland LARK MAX 2 Ultimate Combo 2-Person Wireless…",
-  "metaDescription": "Video microphone from Hollyland. Better sound than a built-in camera mic. The Hollyland LARK MAX 2 Ultimate Combo 2-Person Wireless Microphone System for…",
+  "metaDescription": "Wireless microphone system from Hollyland. Record without cables between talent and camera. The Hollyland LARK MAX 2 Ultimate Combo 2-Person Wireless…",
   "content": [
    {
     "h2": "Hollyland LARK MAX 2 Ultimate Combo 2-Person Wireless Microphone System for Cameras and Mobile Devices Overview",
-    "body": "The Hollyland LARK MAX 2 Ultimate Combo 2-Person Wireless Microphone System for Cameras and Mobile Devices is a video microphone from Hollyland. Better sound than a built-in camera mic. Camera, boom or clothing mounting, depending on model."
+    "body": "The Hollyland LARK MAX 2 Ultimate Combo 2-Person Wireless Microphone System for Cameras and Mobile Devices is a wireless microphone system from Hollyland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clear Dialogue",
-      "body": "Better sound than a built-in camera mic."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Easy Mounting",
-      "body": "Camera, boom or clothing mounting, depending on model."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Compact",
-      "body": "Easy to carry on shoots."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, journalists and content creators."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -49596,40 +49596,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (A: 548 to 572 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 331,
   "sku": "sennheiser-skm-835-xsw-a-handheld-transmitter-with-e835-capsule-a-548-to-572-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
-  "description": "The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (A: 548 to 572 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser SKM 835-XSW-A Handheld Transmitter with e835…",
-  "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835…",
   "content": [
    {
     "h2": "Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule Overview",
-    "body": "The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (A: 548 to 572 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (A: 548 to 572 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -49640,41 +49640,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "deity-microphones-tc-1-wireless-bluetooth-timecode-generator-box",
   "name": "Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box",
   "brand": "Deity Microphones",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "video",
+  "subcategory": "Timecode, Audio & Sync",
   "price": 218,
   "sku": "deity-microphones-tc-1-wireless-bluetooth-timecode-generator-box",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Deity Microphones. Captures the nuance of vocals and instruments.",
-  "description": "The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box is a studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned.",
+  "description": "The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box is a sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned. Quick to rig on set.",
   "metaTitle": "Deity Microphones TC-1 Wireless Bluetooth Timecode…",
-  "metaDescription": "Studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator…",
+  "metaDescription": "Sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned. The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box is a…",
   "content": [
    {
     "h2": "Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box Overview",
-    "body": "The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box is a studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Deity Microphones TC-1 Wireless Bluetooth Timecode Generator Box is a sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned. Quick to rig on set."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Stay in Sync",
+      "body": "Keeps cameras and audio aligned."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Simple Setup",
+      "body": "Quick to rig on set."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Reliable",
+      "body": "Built for production use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers and sound recordists."
    }
   ],
   "images": [
@@ -49731,40 +49731,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (B: 614 - 638 MHz)",
   "brand": "Sennheiser",
   "category": "music-audio",
-  "subcategory": "Dynamic & Vocal Mics",
+  "subcategory": "Wireless Systems",
   "price": 327,
   "sku": "sennheiser-skm-835-xsw-a-handheld-transmitter-with-e835-capsule-b-614-638-mhz",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections.",
-  "description": "The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (B: 614 - 638 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel.",
+  "shortDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera.",
+  "description": "The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (B: 614 - 638 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Sennheiser SKM 835-XSW-A Handheld Transmitter with e835…",
-  "metaDescription": "Dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule…",
+  "metaDescription": "Wireless microphone system from Sennheiser. Record without cables between talent and camera. The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835…",
   "content": [
    {
     "h2": "Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule Overview",
-    "body": "The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (B: 614 - 638 MHz) is a dynamic microphone from Sennheiser. Focuses on close sources and ignores reflections. Handles live use and travel."
+    "body": "The Sennheiser SKM 835-XSW-A Handheld Transmitter with e835 Capsule (B: 614 - 638 MHz) is a wireless microphone system from Sennheiser. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rejects Room Noise",
-      "body": "Focuses on close sources and ignores reflections."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Rugged Build",
-      "body": "Handles live use and travel."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Clear Vocals",
-      "body": "Present, natural voice reproduction."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For live vocals, rehearsals, podcasting and broadcast."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -49775,41 +49775,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "gator-gm-12b-12-drop-mic-padded-bag-for-up-to-12-microphones",
   "name": "Gator GM-12B 12 Drop Mic Padded Bag for up to 12 Microphones",
   "brand": "Gator Cases",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "cases-bags",
+  "subcategory": "Shoulder & Sling Bags",
   "price": 84,
   "sku": "gator-gm-12b-12-drop-mic-padded-bag-for-up-to-12-microphones",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Gator Cases. Captures the nuance of vocals and instruments.",
-  "description": "The Gator GM-12B 12 Drop Mic Padded Bag for up to 12 Microphones is a studio microphone from Gator Cases. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Camera bag from Gator Cases. Get to your gear fast.",
+  "description": "The Gator GM-12B 12 Drop Mic Padded Bag for up to 12 Microphones is a camera bag from Gator Cases. Get to your gear fast. Pockets and dividers for kit.",
   "metaTitle": "Gator GM-12B 12 Drop Mic Padded Bag for up to 12 Microphones",
-  "metaDescription": "Studio microphone from Gator Cases. Captures the nuance of vocals and instruments. The Gator GM-12B 12 Drop Mic Padded Bag for up to 12 Microphones is a…",
+  "metaDescription": "Camera bag from Gator Cases. Get to your gear fast. The Gator GM-12B 12 Drop Mic Padded Bag for up to 12 Microphones is a camera bag from Gator Cases. Get…",
   "content": [
    {
     "h2": "Gator GM-12B 12 Drop Mic Padded Bag for up to 12 Microphones Overview",
-    "body": "The Gator GM-12B 12 Drop Mic Padded Bag for up to 12 Microphones is a studio microphone from Gator Cases. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Gator GM-12B 12 Drop Mic Padded Bag for up to 12 Microphones is a camera bag from Gator Cases. Get to your gear fast. Pockets and dividers for kit."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Quick Access",
+      "body": "Get to your gear fast."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Organised",
+      "body": "Pockets and dividers for kit."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Comfortable",
+      "body": "Easy to carry all day."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For photographers and creators."
    }
   ],
   "images": [
@@ -49820,41 +49820,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "rode-usb-power-cable-for-rodecaster-pro-with-locking-connector",
   "name": "Rode USB Power Cable for RODECaster Pro with Locking Connector",
   "brand": "RODE",
-  "category": "music-audio",
-  "subcategory": "Recorders & Mixers",
+  "category": "cables-connectors",
+  "subcategory": "Power & Data Cables",
   "price": 43,
   "sku": "rode-usb-power-cable-for-rodecaster-pro-with-locking-connector",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Recorder or mixer from RODE. Record and blend audio sources.",
-  "description": "The Rode USB Power Cable for RODECaster Pro with Locking Connector is a recorder or mixer from RODE. Record and blend audio sources. Many models run on batteries for location use.",
+  "shortDescription": "Power cable from RODE. Connects batteries and devices.",
+  "description": "The Rode USB Power Cable for RODECaster Pro with Locking Connector is a power cable from RODE. Connects batteries and devices. Connectors as listed in the product name.",
   "metaTitle": "Rode USB Power Cable for RODECaster Pro with Locking…",
-  "metaDescription": "Recorder or mixer from RODE. Record and blend audio sources. The Rode USB Power Cable for RODECaster Pro with Locking Connector is a recorder or mixer from…",
+  "metaDescription": "Power cable from RODE. Connects batteries and devices. The Rode USB Power Cable for RODECaster Pro with Locking Connector is a power cable from RODE.…",
   "content": [
    {
     "h2": "Rode USB Power Cable for RODECaster Pro with Locking Connector Overview",
-    "body": "The Rode USB Power Cable for RODECaster Pro with Locking Connector is a recorder or mixer from RODE. Record and blend audio sources. Many models run on batteries for location use."
+    "body": "The Rode USB Power Cable for RODECaster Pro with Locking Connector is a power cable from RODE. Connects batteries and devices. Connectors as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Capture and Mix",
-      "body": "Record and blend audio sources."
+      "h3": "Reliable Power",
+      "body": "Connects batteries and devices."
      },
      {
-      "h3": "Portable Options",
-      "body": "Many models run on batteries for location use."
+      "h3": "Fit as Listed",
+      "body": "Connectors as listed in the product name."
      },
      {
-      "h3": "Computer Friendly",
-      "body": "USB connection on many models."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For podcasters, bands, filmmakers and field recordists."
+    "body": "For film crews."
    }
   ],
   "images": [
@@ -49865,41 +49865,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "rode-micon-11-connector-for-rode-micon-microphones-trrs-smartphones",
   "name": "RODE MiCon 11 Connector for RODE MiCon Microphones (TRRS/Smartphones)",
   "brand": "RODE",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "cables-connectors",
+  "subcategory": "Adapters & Connectors",
   "price": 6.65,
   "sku": "rode-micon-11-connector-for-rode-micon-microphones-trrs-smartphones",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments.",
-  "description": "The RODE MiCon 11 Connector for RODE MiCon Microphones (TRRS/Smartphones) is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Adapter from RODE. Bridges different connectors and mounts.",
+  "description": "The RODE MiCon 11 Connector for RODE MiCon Microphones (TRRS/Smartphones) is an adapter from RODE. Bridges different connectors and mounts. Connections as listed in the product name.",
   "metaTitle": "RODE MiCon 11 Connector for RODE MiCon Microphones",
-  "metaDescription": "Studio microphone from RODE. Captures the nuance of vocals and instruments. The RODE MiCon 11 Connector for RODE MiCon Microphones (TRRS/Smartphones) is a…",
+  "metaDescription": "Adapter from RODE. Bridges different connectors and mounts. The RODE MiCon 11 Connector for RODE MiCon Microphones (TRRS/Smartphones) is an adapter from…",
   "content": [
    {
     "h2": "RODE MiCon 11 Connector for RODE MiCon Microphones Overview",
-    "body": "The RODE MiCon 11 Connector for RODE MiCon Microphones (TRRS/Smartphones) is a studio microphone from RODE. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The RODE MiCon 11 Connector for RODE MiCon Microphones (TRRS/Smartphones) is an adapter from RODE. Bridges different connectors and mounts. Connections as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Connect Anything",
+      "body": "Bridges different connectors and mounts."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Fit as Listed",
+      "body": "Connections as listed in the product name."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact",
+      "body": "Small enough to keep in any kit."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For crews and engineers."
    }
   ],
   "images": [
@@ -49910,41 +49910,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "tentacle-sync-3-5mm-mini-jack-microphone-y-cable-30cm",
   "name": "Tentacle Sync 3.5mm Mini-Jack Microphone Y-Cable (30cm)",
   "brand": "Tentacle Sync",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "cables-connectors",
+  "subcategory": "Audio Cables",
   "price": 80,
   "sku": "tentacle-sync-3-5mm-mini-jack-microphone-y-cable-30cm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Tentacle Sync. Captures the nuance of vocals and instruments. 30cm length.",
-  "description": "The Tentacle Sync 3.5mm Mini-Jack Microphone Y-Cable (30cm) is a studio microphone from Tentacle Sync. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 30cm length.",
+  "shortDescription": "Audio cable from Tentacle Sync. Reliable audio connection. 30cm length.",
+  "description": "The Tentacle Sync 3.5mm Mini-Jack Microphone Y-Cable (30cm) is an audio cable from Tentacle Sync. Reliable audio connection. Length as listed in the product name. Key details from the model name: 30cm length.",
   "metaTitle": "Tentacle Sync 3.5mm Mini-Jack Microphone Y-Cable (30cm)",
-  "metaDescription": "Studio microphone from Tentacle Sync. Captures the nuance of vocals and instruments. 30cm length. The Tentacle Sync 3.5mm Mini-Jack Microphone Y-Cable…",
+  "metaDescription": "Audio cable from Tentacle Sync. Reliable audio connection. 30cm length. The Tentacle Sync 3.5mm Mini-Jack Microphone Y-Cable (30cm) is an audio cable from…",
   "content": [
    {
     "h2": "Tentacle Sync 3.5mm Mini-Jack Microphone Y-Cable Overview",
-    "body": "The Tentacle Sync 3.5mm Mini-Jack Microphone Y-Cable (30cm) is a studio microphone from Tentacle Sync. Captures the nuance of vocals and instruments. Designed for recording in treated rooms. Key details from the model name: 30cm length."
+    "body": "The Tentacle Sync 3.5mm Mini-Jack Microphone Y-Cable (30cm) is an audio cable from Tentacle Sync. Reliable audio connection. Length as listed in the product name. Key details from the model name: 30cm length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Clean Signal",
+      "body": "Reliable audio connection."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Pro Build",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For musicians, engineers and crews."
    }
   ],
   "images": [
@@ -50001,40 +50001,40 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "name": "Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with Lightning Connector for iOS Devices",
   "brand": "Hollyland",
   "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "subcategory": "Wireless Systems",
   "price": 57,
   "sku": "hollyland-lark-a1-mini-duo-2-person-wireless-microphone-system-with-lightning-connector-for-ios-devices",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Hollyland. Captures the nuance of vocals and instruments.",
-  "description": "The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with Lightning Connector for iOS Devices is a studio microphone from Hollyland. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Wireless microphone system from Hollyland. Record without cables between talent and camera.",
+  "description": "The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with Lightning Connector for iOS Devices is a wireless microphone system from Hollyland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
   "metaTitle": "Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone…",
-  "metaDescription": "Studio microphone from Hollyland. Captures the nuance of vocals and instruments. The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with…",
+  "metaDescription": "Wireless microphone system from Hollyland. Record without cables between talent and camera. The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone…",
   "content": [
    {
     "h2": "Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with Lightning Connector for iOS Devices Overview",
-    "body": "The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with Lightning Connector for iOS Devices is a studio microphone from Hollyland. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Hollyland LARK A1 Mini Duo 2-Person Wireless Microphone System with Lightning Connector for iOS Devices is a wireless microphone system from Hollyland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Wireless Freedom",
+      "body": "Record without cables between talent and camera."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Reliable Link",
+      "body": "Stable digital or UHF transmission, depending on model."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Compact Units",
+      "body": "Small transmitters that clip on easily."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For interviews, vlogging, corporate video, events and broadcast."
    }
   ],
   "images": [
@@ -50045,41 +50045,41 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "slug": "deity-microphones-tc-sl1-wireless-bluetooth-timecode-smart-slate",
   "name": "Deity Microphones TC-SL1 Wireless Bluetooth Timecode Smart Slate",
   "brand": "Deity Microphones",
-  "category": "music-audio",
-  "subcategory": "Studio Condenser & Ribbon Mics",
+  "category": "video",
+  "subcategory": "Timecode, Audio & Sync",
   "price": 1528,
   "sku": "deity-microphones-tc-sl1-wireless-bluetooth-timecode-smart-slate",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Studio microphone from Deity Microphones. Captures the nuance of vocals and instruments.",
-  "description": "The Deity Microphones TC-SL1 Wireless Bluetooth Timecode Smart Slate is a studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. Designed for recording in treated rooms.",
+  "shortDescription": "Sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned.",
+  "description": "The Deity Microphones TC-SL1 Wireless Bluetooth Timecode Smart Slate is a sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned. Quick to rig on set.",
   "metaTitle": "Deity Microphones TC-SL1 Wireless Bluetooth Timecode Smart…",
-  "metaDescription": "Studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. The Deity Microphones TC-SL1 Wireless Bluetooth Timecode Smart…",
+  "metaDescription": "Sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned. The Deity Microphones TC-SL1 Wireless Bluetooth Timecode Smart Slate is a…",
   "content": [
    {
     "h2": "Deity Microphones TC-SL1 Wireless Bluetooth Timecode Smart Slate Overview",
-    "body": "The Deity Microphones TC-SL1 Wireless Bluetooth Timecode Smart Slate is a studio microphone from Deity Microphones. Captures the nuance of vocals and instruments. Designed for recording in treated rooms."
+    "body": "The Deity Microphones TC-SL1 Wireless Bluetooth Timecode Smart Slate is a sync and audio accessory from Deity Microphones. Keeps cameras and audio aligned. Quick to rig on set."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Detailed Sound",
-      "body": "Captures the nuance of vocals and instruments."
+      "h3": "Stay in Sync",
+      "body": "Keeps cameras and audio aligned."
      },
      {
-      "h3": "Studio Performance",
-      "body": "Designed for recording in treated rooms."
+      "h3": "Simple Setup",
+      "body": "Quick to rig on set."
      },
      {
-      "h3": "Versatile",
-      "body": "Vocals, voice-over and instruments."
+      "h3": "Reliable",
+      "body": "Built for production use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home studios, commercial studios and voice-over."
+    "body": "For filmmakers and sound recordists."
    }
   ],
   "images": [

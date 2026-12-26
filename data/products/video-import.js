@@ -3471,40 +3471,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "DJI Transmission Combo (High-Bright Monitor Combo)",
   "brand": "DJI",
   "category": "video",
-  "subcategory": "Drones & Accessories",
+  "subcategory": "Monitors & Recorders",
   "price": 3272,
   "sku": "dji-transmission-combo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from DJI. Supports aerial filming and photography.",
-  "description": "The DJI Transmission Combo (High-Bright Monitor Combo) is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control.",
+  "shortDescription": "Monitor or recorder from DJI. Accurate on-camera monitoring.",
+  "description": "The DJI Transmission Combo (High-Bright Monitor Combo) is a monitor or recorder from DJI. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model.",
   "metaTitle": "DJI Transmission Combo (High-Bright Monitor Combo)",
-  "metaDescription": "Drone product from DJI. Supports aerial filming and photography. The DJI Transmission Combo (High-Bright Monitor Combo) is a drone product from DJI.…",
+  "metaDescription": "Monitor or recorder from DJI. Accurate on-camera monitoring. The DJI Transmission Combo (High-Bright Monitor Combo) is a monitor or recorder from DJI.…",
   "content": [
    {
     "h2": "DJI Transmission Combo Overview",
-    "body": "The DJI Transmission Combo (High-Bright Monitor Combo) is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control."
+    "body": "The DJI Transmission Combo (High-Bright Monitor Combo) is a monitor or recorder from DJI. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "See Your Shot",
+      "body": "Accurate on-camera monitoring."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Pro Inputs",
+      "body": "Connects to cameras via HDMI or SDI, depending on model."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Field Ready",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For camera operators, directors and DITs."
    }
   ],
   "images": [
@@ -4011,40 +4011,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "DJI Ronin 4D TX2 Video Transmitter",
   "brand": "DJI",
   "category": "video",
-  "subcategory": "Drones & Accessories",
+  "subcategory": "Rigs & Wireless Video",
   "price": 534,
   "sku": "dji-ronin-4d-tx2-video-transmitter",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from DJI. Supports aerial filming and photography.",
-  "description": "The DJI Ronin 4D TX2 Video Transmitter is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control.",
+  "shortDescription": "Production accessory from DJI. Supports a professional video workflow.",
+  "description": "The DJI Ronin 4D TX2 Video Transmitter is a production accessory from DJI. Supports a professional video workflow. Designed for the system listed in the name.",
   "metaTitle": "DJI Ronin 4D TX2 Video Transmitter",
-  "metaDescription": "Drone product from DJI. Supports aerial filming and photography. The DJI Ronin 4D TX2 Video Transmitter is a drone product from DJI. Supports aerial filming…",
+  "metaDescription": "Production accessory from DJI. Supports a professional video workflow. The DJI Ronin 4D TX2 Video Transmitter is a production accessory from DJI. Supports a…",
   "content": [
    {
     "h2": "DJI Ronin 4D TX2 Video Transmitter Overview",
-    "body": "The DJI Ronin 4D TX2 Video Transmitter is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control."
+    "body": "The DJI Ronin 4D TX2 Video Transmitter is a production accessory from DJI. Supports a professional video workflow. Designed for the system listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
-     },
-     {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Production Ready",
+      "body": "Supports a professional video workflow."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "body": "Designed for the system listed in the name."
+     },
+     {
+      "h3": "Reliable",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For film, broadcast and live production."
    }
   ],
   "images": [
@@ -4056,40 +4056,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "DJI RS 5",
   "brand": "DJI",
   "category": "video",
-  "subcategory": "Drones & Accessories",
+  "subcategory": "Gimbals & Tripods",
   "price": 797,
   "sku": "dji-rs-5",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from DJI. Supports aerial filming and photography.",
-  "description": "The DJI RS 5 is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control.",
+  "shortDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage.",
+  "description": "The DJI RS 5 is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "DJI RS 5",
-  "metaDescription": "Drone product from DJI. Supports aerial filming and photography. The DJI RS 5 is a drone product from DJI. Supports aerial filming and photography. Designed…",
+  "metaDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage. The DJI RS 5 is a camera support product from DJI. Keeps the camera stable for…",
   "content": [
    {
     "h2": "DJI RS 5 Overview",
-    "body": "The DJI RS 5 is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control."
+    "body": "The DJI RS 5 is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Pro Support",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -4236,40 +4236,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "DJI MASTER WHEELS 3-AXIS LONG RANGE GIMBAL CONTROLLER ****DIRECT SHIP ONLY****",
   "brand": "DJI",
   "category": "video",
-  "subcategory": "Drones & Accessories",
+  "subcategory": "Gimbals & Tripods",
   "price": 12035,
   "sku": "dji-master-wheels-3-axis-long-range-gimbal-controller-direct-ship-only",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from DJI. Supports aerial filming and photography.",
-  "description": "The DJI MASTER WHEELS 3-AXIS LONG RANGE GIMBAL CONTROLLER ****DIRECT SHIP ONLY**** is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control.",
+  "shortDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage.",
+  "description": "The DJI MASTER WHEELS 3-AXIS LONG RANGE GIMBAL CONTROLLER ****DIRECT SHIP ONLY**** is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "DJI MASTER WHEELS 3-AXIS LONG RANGE GIMBAL CONTROLLER…",
-  "metaDescription": "Drone product from DJI. Supports aerial filming and photography. The DJI MASTER WHEELS 3-AXIS LONG RANGE GIMBAL CONTROLLER ****DIRECT SHIP ONLY**** is a…",
+  "metaDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage. The DJI MASTER WHEELS 3-AXIS LONG RANGE GIMBAL CONTROLLER ****DIRECT SHIP…",
   "content": [
    {
     "h2": "DJI MASTER WHEELS 3-AXIS LONG RANGE GIMBAL CONTROLLER ****DIRECT SHIP ONLY**** Overview",
-    "body": "The DJI MASTER WHEELS 3-AXIS LONG RANGE GIMBAL CONTROLLER ****DIRECT SHIP ONLY**** is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control."
+    "body": "The DJI MASTER WHEELS 3-AXIS LONG RANGE GIMBAL CONTROLLER ****DIRECT SHIP ONLY**** is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Pro Support",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -4281,40 +4281,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "DJI Focus Pro All-In-One Combo",
   "brand": "DJI",
   "category": "video",
-  "subcategory": "Drones & Accessories",
+  "subcategory": "Rigs & Wireless Video",
   "price": 2604,
   "sku": "dji-focus-pro-all-in-one-combo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from DJI. Supports aerial filming and photography.",
-  "description": "The DJI Focus Pro All-In-One Combo is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control.",
+  "shortDescription": "Production accessory from DJI. Supports a professional video workflow.",
+  "description": "The DJI Focus Pro All-In-One Combo is a production accessory from DJI. Supports a professional video workflow. Designed for the system listed in the name.",
   "metaTitle": "DJI Focus Pro All-In-One Combo",
-  "metaDescription": "Drone product from DJI. Supports aerial filming and photography. The DJI Focus Pro All-In-One Combo is a drone product from DJI. Supports aerial filming and…",
+  "metaDescription": "Production accessory from DJI. Supports a professional video workflow. The DJI Focus Pro All-In-One Combo is a production accessory from DJI. Supports a…",
   "content": [
    {
     "h2": "DJI Focus Pro All-In-One Combo Overview",
-    "body": "The DJI Focus Pro All-In-One Combo is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control."
+    "body": "The DJI Focus Pro All-In-One Combo is a production accessory from DJI. Supports a professional video workflow. Designed for the system listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
-     },
-     {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Production Ready",
+      "body": "Supports a professional video workflow."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "body": "Designed for the system listed in the name."
+     },
+     {
+      "h3": "Reliable",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For film, broadcast and live production."
    }
   ],
   "images": [
@@ -4326,40 +4326,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "DJI Pro Wireless Receiver for Ronin-S",
   "brand": "DJI",
   "category": "video",
-  "subcategory": "Drones & Accessories",
+  "subcategory": "Gimbals & Tripods",
   "price": 337,
   "sku": "dji-pro-wireless-receiver-for-ronin-s",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from DJI. Supports aerial filming and photography.",
-  "description": "The DJI Pro Wireless Receiver for Ronin-S is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control.",
+  "shortDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage.",
+  "description": "The DJI Pro Wireless Receiver for Ronin-S is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "DJI Pro Wireless Receiver for Ronin-S",
-  "metaDescription": "Drone product from DJI. Supports aerial filming and photography. The DJI Pro Wireless Receiver for Ronin-S is a drone product from DJI. Supports aerial…",
+  "metaDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage. The DJI Pro Wireless Receiver for Ronin-S is a camera support product from DJI.…",
   "content": [
    {
     "h2": "DJI Pro Wireless Receiver for Ronin-S Overview",
-    "body": "The DJI Pro Wireless Receiver for Ronin-S is a drone product from DJI. Supports aerial filming and photography. Designed for straightforward flight and control."
+    "body": "The DJI Pro Wireless Receiver for Ronin-S is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Pro Support",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -4550,41 +4550,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "lowepro-flipside-300-aw-iii-black",
   "name": "Lowepro Flipside 300 AW III - Black",
   "brand": "Lowepro",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "cases-bags",
+  "subcategory": "Camera Backpacks",
   "price": 266,
   "sku": "lowepro-flipside-300-aw-iii-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Lowepro. Supports aerial filming and photography. Black finish.",
-  "description": "The Lowepro Flipside 300 AW III - Black is a drone product from Lowepro. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Black finish.",
+  "shortDescription": "Camera backpack from Lowepro. Padded straps for long days. Black finish.",
+  "description": "The Lowepro Flipside 300 AW III - Black is a camera backpack from Lowepro. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Black finish.",
   "metaTitle": "Lowepro Flipside 300 AW III - Black",
-  "metaDescription": "Drone product from Lowepro. Supports aerial filming and photography. Black finish. The Lowepro Flipside 300 AW III - Black is a drone product from Lowepro.…",
+  "metaDescription": "Camera backpack from Lowepro. Padded straps for long days. Black finish. The Lowepro Flipside 300 AW III - Black is a camera backpack from Lowepro. Padded…",
   "content": [
    {
     "h2": "Lowepro Flipside 300 AW III - Black Overview",
-    "body": "The Lowepro Flipside 300 AW III - Black is a drone product from Lowepro. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Black finish."
+    "body": "The Lowepro Flipside 300 AW III - Black is a camera backpack from Lowepro. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Comfortable Carry",
+      "body": "Padded straps for long days."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Organised Interior",
+      "body": "Dividers for cameras and lenses."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Weather Resistance",
+      "body": "Protects gear outdoors on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For travel, landscape, wedding and outdoor photographers."
    }
   ],
   "images": [
@@ -4595,41 +4595,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "lacie-48tb-2big-dock-2-bay-thunderbolt-3-raid-array-black",
   "name": "LaCie 48TB 2big Dock 2-Bay Thunderbolt 3 RAID Array (Black)",
   "brand": "Lacie",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "computers",
+  "subcategory": "Storage & RAID",
   "price": 3580,
   "sku": "lacie-48tb-2big-dock-2-bay-thunderbolt-3-raid-array-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Lacie. Supports aerial filming and photography. 48TB capacity.",
-  "description": "The LaCie 48TB 2big Dock 2-Bay Thunderbolt 3 RAID Array (Black) is a drone product from Lacie. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: 48TB capacity.",
+  "shortDescription": "Desktop hard drive from Lacie. Room for large media libraries. 48TB capacity.",
+  "description": "The LaCie 48TB 2big Dock 2-Bay Thunderbolt 3 RAID Array (Black) is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 48TB capacity.",
   "metaTitle": "LaCie 48TB 2big Dock 2-Bay Thunderbolt 3 RAID Array (Black)",
-  "metaDescription": "Drone product from Lacie. Supports aerial filming and photography. 48TB capacity. The LaCie 48TB 2big Dock 2-Bay Thunderbolt 3 RAID Array (Black) is a drone…",
+  "metaDescription": "Desktop hard drive from Lacie. Room for large media libraries. 48TB capacity. The LaCie 48TB 2big Dock 2-Bay Thunderbolt 3 RAID Array (Black) is a desktop…",
   "content": [
    {
     "h2": "LaCie 48TB 2big Dock 2-Bay Thunderbolt 3 RAID Array Overview",
-    "body": "The LaCie 48TB 2big Dock 2-Bay Thunderbolt 3 RAID Array (Black) is a drone product from Lacie. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: 48TB capacity."
+    "body": "The LaCie 48TB 2big Dock 2-Bay Thunderbolt 3 RAID Array (Black) is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 48TB capacity."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "High Capacity",
+      "body": "Room for large media libraries."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Easy Backup",
+      "body": "Plug in and back up."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Reliable Storage",
+      "body": "Built for long-term use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For archiving footage, photos and backups."
    }
   ],
   "images": [
@@ -4821,40 +4821,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "GoPro MAX2",
   "brand": "GoPro",
   "category": "video",
-  "subcategory": "Drones & Accessories",
+  "subcategory": "Action & 360 Cameras",
   "price": 650,
   "sku": "gopro-max2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from GoPro. Supports aerial filming and photography.",
-  "description": "The GoPro MAX2 is a drone product from GoPro. Supports aerial filming and photography. Designed for straightforward flight and control.",
+  "shortDescription": "Action camera from GoPro. Compact and tough for adventure filming.",
+  "description": "The GoPro MAX2 is an action camera from GoPro. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model.",
   "metaTitle": "GoPro MAX2",
-  "metaDescription": "Drone product from GoPro. Supports aerial filming and photography. The GoPro MAX2 is a drone product from GoPro. Supports aerial filming and photography.…",
+  "metaDescription": "Action camera from GoPro. Compact and tough for adventure filming. The GoPro MAX2 is an action camera from GoPro. Compact and tough for adventure filming.…",
   "content": [
    {
     "h2": "GoPro MAX2 Overview",
-    "body": "The GoPro MAX2 is a drone product from GoPro. Supports aerial filming and photography. Designed for straightforward flight and control."
+    "body": "The GoPro MAX2 is an action camera from GoPro. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Go Anywhere",
+      "body": "Compact and tough for adventure filming."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Immersive Video",
+      "body": "Wide or 360-degree capture, depending on model."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Easy Sharing",
+      "body": "App support for quick edits."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For creators, sport and travel."
    }
   ],
   "images": [
@@ -4865,41 +4865,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "lacie-16tb-2big-dock-v2-thunderbolt-3-usb-c-external-desktop-hard-drive",
   "name": "LaCie 16TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive",
   "brand": "Lacie",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "computers",
+  "subcategory": "Storage & RAID",
   "price": 1794,
   "sku": "lacie-16tb-2big-dock-v2-thunderbolt-3-usb-c-external-desktop-hard-drive",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Lacie. Supports aerial filming and photography. 16TB capacity.",
-  "description": "The LaCie 16TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive is a drone product from Lacie. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: 16TB capacity.",
+  "shortDescription": "Desktop hard drive from Lacie. Room for large media libraries. 16TB capacity.",
+  "description": "The LaCie 16TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 16TB capacity.",
   "metaTitle": "LaCie 16TB 2big Dock v2 Thunderbolt 3 USB-C External…",
-  "metaDescription": "Drone product from Lacie. Supports aerial filming and photography. 16TB capacity. The LaCie 16TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard…",
+  "metaDescription": "Desktop hard drive from Lacie. Room for large media libraries. 16TB capacity. The LaCie 16TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive is…",
   "content": [
    {
     "h2": "LaCie 16TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive Overview",
-    "body": "The LaCie 16TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive is a drone product from Lacie. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: 16TB capacity."
+    "body": "The LaCie 16TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 16TB capacity."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "High Capacity",
+      "body": "Room for large media libraries."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Easy Backup",
+      "body": "Plug in and back up."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Reliable Storage",
+      "body": "Built for long-term use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For archiving footage, photos and backups."
    }
   ],
   "images": [
@@ -4955,41 +4955,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "dji-power-1000-v2-power-station",
   "name": "DJI Power 1000 V2 Power Station",
   "brand": "DJI",
-  "category": "video",
-  "subcategory": "Batteries & Power",
+  "category": "outdoor-optics",
+  "subcategory": "Outdoor Power",
   "price": 884,
   "sku": "dji-power-1000-v2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Battery and power product from DJI. Powers cameras, lights or monitors on location.",
-  "description": "The DJI Power 1000 V2 Power Station is a battery and power product from DJI. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
+  "shortDescription": "Portable power station from DJI. Run devices and gear off-grid.",
+  "description": "The DJI Power 1000 V2 Power Station is a portable power station from DJI. Run devices and gear off-grid. Charge cameras, laptops and lights.",
   "metaTitle": "DJI Power 1000 V2 Power Station",
-  "metaDescription": "Battery and power product from DJI. Powers cameras, lights or monitors on location. The DJI Power 1000 V2 Power Station is a battery and power product from…",
+  "metaDescription": "Portable power station from DJI. Run devices and gear off-grid. The DJI Power 1000 V2 Power Station is a portable power station from DJI. Run devices and…",
   "content": [
    {
     "h2": "DJI Power 1000 V2 Power Station Overview",
-    "body": "The DJI Power 1000 V2 Power Station is a battery and power product from DJI. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
+    "body": "The DJI Power 1000 V2 Power Station is a portable power station from DJI. Run devices and gear off-grid. Charge cameras, laptops and lights."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Shooting",
-      "body": "Powers cameras, lights or monitors on location."
+      "h3": "Portable Power",
+      "body": "Run devices and gear off-grid."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the mount or device listed in the product name."
+      "h3": "Multiple Outputs",
+      "body": "Charge cameras, laptops and lights."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for professional crews."
+      "h3": "Expandable",
+      "body": "Add batteries or solar on supported models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film crews, photographers and content creators."
+    "body": "For camping, location shoots and backup power."
    }
   ],
   "images": [
@@ -5180,41 +5180,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "lowepro-fastpack-bp450-aw-iv-28l-black",
   "name": "Lowepro Fastpack BP450 AW IV, 28L - Black",
   "brand": "Lowepro",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "cases-bags",
+  "subcategory": "Camera Backpacks",
   "price": 284,
   "sku": "lowepro-fastpack-bp450-aw-iv-28l-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Lowepro. Supports aerial filming and photography. Black finish.",
-  "description": "The Lowepro Fastpack BP450 AW IV, 28L - Black is a drone product from Lowepro. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Black finish.",
+  "shortDescription": "Camera backpack from Lowepro. Padded straps for long days. Black finish.",
+  "description": "The Lowepro Fastpack BP450 AW IV, 28L - Black is a camera backpack from Lowepro. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Black finish.",
   "metaTitle": "Lowepro Fastpack BP450 AW IV, 28L - Black",
-  "metaDescription": "Drone product from Lowepro. Supports aerial filming and photography. Black finish. The Lowepro Fastpack BP450 AW IV, 28L - Black is a drone product from…",
+  "metaDescription": "Camera backpack from Lowepro. Padded straps for long days. Black finish. The Lowepro Fastpack BP450 AW IV, 28L - Black is a camera backpack from Lowepro.…",
   "content": [
    {
     "h2": "Lowepro Fastpack BP450 AW IV, 28L - Black Overview",
-    "body": "The Lowepro Fastpack BP450 AW IV, 28L - Black is a drone product from Lowepro. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Black finish."
+    "body": "The Lowepro Fastpack BP450 AW IV, 28L - Black is a camera backpack from Lowepro. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Comfortable Carry",
+      "body": "Padded straps for long days."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Organised Interior",
+      "body": "Dividers for cameras and lenses."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Weather Resistance",
+      "body": "Protects gear outdoors on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For travel, landscape, wedding and outdoor photographers."
    }
   ],
   "images": [
@@ -5225,41 +5225,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "peak-design-travel-duffel-65l-sage",
   "name": "Peak Design Travel Duffel 65L - Sage",
   "brand": "Peak Design",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "cases-bags",
+  "subcategory": "Camera Backpacks",
   "price": 299,
   "sku": "peak-design-travel-duffel-65l-sage",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Peak Design. Supports aerial filming and photography. Sage finish.",
-  "description": "The Peak Design Travel Duffel 65L - Sage is a drone product from Peak Design. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Sage finish.",
+  "shortDescription": "Camera backpack from Peak Design. Padded straps for long days. Sage finish.",
+  "description": "The Peak Design Travel Duffel 65L - Sage is a camera backpack from Peak Design. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Sage finish.",
   "metaTitle": "Peak Design Travel Duffel 65L - Sage",
-  "metaDescription": "Drone product from Peak Design. Supports aerial filming and photography. Sage finish. The Peak Design Travel Duffel 65L - Sage is a drone product from Peak…",
+  "metaDescription": "Camera backpack from Peak Design. Padded straps for long days. Sage finish. The Peak Design Travel Duffel 65L - Sage is a camera backpack from Peak Design.…",
   "content": [
    {
     "h2": "Peak Design Travel Duffel 65L - Sage Overview",
-    "body": "The Peak Design Travel Duffel 65L - Sage is a drone product from Peak Design. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Sage finish."
+    "body": "The Peak Design Travel Duffel 65L - Sage is a camera backpack from Peak Design. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Sage finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Comfortable Carry",
+      "body": "Padded straps for long days."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Organised Interior",
+      "body": "Dividers for cameras and lenses."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Weather Resistance",
+      "body": "Protects gear outdoors on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For travel, landscape, wedding and outdoor photographers."
    }
   ],
   "images": [
@@ -5360,41 +5360,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "peak-design-travel-duffel-65l-black",
   "name": "Peak Design Travel Duffel 65L - Black",
   "brand": "Peak Design",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "cases-bags",
+  "subcategory": "Camera Backpacks",
   "price": 331,
   "sku": "peak-design-travel-duffel-65l-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Peak Design. Supports aerial filming and photography. Black finish.",
-  "description": "The Peak Design Travel Duffel 65L - Black is a drone product from Peak Design. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Black finish.",
+  "shortDescription": "Camera backpack from Peak Design. Padded straps for long days. Black finish.",
+  "description": "The Peak Design Travel Duffel 65L - Black is a camera backpack from Peak Design. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Black finish.",
   "metaTitle": "Peak Design Travel Duffel 65L - Black",
-  "metaDescription": "Drone product from Peak Design. Supports aerial filming and photography. Black finish. The Peak Design Travel Duffel 65L - Black is a drone product from…",
+  "metaDescription": "Camera backpack from Peak Design. Padded straps for long days. Black finish. The Peak Design Travel Duffel 65L - Black is a camera backpack from Peak…",
   "content": [
    {
     "h2": "Peak Design Travel Duffel 65L - Black Overview",
-    "body": "The Peak Design Travel Duffel 65L - Black is a drone product from Peak Design. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Black finish."
+    "body": "The Peak Design Travel Duffel 65L - Black is a camera backpack from Peak Design. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Comfortable Carry",
+      "body": "Padded straps for long days."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Organised Interior",
+      "body": "Dividers for cameras and lenses."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Weather Resistance",
+      "body": "Protects gear outdoors on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For travel, landscape, wedding and outdoor photographers."
    }
   ],
   "images": [
@@ -5405,41 +5405,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "lacie-1big-dock-20tb-7200rpm-thunderbolt-3-external-desktop-hard-drive",
   "name": "LaCie 1big Dock 20TB 7200RPM Thunderbolt 3 External Desktop Hard Drive",
   "brand": "Lacie",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "computers",
+  "subcategory": "Storage & RAID",
   "price": 1671,
   "sku": "lacie-1big-dock-20tb-7200rpm-thunderbolt-3-external-desktop-hard-drive",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Lacie. Supports aerial filming and photography. 20TB capacity.",
-  "description": "The LaCie 1big Dock 20TB 7200RPM Thunderbolt 3 External Desktop Hard Drive is a drone product from Lacie. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: 20TB capacity.",
+  "shortDescription": "Desktop hard drive from Lacie. Room for large media libraries. 20TB capacity.",
+  "description": "The LaCie 1big Dock 20TB 7200RPM Thunderbolt 3 External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 20TB capacity.",
   "metaTitle": "LaCie 1big Dock 20TB 7200RPM Thunderbolt 3 External…",
-  "metaDescription": "Drone product from Lacie. Supports aerial filming and photography. 20TB capacity. The LaCie 1big Dock 20TB 7200RPM Thunderbolt 3 External Desktop Hard Drive…",
+  "metaDescription": "Desktop hard drive from Lacie. Room for large media libraries. 20TB capacity. The LaCie 1big Dock 20TB 7200RPM Thunderbolt 3 External Desktop Hard Drive is…",
   "content": [
    {
     "h2": "LaCie 1big Dock 20TB 7200RPM Thunderbolt 3 External Desktop Hard Drive Overview",
-    "body": "The LaCie 1big Dock 20TB 7200RPM Thunderbolt 3 External Desktop Hard Drive is a drone product from Lacie. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: 20TB capacity."
+    "body": "The LaCie 1big Dock 20TB 7200RPM Thunderbolt 3 External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 20TB capacity."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "High Capacity",
+      "body": "Room for large media libraries."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Easy Backup",
+      "body": "Plug in and back up."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Reliable Storage",
+      "body": "Built for long-term use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For archiving footage, photos and backups."
    }
   ],
   "images": [
@@ -5451,40 +5451,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Portkeys PT6 Monitor",
   "brand": "Portkeys",
   "category": "video",
-  "subcategory": "Drones & Accessories",
+  "subcategory": "Monitors & Recorders",
   "price": 325,
   "sku": "portkeys-pt6-monitor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Portkeys. Supports aerial filming and photography.",
-  "description": "The Portkeys PT6 Monitor is a drone product from Portkeys. Supports aerial filming and photography. Designed for straightforward flight and control.",
+  "shortDescription": "Monitor or recorder from Portkeys. Accurate on-camera monitoring.",
+  "description": "The Portkeys PT6 Monitor is a monitor or recorder from Portkeys. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model.",
   "metaTitle": "Portkeys PT6 Monitor",
-  "metaDescription": "Drone product from Portkeys. Supports aerial filming and photography. The Portkeys PT6 Monitor is a drone product from Portkeys. Supports aerial filming and…",
+  "metaDescription": "Monitor or recorder from Portkeys. Accurate on-camera monitoring. The Portkeys PT6 Monitor is a monitor or recorder from Portkeys. Accurate on-camera…",
   "content": [
    {
     "h2": "Portkeys PT6 Monitor Overview",
-    "body": "The Portkeys PT6 Monitor is a drone product from Portkeys. Supports aerial filming and photography. Designed for straightforward flight and control."
+    "body": "The Portkeys PT6 Monitor is a monitor or recorder from Portkeys. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "See Your Shot",
+      "body": "Accurate on-camera monitoring."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Pro Inputs",
+      "body": "Connects to cameras via HDMI or SDI, depending on model."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Field Ready",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For camera operators, directors and DITs."
    }
   ],
   "images": [
@@ -5495,41 +5495,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "shimoda-action-x30-v2-starter-kit-yellow",
   "name": "Shimoda Action X30 V2 Starter Kit - Yellow",
   "brand": "Shimoda",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "cases-bags",
+  "subcategory": "Camera Backpacks",
   "price": 521,
   "sku": "shimoda-action-x30-v2-starter-kit-yellow",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Shimoda. Supports aerial filming and photography. Yellow finish.",
-  "description": "The Shimoda Action X30 V2 Starter Kit - Yellow is a drone product from Shimoda. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Yellow finish.",
+  "shortDescription": "Camera backpack from Shimoda. Padded straps for long days. Yellow finish.",
+  "description": "The Shimoda Action X30 V2 Starter Kit - Yellow is a camera backpack from Shimoda. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Yellow finish.",
   "metaTitle": "Shimoda Action X30 V2 Starter Kit - Yellow",
-  "metaDescription": "Drone product from Shimoda. Supports aerial filming and photography. Yellow finish. The Shimoda Action X30 V2 Starter Kit - Yellow is a drone product from…",
+  "metaDescription": "Camera backpack from Shimoda. Padded straps for long days. Yellow finish. The Shimoda Action X30 V2 Starter Kit - Yellow is a camera backpack from Shimoda.…",
   "content": [
    {
     "h2": "Shimoda Action X30 V2 Starter Kit - Yellow Overview",
-    "body": "The Shimoda Action X30 V2 Starter Kit - Yellow is a drone product from Shimoda. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Yellow finish."
+    "body": "The Shimoda Action X30 V2 Starter Kit - Yellow is a camera backpack from Shimoda. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Yellow finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Comfortable Carry",
+      "body": "Padded straps for long days."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Organised Interior",
+      "body": "Dividers for cameras and lenses."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Weather Resistance",
+      "body": "Protects gear outdoors on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For travel, landscape, wedding and outdoor photographers."
    }
   ],
   "images": [
@@ -5540,41 +5540,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "datacolor-spyder-25th-celebration-kit",
   "name": "Datacolor Spyder 25th Celebration Kit",
   "brand": "Datacolor",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "computers",
+  "subcategory": "Monitors & Calibration",
   "price": 371,
   "sku": "datacolor-spyder-25th-celebration-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Datacolor. Supports aerial filming and photography.",
-  "description": "The Datacolor Spyder 25th Celebration Kit is a drone product from Datacolor. Supports aerial filming and photography. Designed for straightforward flight and control.",
+  "shortDescription": "Colour calibration tool from Datacolor. Calibrate displays or cameras to a reference.",
+  "description": "The Datacolor Spyder 25th Celebration Kit is a colour calibration tool from Datacolor. Calibrate displays or cameras to a reference. Match colour across devices.",
   "metaTitle": "Datacolor Spyder 25th Celebration Kit",
-  "metaDescription": "Drone product from Datacolor. Supports aerial filming and photography. The Datacolor Spyder 25th Celebration Kit is a drone product from Datacolor. Supports…",
+  "metaDescription": "Colour calibration tool from Datacolor. Calibrate displays or cameras to a reference. The Datacolor Spyder 25th Celebration Kit is a colour calibration tool…",
   "content": [
    {
     "h2": "Datacolor Spyder 25th Celebration Kit Overview",
-    "body": "The Datacolor Spyder 25th Celebration Kit is a drone product from Datacolor. Supports aerial filming and photography. Designed for straightforward flight and control."
+    "body": "The Datacolor Spyder 25th Celebration Kit is a colour calibration tool from Datacolor. Calibrate displays or cameras to a reference. Match colour across devices."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Accurate Colour",
+      "body": "Calibrate displays or cameras to a reference."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Consistent Results",
+      "body": "Match colour across devices."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Easy Software",
+      "body": "Guided calibration."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For photographers, colourists and video producers."
    }
   ],
   "images": [
@@ -5720,41 +5720,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "shimoda-action-x50-v2-starter-kit-yellow",
   "name": "Shimoda Action X50 V2 Starter Kit - Yellow",
   "brand": "Shimoda",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "cases-bags",
+  "subcategory": "Camera Backpacks",
   "price": 603,
   "sku": "shimoda-action-x50-v2-starter-kit-yellow",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Shimoda. Supports aerial filming and photography. Yellow finish.",
-  "description": "The Shimoda Action X50 V2 Starter Kit - Yellow is a drone product from Shimoda. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Yellow finish.",
+  "shortDescription": "Camera backpack from Shimoda. Padded straps for long days. Yellow finish.",
+  "description": "The Shimoda Action X50 V2 Starter Kit - Yellow is a camera backpack from Shimoda. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Yellow finish.",
   "metaTitle": "Shimoda Action X50 V2 Starter Kit - Yellow",
-  "metaDescription": "Drone product from Shimoda. Supports aerial filming and photography. Yellow finish. The Shimoda Action X50 V2 Starter Kit - Yellow is a drone product from…",
+  "metaDescription": "Camera backpack from Shimoda. Padded straps for long days. Yellow finish. The Shimoda Action X50 V2 Starter Kit - Yellow is a camera backpack from Shimoda.…",
   "content": [
    {
     "h2": "Shimoda Action X50 V2 Starter Kit - Yellow Overview",
-    "body": "The Shimoda Action X50 V2 Starter Kit - Yellow is a drone product from Shimoda. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: Yellow finish."
+    "body": "The Shimoda Action X50 V2 Starter Kit - Yellow is a camera backpack from Shimoda. Padded straps for long days. Dividers for cameras and lenses. Key details from the model name: Yellow finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "Comfortable Carry",
+      "body": "Padded straps for long days."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Organised Interior",
+      "body": "Dividers for cameras and lenses."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Weather Resistance",
+      "body": "Protects gear outdoors on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For travel, landscape, wedding and outdoor photographers."
    }
   ],
   "images": [
@@ -5855,41 +5855,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "lacie-60-tb-2big-dock-v2-thunderbolt-4-usb-c-external-desktop-hard-drive",
   "name": "LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive",
   "brand": "Lacie",
-  "category": "video",
-  "subcategory": "Drones & Accessories",
+  "category": "computers",
+  "subcategory": "Storage & RAID",
   "price": 4644,
   "sku": "lacie-60-tb-2big-dock-v2-thunderbolt-4-usb-c-external-desktop-hard-drive",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drone product from Lacie. Supports aerial filming and photography. 60TB capacity.",
-  "description": "The LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive is a drone product from Lacie. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: 60TB capacity.",
+  "shortDescription": "Desktop hard drive from Lacie. Room for large media libraries. 60TB capacity.",
+  "description": "The LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 60TB capacity.",
   "metaTitle": "LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External…",
-  "metaDescription": "Drone product from Lacie. Supports aerial filming and photography. 60TB capacity. The LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard…",
+  "metaDescription": "Desktop hard drive from Lacie. Room for large media libraries. 60TB capacity. The LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive…",
   "content": [
    {
     "h2": "LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive Overview",
-    "body": "The LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive is a drone product from Lacie. Supports aerial filming and photography. Designed for straightforward flight and control. Key details from the model name: 60TB capacity."
+    "body": "The LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 60TB capacity."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Aerial Production",
-      "body": "Supports aerial filming and photography."
+      "h3": "High Capacity",
+      "body": "Room for large media libraries."
      },
      {
-      "h3": "Easy to Operate",
-      "body": "Designed for straightforward flight and control."
+      "h3": "Easy Backup",
+      "body": "Plug in and back up."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Accessories are designed for the model listed in the name."
+      "h3": "Reliable Storage",
+      "body": "Built for long-term use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For aerial filmmakers, surveyors and creators. Check CASA rules before flying."
+    "body": "For archiving footage, photos and backups."
    }
   ],
   "images": [
@@ -7880,41 +7880,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "decimator-md-hx-miniature-hdmi-sdi-cross-converter-with-scaling-and-frame-rate-c",
   "name": "DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion",
   "brand": "Decimator",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Converters & Mini Converters",
   "price": 388,
   "sku": "decimator-md-hx-miniature-hdmi-sdi-cross-converter-with-scaling-frame-rate-conversion",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Decimator. Supports a professional video workflow.",
-  "description": "The DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion is a production accessory from Decimator. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video converter from Decimator. Converts between the signals listed in the product name.",
+  "description": "The DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion is a video converter from Decimator. Converts between the signals listed in the product name. Made for broadcast, AV and live production.",
   "metaTitle": "DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with…",
-  "metaDescription": "Production accessory from Decimator. Supports a professional video workflow. The DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame…",
+  "metaDescription": "Video converter from Decimator. Converts between the signals listed in the product name. The DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling…",
   "content": [
    {
     "h2": "DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion Overview",
-    "body": "The DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion is a production accessory from Decimator. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion is a video converter from Decimator. Converts between the signals listed in the product name. Made for broadcast, AV and live production."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
+      "h3": "Signal Conversion",
+      "body": "Converts between the signals listed in the product name."
+     },
+     {
       "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "body": "Made for broadcast, AV and live production."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
-     },
-     {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For broadcast crews, AV installers and live events."
    }
   ],
   "images": [
@@ -9365,41 +9365,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "spudz-x-videoguys-microfiber-cleaning-cloth",
   "name": "Spudz x Videoguys Microfiber Cleaning Cloth",
   "brand": "Spudz",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "photography",
+  "subcategory": "Camera Accessories",
   "price": 14.25,
   "sku": "spudz-x-videoguys-microfiber-cleaning-cloth",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Spudz. Supports a professional video workflow.",
-  "description": "The Spudz x Videoguys Microfiber Cleaning Cloth is a production accessory from Spudz. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera accessory from Spudz. Keeps your camera kit working well.",
+  "description": "The Spudz x Videoguys Microfiber Cleaning Cloth is a camera accessory from Spudz. Keeps your camera kit working well. Designed for the gear listed in the name.",
   "metaTitle": "Spudz x Videoguys Microfiber Cleaning Cloth",
-  "metaDescription": "Production accessory from Spudz. Supports a professional video workflow. The Spudz x Videoguys Microfiber Cleaning Cloth is a production accessory from…",
+  "metaDescription": "Camera accessory from Spudz. Keeps your camera kit working well. The Spudz x Videoguys Microfiber Cleaning Cloth is a camera accessory from Spudz. Keeps…",
   "content": [
    {
     "h2": "Spudz x Videoguys Microfiber Cleaning Cloth Overview",
-    "body": "The Spudz x Videoguys Microfiber Cleaning Cloth is a production accessory from Spudz. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Spudz x Videoguys Microfiber Cleaning Cloth is a camera accessory from Spudz. Keeps your camera kit working well. Designed for the gear listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Camera Essential",
+      "body": "Keeps your camera kit working well."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "body": "Designed for the gear listed in the name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -9590,41 +9590,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "kramer-c-hm-hm-pico-bk-2-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet",
   "name": "Kramer C-HM/HM/PICO/BK-2 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.6m)",
   "brand": "Kramer",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 20,
   "sku": "kramer-c-hm-hm-pico-bk-2-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet-black-0-6m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Kramer. Supports a professional video workflow. 0.6m length.",
-  "description": "The Kramer C-HM/HM/PICO/BK-2 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.6m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 0.6m length.",
+  "shortDescription": "Video cable from Kramer. Reliable video connection. 0.6m length.",
+  "description": "The Kramer C-HM/HM/PICO/BK-2 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.6m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 0.6m length.",
   "metaTitle": "Kramer C-HM/HM/PICO/BK-2 Ultra-Slim Flexible High-Speed…",
-  "metaDescription": "Production accessory from Kramer. Supports a professional video workflow. 0.6m length. The Kramer C-HM/HM/PICO/BK-2 Ultra-Slim Flexible High-Speed HDMI…",
+  "metaDescription": "Video cable from Kramer. Reliable video connection. 0.6m length. The Kramer C-HM/HM/PICO/BK-2 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet…",
   "content": [
    {
     "h2": "Kramer C-HM/HM/PICO/BK-2 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet Overview",
-    "body": "The Kramer C-HM/HM/PICO/BK-2 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.6m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 0.6m length."
+    "body": "The Kramer C-HM/HM/PICO/BK-2 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.6m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 0.6m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Clean Signal",
+      "body": "Reliable video connection."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -10310,41 +10310,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "kramer-c-hm-hm-pico-bk-1-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet",
   "name": "Kramer C-HM/HM/PICO/BK-1 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.3m)",
   "brand": "Kramer",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 19,
   "sku": "kramer-c-hm-hm-pico-bk-1-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet-black-0-3m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Kramer. Supports a professional video workflow. 0.3m length.",
-  "description": "The Kramer C-HM/HM/PICO/BK-1 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.3m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 0.3m length.",
+  "shortDescription": "Video cable from Kramer. Reliable video connection. 0.3m length.",
+  "description": "The Kramer C-HM/HM/PICO/BK-1 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.3m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 0.3m length.",
   "metaTitle": "Kramer C-HM/HM/PICO/BK-1 Ultra-Slim Flexible High-Speed…",
-  "metaDescription": "Production accessory from Kramer. Supports a professional video workflow. 0.3m length. The Kramer C-HM/HM/PICO/BK-1 Ultra-Slim Flexible High-Speed HDMI…",
+  "metaDescription": "Video cable from Kramer. Reliable video connection. 0.3m length. The Kramer C-HM/HM/PICO/BK-1 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet…",
   "content": [
    {
     "h2": "Kramer C-HM/HM/PICO/BK-1 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet Overview",
-    "body": "The Kramer C-HM/HM/PICO/BK-1 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.3m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 0.3m length."
+    "body": "The Kramer C-HM/HM/PICO/BK-1 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.3m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 0.3m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Clean Signal",
+      "body": "Reliable video connection."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -10535,41 +10535,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "smallrig-1859-microphone-shock-mount-for-camera-shoes-and-boompoles",
   "name": "SmallRig 1859 Microphone Shock Mount for Camera Shoes and Boompoles",
   "brand": "SmallRig",
-  "category": "video",
-  "subcategory": "Timecode, Audio & Sync",
+  "category": "streaming-podcasting",
+  "subcategory": "Boom Arms & Mounts",
   "price": 15.09,
   "sku": "smallrig-1859-microphone-shock-mount-for-camera-shoes-and-boompoles",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Sync and audio accessory from SmallRig. Keeps cameras and audio aligned.",
-  "description": "The SmallRig 1859 Microphone Shock Mount for Camera Shoes and Boompoles is a sync and audio accessory from SmallRig. Keeps cameras and audio aligned. Quick to rig on set.",
+  "shortDescription": "Shock mount from SmallRig. Reduces handling and desk noise.",
+  "description": "The SmallRig 1859 Microphone Shock Mount for Camera Shoes and Boompoles is a shock mount from SmallRig. Reduces handling and desk noise. Keeps the microphone steady.",
   "metaTitle": "SmallRig 1859 Microphone Shock Mount for Camera Shoes and…",
-  "metaDescription": "Sync and audio accessory from SmallRig. Keeps cameras and audio aligned. The SmallRig 1859 Microphone Shock Mount for Camera Shoes and Boompoles is a sync…",
+  "metaDescription": "Shock mount from SmallRig. Reduces handling and desk noise. The SmallRig 1859 Microphone Shock Mount for Camera Shoes and Boompoles is a shock mount from…",
   "content": [
    {
     "h2": "SmallRig 1859 Microphone Shock Mount for Camera Shoes and Boompoles Overview",
-    "body": "The SmallRig 1859 Microphone Shock Mount for Camera Shoes and Boompoles is a sync and audio accessory from SmallRig. Keeps cameras and audio aligned. Quick to rig on set."
+    "body": "The SmallRig 1859 Microphone Shock Mount for Camera Shoes and Boompoles is a shock mount from SmallRig. Reduces handling and desk noise. Keeps the microphone steady."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Stay in Sync",
-      "body": "Keeps cameras and audio aligned."
+      "h3": "Isolation",
+      "body": "Reduces handling and desk noise."
      },
      {
-      "h3": "Simple Setup",
-      "body": "Quick to rig on set."
+      "h3": "Secure Hold",
+      "body": "Keeps the microphone steady."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for production use."
+      "h3": "Easy Mounting",
+      "body": "Fits standard threads."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and sound recordists."
+    "body": "For studios and on-camera setups."
    }
   ],
   "images": [
@@ -10716,34 +10716,34 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "SmallRig 3272 T5/T7 SSD Mount for Blackmagic Design Pocket Cinema Camera 6K Pro",
   "brand": "SmallRig",
   "category": "video",
-  "subcategory": "Cinema Lenses",
+  "subcategory": "Camera Cages & Plates",
   "price": 41,
   "sku": "smallrig-3272-t5-t7-ssd-mount-for-blackmagic-design-pocket-cinema-camera-6k-pro",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens product from SmallRig. Shapes the character of your image.",
-  "description": "The SmallRig 3272 T5/T7 SSD Mount for Blackmagic Design Pocket Cinema Camera 6K Pro is a lens product from SmallRig. Shapes the character of your image. Fits the mount listed in the product name.",
+  "shortDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera.",
+  "description": "The SmallRig 3272 T5/T7 SSD Mount for Blackmagic Design Pocket Cinema Camera 6K Pro is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles.",
   "metaTitle": "SmallRig 3272 T5/T7 SSD Mount for Blackmagic Design Pocket…",
-  "metaDescription": "Lens product from SmallRig. Shapes the character of your image. The SmallRig 3272 T5/T7 SSD Mount for Blackmagic Design Pocket Cinema Camera 6K Pro is a…",
+  "metaDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera. The SmallRig 3272 T5/T7 SSD Mount for Blackmagic Design Pocket Cinema Camera 6K Pro…",
   "content": [
    {
     "h2": "SmallRig 3272 T5/T7 SSD Mount for Blackmagic Design Pocket Cinema Camera 6K Pro Overview",
-    "body": "The SmallRig 3272 T5/T7 SSD Mount for Blackmagic Design Pocket Cinema Camera 6K Pro is a lens product from SmallRig. Shapes the character of your image. Fits the mount listed in the product name."
+    "body": "The SmallRig 3272 T5/T7 SSD Mount for Blackmagic Design Pocket Cinema Camera 6K Pro is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Cinematic Look",
-      "body": "Shapes the character of your image."
+      "h3": "Secure Rigging",
+      "body": "Mount and protect your camera."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Expandable",
+      "body": "Attach monitors, mics and handles."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for professional use."
+      "h3": "Precise Fit",
+      "body": "Designed for the cameras or systems listed."
      }
     ]
    },
@@ -10895,41 +10895,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "giotos-giottos-rocket-air-blaster-large-dust-removal-tool-black",
   "name": "Giotos Giottos Rocket Air Blaster Large Dust-Removal Tool (Black)",
   "brand": "Giotos",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "photography",
+  "subcategory": "Camera Accessories",
   "price": 23,
   "sku": "giottos-rocket-air-blaster-large-dust-removal-tool-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Giotos. Supports a professional video workflow.",
-  "description": "The Giotos Giottos Rocket Air Blaster Large Dust-Removal Tool (Black) is a production accessory from Giotos. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera accessory from Giotos. Keeps your camera kit working well.",
+  "description": "The Giotos Giottos Rocket Air Blaster Large Dust-Removal Tool (Black) is a camera accessory from Giotos. Keeps your camera kit working well. Designed for the gear listed in the name.",
   "metaTitle": "Giotos Giottos Rocket Air Blaster Large Dust-Removal Tool",
-  "metaDescription": "Production accessory from Giotos. Supports a professional video workflow. The Giotos Giottos Rocket Air Blaster Large Dust-Removal Tool (Black) is a…",
+  "metaDescription": "Camera accessory from Giotos. Keeps your camera kit working well. The Giotos Giottos Rocket Air Blaster Large Dust-Removal Tool (Black) is a camera…",
   "content": [
    {
     "h2": "Giotos Giottos Rocket Air Blaster Large Dust-Removal Tool Overview",
-    "body": "The Giotos Giottos Rocket Air Blaster Large Dust-Removal Tool (Black) is a production accessory from Giotos. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Giotos Giottos Rocket Air Blaster Large Dust-Removal Tool (Black) is a camera accessory from Giotos. Keeps your camera kit working well. Designed for the gear listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Camera Essential",
+      "body": "Keeps your camera kit working well."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "body": "Designed for the gear listed in the name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -11120,41 +11120,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "smallrig-3375b-st20-selfie-stick-tripod-with-bluetooth-remote-black",
   "name": "SmallRig 3375B ST20 Selfie Stick Tripod with Bluetooth Remote (Black)",
   "brand": "SmallRig",
-  "category": "video",
-  "subcategory": "Gimbals & Tripods",
+  "category": "mobile",
+  "subcategory": "Smartphone Gimbals",
   "price": 30,
   "sku": "smallrig-3375b-st20-selfie-stick-tripod-with-bluetooth-remote-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera support product from SmallRig. Keeps the camera stable for smooth footage.",
-  "description": "The SmallRig 3375B ST20 Selfie Stick Tripod with Bluetooth Remote (Black) is a camera support product from SmallRig. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
+  "shortDescription": "Selfie stick and tripod from SmallRig. Shoot wider and higher angles.",
+  "description": "The SmallRig 3375B ST20 Selfie Stick Tripod with Bluetooth Remote (Black) is a selfie stick and tripod from SmallRig. Shoot wider and higher angles. Stands on its own for hands-free shots.",
   "metaTitle": "SmallRig 3375B ST20 Selfie Stick Tripod with Bluetooth…",
-  "metaDescription": "Camera support product from SmallRig. Keeps the camera stable for smooth footage. The SmallRig 3375B ST20 Selfie Stick Tripod with Bluetooth Remote (Black)…",
+  "metaDescription": "Selfie stick and tripod from SmallRig. Shoot wider and higher angles. The SmallRig 3375B ST20 Selfie Stick Tripod with Bluetooth Remote (Black) is a selfie…",
   "content": [
    {
     "h2": "SmallRig 3375B ST20 Selfie Stick Tripod with Bluetooth Remote Overview",
-    "body": "The SmallRig 3375B ST20 Selfie Stick Tripod with Bluetooth Remote (Black) is a camera support product from SmallRig. Keeps the camera stable for smooth footage. Adjust for the shot you need."
+    "body": "The SmallRig 3375B ST20 Selfie Stick Tripod with Bluetooth Remote (Black) is a selfie stick and tripod from SmallRig. Shoot wider and higher angles. Stands on its own for hands-free shots."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Steady Shots",
-      "body": "Keeps the camera stable for smooth footage."
+      "h3": "Extended Reach",
+      "body": "Shoot wider and higher angles."
      },
      {
-      "h3": "Flexible Positioning",
-      "body": "Adjust for the shot you need."
+      "h3": "Tripod Mode",
+      "body": "Stands on its own for hands-free shots."
      },
      {
-      "h3": "Pro Support",
-      "body": "Built for working crews."
+      "h3": "Lightweight",
+      "body": "Easy to carry."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, photographers and content creators."
+    "body": "For travel, vlogging and action cameras."
    }
   ],
   "images": [
@@ -11255,41 +11255,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "kondor-blue-male-d-tap-to-4-port-female-d-tap-splitter-hub-with-voltmeter-40cm",
   "name": "Kondor Blue Male D-Tap to 4-Port Female D-Tap Splitter Hub with Voltmeter (40cm)",
   "brand": "Kondor Blue",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Power & Data Cables",
   "price": 76,
   "sku": "kondor-blue-male-d-tap-to-4-port-female-d-tap-splitter-hub-with-voltmeter-16",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Kondor Blue. Supports a professional video workflow.",
-  "description": "The Kondor Blue Male D-Tap to 4-Port Female D-Tap Splitter Hub with Voltmeter (40cm) is a production accessory from Kondor Blue. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Power cable from Kondor Blue. Connects batteries and devices.",
+  "description": "The Kondor Blue Male D-Tap to 4-Port Female D-Tap Splitter Hub with Voltmeter (40cm) is a power cable from Kondor Blue. Connects batteries and devices. Connectors as listed in the product name.",
   "metaTitle": "Kondor Blue Male D-Tap to 4-Port Female D-Tap Splitter Hub…",
-  "metaDescription": "Production accessory from Kondor Blue. Supports a professional video workflow. The Kondor Blue Male D-Tap to 4-Port Female D-Tap Splitter Hub with Voltmeter…",
+  "metaDescription": "Power cable from Kondor Blue. Connects batteries and devices. The Kondor Blue Male D-Tap to 4-Port Female D-Tap Splitter Hub with Voltmeter (40cm) is a…",
   "content": [
    {
     "h2": "Kondor Blue Male D-Tap to 4-Port Female D-Tap Splitter Hub with Voltmeter Overview",
-    "body": "The Kondor Blue Male D-Tap to 4-Port Female D-Tap Splitter Hub with Voltmeter (40cm) is a production accessory from Kondor Blue. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Kondor Blue Male D-Tap to 4-Port Female D-Tap Splitter Hub with Voltmeter (40cm) is a power cable from Kondor Blue. Connects batteries and devices. Connectors as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Reliable Power",
+      "body": "Connects batteries and devices."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "body": "Connectors as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film crews."
    }
   ],
   "images": [
@@ -11300,41 +11300,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "kramer-c-hm-hm-pico-bk-10-ultra-slim-flexible-high-speed-hdmi-cable-with-etherne",
   "name": "Kramer C-HM/HM/PICO/BK-10 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 3m)",
   "brand": "Kramer",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 30,
   "sku": "kramer-c-hm-hm-pico-bk-10-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet-black-3m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Kramer. Supports a professional video workflow. 3m length.",
-  "description": "The Kramer C-HM/HM/PICO/BK-10 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 3m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 3m length.",
+  "shortDescription": "Video cable from Kramer. Reliable video connection. 3m length.",
+  "description": "The Kramer C-HM/HM/PICO/BK-10 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 3m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 3m length.",
   "metaTitle": "Kramer C-HM/HM/PICO/BK-10 Ultra-Slim Flexible High-Speed…",
-  "metaDescription": "Production accessory from Kramer. Supports a professional video workflow. 3m length. The Kramer C-HM/HM/PICO/BK-10 Ultra-Slim Flexible High-Speed HDMI Cable…",
+  "metaDescription": "Video cable from Kramer. Reliable video connection. 3m length. The Kramer C-HM/HM/PICO/BK-10 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black,…",
   "content": [
    {
     "h2": "Kramer C-HM/HM/PICO/BK-10 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet Overview",
-    "body": "The Kramer C-HM/HM/PICO/BK-10 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 3m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 3m length."
+    "body": "The Kramer C-HM/HM/PICO/BK-10 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 3m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 3m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Clean Signal",
+      "body": "Reliable video connection."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -11795,20 +11795,20 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "startech-hdmi-full-to-hdmi-micro-2m-high-speed-hdmi-cable-with-ethernet",
   "name": "StarTech - HDMI Full to HDMI Micro 2m - High Speed HDMI Cable with Ethernet",
   "brand": "StarTech",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 37,
   "sku": "startech-hdmi-full-to-hdmi-micro-2m-high-speed-hdmi-cable-with-ethernet",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from StarTech. Supports a professional video workflow. 2m length, High Speed HDMI Cable with Ethernet finish.",
-  "description": "The StarTech - HDMI Full to HDMI Micro 2m - High Speed HDMI Cable with Ethernet is a production accessory from StarTech. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 2m length, High Speed HDMI Cable with Ethernet finish.",
+  "shortDescription": "Video cable from StarTech. Reliable video connection. 2m length, High Speed HDMI Cable with Ethernet finish.",
+  "description": "The StarTech - HDMI Full to HDMI Micro 2m - High Speed HDMI Cable with Ethernet is a video cable from StarTech. Reliable video connection. Length as listed in the product name. Key details from the model name: 2m length, High Speed HDMI Cable with Ethernet finish.",
   "metaTitle": "StarTech - HDMI Full to HDMI Micro 2m - High Speed HDMI…",
-  "metaDescription": "Production accessory from StarTech. Supports a professional video workflow. 2m length, High Speed HDMI Cable with Ethernet finish.",
+  "metaDescription": "Video cable from StarTech. Reliable video connection. 2m length, High Speed HDMI Cable with Ethernet finish. The StarTech - HDMI Full to HDMI Micro 2m -…",
   "content": [
    {
     "h2": "StarTech - HDMI Full to HDMI Micro 2m - High Speed HDMI Cable with Ethernet Overview",
-    "body": "The StarTech - HDMI Full to HDMI Micro 2m - High Speed HDMI Cable with Ethernet is a production accessory from StarTech. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 2m length, High Speed HDMI Cable with Ethernet finish."
+    "body": "The StarTech - HDMI Full to HDMI Micro 2m - High Speed HDMI Cable with Ethernet is a video cable from StarTech. Reliable video connection. Length as listed in the product name. Key details from the model name: 2m length, High Speed HDMI Cable with Ethernet finish."
    },
    {
     "h2": "Key Features",
@@ -11818,18 +11818,18 @@ export const VIDEO_IMPORT_PRODUCTS = [
       "body": "2m length, High Speed HDMI Cable with Ethernet finish."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -11840,41 +11840,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "kramer-c-hm-hm-pico-bk-3-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet",
   "name": "Kramer C-HM/HM/PICO/BK-3 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.9m)",
   "brand": "Kramer",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 22,
   "sku": "kramer-c-hm-hm-pico-bk-3-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet-black-0-9m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Kramer. Supports a professional video workflow. 0.9m length.",
-  "description": "The Kramer C-HM/HM/PICO/BK-3 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.9m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 0.9m length.",
+  "shortDescription": "Video cable from Kramer. Reliable video connection. 0.9m length.",
+  "description": "The Kramer C-HM/HM/PICO/BK-3 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.9m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 0.9m length.",
   "metaTitle": "Kramer C-HM/HM/PICO/BK-3 Ultra-Slim Flexible High-Speed…",
-  "metaDescription": "Production accessory from Kramer. Supports a professional video workflow. 0.9m length. The Kramer C-HM/HM/PICO/BK-3 Ultra-Slim Flexible High-Speed HDMI…",
+  "metaDescription": "Video cable from Kramer. Reliable video connection. 0.9m length. The Kramer C-HM/HM/PICO/BK-3 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet…",
   "content": [
    {
     "h2": "Kramer C-HM/HM/PICO/BK-3 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet Overview",
-    "body": "The Kramer C-HM/HM/PICO/BK-3 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.9m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 0.9m length."
+    "body": "The Kramer C-HM/HM/PICO/BK-3 Ultra-Slim Flexible High-Speed HDMI Cable with Ethernet (Black, 0.9m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 0.9m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Clean Signal",
+      "body": "Reliable video connection."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -12020,41 +12020,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "cinetreak-ct-b1-4k-usb-uvc-to-hdmi-converter",
   "name": "CineTreak CT-B1 4K USB/UVC to HDMI Converter",
   "brand": "CineTreak",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Converters & Mini Converters",
   "price": 160,
   "sku": "cinetreak-ct-b1-4k-usb-uvc-to-hdmi-converter",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from CineTreak. Supports a professional video workflow.",
-  "description": "The CineTreak CT-B1 4K USB/UVC to HDMI Converter is a production accessory from CineTreak. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video converter from CineTreak. Converts between the signals listed in the product name.",
+  "description": "The CineTreak CT-B1 4K USB/UVC to HDMI Converter is a video converter from CineTreak. Converts between the signals listed in the product name. Made for broadcast, AV and live production.",
   "metaTitle": "CineTreak CT-B1 4K USB/UVC to HDMI Converter",
-  "metaDescription": "Production accessory from CineTreak. Supports a professional video workflow. The CineTreak CT-B1 4K USB/UVC to HDMI Converter is a production accessory from…",
+  "metaDescription": "Video converter from CineTreak. Converts between the signals listed in the product name. The CineTreak CT-B1 4K USB/UVC to HDMI Converter is a video…",
   "content": [
    {
     "h2": "CineTreak CT-B1 4K USB/UVC to HDMI Converter Overview",
-    "body": "The CineTreak CT-B1 4K USB/UVC to HDMI Converter is a production accessory from CineTreak. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The CineTreak CT-B1 4K USB/UVC to HDMI Converter is a video converter from CineTreak. Converts between the signals listed in the product name. Made for broadcast, AV and live production."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
+      "h3": "Signal Conversion",
+      "body": "Converts between the signals listed in the product name."
+     },
+     {
       "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "body": "Made for broadcast, AV and live production."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
-     },
-     {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For broadcast crews, AV installers and live events."
    }
   ],
   "images": [
@@ -12290,20 +12290,20 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "startech-hdmi-full-to-hdmi-mini-2m-high-speed-hdmi-cable-with-ethernet",
   "name": "StarTech - HDMI Full to HDMI Mini 2m - High Speed HDMI Cable with Ethernet",
   "brand": "StarTech",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 37,
   "sku": "startech-hdmi-full-to-hdmi-mini-2m-high-speed-hdmi-cable-with-ethernet",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from StarTech. Supports a professional video workflow. 2m length, High Speed HDMI Cable with Ethernet finish.",
-  "description": "The StarTech - HDMI Full to HDMI Mini 2m - High Speed HDMI Cable with Ethernet is a production accessory from StarTech. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 2m length, High Speed HDMI Cable with Ethernet finish.",
+  "shortDescription": "Video cable from StarTech. Reliable video connection. 2m length, High Speed HDMI Cable with Ethernet finish.",
+  "description": "The StarTech - HDMI Full to HDMI Mini 2m - High Speed HDMI Cable with Ethernet is a video cable from StarTech. Reliable video connection. Length as listed in the product name. Key details from the model name: 2m length, High Speed HDMI Cable with Ethernet finish.",
   "metaTitle": "StarTech - HDMI Full to HDMI Mini 2m - High Speed HDMI…",
-  "metaDescription": "Production accessory from StarTech. Supports a professional video workflow. 2m length, High Speed HDMI Cable with Ethernet finish.",
+  "metaDescription": "Video cable from StarTech. Reliable video connection. 2m length, High Speed HDMI Cable with Ethernet finish. The StarTech - HDMI Full to HDMI Mini 2m - High…",
   "content": [
    {
     "h2": "StarTech - HDMI Full to HDMI Mini 2m - High Speed HDMI Cable with Ethernet Overview",
-    "body": "The StarTech - HDMI Full to HDMI Mini 2m - High Speed HDMI Cable with Ethernet is a production accessory from StarTech. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 2m length, High Speed HDMI Cable with Ethernet finish."
+    "body": "The StarTech - HDMI Full to HDMI Mini 2m - High Speed HDMI Cable with Ethernet is a video cable from StarTech. Reliable video connection. Length as listed in the product name. Key details from the model name: 2m length, High Speed HDMI Cable with Ethernet finish."
    },
    {
     "h2": "Key Features",
@@ -12313,18 +12313,18 @@ export const VIDEO_IMPORT_PRODUCTS = [
       "body": "2m length, High Speed HDMI Cable with Ethernet finish."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -12515,41 +12515,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "afidus-atl-230-full-hd-time-lapse-camera",
   "name": "Afidus ATL-230 Full HD Time Lapse Camera",
   "brand": "Afidus",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "radio-security",
+  "subcategory": "Security Cameras",
   "price": 569,
   "sku": "afidus-atl-230-full-hd-time-lapse-camera",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Afidus. Supports a professional video workflow.",
-  "description": "The Afidus ATL-230 Full HD Time Lapse Camera is a production accessory from Afidus. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Time-lapse camera from Afidus. Record projects over weeks or months.",
+  "description": "The Afidus ATL-230 Full HD Time Lapse Camera is a time-lapse camera from Afidus. Record projects over weeks or months. Outdoor ready.",
   "metaTitle": "Afidus ATL-230 Full HD Time Lapse Camera",
-  "metaDescription": "Production accessory from Afidus. Supports a professional video workflow. The Afidus ATL-230 Full HD Time Lapse Camera is a production accessory from…",
+  "metaDescription": "Time-lapse camera from Afidus. Record projects over weeks or months. The Afidus ATL-230 Full HD Time Lapse Camera is a time-lapse camera from Afidus. Record…",
   "content": [
    {
     "h2": "Afidus ATL-230 Full HD Time Lapse Camera Overview",
-    "body": "The Afidus ATL-230 Full HD Time Lapse Camera is a production accessory from Afidus. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Afidus ATL-230 Full HD Time Lapse Camera is a time-lapse camera from Afidus. Record projects over weeks or months. Outdoor ready."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Long-Term Capture",
+      "body": "Record projects over weeks or months."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Weather Resistant",
+      "body": "Outdoor ready."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Easy Setup",
+      "body": "Simple installation."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For construction, events and nature projects."
    }
   ],
   "images": [
@@ -12605,41 +12605,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "connex-xmjs-1-cable-with-male-xlr-and-1-4-inch-balanced-trs-connectors",
   "name": "Connex XMJS-1 cable with male XLR and 1/4-inch balanced TRS connectors",
   "brand": "Connex",
-  "category": "video",
-  "subcategory": "Timecode, Audio & Sync",
+  "category": "cables-connectors",
+  "subcategory": "Audio Cables",
   "price": 14.25,
   "sku": "connex-xmjs-1-pro-audio-cable-male-xlr-to-1-4-balanced-trs-1-5m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Sync and audio accessory from Connex. Keeps cameras and audio aligned. 4-inch size.",
-  "description": "The Connex XMJS-1 cable with male XLR and 1/4-inch balanced TRS connectors is a sync and audio accessory from Connex. Keeps cameras and audio aligned. Quick to rig on set. Key details from the model name: 4-inch size.",
+  "shortDescription": "Audio cable from Connex. Reliable audio connection. 4-inch size.",
+  "description": "The Connex XMJS-1 cable with male XLR and 1/4-inch balanced TRS connectors is an audio cable from Connex. Reliable audio connection. Length as listed in the product name. Key details from the model name: 4-inch size.",
   "metaTitle": "Connex XMJS-1 cable with male XLR and 1/4-inch balanced…",
-  "metaDescription": "Sync and audio accessory from Connex. Keeps cameras and audio aligned. 4-inch size. The Connex XMJS-1 cable with male XLR and 1/4-inch balanced TRS…",
+  "metaDescription": "Audio cable from Connex. Reliable audio connection. 4-inch size. The Connex XMJS-1 cable with male XLR and 1/4-inch balanced TRS connectors is an audio…",
   "content": [
    {
     "h2": "Connex XMJS-1 cable with male XLR and 1/4-inch balanced TRS connectors Overview",
-    "body": "The Connex XMJS-1 cable with male XLR and 1/4-inch balanced TRS connectors is a sync and audio accessory from Connex. Keeps cameras and audio aligned. Quick to rig on set. Key details from the model name: 4-inch size."
+    "body": "The Connex XMJS-1 cable with male XLR and 1/4-inch balanced TRS connectors is an audio cable from Connex. Reliable audio connection. Length as listed in the product name. Key details from the model name: 4-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Stay in Sync",
-      "body": "Keeps cameras and audio aligned."
+      "h3": "Clean Signal",
+      "body": "Reliable audio connection."
      },
      {
-      "h3": "Simple Setup",
-      "body": "Quick to rig on set."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for production use."
+      "h3": "Pro Build",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and sound recordists."
+    "body": "For musicians, engineers and crews."
    }
   ],
   "images": [
@@ -12695,41 +12695,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "avenger-c1000-drop-ceiling-scissor-clamp",
   "name": "Avenger C1000 Drop Ceiling Scissor Clamp",
   "brand": "Avenger",
-  "category": "video",
-  "subcategory": "Camera Cages & Plates",
+  "category": "lighting-studio",
+  "subcategory": "Stands & Grip",
   "price": 34,
   "sku": "avenger-c1000-drop-ceiling-scissor-clamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera rigging accessory from Avenger. Mount and protect your camera.",
-  "description": "The Avenger C1000 Drop Ceiling Scissor Clamp is a camera rigging accessory from Avenger. Mount and protect your camera. Attach monitors, mics and handles.",
+  "shortDescription": "Lighting stand or grip item from Avenger. Holds lights and modifiers safely.",
+  "description": "The Avenger C1000 Drop Ceiling Scissor Clamp is a lighting stand or grip item from Avenger. Holds lights and modifiers safely. Position gear where you need it.",
   "metaTitle": "Avenger C1000 Drop Ceiling Scissor Clamp",
-  "metaDescription": "Camera rigging accessory from Avenger. Mount and protect your camera. The Avenger C1000 Drop Ceiling Scissor Clamp is a camera rigging accessory from…",
+  "metaDescription": "Lighting stand or grip item from Avenger. Holds lights and modifiers safely. The Avenger C1000 Drop Ceiling Scissor Clamp is a lighting stand or grip item…",
   "content": [
    {
     "h2": "Avenger C1000 Drop Ceiling Scissor Clamp Overview",
-    "body": "The Avenger C1000 Drop Ceiling Scissor Clamp is a camera rigging accessory from Avenger. Mount and protect your camera. Attach monitors, mics and handles."
+    "body": "The Avenger C1000 Drop Ceiling Scissor Clamp is a lighting stand or grip item from Avenger. Holds lights and modifiers safely. Position gear where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Rigging",
-      "body": "Mount and protect your camera."
+      "h3": "Secure Support",
+      "body": "Holds lights and modifiers safely."
      },
      {
-      "h3": "Expandable",
-      "body": "Attach monitors, mics and handles."
+      "h3": "Adjustable",
+      "body": "Position gear where you need it."
      },
      {
-      "h3": "Precise Fit",
-      "body": "Designed for the cameras or systems listed."
+      "h3": "Pro Build",
+      "body": "Built for film sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For grips, gaffers and photographers."
    }
   ],
   "images": [
@@ -13190,41 +13190,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "kramer-c-hm-hm-pro35-premium-high-speed-hdmi-cable-with-ethernet-10-7m",
   "name": "Kramer C-HM/HM/PRO35 Premium High-Speed HDMI Cable with Ethernet (10.7m)",
   "brand": "Kramer",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 109,
   "sku": "kramer-c-hm-hm-pro35-premium-high-speed-hdmi-cable-with-ethernet-10-7m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Kramer. Supports a professional video workflow. 10.7m length.",
-  "description": "The Kramer C-HM/HM/PRO35 Premium High-Speed HDMI Cable with Ethernet (10.7m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 10.7m length.",
+  "shortDescription": "Video cable from Kramer. Reliable video connection. 10.7m length.",
+  "description": "The Kramer C-HM/HM/PRO35 Premium High-Speed HDMI Cable with Ethernet (10.7m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 10.7m length.",
   "metaTitle": "Kramer C-HM/HM/PRO35 Premium High-Speed HDMI Cable with…",
-  "metaDescription": "Production accessory from Kramer. Supports a professional video workflow. 10.7m length. The Kramer C-HM/HM/PRO35 Premium High-Speed HDMI Cable with Ethernet…",
+  "metaDescription": "Video cable from Kramer. Reliable video connection. 10.7m length. The Kramer C-HM/HM/PRO35 Premium High-Speed HDMI Cable with Ethernet (10.7m) is a video…",
   "content": [
    {
     "h2": "Kramer C-HM/HM/PRO35 Premium High-Speed HDMI Cable with Ethernet Overview",
-    "body": "The Kramer C-HM/HM/PRO35 Premium High-Speed HDMI Cable with Ethernet (10.7m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 10.7m length."
+    "body": "The Kramer C-HM/HM/PRO35 Premium High-Speed HDMI Cable with Ethernet (10.7m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 10.7m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Clean Signal",
+      "body": "Reliable video connection."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -13505,41 +13505,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "brinno-bcc5000-outdoor-time-lapse-camera-bundle",
   "name": "Brinno BCC5000 Outdoor Time-Lapse Camera Bundle",
   "brand": "Brinno",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "radio-security",
+  "subcategory": "Security Cameras",
   "price": 3229,
   "sku": "brinno-bcc5000-outdoor-time-lapse-camera-bundle",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Brinno. Supports a professional video workflow.",
-  "description": "The Brinno BCC5000 Outdoor Time-Lapse Camera Bundle is a production accessory from Brinno. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Time-lapse camera from Brinno. Record projects over weeks or months.",
+  "description": "The Brinno BCC5000 Outdoor Time-Lapse Camera Bundle is a time-lapse camera from Brinno. Record projects over weeks or months. Outdoor ready.",
   "metaTitle": "Brinno BCC5000 Outdoor Time-Lapse Camera Bundle",
-  "metaDescription": "Production accessory from Brinno. Supports a professional video workflow. The Brinno BCC5000 Outdoor Time-Lapse Camera Bundle is a production accessory from…",
+  "metaDescription": "Time-lapse camera from Brinno. Record projects over weeks or months. The Brinno BCC5000 Outdoor Time-Lapse Camera Bundle is a time-lapse camera from Brinno.…",
   "content": [
    {
     "h2": "Brinno BCC5000 Outdoor Time-Lapse Camera Bundle Overview",
-    "body": "The Brinno BCC5000 Outdoor Time-Lapse Camera Bundle is a production accessory from Brinno. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Brinno BCC5000 Outdoor Time-Lapse Camera Bundle is a time-lapse camera from Brinno. Record projects over weeks or months. Outdoor ready."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Long-Term Capture",
+      "body": "Record projects over weeks or months."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Weather Resistant",
+      "body": "Outdoor ready."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Easy Setup",
+      "body": "Simple installation."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For construction, events and nature projects."
    }
   ],
   "images": [
@@ -13595,41 +13595,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "obsbot-tail-2-ai-powered-ptzr-4k-live-production-camera",
   "name": "OBSBOT Tail 2 AI-Powered PTZR 4K Live Production Camera",
   "brand": "OBSBOT",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "streaming-podcasting",
+  "subcategory": "Webcams & Streaming Kits",
   "price": 2277,
   "sku": "obsbot-tail-2-ai-powered-ptzr-4k-live-production-camera",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from OBSBOT. Supports a professional video workflow.",
-  "description": "The OBSBOT Tail 2 AI-Powered PTZR 4K Live Production Camera is a production accessory from OBSBOT. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "PTZ streaming camera from OBSBOT. Remote camera movement.",
+  "description": "The OBSBOT Tail 2 AI-Powered PTZR 4K Live Production Camera is a PTZ streaming camera from OBSBOT. Remote camera movement. Follows presenters on supported models.",
   "metaTitle": "OBSBOT Tail 2 AI-Powered PTZR 4K Live Production Camera",
-  "metaDescription": "Production accessory from OBSBOT. Supports a professional video workflow. The OBSBOT Tail 2 AI-Powered PTZR 4K Live Production Camera is a production…",
+  "metaDescription": "PTZ streaming camera from OBSBOT. Remote camera movement. The OBSBOT Tail 2 AI-Powered PTZR 4K Live Production Camera is a PTZ streaming camera from OBSBOT.…",
   "content": [
    {
     "h2": "OBSBOT Tail 2 AI-Powered PTZR 4K Live Production Camera Overview",
-    "body": "The OBSBOT Tail 2 AI-Powered PTZR 4K Live Production Camera is a production accessory from OBSBOT. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The OBSBOT Tail 2 AI-Powered PTZR 4K Live Production Camera is a PTZ streaming camera from OBSBOT. Remote camera movement. Follows presenters on supported models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Pan, Tilt and Zoom",
+      "body": "Remote camera movement."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "AI Tracking",
+      "body": "Follows presenters on supported models."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Streaming Outputs",
+      "body": "Connect to switchers and software."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For churches, lectures, events and studios."
    }
   ],
   "images": [
@@ -13641,30 +13641,30 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Hollyland Monitor Hood for Pyro 7",
   "brand": "Hollyland",
   "category": "video",
-  "subcategory": "Monitors & Recorders",
+  "subcategory": "Monitor Mounts & Accessories",
   "price": 39,
   "sku": "hollyland-monitor-hood-for-pyro-7",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Monitor or recorder from Hollyland. Accurate on-camera monitoring.",
-  "description": "The Hollyland Monitor Hood for Pyro 7 is a monitor or recorder from Hollyland. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model.",
+  "shortDescription": "Monitor accessory from Hollyland. Holds and protects your monitor.",
+  "description": "The Hollyland Monitor Hood for Pyro 7 is a monitor accessory from Hollyland. Holds and protects your monitor. Designed for the monitor listed in the name.",
   "metaTitle": "Hollyland Monitor Hood for Pyro 7",
-  "metaDescription": "Monitor or recorder from Hollyland. Accurate on-camera monitoring. The Hollyland Monitor Hood for Pyro 7 is a monitor or recorder from Hollyland. Accurate…",
+  "metaDescription": "Monitor accessory from Hollyland. Holds and protects your monitor. The Hollyland Monitor Hood for Pyro 7 is a monitor accessory from Hollyland. Holds and…",
   "content": [
    {
     "h2": "Hollyland Monitor Hood for Pyro 7 Overview",
-    "body": "The Hollyland Monitor Hood for Pyro 7 is a monitor or recorder from Hollyland. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model."
+    "body": "The Hollyland Monitor Hood for Pyro 7 is a monitor accessory from Hollyland. Holds and protects your monitor. Designed for the monitor listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "See Your Shot",
-      "body": "Accurate on-camera monitoring."
+      "h3": "Secure Mounting",
+      "body": "Holds and protects your monitor."
      },
      {
-      "h3": "Pro Inputs",
-      "body": "Connects to cameras via HDMI or SDI, depending on model."
+      "h3": "Fit as Listed",
+      "body": "Designed for the monitor listed in the name."
      },
      {
       "h3": "Field Ready",
@@ -13674,7 +13674,7 @@ export const VIDEO_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For camera operators, directors and DITs."
+    "body": "For camera operators."
    }
   ],
   "images": [
@@ -13955,41 +13955,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "kramer-c-hm-hm-pro15-premium-high-speed-hdmi-cable-with-ethernet-4-6m",
   "name": "Kramer C-HM/HM/PRO15 Premium High-Speed HDMI Cable with Ethernet (4.6m)",
   "brand": "Kramer",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 57,
   "sku": "kramer-c-hm-hm-pro15-premium-high-speed-hdmi-cable-with-ethernet-4-6m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Kramer. Supports a professional video workflow. 4.6m length.",
-  "description": "The Kramer C-HM/HM/PRO15 Premium High-Speed HDMI Cable with Ethernet (4.6m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 4.6m length.",
+  "shortDescription": "Video cable from Kramer. Reliable video connection. 4.6m length.",
+  "description": "The Kramer C-HM/HM/PRO15 Premium High-Speed HDMI Cable with Ethernet (4.6m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 4.6m length.",
   "metaTitle": "Kramer C-HM/HM/PRO15 Premium High-Speed HDMI Cable with…",
-  "metaDescription": "Production accessory from Kramer. Supports a professional video workflow. 4.6m length. The Kramer C-HM/HM/PRO15 Premium High-Speed HDMI Cable with Ethernet…",
+  "metaDescription": "Video cable from Kramer. Reliable video connection. 4.6m length. The Kramer C-HM/HM/PRO15 Premium High-Speed HDMI Cable with Ethernet (4.6m) is a video…",
   "content": [
    {
     "h2": "Kramer C-HM/HM/PRO15 Premium High-Speed HDMI Cable with Ethernet Overview",
-    "body": "The Kramer C-HM/HM/PRO15 Premium High-Speed HDMI Cable with Ethernet (4.6m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 4.6m length."
+    "body": "The Kramer C-HM/HM/PRO15 Premium High-Speed HDMI Cable with Ethernet (4.6m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 4.6m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Clean Signal",
+      "body": "Reliable video connection."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -14090,41 +14090,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "accsoon-soft-case-for-cineview-he-quad-and-se",
   "name": "Accsoon Soft Case for CineView HE, Quad and SE",
   "brand": "Accsoon",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cases-bags",
+  "subcategory": "Shoulder & Sling Bags",
   "price": 27,
   "sku": "accsoon-soft-case-for-cineview-he-quad-and-se",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Accsoon. Supports a professional video workflow.",
-  "description": "The Accsoon Soft Case for CineView HE, Quad and SE is a production accessory from Accsoon. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera bag from Accsoon. Get to your gear fast.",
+  "description": "The Accsoon Soft Case for CineView HE, Quad and SE is a camera bag from Accsoon. Get to your gear fast. Pockets and dividers for kit.",
   "metaTitle": "Accsoon Soft Case for CineView HE, Quad and SE",
-  "metaDescription": "Production accessory from Accsoon. Supports a professional video workflow. The Accsoon Soft Case for CineView HE, Quad and SE is a production accessory from…",
+  "metaDescription": "Camera bag from Accsoon. Get to your gear fast. The Accsoon Soft Case for CineView HE, Quad and SE is a camera bag from Accsoon. Get to your gear fast.…",
   "content": [
    {
     "h2": "Accsoon Soft Case for CineView HE, Quad and SE Overview",
-    "body": "The Accsoon Soft Case for CineView HE, Quad and SE is a production accessory from Accsoon. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Accsoon Soft Case for CineView HE, Quad and SE is a camera bag from Accsoon. Get to your gear fast. Pockets and dividers for kit."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Quick Access",
+      "body": "Get to your gear fast."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Organised",
+      "body": "Pockets and dividers for kit."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Comfortable",
+      "body": "Easy to carry all day."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and creators."
    }
   ],
   "images": [
@@ -14135,41 +14135,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "insta360-114cm-invisible-selfie-stick",
   "name": "Insta360 114cm Invisible Selfie Stick",
   "brand": "Insta360",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "mobile",
+  "subcategory": "Smartphone Gimbals",
   "price": 50,
   "sku": "insta360-114cm-invisible-selfie-stick",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Insta360. Supports a professional video workflow.",
-  "description": "The Insta360 114cm Invisible Selfie Stick is a production accessory from Insta360. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Selfie stick and tripod from Insta360. Shoot wider and higher angles.",
+  "description": "The Insta360 114cm Invisible Selfie Stick is a selfie stick and tripod from Insta360. Shoot wider and higher angles. Stands on its own for hands-free shots.",
   "metaTitle": "Insta360 114cm Invisible Selfie Stick",
-  "metaDescription": "Production accessory from Insta360. Supports a professional video workflow. The Insta360 114cm Invisible Selfie Stick is a production accessory from…",
+  "metaDescription": "Selfie stick and tripod from Insta360. Shoot wider and higher angles. The Insta360 114cm Invisible Selfie Stick is a selfie stick and tripod from Insta360.…",
   "content": [
    {
     "h2": "Insta360 114cm Invisible Selfie Stick Overview",
-    "body": "The Insta360 114cm Invisible Selfie Stick is a production accessory from Insta360. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Insta360 114cm Invisible Selfie Stick is a selfie stick and tripod from Insta360. Shoot wider and higher angles. Stands on its own for hands-free shots."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Extended Reach",
+      "body": "Shoot wider and higher angles."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Tripod Mode",
+      "body": "Stands on its own for hands-free shots."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Lightweight",
+      "body": "Easy to carry."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For travel, vlogging and action cameras."
    }
   ],
   "images": [
@@ -14541,40 +14541,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Hollyland Pyro 7 Wireless Transceiver Monitor Kit (Set of Two)",
   "brand": "Hollyland",
   "category": "video",
-  "subcategory": "Monitors & Recorders",
+  "subcategory": "Rigs & Wireless Video",
   "price": 1670,
   "sku": "hollyland-pyro-7-wireless-transceiver-monitor-kit-set-of-two",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Monitor or recorder from Hollyland. Accurate on-camera monitoring.",
-  "description": "The Hollyland Pyro 7 Wireless Transceiver Monitor Kit (Set of Two) is a monitor or recorder from Hollyland. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model.",
+  "shortDescription": "Production accessory from Hollyland. Supports a professional video workflow.",
+  "description": "The Hollyland Pyro 7 Wireless Transceiver Monitor Kit (Set of Two) is a production accessory from Hollyland. Supports a professional video workflow. Designed for the system listed in the name.",
   "metaTitle": "Hollyland Pyro 7 Wireless Transceiver Monitor Kit",
-  "metaDescription": "Monitor or recorder from Hollyland. Accurate on-camera monitoring. The Hollyland Pyro 7 Wireless Transceiver Monitor Kit (Set of Two) is a monitor or…",
+  "metaDescription": "Production accessory from Hollyland. Supports a professional video workflow. The Hollyland Pyro 7 Wireless Transceiver Monitor Kit (Set of Two) is a…",
   "content": [
    {
     "h2": "Hollyland Pyro 7 Wireless Transceiver Monitor Kit Overview",
-    "body": "The Hollyland Pyro 7 Wireless Transceiver Monitor Kit (Set of Two) is a monitor or recorder from Hollyland. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model."
+    "body": "The Hollyland Pyro 7 Wireless Transceiver Monitor Kit (Set of Two) is a production accessory from Hollyland. Supports a professional video workflow. Designed for the system listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "See Your Shot",
-      "body": "Accurate on-camera monitoring."
+      "h3": "Production Ready",
+      "body": "Supports a professional video workflow."
      },
      {
-      "h3": "Pro Inputs",
-      "body": "Connects to cameras via HDMI or SDI, depending on model."
+      "h3": "Fit as Listed",
+      "body": "Designed for the system listed in the name."
      },
      {
-      "h3": "Field Ready",
-      "body": "Built for set use."
+      "h3": "Reliable",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For camera operators, directors and DITs."
+    "body": "For film, broadcast and live production."
    }
   ],
   "images": [
@@ -14676,30 +14676,30 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "SmallRig 4637 HawkLock H21 Monitor Support for DJI Stabilizers",
   "brand": "SmallRig",
   "category": "video",
-  "subcategory": "Monitors & Recorders",
+  "subcategory": "Monitor Mounts & Accessories",
   "price": 89,
   "sku": "smallrig-4637-hawklock-h21-monitor-support-for-dji-stabilizers",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Monitor or recorder from SmallRig. Accurate on-camera monitoring.",
-  "description": "The SmallRig 4637 HawkLock H21 Monitor Support for DJI Stabilizers is a monitor or recorder from SmallRig. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model.",
+  "shortDescription": "Monitor accessory from SmallRig. Holds and protects your monitor.",
+  "description": "The SmallRig 4637 HawkLock H21 Monitor Support for DJI Stabilizers is a monitor accessory from SmallRig. Holds and protects your monitor. Designed for the monitor listed in the name.",
   "metaTitle": "SmallRig 4637 HawkLock H21 Monitor Support for DJI…",
-  "metaDescription": "Monitor or recorder from SmallRig. Accurate on-camera monitoring. The SmallRig 4637 HawkLock H21 Monitor Support for DJI Stabilizers is a monitor or…",
+  "metaDescription": "Monitor accessory from SmallRig. Holds and protects your monitor. The SmallRig 4637 HawkLock H21 Monitor Support for DJI Stabilizers is a monitor accessory…",
   "content": [
    {
     "h2": "SmallRig 4637 HawkLock H21 Monitor Support for DJI Stabilizers Overview",
-    "body": "The SmallRig 4637 HawkLock H21 Monitor Support for DJI Stabilizers is a monitor or recorder from SmallRig. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model."
+    "body": "The SmallRig 4637 HawkLock H21 Monitor Support for DJI Stabilizers is a monitor accessory from SmallRig. Holds and protects your monitor. Designed for the monitor listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "See Your Shot",
-      "body": "Accurate on-camera monitoring."
+      "h3": "Secure Mounting",
+      "body": "Holds and protects your monitor."
      },
      {
-      "h3": "Pro Inputs",
-      "body": "Connects to cameras via HDMI or SDI, depending on model."
+      "h3": "Fit as Listed",
+      "body": "Designed for the monitor listed in the name."
      },
      {
       "h3": "Field Ready",
@@ -14709,7 +14709,7 @@ export const VIDEO_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For camera operators, directors and DITs."
+    "body": "For camera operators."
    }
   ],
   "images": [
@@ -14720,41 +14720,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "manfrotto-037-reversible-short-stud-with-3-8in-and-1-4in-20-threads",
   "name": "Manfrotto 037 Reversible Short Stud, with 3/8\" & 1/4\"-20 Threads",
   "brand": "Manfrotto",
-  "category": "video",
-  "subcategory": "Camera Cages & Plates",
+  "category": "lighting-studio",
+  "subcategory": "Stands & Grip",
   "price": 14.25,
   "sku": "manfrotto-037-reversible-short-stud-with-3-8-1-4-20-threads",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera rigging accessory from Manfrotto. Mount and protect your camera. 8-inch size.",
-  "description": "The Manfrotto 037 Reversible Short Stud, with 3/8\" & 1/4\"-20 Threads is a camera rigging accessory from Manfrotto. Mount and protect your camera. Attach monitors, mics and handles. Key details from the model name: 8-inch size.",
+  "shortDescription": "Lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. 8-inch size.",
+  "description": "The Manfrotto 037 Reversible Short Stud, with 3/8\" & 1/4\"-20 Threads is a lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. Position gear where you need it. Key details from the model name: 8-inch size.",
   "metaTitle": "Manfrotto 037 Reversible Short Stud, with 3/8\" & 1/4\"-20…",
-  "metaDescription": "Camera rigging accessory from Manfrotto. Mount and protect your camera. 8-inch size. The Manfrotto 037 Reversible Short Stud, with 3/8\" & 1/4\"-20 Threads is…",
+  "metaDescription": "Lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. 8-inch size. The Manfrotto 037 Reversible Short Stud, with 3/8\" & 1/4\"-20…",
   "content": [
    {
     "h2": "Manfrotto 037 Reversible Short Stud, with 3/8\" & 1/4\"-20 Threads Overview",
-    "body": "The Manfrotto 037 Reversible Short Stud, with 3/8\" & 1/4\"-20 Threads is a camera rigging accessory from Manfrotto. Mount and protect your camera. Attach monitors, mics and handles. Key details from the model name: 8-inch size."
+    "body": "The Manfrotto 037 Reversible Short Stud, with 3/8\" & 1/4\"-20 Threads is a lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. Position gear where you need it. Key details from the model name: 8-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Rigging",
-      "body": "Mount and protect your camera."
+      "h3": "Secure Support",
+      "body": "Holds lights and modifiers safely."
      },
      {
-      "h3": "Expandable",
-      "body": "Attach monitors, mics and handles."
+      "h3": "Adjustable",
+      "body": "Position gear where you need it."
      },
      {
-      "h3": "Precise Fit",
-      "body": "Designed for the cameras or systems listed."
+      "h3": "Pro Build",
+      "body": "Built for film sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For grips, gaffers and photographers."
    }
   ],
   "images": [
@@ -14900,41 +14900,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "thypoch-simera-28mm-f-1-4-nikon-z-black",
   "name": "Thypoch Simera 28mm f/1.4 (Nikon Z, Black)",
   "brand": "Thypoch",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "photography",
+  "subcategory": "Lenses",
   "price": 635,
   "sku": "thypoch-simera-28mm-f-1-4-nikon-z-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Thypoch. Supports a professional video workflow.",
-  "description": "The Thypoch Simera 28mm f/1.4 (Nikon Z, Black) is a production accessory from Thypoch. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Lens from Thypoch. Shapes the look of your photos and video.",
+  "description": "The Thypoch Simera 28mm f/1.4 (Nikon Z, Black) is a lens from Thypoch. Shapes the look of your photos and video. Fits the mount listed in the product name.",
   "metaTitle": "Thypoch Simera 28mm f/1.4 (Nikon Z, Black)",
-  "metaDescription": "Production accessory from Thypoch. Supports a professional video workflow. The Thypoch Simera 28mm f/1.4 (Nikon Z, Black) is a production accessory from…",
+  "metaDescription": "Lens from Thypoch. Shapes the look of your photos and video. The Thypoch Simera 28mm f/1.4 (Nikon Z, Black) is a lens from Thypoch. Shapes the look of your…",
   "content": [
    {
     "h2": "Thypoch Simera 28mm f/1.4 Overview",
-    "body": "The Thypoch Simera 28mm f/1.4 (Nikon Z, Black) is a production accessory from Thypoch. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Thypoch Simera 28mm f/1.4 (Nikon Z, Black) is a lens from Thypoch. Shapes the look of your photos and video. Fits the mount listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Image Character",
+      "body": "Shapes the look of your photos and video."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Mount as Listed",
+      "body": "Fits the mount listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Quality Optics",
+      "body": "Built for sharp results."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -14945,41 +14945,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "inca-microfiber-magic-fibre-cleaning-cloth",
   "name": "Inca Microfiber Magic Fibre Cleaning Cloth",
   "brand": "Inca",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "photography",
+  "subcategory": "Camera Accessories",
   "price": 9.45,
   "sku": "inca-microfiber-magic-fibre-cleaning-cloth",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Inca. Supports a professional video workflow.",
-  "description": "The Inca Microfiber Magic Fibre Cleaning Cloth is a production accessory from Inca. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera accessory from Inca. Keeps your camera kit working well.",
+  "description": "The Inca Microfiber Magic Fibre Cleaning Cloth is a camera accessory from Inca. Keeps your camera kit working well. Designed for the gear listed in the name.",
   "metaTitle": "Inca Microfiber Magic Fibre Cleaning Cloth",
-  "metaDescription": "Production accessory from Inca. Supports a professional video workflow. The Inca Microfiber Magic Fibre Cleaning Cloth is a production accessory from Inca.…",
+  "metaDescription": "Camera accessory from Inca. Keeps your camera kit working well. The Inca Microfiber Magic Fibre Cleaning Cloth is a camera accessory from Inca. Keeps your…",
   "content": [
    {
     "h2": "Inca Microfiber Magic Fibre Cleaning Cloth Overview",
-    "body": "The Inca Microfiber Magic Fibre Cleaning Cloth is a production accessory from Inca. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Inca Microfiber Magic Fibre Cleaning Cloth is a camera accessory from Inca. Keeps your camera kit working well. Designed for the gear listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Camera Essential",
+      "body": "Keeps your camera kit working well."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "body": "Designed for the gear listed in the name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -15170,41 +15170,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "kramer-c-hm-hm-pro25-premium-high-speed-hdmi-cable-with-ethernet-7-6m",
   "name": "Kramer C-HM/HM/PRO25 Premium High-Speed HDMI Cable with Ethernet (7.6m)",
   "brand": "Kramer",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 80,
   "sku": "kramer-c-hm-hm-pro25-premium-high-speed-hdmi-cable-with-ethernet-7-6m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Kramer. Supports a professional video workflow. 7.6m length.",
-  "description": "The Kramer C-HM/HM/PRO25 Premium High-Speed HDMI Cable with Ethernet (7.6m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 7.6m length.",
+  "shortDescription": "Video cable from Kramer. Reliable video connection. 7.6m length.",
+  "description": "The Kramer C-HM/HM/PRO25 Premium High-Speed HDMI Cable with Ethernet (7.6m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 7.6m length.",
   "metaTitle": "Kramer C-HM/HM/PRO25 Premium High-Speed HDMI Cable with…",
-  "metaDescription": "Production accessory from Kramer. Supports a professional video workflow. 7.6m length. The Kramer C-HM/HM/PRO25 Premium High-Speed HDMI Cable with Ethernet…",
+  "metaDescription": "Video cable from Kramer. Reliable video connection. 7.6m length. The Kramer C-HM/HM/PRO25 Premium High-Speed HDMI Cable with Ethernet (7.6m) is a video…",
   "content": [
    {
     "h2": "Kramer C-HM/HM/PRO25 Premium High-Speed HDMI Cable with Ethernet Overview",
-    "body": "The Kramer C-HM/HM/PRO25 Premium High-Speed HDMI Cable with Ethernet (7.6m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 7.6m length."
+    "body": "The Kramer C-HM/HM/PRO25 Premium High-Speed HDMI Cable with Ethernet (7.6m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 7.6m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Clean Signal",
+      "body": "Reliable video connection."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -15755,41 +15755,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "brinno-bcc2000-construction-trio-bundle-pack",
   "name": "Brinno BCC2000 Construction Trio Bundle Pack",
   "brand": "Brinno",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "radio-security",
+  "subcategory": "Security Cameras",
   "price": 1039,
   "sku": "brinno-bcc2000-construction-trio-bundle-pack",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Brinno. Supports a professional video workflow.",
-  "description": "The Brinno BCC2000 Construction Trio Bundle Pack is a production accessory from Brinno. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Time-lapse camera from Brinno. Record projects over weeks or months.",
+  "description": "The Brinno BCC2000 Construction Trio Bundle Pack is a time-lapse camera from Brinno. Record projects over weeks or months. Outdoor ready.",
   "metaTitle": "Brinno BCC2000 Construction Trio Bundle Pack",
-  "metaDescription": "Production accessory from Brinno. Supports a professional video workflow. The Brinno BCC2000 Construction Trio Bundle Pack is a production accessory from…",
+  "metaDescription": "Time-lapse camera from Brinno. Record projects over weeks or months. The Brinno BCC2000 Construction Trio Bundle Pack is a time-lapse camera from Brinno.…",
   "content": [
    {
     "h2": "Brinno BCC2000 Construction Trio Bundle Pack Overview",
-    "body": "The Brinno BCC2000 Construction Trio Bundle Pack is a production accessory from Brinno. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Brinno BCC2000 Construction Trio Bundle Pack is a time-lapse camera from Brinno. Record projects over weeks or months. Outdoor ready."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Long-Term Capture",
+      "body": "Record projects over weeks or months."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Weather Resistant",
+      "body": "Outdoor ready."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Easy Setup",
+      "body": "Simple installation."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For construction, events and nature projects."
    }
   ],
   "images": [
@@ -15800,41 +15800,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "brinno-bcc2000plus-construction-trio-bundle-pack-with-camera-extender-kit",
   "name": "Brinno BCC2000Plus Construction Trio Bundle Pack with Camera Extender Kit",
   "brand": "Brinno",
-  "category": "video",
-  "subcategory": "Camera Cages & Plates",
+  "category": "radio-security",
+  "subcategory": "Security Cameras",
   "price": 1072,
   "sku": "brinno-bcc2000-construction-camera-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera rigging accessory from Brinno. Mount and protect your camera.",
-  "description": "The Brinno BCC2000Plus Construction Trio Bundle Pack with Camera Extender Kit is a camera rigging accessory from Brinno. Mount and protect your camera. Attach monitors, mics and handles.",
+  "shortDescription": "Time-lapse camera from Brinno. Record projects over weeks or months.",
+  "description": "The Brinno BCC2000Plus Construction Trio Bundle Pack with Camera Extender Kit is a time-lapse camera from Brinno. Record projects over weeks or months. Outdoor ready.",
   "metaTitle": "Brinno BCC2000Plus Construction Trio Bundle Pack with…",
-  "metaDescription": "Camera rigging accessory from Brinno. Mount and protect your camera. The Brinno BCC2000Plus Construction Trio Bundle Pack with Camera Extender Kit is a…",
+  "metaDescription": "Time-lapse camera from Brinno. Record projects over weeks or months. The Brinno BCC2000Plus Construction Trio Bundle Pack with Camera Extender Kit is a…",
   "content": [
    {
     "h2": "Brinno BCC2000Plus Construction Trio Bundle Pack with Camera Extender Kit Overview",
-    "body": "The Brinno BCC2000Plus Construction Trio Bundle Pack with Camera Extender Kit is a camera rigging accessory from Brinno. Mount and protect your camera. Attach monitors, mics and handles."
+    "body": "The Brinno BCC2000Plus Construction Trio Bundle Pack with Camera Extender Kit is a time-lapse camera from Brinno. Record projects over weeks or months. Outdoor ready."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Rigging",
-      "body": "Mount and protect your camera."
+      "h3": "Long-Term Capture",
+      "body": "Record projects over weeks or months."
      },
      {
-      "h3": "Expandable",
-      "body": "Attach monitors, mics and handles."
+      "h3": "Weather Resistant",
+      "body": "Outdoor ready."
      },
      {
-      "h3": "Precise Fit",
-      "body": "Designed for the cameras or systems listed."
+      "h3": "Easy Setup",
+      "body": "Simple installation."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For construction, events and nature projects."
    }
   ],
   "images": [
@@ -16250,41 +16250,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "thypoch-simera-50mm-f-1-4-leica-m-black",
   "name": "Thypoch Simera 50mm f/1.4 (Leica M, Black)",
   "brand": "Thypoch",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "photography",
+  "subcategory": "Lenses",
   "price": 1101,
   "sku": "thypoch-simera-50mm-f-1-4-leica-m-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Thypoch. Supports a professional video workflow.",
-  "description": "The Thypoch Simera 50mm f/1.4 (Leica M, Black) is a production accessory from Thypoch. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Lens from Thypoch. Shapes the look of your photos and video.",
+  "description": "The Thypoch Simera 50mm f/1.4 (Leica M, Black) is a lens from Thypoch. Shapes the look of your photos and video. Fits the mount listed in the product name.",
   "metaTitle": "Thypoch Simera 50mm f/1.4 (Leica M, Black)",
-  "metaDescription": "Production accessory from Thypoch. Supports a professional video workflow. The Thypoch Simera 50mm f/1.4 (Leica M, Black) is a production accessory from…",
+  "metaDescription": "Lens from Thypoch. Shapes the look of your photos and video. The Thypoch Simera 50mm f/1.4 (Leica M, Black) is a lens from Thypoch. Shapes the look of your…",
   "content": [
    {
     "h2": "Thypoch Simera 50mm f/1.4 Overview",
-    "body": "The Thypoch Simera 50mm f/1.4 (Leica M, Black) is a production accessory from Thypoch. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Thypoch Simera 50mm f/1.4 (Leica M, Black) is a lens from Thypoch. Shapes the look of your photos and video. Fits the mount listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Image Character",
+      "body": "Shapes the look of your photos and video."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Mount as Listed",
+      "body": "Fits the mount listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Quality Optics",
+      "body": "Built for sharp results."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -16700,41 +16700,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "afidus-atl-800i-4k-time-lapse-camera",
   "name": "Afidus ATL-800i 4K Time Lapse Camera",
   "brand": "Afidus",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "radio-security",
+  "subcategory": "Security Cameras",
   "price": 949,
   "sku": "afidus-atl-800i-4k-time-lapse-camera",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Afidus. Supports a professional video workflow.",
-  "description": "The Afidus ATL-800i 4K Time Lapse Camera is a production accessory from Afidus. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Time-lapse camera from Afidus. Record projects over weeks or months.",
+  "description": "The Afidus ATL-800i 4K Time Lapse Camera is a time-lapse camera from Afidus. Record projects over weeks or months. Outdoor ready.",
   "metaTitle": "Afidus ATL-800i 4K Time Lapse Camera",
-  "metaDescription": "Production accessory from Afidus. Supports a professional video workflow. The Afidus ATL-800i 4K Time Lapse Camera is a production accessory from Afidus.…",
+  "metaDescription": "Time-lapse camera from Afidus. Record projects over weeks or months. The Afidus ATL-800i 4K Time Lapse Camera is a time-lapse camera from Afidus. Record…",
   "content": [
    {
     "h2": "Afidus ATL-800i 4K Time Lapse Camera Overview",
-    "body": "The Afidus ATL-800i 4K Time Lapse Camera is a production accessory from Afidus. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Afidus ATL-800i 4K Time Lapse Camera is a time-lapse camera from Afidus. Record projects over weeks or months. Outdoor ready."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Long-Term Capture",
+      "body": "Record projects over weeks or months."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Weather Resistant",
+      "body": "Outdoor ready."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Easy Setup",
+      "body": "Simple installation."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For construction, events and nature projects."
    }
   ],
   "images": [
@@ -16835,41 +16835,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "kramer-c-hm-hm-pro10-premium-high-speed-hdmi-cable-with-ethernet-3m",
   "name": "Kramer C-HM/HM/PRO10 Premium High-Speed HDMI Cable with Ethernet (3m)",
   "brand": "Kramer",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "cables-connectors",
+  "subcategory": "Video Cables",
   "price": 52,
   "sku": "kramer-c-hm-hm-pro10-premium-high-speed-hdmi-cable-with-ethernet-3m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Kramer. Supports a professional video workflow. 3m length.",
-  "description": "The Kramer C-HM/HM/PRO10 Premium High-Speed HDMI Cable with Ethernet (3m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 3m length.",
+  "shortDescription": "Video cable from Kramer. Reliable video connection. 3m length.",
+  "description": "The Kramer C-HM/HM/PRO10 Premium High-Speed HDMI Cable with Ethernet (3m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 3m length.",
   "metaTitle": "Kramer C-HM/HM/PRO10 Premium High-Speed HDMI Cable with…",
-  "metaDescription": "Production accessory from Kramer. Supports a professional video workflow. 3m length. The Kramer C-HM/HM/PRO10 Premium High-Speed HDMI Cable with Ethernet…",
+  "metaDescription": "Video cable from Kramer. Reliable video connection. 3m length. The Kramer C-HM/HM/PRO10 Premium High-Speed HDMI Cable with Ethernet (3m) is a video cable…",
   "content": [
    {
     "h2": "Kramer C-HM/HM/PRO10 Premium High-Speed HDMI Cable with Ethernet Overview",
-    "body": "The Kramer C-HM/HM/PRO10 Premium High-Speed HDMI Cable with Ethernet (3m) is a production accessory from Kramer. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 3m length."
+    "body": "The Kramer C-HM/HM/PRO10 Premium High-Speed HDMI Cable with Ethernet (3m) is a video cable from Kramer. Reliable video connection. Length as listed in the product name. Key details from the model name: 3m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Clean Signal",
+      "body": "Reliable video connection."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Length as Listed",
+      "body": "Length as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For film, broadcast and AV installs."
    }
   ],
   "images": [
@@ -16970,41 +16970,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "okko-pro-lite-protect-uv-82mm",
   "name": "OKKO Pro Lite Protect UV 82mm",
   "brand": "OKKO",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "photography",
+  "subcategory": "Filters",
   "price": 47,
   "sku": "okko-pro-lite-protect-uv-82mm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from OKKO. Supports a professional video workflow.",
-  "description": "The OKKO Pro Lite Protect UV 82mm is a production accessory from OKKO. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Lens filter from OKKO. Fits on the front of your lens.",
+  "description": "The OKKO Pro Lite Protect UV 82mm is a lens filter from OKKO. Fits on the front of your lens. Filter size and type as listed in the product name.",
   "metaTitle": "OKKO Pro Lite Protect UV 82mm",
-  "metaDescription": "Production accessory from OKKO. Supports a professional video workflow. The OKKO Pro Lite Protect UV 82mm is a production accessory from OKKO. Supports a…",
+  "metaDescription": "Lens filter from OKKO. Fits on the front of your lens. The OKKO Pro Lite Protect UV 82mm is a lens filter from OKKO. Fits on the front of your lens. Filter…",
   "content": [
    {
     "h2": "OKKO Pro Lite Protect UV 82mm Overview",
-    "body": "The OKKO Pro Lite Protect UV 82mm is a production accessory from OKKO. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The OKKO Pro Lite Protect UV 82mm is a lens filter from OKKO. Fits on the front of your lens. Filter size and type as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Lens Protection or Light Control",
+      "body": "Fits on the front of your lens."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Size as Listed",
+      "body": "Filter size and type as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -17060,41 +17060,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "insta360-extended-2-0-selfie-stick-for-x3-one-rs-x2-r-x-and-one-35cm-to-300cm",
   "name": "Insta360 Extended 2.0 Selfie Stick for X3, ONE RS/X2/R/X, and ONE (35cm to 300cm)",
   "brand": "Insta360",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "mobile",
+  "subcategory": "Smartphone Gimbals",
   "price": 170,
   "sku": "insta360-extended-2-0-selfie-stick-for-x3-one-rs-x2-r-x-and-one-35cm-to-300cm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Insta360. Supports a professional video workflow.",
-  "description": "The Insta360 Extended 2.0 Selfie Stick for X3, ONE RS/X2/R/X, and ONE (35cm to 300cm) is a production accessory from Insta360. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Selfie stick and tripod from Insta360. Shoot wider and higher angles.",
+  "description": "The Insta360 Extended 2.0 Selfie Stick for X3, ONE RS/X2/R/X, and ONE (35cm to 300cm) is a selfie stick and tripod from Insta360. Shoot wider and higher angles. Stands on its own for hands-free shots.",
   "metaTitle": "Insta360 Extended 2.0 Selfie Stick for X3, ONE RS/X2/R/X,…",
-  "metaDescription": "Production accessory from Insta360. Supports a professional video workflow. The Insta360 Extended 2.0 Selfie Stick for X3, ONE RS/X2/R/X, and ONE (35cm to…",
+  "metaDescription": "Selfie stick and tripod from Insta360. Shoot wider and higher angles. The Insta360 Extended 2.0 Selfie Stick for X3, ONE RS/X2/R/X, and ONE (35cm to 300cm)…",
   "content": [
    {
     "h2": "Insta360 Extended 2.0 Selfie Stick for X3, ONE RS/X2/R/X, and ONE Overview",
-    "body": "The Insta360 Extended 2.0 Selfie Stick for X3, ONE RS/X2/R/X, and ONE (35cm to 300cm) is a production accessory from Insta360. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Insta360 Extended 2.0 Selfie Stick for X3, ONE RS/X2/R/X, and ONE (35cm to 300cm) is a selfie stick and tripod from Insta360. Shoot wider and higher angles. Stands on its own for hands-free shots."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Extended Reach",
+      "body": "Shoot wider and higher angles."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Tripod Mode",
+      "body": "Stands on its own for hands-free shots."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Lightweight",
+      "body": "Easy to carry."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For travel, vlogging and action cameras."
    }
   ],
   "images": [
@@ -17151,40 +17151,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Manfrotto MHXPRO 2-Way, Pan-and-Tilt Head",
   "brand": "Manfrotto",
   "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "subcategory": "Gimbals & Tripods",
   "price": 246,
   "sku": "manfrotto-mhxpro-2-way-pan-and-tilt-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Manfrotto. Supports a professional video workflow.",
-  "description": "The Manfrotto MHXPRO 2-Way, Pan-and-Tilt Head is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera support product from Manfrotto. Keeps the camera stable for smooth footage.",
+  "description": "The Manfrotto MHXPRO 2-Way, Pan-and-Tilt Head is a camera support product from Manfrotto. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "Manfrotto MHXPRO 2-Way, Pan-and-Tilt Head",
-  "metaDescription": "Production accessory from Manfrotto. Supports a professional video workflow. The Manfrotto MHXPRO 2-Way, Pan-and-Tilt Head is a production accessory from…",
+  "metaDescription": "Camera support product from Manfrotto. Keeps the camera stable for smooth footage. The Manfrotto MHXPRO 2-Way, Pan-and-Tilt Head is a camera support product…",
   "content": [
    {
     "h2": "Manfrotto MHXPRO 2-Way, Pan-and-Tilt Head Overview",
-    "body": "The Manfrotto MHXPRO 2-Way, Pan-and-Tilt Head is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Manfrotto MHXPRO 2-Way, Pan-and-Tilt Head is a camera support product from Manfrotto. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Reliable",
+      "h3": "Pro Support",
       "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -17286,40 +17286,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Tilta Nucleus Nano II FIZ Wireless Lens Control System",
   "brand": "Tilta",
   "category": "video",
-  "subcategory": "Cinema Lenses",
+  "subcategory": "Rigs & Wireless Video",
   "price": 428,
   "sku": "tilta-nucleus-nano-ii-wireless-lens-control-system",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens product from Tilta. Shapes the character of your image.",
-  "description": "The Tilta Nucleus Nano II FIZ Wireless Lens Control System is a lens product from Tilta. Shapes the character of your image. Fits the mount listed in the product name.",
+  "shortDescription": "Production accessory from Tilta. Supports a professional video workflow.",
+  "description": "The Tilta Nucleus Nano II FIZ Wireless Lens Control System is a production accessory from Tilta. Supports a professional video workflow. Designed for the system listed in the name.",
   "metaTitle": "Tilta Nucleus Nano II FIZ Wireless Lens Control System",
-  "metaDescription": "Lens product from Tilta. Shapes the character of your image. The Tilta Nucleus Nano II FIZ Wireless Lens Control System is a lens product from Tilta. Shapes…",
+  "metaDescription": "Production accessory from Tilta. Supports a professional video workflow. The Tilta Nucleus Nano II FIZ Wireless Lens Control System is a production…",
   "content": [
    {
     "h2": "Tilta Nucleus Nano II FIZ Wireless Lens Control System Overview",
-    "body": "The Tilta Nucleus Nano II FIZ Wireless Lens Control System is a lens product from Tilta. Shapes the character of your image. Fits the mount listed in the product name."
+    "body": "The Tilta Nucleus Nano II FIZ Wireless Lens Control System is a production accessory from Tilta. Supports a professional video workflow. Designed for the system listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Cinematic Look",
-      "body": "Shapes the character of your image."
+      "h3": "Production Ready",
+      "body": "Supports a professional video workflow."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Fit as Listed",
+      "body": "Designed for the system listed in the name."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for professional use."
+      "h3": "Reliable",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For film, broadcast and live production."
    }
   ],
   "images": [
@@ -17375,41 +17375,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "panasonic-leica-dg-vario-elmarit-12-35mm-f-2-8-asph-power-o-i-s-lens-micro-four",
   "name": "Panasonic Leica DG Vario-Elmarit 12-35mm f/2.8 ASPH. POWER O.I.S. Lens (Micro Four Thirds)",
   "brand": "Panasonic",
-  "category": "video",
-  "subcategory": "Cinema Lenses",
+  "category": "photography",
+  "subcategory": "Lenses",
   "price": 1493,
   "sku": "panasonic-leica-dg-vario-elmarit-12-35mm-f-2-8-asph-power-o-i-s-lens-micro-four-thirds",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens product from Panasonic. Shapes the character of your image.",
-  "description": "The Panasonic Leica DG Vario-Elmarit 12-35mm f/2.8 ASPH. POWER O.I.S. Lens (Micro Four Thirds) is a lens product from Panasonic. Shapes the character of your image. Fits the mount listed in the product name.",
+  "shortDescription": "Lens from Panasonic. Shapes the look of your photos and video.",
+  "description": "The Panasonic Leica DG Vario-Elmarit 12-35mm f/2.8 ASPH. POWER O.I.S. Lens (Micro Four Thirds) is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name.",
   "metaTitle": "Panasonic Leica DG Vario-Elmarit 12-35mm f/2.8 ASPH. POWER…",
-  "metaDescription": "Lens product from Panasonic. Shapes the character of your image. The Panasonic Leica DG Vario-Elmarit 12-35mm f/2.8 ASPH. POWER O.I.S. Lens (Micro Four…",
+  "metaDescription": "Lens from Panasonic. Shapes the look of your photos and video. The Panasonic Leica DG Vario-Elmarit 12-35mm f/2.8 ASPH. POWER O.I.S. Lens (Micro Four…",
   "content": [
    {
     "h2": "Panasonic Leica DG Vario-Elmarit 12-35mm f/2.8 ASPH. POWER O.I.S. Lens Overview",
-    "body": "The Panasonic Leica DG Vario-Elmarit 12-35mm f/2.8 ASPH. POWER O.I.S. Lens (Micro Four Thirds) is a lens product from Panasonic. Shapes the character of your image. Fits the mount listed in the product name."
+    "body": "The Panasonic Leica DG Vario-Elmarit 12-35mm f/2.8 ASPH. POWER O.I.S. Lens (Micro Four Thirds) is a lens from Panasonic. Shapes the look of your photos and video. Fits the mount listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Cinematic Look",
-      "body": "Shapes the character of your image."
+      "h3": "Image Character",
+      "body": "Shapes the look of your photos and video."
      },
      {
       "h3": "Mount as Listed",
       "body": "Fits the mount listed in the product name."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for professional use."
+      "h3": "Quality Optics",
+      "body": "Built for sharp results."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -17600,41 +17600,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "cinetreak-stream-master-sdi-video-switcher",
   "name": "CineTreak Stream Master SDI Video Switcher",
   "brand": "CineTreak",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Switchers, Routers & Matrix",
   "price": 1281,
   "sku": "cinetreak-stream-master-sdi-video-switcher",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from CineTreak. Supports a professional video workflow.",
-  "description": "The CineTreak Stream Master SDI Video Switcher is a production accessory from CineTreak. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video switcher or router from CineTreak. Sends the video source you choose to the output you need.",
+  "description": "The CineTreak Stream Master SDI Video Switcher is a video switcher or router from CineTreak. Sends the video source you choose to the output you need. Inputs and formats as listed in the product name.",
   "metaTitle": "CineTreak Stream Master SDI Video Switcher",
-  "metaDescription": "Production accessory from CineTreak. Supports a professional video workflow. The CineTreak Stream Master SDI Video Switcher is a production accessory from…",
+  "metaDescription": "Video switcher or router from CineTreak. Sends the video source you choose to the output you need. The CineTreak Stream Master SDI Video Switcher is a video…",
   "content": [
    {
     "h2": "CineTreak Stream Master SDI Video Switcher Overview",
-    "body": "The CineTreak Stream Master SDI Video Switcher is a production accessory from CineTreak. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The CineTreak Stream Master SDI Video Switcher is a video switcher or router from CineTreak. Sends the video source you choose to the output you need. Inputs and formats as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Source Control",
+      "body": "Sends the video source you choose to the output you need."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Listed Clearly",
+      "body": "Inputs and formats as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For live events, streaming, studios and venues."
    }
   ],
   "images": [
@@ -17735,41 +17735,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "aputure-mc-pro-bubble-diffuser",
   "name": "Aputure MC Pro Bubble Diffuser",
   "brand": "Aputure",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "lighting-studio",
+  "subcategory": "Modifiers & Softboxes",
   "price": 28,
   "sku": "aputure-mc-pro-bubble-diffuser",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Aputure. Supports a professional video workflow.",
-  "description": "The Aputure MC Pro Bubble Diffuser is a production accessory from Aputure. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Lighting modifier from Aputure. Soften or direct your light.",
+  "description": "The Aputure MC Pro Bubble Diffuser is a lighting modifier from Aputure. Soften or direct your light. Designed for the light or mount listed.",
   "metaTitle": "Aputure MC Pro Bubble Diffuser",
-  "metaDescription": "Production accessory from Aputure. Supports a professional video workflow. The Aputure MC Pro Bubble Diffuser is a production accessory from Aputure.…",
+  "metaDescription": "Lighting modifier from Aputure. Soften or direct your light. The Aputure MC Pro Bubble Diffuser is a lighting modifier from Aputure. Soften or direct your…",
   "content": [
    {
     "h2": "Aputure MC Pro Bubble Diffuser Overview",
-    "body": "The Aputure MC Pro Bubble Diffuser is a production accessory from Aputure. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Aputure MC Pro Bubble Diffuser is a lighting modifier from Aputure. Soften or direct your light. Designed for the light or mount listed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Shape Light",
+      "body": "Soften or direct your light."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "body": "Designed for the light or mount listed."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Quick Setup",
+      "body": "Fast to assemble."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For studios and film sets."
    }
   ],
   "images": [
@@ -18320,41 +18320,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "aja-kumo-1616-compact-12g-sdi-router-1-ru",
   "name": "AJA KUMO 1616 Compact 12G-SDI Router (1 RU)",
   "brand": "AJA",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Switchers, Routers & Matrix",
   "price": 6126,
   "sku": "aja-kumo-1616-compact-12g-sdi-router-1-ru",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from AJA. Supports a professional video workflow.",
-  "description": "The AJA KUMO 1616 Compact 12G-SDI Router (1 RU) is a production accessory from AJA. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video switcher or router from AJA. Sends the video source you choose to the output you need.",
+  "description": "The AJA KUMO 1616 Compact 12G-SDI Router (1 RU) is a video switcher or router from AJA. Sends the video source you choose to the output you need. Inputs and formats as listed in the product name.",
   "metaTitle": "AJA KUMO 1616 Compact 12G-SDI Router (1 RU)",
-  "metaDescription": "Production accessory from AJA. Supports a professional video workflow. The AJA KUMO 1616 Compact 12G-SDI Router (1 RU) is a production accessory from AJA.…",
+  "metaDescription": "Video switcher or router from AJA. Sends the video source you choose to the output you need. The AJA KUMO 1616 Compact 12G-SDI Router (1 RU) is a video…",
   "content": [
    {
     "h2": "AJA KUMO 1616 Compact 12G-SDI Router Overview",
-    "body": "The AJA KUMO 1616 Compact 12G-SDI Router (1 RU) is a production accessory from AJA. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The AJA KUMO 1616 Compact 12G-SDI Router (1 RU) is a video switcher or router from AJA. Sends the video source you choose to the output you need. Inputs and formats as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Source Control",
+      "body": "Sends the video source you choose to the output you need."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Listed Clearly",
+      "body": "Inputs and formats as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For live events, streaming, studios and venues."
    }
   ],
   "images": [
@@ -18545,41 +18545,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "cinetreak-touch-s-4-channel-hdmi-sdi-uhd-4k-video-switcher-with-10in-touchscreen",
   "name": "CineTreak Touch-S 4-Channel HDMI/SDI UHD 4K Video Switcher with 10\" Touchscreen Display",
   "brand": "CineTreak",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Switchers, Routers & Matrix",
   "price": 1234,
   "sku": "cinetreak-touch-s-4-channel-hdmi-sdi-uhd-4k-video-switcher-with-10-touchscreen-display",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from CineTreak. Supports a professional video workflow. 10-inch size.",
-  "description": "The CineTreak Touch-S 4-Channel HDMI/SDI UHD 4K Video Switcher with 10\" Touchscreen Display is a production accessory from CineTreak. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 10-inch size.",
+  "shortDescription": "Video switcher or router from CineTreak. Sends the video source you choose to the output you need. 10-inch size.",
+  "description": "The CineTreak Touch-S 4-Channel HDMI/SDI UHD 4K Video Switcher with 10\" Touchscreen Display is a video switcher or router from CineTreak. Sends the video source you choose to the output you need. Inputs and formats as listed in the product name. Key details from the model name: 10-inch size.",
   "metaTitle": "CineTreak Touch-S 4-Channel HDMI/SDI UHD 4K Video Switcher…",
-  "metaDescription": "Production accessory from CineTreak. Supports a professional video workflow. 10-inch size. The CineTreak Touch-S 4-Channel HDMI/SDI UHD 4K Video Switcher…",
+  "metaDescription": "Video switcher or router from CineTreak. Sends the video source you choose to the output you need. 10-inch size. The CineTreak Touch-S 4-Channel HDMI/SDI…",
   "content": [
    {
     "h2": "CineTreak Touch-S 4-Channel HDMI/SDI UHD 4K Video Switcher with 10\" Touchscreen Display Overview",
-    "body": "The CineTreak Touch-S 4-Channel HDMI/SDI UHD 4K Video Switcher with 10\" Touchscreen Display is a production accessory from CineTreak. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 10-inch size."
+    "body": "The CineTreak Touch-S 4-Channel HDMI/SDI UHD 4K Video Switcher with 10\" Touchscreen Display is a video switcher or router from CineTreak. Sends the video source you choose to the output you need. Inputs and formats as listed in the product name. Key details from the model name: 10-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Source Control",
+      "body": "Sends the video source you choose to the output you need."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Listed Clearly",
+      "body": "Inputs and formats as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For live events, streaming, studios and venues."
    }
   ],
   "images": [
@@ -19491,40 +19491,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Firefly FBH-K2 Ball Head",
   "brand": "FireFly",
   "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "subcategory": "Gimbals & Tripods",
   "price": 9.13,
   "sku": "firefly-fbh-k2-ball-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from FireFly. Supports a professional video workflow.",
-  "description": "The Firefly FBH-K2 Ball Head is a production accessory from FireFly. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera support product from FireFly. Keeps the camera stable for smooth footage.",
+  "description": "The Firefly FBH-K2 Ball Head is a camera support product from FireFly. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "Firefly FBH-K2 Ball Head",
-  "metaDescription": "Production accessory from FireFly. Supports a professional video workflow. The Firefly FBH-K2 Ball Head is a production accessory from FireFly. Supports a…",
+  "metaDescription": "Camera support product from FireFly. Keeps the camera stable for smooth footage. The Firefly FBH-K2 Ball Head is a camera support product from FireFly.…",
   "content": [
    {
     "h2": "Firefly FBH-K2 Ball Head Overview",
-    "body": "The Firefly FBH-K2 Ball Head is a production accessory from FireFly. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Firefly FBH-K2 Ball Head is a camera support product from FireFly. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Reliable",
+      "h3": "Pro Support",
       "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -19535,41 +19535,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "avenger-e250-long-double-5-8in-baby-pin",
   "name": "Avenger E250 Long Double 5/8\" Baby Pin",
   "brand": "Avenger",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "lighting-studio",
+  "subcategory": "Stands & Grip",
   "price": 16.14,
   "sku": "avenger-e250-long-double-5-8-baby-pin",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Avenger. Supports a professional video workflow. 8-inch size.",
-  "description": "The Avenger E250 Long Double 5/8\" Baby Pin is a production accessory from Avenger. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 8-inch size.",
+  "shortDescription": "Lighting stand or grip item from Avenger. Holds lights and modifiers safely. 8-inch size.",
+  "description": "The Avenger E250 Long Double 5/8\" Baby Pin is a lighting stand or grip item from Avenger. Holds lights and modifiers safely. Position gear where you need it. Key details from the model name: 8-inch size.",
   "metaTitle": "Avenger E250 Long Double 5/8\" Baby Pin",
-  "metaDescription": "Production accessory from Avenger. Supports a professional video workflow. 8-inch size. The Avenger E250 Long Double 5/8\" Baby Pin is a production accessory…",
+  "metaDescription": "Lighting stand or grip item from Avenger. Holds lights and modifiers safely. 8-inch size. The Avenger E250 Long Double 5/8\" Baby Pin is a lighting stand or…",
   "content": [
    {
     "h2": "Avenger E250 Long Double 5/8\" Baby Pin Overview",
-    "body": "The Avenger E250 Long Double 5/8\" Baby Pin is a production accessory from Avenger. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 8-inch size."
+    "body": "The Avenger E250 Long Double 5/8\" Baby Pin is a lighting stand or grip item from Avenger. Holds lights and modifiers safely. Position gear where you need it. Key details from the model name: 8-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Secure Support",
+      "body": "Holds lights and modifiers safely."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Adjustable",
+      "body": "Position gear where you need it."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for film sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For grips, gaffers and photographers."
    }
   ],
   "images": [
@@ -19626,34 +19626,34 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "SmallRig 2245B Samsung T5 SSD Mount v2 for BMPCC 6K/4K & Z CAM E2 Cages",
   "brand": "SmallRig",
   "category": "video",
-  "subcategory": "Cinema Lenses",
+  "subcategory": "Camera Cages & Plates",
   "price": 27,
   "sku": "smallrig-2245b-samsung-t5-ssd-mount-v2-for-bmpcc-6k-4k-z-cam-e2-cages",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens product from SmallRig. Shapes the character of your image.",
-  "description": "The SmallRig 2245B Samsung T5 SSD Mount v2 for BMPCC 6K/4K & Z CAM E2 Cages is a lens product from SmallRig. Shapes the character of your image. Fits the mount listed in the product name.",
+  "shortDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera.",
+  "description": "The SmallRig 2245B Samsung T5 SSD Mount v2 for BMPCC 6K/4K & Z CAM E2 Cages is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles.",
   "metaTitle": "SmallRig 2245B Samsung T5 SSD Mount v2 for BMPCC 6K/4K & Z…",
-  "metaDescription": "Lens product from SmallRig. Shapes the character of your image. The SmallRig 2245B Samsung T5 SSD Mount v2 for BMPCC 6K/4K & Z CAM E2 Cages is a lens…",
+  "metaDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera. The SmallRig 2245B Samsung T5 SSD Mount v2 for BMPCC 6K/4K & Z CAM E2 Cages is a…",
   "content": [
    {
     "h2": "SmallRig 2245B Samsung T5 SSD Mount v2 for BMPCC 6K/4K & Z CAM E2 Cages Overview",
-    "body": "The SmallRig 2245B Samsung T5 SSD Mount v2 for BMPCC 6K/4K & Z CAM E2 Cages is a lens product from SmallRig. Shapes the character of your image. Fits the mount listed in the product name."
+    "body": "The SmallRig 2245B Samsung T5 SSD Mount v2 for BMPCC 6K/4K & Z CAM E2 Cages is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Cinematic Look",
-      "body": "Shapes the character of your image."
+      "h3": "Secure Rigging",
+      "body": "Mount and protect your camera."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Expandable",
+      "body": "Attach monitors, mics and handles."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for professional use."
+      "h3": "Precise Fit",
+      "body": "Designed for the cameras or systems listed."
      }
     ]
    },
@@ -19895,41 +19895,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "manfrotto-pro-light-cineshield-camcorder-rain-cover-s-m",
   "name": "Manfrotto Pro Light Cineshield Camcorder Rain Cover (S/M)",
   "brand": "Manfrotto",
-  "category": "video",
-  "subcategory": "Cinema Cameras",
+  "category": "photography",
+  "subcategory": "Camera Accessories",
   "price": 168,
   "sku": "manfrotto-pro-light-cineshield-camcorder-rain-cover-s-m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Cinema camera from Manfrotto. Professional image quality for film and video.",
-  "description": "The Manfrotto Pro Light Cineshield Camcorder Rain Cover (S/M) is a cinema camera from Manfrotto. Professional image quality for film and video. Designed for professional recording formats.",
+  "shortDescription": "Camera accessory from Manfrotto. Keeps your camera kit working well.",
+  "description": "The Manfrotto Pro Light Cineshield Camcorder Rain Cover (S/M) is a camera accessory from Manfrotto. Keeps your camera kit working well. Designed for the gear listed in the name.",
   "metaTitle": "Manfrotto Pro Light Cineshield Camcorder Rain Cover (S/M)",
-  "metaDescription": "Cinema camera from Manfrotto. Professional image quality for film and video. The Manfrotto Pro Light Cineshield Camcorder Rain Cover (S/M) is a cinema…",
+  "metaDescription": "Camera accessory from Manfrotto. Keeps your camera kit working well. The Manfrotto Pro Light Cineshield Camcorder Rain Cover (S/M) is a camera accessory…",
   "content": [
    {
     "h2": "Manfrotto Pro Light Cineshield Camcorder Rain Cover Overview",
-    "body": "The Manfrotto Pro Light Cineshield Camcorder Rain Cover (S/M) is a cinema camera from Manfrotto. Professional image quality for film and video. Designed for professional recording formats."
+    "body": "The Manfrotto Pro Light Cineshield Camcorder Rain Cover (S/M) is a camera accessory from Manfrotto. Keeps your camera kit working well. Designed for the gear listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Cinematic Image",
-      "body": "Professional image quality for film and video."
+      "h3": "Camera Essential",
+      "body": "Keeps your camera kit working well."
      },
      {
-      "h3": "Pro Workflow",
-      "body": "Designed for professional recording formats."
+      "h3": "Fit as Listed",
+      "body": "Designed for the gear listed in the name."
      },
      {
-      "h3": "Expandable",
-      "body": "Rig with monitors, audio and power."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, broadcasters and production companies."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -20120,41 +20120,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "manfrotto-076-autopole-black-extends-1-5m-to-2-7m-each",
   "name": "Manfrotto 076 Autopole Black Extends 1.5m to 2.7m Each",
   "brand": "Manfrotto",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "lighting-studio",
+  "subcategory": "Stands & Grip",
   "price": 255,
   "sku": "manfrotto-076-autopole-black-extends-1-5m-to-2-7m-each",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Manfrotto. Supports a professional video workflow.",
-  "description": "The Manfrotto 076 Autopole Black Extends 1.5m to 2.7m Each is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Lighting stand or grip item from Manfrotto. Holds lights and modifiers safely.",
+  "description": "The Manfrotto 076 Autopole Black Extends 1.5m to 2.7m Each is a lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. Position gear where you need it.",
   "metaTitle": "Manfrotto 076 Autopole Black Extends 1.5m to 2.7m Each",
-  "metaDescription": "Production accessory from Manfrotto. Supports a professional video workflow. The Manfrotto 076 Autopole Black Extends 1.5m to 2.7m Each is a production…",
+  "metaDescription": "Lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. The Manfrotto 076 Autopole Black Extends 1.5m to 2.7m Each is a lighting…",
   "content": [
    {
     "h2": "Manfrotto 076 Autopole Black Extends 1.5m to 2.7m Each Overview",
-    "body": "The Manfrotto 076 Autopole Black Extends 1.5m to 2.7m Each is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Manfrotto 076 Autopole Black Extends 1.5m to 2.7m Each is a lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. Position gear where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Secure Support",
+      "body": "Holds lights and modifiers safely."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Adjustable",
+      "body": "Position gear where you need it."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for film sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For grips, gaffers and photographers."
    }
   ],
   "images": [
@@ -20166,40 +20166,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Manfrotto 500BALL 100mm Half Ball",
   "brand": "Manfrotto",
   "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "subcategory": "Gimbals & Tripods",
   "price": 117,
   "sku": "manfrotto-500ball-100mm-half-ball",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Manfrotto. Supports a professional video workflow.",
-  "description": "The Manfrotto 500BALL 100mm Half Ball is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera support product from Manfrotto. Keeps the camera stable for smooth footage.",
+  "description": "The Manfrotto 500BALL 100mm Half Ball is a camera support product from Manfrotto. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "Manfrotto 500BALL 100mm Half Ball",
-  "metaDescription": "Production accessory from Manfrotto. Supports a professional video workflow. The Manfrotto 500BALL 100mm Half Ball is a production accessory from Manfrotto.…",
+  "metaDescription": "Camera support product from Manfrotto. Keeps the camera stable for smooth footage. The Manfrotto 500BALL 100mm Half Ball is a camera support product from…",
   "content": [
    {
     "h2": "Manfrotto 500BALL 100mm Half Ball Overview",
-    "body": "The Manfrotto 500BALL 100mm Half Ball is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Manfrotto 500BALL 100mm Half Ball is a camera support product from Manfrotto. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Reliable",
+      "h3": "Pro Support",
       "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -20661,40 +20661,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "SmallRig CMA2305 AtomX 5\" Cage for Shinobi",
   "brand": "SmallRig",
   "category": "video",
-  "subcategory": "Camera Cages & Plates",
+  "subcategory": "Monitor Mounts & Accessories",
   "price": 108,
   "sku": "smallrig-cma2305-atomx-5-cage-for-shinobi",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera. 5-inch size.",
-  "description": "The SmallRig CMA2305 AtomX 5\" Cage for Shinobi is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles. Key details from the model name: 5-inch size.",
+  "shortDescription": "Monitor accessory from SmallRig. Holds and protects your monitor. 5-inch size.",
+  "description": "The SmallRig CMA2305 AtomX 5\" Cage for Shinobi is a monitor accessory from SmallRig. Holds and protects your monitor. Designed for the monitor listed in the name. Key details from the model name: 5-inch size.",
   "metaTitle": "SmallRig CMA2305 AtomX 5\" Cage for Shinobi",
-  "metaDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera. 5-inch size. The SmallRig CMA2305 AtomX 5\" Cage for Shinobi is a camera rigging…",
+  "metaDescription": "Monitor accessory from SmallRig. Holds and protects your monitor. 5-inch size. The SmallRig CMA2305 AtomX 5\" Cage for Shinobi is a monitor accessory from…",
   "content": [
    {
     "h2": "SmallRig CMA2305 AtomX 5\" Cage for Shinobi Overview",
-    "body": "The SmallRig CMA2305 AtomX 5\" Cage for Shinobi is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles. Key details from the model name: 5-inch size."
+    "body": "The SmallRig CMA2305 AtomX 5\" Cage for Shinobi is a monitor accessory from SmallRig. Holds and protects your monitor. Designed for the monitor listed in the name. Key details from the model name: 5-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Rigging",
-      "body": "Mount and protect your camera."
+      "h3": "Secure Mounting",
+      "body": "Holds and protects your monitor."
      },
      {
-      "h3": "Expandable",
-      "body": "Attach monitors, mics and handles."
+      "h3": "Fit as Listed",
+      "body": "Designed for the monitor listed in the name."
      },
      {
-      "h3": "Precise Fit",
-      "body": "Designed for the cameras or systems listed."
+      "h3": "Field Ready",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For camera operators."
    }
   ],
   "images": [
@@ -20705,41 +20705,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "smallrig-2791-universal-mobile-phone-cage",
   "name": "SmallRig 2791 Universal Mobile Phone Cage",
   "brand": "SmallRig",
-  "category": "video",
-  "subcategory": "Camera Cages & Plates",
+  "category": "mobile",
+  "subcategory": "Phone Rigs & Mounts",
   "price": 51,
   "sku": "smallrig-2791-universal-mobile-phone-cage",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera.",
-  "description": "The SmallRig 2791 Universal Mobile Phone Cage is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles.",
+  "shortDescription": "Smartphone rig from SmallRig. Holds your phone firmly.",
+  "description": "The SmallRig 2791 Universal Mobile Phone Cage is a smartphone rig from SmallRig. Holds your phone firmly. Add lights, mics and handles.",
   "metaTitle": "SmallRig 2791 Universal Mobile Phone Cage",
-  "metaDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera. The SmallRig 2791 Universal Mobile Phone Cage is a camera rigging accessory from…",
+  "metaDescription": "Smartphone rig from SmallRig. Holds your phone firmly. The SmallRig 2791 Universal Mobile Phone Cage is a smartphone rig from SmallRig. Holds your phone…",
   "content": [
    {
     "h2": "SmallRig 2791 Universal Mobile Phone Cage Overview",
-    "body": "The SmallRig 2791 Universal Mobile Phone Cage is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles."
+    "body": "The SmallRig 2791 Universal Mobile Phone Cage is a smartphone rig from SmallRig. Holds your phone firmly. Add lights, mics and handles."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Rigging",
-      "body": "Mount and protect your camera."
+      "h3": "Secure Phone Mounting",
+      "body": "Holds your phone firmly."
      },
      {
-      "h3": "Expandable",
-      "body": "Attach monitors, mics and handles."
+      "h3": "Accessory Mounting",
+      "body": "Add lights, mics and handles."
      },
      {
-      "h3": "Precise Fit",
-      "body": "Designed for the cameras or systems listed."
+      "h3": "Better Handling",
+      "body": "Steadier shooting."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For mobile filmmakers and creators."
    }
   ],
   "images": [
@@ -20975,41 +20975,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "okko-pro-lite-protect-uv-77mm",
   "name": "OKKO Pro Lite Protect UV 77mm",
   "brand": "OKKO",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "photography",
+  "subcategory": "Filters",
   "price": 42,
   "sku": "okko-pro-lite-protect-uv-77mm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from OKKO. Supports a professional video workflow.",
-  "description": "The OKKO Pro Lite Protect UV 77mm is a production accessory from OKKO. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Lens filter from OKKO. Fits on the front of your lens.",
+  "description": "The OKKO Pro Lite Protect UV 77mm is a lens filter from OKKO. Fits on the front of your lens. Filter size and type as listed in the product name.",
   "metaTitle": "OKKO Pro Lite Protect UV 77mm",
-  "metaDescription": "Production accessory from OKKO. Supports a professional video workflow. The OKKO Pro Lite Protect UV 77mm is a production accessory from OKKO. Supports a…",
+  "metaDescription": "Lens filter from OKKO. Fits on the front of your lens. The OKKO Pro Lite Protect UV 77mm is a lens filter from OKKO. Fits on the front of your lens. Filter…",
   "content": [
    {
     "h2": "OKKO Pro Lite Protect UV 77mm Overview",
-    "body": "The OKKO Pro Lite Protect UV 77mm is a production accessory from OKKO. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The OKKO Pro Lite Protect UV 77mm is a lens filter from OKKO. Fits on the front of your lens. Filter size and type as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Lens Protection or Light Control",
+      "body": "Fits on the front of your lens."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Size as Listed",
+      "body": "Filter size and type as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -21290,41 +21290,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "manfrotto-ezybalance-18-grey-white-card-30cm",
   "name": "Manfrotto EzyBalance 18% Grey/White Card (30cm)",
   "brand": "Manfrotto",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "photography",
+  "subcategory": "Camera Accessories",
   "price": 65,
   "sku": "manfrotto-ezybalance-18-grey-white-card-30cm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Manfrotto. Supports a professional video workflow.",
-  "description": "The Manfrotto EzyBalance 18% Grey/White Card (30cm) is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera accessory from Manfrotto. Keeps your camera kit working well.",
+  "description": "The Manfrotto EzyBalance 18% Grey/White Card (30cm) is a camera accessory from Manfrotto. Keeps your camera kit working well. Designed for the gear listed in the name.",
   "metaTitle": "Manfrotto EzyBalance 18% Grey/White Card (30cm)",
-  "metaDescription": "Production accessory from Manfrotto. Supports a professional video workflow. The Manfrotto EzyBalance 18% Grey/White Card (30cm) is a production accessory…",
+  "metaDescription": "Camera accessory from Manfrotto. Keeps your camera kit working well. The Manfrotto EzyBalance 18% Grey/White Card (30cm) is a camera accessory from…",
   "content": [
    {
     "h2": "Manfrotto EzyBalance 18% Grey/White Card Overview",
-    "body": "The Manfrotto EzyBalance 18% Grey/White Card (30cm) is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Manfrotto EzyBalance 18% Grey/White Card (30cm) is a camera accessory from Manfrotto. Keeps your camera kit working well. Designed for the gear listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Camera Essential",
+      "body": "Keeps your camera kit working well."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "body": "Designed for the gear listed in the name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -21515,41 +21515,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "yololiv-yolocam-s7-streaming-camera-18mm-f-1-4-micro-four-thirds-lens-kit",
   "name": "YoloLiv YoloCam S7 Streaming Camera + 18mm f/1.4 Micro Four Thirds Lens Kit",
   "brand": "YoloLiv",
-  "category": "video",
-  "subcategory": "Cinema Lenses",
+  "category": "streaming-podcasting",
+  "subcategory": "Webcams & Streaming Kits",
   "price": 1329,
   "sku": "yololiv-yolocam-s7-streaming-camera-18mm-f-1-4-micro-four-thirds-lens-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens product from YoloLiv. Shapes the character of your image.",
-  "description": "The YoloLiv YoloCam S7 Streaming Camera + 18mm f/1.4 Micro Four Thirds Lens Kit is a lens product from YoloLiv. Shapes the character of your image. Fits the mount listed in the product name.",
+  "shortDescription": "Streaming product from YoloLiv. Supports streaming and presenting.",
+  "description": "The YoloLiv YoloCam S7 Streaming Camera + 18mm f/1.4 Micro Four Thirds Lens Kit is a streaming product from YoloLiv. Supports streaming and presenting. Quick to install.",
   "metaTitle": "YoloLiv YoloCam S7 Streaming Camera + 18mm f/1.4 Micro…",
-  "metaDescription": "Lens product from YoloLiv. Shapes the character of your image. The YoloLiv YoloCam S7 Streaming Camera + 18mm f/1.4 Micro Four Thirds Lens Kit is a lens…",
+  "metaDescription": "Streaming product from YoloLiv. Supports streaming and presenting. The YoloLiv YoloCam S7 Streaming Camera + 18mm f/1.4 Micro Four Thirds Lens Kit is a…",
   "content": [
    {
     "h2": "YoloLiv YoloCam S7 Streaming Camera + 18mm f/1.4 Micro Four Thirds Lens Kit Overview",
-    "body": "The YoloLiv YoloCam S7 Streaming Camera + 18mm f/1.4 Micro Four Thirds Lens Kit is a lens product from YoloLiv. Shapes the character of your image. Fits the mount listed in the product name."
+    "body": "The YoloLiv YoloCam S7 Streaming Camera + 18mm f/1.4 Micro Four Thirds Lens Kit is a streaming product from YoloLiv. Supports streaming and presenting. Quick to install."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Cinematic Look",
-      "body": "Shapes the character of your image."
+      "h3": "Go Live",
+      "body": "Supports streaming and presenting."
      },
      {
-      "h3": "Mount as Listed",
-      "body": "Fits the mount listed in the product name."
+      "h3": "Easy Setup",
+      "body": "Quick to install."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for professional use."
+      "h3": "Professional Look",
+      "body": "Better production value for streams."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For streamers, churches, schools and businesses."
    }
   ],
   "images": [
@@ -22010,41 +22010,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "portkeys-hdv1-hdmi-splitter-1-in-2-out",
   "name": "PortKeys HDV1 HDMI Splitter 1 In - 2 Out",
   "brand": "Portkeys",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Distribution & Multiviewers",
   "price": 27,
   "sku": "portkeys-hdv1-hdmi-splitter-1-in-2-out",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Portkeys. Supports a professional video workflow. 1-inch size.",
-  "description": "The PortKeys HDV1 HDMI Splitter 1 In - 2 Out is a production accessory from Portkeys. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 1-inch size.",
+  "shortDescription": "Video distribution product from Portkeys. Splits, converts or monitors several video signals. 1-inch size.",
+  "description": "The PortKeys HDV1 HDMI Splitter 1 In - 2 Out is a video distribution product from Portkeys. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name. Key details from the model name: 1-inch size.",
   "metaTitle": "PortKeys HDV1 HDMI Splitter 1 In - 2 Out",
-  "metaDescription": "Production accessory from Portkeys. Supports a professional video workflow. 1-inch size. The PortKeys HDV1 HDMI Splitter 1 In - 2 Out is a production…",
+  "metaDescription": "Video distribution product from Portkeys. Splits, converts or monitors several video signals. 1-inch size. The PortKeys HDV1 HDMI Splitter 1 In - 2 Out is a…",
   "content": [
    {
     "h2": "PortKeys HDV1 HDMI Splitter 1 In - 2 Out Overview",
-    "body": "The PortKeys HDV1 HDMI Splitter 1 In - 2 Out is a production accessory from Portkeys. Supports a professional video workflow. Designed for the system listed in the name. Key details from the model name: 1-inch size."
+    "body": "The PortKeys HDV1 HDMI Splitter 1 In - 2 Out is a video distribution product from Portkeys. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name. Key details from the model name: 1-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "More Outputs or Views",
+      "body": "Splits, converts or monitors several video signals."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Listed Clearly",
+      "body": "Inputs and outputs as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For live production, studios and AV installs."
    }
   ],
   "images": [
@@ -22641,40 +22641,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Manfrotto PVC-Free Pan Bar for Select Manfrotto Video Heads",
   "brand": "Manfrotto",
   "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "subcategory": "Gimbals & Tripods",
   "price": 69,
   "sku": "manfrotto-pvc-free-pan-bar-for-select-manfrotto-video-heads",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Manfrotto. Supports a professional video workflow.",
-  "description": "The Manfrotto PVC-Free Pan Bar for Select Manfrotto Video Heads is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera support product from Manfrotto. Keeps the camera stable for smooth footage.",
+  "description": "The Manfrotto PVC-Free Pan Bar for Select Manfrotto Video Heads is a camera support product from Manfrotto. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "Manfrotto PVC-Free Pan Bar for Select Manfrotto Video Heads",
-  "metaDescription": "Production accessory from Manfrotto. Supports a professional video workflow. The Manfrotto PVC-Free Pan Bar for Select Manfrotto Video Heads is a production…",
+  "metaDescription": "Camera support product from Manfrotto. Keeps the camera stable for smooth footage. The Manfrotto PVC-Free Pan Bar for Select Manfrotto Video Heads is a…",
   "content": [
    {
     "h2": "Manfrotto PVC-Free Pan Bar for Select Manfrotto Video Heads Overview",
-    "body": "The Manfrotto PVC-Free Pan Bar for Select Manfrotto Video Heads is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Manfrotto PVC-Free Pan Bar for Select Manfrotto Video Heads is a camera support product from Manfrotto. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Reliable",
+      "h3": "Pro Support",
       "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -23090,41 +23090,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "sigma-18-50mm-f-2-8-dc-dn-contemporary-lens-for-sony-e-mount",
   "name": "Sigma 18-50mm f/2.8 DC DN Contemporary Lens for Sony E-Mount",
   "brand": "Sigma",
-  "category": "video",
-  "subcategory": "Cinema Lenses",
+  "category": "photography",
+  "subcategory": "Lenses",
   "price": 685,
   "sku": "sigma-18-50mm-f-2-8-dc-dn-contemporary-lens-for-sony-e-mount",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens product from Sigma. Shapes the character of your image.",
-  "description": "The Sigma 18-50mm f/2.8 DC DN Contemporary Lens for Sony E-Mount is a lens product from Sigma. Shapes the character of your image. Fits the mount listed in the product name.",
+  "shortDescription": "Lens from Sigma. Shapes the look of your photos and video.",
+  "description": "The Sigma 18-50mm f/2.8 DC DN Contemporary Lens for Sony E-Mount is a lens from Sigma. Shapes the look of your photos and video. Fits the mount listed in the product name.",
   "metaTitle": "Sigma 18-50mm f/2.8 DC DN Contemporary Lens for Sony E-Mount",
-  "metaDescription": "Lens product from Sigma. Shapes the character of your image. The Sigma 18-50mm f/2.8 DC DN Contemporary Lens for Sony E-Mount is a lens product from Sigma.…",
+  "metaDescription": "Lens from Sigma. Shapes the look of your photos and video. The Sigma 18-50mm f/2.8 DC DN Contemporary Lens for Sony E-Mount is a lens from Sigma. Shapes the…",
   "content": [
    {
     "h2": "Sigma 18-50mm f/2.8 DC DN Contemporary Lens for Sony E-Mount Overview",
-    "body": "The Sigma 18-50mm f/2.8 DC DN Contemporary Lens for Sony E-Mount is a lens product from Sigma. Shapes the character of your image. Fits the mount listed in the product name."
+    "body": "The Sigma 18-50mm f/2.8 DC DN Contemporary Lens for Sony E-Mount is a lens from Sigma. Shapes the look of your photos and video. Fits the mount listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Cinematic Look",
-      "body": "Shapes the character of your image."
+      "h3": "Image Character",
+      "body": "Shapes the look of your photos and video."
      },
      {
       "h3": "Mount as Listed",
       "body": "Fits the mount listed in the product name."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for professional use."
+      "h3": "Quality Optics",
+      "body": "Built for sharp results."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -23540,41 +23540,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "blackmagic-design-2110-ip-presentation-converter",
   "name": "Blackmagic Design 2110 IP Presentation Converter",
   "brand": "Blackmagic Design",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Converters & Mini Converters",
   "price": 1064,
   "sku": "blackmagic-design-2110-ip-presentation-converter",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Blackmagic Design. Supports a professional video workflow.",
-  "description": "The Blackmagic Design 2110 IP Presentation Converter is a production accessory from Blackmagic Design. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video converter from Blackmagic Design. Converts between the signals listed in the product name.",
+  "description": "The Blackmagic Design 2110 IP Presentation Converter is a video converter from Blackmagic Design. Converts between the signals listed in the product name. Made for broadcast, AV and live production.",
   "metaTitle": "Blackmagic Design 2110 IP Presentation Converter",
-  "metaDescription": "Production accessory from Blackmagic Design. Supports a professional video workflow. The Blackmagic Design 2110 IP Presentation Converter is a production…",
+  "metaDescription": "Video converter from Blackmagic Design. Converts between the signals listed in the product name. The Blackmagic Design 2110 IP Presentation Converter is a…",
   "content": [
    {
     "h2": "Blackmagic Design 2110 IP Presentation Converter Overview",
-    "body": "The Blackmagic Design 2110 IP Presentation Converter is a production accessory from Blackmagic Design. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Blackmagic Design 2110 IP Presentation Converter is a video converter from Blackmagic Design. Converts between the signals listed in the product name. Made for broadcast, AV and live production."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
+      "h3": "Signal Conversion",
+      "body": "Converts between the signals listed in the product name."
+     },
+     {
       "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "body": "Made for broadcast, AV and live production."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
-     },
-     {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For broadcast crews, AV installers and live events."
    }
   ],
   "images": [
@@ -23630,41 +23630,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "manfrotto-432-3-7b-deluxe-autopole-2-2-1m-3-7m-single",
   "name": "Manfrotto 432-3.7B Deluxe Autopole 2 (2.1m - 3.7m) Single",
   "brand": "Manfrotto",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "lighting-studio",
+  "subcategory": "Stands & Grip",
   "price": 289,
   "sku": "manfrotto-432-3-7b-deluxe-autopole-2-2-1m-3-7m-set-of-2-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Manfrotto. Supports a professional video workflow.",
-  "description": "The Manfrotto 432-3.7B Deluxe Autopole 2 (2.1m - 3.7m) Single is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Lighting stand or grip item from Manfrotto. Holds lights and modifiers safely.",
+  "description": "The Manfrotto 432-3.7B Deluxe Autopole 2 (2.1m - 3.7m) Single is a lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. Position gear where you need it.",
   "metaTitle": "Manfrotto 432-3.7B Deluxe Autopole 2 (2.1m - 3.7m) Single",
-  "metaDescription": "Production accessory from Manfrotto. Supports a professional video workflow. The Manfrotto 432-3.7B Deluxe Autopole 2 (2.1m - 3.7m) Single is a production…",
+  "metaDescription": "Lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. The Manfrotto 432-3.7B Deluxe Autopole 2 (2.1m - 3.7m) Single is a lighting…",
   "content": [
    {
     "h2": "Manfrotto 432-3.7B Deluxe Autopole 2 (2.1m - 3.7m) Single Overview",
-    "body": "The Manfrotto 432-3.7B Deluxe Autopole 2 (2.1m - 3.7m) Single is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Manfrotto 432-3.7B Deluxe Autopole 2 (2.1m - 3.7m) Single is a lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. Position gear where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Secure Support",
+      "body": "Holds lights and modifiers safely."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Adjustable",
+      "body": "Position gear where you need it."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Pro Build",
+      "body": "Built for film sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For grips, gaffers and photographers."
    }
   ],
   "images": [
@@ -23810,41 +23810,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "calibrite-colorchecker-studio",
   "name": "Calibrite ColorChecker Studio",
   "brand": "Calibrite",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "computers",
+  "subcategory": "Monitors & Calibration",
   "price": 935,
   "sku": "calibrite-colorchecker-studio",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Calibrite. Supports a professional video workflow.",
-  "description": "The Calibrite ColorChecker Studio is a production accessory from Calibrite. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Colour calibration tool from Calibrite. Calibrate displays or cameras to a reference.",
+  "description": "The Calibrite ColorChecker Studio is a colour calibration tool from Calibrite. Calibrate displays or cameras to a reference. Match colour across devices.",
   "metaTitle": "Calibrite ColorChecker Studio",
-  "metaDescription": "Production accessory from Calibrite. Supports a professional video workflow. The Calibrite ColorChecker Studio is a production accessory from Calibrite.…",
+  "metaDescription": "Colour calibration tool from Calibrite. Calibrate displays or cameras to a reference. The Calibrite ColorChecker Studio is a colour calibration tool from…",
   "content": [
    {
     "h2": "Calibrite ColorChecker Studio Overview",
-    "body": "The Calibrite ColorChecker Studio is a production accessory from Calibrite. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Calibrite ColorChecker Studio is a colour calibration tool from Calibrite. Calibrate displays or cameras to a reference. Match colour across devices."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Accurate Colour",
+      "body": "Calibrate displays or cameras to a reference."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Consistent Results",
+      "body": "Match colour across devices."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Easy Software",
+      "body": "Guided calibration."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers, colourists and video producers."
    }
   ],
   "images": [
@@ -24126,40 +24126,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Sony XLR-H1 XLR Handle Unit",
   "brand": "Sony",
   "category": "video",
-  "subcategory": "Timecode, Audio & Sync",
+  "subcategory": "Camera Cages & Plates",
   "price": 1008,
   "sku": "sony-xlr-h1-xlr-handle-unit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Sync and audio accessory from Sony. Keeps cameras and audio aligned.",
-  "description": "The Sony XLR-H1 XLR Handle Unit is a sync and audio accessory from Sony. Keeps cameras and audio aligned. Quick to rig on set.",
+  "shortDescription": "Camera rigging accessory from Sony. Mount and protect your camera.",
+  "description": "The Sony XLR-H1 XLR Handle Unit is a camera rigging accessory from Sony. Mount and protect your camera. Attach monitors, mics and handles.",
   "metaTitle": "Sony XLR-H1 XLR Handle Unit",
-  "metaDescription": "Sync and audio accessory from Sony. Keeps cameras and audio aligned. The Sony XLR-H1 XLR Handle Unit is a sync and audio accessory from Sony. Keeps cameras…",
+  "metaDescription": "Camera rigging accessory from Sony. Mount and protect your camera. The Sony XLR-H1 XLR Handle Unit is a camera rigging accessory from Sony. Mount and…",
   "content": [
    {
     "h2": "Sony XLR-H1 XLR Handle Unit Overview",
-    "body": "The Sony XLR-H1 XLR Handle Unit is a sync and audio accessory from Sony. Keeps cameras and audio aligned. Quick to rig on set."
+    "body": "The Sony XLR-H1 XLR Handle Unit is a camera rigging accessory from Sony. Mount and protect your camera. Attach monitors, mics and handles."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Stay in Sync",
-      "body": "Keeps cameras and audio aligned."
+      "h3": "Secure Rigging",
+      "body": "Mount and protect your camera."
      },
      {
-      "h3": "Simple Setup",
-      "body": "Quick to rig on set."
+      "h3": "Expandable",
+      "body": "Attach monitors, mics and handles."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for production use."
+      "h3": "Precise Fit",
+      "body": "Designed for the cameras or systems listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and sound recordists."
+    "body": "For filmmakers and camera operators."
    }
   ],
   "images": [
@@ -24305,41 +24305,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "epiphan-av-io-hd-usb-3-1-gen-1-video-grabber",
   "name": "Epiphan AV.io HD+ USB 3.1 Gen 1 Video Grabber",
   "brand": "Epiphan",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "streaming-podcasting",
+  "subcategory": "Capture & Encoding",
   "price": 940,
   "sku": "epiphan-av-io-hd-usb-3-1-gen-1-video-grabber",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Epiphan. Supports a professional video workflow.",
-  "description": "The Epiphan AV.io HD+ USB 3.1 Gen 1 Video Grabber is a production accessory from Epiphan. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video capture device from Epiphan. Bring camera or console video into a computer.",
+  "description": "The Epiphan AV.io HD+ USB 3.1 Gen 1 Video Grabber is a video capture device from Epiphan. Bring camera or console video into a computer. Monitor in near real time.",
   "metaTitle": "Epiphan AV.io HD+ USB 3.1 Gen 1 Video Grabber",
-  "metaDescription": "Production accessory from Epiphan. Supports a professional video workflow. The Epiphan AV.io HD+ USB 3.1 Gen 1 Video Grabber is a production accessory from…",
+  "metaDescription": "Video capture device from Epiphan. Bring camera or console video into a computer. The Epiphan AV.io HD+ USB 3.1 Gen 1 Video Grabber is a video capture…",
   "content": [
    {
     "h2": "Epiphan AV.io HD+ USB 3.1 Gen 1 Video Grabber Overview",
-    "body": "The Epiphan AV.io HD+ USB 3.1 Gen 1 Video Grabber is a production accessory from Epiphan. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Epiphan AV.io HD+ USB 3.1 Gen 1 Video Grabber is a video capture device from Epiphan. Bring camera or console video into a computer. Monitor in near real time."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Capture Video",
+      "body": "Bring camera or console video into a computer."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Low Latency",
+      "body": "Monitor in near real time."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Software Compatible",
+      "body": "Works with popular streaming and editing apps."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For streaming, recording and video conferencing."
    }
   ],
   "images": [
@@ -24531,40 +24531,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Manfrotto RC Pan Bar EX Remote Control for LANC (Sony, Canon & Blackmagic) Cameras",
   "brand": "Manfrotto",
   "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "subcategory": "Gimbals & Tripods",
   "price": 693,
   "sku": "manfrotto-rc-pan-bar-ex-remote-control-for-lanc-sony-canon-blackmagic-cameras",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Manfrotto. Supports a professional video workflow.",
-  "description": "The Manfrotto RC Pan Bar EX Remote Control for LANC (Sony, Canon & Blackmagic) Cameras is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera support product from Manfrotto. Keeps the camera stable for smooth footage.",
+  "description": "The Manfrotto RC Pan Bar EX Remote Control for LANC (Sony, Canon & Blackmagic) Cameras is a camera support product from Manfrotto. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "Manfrotto RC Pan Bar EX Remote Control for LANC (Sony,…",
-  "metaDescription": "Production accessory from Manfrotto. Supports a professional video workflow. The Manfrotto RC Pan Bar EX Remote Control for LANC (Sony, Canon & Blackmagic)…",
+  "metaDescription": "Camera support product from Manfrotto. Keeps the camera stable for smooth footage. The Manfrotto RC Pan Bar EX Remote Control for LANC (Sony, Canon &…",
   "content": [
    {
     "h2": "Manfrotto RC Pan Bar EX Remote Control for LANC (Sony, Canon & Blackmagic) Cameras Overview",
-    "body": "The Manfrotto RC Pan Bar EX Remote Control for LANC (Sony, Canon & Blackmagic) Cameras is a production accessory from Manfrotto. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Manfrotto RC Pan Bar EX Remote Control for LANC (Sony, Canon & Blackmagic) Cameras is a camera support product from Manfrotto. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Reliable",
+      "h3": "Pro Support",
       "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -24576,40 +24576,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Atomos Creator Accessory Kit for 5\" Monitors",
   "brand": "Atomos",
   "category": "video",
-  "subcategory": "Camera Cages & Plates",
+  "subcategory": "Monitor Mounts & Accessories",
   "price": 267,
   "sku": "atomos-creator-accessory-kit-for-5-monitors",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera rigging accessory from Atomos. Mount and protect your camera. 5-inch size.",
-  "description": "The Atomos Creator Accessory Kit for 5\" Monitors is a camera rigging accessory from Atomos. Mount and protect your camera. Attach monitors, mics and handles. Key details from the model name: 5-inch size.",
+  "shortDescription": "Monitor accessory from Atomos. Holds and protects your monitor. 5-inch size.",
+  "description": "The Atomos Creator Accessory Kit for 5\" Monitors is a monitor accessory from Atomos. Holds and protects your monitor. Designed for the monitor listed in the name. Key details from the model name: 5-inch size.",
   "metaTitle": "Atomos Creator Accessory Kit for 5\" Monitors",
-  "metaDescription": "Camera rigging accessory from Atomos. Mount and protect your camera. 5-inch size. The Atomos Creator Accessory Kit for 5\" Monitors is a camera rigging…",
+  "metaDescription": "Monitor accessory from Atomos. Holds and protects your monitor. 5-inch size. The Atomos Creator Accessory Kit for 5\" Monitors is a monitor accessory from…",
   "content": [
    {
     "h2": "Atomos Creator Accessory Kit for 5\" Monitors Overview",
-    "body": "The Atomos Creator Accessory Kit for 5\" Monitors is a camera rigging accessory from Atomos. Mount and protect your camera. Attach monitors, mics and handles. Key details from the model name: 5-inch size."
+    "body": "The Atomos Creator Accessory Kit for 5\" Monitors is a monitor accessory from Atomos. Holds and protects your monitor. Designed for the monitor listed in the name. Key details from the model name: 5-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Rigging",
-      "body": "Mount and protect your camera."
+      "h3": "Secure Mounting",
+      "body": "Holds and protects your monitor."
      },
      {
-      "h3": "Expandable",
-      "body": "Attach monitors, mics and handles."
+      "h3": "Fit as Listed",
+      "body": "Designed for the monitor listed in the name."
      },
      {
-      "h3": "Precise Fit",
-      "body": "Designed for the cameras or systems listed."
+      "h3": "Field Ready",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For camera operators."
    }
   ],
   "images": [
@@ -24710,41 +24710,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "insta360-flow-2-pro-smartphone-gimbal-stabilizer-gray",
   "name": "Insta360 Flow 2 Pro Smartphone Gimbal Stabilizer (Gray)",
   "brand": "Insta360",
-  "category": "video",
-  "subcategory": "Gimbals & Tripods",
+  "category": "mobile",
+  "subcategory": "Smartphone Gimbals",
   "price": 230,
   "sku": "insta360-flow-2-pro-smartphone-gimbal-stabilizer-gray",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera support product from Insta360. Keeps the camera stable for smooth footage.",
-  "description": "The Insta360 Flow 2 Pro Smartphone Gimbal Stabilizer (Gray) is a camera support product from Insta360. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
+  "shortDescription": "Smartphone gimbal from Insta360. Smooth handheld phone video.",
+  "description": "The Insta360 Flow 2 Pro Smartphone Gimbal Stabilizer (Gray) is a smartphone gimbal from Insta360. Smooth handheld phone video. Keeps people in frame on supported models.",
   "metaTitle": "Insta360 Flow 2 Pro Smartphone Gimbal Stabilizer (Gray)",
-  "metaDescription": "Camera support product from Insta360. Keeps the camera stable for smooth footage. The Insta360 Flow 2 Pro Smartphone Gimbal Stabilizer (Gray) is a camera…",
+  "metaDescription": "Smartphone gimbal from Insta360. Smooth handheld phone video. The Insta360 Flow 2 Pro Smartphone Gimbal Stabilizer (Gray) is a smartphone gimbal from…",
   "content": [
    {
     "h2": "Insta360 Flow 2 Pro Smartphone Gimbal Stabilizer Overview",
-    "body": "The Insta360 Flow 2 Pro Smartphone Gimbal Stabilizer (Gray) is a camera support product from Insta360. Keeps the camera stable for smooth footage. Adjust for the shot you need."
+    "body": "The Insta360 Flow 2 Pro Smartphone Gimbal Stabilizer (Gray) is a smartphone gimbal from Insta360. Smooth handheld phone video. Keeps people in frame on supported models."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Steady Shots",
-      "body": "Keeps the camera stable for smooth footage."
+      "h3": "3-Axis Stabilisation",
+      "body": "Smooth handheld phone video."
      },
      {
-      "h3": "Flexible Positioning",
-      "body": "Adjust for the shot you need."
+      "h3": "Subject Tracking",
+      "body": "Keeps people in frame on supported models."
      },
      {
-      "h3": "Pro Support",
-      "body": "Built for working crews."
+      "h3": "Foldable Design",
+      "body": "Packs small for travel."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers, photographers and content creators."
+    "body": "For vloggers, travellers and social creators."
    }
   ],
   "images": [
@@ -24845,41 +24845,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "sony-e-35mm-f-1-8-oss-lens",
   "name": "Sony E 35mm f/1.8 OSS Lens",
   "brand": "Sony",
-  "category": "video",
-  "subcategory": "Cinema Lenses",
+  "category": "photography",
+  "subcategory": "Lenses",
   "price": 706,
   "sku": "sony-e-35mm-f-1-8-oss-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens product from Sony. Shapes the character of your image.",
-  "description": "The Sony E 35mm f/1.8 OSS Lens is a lens product from Sony. Shapes the character of your image. Fits the mount listed in the product name.",
+  "shortDescription": "Lens from Sony. Shapes the look of your photos and video.",
+  "description": "The Sony E 35mm f/1.8 OSS Lens is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name.",
   "metaTitle": "Sony E 35mm f/1.8 OSS Lens",
-  "metaDescription": "Lens product from Sony. Shapes the character of your image. The Sony E 35mm f/1.8 OSS Lens is a lens product from Sony. Shapes the character of your image.…",
+  "metaDescription": "Lens from Sony. Shapes the look of your photos and video. The Sony E 35mm f/1.8 OSS Lens is a lens from Sony. Shapes the look of your photos and video. Fits…",
   "content": [
    {
     "h2": "Sony E 35mm f/1.8 OSS Lens Overview",
-    "body": "The Sony E 35mm f/1.8 OSS Lens is a lens product from Sony. Shapes the character of your image. Fits the mount listed in the product name."
+    "body": "The Sony E 35mm f/1.8 OSS Lens is a lens from Sony. Shapes the look of your photos and video. Fits the mount listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Cinematic Look",
-      "body": "Shapes the character of your image."
+      "h3": "Image Character",
+      "body": "Shapes the look of your photos and video."
      },
      {
       "h3": "Mount as Listed",
       "body": "Fits the mount listed in the product name."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for professional use."
+      "h3": "Quality Optics",
+      "body": "Built for sharp results."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -25160,41 +25160,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "magewell-pro-convert-for-ndi-to-sdi-2",
   "name": "Magewell Pro Convert for NDI to SDI",
   "brand": "Magewell",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Fibre, IP & NDI",
   "price": 882,
   "sku": "magewell-pro-convert-for-ndi-to-sdi",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Magewell. Supports a professional video workflow.",
-  "description": "The Magewell Pro Convert for NDI to SDI is a production accessory from Magewell. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video converter from Magewell. Converts between the signals listed in the product name.",
+  "description": "The Magewell Pro Convert for NDI to SDI is a video converter from Magewell. Converts between the signals listed in the product name. Made for broadcast, AV and live production.",
   "metaTitle": "Magewell Pro Convert for NDI to SDI",
-  "metaDescription": "Production accessory from Magewell. Supports a professional video workflow. The Magewell Pro Convert for NDI to SDI is a production accessory from Magewell.…",
+  "metaDescription": "Video converter from Magewell. Converts between the signals listed in the product name. The Magewell Pro Convert for NDI to SDI is a video converter from…",
   "content": [
    {
     "h2": "Magewell Pro Convert for NDI to SDI Overview",
-    "body": "The Magewell Pro Convert for NDI to SDI is a production accessory from Magewell. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Magewell Pro Convert for NDI to SDI is a video converter from Magewell. Converts between the signals listed in the product name. Made for broadcast, AV and live production."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
+      "h3": "Signal Conversion",
+      "body": "Converts between the signals listed in the product name."
+     },
+     {
       "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "body": "Made for broadcast, AV and live production."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
-     },
-     {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For broadcast crews, AV installers and live events."
    }
   ],
   "images": [
@@ -25431,40 +25431,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "Benro 75mm Hi-Hat",
   "brand": "Benro",
   "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "subcategory": "Gimbals & Tripods",
   "price": 345,
   "sku": "benro-75mm-hi-hat",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Benro. Supports a professional video workflow.",
-  "description": "The Benro 75mm Hi-Hat is a production accessory from Benro. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Camera support product from Benro. Keeps the camera stable for smooth footage.",
+  "description": "The Benro 75mm Hi-Hat is a camera support product from Benro. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "Benro 75mm Hi-Hat",
-  "metaDescription": "Production accessory from Benro. Supports a professional video workflow. The Benro 75mm Hi-Hat is a production accessory from Benro. Supports a professional…",
+  "metaDescription": "Camera support product from Benro. Keeps the camera stable for smooth footage. The Benro 75mm Hi-Hat is a camera support product from Benro. Keeps the…",
   "content": [
    {
     "h2": "Benro 75mm Hi-Hat Overview",
-    "body": "The Benro 75mm Hi-Hat is a production accessory from Benro. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Benro 75mm Hi-Hat is a camera support product from Benro. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Reliable",
+      "h3": "Pro Support",
       "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -25880,41 +25880,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "okko-pro-nd-variable-77mm",
   "name": "OKKO Pro ND Variable 77mm",
   "brand": "OKKO",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "photography",
+  "subcategory": "Filters",
   "price": 247,
   "sku": "okko-pro-nd-variable-77mm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from OKKO. Supports a professional video workflow.",
-  "description": "The OKKO Pro ND Variable 77mm is a production accessory from OKKO. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Lens filter from OKKO. Fits on the front of your lens.",
+  "description": "The OKKO Pro ND Variable 77mm is a lens filter from OKKO. Fits on the front of your lens. Filter size and type as listed in the product name.",
   "metaTitle": "OKKO Pro ND Variable 77mm",
-  "metaDescription": "Production accessory from OKKO. Supports a professional video workflow. The OKKO Pro ND Variable 77mm is a production accessory from OKKO. Supports a…",
+  "metaDescription": "Lens filter from OKKO. Fits on the front of your lens. The OKKO Pro ND Variable 77mm is a lens filter from OKKO. Fits on the front of your lens. Filter size…",
   "content": [
    {
     "h2": "OKKO Pro ND Variable 77mm Overview",
-    "body": "The OKKO Pro ND Variable 77mm is a production accessory from OKKO. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The OKKO Pro ND Variable 77mm is a lens filter from OKKO. Fits on the front of your lens. Filter size and type as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Lens Protection or Light Control",
+      "body": "Fits on the front of your lens."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Size as Listed",
+      "body": "Filter size and type as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -26060,41 +26060,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "calibrite-colorchecker-passport-video",
   "name": "Calibrite ColorChecker Passport Video",
   "brand": "Calibrite",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "computers",
+  "subcategory": "Monitors & Calibration",
   "price": 231,
   "sku": "calibrite-colorchecker-passport-video",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Calibrite. Supports a professional video workflow.",
-  "description": "The Calibrite ColorChecker Passport Video is a production accessory from Calibrite. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Colour calibration tool from Calibrite. Calibrate displays or cameras to a reference.",
+  "description": "The Calibrite ColorChecker Passport Video is a colour calibration tool from Calibrite. Calibrate displays or cameras to a reference. Match colour across devices.",
   "metaTitle": "Calibrite ColorChecker Passport Video",
-  "metaDescription": "Production accessory from Calibrite. Supports a professional video workflow. The Calibrite ColorChecker Passport Video is a production accessory from…",
+  "metaDescription": "Colour calibration tool from Calibrite. Calibrate displays or cameras to a reference. The Calibrite ColorChecker Passport Video is a colour calibration tool…",
   "content": [
    {
     "h2": "Calibrite ColorChecker Passport Video Overview",
-    "body": "The Calibrite ColorChecker Passport Video is a production accessory from Calibrite. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Calibrite ColorChecker Passport Video is a colour calibration tool from Calibrite. Calibrate displays or cameras to a reference. Match colour across devices."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Accurate Colour",
+      "body": "Calibrate displays or cameras to a reference."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Consistent Results",
+      "body": "Match colour across devices."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Easy Software",
+      "body": "Guided calibration."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For photographers, colourists and video producers."
    }
   ],
   "images": [
@@ -26420,41 +26420,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "sigma-50mm-f-1-4-dg-dn-art-lens-sony-e",
   "name": "Sigma 50mm f/1.4 DG DN Art Lens (Sony E)",
   "brand": "Sigma",
-  "category": "video",
-  "subcategory": "Cinema Lenses",
+  "category": "photography",
+  "subcategory": "Lenses",
   "price": 1394,
   "sku": "sigma-50mm-f-1-4-dg-dn-art-lens-sony-e",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens product from Sigma. Shapes the character of your image.",
-  "description": "The Sigma 50mm f/1.4 DG DN Art Lens (Sony E) is a lens product from Sigma. Shapes the character of your image. Fits the mount listed in the product name.",
+  "shortDescription": "Lens from Sigma. Shapes the look of your photos and video.",
+  "description": "The Sigma 50mm f/1.4 DG DN Art Lens (Sony E) is a lens from Sigma. Shapes the look of your photos and video. Fits the mount listed in the product name.",
   "metaTitle": "Sigma 50mm f/1.4 DG DN Art Lens (Sony E)",
-  "metaDescription": "Lens product from Sigma. Shapes the character of your image. The Sigma 50mm f/1.4 DG DN Art Lens (Sony E) is a lens product from Sigma. Shapes the character…",
+  "metaDescription": "Lens from Sigma. Shapes the look of your photos and video. The Sigma 50mm f/1.4 DG DN Art Lens (Sony E) is a lens from Sigma. Shapes the look of your photos…",
   "content": [
    {
     "h2": "Sigma 50mm f/1.4 DG DN Art Lens Overview",
-    "body": "The Sigma 50mm f/1.4 DG DN Art Lens (Sony E) is a lens product from Sigma. Shapes the character of your image. Fits the mount listed in the product name."
+    "body": "The Sigma 50mm f/1.4 DG DN Art Lens (Sony E) is a lens from Sigma. Shapes the look of your photos and video. Fits the mount listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Cinematic Look",
-      "body": "Shapes the character of your image."
+      "h3": "Image Character",
+      "body": "Shapes the look of your photos and video."
      },
      {
       "h3": "Mount as Listed",
       "body": "Fits the mount listed in the product name."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for professional use."
+      "h3": "Quality Optics",
+      "body": "Built for sharp results."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For photographers and filmmakers."
    }
   ],
   "images": [
@@ -26600,41 +26600,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "blackmagic-2110-ip-mini-bidirect-12g",
   "name": "Blackmagic 2110 IP Mini BiDirect 12G",
   "brand": "Blackmagic Design",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Converters & Mini Converters",
   "price": 536,
   "sku": "blackmagic-2110-ip-mini-bidirect-12g",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Blackmagic Design. Supports a professional video workflow.",
-  "description": "The Blackmagic 2110 IP Mini BiDirect 12G is a production accessory from Blackmagic Design. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video converter from Blackmagic Design. Converts between the signals listed in the product name.",
+  "description": "The Blackmagic 2110 IP Mini BiDirect 12G is a video converter from Blackmagic Design. Converts between the signals listed in the product name. Made for broadcast, AV and live production.",
   "metaTitle": "Blackmagic 2110 IP Mini BiDirect 12G",
-  "metaDescription": "Production accessory from Blackmagic Design. Supports a professional video workflow. The Blackmagic 2110 IP Mini BiDirect 12G is a production accessory from…",
+  "metaDescription": "Video converter from Blackmagic Design. Converts between the signals listed in the product name. The Blackmagic 2110 IP Mini BiDirect 12G is a video…",
   "content": [
    {
     "h2": "Blackmagic 2110 IP Mini BiDirect 12G Overview",
-    "body": "The Blackmagic 2110 IP Mini BiDirect 12G is a production accessory from Blackmagic Design. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Blackmagic 2110 IP Mini BiDirect 12G is a video converter from Blackmagic Design. Converts between the signals listed in the product name. Made for broadcast, AV and live production."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
+      "h3": "Signal Conversion",
+      "body": "Converts between the signals listed in the product name."
+     },
+     {
       "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "body": "Made for broadcast, AV and live production."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
-     },
-     {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For broadcast crews, AV installers and live events."
    }
   ],
   "images": [
@@ -26645,41 +26645,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "decimator-dmon-6s-6-channel-multi-viewer-with-hdmi-and-sdi-outputs",
   "name": "DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs",
   "brand": "Decimator",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Distribution & Multiviewers",
   "price": 1006,
   "sku": "decimator-dmon-6s-6-channel-multi-viewer-with-hdmi-sdi-outputs",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Decimator. Supports a professional video workflow.",
-  "description": "The DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs is a production accessory from Decimator. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video distribution product from Decimator. Splits, converts or monitors several video signals.",
+  "description": "The DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs is a video distribution product from Decimator. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name.",
   "metaTitle": "DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI…",
-  "metaDescription": "Production accessory from Decimator. Supports a professional video workflow. The DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs is a…",
+  "metaDescription": "Video distribution product from Decimator. Splits, converts or monitors several video signals. The DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI…",
   "content": [
    {
     "h2": "DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs Overview",
-    "body": "The DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs is a production accessory from Decimator. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs is a video distribution product from Decimator. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "More Outputs or Views",
+      "body": "Splits, converts or monitors several video signals."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Listed Clearly",
+      "body": "Inputs and outputs as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For live production, studios and AV installs."
    }
   ],
   "images": [
@@ -26690,41 +26690,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "decimator-dmon-4s-4-x-sd-hd-3g-sdi-to-hdmi-converter-with-quad-multi-viewer-func",
   "name": "DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function",
   "brand": "Decimator",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Distribution & Multiviewers",
   "price": 768,
   "sku": "decimator-dmon-4s-4-x-sd-hd-3g-sdi-to-hdmi-converter-with-quad-multi-viewer-function",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Decimator. Supports a professional video workflow.",
-  "description": "The DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function is a production accessory from Decimator. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video distribution product from Decimator. Splits, converts or monitors several video signals.",
+  "description": "The DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function is a video distribution product from Decimator. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name.",
   "metaTitle": "DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with…",
-  "metaDescription": "Production accessory from Decimator. Supports a professional video workflow. The DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer…",
+  "metaDescription": "Video distribution product from Decimator. Splits, converts or monitors several video signals. The DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with…",
   "content": [
    {
     "h2": "DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function Overview",
-    "body": "The DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function is a production accessory from Decimator. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function is a video distribution product from Decimator. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "More Outputs or Views",
+      "body": "Splits, converts or monitors several video signals."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Listed Clearly",
+      "body": "Inputs and outputs as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For live production, studios and AV installs."
    }
   ],
   "images": [
@@ -26735,41 +26735,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "roland-v-8hd-hdmi-video-switcher-version-2-0",
   "name": "Roland V-8HD HDMI Video Switcher (Version 2.0)",
   "brand": "Roland",
-  "category": "video",
-  "subcategory": "Rigs & Wireless Video",
+  "category": "audio-visual",
+  "subcategory": "Switchers, Routers & Matrix",
   "price": 2345,
   "sku": "roland-v-8hd-hdmi-video-switcher-version-2-0",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Production accessory from Roland. Supports a professional video workflow.",
-  "description": "The Roland V-8HD HDMI Video Switcher (Version 2.0) is a production accessory from Roland. Supports a professional video workflow. Designed for the system listed in the name.",
+  "shortDescription": "Video switcher or router from Roland. Sends the video source you choose to the output you need.",
+  "description": "The Roland V-8HD HDMI Video Switcher (Version 2.0) is a video switcher or router from Roland. Sends the video source you choose to the output you need. Inputs and formats as listed in the product name.",
   "metaTitle": "Roland V-8HD HDMI Video Switcher (Version 2.0)",
-  "metaDescription": "Production accessory from Roland. Supports a professional video workflow. The Roland V-8HD HDMI Video Switcher (Version 2.0) is a production accessory from…",
+  "metaDescription": "Video switcher or router from Roland. Sends the video source you choose to the output you need. The Roland V-8HD HDMI Video Switcher (Version 2.0) is a…",
   "content": [
    {
     "h2": "Roland V-8HD HDMI Video Switcher Overview",
-    "body": "The Roland V-8HD HDMI Video Switcher (Version 2.0) is a production accessory from Roland. Supports a professional video workflow. Designed for the system listed in the name."
+    "body": "The Roland V-8HD HDMI Video Switcher (Version 2.0) is a video switcher or router from Roland. Sends the video source you choose to the output you need. Inputs and formats as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Production Ready",
-      "body": "Supports a professional video workflow."
+      "h3": "Source Control",
+      "body": "Sends the video source you choose to the output you need."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the system listed in the name."
+      "h3": "Listed Clearly",
+      "body": "Inputs and formats as listed in the product name."
      },
      {
-      "h3": "Reliable",
-      "body": "Built for working crews."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and live production."
+    "body": "For live events, streaming, studios and venues."
    }
   ],
   "images": [
@@ -26780,41 +26780,41 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "slug": "brinno-empower-tlc2020-c-outdoor-time-lapse-camera-bundle-with-waterproof-housin",
   "name": "Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle with Waterproof Housing and Outdoor Camera Clamp Plus",
   "brand": "Brinno",
-  "category": "video",
-  "subcategory": "Camera Cages & Plates",
+  "category": "radio-security",
+  "subcategory": "Security Cameras",
   "price": 977,
   "sku": "brinno-tlc2020-construction-camera-bundle",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera rigging accessory from Brinno. Mount and protect your camera.",
-  "description": "The Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle with Waterproof Housing and Outdoor Camera Clamp Plus is a camera rigging accessory from Brinno. Mount and protect your camera. Attach monitors, mics and handles.",
+  "shortDescription": "Time-lapse camera from Brinno. Record projects over weeks or months.",
+  "description": "The Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle with Waterproof Housing and Outdoor Camera Clamp Plus is a time-lapse camera from Brinno. Record projects over weeks or months. Outdoor ready.",
   "metaTitle": "Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle…",
-  "metaDescription": "Camera rigging accessory from Brinno. Mount and protect your camera. The Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle with Waterproof Housing…",
+  "metaDescription": "Time-lapse camera from Brinno. Record projects over weeks or months. The Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle with Waterproof Housing…",
   "content": [
    {
     "h2": "Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle with Waterproof Housing and Outdoor Camera Clamp Plus Overview",
-    "body": "The Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle with Waterproof Housing and Outdoor Camera Clamp Plus is a camera rigging accessory from Brinno. Mount and protect your camera. Attach monitors, mics and handles."
+    "body": "The Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle with Waterproof Housing and Outdoor Camera Clamp Plus is a time-lapse camera from Brinno. Record projects over weeks or months. Outdoor ready."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Rigging",
-      "body": "Mount and protect your camera."
+      "h3": "Long-Term Capture",
+      "body": "Record projects over weeks or months."
      },
      {
-      "h3": "Expandable",
-      "body": "Attach monitors, mics and handles."
+      "h3": "Weather Resistant",
+      "body": "Outdoor ready."
      },
      {
-      "h3": "Precise Fit",
-      "body": "Designed for the cameras or systems listed."
+      "h3": "Easy Setup",
+      "body": "Simple installation."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For construction, events and nature projects."
    }
   ],
   "images": [
@@ -28041,40 +28041,40 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "name": "SmallRig 3788 Cage Kit for Atomos Ninja V/Ninja V+",
   "brand": "SmallRig",
   "category": "video",
-  "subcategory": "Camera Cages & Plates",
+  "subcategory": "Monitor Mounts & Accessories",
   "price": 219,
   "sku": "smallrig-3788-cage-kit-for-atomos-ninja-v-ninja-v",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera.",
-  "description": "The SmallRig 3788 Cage Kit for Atomos Ninja V/Ninja V+ is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles.",
+  "shortDescription": "Monitor accessory from SmallRig. Holds and protects your monitor.",
+  "description": "The SmallRig 3788 Cage Kit for Atomos Ninja V/Ninja V+ is a monitor accessory from SmallRig. Holds and protects your monitor. Designed for the monitor listed in the name.",
   "metaTitle": "SmallRig 3788 Cage Kit for Atomos Ninja V/Ninja V+",
-  "metaDescription": "Camera rigging accessory from SmallRig. Mount and protect your camera. The SmallRig 3788 Cage Kit for Atomos Ninja V/Ninja V+ is a camera rigging accessory…",
+  "metaDescription": "Monitor accessory from SmallRig. Holds and protects your monitor. The SmallRig 3788 Cage Kit for Atomos Ninja V/Ninja V+ is a monitor accessory from…",
   "content": [
    {
     "h2": "SmallRig 3788 Cage Kit for Atomos Ninja V/Ninja V+ Overview",
-    "body": "The SmallRig 3788 Cage Kit for Atomos Ninja V/Ninja V+ is a camera rigging accessory from SmallRig. Mount and protect your camera. Attach monitors, mics and handles."
+    "body": "The SmallRig 3788 Cage Kit for Atomos Ninja V/Ninja V+ is a monitor accessory from SmallRig. Holds and protects your monitor. Designed for the monitor listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Rigging",
-      "body": "Mount and protect your camera."
+      "h3": "Secure Mounting",
+      "body": "Holds and protects your monitor."
      },
      {
-      "h3": "Expandable",
-      "body": "Attach monitors, mics and handles."
+      "h3": "Fit as Listed",
+      "body": "Designed for the monitor listed in the name."
      },
      {
-      "h3": "Precise Fit",
-      "body": "Designed for the cameras or systems listed."
+      "h3": "Field Ready",
+      "body": "Built for set use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For filmmakers and camera operators."
+    "body": "For camera operators."
    }
   ],
   "images": [

@@ -4,10 +4,12 @@ import { notFound } from 'next/navigation';
 import { ChevronRight, Film, Tag } from 'lucide-react';
 import { SITE, CATEGORIES } from '@/config/site';
 import { PRODUCTS } from '@/config/products';
+import { CATEGORY_CONTENT } from '@/config/categoryContent';
 import ProductCard from '@/components/ProductCard';
 import { cardProduct } from '@/lib/cardProduct';
 import { subSlug } from '@/lib/subcategory';
 import JsonLd from '@/components/JsonLd';
+import CategoryGuide, { plainText } from '@/components/CategoryGuide';
 
 export async function generateStaticParams() {
   return CATEGORIES.map((c) => ({ category: c.slug }));
@@ -21,9 +23,11 @@ export async function generateMetadata({ params }) {
     return { title: 'Category Not Found' };
   }
 
+  const content = CATEGORY_CONTENT[category.slug];
+
   return {
-    title: `${category.name} — Buy in Australia`,
-    description: fitDescription(category.description, 'Genuine Australian stock, AUD inc. GST.'),
+    title: content?.title || `${category.name} — Buy in Australia`,
+    description: fitDescription(content?.description || category.description, 'Genuine Australian stock, AUD inc. GST.'),
     alternates: {
       canonical: `https://${SITE.domain}/shop/${category.slug}/`,
     },
@@ -47,6 +51,18 @@ export default async function CategoryPage({ params }) {
 
   // Large categories show a lighter preview per range; the full range lives on its own paginated page.
   const PREVIEW = (category.subcategories || []).length > 8 ? 4 : 8;
+
+  const content = CATEGORY_CONTENT[category.slug];
+
+  const faqSchema = content && {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: content.faq.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: plainText(item.a) },
+    })),
+  };
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -76,6 +92,7 @@ export default async function CategoryPage({ params }) {
   return (
     <>
       <JsonLd data={breadcrumbSchema} />
+      <JsonLd data={faqSchema} />
 
       <div className="bg-slate-950 min-h-screen py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-8">
         {/* Breadcrumb */}
@@ -97,10 +114,10 @@ export default async function CategoryPage({ params }) {
             Australian Warehouse Stock
           </div>
           <h1 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">
-            {category.name}
+            {content?.h1 || category.name}
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 max-w-2xl leading-relaxed">
-            {category.description}
+            {content?.intro || category.description}
           </p>
 
           {/* Subcategories tags */}
@@ -161,6 +178,8 @@ export default async function CategoryPage({ params }) {
           ))}
         </div>
         )}
+
+        {content && <CategoryGuide content={content} />}
       </div>
     </>
   );

@@ -51,40 +51,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Nuvo Jsax 2.0 - Black/Black",
   "brand": "Nuvo",
   "category": "brass-woodwind",
-  "subcategory": "Reeds, Care & Accessories",
+  "subcategory": "Recorders, Folk & Digital Wind",
   "price": 177,
   "sku": "nuvo-jsax-2-0-black-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wind instrument accessory from Nuvo. Reeds, oils and care items keep your instrument performing. Black/Black finish.",
-  "description": "The Nuvo Jsax 2.0 - Black/Black is a wind instrument accessory from Nuvo. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name. Key details from the model name: Black/Black finish.",
+  "shortDescription": "Wind instrument from Nuvo. A friendly way into wind playing. Black/Black finish.",
+  "description": "The Nuvo Jsax 2.0 - Black/Black is a wind instrument from Nuvo. A friendly way into wind playing. Light and easy to carry. Key details from the model name: Black/Black finish.",
   "metaTitle": "Nuvo Jsax 2.0 - Black/Black",
-  "metaDescription": "Wind instrument accessory from Nuvo. Reeds, oils and care items keep your instrument performing. Black/Black finish. The Nuvo Jsax 2.0 - Black/Black is a…",
+  "metaDescription": "Wind instrument from Nuvo. A friendly way into wind playing. Black/Black finish. The Nuvo Jsax 2.0 - Black/Black is a wind instrument from Nuvo. A friendly…",
   "content": [
    {
     "h2": "Nuvo Jsax 2.0 - Black/Black Overview",
-    "body": "The Nuvo Jsax 2.0 - Black/Black is a wind instrument accessory from Nuvo. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name. Key details from the model name: Black/Black finish."
+    "body": "The Nuvo Jsax 2.0 - Black/Black is a wind instrument from Nuvo. A friendly way into wind playing. Light and easy to carry. Key details from the model name: Black/Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Playing",
-      "body": "Reeds, oils and care items keep your instrument performing."
+      "h3": "Easy to Learn",
+      "body": "A friendly way into wind playing."
      },
      {
-      "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Portable",
+      "body": "Light and easy to carry."
      },
      {
-      "h3": "Player Essential",
-      "body": "Everyday items every player needs."
+      "h3": "Fun to Play",
+      "body": "Great for classrooms and home."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players."
+    "body": "For students, classrooms and hobby players."
    }
   ],
   "images": [
@@ -231,40 +231,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "BG Franck Bichon Sax + Clarinet Mouthpiece/Neck Cleaning Swab (BGA31)",
   "brand": "BG",
   "category": "brass-woodwind",
-  "subcategory": "Mouthpieces",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 30,
   "sku": "bg-all-sax-and-calrinet-mouthpice-neck-cleaning-swab",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Mouthpiece from BG. Cup and rim design affect tone, range and endurance.",
-  "description": "The BG Franck Bichon Sax + Clarinet Mouthpiece/Neck Cleaning Swab (BGA31) is a mouthpiece from BG. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name.",
+  "shortDescription": "Wind instrument accessory from BG. Reeds, oils and care items keep your instrument performing.",
+  "description": "The BG Franck Bichon Sax + Clarinet Mouthpiece/Neck Cleaning Swab (BGA31) is a wind instrument accessory from BG. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "BG Franck Bichon Sax + Clarinet Mouthpiece/Neck Cleaning…",
-  "metaDescription": "Mouthpiece from BG. Cup and rim design affect tone, range and endurance. The BG Franck Bichon Sax + Clarinet Mouthpiece/Neck Cleaning Swab (BGA31) is a…",
+  "metaDescription": "Wind instrument accessory from BG. Reeds, oils and care items keep your instrument performing. The BG Franck Bichon Sax + Clarinet Mouthpiece/Neck Cleaning…",
   "content": [
    {
     "h2": "BG Franck Bichon Sax + Clarinet Mouthpiece/Neck Cleaning Swab Overview",
-    "body": "The BG Franck Bichon Sax + Clarinet Mouthpiece/Neck Cleaning Swab (BGA31) is a mouthpiece from BG. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name."
+    "body": "The BG Franck Bichon Sax + Clarinet Mouthpiece/Neck Cleaning Swab (BGA31) is a wind instrument accessory from BG. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Shape Your Sound",
-      "body": "Cup and rim design affect tone, range and endurance."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
       "h3": "Instrument Specific",
       "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Precision Made",
-      "body": "From a respected mouthpiece maker."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players fine-tuning their setup."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -816,40 +816,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Jupiter JAS700Q Alto Saxophone 700 Series w/ Backpack Case",
   "brand": "Jupiter",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Saxophones",
   "price": 1695,
   "sku": "jupiter-jas700q-alto-saxophone-700-series-backpack-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather.",
-  "description": "The Jupiter JAS700Q Alto Saxophone 700 Series w/ Backpack Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Saxophone from Jupiter. From smooth jazz to concert band and pop.",
+  "description": "The Jupiter JAS700Q Alto Saxophone 700 Series w/ Backpack Case is a saxophone from Jupiter. From smooth jazz to concert band and pop. Ergonomic keys for fluent technique.",
   "metaTitle": "Jupiter JAS700Q Alto Saxophone 700 Series w/ Backpack Case",
-  "metaDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather. The Jupiter JAS700Q Alto Saxophone 700 Series w/ Backpack Case is an…",
+  "metaDescription": "Saxophone from Jupiter. From smooth jazz to concert band and pop. The Jupiter JAS700Q Alto Saxophone 700 Series w/ Backpack Case is a saxophone from…",
   "content": [
    {
     "h2": "Jupiter JAS700Q Alto Saxophone 700 Series w/ Backpack Case Overview",
-    "body": "The Jupiter JAS700Q Alto Saxophone 700 Series w/ Backpack Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Jupiter JAS700Q Alto Saxophone 700 Series w/ Backpack Case is a saxophone from Jupiter. From smooth jazz to concert band and pop. Ergonomic keys for fluent technique."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Expressive Voice",
+      "body": "From smooth jazz to concert band and pop."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Comfortable Keywork",
+      "body": "Ergonomic keys for fluent technique."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Level as Listed",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For students, jazz players, concert bands and gigging musicians."
    }
   ],
   "images": [
@@ -1761,40 +1761,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Jupiter JTS1100Q Tenor Saxophone 1100 Series Gold - Backpack Case",
   "brand": "Jupiter",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Saxophones",
   "price": 3347,
   "sku": "jupiter-jts1100q-tenor-saxophone-1100-series-gold-backpack-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather.",
-  "description": "The Jupiter JTS1100Q Tenor Saxophone 1100 Series Gold - Backpack Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Saxophone from Jupiter. From smooth jazz to concert band and pop.",
+  "description": "The Jupiter JTS1100Q Tenor Saxophone 1100 Series Gold - Backpack Case is a saxophone from Jupiter. From smooth jazz to concert band and pop. Ergonomic keys for fluent technique.",
   "metaTitle": "Jupiter JTS1100Q Tenor Saxophone 1100 Series Gold -…",
-  "metaDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather. The Jupiter JTS1100Q Tenor Saxophone 1100 Series Gold - Backpack Case is an…",
+  "metaDescription": "Saxophone from Jupiter. From smooth jazz to concert band and pop. The Jupiter JTS1100Q Tenor Saxophone 1100 Series Gold - Backpack Case is a saxophone from…",
   "content": [
    {
     "h2": "Jupiter JTS1100Q Tenor Saxophone 1100 Series Gold - Backpack Case Overview",
-    "body": "The Jupiter JTS1100Q Tenor Saxophone 1100 Series Gold - Backpack Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Jupiter JTS1100Q Tenor Saxophone 1100 Series Gold - Backpack Case is a saxophone from Jupiter. From smooth jazz to concert band and pop. Ergonomic keys for fluent technique."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Expressive Voice",
+      "body": "From smooth jazz to concert band and pop."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Comfortable Keywork",
+      "body": "Ergonomic keys for fluent technique."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Level as Listed",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For students, jazz players, concert bands and gigging musicians."
    }
   ],
   "images": [
@@ -5091,40 +5091,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Jupiter JCL700NA Clarinet 700 Series - Stackable Case",
   "brand": "Jupiter",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Clarinets, Oboes & Bassoons",
   "price": 740,
   "sku": "jupiter-jcl700na-clarinet-700-series-stackable-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather.",
-  "description": "The Jupiter JCL700NA Clarinet 700 Series - Stackable Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Woodwind instrument from Jupiter. The warm reed sound of concert and orchestral music.",
+  "description": "The Jupiter JCL700NA Clarinet 700 Series - Stackable Case is a woodwind instrument from Jupiter. The warm reed sound of concert and orchestral music. Designed for even, responsive playing.",
   "metaTitle": "Jupiter JCL700NA Clarinet 700 Series - Stackable Case",
-  "metaDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather. The Jupiter JCL700NA Clarinet 700 Series - Stackable Case is an instrument…",
+  "metaDescription": "Woodwind instrument from Jupiter. The warm reed sound of concert and orchestral music. The Jupiter JCL700NA Clarinet 700 Series - Stackable Case is a…",
   "content": [
    {
     "h2": "Jupiter JCL700NA Clarinet 700 Series - Stackable Case Overview",
-    "body": "The Jupiter JCL700NA Clarinet 700 Series - Stackable Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Jupiter JCL700NA Clarinet 700 Series - Stackable Case is a woodwind instrument from Jupiter. The warm reed sound of concert and orchestral music. Designed for even, responsive playing."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Classic Woodwind Tone",
+      "body": "The warm reed sound of concert and orchestral music."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Reliable Keywork",
+      "body": "Designed for even, responsive playing."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Level as Listed",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For school bands, orchestras and students."
    }
   ],
   "images": [
@@ -5406,40 +5406,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Buffet B12 B Flat Clarinet in ABS Hard Case (BC2540N-5-0ABS)",
   "brand": "Buffet",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Clarinets, Oboes & Bassoons",
   "price": 888,
   "sku": "buffet-b12-b-flat-clarinet-in-abs-hard-case-bc2540n-5-0abs",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Buffet. Guards your instrument from knocks and weather.",
-  "description": "The Buffet B12 B Flat Clarinet in ABS Hard Case (BC2540N-5-0ABS) is an instrument case from Buffet. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music.",
+  "description": "The Buffet B12 B Flat Clarinet in ABS Hard Case (BC2540N-5-0ABS) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing.",
   "metaTitle": "Buffet B12 B Flat Clarinet in ABS Hard Case (BC2540N-5-0ABS)",
-  "metaDescription": "Instrument case from Buffet. Guards your instrument from knocks and weather. The Buffet B12 B Flat Clarinet in ABS Hard Case (BC2540N-5-0ABS) is an…",
+  "metaDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. The Buffet B12 B Flat Clarinet in ABS Hard Case (BC2540N-5-0ABS) is a…",
   "content": [
    {
     "h2": "Buffet B12 B Flat Clarinet in ABS Hard Case Overview",
-    "body": "The Buffet B12 B Flat Clarinet in ABS Hard Case (BC2540N-5-0ABS) is an instrument case from Buffet. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Buffet B12 B Flat Clarinet in ABS Hard Case (BC2540N-5-0ABS) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Classic Woodwind Tone",
+      "body": "The warm reed sound of concert and orchestral music."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Reliable Keywork",
+      "body": "Designed for even, responsive playing."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Level as Listed",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For school bands, orchestras and students."
    }
   ],
   "images": [
@@ -6126,40 +6126,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Schagerl Bb Tunable Bugel - Silver Plated",
   "brand": "Schagerl",
   "category": "brass-woodwind",
-  "subcategory": "Reeds, Care & Accessories",
+  "subcategory": "Flugelhorns & Euphoniums",
   "price": 407,
   "sku": "schagerl-bb-tunable-bugel-silver-plated",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wind instrument accessory from Schagerl. Reeds, oils and care items keep your instrument performing. Silver Plated finish.",
-  "description": "The Schagerl Bb Tunable Bugel - Silver Plated is a wind instrument accessory from Schagerl. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name. Key details from the model name: Silver Plated finish.",
+  "shortDescription": "Brass instrument from Schagerl. A warm, lyrical brass tone. Silver Plated finish.",
+  "description": "The Schagerl Bb Tunable Bugel - Silver Plated is a brass instrument from Schagerl. A warm, lyrical brass tone. Balanced for long rehearsals. Key details from the model name: Silver Plated finish.",
   "metaTitle": "Schagerl Bb Tunable Bugel - Silver Plated",
-  "metaDescription": "Wind instrument accessory from Schagerl. Reeds, oils and care items keep your instrument performing. Silver Plated finish.",
+  "metaDescription": "Brass instrument from Schagerl. A warm, lyrical brass tone. Silver Plated finish. The Schagerl Bb Tunable Bugel - Silver Plated is a brass instrument from…",
   "content": [
    {
     "h2": "Schagerl Bb Tunable Bugel - Silver Plated Overview",
-    "body": "The Schagerl Bb Tunable Bugel - Silver Plated is a wind instrument accessory from Schagerl. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name. Key details from the model name: Silver Plated finish."
+    "body": "The Schagerl Bb Tunable Bugel - Silver Plated is a brass instrument from Schagerl. A warm, lyrical brass tone. Balanced for long rehearsals. Key details from the model name: Silver Plated finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Playing",
-      "body": "Reeds, oils and care items keep your instrument performing."
+      "h3": "Mellow Brass Voice",
+      "body": "A warm, lyrical brass tone."
      },
      {
-      "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Comfortable Playing",
+      "body": "Balanced for long rehearsals."
      },
      {
-      "h3": "Player Essential",
-      "body": "Everyday items every player needs."
+      "h3": "Ensemble Ready",
+      "body": "Suited to brass bands and concert bands."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players."
+    "body": "For brass band, concert band and jazz players."
    }
   ],
   "images": [
@@ -7116,40 +7116,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Jupiter 700 Series JTR700A Trumpet (includes ABS Case)",
   "brand": "Jupiter",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Trumpets & Cornets",
   "price": 949,
   "sku": "jupiter-700-series-jtr700a-trumpet-includes-abs-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather.",
-  "description": "The Jupiter 700 Series JTR700A Trumpet (includes ABS Case) is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Trumpet from Jupiter. The classic voice of jazz, concert and marching bands.",
+  "description": "The Jupiter 700 Series JTR700A Trumpet (includes ABS Case) is a trumpet from Jupiter. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
   "metaTitle": "Jupiter 700 Series JTR700A Trumpet (includes ABS Case)",
-  "metaDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather. The Jupiter 700 Series JTR700A Trumpet (includes ABS Case) is an instrument…",
+  "metaDescription": "Trumpet from Jupiter. The classic voice of jazz, concert and marching bands. The Jupiter 700 Series JTR700A Trumpet (includes ABS Case) is a trumpet from…",
   "content": [
    {
     "h2": "Jupiter 700 Series JTR700A Trumpet Overview",
-    "body": "The Jupiter 700 Series JTR700A Trumpet (includes ABS Case) is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Jupiter 700 Series JTR700A Trumpet (includes ABS Case) is a trumpet from Jupiter. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Bright Brass Tone",
+      "body": "The classic voice of jazz, concert and marching bands."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Smooth Valves",
+      "body": "Designed for reliable valve action."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Suits Many Levels",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For school bands, jazz, orchestras and brass bands."
    }
   ],
   "images": [
@@ -7161,40 +7161,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Jupiter 700 Series JTR700Q Trumpet (includes Backpack case)",
   "brand": "Jupiter",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Trumpets & Cornets",
   "price": 892,
   "sku": "jupiter-jtr700q-trumpet-700-series-backpack-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather.",
-  "description": "The Jupiter 700 Series JTR700Q Trumpet (includes Backpack case) is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Trumpet from Jupiter. The classic voice of jazz, concert and marching bands.",
+  "description": "The Jupiter 700 Series JTR700Q Trumpet (includes Backpack case) is a trumpet from Jupiter. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
   "metaTitle": "Jupiter 700 Series JTR700Q Trumpet (includes Backpack case)",
-  "metaDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather. The Jupiter 700 Series JTR700Q Trumpet (includes Backpack case) is an…",
+  "metaDescription": "Trumpet from Jupiter. The classic voice of jazz, concert and marching bands. The Jupiter 700 Series JTR700Q Trumpet (includes Backpack case) is a trumpet…",
   "content": [
    {
     "h2": "Jupiter 700 Series JTR700Q Trumpet Overview",
-    "body": "The Jupiter 700 Series JTR700Q Trumpet (includes Backpack case) is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Jupiter 700 Series JTR700Q Trumpet (includes Backpack case) is a trumpet from Jupiter. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Bright Brass Tone",
+      "body": "The classic voice of jazz, concert and marching bands."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Smooth Valves",
+      "body": "Designed for reliable valve action."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Suits Many Levels",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For school bands, jazz, orchestras and brass bands."
    }
   ],
   "images": [
@@ -7341,40 +7341,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Jupiter JTR1150Q Performance Series Bb Trumpet w/Backpack Case",
   "brand": "Jupiter",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Trumpets & Cornets",
   "price": 1874,
   "sku": "jupiter-jtr1150q-performance-series-bb-trumpet-w-backpack-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather.",
-  "description": "The Jupiter JTR1150Q Performance Series Bb Trumpet w/Backpack Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Trumpet from Jupiter. The classic voice of jazz, concert and marching bands.",
+  "description": "The Jupiter JTR1150Q Performance Series Bb Trumpet w/Backpack Case is a trumpet from Jupiter. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
   "metaTitle": "Jupiter JTR1150Q Performance Series Bb Trumpet w/Backpack…",
-  "metaDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather. The Jupiter JTR1150Q Performance Series Bb Trumpet w/Backpack Case is an…",
+  "metaDescription": "Trumpet from Jupiter. The classic voice of jazz, concert and marching bands. The Jupiter JTR1150Q Performance Series Bb Trumpet w/Backpack Case is a trumpet…",
   "content": [
    {
     "h2": "Jupiter JTR1150Q Performance Series Bb Trumpet w/Backpack Case Overview",
-    "body": "The Jupiter JTR1150Q Performance Series Bb Trumpet w/Backpack Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Jupiter JTR1150Q Performance Series Bb Trumpet w/Backpack Case is a trumpet from Jupiter. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Bright Brass Tone",
+      "body": "The classic voice of jazz, concert and marching bands."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Smooth Valves",
+      "body": "Designed for reliable valve action."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Suits Many Levels",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For school bands, jazz, orchestras and brass bands."
    }
   ],
   "images": [
@@ -10716,40 +10716,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha YFL372HGLID Intermediate B-Foot Gold Lip Plate",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Reeds, Care & Accessories",
+  "subcategory": "Flutes & Piccolos",
   "price": 1994,
   "sku": "yamaha-yfl372hglid-flute",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing.",
-  "description": "The Yamaha YFL372HGLID Intermediate B-Foot Gold Lip Plate is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
+  "shortDescription": "Flute from Yamaha. Sings above the band and orchestra.",
+  "description": "The Yamaha YFL372HGLID Intermediate B-Foot Gold Lip Plate is a flute from Yamaha. Sings above the band and orchestra. Keywork designed for smooth technique.",
   "metaTitle": "Yamaha YFL372HGLID Intermediate B-Foot Gold Lip Plate",
-  "metaDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. The Yamaha YFL372HGLID Intermediate B-Foot Gold Lip Plate…",
+  "metaDescription": "Flute from Yamaha. Sings above the band and orchestra. The Yamaha YFL372HGLID Intermediate B-Foot Gold Lip Plate is a flute from Yamaha. Sings above the…",
   "content": [
    {
     "h2": "Yamaha YFL372HGLID Intermediate B-Foot Gold Lip Plate Overview",
-    "body": "The Yamaha YFL372HGLID Intermediate B-Foot Gold Lip Plate is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
+    "body": "The Yamaha YFL372HGLID Intermediate B-Foot Gold Lip Plate is a flute from Yamaha. Sings above the band and orchestra. Keywork designed for smooth technique."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Playing",
-      "body": "Reeds, oils and care items keep your instrument performing."
+      "h3": "Clear, Bright Tone",
+      "body": "Sings above the band and orchestra."
      },
      {
-      "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Responsive Mechanism",
+      "body": "Keywork designed for smooth technique."
      },
      {
-      "h3": "Player Essential",
-      "body": "Everyday items every player needs."
+      "h3": "Level as Listed",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players."
+    "body": "For students, concert bands and orchestras."
    }
   ],
   "images": [
@@ -13101,40 +13101,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Jupiter JHR1110DQ Double Bb/F French Horn - Removable Bell - Backpack Case",
   "brand": "Jupiter",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "French Horns",
   "price": 4642,
   "sku": "jupiter-jhr1110dq-french-horn-double-bb-f-1100-series-removable-bell",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather.",
-  "description": "The Jupiter JHR1110DQ Double Bb/F French Horn - Removable Bell - Backpack Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "French horn from Jupiter. The rich, blending voice of the horn section.",
+  "description": "The Jupiter JHR1110DQ Double Bb/F French Horn - Removable Bell - Backpack Case is a French horn from Jupiter. The rich, blending voice of the horn section. Designed for reliable valve action.",
   "metaTitle": "Jupiter JHR1110DQ Double Bb/F French Horn - Removable Bell…",
-  "metaDescription": "Instrument case from Jupiter. Guards your instrument from knocks and weather. The Jupiter JHR1110DQ Double Bb/F French Horn - Removable Bell - Backpack Case…",
+  "metaDescription": "French horn from Jupiter. The rich, blending voice of the horn section. The Jupiter JHR1110DQ Double Bb/F French Horn - Removable Bell - Backpack Case is a…",
   "content": [
    {
     "h2": "Jupiter JHR1110DQ Double Bb/F French Horn - Removable Bell - Backpack Case Overview",
-    "body": "The Jupiter JHR1110DQ Double Bb/F French Horn - Removable Bell - Backpack Case is an instrument case from Jupiter. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Jupiter JHR1110DQ Double Bb/F French Horn - Removable Bell - Backpack Case is a French horn from Jupiter. The rich, blending voice of the horn section. Designed for reliable valve action."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Orchestral Tone",
+      "body": "The rich, blending voice of the horn section."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Smooth Rotary Valves",
+      "body": "Designed for reliable valve action."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Level as Listed",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For orchestras, concert bands and students."
    }
   ],
   "images": [
@@ -13236,40 +13236,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha YHR869D French Horn (Yellow Brass) w/ Detachable Bell + Lightweight Custom Case",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "French Horns",
   "price": 12729,
   "sku": "yamaha-yhr869d-french-horn-w-detachable-bell-lightweight-custom-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Yamaha. Guards your instrument from knocks and weather.",
-  "description": "The Yamaha YHR869D French Horn (Yellow Brass) w/ Detachable Bell + Lightweight Custom Case is an instrument case from Yamaha. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "French horn from Yamaha. The rich, blending voice of the horn section.",
+  "description": "The Yamaha YHR869D French Horn (Yellow Brass) w/ Detachable Bell + Lightweight Custom Case is a French horn from Yamaha. The rich, blending voice of the horn section. Designed for reliable valve action.",
   "metaTitle": "Yamaha YHR869D French Horn (Yellow Brass) w/ Detachable…",
-  "metaDescription": "Instrument case from Yamaha. Guards your instrument from knocks and weather. The Yamaha YHR869D French Horn (Yellow Brass) w/ Detachable Bell + Lightweight…",
+  "metaDescription": "French horn from Yamaha. The rich, blending voice of the horn section. The Yamaha YHR869D French Horn (Yellow Brass) w/ Detachable Bell + Lightweight Custom…",
   "content": [
    {
     "h2": "Yamaha YHR869D French Horn (Yellow Brass) w/ Detachable Bell + Lightweight Custom Case Overview",
-    "body": "The Yamaha YHR869D French Horn (Yellow Brass) w/ Detachable Bell + Lightweight Custom Case is an instrument case from Yamaha. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Yamaha YHR869D French Horn (Yellow Brass) w/ Detachable Bell + Lightweight Custom Case is a French horn from Yamaha. The rich, blending voice of the horn section. Designed for reliable valve action."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Orchestral Tone",
+      "body": "The rich, blending voice of the horn section."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Smooth Rotary Valves",
+      "body": "Designed for reliable valve action."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Level as Listed",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For orchestras, concert bands and students."
    }
   ],
   "images": [
@@ -13281,40 +13281,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha YHR871D French Horn w/ Detachable Bell + Lightweight Custom Case",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "French Horns",
   "price": 11969,
   "sku": "yamaha-yhr871d-french-horn-w-detachable-bell-lightweight-custom-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Yamaha. Guards your instrument from knocks and weather.",
-  "description": "The Yamaha YHR871D French Horn w/ Detachable Bell + Lightweight Custom Case is an instrument case from Yamaha. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "French horn from Yamaha. The rich, blending voice of the horn section.",
+  "description": "The Yamaha YHR871D French Horn w/ Detachable Bell + Lightweight Custom Case is a French horn from Yamaha. The rich, blending voice of the horn section. Designed for reliable valve action.",
   "metaTitle": "Yamaha YHR871D French Horn w/ Detachable Bell +…",
-  "metaDescription": "Instrument case from Yamaha. Guards your instrument from knocks and weather. The Yamaha YHR871D French Horn w/ Detachable Bell + Lightweight Custom Case is…",
+  "metaDescription": "French horn from Yamaha. The rich, blending voice of the horn section. The Yamaha YHR871D French Horn w/ Detachable Bell + Lightweight Custom Case is a…",
   "content": [
    {
     "h2": "Yamaha YHR871D French Horn w/ Detachable Bell + Lightweight Custom Case Overview",
-    "body": "The Yamaha YHR871D French Horn w/ Detachable Bell + Lightweight Custom Case is an instrument case from Yamaha. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Yamaha YHR871D French Horn w/ Detachable Bell + Lightweight Custom Case is a French horn from Yamaha. The rich, blending voice of the horn section. Designed for reliable valve action."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Orchestral Tone",
+      "body": "The rich, blending voice of the horn section."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Smooth Rotary Valves",
+      "body": "Designed for reliable valve action."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Level as Listed",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For orchestras, concert bands and students."
    }
   ],
   "images": [
@@ -13326,40 +13326,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha YHR671D French Horn w/ Detachable Bell + Lightweight Custom Case",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "French Horns",
   "price": 8074,
   "sku": "yamaha-yhr671d-french-horn-w-detachable-bell-lightweight-custom-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Yamaha. Guards your instrument from knocks and weather.",
-  "description": "The Yamaha YHR671D French Horn w/ Detachable Bell + Lightweight Custom Case is an instrument case from Yamaha. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "French horn from Yamaha. The rich, blending voice of the horn section.",
+  "description": "The Yamaha YHR671D French Horn w/ Detachable Bell + Lightweight Custom Case is a French horn from Yamaha. The rich, blending voice of the horn section. Designed for reliable valve action.",
   "metaTitle": "Yamaha YHR671D French Horn w/ Detachable Bell +…",
-  "metaDescription": "Instrument case from Yamaha. Guards your instrument from knocks and weather. The Yamaha YHR671D French Horn w/ Detachable Bell + Lightweight Custom Case is…",
+  "metaDescription": "French horn from Yamaha. The rich, blending voice of the horn section. The Yamaha YHR671D French Horn w/ Detachable Bell + Lightweight Custom Case is a…",
   "content": [
    {
     "h2": "Yamaha YHR671D French Horn w/ Detachable Bell + Lightweight Custom Case Overview",
-    "body": "The Yamaha YHR671D French Horn w/ Detachable Bell + Lightweight Custom Case is an instrument case from Yamaha. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Yamaha YHR671D French Horn w/ Detachable Bell + Lightweight Custom Case is a French horn from Yamaha. The rich, blending voice of the horn section. Designed for reliable valve action."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Orchestral Tone",
+      "body": "The rich, blending voice of the horn section."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Smooth Rotary Valves",
+      "body": "Designed for reliable valve action."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Level as Listed",
+      "body": "Student, intermediate or professional, as listed."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For orchestras, concert bands and students."
    }
   ],
   "images": [
@@ -15666,40 +15666,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha Trumpet Maintenance Kit (YCKTPT)",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Trumpets & Cornets",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 57,
   "sku": "yamaha-trumpet-maintenance-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Trumpet from Yamaha. The classic voice of jazz, concert and marching bands.",
-  "description": "The Yamaha Trumpet Maintenance Kit (YCKTPT) is a trumpet from Yamaha. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Yamaha Trumpet Maintenance Kit (YCKTPT) is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Yamaha Trumpet Maintenance Kit (YCKTPT)",
-  "metaDescription": "Trumpet from Yamaha. The classic voice of jazz, concert and marching bands. The Yamaha Trumpet Maintenance Kit (YCKTPT) is a trumpet from Yamaha. The…",
+  "metaDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. The Yamaha Trumpet Maintenance Kit (YCKTPT) is a wind…",
   "content": [
    {
     "h2": "Yamaha Trumpet Maintenance Kit Overview",
-    "body": "The Yamaha Trumpet Maintenance Kit (YCKTPT) is a trumpet from Yamaha. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
+    "body": "The Yamaha Trumpet Maintenance Kit (YCKTPT) is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Brass Tone",
-      "body": "The classic voice of jazz, concert and marching bands."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Suits Many Levels",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For school bands, jazz, orchestras and brass bands."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -15846,40 +15846,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Music Nomad Premium Trumpet Cleaning & Care Kit - 6 Pce",
   "brand": "Music Nomad",
   "category": "brass-woodwind",
-  "subcategory": "Trumpets & Cornets",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 44,
   "sku": "music-nomad-premium-trumpet-cleaning-care-kit-6-pce",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Trumpet from Music Nomad. The classic voice of jazz, concert and marching bands.",
-  "description": "The Music Nomad Premium Trumpet Cleaning & Care Kit - 6 Pce is a trumpet from Music Nomad. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Music Nomad Premium Trumpet Cleaning & Care Kit - 6 Pce is a wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Music Nomad Premium Trumpet Cleaning & Care Kit - 6 Pce",
-  "metaDescription": "Trumpet from Music Nomad. The classic voice of jazz, concert and marching bands. The Music Nomad Premium Trumpet Cleaning & Care Kit - 6 Pce is a trumpet…",
+  "metaDescription": "Wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. The Music Nomad Premium Trumpet Cleaning & Care Kit…",
   "content": [
    {
     "h2": "Music Nomad Premium Trumpet Cleaning & Care Kit - 6 Pce Overview",
-    "body": "The Music Nomad Premium Trumpet Cleaning & Care Kit - 6 Pce is a trumpet from Music Nomad. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
+    "body": "The Music Nomad Premium Trumpet Cleaning & Care Kit - 6 Pce is a wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Brass Tone",
-      "body": "The classic voice of jazz, concert and marching bands."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Suits Many Levels",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For school bands, jazz, orchestras and brass bands."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -16161,40 +16161,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Music Hygiene Company Trumpet Care Kit",
   "brand": "Music Hygiene Company",
   "category": "brass-woodwind",
-  "subcategory": "Trumpets & Cornets",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 37,
   "sku": "music-hygiene-company-trumpet-care-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Trumpet from Music Hygiene Company. The classic voice of jazz, concert and marching bands.",
-  "description": "The Music Hygiene Company Trumpet Care Kit is a trumpet from Music Hygiene Company. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from Music Hygiene Company. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Music Hygiene Company Trumpet Care Kit is a wind instrument accessory from Music Hygiene Company. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Music Hygiene Company Trumpet Care Kit",
-  "metaDescription": "Trumpet from Music Hygiene Company. The classic voice of jazz, concert and marching bands. The Music Hygiene Company Trumpet Care Kit is a trumpet from…",
+  "metaDescription": "Wind instrument accessory from Music Hygiene Company. Reeds, oils and care items keep your instrument performing. The Music Hygiene Company Trumpet Care Kit…",
   "content": [
    {
     "h2": "Music Hygiene Company Trumpet Care Kit Overview",
-    "body": "The Music Hygiene Company Trumpet Care Kit is a trumpet from Music Hygiene Company. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
+    "body": "The Music Hygiene Company Trumpet Care Kit is a wind instrument accessory from Music Hygiene Company. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Brass Tone",
-      "body": "The classic voice of jazz, concert and marching bands."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Suits Many Levels",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For school bands, jazz, orchestras and brass bands."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -16701,40 +16701,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha French Horn Maintenance Kit",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "French Horns",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 62,
   "sku": "yamaha-french-horn-maintenance-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "French horn from Yamaha. The rich, blending voice of the horn section.",
-  "description": "The Yamaha French Horn Maintenance Kit is a French horn from Yamaha. The rich, blending voice of the horn section. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Yamaha French Horn Maintenance Kit is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Yamaha French Horn Maintenance Kit",
-  "metaDescription": "French horn from Yamaha. The rich, blending voice of the horn section. The Yamaha French Horn Maintenance Kit is a French horn from Yamaha. The rich,…",
+  "metaDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. The Yamaha French Horn Maintenance Kit is a wind…",
   "content": [
    {
     "h2": "Yamaha French Horn Maintenance Kit Overview",
-    "body": "The Yamaha French Horn Maintenance Kit is a French horn from Yamaha. The rich, blending voice of the horn section. Designed for reliable valve action."
+    "body": "The Yamaha French Horn Maintenance Kit is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Orchestral Tone",
-      "body": "The rich, blending voice of the horn section."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Rotary Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Level as Listed",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For orchestras, concert bands and students."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -16746,40 +16746,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha Trombone Maintenance Kit (YCKTRM)",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Trombones & Tubas",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 50,
   "sku": "yamaha-trombone-maintenance-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Low brass instrument from Yamaha. Warm, full sound for ensembles.",
-  "description": "The Yamaha Trombone Maintenance Kit (YCKTRM) is a low brass instrument from Yamaha. Warm, full sound for ensembles. Designed for comfortable slide or valve playing.",
+  "shortDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Yamaha Trombone Maintenance Kit (YCKTRM) is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Yamaha Trombone Maintenance Kit (YCKTRM)",
-  "metaDescription": "Low brass instrument from Yamaha. Warm, full sound for ensembles. The Yamaha Trombone Maintenance Kit (YCKTRM) is a low brass instrument from Yamaha. Warm,…",
+  "metaDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. The Yamaha Trombone Maintenance Kit (YCKTRM) is a wind…",
   "content": [
    {
     "h2": "Yamaha Trombone Maintenance Kit Overview",
-    "body": "The Yamaha Trombone Maintenance Kit (YCKTRM) is a low brass instrument from Yamaha. Warm, full sound for ensembles. Designed for comfortable slide or valve playing."
+    "body": "The Yamaha Trombone Maintenance Kit (YCKTRM) is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rich Low Brass",
-      "body": "Warm, full sound for ensembles."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Action",
-      "body": "Designed for comfortable slide or valve playing."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Band Ready",
-      "body": "For concert, jazz and brass bands."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, teachers and band players."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -16881,40 +16881,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha Tuba Maintenance Kit (YCKTUBA)",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Trombones & Tubas",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 62,
   "sku": "yamaha-tuba-maintenance-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Low brass instrument from Yamaha. Warm, full sound for ensembles.",
-  "description": "The Yamaha Tuba Maintenance Kit (YCKTUBA) is a low brass instrument from Yamaha. Warm, full sound for ensembles. Designed for comfortable slide or valve playing.",
+  "shortDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Yamaha Tuba Maintenance Kit (YCKTUBA) is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Yamaha Tuba Maintenance Kit (YCKTUBA)",
-  "metaDescription": "Low brass instrument from Yamaha. Warm, full sound for ensembles. The Yamaha Tuba Maintenance Kit (YCKTUBA) is a low brass instrument from Yamaha. Warm,…",
+  "metaDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. The Yamaha Tuba Maintenance Kit (YCKTUBA) is a wind…",
   "content": [
    {
     "h2": "Yamaha Tuba Maintenance Kit Overview",
-    "body": "The Yamaha Tuba Maintenance Kit (YCKTUBA) is a low brass instrument from Yamaha. Warm, full sound for ensembles. Designed for comfortable slide or valve playing."
+    "body": "The Yamaha Tuba Maintenance Kit (YCKTUBA) is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rich Low Brass",
-      "body": "Warm, full sound for ensembles."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Action",
-      "body": "Designed for comfortable slide or valve playing."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Band Ready",
-      "body": "For concert, jazz and brass bands."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, teachers and band players."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -17646,40 +17646,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Hodge Trumpet Swab HODTPT",
   "brand": "HODGE",
   "category": "brass-woodwind",
-  "subcategory": "Trumpets & Cornets",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 21,
   "sku": "hodge-trumpet-swab-hodtpt",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Trumpet from HODGE. The classic voice of jazz, concert and marching bands.",
-  "description": "The Hodge Trumpet Swab HODTPT is a trumpet from HODGE. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from HODGE. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Hodge Trumpet Swab HODTPT is a wind instrument accessory from HODGE. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Hodge Trumpet Swab HODTPT",
-  "metaDescription": "Trumpet from HODGE. The classic voice of jazz, concert and marching bands. The Hodge Trumpet Swab HODTPT is a trumpet from HODGE. The classic voice of jazz,…",
+  "metaDescription": "Wind instrument accessory from HODGE. Reeds, oils and care items keep your instrument performing. The Hodge Trumpet Swab HODTPT is a wind instrument…",
   "content": [
    {
     "h2": "Hodge Trumpet Swab HODTPT Overview",
-    "body": "The Hodge Trumpet Swab HODTPT is a trumpet from HODGE. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
+    "body": "The Hodge Trumpet Swab HODTPT is a wind instrument accessory from HODGE. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Brass Tone",
-      "body": "The classic voice of jazz, concert and marching bands."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Suits Many Levels",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For school bands, jazz, orchestras and brass bands."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -17736,40 +17736,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha Trumpet/Horn Flexible Cleaner (YFCS)",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Trumpets & Cornets",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 29,
   "sku": "yamaha-trumpet-horn-flexible-cleaner-yfcs",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Trumpet from Yamaha. The classic voice of jazz, concert and marching bands.",
-  "description": "The Yamaha Trumpet/Horn Flexible Cleaner (YFCS) is a trumpet from Yamaha. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Yamaha Trumpet/Horn Flexible Cleaner (YFCS) is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Yamaha Trumpet/Horn Flexible Cleaner (YFCS)",
-  "metaDescription": "Trumpet from Yamaha. The classic voice of jazz, concert and marching bands. The Yamaha Trumpet/Horn Flexible Cleaner (YFCS) is a trumpet from Yamaha. The…",
+  "metaDescription": "Wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. The Yamaha Trumpet/Horn Flexible Cleaner (YFCS) is a wind…",
   "content": [
    {
     "h2": "Yamaha Trumpet/Horn Flexible Cleaner Overview",
-    "body": "The Yamaha Trumpet/Horn Flexible Cleaner (YFCS) is a trumpet from Yamaha. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
+    "body": "The Yamaha Trumpet/Horn Flexible Cleaner (YFCS) is a wind instrument accessory from Yamaha. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Brass Tone",
-      "body": "The classic voice of jazz, concert and marching bands."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Suits Many Levels",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For school bands, jazz, orchestras and brass bands."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -17871,40 +17871,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Neotech Brass Wrap French Horn NEOBWFH",
   "brand": "Neotech",
   "category": "brass-woodwind",
-  "subcategory": "French Horns",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 15.13,
   "sku": "neotech-brass-wrap-french-horn-neobwfh",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "French horn from Neotech. The rich, blending voice of the horn section.",
-  "description": "The Neotech Brass Wrap French Horn NEOBWFH is a French horn from Neotech. The rich, blending voice of the horn section. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from Neotech. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Neotech Brass Wrap French Horn NEOBWFH is a wind instrument accessory from Neotech. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Neotech Brass Wrap French Horn NEOBWFH",
-  "metaDescription": "French horn from Neotech. The rich, blending voice of the horn section. The Neotech Brass Wrap French Horn NEOBWFH is a French horn from Neotech. The rich,…",
+  "metaDescription": "Wind instrument accessory from Neotech. Reeds, oils and care items keep your instrument performing. The Neotech Brass Wrap French Horn NEOBWFH is a wind…",
   "content": [
    {
     "h2": "Neotech Brass Wrap French Horn NEOBWFH Overview",
-    "body": "The Neotech Brass Wrap French Horn NEOBWFH is a French horn from Neotech. The rich, blending voice of the horn section. Designed for reliable valve action."
+    "body": "The Neotech Brass Wrap French Horn NEOBWFH is a wind instrument accessory from Neotech. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Orchestral Tone",
-      "body": "The rich, blending voice of the horn section."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Rotary Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Level as Listed",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For orchestras, concert bands and students."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -17961,40 +17961,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Music Nomad Premium Trumpet Brush Set - 3 Pce",
   "brand": "Music Nomad",
   "category": "brass-woodwind",
-  "subcategory": "Trumpets & Cornets",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 29,
   "sku": "music-nomad-premium-trumpet-brush-set-3-pce",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Trumpet from Music Nomad. The classic voice of jazz, concert and marching bands.",
-  "description": "The Music Nomad Premium Trumpet Brush Set - 3 Pce is a trumpet from Music Nomad. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Music Nomad Premium Trumpet Brush Set - 3 Pce is a wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Music Nomad Premium Trumpet Brush Set - 3 Pce",
-  "metaDescription": "Trumpet from Music Nomad. The classic voice of jazz, concert and marching bands. The Music Nomad Premium Trumpet Brush Set - 3 Pce is a trumpet from Music…",
+  "metaDescription": "Wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. The Music Nomad Premium Trumpet Brush Set - 3 Pce is…",
   "content": [
    {
     "h2": "Music Nomad Premium Trumpet Brush Set - 3 Pce Overview",
-    "body": "The Music Nomad Premium Trumpet Brush Set - 3 Pce is a trumpet from Music Nomad. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
+    "body": "The Music Nomad Premium Trumpet Brush Set - 3 Pce is a wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Brass Tone",
-      "body": "The classic voice of jazz, concert and marching bands."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Suits Many Levels",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For school bands, jazz, orchestras and brass bands."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -18051,40 +18051,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "ProTec French Horn Leather Hand Guard - Regular (L227)",
   "brand": "Pro Tec",
   "category": "brass-woodwind",
-  "subcategory": "French Horns",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 25,
   "sku": "protec-french-horn-leather-hand-guard-regular-l227",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "French horn from Pro Tec. The rich, blending voice of the horn section.",
-  "description": "The ProTec French Horn Leather Hand Guard - Regular (L227) is a French horn from Pro Tec. The rich, blending voice of the horn section. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from Pro Tec. Reeds, oils and care items keep your instrument performing.",
+  "description": "The ProTec French Horn Leather Hand Guard - Regular (L227) is a wind instrument accessory from Pro Tec. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "ProTec French Horn Leather Hand Guard - Regular (L227)",
-  "metaDescription": "French horn from Pro Tec. The rich, blending voice of the horn section. The ProTec French Horn Leather Hand Guard - Regular (L227) is a French horn from Pro…",
+  "metaDescription": "Wind instrument accessory from Pro Tec. Reeds, oils and care items keep your instrument performing. The ProTec French Horn Leather Hand Guard - Regular…",
   "content": [
    {
     "h2": "ProTec French Horn Leather Hand Guard - Regular Overview",
-    "body": "The ProTec French Horn Leather Hand Guard - Regular (L227) is a French horn from Pro Tec. The rich, blending voice of the horn section. Designed for reliable valve action."
+    "body": "The ProTec French Horn Leather Hand Guard - Regular (L227) is a wind instrument accessory from Pro Tec. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Orchestral Tone",
-      "body": "The rich, blending voice of the horn section."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Rotary Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Level as Listed",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For orchestras, concert bands and students."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -18501,40 +18501,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Alliance Brass Bell Cover for Clarinet / Bassoon",
   "brand": "Alliance Brass",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 14.2,
   "sku": "alliance-brass-bell-cover-for-clarinet-bassoon",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Alliance Brass. Guards your instrument from knocks and weather.",
-  "description": "The Alliance Brass Bell Cover for Clarinet / Bassoon is an instrument case from Alliance Brass. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Alliance Brass Bell Cover for Clarinet / Bassoon is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Alliance Brass Bell Cover for Clarinet / Bassoon",
-  "metaDescription": "Instrument case from Alliance Brass. Guards your instrument from knocks and weather. The Alliance Brass Bell Cover for Clarinet / Bassoon is an instrument…",
+  "metaDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. The Alliance Brass Bell Cover for Clarinet /…",
   "content": [
    {
     "h2": "Alliance Brass Bell Cover for Clarinet / Bassoon Overview",
-    "body": "The Alliance Brass Bell Cover for Clarinet / Bassoon is an instrument case from Alliance Brass. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Alliance Brass Bell Cover for Clarinet / Bassoon is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
-     },
-     {
-      "h3": "Proper Fit",
+      "h3": "Instrument Specific",
       "body": "Made for the instrument listed in the product name."
+     },
+     {
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -18546,40 +18546,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Alliance Brass Bell Cover for Euphonium / French Horn / Mellophone",
   "brand": "Alliance Brass",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 21,
   "sku": "alliance-brass-bell-cover-for-euphonium-french-horn-mellophone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Alliance Brass. Guards your instrument from knocks and weather.",
-  "description": "The Alliance Brass Bell Cover for Euphonium / French Horn / Mellophone is an instrument case from Alliance Brass. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Alliance Brass Bell Cover for Euphonium / French Horn / Mellophone is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Alliance Brass Bell Cover for Euphonium / French Horn /…",
-  "metaDescription": "Instrument case from Alliance Brass. Guards your instrument from knocks and weather. The Alliance Brass Bell Cover for Euphonium / French Horn / Mellophone…",
+  "metaDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. The Alliance Brass Bell Cover for Euphonium /…",
   "content": [
    {
     "h2": "Alliance Brass Bell Cover for Euphonium / French Horn / Mellophone Overview",
-    "body": "The Alliance Brass Bell Cover for Euphonium / French Horn / Mellophone is an instrument case from Alliance Brass. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Alliance Brass Bell Cover for Euphonium / French Horn / Mellophone is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
-     },
-     {
-      "h3": "Proper Fit",
+      "h3": "Instrument Specific",
       "body": "Made for the instrument listed in the product name."
+     },
+     {
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -18591,40 +18591,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Alliance Brass Bell Cover for Trumpet / Alto Saxophone / Bass Clarinet",
   "brand": "Alliance Brass",
   "category": "brass-woodwind",
-  "subcategory": "Trumpets & Cornets",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 14.2,
   "sku": "alliance-brass-bell-cover-for-trumpet-alto-saxophone-bass-clarinet",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Trumpet from Alliance Brass. The classic voice of jazz, concert and marching bands.",
-  "description": "The Alliance Brass Bell Cover for Trumpet / Alto Saxophone / Bass Clarinet is a trumpet from Alliance Brass. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
+  "shortDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Alliance Brass Bell Cover for Trumpet / Alto Saxophone / Bass Clarinet is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Alliance Brass Bell Cover for Trumpet / Alto Saxophone /…",
-  "metaDescription": "Trumpet from Alliance Brass. The classic voice of jazz, concert and marching bands. The Alliance Brass Bell Cover for Trumpet / Alto Saxophone / Bass…",
+  "metaDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. The Alliance Brass Bell Cover for Trumpet / Alto…",
   "content": [
    {
     "h2": "Alliance Brass Bell Cover for Trumpet / Alto Saxophone / Bass Clarinet Overview",
-    "body": "The Alliance Brass Bell Cover for Trumpet / Alto Saxophone / Bass Clarinet is a trumpet from Alliance Brass. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
+    "body": "The Alliance Brass Bell Cover for Trumpet / Alto Saxophone / Bass Clarinet is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Brass Tone",
-      "body": "The classic voice of jazz, concert and marching bands."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Smooth Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      },
      {
-      "h3": "Suits Many Levels",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For school bands, jazz, orchestras and brass bands."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -18636,40 +18636,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Alliance Brass Bell Cover for Flugelhorn / Tenor Saxophone",
   "brand": "Alliance Brass",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 15.15,
   "sku": "alliance-brass-bell-cover-for-flugelhorn-tenor-saxophone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Alliance Brass. Guards your instrument from knocks and weather.",
-  "description": "The Alliance Brass Bell Cover for Flugelhorn / Tenor Saxophone is an instrument case from Alliance Brass. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Alliance Brass Bell Cover for Flugelhorn / Tenor Saxophone is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Alliance Brass Bell Cover for Flugelhorn / Tenor Saxophone",
-  "metaDescription": "Instrument case from Alliance Brass. Guards your instrument from knocks and weather. The Alliance Brass Bell Cover for Flugelhorn / Tenor Saxophone is an…",
+  "metaDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. The Alliance Brass Bell Cover for Flugelhorn /…",
   "content": [
    {
     "h2": "Alliance Brass Bell Cover for Flugelhorn / Tenor Saxophone Overview",
-    "body": "The Alliance Brass Bell Cover for Flugelhorn / Tenor Saxophone is an instrument case from Alliance Brass. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Alliance Brass Bell Cover for Flugelhorn / Tenor Saxophone is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
-     },
-     {
-      "h3": "Proper Fit",
+      "h3": "Instrument Specific",
       "body": "Made for the instrument listed in the product name."
+     },
+     {
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -18681,40 +18681,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Alliance Brass Bell Cover for Alto + Tenor Horns / Baritone Saxophone",
   "brand": "Alliance Brass",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Reeds, Care & Accessories",
   "price": 18,
   "sku": "alliance-brass-bell-cover-for-alto-tenor-horns-baritone-saxophone",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Alliance Brass. Guards your instrument from knocks and weather.",
-  "description": "The Alliance Brass Bell Cover for Alto + Tenor Horns / Baritone Saxophone is an instrument case from Alliance Brass. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing.",
+  "description": "The Alliance Brass Bell Cover for Alto + Tenor Horns / Baritone Saxophone is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
   "metaTitle": "Alliance Brass Bell Cover for Alto + Tenor Horns /…",
-  "metaDescription": "Instrument case from Alliance Brass. Guards your instrument from knocks and weather. The Alliance Brass Bell Cover for Alto + Tenor Horns / Baritone…",
+  "metaDescription": "Wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. The Alliance Brass Bell Cover for Alto + Tenor…",
   "content": [
    {
     "h2": "Alliance Brass Bell Cover for Alto + Tenor Horns / Baritone Saxophone Overview",
-    "body": "The Alliance Brass Bell Cover for Alto + Tenor Horns / Baritone Saxophone is an instrument case from Alliance Brass. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The Alliance Brass Bell Cover for Alto + Tenor Horns / Baritone Saxophone is a wind instrument accessory from Alliance Brass. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Keep Playing",
+      "body": "Reeds, oils and care items keep your instrument performing."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
-     },
-     {
-      "h3": "Proper Fit",
+      "h3": "Instrument Specific",
       "body": "Made for the instrument listed in the product name."
+     },
+     {
+      "h3": "Player Essential",
+      "body": "Everyday items every player needs."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For brass and woodwind players."
    }
   ],
   "images": [
@@ -20886,40 +20886,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Gard Trumpet Mute Bag - Synthetic (GATR6MSK)",
   "brand": "Gard Bags",
   "category": "brass-woodwind",
-  "subcategory": "Mutes",
+  "subcategory": "Instrument Cases & Gig Bags",
   "price": 106,
   "sku": "gard-trumpet-mute-bag-synthetic-gatr6msk",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Mute from Gard Bags. Changes the instrument’s sound for different musical styles.",
-  "description": "The Gard Trumpet Mute Bag - Synthetic (GATR6MSK) is a mute from Gard Bags. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice.",
+  "shortDescription": "Instrument case from Gard Bags. Guards your instrument from knocks and weather.",
+  "description": "The Gard Trumpet Mute Bag - Synthetic (GATR6MSK) is an instrument case from Gard Bags. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
   "metaTitle": "Gard Trumpet Mute Bag - Synthetic (GATR6MSK)",
-  "metaDescription": "Mute from Gard Bags. Changes the instrument’s sound for different musical styles. The Gard Trumpet Mute Bag - Synthetic (GATR6MSK) is a mute from Gard Bags.…",
+  "metaDescription": "Instrument case from Gard Bags. Guards your instrument from knocks and weather. The Gard Trumpet Mute Bag - Synthetic (GATR6MSK) is an instrument case from…",
   "content": [
    {
     "h2": "Gard Trumpet Mute Bag - Synthetic Overview",
-    "body": "The Gard Trumpet Mute Bag - Synthetic (GATR6MSK) is a mute from Gard Bags. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice."
+    "body": "The Gard Trumpet Mute Bag - Synthetic (GATR6MSK) is an instrument case from Gard Bags. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Tone Colour",
-      "body": "Changes the instrument’s sound for different musical styles."
+      "h3": "Protection",
+      "body": "Guards your instrument from knocks and weather."
      },
      {
-      "h3": "Volume Control",
-      "body": "Many mutes also reduce volume for practice."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps for getting to rehearsal."
      },
      {
-      "h3": "Instrument Specific",
+      "h3": "Proper Fit",
       "body": "Made for the instrument listed in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass players in jazz, orchestral and band settings."
+    "body": "For students, band members and touring musicians."
    }
   ],
   "images": [
@@ -21291,40 +21291,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Gard Bags 61-WBFSK 3/4 Tuba Wheelie (HC+OS+W+BP) - Synthetic L/T Black",
   "brand": "Gard Bags",
   "category": "brass-woodwind",
-  "subcategory": "Trombones & Tubas",
+  "subcategory": "Instrument Cases & Gig Bags",
   "price": 758,
   "sku": "gard-bags-61-wbfsk-3-4-tuba-wheelie-bag-synthetic-w-leather-trim",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Low brass instrument from Gard Bags. Warm, full sound for ensembles. Synthetic L/T Black finish.",
-  "description": "The Gard Bags 61-WBFSK 3/4 Tuba Wheelie (HC+OS+W+BP) - Synthetic L/T Black is a low brass instrument from Gard Bags. Warm, full sound for ensembles. Designed for comfortable slide or valve playing. Key details from the model name: Synthetic L/T Black finish.",
+  "shortDescription": "Instrument case from Gard Bags. Guards your instrument from knocks and weather. Synthetic L/T Black finish.",
+  "description": "The Gard Bags 61-WBFSK 3/4 Tuba Wheelie (HC+OS+W+BP) - Synthetic L/T Black is an instrument case from Gard Bags. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: Synthetic L/T Black finish.",
   "metaTitle": "Gard Bags 61-WBFSK 3/4 Tuba Wheelie (HC+OS+W+BP) -…",
-  "metaDescription": "Low brass instrument from Gard Bags. Warm, full sound for ensembles. Synthetic L/T Black finish. The Gard Bags 61-WBFSK 3/4 Tuba Wheelie (HC+OS+W+BP) -…",
+  "metaDescription": "Instrument case from Gard Bags. Guards your instrument from knocks and weather. Synthetic L/T Black finish. The Gard Bags 61-WBFSK 3/4 Tuba Wheelie…",
   "content": [
    {
     "h2": "Gard Bags 61-WBFSK 3/4 Tuba Wheelie (HC+OS+W+BP) - Synthetic L/T Black Overview",
-    "body": "The Gard Bags 61-WBFSK 3/4 Tuba Wheelie (HC+OS+W+BP) - Synthetic L/T Black is a low brass instrument from Gard Bags. Warm, full sound for ensembles. Designed for comfortable slide or valve playing. Key details from the model name: Synthetic L/T Black finish."
+    "body": "The Gard Bags 61-WBFSK 3/4 Tuba Wheelie (HC+OS+W+BP) - Synthetic L/T Black is an instrument case from Gard Bags. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: Synthetic L/T Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rich Low Brass",
-      "body": "Warm, full sound for ensembles."
+      "h3": "Protection",
+      "body": "Guards your instrument from knocks and weather."
      },
      {
-      "h3": "Smooth Action",
-      "body": "Designed for comfortable slide or valve playing."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps for getting to rehearsal."
      },
      {
-      "h3": "Band Ready",
-      "body": "For concert, jazz and brass bands."
+      "h3": "Proper Fit",
+      "body": "Made for the instrument listed in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, teachers and band players."
+    "body": "For students, band members and touring musicians."
    }
   ],
   "images": [
@@ -30651,40 +30651,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Jo-Ral Jo Ral Trumpet Bubble Copper JRTPT2C",
   "brand": "Jo-Ral",
   "category": "brass-woodwind",
-  "subcategory": "Trumpets & Cornets",
+  "subcategory": "Mutes",
   "price": 195,
   "sku": "jo-ral-trumpet-bubble-copper-jrtpt2c",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Trumpet from Jo-Ral. The classic voice of jazz, concert and marching bands.",
-  "description": "The Jo-Ral Jo Ral Trumpet Bubble Copper JRTPT2C is a trumpet from Jo-Ral. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
+  "shortDescription": "Mute from Jo-Ral. Changes the instrument’s sound for different musical styles.",
+  "description": "The Jo-Ral Jo Ral Trumpet Bubble Copper JRTPT2C is a mute from Jo-Ral. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice.",
   "metaTitle": "Jo-Ral Jo Ral Trumpet Bubble Copper JRTPT2C",
-  "metaDescription": "Trumpet from Jo-Ral. The classic voice of jazz, concert and marching bands. The Jo-Ral Jo Ral Trumpet Bubble Copper JRTPT2C is a trumpet from Jo-Ral. The…",
+  "metaDescription": "Mute from Jo-Ral. Changes the instrument’s sound for different musical styles. The Jo-Ral Jo Ral Trumpet Bubble Copper JRTPT2C is a mute from Jo-Ral.…",
   "content": [
    {
     "h2": "Jo-Ral Jo Ral Trumpet Bubble Copper JRTPT2C Overview",
-    "body": "The Jo-Ral Jo Ral Trumpet Bubble Copper JRTPT2C is a trumpet from Jo-Ral. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
+    "body": "The Jo-Ral Jo Ral Trumpet Bubble Copper JRTPT2C is a mute from Jo-Ral. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Brass Tone",
-      "body": "The classic voice of jazz, concert and marching bands."
+      "h3": "Tone Colour",
+      "body": "Changes the instrument’s sound for different musical styles."
      },
      {
-      "h3": "Smooth Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Volume Control",
+      "body": "Many mutes also reduce volume for practice."
      },
      {
-      "h3": "Suits Many Levels",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For school bands, jazz, orchestras and brass bands."
+    "body": "For brass players in jazz, orchestral and band settings."
    }
   ],
   "images": [
@@ -31641,40 +31641,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha SB6J SilentBrass for Flugelhorn",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Flugelhorns & Euphoniums",
+  "subcategory": "Mutes",
   "price": 455,
   "sku": "yamaha-sb6j-silentbrass-for-flugelhorn",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Brass instrument from Yamaha. A warm, lyrical brass tone.",
-  "description": "The Yamaha SB6J SilentBrass for Flugelhorn is a brass instrument from Yamaha. A warm, lyrical brass tone. Balanced for long rehearsals.",
+  "shortDescription": "Mute from Yamaha. Changes the instrument’s sound for different musical styles.",
+  "description": "The Yamaha SB6J SilentBrass for Flugelhorn is a mute from Yamaha. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice.",
   "metaTitle": "Yamaha SB6J SilentBrass for Flugelhorn",
-  "metaDescription": "Brass instrument from Yamaha. A warm, lyrical brass tone. The Yamaha SB6J SilentBrass for Flugelhorn is a brass instrument from Yamaha. A warm, lyrical…",
+  "metaDescription": "Mute from Yamaha. Changes the instrument’s sound for different musical styles. The Yamaha SB6J SilentBrass for Flugelhorn is a mute from Yamaha. Changes the…",
   "content": [
    {
     "h2": "Yamaha SB6J SilentBrass for Flugelhorn Overview",
-    "body": "The Yamaha SB6J SilentBrass for Flugelhorn is a brass instrument from Yamaha. A warm, lyrical brass tone. Balanced for long rehearsals."
+    "body": "The Yamaha SB6J SilentBrass for Flugelhorn is a mute from Yamaha. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Mellow Brass Voice",
-      "body": "A warm, lyrical brass tone."
+      "h3": "Tone Colour",
+      "body": "Changes the instrument’s sound for different musical styles."
      },
      {
-      "h3": "Comfortable Playing",
-      "body": "Balanced for long rehearsals."
+      "h3": "Volume Control",
+      "body": "Many mutes also reduce volume for practice."
      },
      {
-      "h3": "Ensemble Ready",
-      "body": "Suited to brass bands and concert bands."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass band, concert band and jazz players."
+    "body": "For brass players in jazz, orchestral and band settings."
    }
   ],
   "images": [
@@ -31686,40 +31686,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Yamaha SB7J SilentBrass for Trumpet",
   "brand": "Yamaha",
   "category": "brass-woodwind",
-  "subcategory": "Trumpets & Cornets",
+  "subcategory": "Mutes",
   "price": 400,
   "sku": "yamaha-sb7j-silentbrass-for-trumpet",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Trumpet from Yamaha. The classic voice of jazz, concert and marching bands.",
-  "description": "The Yamaha SB7J SilentBrass for Trumpet is a trumpet from Yamaha. The classic voice of jazz, concert and marching bands. Designed for reliable valve action.",
+  "shortDescription": "Mute from Yamaha. Changes the instrument’s sound for different musical styles.",
+  "description": "The Yamaha SB7J SilentBrass for Trumpet is a mute from Yamaha. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice.",
   "metaTitle": "Yamaha SB7J SilentBrass for Trumpet",
-  "metaDescription": "Trumpet from Yamaha. The classic voice of jazz, concert and marching bands. The Yamaha SB7J SilentBrass for Trumpet is a trumpet from Yamaha. The classic…",
+  "metaDescription": "Mute from Yamaha. Changes the instrument’s sound for different musical styles. The Yamaha SB7J SilentBrass for Trumpet is a mute from Yamaha. Changes the…",
   "content": [
    {
     "h2": "Yamaha SB7J SilentBrass for Trumpet Overview",
-    "body": "The Yamaha SB7J SilentBrass for Trumpet is a trumpet from Yamaha. The classic voice of jazz, concert and marching bands. Designed for reliable valve action."
+    "body": "The Yamaha SB7J SilentBrass for Trumpet is a mute from Yamaha. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Brass Tone",
-      "body": "The classic voice of jazz, concert and marching bands."
+      "h3": "Tone Colour",
+      "body": "Changes the instrument’s sound for different musical styles."
      },
      {
-      "h3": "Smooth Valves",
-      "body": "Designed for reliable valve action."
+      "h3": "Volume Control",
+      "body": "Many mutes also reduce volume for practice."
      },
      {
-      "h3": "Suits Many Levels",
-      "body": "Student, intermediate or professional, as listed."
+      "h3": "Instrument Specific",
+      "body": "Made for the instrument listed in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For school bands, jazz, orchestras and brass bands."
+    "body": "For brass players in jazz, orchestral and band settings."
    }
   ],
   "images": [
@@ -35736,40 +35736,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "K&M Orchestral Music stand w/Collapsible Plastic Desk + Carry Bag",
   "brand": "K&M",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Music & Instrument Stands",
   "price": 128,
   "sku": "orchestral-music-stand-with-collapsible-plastic-desk-and-carry-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from K&M. Guards your instrument from knocks and weather.",
-  "description": "The K&M Orchestral Music stand w/Collapsible Plastic Desk + Carry Bag is an instrument case from K&M. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
+  "shortDescription": "Stand from K&M. Holds music or instruments safely.",
+  "description": "The K&M Orchestral Music stand w/Collapsible Plastic Desk + Carry Bag is a stand from K&M. Holds music or instruments safely. Set the right height and angle.",
   "metaTitle": "K&M Orchestral Music stand w/Collapsible Plastic Desk +…",
-  "metaDescription": "Instrument case from K&M. Guards your instrument from knocks and weather. The K&M Orchestral Music stand w/Collapsible Plastic Desk + Carry Bag is an…",
+  "metaDescription": "Stand from K&M. Holds music or instruments safely. The K&M Orchestral Music stand w/Collapsible Plastic Desk + Carry Bag is a stand from K&M. Holds music or…",
   "content": [
    {
     "h2": "K&M Orchestral Music stand w/Collapsible Plastic Desk + Carry Bag Overview",
-    "body": "The K&M Orchestral Music stand w/Collapsible Plastic Desk + Carry Bag is an instrument case from K&M. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
+    "body": "The K&M Orchestral Music stand w/Collapsible Plastic Desk + Carry Bag is a stand from K&M. Holds music or instruments safely. Set the right height and angle."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Secure Support",
+      "body": "Holds music or instruments safely."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Adjustable",
+      "body": "Set the right height and angle."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Durable",
+      "body": "Built for rehearsal rooms and stages."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For musicians, schools and ensembles."
    }
   ],
   "images": [
@@ -36141,40 +36141,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Hercules Three Section Music Stand With Bag",
   "brand": "Hercules",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Music & Instrument Stands",
   "price": 49,
   "sku": "hercules-three-section-music-stand-with-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Hercules. Guards your instrument from knocks and weather. Gig bag included.",
-  "description": "The Hercules Three Section Music Stand With Bag is an instrument case from Hercules. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: gig bag included.",
+  "shortDescription": "Stand from Hercules. Holds music or instruments safely. Gig bag included.",
+  "description": "The Hercules Three Section Music Stand With Bag is a stand from Hercules. Holds music or instruments safely. Set the right height and angle. Key details from the model name: gig bag included.",
   "metaTitle": "Hercules Three Section Music Stand With Bag",
-  "metaDescription": "Instrument case from Hercules. Guards your instrument from knocks and weather. Gig bag included. The Hercules Three Section Music Stand With Bag is an…",
+  "metaDescription": "Stand from Hercules. Holds music or instruments safely. Gig bag included. The Hercules Three Section Music Stand With Bag is a stand from Hercules. Holds…",
   "content": [
    {
     "h2": "Hercules Three Section Music Stand With Bag Overview",
-    "body": "The Hercules Three Section Music Stand With Bag is an instrument case from Hercules. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: gig bag included."
+    "body": "The Hercules Three Section Music Stand With Bag is a stand from Hercules. Holds music or instruments safely. Set the right height and angle. Key details from the model name: gig bag included."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Secure Support",
+      "body": "Holds music or instruments safely."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Adjustable",
+      "body": "Set the right height and angle."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Durable",
+      "body": "Built for rehearsal rooms and stages."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For musicians, schools and ensembles."
    }
   ],
   "images": [
@@ -36276,40 +36276,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Portastand Maestro Orchestral Portable Music Stand w/Bag",
   "brand": "Portastand",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Music & Instrument Stands",
   "price": 87,
   "sku": "portastand-pasmst",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Portastand. Guards your instrument from knocks and weather. Gig bag included.",
-  "description": "The Portastand Maestro Orchestral Portable Music Stand w/Bag is an instrument case from Portastand. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: gig bag included.",
+  "shortDescription": "Stand from Portastand. Holds music or instruments safely. Gig bag included.",
+  "description": "The Portastand Maestro Orchestral Portable Music Stand w/Bag is a stand from Portastand. Holds music or instruments safely. Set the right height and angle. Key details from the model name: gig bag included.",
   "metaTitle": "Portastand Maestro Orchestral Portable Music Stand w/Bag",
-  "metaDescription": "Instrument case from Portastand. Guards your instrument from knocks and weather. Gig bag included. The Portastand Maestro Orchestral Portable Music Stand…",
+  "metaDescription": "Stand from Portastand. Holds music or instruments safely. Gig bag included. The Portastand Maestro Orchestral Portable Music Stand w/Bag is a stand from…",
   "content": [
    {
     "h2": "Portastand Maestro Orchestral Portable Music Stand w/Bag Overview",
-    "body": "The Portastand Maestro Orchestral Portable Music Stand w/Bag is an instrument case from Portastand. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: gig bag included."
+    "body": "The Portastand Maestro Orchestral Portable Music Stand w/Bag is a stand from Portastand. Holds music or instruments safely. Set the right height and angle. Key details from the model name: gig bag included."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Secure Support",
+      "body": "Holds music or instruments safely."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Adjustable",
+      "body": "Set the right height and angle."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Durable",
+      "body": "Built for rehearsal rooms and stages."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For musicians, schools and ensembles."
    }
   ],
   "images": [
@@ -36456,40 +36456,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "AMS Xtreme MS75 Music Stand w/Bag",
   "brand": "AMS",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Music & Instrument Stands",
   "price": 22,
   "sku": "xtreme-ms75-music-stand-w-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from AMS. Guards your instrument from knocks and weather. Gig bag included.",
-  "description": "The AMS Xtreme MS75 Music Stand w/Bag is an instrument case from AMS. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: gig bag included.",
+  "shortDescription": "Stand from AMS. Holds music or instruments safely. Gig bag included.",
+  "description": "The AMS Xtreme MS75 Music Stand w/Bag is a stand from AMS. Holds music or instruments safely. Set the right height and angle. Key details from the model name: gig bag included.",
   "metaTitle": "AMS Xtreme MS75 Music Stand w/Bag",
-  "metaDescription": "Instrument case from AMS. Guards your instrument from knocks and weather. Gig bag included. The AMS Xtreme MS75 Music Stand w/Bag is an instrument case from…",
+  "metaDescription": "Stand from AMS. Holds music or instruments safely. Gig bag included. The AMS Xtreme MS75 Music Stand w/Bag is a stand from AMS. Holds music or instruments…",
   "content": [
    {
     "h2": "AMS Xtreme MS75 Music Stand w/Bag Overview",
-    "body": "The AMS Xtreme MS75 Music Stand w/Bag is an instrument case from AMS. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: gig bag included."
+    "body": "The AMS Xtreme MS75 Music Stand w/Bag is a stand from AMS. Holds music or instruments safely. Set the right height and angle. Key details from the model name: gig bag included."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Protection",
-      "body": "Guards your instrument from knocks and weather."
+      "h3": "Secure Support",
+      "body": "Holds music or instruments safely."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Adjustable",
+      "body": "Set the right height and angle."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Durable",
+      "body": "Built for rehearsal rooms and stages."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For musicians, schools and ensembles."
    }
   ],
   "images": [
@@ -36816,40 +36816,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Wenger Tourmaster 3-Step Riser 6x18 Feet",
   "brand": "Wenger",
   "category": "brass-woodwind",
-  "subcategory": "Reeds, Care & Accessories",
+  "subcategory": "Music & Instrument Stands",
   "price": 3605,
   "sku": "wenger-tourmaster-3-step-riser-6x18-feet",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing.",
-  "description": "The Wenger Tourmaster 3-Step Riser 6x18 Feet is a wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
+  "shortDescription": "Podium or riser from Wenger. Raises conductors or performers into clear view.",
+  "description": "The Wenger Tourmaster 3-Step Riser 6x18 Feet is a podium or riser from Wenger. Raises conductors or performers into clear view. Size and parts as listed in the product name.",
   "metaTitle": "Wenger Tourmaster 3-Step Riser 6x18 Feet",
-  "metaDescription": "Wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. The Wenger Tourmaster 3-Step Riser 6x18 Feet is a wind…",
+  "metaDescription": "Podium or riser from Wenger. Raises conductors or performers into clear view. The Wenger Tourmaster 3-Step Riser 6x18 Feet is a podium or riser from Wenger.…",
   "content": [
    {
     "h2": "Wenger Tourmaster 3-Step Riser 6x18 Feet Overview",
-    "body": "The Wenger Tourmaster 3-Step Riser 6x18 Feet is a wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
+    "body": "The Wenger Tourmaster 3-Step Riser 6x18 Feet is a podium or riser from Wenger. Raises conductors or performers into clear view. Size and parts as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Playing",
-      "body": "Reeds, oils and care items keep your instrument performing."
+      "h3": "Clear Sightlines",
+      "body": "Raises conductors or performers into clear view."
      },
      {
-      "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Listed Clearly",
+      "body": "Size and parts as listed in the product name."
      },
      {
-      "h3": "Player Essential",
-      "body": "Everyday items every player needs."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players."
+    "body": "For schools, orchestras, choirs and bands."
    }
   ],
   "images": [
@@ -37040,41 +37040,41 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "slug": "gravity-gltst01-laptop-stand-w-adjustable-hold",
   "name": "Gravity GLTST01 Laptop Stand w/Adjustable Hold",
   "brand": "Gravity Stands",
-  "category": "brass-woodwind",
-  "subcategory": "Music & Instrument Stands",
+  "category": "music-audio",
+  "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 122,
   "sku": "gravity-gltst01-laptop-stand-w-adjustable-hold",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Stand from Gravity Stands. Holds music or instruments safely.",
-  "description": "The Gravity GLTST01 Laptop Stand w/Adjustable Hold is a stand from Gravity Stands. Holds music or instruments safely. Set the right height and angle.",
+  "shortDescription": "Studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound.",
+  "description": "The Gravity GLTST01 Laptop Stand w/Adjustable Hold is a studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound. Built for regular use.",
   "metaTitle": "Gravity GLTST01 Laptop Stand w/Adjustable Hold",
-  "metaDescription": "Stand from Gravity Stands. Holds music or instruments safely. The Gravity GLTST01 Laptop Stand w/Adjustable Hold is a stand from Gravity Stands. Holds music…",
+  "metaDescription": "Studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound. The Gravity GLTST01 Laptop Stand w/Adjustable Hold is…",
   "content": [
    {
     "h2": "Gravity GLTST01 Laptop Stand w/Adjustable Hold Overview",
-    "body": "The Gravity GLTST01 Laptop Stand w/Adjustable Hold is a stand from Gravity Stands. Holds music or instruments safely. Set the right height and angle."
+    "body": "The Gravity GLTST01 Laptop Stand w/Adjustable Hold is a studio accessory from Gravity Stands. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Support",
-      "body": "Holds music or instruments safely."
+      "h3": "Better Setup",
+      "body": "Positions mics and speakers or treats the room for better sound."
      },
      {
-      "h3": "Adjustable",
-      "body": "Set the right height and angle."
+      "h3": "Sturdy",
+      "body": "Built for regular use."
      },
      {
-      "h3": "Durable",
-      "body": "Built for rehearsal rooms and stages."
+      "h3": "Easy Install",
+      "body": "Simple to set up."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For musicians, schools and ensembles."
+    "body": "For home studios, podcasters and stages."
    }
   ],
   "images": [
@@ -37311,40 +37311,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Wenger Black Folding Podium",
   "brand": "Wenger",
   "category": "brass-woodwind",
-  "subcategory": "Reeds, Care & Accessories",
+  "subcategory": "Music & Instrument Stands",
   "price": 1496,
   "sku": "wenger-black-folding-podium",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing.",
-  "description": "The Wenger Black Folding Podium is a wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
+  "shortDescription": "Podium or riser from Wenger. Raises conductors or performers into clear view.",
+  "description": "The Wenger Black Folding Podium is a podium or riser from Wenger. Raises conductors or performers into clear view. Size and parts as listed in the product name.",
   "metaTitle": "Wenger Black Folding Podium",
-  "metaDescription": "Wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. The Wenger Black Folding Podium is a wind instrument…",
+  "metaDescription": "Podium or riser from Wenger. Raises conductors or performers into clear view. The Wenger Black Folding Podium is a podium or riser from Wenger. Raises…",
   "content": [
    {
     "h2": "Wenger Black Folding Podium Overview",
-    "body": "The Wenger Black Folding Podium is a wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
+    "body": "The Wenger Black Folding Podium is a podium or riser from Wenger. Raises conductors or performers into clear view. Size and parts as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Playing",
-      "body": "Reeds, oils and care items keep your instrument performing."
+      "h3": "Clear Sightlines",
+      "body": "Raises conductors or performers into clear view."
      },
      {
-      "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Listed Clearly",
+      "body": "Size and parts as listed in the product name."
      },
      {
-      "h3": "Player Essential",
-      "body": "Everyday items every player needs."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players."
+    "body": "For schools, orchestras, choirs and bands."
    }
   ],
   "images": [
@@ -37356,40 +37356,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Wenger Conductor's Podium (Base and Upper)",
   "brand": "Wenger",
   "category": "brass-woodwind",
-  "subcategory": "Reeds, Care & Accessories",
+  "subcategory": "Music & Instrument Stands",
   "price": 3795,
   "sku": "wenger-conductor-s-podium-base-and-upper",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing.",
-  "description": "The Wenger Conductor's Podium (Base and Upper) is a wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
+  "shortDescription": "Podium or riser from Wenger. Raises conductors or performers into clear view.",
+  "description": "The Wenger Conductor's Podium (Base and Upper) is a podium or riser from Wenger. Raises conductors or performers into clear view. Size and parts as listed in the product name.",
   "metaTitle": "Wenger Conductor's Podium (Base and Upper)",
-  "metaDescription": "Wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. The Wenger Conductor's Podium (Base and Upper) is a wind…",
+  "metaDescription": "Podium or riser from Wenger. Raises conductors or performers into clear view. The Wenger Conductor's Podium (Base and Upper) is a podium or riser from…",
   "content": [
    {
     "h2": "Wenger Conductor's Podium Overview",
-    "body": "The Wenger Conductor's Podium (Base and Upper) is a wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
+    "body": "The Wenger Conductor's Podium (Base and Upper) is a podium or riser from Wenger. Raises conductors or performers into clear view. Size and parts as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Playing",
-      "body": "Reeds, oils and care items keep your instrument performing."
+      "h3": "Clear Sightlines",
+      "body": "Raises conductors or performers into clear view."
      },
      {
-      "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Listed Clearly",
+      "body": "Size and parts as listed in the product name."
      },
      {
-      "h3": "Player Essential",
-      "body": "Everyday items every player needs."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players."
+    "body": "For schools, orchestras, choirs and bands."
    }
   ],
   "images": [
@@ -37401,40 +37401,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Wenger Conductor's Podium (Upper Podium with Rail)",
   "brand": "Wenger",
   "category": "brass-woodwind",
-  "subcategory": "Reeds, Care & Accessories",
+  "subcategory": "Music & Instrument Stands",
   "price": 2180,
   "sku": "wenger-conductor-s-podium-upper-podium-with-rail",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing.",
-  "description": "The Wenger Conductor's Podium (Upper Podium with Rail) is a wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
+  "shortDescription": "Podium or riser from Wenger. Raises conductors or performers into clear view.",
+  "description": "The Wenger Conductor's Podium (Upper Podium with Rail) is a podium or riser from Wenger. Raises conductors or performers into clear view. Size and parts as listed in the product name.",
   "metaTitle": "Wenger Conductor's Podium (Upper Podium with Rail)",
-  "metaDescription": "Wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. The Wenger Conductor's Podium (Upper Podium with Rail) is…",
+  "metaDescription": "Podium or riser from Wenger. Raises conductors or performers into clear view. The Wenger Conductor's Podium (Upper Podium with Rail) is a podium or riser…",
   "content": [
    {
     "h2": "Wenger Conductor's Podium Overview",
-    "body": "The Wenger Conductor's Podium (Upper Podium with Rail) is a wind instrument accessory from Wenger. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
+    "body": "The Wenger Conductor's Podium (Upper Podium with Rail) is a podium or riser from Wenger. Raises conductors or performers into clear view. Size and parts as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Playing",
-      "body": "Reeds, oils and care items keep your instrument performing."
+      "h3": "Clear Sightlines",
+      "body": "Raises conductors or performers into clear view."
      },
      {
-      "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Listed Clearly",
+      "body": "Size and parts as listed in the product name."
      },
      {
-      "h3": "Player Essential",
-      "body": "Everyday items every player needs."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players."
+    "body": "For schools, orchestras, choirs and bands."
    }
   ],
   "images": [
@@ -41001,40 +41001,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Protec Lux Flute/Piccolo Pro Pac Case W/ Sheet Music Messenger LX308PICC",
   "brand": "Pro Tec",
   "category": "brass-woodwind",
-  "subcategory": "Brass & Ensemble Sheet Music",
+  "subcategory": "Instrument Cases & Gig Bags",
   "price": 265,
   "sku": "lux-flute-piccolo-pro-pac-case-with-sheet-music-messenger",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Music book from Pro Tec. Repertoire and exercises for brass and ensemble players.",
-  "description": "The Protec Lux Flute/Piccolo Pro Pac Case W/ Sheet Music Messenger LX308PICC is a music book from Pro Tec. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study.",
+  "shortDescription": "Instrument case from Pro Tec. Guards your instrument from knocks and weather.",
+  "description": "The Protec Lux Flute/Piccolo Pro Pac Case W/ Sheet Music Messenger LX308PICC is an instrument case from Pro Tec. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal.",
   "metaTitle": "Protec Lux Flute/Piccolo Pro Pac Case W/ Sheet Music…",
-  "metaDescription": "Music book from Pro Tec. Repertoire and exercises for brass and ensemble players. The Protec Lux Flute/Piccolo Pro Pac Case W/ Sheet Music Messenger…",
+  "metaDescription": "Instrument case from Pro Tec. Guards your instrument from knocks and weather. The Protec Lux Flute/Piccolo Pro Pac Case W/ Sheet Music Messenger LX308PICC…",
   "content": [
    {
     "h2": "Protec Lux Flute/Piccolo Pro Pac Case W/ Sheet Music Messenger LX308PICC Overview",
-    "body": "The Protec Lux Flute/Piccolo Pro Pac Case W/ Sheet Music Messenger LX308PICC is a music book from Pro Tec. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study."
+    "body": "The Protec Lux Flute/Piccolo Pro Pac Case W/ Sheet Music Messenger LX308PICC is an instrument case from Pro Tec. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Learn and Play",
-      "body": "Repertoire and exercises for brass and ensemble players."
+      "h3": "Protection",
+      "body": "Guards your instrument from knocks and weather."
      },
      {
-      "h3": "Structured Learning",
-      "body": "Suits lessons, exams and self-study."
+      "h3": "Carry Comfort",
+      "body": "Handles and straps for getting to rehearsal."
      },
      {
-      "h3": "Printed Edition",
-      "body": "A physical book for the music stand."
+      "h3": "Proper Fit",
+      "body": "Made for the instrument listed in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, teachers and bands."
+    "body": "For students, band members and touring musicians."
    }
   ],
   "images": [
@@ -49056,26 +49056,26 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Sheet Music Solo Pieces For The Beginning Flutist Bk/Insert/",
   "brand": "Sheet Music",
   "category": "brass-woodwind",
-  "subcategory": "Brass & Ensemble Sheet Music",
+  "subcategory": "Woodwind Sheet Music",
   "price": 25,
   "sku": "solo-pieces-for-the-beginning-flautist-bk-cd-mel-bay",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Music book from Sheet Music. Repertoire and exercises for brass and ensemble players.",
-  "description": "The Sheet Music Solo Pieces For The Beginning Flutist Bk/Insert/ is a music book from Sheet Music. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study.",
+  "shortDescription": "Music book from Sheet Music. Repertoire and exercises for woodwind players.",
+  "description": "The Sheet Music Solo Pieces For The Beginning Flutist Bk/Insert/ is a music book from Sheet Music. Repertoire and exercises for woodwind players. Suits lessons, exams and self-study.",
   "metaTitle": "Sheet Music Solo Pieces For The Beginning Flutist Bk/Insert/",
-  "metaDescription": "Music book from Sheet Music. Repertoire and exercises for brass and ensemble players. The Sheet Music Solo Pieces For The Beginning Flutist Bk/Insert/ is a…",
+  "metaDescription": "Music book from Sheet Music. Repertoire and exercises for woodwind players. The Sheet Music Solo Pieces For The Beginning Flutist Bk/Insert/ is a music book…",
   "content": [
    {
     "h2": "Sheet Music Solo Pieces For The Beginning Flutist Bk/Insert/ Overview",
-    "body": "The Sheet Music Solo Pieces For The Beginning Flutist Bk/Insert/ is a music book from Sheet Music. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study."
+    "body": "The Sheet Music Solo Pieces For The Beginning Flutist Bk/Insert/ is a music book from Sheet Music. Repertoire and exercises for woodwind players. Suits lessons, exams and self-study."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
       "h3": "Learn and Play",
-      "body": "Repertoire and exercises for brass and ensemble players."
+      "body": "Repertoire and exercises for woodwind players."
      },
      {
       "h3": "Structured Learning",
@@ -49089,7 +49089,7 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, teachers and bands."
+    "body": "For students, teachers and hobby players."
    }
   ],
   "images": [
@@ -52206,26 +52206,26 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Sheet Music Concert And Contest Collection Fl Part",
   "brand": "Sheet Music",
   "category": "brass-woodwind",
-  "subcategory": "Brass & Ensemble Sheet Music",
+  "subcategory": "Woodwind Sheet Music",
   "price": 15.92,
   "sku": "concert-and-contest-collection-for-c-flute-solo-part",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Music book from Sheet Music. Repertoire and exercises for brass and ensemble players.",
-  "description": "The Sheet Music Concert And Contest Collection Fl Part is a music book from Sheet Music. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study.",
+  "shortDescription": "Music book from Sheet Music. Repertoire and exercises for woodwind players.",
+  "description": "The Sheet Music Concert And Contest Collection Fl Part is a music book from Sheet Music. Repertoire and exercises for woodwind players. Suits lessons, exams and self-study.",
   "metaTitle": "Sheet Music Concert And Contest Collection Fl Part",
-  "metaDescription": "Music book from Sheet Music. Repertoire and exercises for brass and ensemble players. The Sheet Music Concert And Contest Collection Fl Part is a music book…",
+  "metaDescription": "Music book from Sheet Music. Repertoire and exercises for woodwind players. The Sheet Music Concert And Contest Collection Fl Part is a music book from…",
   "content": [
    {
     "h2": "Sheet Music Concert And Contest Collection Fl Part Overview",
-    "body": "The Sheet Music Concert And Contest Collection Fl Part is a music book from Sheet Music. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study."
+    "body": "The Sheet Music Concert And Contest Collection Fl Part is a music book from Sheet Music. Repertoire and exercises for woodwind players. Suits lessons, exams and self-study."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
       "h3": "Learn and Play",
-      "body": "Repertoire and exercises for brass and ensemble players."
+      "body": "Repertoire and exercises for woodwind players."
      },
      {
       "h3": "Structured Learning",
@@ -52239,7 +52239,7 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, teachers and bands."
+    "body": "For students, teachers and hobby players."
    }
   ],
   "images": [
@@ -56706,26 +56706,26 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Sheet Music Popular Childrens Songs 50 Rec",
   "brand": "Sheet Music",
   "category": "brass-woodwind",
-  "subcategory": "Brass & Ensemble Sheet Music",
+  "subcategory": "Woodwind Sheet Music",
   "price": 18,
   "sku": "popular-childrens-songs-50-rec-emi",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Music book from Sheet Music. Repertoire and exercises for brass and ensemble players.",
-  "description": "The Sheet Music Popular Childrens Songs 50 Rec is a music book from Sheet Music. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study.",
+  "shortDescription": "Music book from Sheet Music. Repertoire and exercises for woodwind players.",
+  "description": "The Sheet Music Popular Childrens Songs 50 Rec is a music book from Sheet Music. Repertoire and exercises for woodwind players. Suits lessons, exams and self-study.",
   "metaTitle": "Sheet Music Popular Childrens Songs 50 Rec",
-  "metaDescription": "Music book from Sheet Music. Repertoire and exercises for brass and ensemble players. The Sheet Music Popular Childrens Songs 50 Rec is a music book from…",
+  "metaDescription": "Music book from Sheet Music. Repertoire and exercises for woodwind players. The Sheet Music Popular Childrens Songs 50 Rec is a music book from Sheet Music.…",
   "content": [
    {
     "h2": "Sheet Music Popular Childrens Songs 50 Rec Overview",
-    "body": "The Sheet Music Popular Childrens Songs 50 Rec is a music book from Sheet Music. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study."
+    "body": "The Sheet Music Popular Childrens Songs 50 Rec is a music book from Sheet Music. Repertoire and exercises for woodwind players. Suits lessons, exams and self-study."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
       "h3": "Learn and Play",
-      "body": "Repertoire and exercises for brass and ensemble players."
+      "body": "Repertoire and exercises for woodwind players."
      },
      {
       "h3": "Structured Learning",
@@ -56739,7 +56739,7 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, teachers and bands."
+    "body": "For students, teachers and hobby players."
    }
   ],
   "images": [
@@ -56885,41 +56885,41 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "slug": "waldorf-protein-synthesizer",
   "name": "Waldorf Protein Synthesizer",
   "brand": "Waldorf",
-  "category": "brass-woodwind",
-  "subcategory": "Brass & Ensemble Sheet Music",
+  "category": "keys-synths",
+  "subcategory": "Synthesizers",
   "price": 569,
   "sku": "waldorf-protein-synthesizer",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Music book from Waldorf. Repertoire and exercises for brass and ensemble players.",
-  "description": "The Waldorf Protein Synthesizer is a music book from Waldorf. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study.",
+  "shortDescription": "Synthesizer from Waldorf. Create your own sounds from the ground up.",
+  "description": "The Waldorf Protein Synthesizer is a synthesizer from Waldorf. Create your own sounds from the ground up. Knobs and keys for hands-on performance.",
   "metaTitle": "Waldorf Protein Synthesizer",
-  "metaDescription": "Music book from Waldorf. Repertoire and exercises for brass and ensemble players. The Waldorf Protein Synthesizer is a music book from Waldorf. Repertoire…",
+  "metaDescription": "Synthesizer from Waldorf. Create your own sounds from the ground up. The Waldorf Protein Synthesizer is a synthesizer from Waldorf. Create your own sounds…",
   "content": [
    {
     "h2": "Waldorf Protein Synthesizer Overview",
-    "body": "The Waldorf Protein Synthesizer is a music book from Waldorf. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study."
+    "body": "The Waldorf Protein Synthesizer is a synthesizer from Waldorf. Create your own sounds from the ground up. Knobs and keys for hands-on performance."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Learn and Play",
-      "body": "Repertoire and exercises for brass and ensemble players."
+      "h3": "Sound Design",
+      "body": "Create your own sounds from the ground up."
      },
      {
-      "h3": "Structured Learning",
-      "body": "Suits lessons, exams and self-study."
+      "h3": "Expressive Control",
+      "body": "Knobs and keys for hands-on performance."
      },
      {
-      "h3": "Printed Edition",
-      "body": "A physical book for the music stand."
+      "h3": "Studio and Stage",
+      "body": "For production and live sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, teachers and bands."
+    "body": "For producers, keyboard players and sound designers."
    }
   ],
   "images": [
@@ -56930,41 +56930,41 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "slug": "music-nomad-all-purpose-key-one-cleaner",
   "name": "Music Nomad All Purpose Key ONE Cleaner",
   "brand": "Music Nomad",
-  "category": "brass-woodwind",
-  "subcategory": "Reeds, Care & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 16.77,
   "sku": "music-nomad-all-purpose-key-one-cleaner",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing.",
-  "description": "The Music Nomad All Purpose Key ONE Cleaner is a wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
+  "shortDescription": "Keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth.",
+  "description": "The Music Nomad All Purpose Key ONE Cleaner is a keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Music Nomad All Purpose Key ONE Cleaner",
-  "metaDescription": "Wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. The Music Nomad All Purpose Key ONE Cleaner is a…",
+  "metaDescription": "Keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth. The Music Nomad All Purpose Key ONE Cleaner is a keyboard accessory from…",
   "content": [
    {
     "h2": "Music Nomad All Purpose Key ONE Cleaner Overview",
-    "body": "The Music Nomad All Purpose Key ONE Cleaner is a wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
+    "body": "The Music Nomad All Purpose Key ONE Cleaner is a keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Playing",
-      "body": "Reeds, oils and care items keep your instrument performing."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Player Essential",
-      "body": "Everyday items every player needs."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -56975,41 +56975,41 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "slug": "music-nomad-microfiber-dusting-and-polishing-cloth-for-pianos-and-keyboards",
   "name": "Music Nomad Microfiber Dusting and Polishing Cloth for Pianos and Keyboards",
   "brand": "Music Nomad",
-  "category": "brass-woodwind",
-  "subcategory": "Reeds, Care & Accessories",
+  "category": "keys-synths",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 11.47,
   "sku": "music-nomad-microfiber-dusting-and-polishing-cloth-for-pianos-and-keyboards",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing.",
-  "description": "The Music Nomad Microfiber Dusting and Polishing Cloth for Pianos and Keyboards is a wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name.",
+  "shortDescription": "Keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth.",
+  "description": "The Music Nomad Microfiber Dusting and Polishing Cloth for Pianos and Keyboards is a keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name.",
   "metaTitle": "Music Nomad Microfiber Dusting and Polishing Cloth for…",
-  "metaDescription": "Wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. The Music Nomad Microfiber Dusting and Polishing…",
+  "metaDescription": "Keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth. The Music Nomad Microfiber Dusting and Polishing Cloth for Pianos and…",
   "content": [
    {
     "h2": "Music Nomad Microfiber Dusting and Polishing Cloth for Pianos and Keyboards Overview",
-    "body": "The Music Nomad Microfiber Dusting and Polishing Cloth for Pianos and Keyboards is a wind instrument accessory from Music Nomad. Reeds, oils and care items keep your instrument performing. Made for the instrument listed in the product name."
+    "body": "The Music Nomad Microfiber Dusting and Polishing Cloth for Pianos and Keyboards is a keyboard accessory from Music Nomad. An add-on for your keyboard, piano or synth. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Keep Playing",
-      "body": "Reeds, oils and care items keep your instrument performing."
+      "h3": "Made for Keys",
+      "body": "An add-on for your keyboard, piano or synth."
      },
      {
-      "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Fit as Listed",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Player Essential",
-      "body": "Everyday items every player needs."
+      "h3": "Local Support",
+      "body": "Backed by local warranty and support."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass and woodwind players."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [
@@ -57020,41 +57020,41 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "slug": "nord-sheet-music-stand-wooden-suits-electro-grand-piano-stage-models",
   "name": "Nord Sheet Music Stand - Wooden (suits Electro / Grand / Piano + Stage models)",
   "brand": "Nord",
-  "category": "brass-woodwind",
-  "subcategory": "Brass & Ensemble Sheet Music",
+  "category": "keys-synths",
+  "subcategory": "Keyboard Stands, Benches & Pedals",
   "price": 237,
   "sku": "nord-sheet-music-stand-wooden-suits-electro-grand-piano-stage-models",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Music book from Nord. Repertoire and exercises for brass and ensemble players.",
-  "description": "The Nord Sheet Music Stand - Wooden (suits Electro / Grand / Piano + Stage models) is a music book from Nord. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study.",
+  "shortDescription": "Keyboard accessory from Nord. Gets your keyboard or piano set up correctly.",
+  "description": "The Nord Sheet Music Stand - Wooden (suits Electro / Grand / Piano + Stage models) is a keyboard accessory from Nord. Gets your keyboard or piano set up correctly. Better posture and playing position.",
   "metaTitle": "Nord Sheet Music Stand - Wooden",
-  "metaDescription": "Music book from Nord. Repertoire and exercises for brass and ensemble players. The Nord Sheet Music Stand - Wooden (suits Electro / Grand / Piano + Stage…",
+  "metaDescription": "Keyboard accessory from Nord. Gets your keyboard or piano set up correctly. The Nord Sheet Music Stand - Wooden (suits Electro / Grand / Piano + Stage…",
   "content": [
    {
     "h2": "Nord Sheet Music Stand - Wooden Overview",
-    "body": "The Nord Sheet Music Stand - Wooden (suits Electro / Grand / Piano + Stage models) is a music book from Nord. Repertoire and exercises for brass and ensemble players. Suits lessons, exams and self-study."
+    "body": "The Nord Sheet Music Stand - Wooden (suits Electro / Grand / Piano + Stage models) is a keyboard accessory from Nord. Gets your keyboard or piano set up correctly. Better posture and playing position."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Learn and Play",
-      "body": "Repertoire and exercises for brass and ensemble players."
+      "h3": "Proper Setup",
+      "body": "Gets your keyboard or piano set up correctly."
      },
      {
-      "h3": "Structured Learning",
-      "body": "Suits lessons, exams and self-study."
+      "h3": "Comfort",
+      "body": "Better posture and playing position."
      },
      {
-      "h3": "Printed Edition",
-      "body": "A physical book for the music stand."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, teachers and bands."
+    "body": "For pianists and keyboard players."
    }
   ],
   "images": [

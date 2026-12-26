@@ -5,41 +5,41 @@ export const LIGHTING_STUDIO_IMPORT_PRODUCTS = [
   "slug": "paiste-pst8-20in-reflector-medium-ride-cymbal",
   "name": "Paiste PST8 20\" Reflector Medium Ride Cymbal",
   "brand": "Paiste",
-  "category": "lighting-studio",
-  "subcategory": "Modifiers & Softboxes",
+  "category": "drums-percussion",
+  "subcategory": "Ride Cymbals",
   "price": 334,
   "sku": "paiste-pst8-20-reflector-medium-ride-cymbal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lighting modifier from Paiste. Soften or direct your light. 20-inch size.",
-  "description": "The Paiste PST8 20\" Reflector Medium Ride Cymbal is a lighting modifier from Paiste. Soften or direct your light. Designed for the light or mount listed. Key details from the model name: 20-inch size.",
+  "shortDescription": "Ride cymbal from Paiste. Clear articulation for time-keeping patterns. 20-inch size.",
+  "description": "The Paiste PST8 20\" Reflector Medium Ride Cymbal is a ride cymbal from Paiste. Clear articulation for time-keeping patterns. A bell for accents and cutting patterns. Key details from the model name: 20-inch size.",
   "metaTitle": "Paiste PST8 20\" Reflector Medium Ride Cymbal",
-  "metaDescription": "Lighting modifier from Paiste. Soften or direct your light. 20-inch size. The Paiste PST8 20\" Reflector Medium Ride Cymbal is a lighting modifier from…",
+  "metaDescription": "Ride cymbal from Paiste. Clear articulation for time-keeping patterns. 20-inch size. The Paiste PST8 20\" Reflector Medium Ride Cymbal is a ride cymbal from…",
   "content": [
    {
     "h2": "Paiste PST8 20\" Reflector Medium Ride Cymbal Overview",
-    "body": "The Paiste PST8 20\" Reflector Medium Ride Cymbal is a lighting modifier from Paiste. Soften or direct your light. Designed for the light or mount listed. Key details from the model name: 20-inch size."
+    "body": "The Paiste PST8 20\" Reflector Medium Ride Cymbal is a ride cymbal from Paiste. Clear articulation for time-keeping patterns. A bell for accents and cutting patterns. Key details from the model name: 20-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Shape Light",
-      "body": "Soften or direct your light."
+      "h3": "Defined Stick Sound",
+      "body": "Clear articulation for time-keeping patterns."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the light or mount listed."
+      "h3": "Usable Bell",
+      "body": "A bell for accents and cutting patterns."
      },
      {
-      "h3": "Quick Setup",
-      "body": "Fast to assemble."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and film sets."
+    "body": "For drummers in every style."
    }
   ],
   "images": [
@@ -50,41 +50,41 @@ export const LIGHTING_STUDIO_IMPORT_PRODUCTS = [
   "slug": "paiste-signature-reflector-10in-splash",
   "name": "Paiste Signature Reflector 10\" Splash",
   "brand": "Paiste",
-  "category": "lighting-studio",
-  "subcategory": "Modifiers & Softboxes",
+  "category": "drums-percussion",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 375,
   "sku": "paiste-signature-reflector-10-splash",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lighting modifier from Paiste. Soften or direct your light. 10-inch size.",
-  "description": "The Paiste Signature Reflector 10\" Splash is a lighting modifier from Paiste. Soften or direct your light. Designed for the light or mount listed. Key details from the model name: 10-inch size.",
+  "shortDescription": "Effects cymbal from Paiste. Short splashes, trashy chinas and stacks for colour. 10-inch size.",
+  "description": "The Paiste Signature Reflector 10\" Splash is an effects cymbal from Paiste. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 10-inch size.",
   "metaTitle": "Paiste Signature Reflector 10\" Splash",
-  "metaDescription": "Lighting modifier from Paiste. Soften or direct your light. 10-inch size. The Paiste Signature Reflector 10\" Splash is a lighting modifier from Paiste.…",
+  "metaDescription": "Effects cymbal from Paiste. Short splashes, trashy chinas and stacks for colour. 10-inch size. The Paiste Signature Reflector 10\" Splash is an effects…",
   "content": [
    {
     "h2": "Paiste Signature Reflector 10\" Splash Overview",
-    "body": "The Paiste Signature Reflector 10\" Splash is a lighting modifier from Paiste. Soften or direct your light. Designed for the light or mount listed. Key details from the model name: 10-inch size."
+    "body": "The Paiste Signature Reflector 10\" Splash is an effects cymbal from Paiste. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 10-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Shape Light",
-      "body": "Soften or direct your light."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the light or mount listed."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Quick Setup",
-      "body": "Fast to assemble."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and film sets."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -230,41 +230,41 @@ export const LIGHTING_STUDIO_IMPORT_PRODUCTS = [
   "slug": "yamaha-ss9wr-flagship-double-braced-snare-stand-with-flip-grip-basket",
   "name": "Yamaha SS9WR Flagship Double Braced Snare Stand with Flip Grip Basket",
   "brand": "Yamaha",
-  "category": "lighting-studio",
-  "subcategory": "Stands & Grip",
+  "category": "drums-percussion",
+  "subcategory": "Stands & Hardware",
   "price": 394,
   "sku": "yamaha-ss9wr-flagship-double-braced-snare-stand-with-flip-grip-basket",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lighting stand or grip item from Yamaha. Holds lights and modifiers safely.",
-  "description": "The Yamaha SS9WR Flagship Double Braced Snare Stand with Flip Grip Basket is a lighting stand or grip item from Yamaha. Holds lights and modifiers safely. Position gear where you need it.",
+  "shortDescription": "Drum hardware item from Yamaha. Holds drums or cymbals securely.",
+  "description": "The Yamaha SS9WR Flagship Double Braced Snare Stand with Flip Grip Basket is a drum hardware item from Yamaha. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Yamaha SS9WR Flagship Double Braced Snare Stand with Flip…",
-  "metaDescription": "Lighting stand or grip item from Yamaha. Holds lights and modifiers safely. The Yamaha SS9WR Flagship Double Braced Snare Stand with Flip Grip Basket is a…",
+  "metaDescription": "Drum hardware item from Yamaha. Holds drums or cymbals securely. The Yamaha SS9WR Flagship Double Braced Snare Stand with Flip Grip Basket is a drum…",
   "content": [
    {
     "h2": "Yamaha SS9WR Flagship Double Braced Snare Stand with Flip Grip Basket Overview",
-    "body": "The Yamaha SS9WR Flagship Double Braced Snare Stand with Flip Grip Basket is a lighting stand or grip item from Yamaha. Holds lights and modifiers safely. Position gear where you need it."
+    "body": "The Yamaha SS9WR Flagship Double Braced Snare Stand with Flip Grip Basket is a drum hardware item from Yamaha. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Support",
-      "body": "Holds lights and modifiers safely."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
       "h3": "Adjustable",
-      "body": "Position gear where you need it."
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for film sets."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For grips, gaffers and photographers."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -1626,40 +1626,40 @@ export const LIGHTING_STUDIO_IMPORT_PRODUCTS = [
   "name": "Kupo KT-3636TF 36\" x 36\" Top Hinge Floppy Black",
   "brand": "Kupo",
   "category": "lighting-studio",
-  "subcategory": "LED Monolights",
+  "subcategory": "Modifiers & Softboxes",
   "price": 215,
   "sku": "kupo-kt-3636tf-36-x-36-top-hinge-floppy-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "LED light from Kupo. Strong light for video and photo. 36-inch size.",
-  "description": "The Kupo KT-3636TF 36\" x 36\" Top Hinge Floppy Black is an LED light from Kupo. Strong light for video and photo. Use with softboxes and modifiers on supported models. Key details from the model name: 36-inch size.",
+  "shortDescription": "Scrim and flag frame from Kupo. Soften sunlight or cut unwanted spill. 36-inch size.",
+  "description": "The Kupo KT-3636TF 36\" x 36\" Top Hinge Floppy Black is a scrim and flag frame from Kupo. Soften sunlight or cut unwanted spill. Check mount compatibility with your light before ordering. Key details from the model name: 36-inch size.",
   "metaTitle": "Kupo KT-3636TF 36\" x 36\" Top Hinge Floppy Black",
-  "metaDescription": "LED light from Kupo. Strong light for video and photo. 36-inch size. The Kupo KT-3636TF 36\" x 36\" Top Hinge Floppy Black is an LED light from Kupo. Strong…",
+  "metaDescription": "Scrim and flag frame from Kupo. Soften sunlight or cut unwanted spill. 36-inch size. The Kupo KT-3636TF 36\" x 36\" Top Hinge Floppy Black is a scrim and flag…",
   "content": [
    {
     "h2": "Kupo KT-3636TF 36\" x 36\" Top Hinge Floppy Black Overview",
-    "body": "The Kupo KT-3636TF 36\" x 36\" Top Hinge Floppy Black is an LED light from Kupo. Strong light for video and photo. Use with softboxes and modifiers on supported models. Key details from the model name: 36-inch size."
+    "body": "The Kupo KT-3636TF 36\" x 36\" Top Hinge Floppy Black is a scrim and flag frame from Kupo. Soften sunlight or cut unwanted spill. Check mount compatibility with your light before ordering. Key details from the model name: 36-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Output",
-      "body": "Strong light for video and photo."
+      "h3": "Diffuse and Block",
+      "body": "Soften sunlight or cut unwanted spill."
      },
      {
-      "h3": "Modifier Friendly",
-      "body": "Use with softboxes and modifiers on supported models."
+      "h3": "Quality Construction",
+      "body": "Kupo build quality for regular production use."
      },
      {
-      "h3": "Pro Control",
-      "body": "Adjustable output and colour on many models."
+      "h3": "Fast Setup",
+      "body": "Designed for quick assembly on set."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film sets, studios and creators."
+    "body": "For video, photography and studio productions that need controlled, flattering light."
    }
   ],
   "images": [
@@ -2120,41 +2120,41 @@ export const LIGHTING_STUDIO_IMPORT_PRODUCTS = [
   "slug": "godox-cb-06-hard-carrying-case-with-wheels",
   "name": "Godox CB-06 Hard Carrying Case with Wheels",
   "brand": "Godox",
-  "category": "lighting-studio",
-  "subcategory": "LED Monolights",
+  "category": "cases-bags",
+  "subcategory": "Wheeled Cases",
   "price": 209,
   "sku": "godox-cb-06-hard-carrying-case-with-wheels",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "LED light from Godox. Strong light for video and photo.",
-  "description": "The Godox CB-06 Hard Carrying Case with Wheels is an LED light from Godox. Strong light for video and photo. Use with softboxes and modifiers on supported models.",
+  "shortDescription": "Rolling case from Godox. Roll heavy kits instead of carrying them.",
+  "description": "The Godox CB-06 Hard Carrying Case with Wheels is a rolling case from Godox. Roll heavy kits instead of carrying them. Keeps gear safe in transit.",
   "metaTitle": "Godox CB-06 Hard Carrying Case with Wheels",
-  "metaDescription": "LED light from Godox. Strong light for video and photo. The Godox CB-06 Hard Carrying Case with Wheels is an LED light from Godox. Strong light for video…",
+  "metaDescription": "Rolling case from Godox. Roll heavy kits instead of carrying them. The Godox CB-06 Hard Carrying Case with Wheels is a rolling case from Godox. Roll heavy…",
   "content": [
    {
     "h2": "Godox CB-06 Hard Carrying Case with Wheels Overview",
-    "body": "The Godox CB-06 Hard Carrying Case with Wheels is an LED light from Godox. Strong light for video and photo. Use with softboxes and modifiers on supported models."
+    "body": "The Godox CB-06 Hard Carrying Case with Wheels is a rolling case from Godox. Roll heavy kits instead of carrying them. Keeps gear safe in transit."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Bright Output",
-      "body": "Strong light for video and photo."
+      "h3": "Wheeled Transport",
+      "body": "Roll heavy kits instead of carrying them."
      },
      {
-      "h3": "Modifier Friendly",
-      "body": "Use with softboxes and modifiers on supported models."
+      "h3": "Protective Build",
+      "body": "Keeps gear safe in transit."
      },
      {
-      "h3": "Pro Control",
-      "body": "Adjustable output and colour on many models."
+      "h3": "Organised Storage",
+      "body": "Dividers or foam on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film sets, studios and creators."
+    "body": "For travelling photographers, filmmakers and crews."
    }
   ],
   "images": [
@@ -2705,41 +2705,41 @@ export const LIGHTING_STUDIO_IMPORT_PRODUCTS = [
   "slug": "rycote-18cm-standard-hole-classic-softie-with-lyre-mount-and-pistol-grip-kit-19",
   "name": "Rycote 18cm Standard Hole Classic-Softie with Lyre Mount & Pistol-Grip Kit (19/22)",
   "brand": "Rycote",
-  "category": "lighting-studio",
-  "subcategory": "Stands & Grip",
+  "category": "streaming-podcasting",
+  "subcategory": "Boom Arms & Mounts",
   "price": 293,
   "sku": "rycote-18cm-standard-hole-classic-softie-with-lyre-mount-pistol-grip-kit-19-22",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lighting stand or grip item from Rycote. Holds lights and modifiers safely. 18cm length.",
-  "description": "The Rycote 18cm Standard Hole Classic-Softie with Lyre Mount & Pistol-Grip Kit (19/22) is a lighting stand or grip item from Rycote. Holds lights and modifiers safely. Position gear where you need it. Key details from the model name: 18cm length.",
+  "shortDescription": "Shock mount from Rycote. Reduces handling and desk noise. 18cm length.",
+  "description": "The Rycote 18cm Standard Hole Classic-Softie with Lyre Mount & Pistol-Grip Kit (19/22) is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady. Key details from the model name: 18cm length.",
   "metaTitle": "Rycote 18cm Standard Hole Classic-Softie with Lyre Mount &…",
-  "metaDescription": "Lighting stand or grip item from Rycote. Holds lights and modifiers safely. 18cm length. The Rycote 18cm Standard Hole Classic-Softie with Lyre Mount &…",
+  "metaDescription": "Shock mount from Rycote. Reduces handling and desk noise. 18cm length. The Rycote 18cm Standard Hole Classic-Softie with Lyre Mount & Pistol-Grip Kit…",
   "content": [
    {
     "h2": "Rycote 18cm Standard Hole Classic-Softie with Lyre Mount & Pistol-Grip Kit Overview",
-    "body": "The Rycote 18cm Standard Hole Classic-Softie with Lyre Mount & Pistol-Grip Kit (19/22) is a lighting stand or grip item from Rycote. Holds lights and modifiers safely. Position gear where you need it. Key details from the model name: 18cm length."
+    "body": "The Rycote 18cm Standard Hole Classic-Softie with Lyre Mount & Pistol-Grip Kit (19/22) is a shock mount from Rycote. Reduces handling and desk noise. Keeps the microphone steady. Key details from the model name: 18cm length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Support",
-      "body": "Holds lights and modifiers safely."
+      "h3": "Isolation",
+      "body": "Reduces handling and desk noise."
      },
      {
-      "h3": "Adjustable",
-      "body": "Position gear where you need it."
+      "h3": "Secure Hold",
+      "body": "Keeps the microphone steady."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for film sets."
+      "h3": "Easy Mounting",
+      "body": "Fits standard threads."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For grips, gaffers and photographers."
+    "body": "For studios and on-camera setups."
    }
   ],
   "images": [
@@ -3515,41 +3515,41 @@ export const LIGHTING_STUDIO_IMPORT_PRODUCTS = [
   "slug": "dji-rs-bg70-high-capacity-battery-grip",
   "name": "DJI RS BG70 High-Capacity Battery Grip",
   "brand": "DJI",
-  "category": "lighting-studio",
-  "subcategory": "Stands & Grip",
+  "category": "video",
+  "subcategory": "Gimbals & Tripods",
   "price": 219,
   "sku": "dji-rs-bg70-high-capacity-battery-grip",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lighting stand or grip item from DJI. Holds lights and modifiers safely.",
-  "description": "The DJI RS BG70 High-Capacity Battery Grip is a lighting stand or grip item from DJI. Holds lights and modifiers safely. Position gear where you need it.",
+  "shortDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage.",
+  "description": "The DJI RS BG70 High-Capacity Battery Grip is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "DJI RS BG70 High-Capacity Battery Grip",
-  "metaDescription": "Lighting stand or grip item from DJI. Holds lights and modifiers safely. The DJI RS BG70 High-Capacity Battery Grip is a lighting stand or grip item from…",
+  "metaDescription": "Camera support product from DJI. Keeps the camera stable for smooth footage. The DJI RS BG70 High-Capacity Battery Grip is a camera support product from…",
   "content": [
    {
     "h2": "DJI RS BG70 High-Capacity Battery Grip Overview",
-    "body": "The DJI RS BG70 High-Capacity Battery Grip is a lighting stand or grip item from DJI. Holds lights and modifiers safely. Position gear where you need it."
+    "body": "The DJI RS BG70 High-Capacity Battery Grip is a camera support product from DJI. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Support",
-      "body": "Holds lights and modifiers safely."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Adjustable",
-      "body": "Position gear where you need it."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for film sets."
+      "h3": "Pro Support",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For grips, gaffers and photographers."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [
@@ -3966,40 +3966,40 @@ export const LIGHTING_STUDIO_IMPORT_PRODUCTS = [
   "name": "Manfrotto Solo Heavy Duty Background Support System (4m)",
   "brand": "Manfrotto",
   "category": "lighting-studio",
-  "subcategory": "Modifiers & Softboxes",
+  "subcategory": "Stands & Grip",
   "price": 854,
   "sku": "manfrotto-solo-heavy-duty-background-support-system-4m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lighting modifier from Manfrotto. Soften or direct your light.",
-  "description": "The Manfrotto Solo Heavy Duty Background Support System (4m) is a lighting modifier from Manfrotto. Soften or direct your light. Designed for the light or mount listed.",
+  "shortDescription": "Lighting stand or grip item from Manfrotto. Holds lights and modifiers safely.",
+  "description": "The Manfrotto Solo Heavy Duty Background Support System (4m) is a lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. Position gear where you need it.",
   "metaTitle": "Manfrotto Solo Heavy Duty Background Support System (4m)",
-  "metaDescription": "Lighting modifier from Manfrotto. Soften or direct your light. The Manfrotto Solo Heavy Duty Background Support System (4m) is a lighting modifier from…",
+  "metaDescription": "Lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. The Manfrotto Solo Heavy Duty Background Support System (4m) is a lighting…",
   "content": [
    {
     "h2": "Manfrotto Solo Heavy Duty Background Support System Overview",
-    "body": "The Manfrotto Solo Heavy Duty Background Support System (4m) is a lighting modifier from Manfrotto. Soften or direct your light. Designed for the light or mount listed."
+    "body": "The Manfrotto Solo Heavy Duty Background Support System (4m) is a lighting stand or grip item from Manfrotto. Holds lights and modifiers safely. Position gear where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Shape Light",
-      "body": "Soften or direct your light."
+      "h3": "Secure Support",
+      "body": "Holds lights and modifiers safely."
      },
      {
-      "h3": "Fit as Listed",
-      "body": "Designed for the light or mount listed."
+      "h3": "Adjustable",
+      "body": "Position gear where you need it."
      },
      {
-      "h3": "Quick Setup",
-      "body": "Fast to assemble."
+      "h3": "Pro Build",
+      "body": "Built for film sets."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For studios and film sets."
+    "body": "For grips, gaffers and photographers."
    }
   ],
   "images": [
@@ -4145,41 +4145,41 @@ export const LIGHTING_STUDIO_IMPORT_PRODUCTS = [
   "slug": "tilta-basic-ring-grip-plus-with-integrated-control-handle-for-dji-rs-series",
   "name": "Tilta Basic Ring Grip Plus with Integrated Control Handle for DJI RS Series",
   "brand": "Tilta",
-  "category": "lighting-studio",
-  "subcategory": "Stands & Grip",
+  "category": "video",
+  "subcategory": "Gimbals & Tripods",
   "price": 496,
   "sku": "tilta-basic-ring-grip-plus-with-integrated-control-handle-for-dji-rs-series",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lighting stand or grip item from Tilta. Holds lights and modifiers safely.",
-  "description": "The Tilta Basic Ring Grip Plus with Integrated Control Handle for DJI RS Series is a lighting stand or grip item from Tilta. Holds lights and modifiers safely. Position gear where you need it.",
+  "shortDescription": "Camera support product from Tilta. Keeps the camera stable for smooth footage.",
+  "description": "The Tilta Basic Ring Grip Plus with Integrated Control Handle for DJI RS Series is a camera support product from Tilta. Keeps the camera stable for smooth footage. Adjust for the shot you need.",
   "metaTitle": "Tilta Basic Ring Grip Plus with Integrated Control Handle…",
-  "metaDescription": "Lighting stand or grip item from Tilta. Holds lights and modifiers safely. The Tilta Basic Ring Grip Plus with Integrated Control Handle for DJI RS Series…",
+  "metaDescription": "Camera support product from Tilta. Keeps the camera stable for smooth footage. The Tilta Basic Ring Grip Plus with Integrated Control Handle for DJI RS…",
   "content": [
    {
     "h2": "Tilta Basic Ring Grip Plus with Integrated Control Handle for DJI RS Series Overview",
-    "body": "The Tilta Basic Ring Grip Plus with Integrated Control Handle for DJI RS Series is a lighting stand or grip item from Tilta. Holds lights and modifiers safely. Position gear where you need it."
+    "body": "The Tilta Basic Ring Grip Plus with Integrated Control Handle for DJI RS Series is a camera support product from Tilta. Keeps the camera stable for smooth footage. Adjust for the shot you need."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Secure Support",
-      "body": "Holds lights and modifiers safely."
+      "h3": "Steady Shots",
+      "body": "Keeps the camera stable for smooth footage."
      },
      {
-      "h3": "Adjustable",
-      "body": "Position gear where you need it."
+      "h3": "Flexible Positioning",
+      "body": "Adjust for the shot you need."
      },
      {
-      "h3": "Pro Build",
-      "body": "Built for film sets."
+      "h3": "Pro Support",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For grips, gaffers and photographers."
+    "body": "For filmmakers, photographers and content creators."
    }
   ],
   "images": [

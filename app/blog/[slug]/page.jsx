@@ -151,7 +151,7 @@ export default async function BlogPostPage({ params }) {
             Optics & Color Science Integration
           </h2>
           <p>
-            Camera sensors only deliver their maximum potential when paired with resolving cinema glass. Discover our complete range of cine primes such as the <Link href="/shop/photography/cooke-sp3-5-lens-cine-prime-set/" className="text-amber-400 underline font-semibold">Cooke SP3 Full Frame Primes</Link> and fast autofocus zooms like the <Link href="/shop/photography/sony-fe-24-70mm-f2-8-gm-ii/" className="text-amber-400 underline font-semibold">Sony 24-70mm f/2.8 GM II</Link>.
+            Camera sensors only deliver their maximum potential when paired with resolving cinema glass. Discover our complete range of cine primes such as the <Link href="/shop/video/cooke-sp3-5-lens-cine-prime-set/" className="text-amber-400 underline font-semibold">Cooke SP3 Full Frame Primes</Link> and fast autofocus zooms like the <Link href="/shop/photography/sony-fe-24-70mm-f2-8-gm-ii/" className="text-amber-400 underline font-semibold">Sony 24-70mm f/2.8 GM II</Link>.
           </p>
         </div>
 

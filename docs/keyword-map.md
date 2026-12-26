@@ -24,7 +24,7 @@ Data: Semrush Keyword Magic Tool, Australia database, seed "cameras for sale", p
 | `/outdoor-optics` | outdoor optics | Fallback (descriptive term) | 20 | n/a |
 | `/radio-security` | uhf radio | Informational/Commercial | 8,100 | 15 |
 | `/streaming-podcasting` | podcast equipment | Commercial | 590 | 23 |
-| `/prop-money` | fake money | Commercial | 1,600 | 31 |
+| `/prop-money` | prop money australia | Commercial | 590 | 27 |
 | Photography: Mirrorless Cameras | mirrorless cameras | Informational/Commercial | 720 | 31 |
 | Photography: Lenses | camera lens | (none) | 2,900 | 24 |
 | Photography: Filters | nd filter | Informational | 1,900 | 18 |
@@ -40,7 +40,7 @@ Data: Semrush Keyword Magic Tool, Australia database, seed "cameras for sale", p
 | Video: Cinema Cameras | cinema camera | Commercial | 590 | 27 |
 | Video: Cinema Lenses | cine lens | Informational/Commercial | 260 | 13 |
 | Video: Monitors & Recorders | camera monitor | Commercial | 720 | 14 |
-| Video: Gimbals & Tripods | gimble (misspelling of gimbal) | Fallback | 1,900 | 13 |
+| Video: Gimbals & Tripods | gimbal for camera | Commercial | 210 | 15 |
 | Video: Rigs & Wireless Video | wireless hdmi transmitter and receiver | Transactional | 1,000 | 19 |
 | Video: Filters & Matte Boxes | digital camera filter | Transactional | 110 | 15 |
 | Video: Monitor Mounts & Accessories | monitor bracket | Informational/Transactional | 480 | 17 |
@@ -58,8 +58,8 @@ Data: Semrush Keyword Magic Tool, Australia database, seed "cameras for sale", p
 | Audio Visual: Distribution & Multiviewers | powered hdmi splitter | Informational/Transactional | 110 | 8 |
 | Audio Visual: Capture, Recording & Streaming | video capture card | Commercial | 590 | 17 |
 | Audio Visual: Video Conferencing & Cameras | video conferencing camera and microphone | Fallback | 20 | n/a |
-| Audio Visual: PA Speakers & Amplifiers | pa amplifier and speakers | Fallback | 20 | n/a |
-| Audio Visual: Projectors & Digital Signage | digital signage display | Informational/Commercial | 1,000 | 16 |
+| Audio Visual: PA Speakers & Amplifiers | powered speakers | Commercial | 590 | 11 |
+| Audio Visual: Projectors & Digital Signage | laser projector | Commercial | 1,900 | 17 |
 | Audio Visual: Test, Measurement & Monitoring | waveform monitor | Informational | 90 | 14 |
 | Cables & Connectors: Video Cables | video cables | Informational/Commercial | 140 | 10 |
 | Cables & Connectors: Audio Cables | audio cables | Informational | 480 | 17 |
@@ -69,8 +69,8 @@ Data: Semrush Keyword Magic Tool, Australia database, seed "cameras for sale", p
 | Cases & Bags: Camera Backpacks | camera backpack | Informational/Commercial | 1,300 | 23 |
 | Cases & Bags: Shoulder & Sling Bags | camera shoulder bag | Informational/Transactional | 170 | 22 |
 | Computers: Card Readers & Media | sd card reader | Commercial | 12,100 | 22 |
-| Computers: Editing Panels | davinci resolve editing panel | Fallback | 20 | n/a |
-| Computers: Laptops & Notebooks | lenovo computers laptops | Transactional | 880 | 19 |
+| Computers: Editing Panels | keyboards and mice | Commercial | 1600 | 20 |
+| Computers: Laptops & Notebooks | macbook pro | Commercial | 40500 | 31 |
 | Mobile: Smartphone Gimbals | smartphone gimbal | Commercial | 210 | 31 |
 | Mobile: Mobile Microphones | phone microphone | Commercial | 720 | 32 |
 | Mobile: Phone Rigs & Mounts | phone cage | Informational | 90 | 15 |
@@ -94,7 +94,7 @@ Data: Semrush Keyword Magic Tool, Australia database, seed "cameras for sale", p
 | Guitars & Basses: Travel & Mini Guitars | travel guitar | Commercial | 590 | 15 |
 | Guitars & Basses: Bass Guitars | bass guitar | Informational/Commercial | 8,100 | 16 |
 | Guitars & Basses: Ukuleles, Mandolins & Banjos | ukulele | Informational/Commercial | 12,100 | 13 |
-| Guitars & Basses: Strings & Guitar Accessories | guitar picks | Informational | 2,900 | 11 |
+| Guitars & Basses: Strings & Guitar Accessories | acoustic guitar strings | Commercial | 1,900 | 12 |
 | Amps & Effects: Guitar Amp Heads | guitar amp head | Commercial | 170 | 9 |
 | Amps & Effects: Guitar Speaker Cabinets | guitar speaker cabinet | Commercial | 70 | 8 |
 | Amps & Effects: Bass Amplifiers | bass amp | Commercial | 1,300 | 12 |
@@ -176,6 +176,19 @@ Data: Semrush Keyword Magic Tool, Australia database, seed "cameras for sale", p
 | Amps & Effects: Multi-Effects & Amp Modellers | boss multi effects pedal | Informational/Transactional | 260 | 11 |
 | Radio & Security: Headsets & Accessories | intercom headset | Fallback | 30 | n/a |
 | Streaming & Podcasting: Webcams & Streaming Kits | live streaming camera kits | Commercial | 210 | 6 |
+| Guitars & Basses: Electric Guitars | electric guitars for sale | Transactional | 320 | 12 |
+| Computers: Computer Monitors | desktop monitor | Commercial | 1,000 | 31 |
+| Guitars & Basses: Classical & Nylon Guitars | classical guitar | Informational/Commercial | 1,900 | 12 |
+| Amps & Effects: Guitar Amp Combos | guitar combo amp | Commercial | 320 | 10 |
+| Amps & Effects: Practice & Portable Amps | portable guitar amp | Commercial | 480 | 10 |
+| Drums & Percussion: Drumsticks & Mallets | drumsticks for drums | Commercial | 110 | 18 |
+| DJ & Live Sound: Live Sound Accessories | sound equipment | Commercial | 70 | 27 |
+| Outdoor & Optics: Outdoor Power | portable power stations | Informational/Commercial | 1,300 | 28 |
+| Radio & Security: Crew Intercom | wireless intercom | Commercial | 390 | 9 |
+| Video: Camera Cages & Plates | camera cage | Informational/Commercial | 260 | 12 |
+| Audio Visual: Carts, Stands & Mounts | av cart | Fallback | 30 | n/a |
+| Audio Visual: Storage & Archiving | data storage and archiving | Fallback | 20 | n/a |
+| Prop Money: Zimbabwe Dollar (ZWL) | zimbabwe one hundred trillion dollar note | Commercial | 170 | 19 |
 
 ## Homepage secondary keywords (batch 1, approved 2026-12-15)
 | Keyword | Intent | Volume | KD |
@@ -196,6 +209,1735 @@ Notes:
 - No navigational keywords: every navigational result was a competitor brand (JB Hi-Fi, Big W, Camera House, Cameras Direct, Camzilla). Canon "store/retailer near me" would imply authorised-dealer status, which is not sourced.
 - Owner decision 2026-12-16: do NOT exclude keywords for any reason except competitor sellers/shops where the keyword carries their business name. Used, second-hand, DSLR, CCTV, city, shop/store and similar terms are all eligible. (The earlier exclusions of those terms are withdrawn; "dslr for sale" and "digital slr cameras for sale" may be reconsidered for the homepage.)
 - Page copy must still follow CLAUDE.md compliance: no claims of used stock, DSLR camera bodies or a walk-in shop unless true.
+
+## Category secondary keywords (Semrush Australia, 2026-12-24, approved 2026-12-24)
+
+### `/video` (primary: video camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| gimbal camera | C | 880 | 14 |
+| digital cinema camera | C | 590 | 26 |
+| cinema camera | C | 590 | 27 |
+| compact cinema camera | C | 590 | 11 |
+| 4k resolution video camera | C | 260 | 24 |
+| small video camera | C | 210 | 16 |
+| videography cameras | C | 260 | 21 |
+| video cameras and camcorders | C | 260 | 12 |
+
+### `/photography` (primary: camera accessories)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera tripods | C | 480 | 14 |
+| camera filter | C | 390 | 21 |
+| full frame mirrorless cameras | C | 320 | 9 |
+| compact mirrorless camera | C | 320 | 28 |
+| mirrorless interchangeable lens | C | 480 | 32 |
+| aps c mirrorless cameras | C | 480 | 16 |
+| sony camera lenses | C | 210 | 22 |
+
+### `/lighting-studio` (primary: studio lighting)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| led panel lights | C | 880 | 11 |
+| camera lighting | C | 390 | 16 |
+| photography lights | C | 390 | 17 |
+| video light | C | 320 | 13 |
+| studio lighting kit | C | 260 | 15 |
+| softbox light | C | 170 | 19 |
+| lighting equipment | C | 140 | 18 |
+| lighting stands | C | 90 | 7 |
+| led video light | C | 170 | 10 |
+
+### `/audio-visual` (primary: audio visual equipment)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| av equipment | C | 320 | 16 |
+| video switcher | C | 110 | 11 |
+| hdmi matrix switch | T | 50 | 16 |
+| sdi to hdmi converter | C | 90 | 9 |
+| video conferencing camera for teams | C | 170 | 17 |
+| active pa speakers | C | 90 | 10 |
+| pa system power amplifier | C | 140 | 15 |
+| commercial digital signage | C | 210 | 9 |
+
+### `/cables-connectors` (primary: av cable)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hdmi adapter | C | 1,900 | 16 |
+| usb to hdmi adapter | C | 1,000 | 24 |
+| short hdmi cable | C | 390 | 25 |
+| usb-c to usb c cable | C | 90 | 21 |
+| loudspeaker cable | C | 260 | 11 |
+| video cable | C | 140 | 12 |
+| stereo audio cable | C | 170 | 12 |
+| xlr audio cable | C | 110 | 11 |
+
+### `/cases-bags` (primary: camera case)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| protective case | C | 320 | 22 |
+| camera backpacks | C | 320 | 27 |
+| camera hard case | C | 210 | 18 |
+| waterproof camera bag | C | 260 | 15 |
+| travel camera bag | C | 210 | 24 |
+| camera bag sling | C | 170 | 12 |
+| waterproof hard case | C | 140 | 12 |
+
+### `/computers` (primary: computer monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| 4k monitors | C | 880 | 32 |
+| curved monitors | C | 880 | 19 |
+| 27 inch computer monitor | C | 1,000 | 27 |
+| usb-c docking station | C | 590 | 16 |
+| sandisk extreme portable ssd | C | 1,300 | 27 |
+| sd card for camera | C | 720 | 25 |
+| card readers for sd cards | C | 1,000 | 24 |
+
+### `/mobile` (primary: phone camera accessories)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| iphone gimbal | C | 720 | 31 |
+| phone microphone | C | 720 | 32 |
+| phone stand for filming | C | 390 | 28 |
+| phone tripods | C | 320 | 28 |
+| smartphone gimbal | C | 210 | 31 |
+| phone camera tripod | C | 210 | 25 |
+| iphone camera accessories | C | 90 | 11 |
+| iphone lenses | C | 90 | 22 |
+
+### `/music-audio` (primary: professional audio equipment)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| audio interface | C | 2,900 | 14 |
+| usb audio interface | C | 1,000 | 17 |
+| wireless mic | C | 1,000 | 24 |
+| recording microphone | C | 590 | 17 |
+| studio mic | C | 390 | 29 |
+| studio microphones | C | 320 | 13 |
+| condenser mics | C | 210 | 17 |
+| studio monitor headphones | C | 210 | 15 |
+| microphone stands | C | 1,300 | 11 |
+
+### `/guitars-basses` (primary: electric guitar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| electric guitars | C | 1,600 | 18 |
+| acoustic guitars | C | 1,000 | 15 |
+| bass guitars | C | 880 | 17 |
+| acoustic electric guitars | C | 1,300 | 16 |
+| electric bass guitar | C | 590 | 10 |
+| beginner acoustic guitar | C | 720 | 17 |
+| bass guitar for sale | T | 590 | 18 |
+| acoustic guitar strings | C | 1,900 | 12 |
+
+### `/amps-effects` (primary: guitar amplifier)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bass amp | C | 1,300 | 12 |
+| guitar amps | C | 720 | 17 |
+| electric guitar amp | C | 880 | 12 |
+| multi effects pedal | C | 720 | 11 |
+| overdrive effect pedal | C | 390 | 15 |
+| distortion effect pedal | C | 1,000 | 12 |
+| looper guitar pedal | C | 390 | 17 |
+| guitar pedals and effects | C | 390 | 18 |
+| acoustic guitar amplifier | C | 260 | 8 |
+
+### `/drums-percussion` (primary: drum kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| electric drum kit | C | 5,400 | 11 |
+| electronic drum kit | C | 2,900 | 12 |
+| cymbals | C | 1,600 | 16 |
+| acoustic drum kit | C | 880 | 13 |
+| drum kits | C | 720 | 11 |
+| drum kits for sale | T | 480 | 16 |
+| drums for sale | T | 320 | 19 |
+| electronic drum pad | C | 390 | 14 |
+
+### `/keys-synths` (primary: synthesizer)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| midi keyboard | C | 2,400 | 14 |
+| digital pianos | C | 480 | 10 |
+| synths | C | 390 | 19 |
+| synthesizer keyboard | C | 320 | 12 |
+| electric pianos | C | 260 | 18 |
+| stage piano | C | 210 | 16 |
+| drum machines | C | 260 | 15 |
+| usb midi controller | T | 210 | 8 |
+| portable keyboard piano | C | 260 | 15 |
+
+### `/brass-woodwind` (primary: brass instruments)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tenor saxophone | C | 1,000 | 13 |
+| soprano saxophone | C | 1,000 | 17 |
+| baritone saxophone | C | 1,000 | 10 |
+| saxophone for sale | T | 480 | 11 |
+| clarinets | C | 260 | 10 |
+| clarinet for sale | T | 260 | 9 |
+| trumpet for sale | T | 260 | 11 |
+| flutes for sale | T | 170 | 9 |
+
+### `/dj-live-sound` (primary: dj controller)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dj equipment | C | 720 | 19 |
+| dj headphones | C | 880 | 20 |
+| portable pa system | C | 1,000 | 12 |
+| dj mixing equipment | C | 590 | 19 |
+| portable pa sound system | C | 880 | 11 |
+| dj board | C | 720 | 17 |
+| digital mixers for live sound | C | 70 | 14 |
+
+### `/outdoor-optics` (primary: outdoor optics)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| multitool | C | 3,600 | 10 |
+| torches | C | 2,400 | 12 |
+| led torches | C | 590 | 8 |
+| binoculars for bird watching | C | 880 | 11 |
+| binoculars for sale | T | 590 | 13 |
+| night vision binoculars | C | 880 | 14 |
+| best binoculars | C | 480 | 22 |
+| camping torch | C | 480 | 5 |
+
+### `/radio-security` (primary: uhf radio)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| walkie talkies | C | 3,600 | 19 |
+| two way radio | C | 1,900 | 12 |
+| handheld uhf | C | 1,300 | 7 |
+| uhf radio handheld | C | 1,300 | 16 |
+| security camera system | C | 1,900 | 20 |
+| cctv camera | C | 4,400 | 20 |
+| security cameras outdoor | C | 590 | 23 |
+| uhf cb radio | C | 590 | 10 |
+
+### `/streaming-podcasting` (primary: podcast equipment)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| podcast microphone | C | 1,300 | 27 |
+| usb microphone | C | 1,300 | 28 |
+| video capture card | C | 590 | 17 |
+| 4k webcam | C | 590 | 17 |
+| mic boom arm | C | 390 | 17 |
+| streaming microphone | C | 390 | 30 |
+| live streaming camera kits | C | 210 | 6 |
+
+### `/prop-money` (primary: prop money australia)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| australian prop money | C | 720 | 30 |
+| play money | C | 720 | 15 |
+| au prop money | C | 390 | 19 |
+| australian play money | C | 320 | 16 |
+| aus prop money | C | 90 | 22 |
+| play money australia | C | 90 | 17 |
+
+## Subcategory secondary keywords (Semrush Australia, 2026-12-24, approved 2026-12-24)
+
+### Video: Cinema Cameras (primary: cinema camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sony cinema camera | T | 260 | 8 |
+| blackmagic cinema camera 6k | C | 210 | 24 |
+| canon cinema camera | T | 210 | 27 |
+| digital cinema camera | C | 590 | 26 |
+| compact cinema cameras | C | 210 | 30 |
+| filmmaker camera | C | 90 | 25 |
+| video cameras and camcorders | C | 260 | 12 |
+| affordable cinema cameras | C | 70 | 24 |
+
+### Video: Monitors & Recorders (primary: camera monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| field monitors for filming | C | 170 | 12 |
+| external camera monitor | C | 90 | 14 |
+| camera monitor screen | C | 110 | 14 |
+| monitor for camera | C | 90 | 18 |
+| monitor video recorder | C | 170 | 11 |
+| lilliput monitor | C | 90 | 15 |
+| atomos shinobi 2 | C | 70 | 24 |
+| atomos shogun | T | 50 | 17 |
+| wireless monitor for camera | C | 70 | 10 |
+
+### Video: Gimbals & Tripods (primary: gimbal for camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dji gimbal | C | 1,900 | 30 |
+| camera stabiliser | C | 170 | 20 |
+| tripod head | C | 320 | 10 |
+| video tripod | C | 170 | 13 |
+| tripod for videography | C | 170 | 9 |
+| benro tripod | T | 320 | 15 |
+| smallrig tripod | C | 320 | 21 |
+| manfrotto tripod photography | T | 170 | 24 |
+
+### Video: Rigs & Wireless Video (primary: wireless hdmi transmitter and receiver)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hdmi wireless transmitter receiver | C | 390 | 17 |
+| hdmi transmitter and receiver | C | 260 | 18 |
+| hdmi wireless extender | C | 140 | 17 |
+| wireless hdmi | C | 1,300 | 16 |
+| wireless video transmitter | C | 70 | 7 |
+| wireless video signal transmitter | C | 50 | 17 |
+| smallrig australia | C | 480 | 19 |
+| outdoor time lapse camera | C | 170 | 17 |
+| time lapse camera australia | C | 70 | 8 |
+
+### Video: Camera Cages & Plates (primary: camera cage)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| smallrig australia | C | 480 | 19 |
+| smallrig magic arm | C | 260 | 17 |
+| smallrig top handle | C | 70 | 15 |
+| manfrotto quick release plate | C | 50 | 17 |
+| action camera mounts | C | 140 | 22 |
+| outdoor time lapse camera | C | 170 | 17 |
+
+### Video: Filters & Matte Boxes (primary: digital camera filter)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| magnetic nd | C | 720 | 11 |
+| camera filter | C | 390 | 21 |
+| smallrig mattebox | C | 50 | 17 |
+| polarising lens filters | C | 70 | 14 |
+| recommended nd filters | C | 70 | 15 |
+| nd filter polar pro | C | 50 | 17 |
+| nisi jetmag pro | C | 90 | 11 |
+| filters for camera lenses | C | 90 | 14 |
+
+### Video: Monitor Mounts & Accessories (primary: monitor bracket)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| smallrig magic arm | C | 260 | 17 |
+| field monitors for filming | C | 170 | 12 |
+| external camera monitor | C | 90 | 14 |
+| monitor for camera | C | 90 | 18 |
+| camera monitors | C | 90 | 12 |
+
+### Video: Batteries & Power (primary: camera battery charger)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera battery | C | 390 | 13 |
+| camera batteries | C | 210 | 11 |
+| v mount batteries | C | 90 | 8 |
+| smallrig v mount battery | C | 140 | 8 |
+| canon battery charger | C | 590 | 13 |
+| canon lp-e6p battery | C | 260 | 21 |
+| sony battery charger | C | 170 | 28 |
+| universal camera battery charger | C | 140 | 14 |
+| sony np-fz100 charger | T | 90 | 22 |
+
+### Video: Drones & Accessories (primary: drones for sale)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dji mini 5 pro drone | T | 1,600 | 28 |
+| dji drones for sale | T | 720 | 10 |
+| drone sale | T | 720 | 19 |
+| drones with camera | C | 590 | 31 |
+| drone accessories | C | 390 | 12 |
+| drone australia | C | 390 | 28 |
+| best drone for beginners | C | 320 | 19 |
+
+### Video: Action & 360 Cameras (primary: action camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| action cameras | C | 880 | 26 |
+| 360 cameras | C | 480 | 32 |
+| insta360 camera | C | 1,300 | 22 |
+| 360 action camera | C | 390 | 26 |
+| 360 degree action camera | C | 480 | 22 |
+| insta360 x5 bundle | C | 390 | 32 |
+| insta360 x4 8k 360 action camera | C | 140 | 26 |
+
+### Photography: Mirrorless Cameras (primary: mirrorless cameras)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| full frame mirrorless cameras | C | 320 | 9 |
+| compact mirrorless camera | C | 320 | 28 |
+| aps c mirrorless cameras | C | 480 | 16 |
+| fujifilm mirrorless camera | C | 260 | 28 |
+| canon mirrorless | T | 390 | 12 |
+| best mirrorless camera | C | 390 | 28 |
+| full frame cameras | C | 390 | 26 |
+| sony a7 iv | T | 2,900 | 19 |
+| fujifilm x-t5 | C | 1,600 | 19 |
+| micro four thirds mirrorless cameras | T | 480 | 22 |
+
+### Photography: Lenses (primary: camera lens)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fujifilm lenses | C | 590 | 18 |
+| sony e lenses | T | 480 | 32 |
+| l mount lenses | C | 390 | 14 |
+| rf lenses | C | 390 | 24 |
+| tamron 28-75mm f/2.8 | C | 720 | 20 |
+| sony camera lenses | C | 210 | 22 |
+| best wide angle lenses | C | 4,400 | 18 |
+| canon rf zoom lens | C | 70 | 26 |
+
+### Photography: Filters (primary: nd filter)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera filter | C | 390 | 21 |
+| magnetic nd | C | 720 | 11 |
+| hoya camera filters | C | 140 | 17 |
+| 67mm nd | C | 110 | 6 |
+| camera lens uv filter | C | 110 | 17 |
+| nisi jetmag pro | C | 90 | 11 |
+| polarising lens filters | C | 70 | 14 |
+| photography lens filters | C | 110 | 27 |
+| tiffen black pro mist 1 8 | C | 50 | 9 |
+
+### Photography: Tripods & Flash (primary: camera tripod)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera tripods | C | 480 | 14 |
+| tripod head | C | 320 | 10 |
+| carbon fiber tripod | C | 170 | 10 |
+| lightweight tripod | C | 170 | 19 |
+| flash for camera | C | 110 | 12 |
+| godox flash trigger | C | 90 | 17 |
+| godox flash for sony | T | 140 | 11 |
+| sony camera flash | C | 90 | 20 |
+| benro tripod | T | 320 | 15 |
+
+### Photography: Camera Accessories (primary: photography accessories)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera accessories | C | 880 | 16 |
+| camera sensor cleaning kit | C | 170 | 11 |
+| sensor cleaning kit | C | 110 | 8 |
+| image sensor cleaning kit | C | 140 | 11 |
+| camera battery charger | T | 260 | 10 |
+
+### Music & Audio: Studio Condenser & Ribbon Mics (primary: condenser microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| large diaphragm condenser mic | C | 260 | 18 |
+| studio mic | C | 390 | 29 |
+| studio microphones | C | 320 | 13 |
+| recording microphone | C | 590 | 17 |
+| condenser mics | C | 210 | 17 |
+| condenser mic for vocals | T | 110 | 9 |
+
+### Music & Audio: Dynamic & Vocal Mics (primary: dynamic microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vocal microphone | C | 170 | 17 |
+| dynamic vocal microphone | C | 170 | 10 |
+| dynamic mics | C | 210 | 17 |
+| cardioid dynamic mic | C | 210 | 21 |
+| microphone for singing | C | 320 | 31 |
+| singing microphone | C | 590 | 21 |
+| best vocal mic | C | 210 | 24 |
+| best microphone for singing | C | 210 | 14 |
+
+### Music & Audio: Instrument & Drum Mics (primary: drum microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| drum microphone kit | C | 140 | 12 |
+| drum microphones | T | 140 | 9 |
+| kick drum mic | C | 140 | 10 |
+| bass drum microphone | C | 110 | 8 |
+| drum mic set | C | 90 | 11 |
+| drum kit microphone | C | 50 | 11 |
+| shure microphone drum kit | C | 70 | 16 |
+
+### Music & Audio: USB & Broadcast Mics (primary: usb microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| usb mic | C | 590 | 28 |
+| usb condenser microphone | C | 720 | 20 |
+| condenser microphone usb | C | 140 | 16 |
+| pc microphone | C | 590 | 28 |
+| gaming microphone | C | 1,600 | 28 |
+| nt usb microphone | C | 320 | 29 |
+
+### Music & Audio: Shotgun, Camera & Lavalier Mics (primary: lavalier microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lapel mic | C | 1,300 | 17 |
+| lav mics | C | 210 | 30 |
+| camera microphone | C | 390 | 26 |
+| clip on microphones | C | 90 | 27 |
+| lavalier mic wired | C | 110 | 16 |
+| wireless lavalier microphone system | C | 320 | 10 |
+| wireless lapel mic system | C | 320 | 15 |
+| wireless microphone for iphone | C | 590 | 29 |
+
+### Music & Audio: Wireless Systems (primary: wireless mic)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| system wireless microphone | C | 880 | 11 |
+| wireless mics | C | 390 | 13 |
+| wireless guitar system | C | 590 | 13 |
+| wireless lapel microphone system | C | 320 | 11 |
+| wireless iem system | C | 210 | 9 |
+| wireless in ear monitor system | C | 170 | 3 |
+| dual channel wireless microphone system | C | 140 | 16 |
+| shure wireless mic | T | 320 | 7 |
+
+### Music & Audio: Audio Interfaces (primary: audio interface)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| usb audio interface | C | 1,000 | 17 |
+| audio interface with usb c | C | 720 | 9 |
+| audio interface for guitar | C | 320 | 9 |
+| audio interface for pc | C | 320 | 23 |
+| focusrite scarlett 2i2 usb audio interface | T | 1,300 | 25 |
+| behringer audio interface | C | 260 | 22 |
+| presonus audio interface | T | 140 | 25 |
+| apollo audio interface | C | 210 | 16 |
+
+### Music & Audio: Studio Headphones (primary: studio headphones)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| beyerdynamic dt 770 | C | 880 | 24 |
+| closed back studio headphones | C | 170 | 22 |
+| monitor headphones | C | 210 | 16 |
+| studio monitor headphones | C | 210 | 15 |
+| studio monitoring headphones | C | 110 | 11 |
+| professional studio headphones | C | 110 | 22 |
+| music headphones | C | 210 | 16 |
+| good mixing headphones | C | 110 | 30 |
+
+### Music & Audio: Studio Monitors & Subwoofers (primary: studio monitor and subwoofer setup)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| yamaha studio monitors | T | 390 | 17 |
+| genelec studio monitors | C | 90 | 17 |
+| genelec 8030c | T | 210 | 17 |
+| krk subwoofer | C | 210 | 12 |
+| krk rokit 8 speakers | C | 170 | 10 |
+| yamaha hs8s powered subwoofer | T | 170 | 26 |
+| neumann studio monitors | C | 70 | 11 |
+| presonus studio monitor speakers | C | 90 | 17 |
+
+### Music & Audio: Recorders & Mixers (primary: audio mixer and recorder)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| zoom recorder | C | 590 | 16 |
+| zoom h1 | T | 260 | 15 |
+| zoom h5 recorder | T | 90 | 14 |
+| multi track recorder | C | 110 | 14 |
+| multitrack recorder | C | 110 | 22 |
+| behringer audio mixer | C | 260 | 17 |
+
+### Music & Audio: Preamps & Outboard (primary: microphone preamp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mic preamp | C | 480 | 12 |
+| microphone preamplifier | C | 320 | 12 |
+| microphone preamps | C | 90 | 11 |
+| mic pre amp | C | 70 | 8 |
+| tube pre amps | C | 140 | 12 |
+| channel strip | C | 50 | 14 |
+
+### Guitars & Basses: Acoustic Guitars (primary: acoustic guitar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| acoustic guitars | C | 1,000 | 15 |
+| acoustic guitar for sale | T | 320 | 11 |
+| beginner acoustic guitar | C | 720 | 17 |
+| steel string acoustic guitar | C | 720 | 10 |
+| best acoustic guitar | C | 480 | 17 |
+| yamaha acoustic guitar | T | 1,600 | 17 |
+| fender acoustic guitar | T | 1,000 | 22 |
+| martin acoustic guitar | C | 590 | 10 |
+| gibson acoustic guitar | C | 480 | 22 |
+
+### Guitars & Basses: Acoustic-Electric Guitars (primary: acoustic electric guitar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| acoustic electric guitars | C | 1,300 | 16 |
+| electric acoustic guitar | C | 720 | 9 |
+| acoustic electric guitar australia | C | 90 | 7 |
+| acoustic guitars | C | 1,000 | 15 |
+| yamaha acoustic guitar | T | 1,600 | 17 |
+| fender acoustic guitars | C | 590 | 10 |
+| martin acoustic guitar | C | 590 | 10 |
+
+### Guitars & Basses: Classical & Nylon Guitars (primary: classical guitar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| classical guitars | C | 320 | 12 |
+| classical guitars for sale | T | 140 | 12 |
+| classical guitar for beginners | C | 210 | 22 |
+| nylon guitar | C | 210 | 14 |
+| nylon string classical guitar | C | 110 | 9 |
+| yamaha classical guitar | C | 320 | 9 |
+| cordoba classical guitar | C | 110 | 7 |
+| valencia classical guitar | C | 140 | 6 |
+
+### Guitars & Basses: Travel & Mini Guitars (primary: travel guitar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| travel guitars | C | 140 | 23 |
+| travel acoustic guitar | C | 210 | 25 |
+| mini acoustic guitar | C | 140 | 10 |
+| small acoustic guitar | C | 110 | 15 |
+| compact acoustic guitar | C | 70 | 19 |
+| travel electric guitar | C | 110 | 13 |
+| 3 4 acoustic guitar | C | 320 | 10 |
+
+### Guitars & Basses: Electric Guitars (primary: electric guitars for sale)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| electric guitars | C | 1,600 | 18 |
+| buy electric guitar | T | 140 | 12 |
+| electric guitar australia | C | 390 | 8 |
+| beginner electric guitar | C | 480 | 5 |
+| best electric guitar | C | 390 | 29 |
+| ibanez electric guitar | T | 720 | 17 |
+| yamaha electric guitar | C | 720 | 11 |
+| fender stratocaster electric guitar | C | 590 | 13 |
+| left handed electric guitar | C | 480 | 9 |
+| baritone electric guitar | C | 720 | 12 |
+
+### Guitars & Basses: Bass Guitars (primary: bass guitar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bass guitars | C | 880 | 17 |
+| electric bass guitar | C | 590 | 10 |
+| bass guitar for sale | T | 590 | 18 |
+| fender bass guitar | T | 590 | 9 |
+| fender jazz bass guitar | T | 590 | 10 |
+| yamaha bass guitar | C | 590 | 11 |
+| ibanez electric bass guitar | C | 480 | 24 |
+
+### Guitars & Basses: Ukuleles, Mandolins & Banjos (primary: ukulele)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ukulele for sale | T | 260 | 10 |
+| buy ukulele | T | 170 | 13 |
+| kala brand ukulele | C | 260 | 20 |
+| banjo for sale | T | 260 | 11 |
+| six string banjo guitar | C | 140 | 8 |
+
+### Guitars & Basses: Guitar Cases & Gig Bags (primary: guitar case hardshell)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| guitar bag | C | 390 | 9 |
+| guitar hard case | C | 390 | 9 |
+| guitar cases | C | 210 | 13 |
+| electric guitar case | C | 260 | 7 |
+| acoustic guitar case | C | 170 | 9 |
+| bass guitar case | C | 210 | 6 |
+| gig bag | C | 170 | 9 |
+| bass gig bag | C | 90 | 7 |
+| gator guitar cases | C | 90 | 12 |
+
+### Guitars & Basses: Strings & Guitar Accessories (primary: acoustic guitar strings)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| 12 string acoustic guitar strings | C | 210 | 9 |
+| ernie ball strings | C | 720 | 15 |
+| elixir guitar strings | C | 480 | 19 |
+| d'addario guitar strings | C | 140 | 16 |
+| classical guitar strings nylon | T | 170 | 7 |
+
+### Amps & Effects: Guitar Amp Combos (primary: guitar combo amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| guitar amps | C | 720 | 17 |
+| electric guitar amps | C | 590 | 14 |
+| electric guitar amp | C | 880 | 12 |
+| guitar combo amplifier | C | 320 | 9 |
+| guitar amps for sale | T | 170 | 13 |
+| best guitar amps | C | 140 | 19 |
+| electric guitar amplifiers | C | 390 | 13 |
+| combo tube guitar amp | C | 50 | 14 |
+
+### Amps & Effects: Guitar Amp Heads (primary: guitar amp head)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| guitar amps | C | 720 | 17 |
+| electric guitar amps | C | 590 | 14 |
+| guitar amplifiers | C | 210 | 14 |
+| electric guitar amplifiers | C | 390 | 13 |
+| guitar amps for sale | T | 170 | 13 |
+| best guitar amps | C | 140 | 19 |
+| marshall guitar amp | T | 140 | 9 |
+
+### Amps & Effects: Practice & Portable Amps (primary: portable guitar amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| portable guitar amplifier | C | 390 | 11 |
+| practice amp | C | 110 | 11 |
+| guitar practice amplifier | C | 170 | 16 |
+| portable practice amp | C | 140 | 15 |
+| mini guitar amp | C | 320 | 12 |
+| mini amp | C | 390 | 9 |
+| small amp | C | 110 | 12 |
+| guitar headphone amp | C | 390 | 10 |
+
+### Amps & Effects: Bass Amplifiers (primary: bass amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bass amps | C | 590 | 12 |
+| bass amplifiers | C | 480 | 11 |
+| bass guitar amp | C | 260 | 9 |
+| bass guitar amplifier | C | 260 | 9 |
+| bass combo amp | C | 210 | 8 |
+| bass amp head | C | 170 | 8 |
+| fender bass amp | C | 320 | 17 |
+| ampeg bass amp | C | 260 | 23 |
+| bass amps for sale | T | 110 | 12 |
+
+### Amps & Effects: Acoustic & Keyboard Amps (primary: keyboard amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| acoustic guitar amp | C | 210 | 14 |
+| acoustic guitar amplifier | C | 260 | 8 |
+| acoustic amplifier | C | 210 | 10 |
+| acoustic amp | C | 170 | 14 |
+| acoustic guitar amps | C | 170 | 16 |
+| boss acoustic amp | C | 170 | 11 |
+| fender acoustic amplifier | C | 140 | 14 |
+| aer amp | T | 90 | 7 |
+
+### Amps & Effects: Overdrive Pedals (primary: overdrive pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| overdrive effect pedal | C | 390 | 15 |
+| overdrive guitar effects pedal | C | 1,000 | 17 |
+| overdrive effects pedal | C | 260 | 16 |
+| overdrive guitar pedal | C | 140 | 18 |
+| boss super overdrive pedal | C | 590 | 28 |
+| dual overdrive pedal | C | 110 | 17 |
+| bass overdrive pedal | C | 90 | 11 |
+
+### Amps & Effects: Distortion Pedals (primary: distortion pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| distortion effect pedal | C | 1,000 | 12 |
+| distortion pedals | C | 260 | 15 |
+| guitar distortion pedal | C | 260 | 21 |
+| best distortion pedal | C | 110 | 15 |
+| boss distortion guitar pedal | C | 480 | 20 |
+| high gain distortion pedal | C | 140 | 6 |
+
+### Amps & Effects: Fuzz & Boost (primary: fuzz pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fuzz effect pedal | C | 390 | 13 |
+| fuzz distortion pedal | C | 320 | 9 |
+| fuzz pedals | C | 260 | 21 |
+| fuzz guitar pedal | C | 50 | 8 |
+| fuzz face pedal | C | 90 | 27 |
+| boost effect pedal | T | 110 | 8 |
+
+### Amps & Effects: Delay & Reverb (primary: delay and reverb)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| delay and reverb pedal | C | 110 | 10 |
+| reverb and delay pedal | C | 50 | 9 |
+| strymon reverb pedal | C | 170 | 17 |
+| delay pedal strymon | C | 70 | 16 |
+| boss digital delay pedal | T | 110 | 6 |
+| boss delay | C | 90 | 12 |
+
+### Amps & Effects: Wah, Filter & Pitch (primary: wah pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| wah effect pedal | C | 1,000 | 14 |
+| wah effects pedal | C | 110 | 16 |
+| wah guitar pedal | C | 70 | 18 |
+| dunlop mini wah pedal | C | 70 | 9 |
+| morley wah pedal | C | 70 | 7 |
+| vox wah | C | 70 | 14 |
+| boss pitch shifter | C | 90 | 21 |
+| whammy dt pedal | C | 70 | 10 |
+
+### Amps & Effects: Bass Effects (primary: bass effects)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bass effects pedals | C | 110 | 10 |
+| bass multi effects | C | 110 | 12 |
+| bass guitar multi effects | C | 140 | 11 |
+| bass multi effects pedal | C | 110 | 19 |
+| bass distortion pedal | C | 140 | 8 |
+| bass compressor pedal | C | 210 | 8 |
+| bass guitar preamp pedal | C | 110 | 9 |
+
+### Amps & Effects: Loopers (primary: looper pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| looper effects pedal | C | 1,300 | 16 |
+| guitar effects looper | C | 1,000 | 14 |
+| looper guitar pedal | C | 390 | 17 |
+| looper pedals | C | 210 | 14 |
+| guitar looper pedal | C | 110 | 17 |
+| best looper pedal | C | 110 | 12 |
+| boss looper | C | 260 | 17 |
+| sheeran looper | C | 260 | 29 |
+| ditto looper pedal | C | 90 | 13 |
+
+### Amps & Effects: Pedal Power, Boards & Cables (primary: pedalboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| guitar pedal boards | C | 320 | 10 |
+| guitar pedalboard | C | 210 | 16 |
+| pedalboard power supply | C | 210 | 11 |
+| pedalboard isolated power supply | C | 90 | 9 |
+| effects pedal power supply | C | 320 | 18 |
+| pedal board with power supply | C | 140 | 10 |
+| pedalboard case | C | 90 | 6 |
+| boss pedal board | C | 140 | 16 |
+
+### Amps & Effects: Multi-Effects & Amp Modellers (primary: boss multi effects pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| multi effects pedal | C | 720 | 11 |
+| guitar multi effects pedal | C | 390 | 18 |
+| multi guitar effects | C | 720 | 14 |
+| multi effects unit | C | 320 | 12 |
+| guitar multi effects processor | C | 260 | 18 |
+| multi fx processor | C | 170 | 13 |
+| guitar effects processor | C | 110 | 18 |
+| multi effects pedalboard | C | 70 | 20 |
+| best multi fx pedal | C | 110 | 15 |
+
+## Subcategory secondary keywords, batch 3 (Semrush Australia, 2026-12-24, approved 2026-12-24)
+
+### Drums & Percussion: Acoustic Drum Kits & Shells (primary: acoustic drum kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| drum kits | C | 720 | 11 |
+| acoustic drums | C | 140 | 7 |
+| acoustic drum set | C | 170 | 16 |
+| drum kits for sale | T | 480 | 16 |
+| drum set for sale | T | 320 | 15 |
+| pearl drum kit | C | 590 | 24 |
+| yamaha drum kit | T | 390 | 6 |
+| tama drum kit | C | 210 | 17 |
+| beginner drum set | C | 210 | 16 |
+
+### Drums & Percussion: Electronic Drum Kits (primary: electronic drum kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| electric drum kit | C | 5,400 | 11 |
+| electronic drum kits | C | 1,000 | 18 |
+| electronic drum set | C | 390 | 17 |
+| electronic drum kit australia | C | 210 | 17 |
+| best electronic drum kit | C | 210 | 17 |
+| roland electric drum kit | T | 480 | 16 |
+| yamaha electronic drum kit | T | 590 | 8 |
+| roland v drum | C | 140 | 27 |
+| alesis nitro | C | 210 | 6 |
+
+### Drums & Percussion: Electronic Percussion & Pads (primary: drum pads)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| electronic drum pad | C | 390 | 14 |
+| electronic drum pads | C | 210 | 17 |
+| electric drum pad | C | 170 | 20 |
+| e drum pad | C | 320 | 18 |
+| kick pad | C | 260 | 8 |
+| sample pad | C | 170 | 11 |
+| roland spd-sx pro | C | 140 | 22 |
+| roland v drums electronic | T | 70 | 21 |
+
+### Drums & Percussion: Snare Drums (primary: snare drum)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| snare drum for sale | T | 110 | 7 |
+| buy snare drum | T | 110 | 10 |
+| ludwig snare drum | C | 110 | 16 |
+| pearl snare drum | C | 90 | 27 |
+| tama snare drum | T | 50 | 12 |
+| ludwig black beauty snare drum | C | 70 | 8 |
+
+### Drums & Percussion: Crash Cymbals (primary: crash cymbal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cymbals | C | 1,600 | 16 |
+| percussion cymbals | C | 140 | 13 |
+| zildjian cymbal | T | 70 | 17 |
+| zildjian a custom | C | 90 | 8 |
+| paiste 2002 | C | 90 | 17 |
+
+### Drums & Percussion: Ride Cymbals (primary: ride cymbals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cymbals | C | 1,600 | 16 |
+| percussion cymbals | C | 140 | 13 |
+| zildjian cymbal | T | 70 | 17 |
+| zildjian a custom | C | 90 | 8 |
+| paiste 2002 | C | 90 | 17 |
+
+### Drums & Percussion: Hi-Hat Cymbals (primary: hi hat cymbals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| zildjian hi hat cymbals | C | 70 | 9 |
+| zildjian hi hats | C | 70 | 6 |
+| cymbals | C | 1,600 | 16 |
+| percussion cymbals | C | 140 | 13 |
+| zildjian a custom | C | 90 | 8 |
+| paiste 2002 | C | 90 | 17 |
+
+### Drums & Percussion: Splash, China & FX Cymbals (primary: china cymbal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cymbals | C | 1,600 | 16 |
+| percussion cymbals | C | 140 | 13 |
+| zildjian cymbal | T | 70 | 17 |
+| zildjian a custom | C | 90 | 8 |
+| paiste 2002 | C | 90 | 17 |
+
+### Drums & Percussion: Cymbal Packs (primary: cymbal pack)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cymbal packs | C | 70 | 11 |
+| zildjian cymbal pack | T | 170 | 17 |
+| paiste cymbal pack | C | 70 | 18 |
+| paiste cymbal set | C | 70 | 13 |
+| cymbals | C | 1,600 | 16 |
+| low volume cymbals | C | 110 | 11 |
+
+### Drums & Percussion: Drum Heads (primary: drum heads)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| evans drum heads | C | 210 | 22 |
+| remo drum skins | T | 110 | 12 |
+| heads for drums | C | 90 | 6 |
+| mesh drum heads | C | 90 | 6 |
+| mesh drum skins | C | 90 | 3 |
+
+### Drums & Percussion: Drum Pedals (primary: drum pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| drum pedals | C | 70 | 14 |
+| bass drum pedal | C | 170 | 23 |
+| bass drum kick pedal | C | 110 | 12 |
+| drum kick pedal | C | 110 | 7 |
+| double kick pedal | C | 390 | 6 |
+| double kick drum pedal | C | 70 | 12 |
+| pearl double kick pedal | C | 70 | 8 |
+
+### Drums & Percussion: Stands & Hardware (primary: drum hardware)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| drum kit hardware parts | C | 260 | 17 |
+| parts for drum set | C | 480 | 24 |
+| drums and accessories | C | 170 | 11 |
+| drum percussion accessories | C | 170 | 8 |
+| cymbal stands | C | 70 | 9 |
+| snare drum stand | C | 90 | 9 |
+
+### Drums & Percussion: Drum Thrones (primary: drum throne)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| drum stool | C | 590 | 8 |
+| drummer stool | C | 210 | 9 |
+| drum stools | C | 90 | 8 |
+| stool for drums | T | 50 | 6 |
+| roc n soc drum throne | C | 110 | 8 |
+| drum throne with backrest | C | 70 | 6 |
+| drum throne roc n soc nitro | C | 50 | 1 |
+
+### Drums & Percussion: Drumsticks & Mallets (primary: drumsticks for drums)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vic firth sticks 5a | C | 90 | 15 |
+| vic firth american classic 5a drum sticks | C | 70 | 18 |
+| promark drumsticks | C | 110 | 19 |
+| promark drum | C | 110 | 19 |
+| cheap drumsticks | C | 50 | 12 |
+
+### Drums & Percussion: Hand & Orchestral Percussion (primary: hand percussion)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| congas for sale | T | 90 | 13 |
+| latin percussion bongos | T | 70 | 20 |
+| latin percussion instruments | C | 70 | 15 |
+| lp percussion instruments | C | 70 | 15 |
+| percussion instruments drums | T | 70 | 13 |
+
+### Keys & Synths: Pianos & Digital Pianos (primary: digital pianos)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| electric pianos | C | 260 | 18 |
+| digital piano australia | C | 170 | 12 |
+| digital piano weighted keys | C | 320 | 17 |
+| digital piano keyboard 88 keys | C | 170 | 17 |
+| yamaha digital piano | T | 1,300 | 14 |
+| casio digital piano | C | 590 | 30 |
+| roland digital pianos | C | 320 | 24 |
+| kawai electric piano | C | 170 | 25 |
+| kawai grand piano | C | 210 | 7 |
+| kawai upright piano | T | 260 | 8 |
+
+### Keys & Synths: Stage Pianos & Organs (primary: stage piano)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| stage pianos | C | 170 | 18 |
+| digital stage piano | C | 140 | 11 |
+| stage keyboard piano | C | 210 | 16 |
+| keyboard weighted keys | C | 140 | 26 |
+| piano nord | C | 90 | 22 |
+| yamaha stage piano | C | 50 | 6 |
+| korg piano | T | 170 | 18 |
+
+### Keys & Synths: Portable & Arranger Keyboards (primary: portable keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| portable keyboard piano | C | 260 | 15 |
+| portable keyboard for beginners | C | 260 | 14 |
+| beginner portable keyboard | C | 140 | 6 |
+| portable digital keyboard | C | 880 | 24 |
+| electronic keyboard | C | 720 | 12 |
+| yamaha portable keyboard | C | 260 | 21 |
+| yamaha keyboard piano | C | 720 | 10 |
+| casio casiotone ct-s1 | C | 110 | 19 |
+
+### Keys & Synths: Synthesizers (primary: synths)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| analog synth | C | 720 | 20 |
+| synthesizer keyboard | C | 320 | 12 |
+| analog synthesizer | C | 390 | 10 |
+| portable synthesizer | C | 170 | 10 |
+| behringer synthesizer | C | 170 | 13 |
+| korg keyboard synthesizer | T | 140 | 27 |
+| yamaha synthesizer | C | 110 | 15 |
+| moog model d synthesizer | T | 320 | 23 |
+| synthesizer roland juno | C | 170 | 22 |
+| blofeld synthesizer | C | 110 | 16 |
+
+### Keys & Synths: Eurorack & Modular (primary: eurorack)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| eurorack modules | C | 70 | 18 |
+| modular synthesizer modules | C | 260 | 15 |
+| behringer eurorack | C | 90 | 20 |
+| synth module | C | 50 | 10 |
+| behringer eurorack rack | T | 50 | 6 |
+| moog mother 32 synthesizer | C | 140 | 10 |
+
+### Keys & Synths: Drum Machines, Samplers & Grooveboxes (primary: drum machines)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| analog drum machine | C | 110 | 13 |
+| behringer drum machine | C | 110 | 20 |
+| roland drum machine tr8 | C | 90 | 27 |
+| mpc sampler | C | 320 | 24 |
+| akai mpc sampler | C | 210 | 14 |
+| roland sp404 mk2 | C | 210 | 29 |
+| native instruments maschine | C | 210 | 27 |
+| korg volca | C | 260 | 29 |
+| portable sampler | C | 90 | 12 |
+| best drum machine | C | 70 | 13 |
+
+### Keys & Synths: MIDI Controllers (primary: midi keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| controller midi keyboard | C | 480 | 10 |
+| keyboard and midi controller | C | 480 | 11 |
+| usb midi controller | T | 210 | 8 |
+| midi keyboard controller usb | T | 260 | 11 |
+| 49 key midi keyboard | C | 90 | 16 |
+| midi pad | C | 140 | 15 |
+| novation midi keyboard 49 | C | 320 | 17 |
+| arturia keylab mk3 | C | 110 | 17 |
+| launchkey mk4 | C | 110 | 21 |
+| akai midi keyboard mpk mini | C | 70 | 28 |
+
+### Keys & Synths: Keyboard Stands, Benches & Pedals (primary: keyboard stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| keyboard piano stands | C | 590 | 8 |
+| keyboard stands | C | 390 | 11 |
+| digital piano stand | C | 110 | 9 |
+| piano stand and stool | C | 90 | 7 |
+| stool for piano | C | 110 | 7 |
+| keyboard stand for yamaha | T | 110 | 7 |
+| music keyboard cover | C | 110 | 15 |
+
+### Brass & Woodwind: Trumpets & Cornets (primary: trumpet)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| yamaha trumpet | T | 390 | 15 |
+| trumpet for sale | T | 260 | 11 |
+| trumpets for sale | T | 170 | 10 |
+| buy a trumpet | T | 170 | 10 |
+| brass trumpet for sale | T | 210 | 9 |
+| bach trumpet | C | 110 | 10 |
+| student trumpet | C | 110 | 6 |
+| plastic trumpet | C | 170 | 6 |
+
+### Brass & Woodwind: Trombones & Tubas (primary: trombone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| yamaha trombone | T | 170 | 15 |
+| trombone for sale | T | 110 | 8 |
+| trombones for sale | T | 90 | 9 |
+| trombone instrument for sale | T | 110 | 8 |
+| trombone price | T | 50 | 6 |
+| student trombone | C | 90 | 8 |
+| plastic trombone | C | 70 | 6 |
+| brass tubas | C | 70 | 7 |
+
+### Brass & Woodwind: Flugelhorns & Euphoniums (primary: flugelhorn)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| euphonium instruments | C | 170 | 12 |
+| euphonium for sale | T | 90 | 12 |
+| euphonium instrument for sale | T | 90 | 10 |
+| euphonium beginner | C | 50 | 13 |
+| flugelhorn for sale | T | 50 | 4 |
+
+### Brass & Woodwind: French Horns (primary: french horn)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| french horn for sale | T | 210 | 9 |
+| french horns for sale | T | 50 | 7 |
+| buy french horn | T | 50 | 8 |
+| french horn price | T | 50 | 4 |
+| yamaha french horn | T | 70 | 5 |
+| beginner french horn | C | 70 | 19 |
+
+### Brass & Woodwind: Saxophones (primary: saxophone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| saxophone for sale | T | 480 | 11 |
+| saxophones for sale | T | 210 | 17 |
+| saxophone price | T | 260 | 7 |
+| sax alto | C | 480 | 19 |
+| alto saxophone for sale | T | 170 | 10 |
+| tenor saxophone | C | 1,000 | 13 |
+| soprano saxophone | C | 1,000 | 17 |
+| baritone saxophone | C | 1,000 | 10 |
+| yamaha alto saxophone | T | 320 | 15 |
+| yamaha tenor saxophone | T | 210 | 7 |
+
+### Brass & Woodwind: Clarinets, Oboes & Bassoons (primary: clarinet)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| clarinets | C | 260 | 10 |
+| clarinet for sale | T | 260 | 9 |
+| buy clarinet | T | 70 | 8 |
+| b flat clarinet instrument | C | 110 | 11 |
+| yamaha clarinet | T | 480 | 17 |
+| buffet clarinet | C | 110 | 8 |
+| student clarinet | C | 110 | 24 |
+| oboe for sale | T | 90 | 9 |
+
+### Brass & Woodwind: Flutes & Piccolos (primary: flutes)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| flute for sale | T | 140 | 9 |
+| flutes for sale | T | 170 | 9 |
+| flute price | T | 210 | 7 |
+| purchase flute instrument | T | 110 | 13 |
+| yamaha flute | T | 590 | 9 |
+| flutes piccolo | C | 880 | 12 |
+| piccolo instrument music | C | 110 | 23 |
+
+### Brass & Woodwind: Instrument Cases & Gig Bags (primary: instrument cases)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| musical instrument cases | C | 90 | 4 |
+| case instrument | C | 90 | 10 |
+| trumpet case | C | 110 | 9 |
+| clarinet case | C | 110 | 6 |
+| trombone case | C | 50 | 5 |
+| bam violin case | C | 210 | 8 |
+| bam cello case | C | 70 | 6 |
+
+### Brass & Woodwind: Music & Instrument Stands (primary: sheet music stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| music stands | C | 480 | 12 |
+| manhasset music stand | C | 320 | 9 |
+| folding music stand | C | 210 | 14 |
+| foldable music stand | C | 260 | 19 |
+| portable music stand | C | 170 | 8 |
+| music stands for sale | T | 110 | 10 |
+| trombone stand | C | 110 | 10 |
+| tabletop music stand | C | 90 | 6 |
+
+### Brass & Woodwind: Reeds, Care & Accessories (primary: saxophone reeds)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| reeds saxophone | C | 110 | 7 |
+| alto saxophone reeds | C | 90 | 6 |
+| reed for saxophone | C | 90 | 6 |
+| reeds for a saxophone | C | 50 | 9 |
+| vandoren saxophone reeds | T | 70 | 11 |
+
+## Subcategory secondary keywords, batch 4 (Semrush Australia, 2026-12-24, approved 2026-12-24)
+
+### Audio Visual: Switchers, Routers & Matrix (primary: hdmi switch 4k)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| video switcher | C | 110 | 11 |
+| video mixer switcher | C | 110 | 14 |
+| camera switcher | C | 70 | 8 |
+| av switcher | C | 50 | 17 |
+| hdmi matrix switch | T | 50 | 16 |
+| hdmi switch box 4k | C | 90 | 13 |
+| stream mixer | C | 90 | 18 |
+
+### Audio Visual: Capture, Recording & Streaming (primary: video capture card)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| usb video capture card | C | 210 | 14 |
+| hdmi video capture | C | 140 | 13 |
+| hdmi input capture card | C | 140 | 13 |
+| video capture device | C | 170 | 18 |
+| pcie capture card | C | 90 | 26 |
+| pci express capture card | C | 70 | 19 |
+| 4k capture card | C | 110 | 21 |
+| capture card pc | C | 90 | 28 |
+| capture card for streaming | C | 90 | 27 |
+
+### Audio Visual: Video Conferencing & Cameras (primary: video conferencing camera and microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| video conferencing camera for teams | C | 170 | 17 |
+| conference cam | C | 70 | 20 |
+| conference mic | C | 170 | 11 |
+| logitech rally plus | T | 110 | 12 |
+| logitech rally mic pod | T | 70 | 14 |
+
+### Audio Visual: PA Speakers & Amplifiers (primary: powered speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| active pa speakers | C | 90 | 10 |
+| portable pa speaker | C | 320 | 11 |
+| powered sub | C | 390 | 9 |
+| pa amp | C | 140 | 11 |
+| pa system amplifier | C | 140 | 10 |
+| jbl pa speakers | T | 140 | 27 |
+| yamaha pa speakers | C | 140 | 11 |
+| mackie speakers | T | 170 | 17 |
+| ld systems | C | 170 | 14 |
+
+### Audio Visual: Projectors & Digital Signage (primary: laser projector)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| commercial digital signage | C | 210 | 9 |
+| digital signage player for brightsign | C | 170 | 14 |
+| digital signage media player | C | 90 | 11 |
+| ultra short throw projector | C | 880 | 13 |
+| short throw projector | C | 1,900 | 23 |
+| optoma projectors | T | 70 | 10 |
+
+### Audio Visual: Carts, Stands & Mounts (primary: av cart)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| projector stand | C | 1,300 | 19 |
+| vesa monitor mount | C | 320 | 10 |
+| monitor mount vesa | C | 140 | 24 |
+| smallrig cart | C | 50 | 15 |
+| monitor mount arm | C | 170 | 13 |
+
+### Cables & Connectors: Video Cables (primary: video cables)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| video cable | C | 140 | 12 |
+| short hdmi cable | C | 390 | 25 |
+| monitor hdmi cable | C | 260 | 21 |
+| hdmi cable for computer monitor | C | 590 | 23 |
+| usb c cable video | C | 90 | 18 |
+
+### Cables & Connectors: Audio Cables (primary: audio cables)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| stereo audio cable | C | 170 | 12 |
+| xlr audio cable | C | 110 | 11 |
+| audio cable australia | C | 110 | 7 |
+| 3.5 mm audio to rca cable | C | 210 | 8 |
+| rca cable for audio | C | 140 | 14 |
+| 3.5 mm audio jack cable | C | 140 | 10 |
+| speakon connector cable | C | 140 | 16 |
+
+### Cables & Connectors: Power & Data Cables (primary: power and data cables)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| usb-c to usb c cable | C | 90 | 21 |
+| 2 meter usb c cable | C | 260 | 21 |
+| usb-a to usb type-c cable | C | 720 | 22 |
+| 10m usb c cable | C | 110 | 11 |
+| apple usb c to lightning cable 1m | T | 260 | 21 |
+
+### Cables & Connectors: Adapters & Connectors (primary: hdmi adapter)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| audio adapter | C | 140 | 12 |
+| speakon connector cable | C | 140 | 16 |
+| coaxial connectors and adapters | C | 50 | 11 |
+| av connectors and adapters | C | 70 | 11 |
+| rca cable connector | C | 210 | 14 |
+| 3 pin connector | C | 260 | 8 |
+
+### Cases & Bags: Hard Cases (primary: hard case)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pelican hard case | T | 210 | 17 |
+| camera hard case | C | 210 | 18 |
+| protective case | C | 320 | 22 |
+| waterproof hard case | C | 140 | 12 |
+| hard case with foam | C | 110 | 18 |
+| pelican 1510 | C | 320 | 21 |
+| pelican air case | C | 210 | 14 |
+| peli case | C | 90 | 17 |
+| nanuk australia | C | 50 | 10 |
+
+### Cases & Bags: Wheeled Cases (primary: hard case with wheels)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| wheeled hard case | C | 70 | 9 |
+| travel case on wheels | C | 70 | 26 |
+| pelican 1615 | T | 210 | 8 |
+| pelican 1595 | C | 50 | 10 |
+| hard case carry on luggage | C | 170 | 22 |
+
+### Cases & Bags: Camera Backpacks (primary: camera backpack)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera backpacks | C | 320 | 27 |
+| best camera backpack | C | 90 | 28 |
+| camera backpack travel | C | 90 | 20 |
+| mirrorless camera backpack | C | 70 | 25 |
+| peak design travel backpack 45l | T | 390 | 15 |
+| peak design everyday backpack 30l | C | 90 | 25 |
+| pgytech camera bag | T | 210 | 19 |
+| vanguard camera backpack | C | 140 | 12 |
+| camera backpack lowepro | C | 50 | 8 |
+
+### Cases & Bags: Shoulder & Sling Bags (primary: camera shoulder bag)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera bag sling | C | 170 | 12 |
+| sling bag photography | C | 390 | 26 |
+| small camera bag | C | 390 | 15 |
+| crossbody camera bag | C | 480 | 15 |
+| camera pouch | C | 590 | 11 |
+| photography messenger bag | C | 90 | 17 |
+| peak design everyday sling 6l | C | 140 | 15 |
+| peak design 3l sling | C | 70 | 18 |
+| shimoda camera bag | C | 140 | 18 |
+| travel camera bag | C | 210 | 24 |
+
+### Computers: Storage & RAID (primary: hdd enclosure)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| samsung t7 | T | 2,400 | 25 |
+| sandisk portable ssd | C | 480 | 22 |
+| sandisk extreme portable ssd | C | 1,300 | 27 |
+| western digital external hard drive | C | 720 | 28 |
+| wd elements | C | 390 | 17 |
+| wd my passport portable | C | 390 | 26 |
+| qnap nas | C | 880 | 6 |
+| lexar ssd drive | C | 320 | 22 |
+
+### Computers: Card Readers & Media (primary: sd card reader)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| card readers | C | 1,000 | 30 |
+| usb c sd reader | C | 1,300 | 22 |
+| microsd card reader | C | 880 | 12 |
+| sd card for camera | C | 720 | 25 |
+| sdxc memory card for camera | C | 480 | 28 |
+| sandisk extreme pro | C | 3,600 | 19 |
+| sandisk memory card | C | 390 | 26 |
+| lexar sd card | T | 390 | 19 |
+| 512gb sd card | C | 720 | 22 |
+
+### Computers: Editing Panels (primary: keyboards and mice)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| wireless keyboards | C | 480 | 28 |
+| logitech mx keys s keyboard | C | 1,300 | 21 |
+| logitech mx keys s combo | C | 590 | 32 |
+| logitech wireless keyboard and mouse | C | 720 | 24 |
+| wacom intuos pro | C | 1,000 | 27 |
+| wacom tablets | C | 480 | 25 |
+
+### Computers: Monitors & Calibration (primary: monitor calibration)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| monitor calibration tool | C | 170 | 17 |
+| colorimeter for monitor calibration | C | 90 | 20 |
+| monitor calibrator | C | 70 | 17 |
+| monitor colour calibration | C | 90 | 11 |
+| color calibrated monitor | C | 210 | 18 |
+| dell ultrasharp monitor | C | 720 | 22 |
+| eizo computer monitors | C | 110 | 19 |
+| benq pd3225u | T | 260 | 31 |
+| benq pd2725u | T | 170 | 26 |
+| asus proart display pa27jcv | C | 140 | 29 |
+
+### Computers: Computer Monitors (primary: desktop monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| computer monitor sale | T | 1,300 | 28 |
+| 27 inch computer monitor | C | 1,000 | 27 |
+| 32 inch monitor | C | 3,600 | 25 |
+| curved gaming monitor | C | 1,900 | 29 |
+| ultrawide monitor | C | 2,900 | 31 |
+| 4k monitors | C | 880 | 32 |
+| oled monitors | C | 1,300 | 21 |
+| lg monitors | T | 1,600 | 30 |
+| msi gaming monitor | T | 480 | 21 |
+| aoc gaming monitor | C | 390 | 14 |
+
+### Computers: Laptops & Notebooks (primary: macbook pro)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| apple macbook air | C | 9,900 | 32 |
+| macbook m4 | C | 3,600 | 29 |
+| toughbook laptop computer | C | 480 | 28 |
+| dell laptop pc | T | 720 | 28 |
+| dell inspiron laptop computer | T | 1,000 | 30 |
+| surface laptops | C | 590 | 21 |
+| touchscreen laptop | C | 1,300 | 32 |
+| 16gb ram laptop | C | 1,000 | 24 |
+
+## Subcategory secondary keywords, batch 5 (Semrush Australia, 2026-12-24, approved 2026-12-24)
+
+### Lighting & Studio: LED Monolights (primary: led video light)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| video light | C | 320 | 13 |
+| video lighting | C | 140 | 16 |
+| video lights | C | 90 | 6 |
+| studio lighting kit | C | 260 | 15 |
+| led photography lights | C | 110 | 17 |
+| aputure storm 400x | C | 90 | 11 |
+| aputure storm 80c | C | 90 | 11 |
+| aputure 1200x | T | 90 | 20 |
+| aputure 700x | C | 110 | 31 |
+
+### Lighting & Studio: Panel & Tube Lights (primary: photography lights)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| led panel lights | C | 880 | 11 |
+| led light panels | C | 210 | 9 |
+| led tube lights | C | 880 | 12 |
+| light tubes | C | 210 | 7 |
+| photography lighting kit | C | 110 | 14 |
+| video lights | C | 90 | 6 |
+
+### Lighting & Studio: Modifiers & Softboxes (primary: soft box)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| softbox light | C | 170 | 19 |
+| softbox lighting kit | C | 170 | 30 |
+| godox softbox | C | 140 | 12 |
+| light umbrella | C | 140 | 10 |
+| softbox for godox | C | 140 | 17 |
+
+### Lighting & Studio: Stands & Grip (primary: lighting stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| light stands | C | 320 | 10 |
+| c-stand | C | 170 | 10 |
+| led light stand | C | 320 | 13 |
+| heavy duty light stand | C | 50 | 7 |
+| kupo c stand | C | 50 | 3 |
+| tripod light stand | C | 70 | 15 |
+
+### Mobile: Smartphone Gimbals (primary: smartphone gimbal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dji gimbal | C | 1,900 | 30 |
+| iphone gimbal | C | 720 | 31 |
+| gimbal for phone | C | 320 | 31 |
+| phone stabilizer | C | 210 | 28 |
+| osmo mobile | C | 210 | 28 |
+| dji phone gimbal | T | 480 | 31 |
+| dji osmo mobile 7p gimbal | C | 390 | 25 |
+| mobile gimbal | C | 140 | 29 |
+
+### Mobile: Mobile Microphones (primary: phone microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dji mic mini transmitter | C | 390 | 22 |
+| wireless microphone for iphone | C | 590 | 29 |
+| clip on microphone | C | 480 | 27 |
+| lavalier microphone wireless | C | 480 | 20 |
+| wireless lavalier microphone system | C | 320 | 10 |
+| rode lav mic | C | 260 | 24 |
+| usb c microphone | C | 210 | 26 |
+| microphone for phone | C | 390 | 29 |
+
+### Mobile: Phone Rigs & Mounts (primary: phone cage)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| peak design phone mount | C | 110 | 21 |
+| phone tripods | C | 320 | 28 |
+| phone camera tripod | C | 210 | 25 |
+| iphone stand tripod | C | 210 | 24 |
+| phone stand for filming | C | 390 | 28 |
+| peak design australia | C | 210 | 19 |
+| bicycle phone mount | C | 390 | 22 |
+| smallrig australia | C | 480 | 19 |
+
+### Mobile: Mobile Lenses (primary: mobile photography lenses)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| iphone lenses | C | 90 | 22 |
+| moment iphone lens | C | 90 | 25 |
+| iphone nd filter | C | 170 | 16 |
+| nd filter polar pro | C | 50 | 17 |
+| nd filter 77mm | T | 50 | 8 |
+| recommended nd filters | C | 70 | 15 |
+
+### DJ & Live Sound: DJ Controllers & Mixers (primary: dj mixer)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pioneer dj controller | C | 480 | 26 |
+| pioneer dj mixer | C | 210 | 28 |
+| numark dj controller | C | 210 | 29 |
+| dj controller for beginners | C | 210 | 14 |
+| 4 channel dj controller | C | 170 | 11 |
+| 2 channel dj controller | T | 110 | 10 |
+| professional dj mixer | C | 70 | 17 |
+| djm | C | 210 | 16 |
+| dj xdj | C | 140 | 19 |
+| pioneer ddjflx4 2-channel dj controller for rekordbox | T | 210 | 13 |
+
+### DJ & Live Sound: Turntables & Media Players (primary: turntable)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| record player | C | 27,100 | 14 |
+| turntable for vinyl records | C | 3,600 | 29 |
+| audio technica record player | C | 1,300 | 29 |
+| audio-technica turntable | T | 390 | 24 |
+| audio technica turntable bluetooth | T | 110 | 21 |
+| audio technica stylus | C | 210 | 27 |
+| pioneer cdj | C | 210 | 17 |
+| numark turntable | T | 90 | 21 |
+| dj decks for sale | T | 110 | 14 |
+
+### DJ & Live Sound: DJ Headphones & Accessories (primary: dj headphones)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pioneer dj headphones | C | 170 | 14 |
+| best dj headphones | C | 260 | 28 |
+| dj headphone | C | 90 | 32 |
+| best headphones for dj | C | 70 | 25 |
+| cool dj headphones | C | 170 | 26 |
+| pioneer dj headset | C | 170 | 15 |
+| pioneer dj speakers | C | 90 | 15 |
+| sennheiser hd25 | C | 590 | 9 |
+
+### DJ & Live Sound: PA Speakers & Subwoofers (primary: pa speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| active pa speakers | C | 90 | 10 |
+| portable pa speaker | C | 320 | 11 |
+| behringer speakers | C | 260 | 12 |
+| pa speakers for sale | T | 50 | 11 |
+| yamaha powered pa speakers | C | 140 | 16 |
+| pa loudspeaker | C | 110 | 11 |
+
+### DJ & Live Sound: Column & Portable PA (primary: portable pa system)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| portable pa speaker | C | 320 | 11 |
+| portable pa system speakers | C | 210 | 10 |
+| portable column pa system | C | 140 | 9 |
+| column speaker | C | 90 | 6 |
+| bose l1 | T | 170 | 16 |
+| bose pa system | T | 170 | 17 |
+| portable pa sound system | C | 880 | 11 |
+| battery powered speaker | C | 50 | 9 |
+| bose s1 pro+ portable pa system | C | 90 | 19 |
+
+### DJ & Live Sound: Live Mixers (primary: live sound mixer)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| behringer mixer | C | 480 | 15 |
+| behringer x air xr18 mixer | C | 720 | 21 |
+| behringer x32 rack | C | 480 | 20 |
+| behringer digital mixer | C | 90 | 12 |
+| yamaha digital mixer | T | 170 | 15 |
+| allen and heath cq18t | C | 170 | 21 |
+| allen and heath digital mixer | T | 90 | 21 |
+| rack mount mixer | C | 140 | 15 |
+| mixing console | C | 210 | 12 |
+
+### DJ & Live Sound: In-Ear Monitoring (primary: in ear monitors)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| in ear earphones | C | 1,300 | 23 |
+| wireless in ear monitors | C | 260 | 9 |
+| wireless iem system | C | 210 | 9 |
+| shure iems | T | 390 | 13 |
+| shure monitors in ear | T | 590 | 17 |
+| shure se215 earphones | C | 320 | 25 |
+| sennheiser iem | T | 260 | 22 |
+| shure 425 earphones | C | 210 | 21 |
+| best iem | C | 320 | 31 |
+
+### Outdoor & Optics: Binoculars (primary: binoculars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bird watching binoculars | C | 1,000 | 12 |
+| vortex binoculars | C | 720 | 8 |
+| bushnell binoculars | C | 590 | 11 |
+| celestron binoculars | T | 260 | 16 |
+| pentax binoculars | T | 260 | 17 |
+| hunting binoculars | C | 390 | 6 |
+| 10x42 binoculars | C | 210 | 8 |
+| 8x42 binoculars | C | 210 | 10 |
+| best binoculars australia | C | 390 | 15 |
+| binoculars for sale | T | 590 | 13 |
+
+### Outdoor & Optics: Spotting Scopes (primary: spotting scope)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| spotting telescope | C | 880 | 10 |
+| spotting scope australia | C | 210 | 6 |
+| vortex optics spotting scope | C | 140 | 11 |
+| best spotting scope | C | 50 | 12 |
+| celestron telescope | T | 880 | 21 |
+| celestron starsense explorer telescopes | T | 70 | 15 |
+| computerized telescope | C | 90 | 14 |
+| 8 dobsonian telescope | C | 110 | 7 |
+| telescope sales | T | 110 | 28 |
+
+### Outdoor & Optics: Torches & Lighting (primary: torches)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| nitecore headlamp | C | 390 | 20 |
+| nitecore flashlight | C | 90 | 11 |
+| nitecore torches | C | 70 | 12 |
+| led torches | C | 590 | 8 |
+| edc flashlight | C | 320 | 7 |
+| best torches australia | C | 210 | 4 |
+| 2000 lumen torch | C | 110 | 6 |
+| 4000 lumen torch | C | 50 | 12 |
+| 3000 lumen torch | C | 140 | 20 |
+| torches for sale | T | 210 | 14 |
+
+### Outdoor & Optics: Multi-Tools (primary: multitool)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| leatherman multi tool | T | 2,400 | 18 |
+| leatherman multitool | T | 390 | 22 |
+| leatherman wingman | C | 720 | 18 |
+| leatherman wave plus multi tool | C | 390 | 20 |
+| leatherman raptor | C | 320 | 19 |
+| leatherman signal multi tool | C | 210 | 15 |
+| best multi tool | C | 260 | 28 |
+| multi tool knife | C | 210 | 19 |
+| multi tool pocket knife | C | 170 | 14 |
+
+### Outdoor & Optics: Outdoor Power (primary: portable power stations)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| best portable power station australia | C | 720 | 11 |
+| camp power station | C | 140 | 20 |
+| ecoflow australia | C | 2,900 | 30 |
+| best portable power station | C | 390 | 30 |
+| portable camping power station | C | 320 | 25 |
+| nitecore power bank | C | 390 | 11 |
+
+### Radio & Security: Two-Way Radios (primary: two way radio)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| walkie talkies | C | 3,600 | 19 |
+| uniden uhf | T | 4,400 | 13 |
+| uniden walkie talkies | T | 390 | 17 |
+| uhf cb radio | C | 590 | 10 |
+| handheld uhf | C | 1,300 | 7 |
+| uhf handheld radio | C | 590 | 11 |
+| uniden xtrak 80 pro | T | 390 | 18 |
+| uniden xtrak 50 pro | T | 320 | 17 |
+| cb radios for sale | T | 260 | 11 |
+
+### Radio & Security: Headsets & Accessories (primary: intercom headset)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| uhf radio antenna | C | 390 | 12 |
+| uniden uhf radio antenna | T | 390 | 23 |
+| uhf radio aerial | C | 320 | 11 |
+| uniden aerial | T | 590 | 17 |
+| two way radio headset | C | 90 | 14 |
+| 2 way radio earpiece | C | 90 | 7 |
+| sennheiser headset mic | T | 110 | 13 |
+
+### Radio & Security: Security Cameras (primary: cctv camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| uniden security cameras | T | 1,300 | 14 |
+| trail camera | C | 2,400 | 12 |
+| solar powered cctv security cameras | C | 1,900 | 11 |
+| dash cameras | C | 1,900 | 19 |
+| wireless outdoor security cameras | C | 1,000 | 22 |
+| uniden dash cams | C | 390 | 28 |
+
+### Streaming & Podcasting: Podcast Microphones (primary: podcast microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| usb microphone | C | 1,300 | 28 |
+| podcast mics | C | 880 | 30 |
+| usb condenser microphone | C | 720 | 20 |
+| rode nt-usb mini | C | 480 | 25 |
+| podcast microphones | C | 390 | 29 |
+| streaming microphone | C | 390 | 30 |
+| microphone for podcast | C | 260 | 16 |
+| best podcast microphone | C | 170 | 20 |
+| usb podcast mic | C | 170 | 25 |
+
+### Streaming & Podcasting: Boom Arms & Mounts (primary: mic arm)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mic boom arm | C | 390 | 17 |
+| microphone and boom arm | C | 260 | 11 |
+| mic boom | C | 720 | 12 |
+| microphone boom stand | C | 170 | 10 |
+| k&m mic stand | C | 140 | 10 |
+| elgato wave mic arm lp | T | 170 | 24 |
+| boom arm with mic | C | 70 | 16 |
+| microphone arm stand | C | 70 | 10 |
+| mic stand for desk | C | 50 | 16 |
+
+### Streaming & Podcasting: Capture & Encoding (primary: capture card)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hdmi video capture | C | 140 | 13 |
+| 4k capture card | C | 110 | 21 |
+| capture card for streaming | C | 90 | 27 |
+| usb video capture card | C | 210 | 14 |
+| video switcher | C | 110 | 11 |
+| video mixer switcher | C | 110 | 14 |
+| stream mixer | C | 90 | 18 |
+| video capture device | C | 170 | 18 |
+
+### Streaming & Podcasting: Webcams & Streaming Kits (primary: live streaming camera kits)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| 4k webcam | C | 590 | 17 |
+| camera webcam | C | 480 | 26 |
+| logitech brio webcam | C | 170 | 13 |
+| logitech webcam hd pro c920 | C | 720 | 21 |
+| logitech hd pro webcam c922 | T | 390 | 18 |
+| brio 500 webcam | T | 90 | 22 |
+| stream webcam | C | 50 | 26 |
+| webcam c270 logitech | C | 210 | 31 |
+| logitech streamcam webcam | C | 70 | 25 |
+
+### Prop Money: Australian Dollar (AUD) (primary: australian prop money)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| au prop money | C | 390 | 19 |
+| aus prop money | C | 90 | 22 |
+| australia prop money | C | 110 | 21 |
+| australian play money | C | 320 | 16 |
+| fake australian money prop | C | 140 | 28 |
+| prop money au | C | 50 | 18 |
 
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/

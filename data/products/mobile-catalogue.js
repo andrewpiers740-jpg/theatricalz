@@ -1113,35 +1113,35 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "price": 43,
     "sku": "rode-ws9-deluxe-windshield-for-rode-videomicro-videomic-me-l",
     "stockShort": "In stock",
-    "shortDescription": "Mobile camera filter from RODE. Shape light for better video.",
-    "description": "The Rode WS9 Deluxe Windshield for Rode VideoMicro & VideoMic Me-L is a mobile camera filter from RODE. Shape light for better video. Fits supported mounts or cases.",
+    "shortDescription": "Microphone windshield from RODE. Cuts wind noise outdoors.",
+    "description": "The Rode WS9 Deluxe Windshield for Rode VideoMicro & VideoMic Me-L is a microphone windshield from RODE. Cuts wind noise outdoors. Fits the microphones listed in the product name.",
     "metaTitle": "Rode WS9 Deluxe Windshield for Rode VideoMicro & VideoMic…",
-    "metaDescription": "Mobile camera filter from RODE. Shape light for better video. The Rode WS9 Deluxe Windshield for Rode VideoMicro & VideoMic Me-L is a mobile camera filter…",
+    "metaDescription": "Microphone windshield from RODE. Cuts wind noise outdoors. The Rode WS9 Deluxe Windshield for Rode VideoMicro & VideoMic Me-L is a microphone windshield…",
     "content": [
       {
         "h2": "Rode WS9 Deluxe Windshield for Rode VideoMicro & VideoMic Me-L Overview",
-        "body": "The Rode WS9 Deluxe Windshield for Rode VideoMicro & VideoMic Me-L is a mobile camera filter from RODE. Shape light for better video. Fits supported mounts or cases."
+        "body": "The Rode WS9 Deluxe Windshield for Rode VideoMicro & VideoMic Me-L is a microphone windshield from RODE. Cuts wind noise outdoors. Fits the microphones listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Exposure Control",
-            "body": "Shape light for better video."
+            "h3": "Less Wind Noise",
+            "body": "Cuts wind noise outdoors."
           },
           {
-            "h3": "Quick Attach",
-            "body": "Fits supported mounts or cases."
+            "h3": "Fit as Listed",
+            "body": "Fits the microphones listed in the product name."
           },
           {
-            "h3": "Quality Glass",
-            "body": "Clear, neutral optics."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For mobile filmmakers."
+        "body": "For vloggers, journalists and videographers."
       }
     ],
     "images": [
@@ -1475,40 +1475,40 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "slug": "zoom-f1-field-recorder-lavalier-microphone",
     "name": "Zoom F1 Field Recorder + Lavalier Microphone",
     "brand": "Zoom",
-    "category": "mobile",
-    "subcategory": "Mobile Microphones",
+    "category": "music-audio",
+    "subcategory": "Recorders & Mixers",
     "price": 269,
     "sku": "zoom-f1-field-recorder-lavalier-microphone",
     "stockShort": "In stock",
-    "shortDescription": "Mobile microphone from Zoom. Clearer sound than the built-in mic.",
-    "description": "The Zoom F1 Field Recorder + Lavalier Microphone is a mobile microphone from Zoom. Clearer sound than the built-in mic. Connects to supported phones, depending on connector.",
+    "shortDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models.",
+    "description": "The Zoom F1 Field Recorder + Lavalier Microphone is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered.",
     "metaTitle": "Zoom F1 Field Recorder + Lavalier Microphone",
-    "metaDescription": "Mobile microphone from Zoom. Clearer sound than the built-in mic. The Zoom F1 Field Recorder + Lavalier Microphone is a mobile microphone from Zoom. Clearer…",
+    "metaDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models. The Zoom F1 Field Recorder + Lavalier Microphone is a portable audio…",
     "content": [
       {
         "h2": "Zoom F1 Field Recorder + Lavalier Microphone Overview",
-        "body": "The Zoom F1 Field Recorder + Lavalier Microphone is a mobile microphone from Zoom. Clearer sound than the built-in mic. Connects to supported phones, depending on connector."
+        "body": "The Zoom F1 Field Recorder + Lavalier Microphone is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Better Phone Audio",
-            "body": "Clearer sound than the built-in mic."
+            "h3": "Multitrack Recording",
+            "body": "Record several sources at once on supported models."
           },
           {
-            "h3": "Phone Compatible",
-            "body": "Connects to supported phones, depending on connector."
+            "h3": "Field Ready",
+            "body": "Portable and battery powered."
           },
           {
-            "h3": "Compact",
-            "body": "Small enough to carry everywhere."
+            "h3": "High-Resolution Audio",
+            "body": "Professional-quality files for post-production."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For vloggers, journalists and mobile creators."
+        "body": "For film sound, podcasts, music and field recording."
       }
     ],
     "images": [
@@ -1887,40 +1887,40 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "slug": "sennheiser-ambeo-vr-mic-3d-audio-microphone",
     "name": "Sennheiser AMBEO VR Mic 3d Audio Microphone",
     "brand": "Sennheiser",
-    "category": "mobile",
-    "subcategory": "Mobile Microphones",
+    "category": "music-audio",
+    "subcategory": "Studio Condenser & Ribbon Mics",
     "price": 2615,
     "sku": "sennheiser-ambeo-vr-mic-3d-audio-microphone",
     "stockShort": "In stock",
-    "shortDescription": "Mobile microphone from Sennheiser. Clearer sound than the built-in mic.",
-    "description": "The Sennheiser AMBEO VR Mic 3d Audio Microphone is a mobile microphone from Sennheiser. Clearer sound than the built-in mic. Connects to supported phones, depending on connector.",
+    "shortDescription": "Condenser microphone from Sennheiser. Captures nuance in vocals and instruments.",
+    "description": "The Sennheiser AMBEO VR Mic 3d Audio Microphone is a condenser microphone from Sennheiser. Captures nuance in vocals and instruments. Low self-noise for recording.",
     "metaTitle": "Sennheiser AMBEO VR Mic 3d Audio Microphone",
-    "metaDescription": "Mobile microphone from Sennheiser. Clearer sound than the built-in mic. The Sennheiser AMBEO VR Mic 3d Audio Microphone is a mobile microphone from…",
+    "metaDescription": "Condenser microphone from Sennheiser. Captures nuance in vocals and instruments. The Sennheiser AMBEO VR Mic 3d Audio Microphone is a condenser microphone…",
     "content": [
       {
         "h2": "Sennheiser AMBEO VR Mic 3d Audio Microphone Overview",
-        "body": "The Sennheiser AMBEO VR Mic 3d Audio Microphone is a mobile microphone from Sennheiser. Clearer sound than the built-in mic. Connects to supported phones, depending on connector."
+        "body": "The Sennheiser AMBEO VR Mic 3d Audio Microphone is a condenser microphone from Sennheiser. Captures nuance in vocals and instruments. Low self-noise for recording."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Better Phone Audio",
-            "body": "Clearer sound than the built-in mic."
+            "h3": "Detailed Sound",
+            "body": "Captures nuance in vocals and instruments."
           },
           {
-            "h3": "Phone Compatible",
-            "body": "Connects to supported phones, depending on connector."
+            "h3": "Studio Performance",
+            "body": "Low self-noise for recording."
           },
           {
-            "h3": "Compact",
-            "body": "Small enough to carry everywhere."
+            "h3": "Versatile Use",
+            "body": "Vocals, voice-over and instruments."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For vloggers, journalists and mobile creators."
+        "body": "For home studios, voice-over, podcasts and music recording."
       }
     ],
     "images": [
@@ -2115,40 +2115,40 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "slug": "deity-microphones-asm2-pro-adjustable-shockmount-kit",
     "name": "Deity Microphones ASM2 Pro Adjustable Shockmount Kit",
     "brand": "Deity Microphones",
-    "category": "mobile",
-    "subcategory": "Mobile Microphones",
+    "category": "streaming-podcasting",
+    "subcategory": "Boom Arms & Mounts",
     "price": 253,
     "sku": "deity-microphones-asm2-pro-adjustable-shockmount-kit",
     "stockShort": "In stock",
-    "shortDescription": "Mobile microphone from Deity Microphones. Clearer sound than the built-in mic.",
-    "description": "The Deity Microphones ASM2 Pro Adjustable Shockmount Kit is a mobile microphone from Deity Microphones. Clearer sound than the built-in mic. Connects to supported phones, depending on connector.",
+    "shortDescription": "Shock mount from Deity Microphones. Reduces handling and desk noise.",
+    "description": "The Deity Microphones ASM2 Pro Adjustable Shockmount Kit is a shock mount from Deity Microphones. Reduces handling and desk noise. Keeps the microphone steady.",
     "metaTitle": "Deity Microphones ASM2 Pro Adjustable Shockmount Kit",
-    "metaDescription": "Mobile microphone from Deity Microphones. Clearer sound than the built-in mic. The Deity Microphones ASM2 Pro Adjustable Shockmount Kit is a mobile…",
+    "metaDescription": "Shock mount from Deity Microphones. Reduces handling and desk noise. The Deity Microphones ASM2 Pro Adjustable Shockmount Kit is a shock mount from Deity…",
     "content": [
       {
         "h2": "Deity Microphones ASM2 Pro Adjustable Shockmount Kit Overview",
-        "body": "The Deity Microphones ASM2 Pro Adjustable Shockmount Kit is a mobile microphone from Deity Microphones. Clearer sound than the built-in mic. Connects to supported phones, depending on connector."
+        "body": "The Deity Microphones ASM2 Pro Adjustable Shockmount Kit is a shock mount from Deity Microphones. Reduces handling and desk noise. Keeps the microphone steady."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Better Phone Audio",
-            "body": "Clearer sound than the built-in mic."
+            "h3": "Isolation",
+            "body": "Reduces handling and desk noise."
           },
           {
-            "h3": "Phone Compatible",
-            "body": "Connects to supported phones, depending on connector."
+            "h3": "Secure Hold",
+            "body": "Keeps the microphone steady."
           },
           {
-            "h3": "Compact",
-            "body": "Small enough to carry everywhere."
+            "h3": "Easy Mounting",
+            "body": "Fits standard threads."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For vloggers, journalists and mobile creators."
+        "body": "For studios and on-camera setups."
       }
     ],
     "images": [
@@ -2212,35 +2212,35 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "price": 160,
     "sku": "hollyland-lark-m2-duo-combo-kit-1",
     "stockShort": "In stock",
-    "shortDescription": "Mobile camera filter from Hollyland. Shape light for better video.",
-    "description": "The Hollyland Lark M2 Combo Kit for Camera, Android and Apple IOS is a mobile camera filter from Hollyland. Shape light for better video. Fits supported mounts or cases.",
+    "shortDescription": "Mobile microphone from Hollyland. Clearer sound than the built-in mic.",
+    "description": "The Hollyland Lark M2 Combo Kit for Camera, Android and Apple IOS is a mobile microphone from Hollyland. Clearer sound than the built-in mic. Connects to supported phones, depending on connector.",
     "metaTitle": "Hollyland Lark M2 Ultimate Combo Kit suits Cameras,…",
-    "metaDescription": "Mobile camera filter from Hollyland. Shape light for better video. The Hollyland Lark M2 Combo Kit for Camera, Android and Apple IOS is a mobile camera…",
+    "metaDescription": "Mobile microphone from Hollyland. Clearer sound than the built-in mic. The Hollyland Lark M2 Combo Kit for Camera, Android and Apple IOS is a mobile…",
     "content": [
       {
         "h2": "Hollyland Lark M2 Ultimate Combo Kit suits Cameras, Android & Apple IOS Overview",
-        "body": "The Hollyland Lark M2 Combo Kit for Camera, Android and Apple IOS is a mobile camera filter from Hollyland. Shape light for better video. Fits supported mounts or cases."
+        "body": "The Hollyland Lark M2 Combo Kit for Camera, Android and Apple IOS is a mobile microphone from Hollyland. Clearer sound than the built-in mic. Connects to supported phones, depending on connector."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Exposure Control",
-            "body": "Shape light for better video."
+            "h3": "Better Phone Audio",
+            "body": "Clearer sound than the built-in mic."
           },
           {
-            "h3": "Quick Attach",
-            "body": "Fits supported mounts or cases."
+            "h3": "Phone Compatible",
+            "body": "Connects to supported phones, depending on connector."
           },
           {
-            "h3": "Quality Glass",
-            "body": "Clear, neutral optics."
+            "h3": "Compact",
+            "body": "Small enough to carry everywhere."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For mobile filmmakers."
+        "body": "For vloggers, journalists and mobile creators."
       }
     ],
     "images": [
@@ -3397,40 +3397,40 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "slug": "atomos-ninja-phone-video-co-processor",
     "name": "Atomos Ninja Phone Video Co-Processor",
     "brand": "Atomos",
-    "category": "mobile",
-    "subcategory": "Phone Rigs & Mounts",
+    "category": "video",
+    "subcategory": "Monitors & Recorders",
     "price": 310,
     "sku": "atomos-ninja-phone-video-co-processor",
     "stockShort": "In stock",
-    "shortDescription": "Phone video co-processor from Atomos. Turns a phone into a monitor-recorder.",
-    "description": "The Atomos Ninja Phone Video Co-Processor is a phone video co-processor from Atomos. Turns a phone into a monitor-recorder. Connect a camera.",
+    "shortDescription": "Monitor or recorder from Atomos. Accurate on-camera monitoring.",
+    "description": "The Atomos Ninja Phone Video Co-Processor is a monitor or recorder from Atomos. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model.",
     "metaTitle": "Atomos Ninja Phone Video Co-Processor",
-    "metaDescription": "Phone video co-processor from Atomos. Turns a phone into a monitor-recorder. The Atomos Ninja Phone Video Co-Processor is a phone video co-processor from…",
+    "metaDescription": "Monitor or recorder from Atomos. Accurate on-camera monitoring. The Atomos Ninja Phone Video Co-Processor is a monitor or recorder from Atomos. Accurate…",
     "content": [
       {
         "h2": "Atomos Ninja Phone Video Co-Processor Overview",
-        "body": "The Atomos Ninja Phone Video Co-Processor is a phone video co-processor from Atomos. Turns a phone into a monitor-recorder. Connect a camera."
+        "body": "The Atomos Ninja Phone Video Co-Processor is a monitor or recorder from Atomos. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Pro Monitoring on iPhone",
-            "body": "Turns a phone into a monitor-recorder."
+            "h3": "See Your Shot",
+            "body": "Accurate on-camera monitoring."
           },
           {
-            "h3": "HDMI Input",
-            "body": "Connect a camera."
+            "h3": "Pro Inputs",
+            "body": "Connects to cameras via HDMI or SDI, depending on model."
           },
           {
-            "h3": "ProRes Recording",
-            "body": "Record pro codecs to the phone."
+            "h3": "Field Ready",
+            "body": "Built for set use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For filmmakers using iPhone as a monitor-recorder."
+        "body": "For camera operators, directors and DITs."
       }
     ],
     "images": [
@@ -7033,35 +7033,35 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "price": 154,
     "sku": "smallrig-4590-1-33x-anamorphic-lens-for-mobile-phones-t-mount",
     "stockShort": "In stock",
-    "shortDescription": "Smartphone rig from SmallRig. Holds your phone firmly.",
-    "description": "The SmallRig 1.33x Anamorphic Lens for Mobile Phone (T-mount) 4590 is a smartphone rig from SmallRig. Holds your phone firmly. Add lights, mics and handles.",
+    "shortDescription": "Mobile lens from SmallRig. Wide, tele, macro or anamorphic looks.",
+    "description": "The SmallRig 1.33x Anamorphic Lens for Mobile Phone (T-mount) 4590 is a mobile lens from SmallRig. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras.",
     "metaTitle": "SmallRig 1.33x Anamorphic Lens for Mobile Phone (T-mount)…",
-    "metaDescription": "Smartphone rig from SmallRig. Holds your phone firmly. The SmallRig 1.33x Anamorphic Lens for Mobile Phone (T-mount) 4590 is a smartphone rig from SmallRig.…",
+    "metaDescription": "Mobile lens from SmallRig. Wide, tele, macro or anamorphic looks. The SmallRig 1.33x Anamorphic Lens for Mobile Phone (T-mount) 4590 is a mobile lens from…",
     "content": [
       {
         "h2": "SmallRig 1.33x Anamorphic Lens for Mobile Phone (T-mount) 4590 Overview",
-        "body": "The SmallRig 1.33x Anamorphic Lens for Mobile Phone (T-mount) 4590 is a smartphone rig from SmallRig. Holds your phone firmly. Add lights, mics and handles."
+        "body": "The SmallRig 1.33x Anamorphic Lens for Mobile Phone (T-mount) 4590 is a mobile lens from SmallRig. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Secure Phone Mounting",
-            "body": "Holds your phone firmly."
+            "h3": "Creative Perspectives",
+            "body": "Wide, tele, macro or anamorphic looks."
           },
           {
-            "h3": "Accessory Mounting",
-            "body": "Add lights, mics and handles."
+            "h3": "High-Quality Glass",
+            "body": "Sharp optics for phone cameras."
           },
           {
-            "h3": "Better Handling",
-            "body": "Steadier shooting."
+            "h3": "Mount System",
+            "body": "Attaches with a compatible case or mount."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For mobile filmmakers and creators."
+        "body": "For mobile photographers and filmmakers."
       }
     ],
     "images": [
@@ -7125,35 +7125,35 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "price": 92,
     "sku": "smallrig-4588-75mm-macro-lens-for-mobile-phones-t-mount",
     "stockShort": "In stock",
-    "shortDescription": "Smartphone rig from SmallRig. Holds your phone firmly.",
-    "description": "The SmallRig 75mm Macro Lens for Mobile Phone (T-mount) 4588 is a smartphone rig from SmallRig. Holds your phone firmly. Add lights, mics and handles.",
+    "shortDescription": "Mobile lens from SmallRig. Wide, tele, macro or anamorphic looks.",
+    "description": "The SmallRig 75mm Macro Lens for Mobile Phone (T-mount) 4588 is a mobile lens from SmallRig. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras.",
     "metaTitle": "SmallRig 75mm Macro Lens for Mobile Phone (T-mount) 4588",
-    "metaDescription": "Smartphone rig from SmallRig. Holds your phone firmly. The SmallRig 75mm Macro Lens for Mobile Phone (T-mount) 4588 is a smartphone rig from SmallRig. Holds…",
+    "metaDescription": "Mobile lens from SmallRig. Wide, tele, macro or anamorphic looks. The SmallRig 75mm Macro Lens for Mobile Phone (T-mount) 4588 is a mobile lens from…",
     "content": [
       {
         "h2": "SmallRig 75mm Macro Lens for Mobile Phone (T-mount) 4588 Overview",
-        "body": "The SmallRig 75mm Macro Lens for Mobile Phone (T-mount) 4588 is a smartphone rig from SmallRig. Holds your phone firmly. Add lights, mics and handles."
+        "body": "The SmallRig 75mm Macro Lens for Mobile Phone (T-mount) 4588 is a mobile lens from SmallRig. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Secure Phone Mounting",
-            "body": "Holds your phone firmly."
+            "h3": "Creative Perspectives",
+            "body": "Wide, tele, macro or anamorphic looks."
           },
           {
-            "h3": "Accessory Mounting",
-            "body": "Add lights, mics and handles."
+            "h3": "High-Quality Glass",
+            "body": "Sharp optics for phone cameras."
           },
           {
-            "h3": "Better Handling",
-            "body": "Steadier shooting."
+            "h3": "Mount System",
+            "body": "Attaches with a compatible case or mount."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For mobile filmmakers and creators."
+        "body": "For mobile photographers and filmmakers."
       }
     ],
     "images": [
@@ -8366,35 +8366,35 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "price": 198,
     "sku": "freewell-6x-telephoto-lens-with-17mm-mount-for-freewell-17mm-mount-iphone-cases",
     "stockShort": "In stock",
-    "shortDescription": "MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers.",
-    "description": "The Freewell 6x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers. Protects your phone.",
+    "shortDescription": "Mobile lens from Freewell. Wide, tele, macro or anamorphic looks.",
+    "description": "The Freewell 6x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a mobile lens from Freewell. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras.",
     "metaTitle": "Freewell 6x Telephoto Lens with 17mm Mount for Freewell…",
-    "metaDescription": "MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers. The Freewell 6x Telephoto Lens with 17mm Mount for Freewell 17mm…",
+    "metaDescription": "Mobile lens from Freewell. Wide, tele, macro or anamorphic looks. The Freewell 6x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a…",
     "content": [
       {
         "h2": "Freewell 6x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases Overview",
-        "body": "The Freewell 6x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers. Protects your phone."
+        "body": "The Freewell 6x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a mobile lens from Freewell. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "MagSafe Compatible",
-            "body": "Works with magnetic mounts and chargers."
+            "h3": "Creative Perspectives",
+            "body": "Wide, tele, macro or anamorphic looks."
           },
           {
-            "h3": "Protection",
-            "body": "Protects your phone."
+            "h3": "High-Quality Glass",
+            "body": "Sharp optics for phone cameras."
           },
           {
-            "h3": "Mount Ready",
-            "body": "Connects to compatible mounts."
+            "h3": "Mount System",
+            "body": "Attaches with a compatible case or mount."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For everyday carry and mobile shooting."
+        "body": "For mobile photographers and filmmakers."
       }
     ],
     "images": [
@@ -8503,35 +8503,35 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "price": 174,
     "sku": "freewell-1-33x-gold-anamorphic-lens-with-17mm-mount-for-freewell-17mm-mount-iphone-cases",
     "stockShort": "In stock",
-    "shortDescription": "MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers.",
-    "description": "The Freewell 1.33x Gold Anamorphic Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers. Protects your phone.",
+    "shortDescription": "Mobile lens from Freewell. Wide, tele, macro or anamorphic looks.",
+    "description": "The Freewell 1.33x Gold Anamorphic Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a mobile lens from Freewell. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras.",
     "metaTitle": "Freewell 1.33x Gold Anamorphic Lens with 17mm Mount for…",
-    "metaDescription": "MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers. The Freewell 1.33x Gold Anamorphic Lens with 17mm Mount for…",
+    "metaDescription": "Mobile lens from Freewell. Wide, tele, macro or anamorphic looks. The Freewell 1.33x Gold Anamorphic Lens with 17mm Mount for Freewell 17mm Mount iPhone…",
     "content": [
       {
         "h2": "Freewell 1.33x Gold Anamorphic Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases Overview",
-        "body": "The Freewell 1.33x Gold Anamorphic Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers. Protects your phone."
+        "body": "The Freewell 1.33x Gold Anamorphic Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a mobile lens from Freewell. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "MagSafe Compatible",
-            "body": "Works with magnetic mounts and chargers."
+            "h3": "Creative Perspectives",
+            "body": "Wide, tele, macro or anamorphic looks."
           },
           {
-            "h3": "Protection",
-            "body": "Protects your phone."
+            "h3": "High-Quality Glass",
+            "body": "Sharp optics for phone cameras."
           },
           {
-            "h3": "Mount Ready",
-            "body": "Connects to compatible mounts."
+            "h3": "Mount System",
+            "body": "Attaches with a compatible case or mount."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For everyday carry and mobile shooting."
+        "body": "For mobile photographers and filmmakers."
       }
     ],
     "images": [
@@ -8547,35 +8547,35 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "price": 174,
     "sku": "freewell-1-7x-telephoto-lens-with-17mm-mount-for-freewell-17mm-mount-iphone-cases",
     "stockShort": "In stock",
-    "shortDescription": "MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers.",
-    "description": "The Freewell 1.7x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers. Protects your phone.",
+    "shortDescription": "Mobile lens from Freewell. Wide, tele, macro or anamorphic looks.",
+    "description": "The Freewell 1.7x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a mobile lens from Freewell. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras.",
     "metaTitle": "Freewell 1.7x Telephoto Lens with 17mm Mount for Freewell…",
-    "metaDescription": "MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers. The Freewell 1.7x Telephoto Lens with 17mm Mount for Freewell 17mm…",
+    "metaDescription": "Mobile lens from Freewell. Wide, tele, macro or anamorphic looks. The Freewell 1.7x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a…",
     "content": [
       {
         "h2": "Freewell 1.7x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases Overview",
-        "body": "The Freewell 1.7x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a MagSafe phone case and accessory from Freewell. Works with magnetic mounts and chargers. Protects your phone."
+        "body": "The Freewell 1.7x Telephoto Lens with 17mm Mount for Freewell 17mm Mount iPhone Cases is a mobile lens from Freewell. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "MagSafe Compatible",
-            "body": "Works with magnetic mounts and chargers."
+            "h3": "Creative Perspectives",
+            "body": "Wide, tele, macro or anamorphic looks."
           },
           {
-            "h3": "Protection",
-            "body": "Protects your phone."
+            "h3": "High-Quality Glass",
+            "body": "Sharp optics for phone cameras."
           },
           {
-            "h3": "Mount Ready",
-            "body": "Connects to compatible mounts."
+            "h3": "Mount System",
+            "body": "Attaches with a compatible case or mount."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For everyday carry and mobile shooting."
+        "body": "For mobile photographers and filmmakers."
       }
     ],
     "images": [
@@ -8729,35 +8729,35 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "price": 172,
     "sku": "smallrig-1-55x-anamorphic-lens-for-mobile-phone-t-mount-3578b",
     "stockShort": "In stock",
-    "shortDescription": "Smartphone rig from SmallRig. Holds your phone firmly.",
-    "description": "The SmallRig 1.55x Anamorphic Lens for Mobile Phone (T-mount) 3578B is a smartphone rig from SmallRig. Holds your phone firmly. Add lights, mics and handles.",
+    "shortDescription": "Mobile lens from SmallRig. Wide, tele, macro or anamorphic looks.",
+    "description": "The SmallRig 1.55x Anamorphic Lens for Mobile Phone (T-mount) 3578B is a mobile lens from SmallRig. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras.",
     "metaTitle": "SmallRig 1.55x Anamorphic Lens for Mobile Phone (T-mount)…",
-    "metaDescription": "Smartphone rig from SmallRig. Holds your phone firmly. The SmallRig 1.55x Anamorphic Lens for Mobile Phone (T-mount) 3578B is a smartphone rig from…",
+    "metaDescription": "Mobile lens from SmallRig. Wide, tele, macro or anamorphic looks. The SmallRig 1.55x Anamorphic Lens for Mobile Phone (T-mount) 3578B is a mobile lens from…",
     "content": [
       {
         "h2": "SmallRig 1.55x Anamorphic Lens for Mobile Phone (T-mount) 3578B Overview",
-        "body": "The SmallRig 1.55x Anamorphic Lens for Mobile Phone (T-mount) 3578B is a smartphone rig from SmallRig. Holds your phone firmly. Add lights, mics and handles."
+        "body": "The SmallRig 1.55x Anamorphic Lens for Mobile Phone (T-mount) 3578B is a mobile lens from SmallRig. Wide, tele, macro or anamorphic looks. Sharp optics for phone cameras."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Secure Phone Mounting",
-            "body": "Holds your phone firmly."
+            "h3": "Creative Perspectives",
+            "body": "Wide, tele, macro or anamorphic looks."
           },
           {
-            "h3": "Accessory Mounting",
-            "body": "Add lights, mics and handles."
+            "h3": "High-Quality Glass",
+            "body": "Sharp optics for phone cameras."
           },
           {
-            "h3": "Better Handling",
-            "body": "Steadier shooting."
+            "h3": "Mount System",
+            "body": "Attaches with a compatible case or mount."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For mobile filmmakers and creators."
+        "body": "For mobile photographers and filmmakers."
       }
     ],
     "images": [
@@ -9096,35 +9096,35 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "price": 103,
     "sku": "polarpro-vnd-3-5-filter-for-iphone-15-series-litechaser-pro-15-cases",
     "stockShort": "In stock",
-    "shortDescription": "MagSafe phone case and accessory from Polar Pro. Works with magnetic mounts and chargers.",
-    "description": "The PolarPro VND 3-5 Filter for iPhone 15 Series LiteChaser Pro 15 Cases is a MagSafe phone case and accessory from Polar Pro. Works with magnetic mounts and chargers. Protects your phone.",
+    "shortDescription": "Mobile camera filter from Polar Pro. Shape light for better video.",
+    "description": "The PolarPro VND 3-5 Filter for iPhone 15 Series LiteChaser Pro 15 Cases is a mobile camera filter from Polar Pro. Shape light for better video. Fits supported mounts or cases.",
     "metaTitle": "PolarPro VND 3-5 Filter for iPhone 15 Series LiteChaser…",
-    "metaDescription": "MagSafe phone case and accessory from Polar Pro. Works with magnetic mounts and chargers. The PolarPro VND 3-5 Filter for iPhone 15 Series LiteChaser Pro 15…",
+    "metaDescription": "Mobile camera filter from Polar Pro. Shape light for better video. The PolarPro VND 3-5 Filter for iPhone 15 Series LiteChaser Pro 15 Cases is a mobile…",
     "content": [
       {
         "h2": "PolarPro VND 3-5 Filter for iPhone 15 Series LiteChaser Pro 15 Cases Overview",
-        "body": "The PolarPro VND 3-5 Filter for iPhone 15 Series LiteChaser Pro 15 Cases is a MagSafe phone case and accessory from Polar Pro. Works with magnetic mounts and chargers. Protects your phone."
+        "body": "The PolarPro VND 3-5 Filter for iPhone 15 Series LiteChaser Pro 15 Cases is a mobile camera filter from Polar Pro. Shape light for better video. Fits supported mounts or cases."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "MagSafe Compatible",
-            "body": "Works with magnetic mounts and chargers."
+            "h3": "Exposure Control",
+            "body": "Shape light for better video."
           },
           {
-            "h3": "Protection",
-            "body": "Protects your phone."
+            "h3": "Quick Attach",
+            "body": "Fits supported mounts or cases."
           },
           {
-            "h3": "Mount Ready",
-            "body": "Connects to compatible mounts."
+            "h3": "Quality Glass",
+            "body": "Clear, neutral optics."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For everyday carry and mobile shooting."
+        "body": "For mobile filmmakers."
       }
     ],
     "images": [

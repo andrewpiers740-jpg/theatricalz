@@ -7906,29 +7906,29 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 2361,
     "sku": "ecoflow-delta-2-max-smart-extra-battery",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Ecoflow. Run devices and gear off-grid.",
-    "description": "The EcoFlow DELTA 2 Max Smart Extra Battery is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit.",
+    "description": "The EcoFlow DELTA 2 Max Smart Extra Battery is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name.",
     "metaTitle": "EcoFlow DELTA 2 Max Smart Extra Battery",
-    "metaDescription": "Portable power station from Ecoflow. Run devices and gear off-grid. The EcoFlow DELTA 2 Max Smart Extra Battery is a portable power station from Ecoflow.…",
+    "metaDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. The EcoFlow DELTA 2 Max Smart Extra Battery is an extra battery from Ecoflow. Adds…",
     "content": [
       {
         "h2": "EcoFlow DELTA 2 Max Smart Extra Battery Overview",
-        "body": "The EcoFlow DELTA 2 Max Smart Extra Battery is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The EcoFlow DELTA 2 Max Smart Extra Battery is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Longer Run Time",
+            "body": "Adds run time to a compatible EcoFlow unit."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Fit as Listed",
+            "body": "Made for the model listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
@@ -7998,29 +7998,29 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 4273,
     "sku": "ecoflow-delta-pro-3-extra-battery-with-4096wh-341ah-12v-power-capacity",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Ecoflow. Run devices and gear off-grid.",
-    "description": "The EcoFlow Delta Pro 3 Extra Battery with 4096Wh (341Ah@12V) Power Capacity is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit.",
+    "description": "The EcoFlow Delta Pro 3 Extra Battery with 4096Wh (341Ah@12V) Power Capacity is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name.",
     "metaTitle": "EcoFlow Delta Pro 3 Extra Battery with 4096Wh (341Ah@12V)…",
-    "metaDescription": "Portable power station from Ecoflow. Run devices and gear off-grid. The EcoFlow Delta Pro 3 Extra Battery with 4096Wh (341Ah@12V) Power Capacity is a…",
+    "metaDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. The EcoFlow Delta Pro 3 Extra Battery with 4096Wh (341Ah@12V) Power Capacity is an…",
     "content": [
       {
         "h2": "EcoFlow Delta Pro 3 Extra Battery with 4096Wh (341Ah@12V) Power Capacity Overview",
-        "body": "The EcoFlow Delta Pro 3 Extra Battery with 4096Wh (341Ah@12V) Power Capacity is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The EcoFlow Delta Pro 3 Extra Battery with 4096Wh (341Ah@12V) Power Capacity is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Longer Run Time",
+            "body": "Adds run time to a compatible EcoFlow unit."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Fit as Listed",
+            "body": "Made for the model listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
@@ -8592,29 +8592,29 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 1328,
     "sku": "ecoflow-extra-lithium-battery-pack-for-delta-3-power-station-with-1024wh-85ah-12v-power-capacity",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Ecoflow. Run devices and gear off-grid.",
-    "description": "The EcoFlow Extra Lithium Battery Pack for Delta 3 Power Station with 1024Wh (85Ah@12V) Power Capacity is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit.",
+    "description": "The EcoFlow Extra Lithium Battery Pack for Delta 3 Power Station with 1024Wh (85Ah@12V) Power Capacity is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name.",
     "metaTitle": "EcoFlow Extra Lithium Battery Pack for Delta 3 Power…",
-    "metaDescription": "Portable power station from Ecoflow. Run devices and gear off-grid. The EcoFlow Extra Lithium Battery Pack for Delta 3 Power Station with 1024Wh (85Ah@12V)…",
+    "metaDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. The EcoFlow Extra Lithium Battery Pack for Delta 3 Power Station with 1024Wh…",
     "content": [
       {
         "h2": "EcoFlow Extra Lithium Battery Pack for Delta 3 Power Station with 1024Wh (85Ah@12V) Power Capacity Overview",
-        "body": "The EcoFlow Extra Lithium Battery Pack for Delta 3 Power Station with 1024Wh (85Ah@12V) Power Capacity is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The EcoFlow Extra Lithium Battery Pack for Delta 3 Power Station with 1024Wh (85Ah@12V) Power Capacity is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Longer Run Time",
+            "body": "Adds run time to a compatible EcoFlow unit."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Fit as Listed",
+            "body": "Made for the model listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
@@ -8680,35 +8680,35 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 1233,
     "sku": "ecoflow-wave-3-battery",
     "stockShort": "In stock",
-    "shortDescription": "Multi-tool from Ecoflow. Pliers, blades and drivers in one.",
-    "description": "The EcoFlow Wave 3 Battery is a multi-tool from Ecoflow. Pliers, blades and drivers in one. Built to last.",
+    "shortDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit.",
+    "description": "The EcoFlow Wave 3 Battery is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name.",
     "metaTitle": "EcoFlow Wave 3 Battery",
-    "metaDescription": "Multi-tool from Ecoflow. Pliers, blades and drivers in one. The EcoFlow Wave 3 Battery is a multi-tool from Ecoflow. Pliers, blades and drivers in one.…",
+    "metaDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. The EcoFlow Wave 3 Battery is an extra battery from Ecoflow. Adds run time to a…",
     "content": [
       {
         "h2": "EcoFlow Wave 3 Battery Overview",
-        "body": "The EcoFlow Wave 3 Battery is a multi-tool from Ecoflow. Pliers, blades and drivers in one. Built to last."
+        "body": "The EcoFlow Wave 3 Battery is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multiple Tools",
-            "body": "Pliers, blades and drivers in one."
+            "h3": "Longer Run Time",
+            "body": "Adds run time to a compatible EcoFlow unit."
           },
           {
-            "h3": "Durable Steel",
-            "body": "Built to last."
+            "h3": "Fit as Listed",
+            "body": "Made for the model listed in the product name."
           },
           {
-            "h3": "Pocketable",
-            "body": "Easy to carry."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For camping, trades, set work and everyday carry."
+        "body": "For camping, location shoots and backup power."
       }
     ],
     "images": [
@@ -8726,35 +8726,35 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 1233,
     "sku": "ecoflow-glacier-classic-fridge-45l",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Ecoflow. Run devices and gear off-grid.",
-    "description": "The EcoFlow Glacier Classic Fridge-45L is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Portable fridge from Ecoflow. Keeps food and drinks cold away from home.",
+    "description": "The EcoFlow Glacier Classic Fridge-45L is a portable fridge from Ecoflow. Keeps food and drinks cold away from home. Capacity in litres as listed in the product name.",
     "metaTitle": "EcoFlow Glacier Classic Fridge-45L",
-    "metaDescription": "Portable power station from Ecoflow. Run devices and gear off-grid. The EcoFlow Glacier Classic Fridge-45L is a portable power station from Ecoflow. Run…",
+    "metaDescription": "Portable fridge from Ecoflow. Keeps food and drinks cold away from home. The EcoFlow Glacier Classic Fridge-45L is a portable fridge from Ecoflow. Keeps…",
     "content": [
       {
         "h2": "EcoFlow Glacier Classic Fridge-45L Overview",
-        "body": "The EcoFlow Glacier Classic Fridge-45L is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The EcoFlow Glacier Classic Fridge-45L is a portable fridge from Ecoflow. Keeps food and drinks cold away from home. Capacity in litres as listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Cold on the Go",
+            "body": "Keeps food and drinks cold away from home."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Size as Listed",
+            "body": "Capacity in litres as listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For camping, location shoots and backup power."
+        "body": "For camping, road trips and location shoots."
       }
     ],
     "images": [
@@ -8818,35 +8818,35 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 995,
     "sku": "ecoflow-glacier-classic-fridge-35l",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Ecoflow. Run devices and gear off-grid.",
-    "description": "The EcoFlow Glacier Classic Fridge-35L is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Portable fridge from Ecoflow. Keeps food and drinks cold away from home.",
+    "description": "The EcoFlow Glacier Classic Fridge-35L is a portable fridge from Ecoflow. Keeps food and drinks cold away from home. Capacity in litres as listed in the product name.",
     "metaTitle": "EcoFlow Glacier Classic Fridge-35L",
-    "metaDescription": "Portable power station from Ecoflow. Run devices and gear off-grid. The EcoFlow Glacier Classic Fridge-35L is a portable power station from Ecoflow. Run…",
+    "metaDescription": "Portable fridge from Ecoflow. Keeps food and drinks cold away from home. The EcoFlow Glacier Classic Fridge-35L is a portable fridge from Ecoflow. Keeps…",
     "content": [
       {
         "h2": "EcoFlow Glacier Classic Fridge-35L Overview",
-        "body": "The EcoFlow Glacier Classic Fridge-35L is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The EcoFlow Glacier Classic Fridge-35L is a portable fridge from Ecoflow. Keeps food and drinks cold away from home. Capacity in litres as listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Cold on the Go",
+            "body": "Keeps food and drinks cold away from home."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Size as Listed",
+            "body": "Capacity in litres as listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For camping, location shoots and backup power."
+        "body": "For camping, road trips and location shoots."
       }
     ],
     "images": [
@@ -9225,35 +9225,35 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 531,
     "sku": "core-swx-pole-clamp-caddy-for-renegade-xl-mav-batt",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Core SWX. Run devices and gear off-grid.",
-    "description": "The Core SWX Power Station Caddy for Renegade, Renegade XL & Maverick Block Batteries is a portable power station from Core SWX. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Battery mounting caddy from Core SWX. Mounts a compatible block battery on a stand or cart.",
+    "description": "The Core SWX Power Station Caddy for Renegade, Renegade XL & Maverick Block Batteries is a battery mounting caddy from Core SWX. Mounts a compatible block battery on a stand or cart. Fits the Core SWX batteries listed in the product name.",
     "metaTitle": "Core SWX Power Station Caddy for Renegade, Renegade XL &…",
-    "metaDescription": "Portable power station from Core SWX. Run devices and gear off-grid. The Core SWX Power Station Caddy for Renegade, Renegade XL & Maverick Block Batteries…",
+    "metaDescription": "Battery mounting caddy from Core SWX. Mounts a compatible block battery on a stand or cart. The Core SWX Power Station Caddy for Renegade, Renegade XL &…",
     "content": [
       {
         "h2": "Core SWX Power Station Caddy for Renegade, Renegade XL & Maverick Block Batteries Overview",
-        "body": "The Core SWX Power Station Caddy for Renegade, Renegade XL & Maverick Block Batteries is a portable power station from Core SWX. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The Core SWX Power Station Caddy for Renegade, Renegade XL & Maverick Block Batteries is a battery mounting caddy from Core SWX. Mounts a compatible block battery on a stand or cart. Fits the Core SWX batteries listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Tidy Mounting",
+            "body": "Mounts a compatible block battery on a stand or cart."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Fit as Listed",
+            "body": "Fits the Core SWX batteries listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For camping, location shoots and backup power."
+        "body": "For film crews and location shoots."
       }
     ],
     "images": [
@@ -9271,29 +9271,29 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 520,
     "sku": "ecoflow-eb600-extra-lithium-battery-pack-for-river-3-plus-and-river-3-max-plus-with-572wh-47ah-12v-power-capacity",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Ecoflow. Run devices and gear off-grid.",
-    "description": "The EcoFlow EB600 Extra Lithium Battery Pack for River 3 Plus & River 3 Max Plus with 572Wh (47Ah@12V) Power Capacity is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit.",
+    "description": "The EcoFlow EB600 Extra Lithium Battery Pack for River 3 Plus & River 3 Max Plus with 572Wh (47Ah@12V) Power Capacity is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name.",
     "metaTitle": "EcoFlow EB600 Extra Lithium Battery Pack for River 3 Plus…",
-    "metaDescription": "Portable power station from Ecoflow. Run devices and gear off-grid. The EcoFlow EB600 Extra Lithium Battery Pack for River 3 Plus & River 3 Max Plus with…",
+    "metaDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. The EcoFlow EB600 Extra Lithium Battery Pack for River 3 Plus & River 3 Max Plus…",
     "content": [
       {
         "h2": "EcoFlow EB600 Extra Lithium Battery Pack for River 3 Plus & River 3 Max Plus with 572Wh (47Ah@12V) Power Capacity Overview",
-        "body": "The EcoFlow EB600 Extra Lithium Battery Pack for River 3 Plus & River 3 Max Plus with 572Wh (47Ah@12V) Power Capacity is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The EcoFlow EB600 Extra Lithium Battery Pack for River 3 Plus & River 3 Max Plus with 572Wh (47Ah@12V) Power Capacity is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Longer Run Time",
+            "body": "Adds run time to a compatible EcoFlow unit."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Fit as Listed",
+            "body": "Made for the model listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
@@ -9359,29 +9359,29 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 425,
     "sku": "ecoflow-plug-in-battery-for-glacier-with-24ah-12v-with-usb-c-input-output-port",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Ecoflow. Run devices and gear off-grid.",
-    "description": "The Ecoflow Plug-In Battery for Glacier with 24Ah@12V with USB-C Input/Output Port is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit.",
+    "description": "The Ecoflow Plug-In Battery for Glacier with 24Ah@12V with USB-C Input/Output Port is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name.",
     "metaTitle": "Ecoflow Plug-In Battery for Glacier with 24Ah@12V with…",
-    "metaDescription": "Portable power station from Ecoflow. Run devices and gear off-grid. The Ecoflow Plug-In Battery for Glacier with 24Ah@12V with USB-C Input/Output Port is a…",
+    "metaDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. The Ecoflow Plug-In Battery for Glacier with 24Ah@12V with USB-C Input/Output Port…",
     "content": [
       {
         "h2": "Ecoflow Plug-In Battery for Glacier with 24Ah@12V with USB-C Input/Output Port Overview",
-        "body": "The Ecoflow Plug-In Battery for Glacier with 24Ah@12V with USB-C Input/Output Port is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The Ecoflow Plug-In Battery for Glacier with 24Ah@12V with USB-C Input/Output Port is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Longer Run Time",
+            "body": "Adds run time to a compatible EcoFlow unit."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Fit as Listed",
+            "body": "Made for the model listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
@@ -9494,29 +9494,29 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 330,
     "sku": "ecoflow-eb300-extra-lithium-battery-pack-for-river-3-plus-and-river-3-max-with-286wh-23ah-12v-power-capacity",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Ecoflow. Run devices and gear off-grid.",
-    "description": "The EcoFlow EB300 Extra Lithium Battery Pack for River 3 Plus & River 3 Max with 286Wh (23Ah@12V) Power Capacity is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit.",
+    "description": "The EcoFlow EB300 Extra Lithium Battery Pack for River 3 Plus & River 3 Max with 286Wh (23Ah@12V) Power Capacity is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name.",
     "metaTitle": "EcoFlow EB300 Extra Lithium Battery Pack for River 3 Plus…",
-    "metaDescription": "Portable power station from Ecoflow. Run devices and gear off-grid. The EcoFlow EB300 Extra Lithium Battery Pack for River 3 Plus & River 3 Max with 286Wh…",
+    "metaDescription": "Extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. The EcoFlow EB300 Extra Lithium Battery Pack for River 3 Plus & River 3 Max with…",
     "content": [
       {
         "h2": "EcoFlow EB300 Extra Lithium Battery Pack for River 3 Plus & River 3 Max with 286Wh (23Ah@12V) Power Capacity Overview",
-        "body": "The EcoFlow EB300 Extra Lithium Battery Pack for River 3 Plus & River 3 Max with 286Wh (23Ah@12V) Power Capacity is a portable power station from Ecoflow. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The EcoFlow EB300 Extra Lithium Battery Pack for River 3 Plus & River 3 Max with 286Wh (23Ah@12V) Power Capacity is an extra battery from Ecoflow. Adds run time to a compatible EcoFlow unit. Made for the model listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Longer Run Time",
+            "body": "Adds run time to a compatible EcoFlow unit."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Fit as Listed",
+            "body": "Made for the model listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
@@ -9586,35 +9586,35 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 272,
     "sku": "jupio-solarpower60-solar-panel",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Jupio. Run devices and gear off-grid.",
-    "description": "The Jupio SolarPower60 Solar Panel is a portable power station from Jupio. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Portable solar panel from Jupio. Charges devices from sunlight.",
+    "description": "The Jupio SolarPower60 Solar Panel is a portable solar panel from Jupio. Charges devices from sunlight. Useful when mains power is out of reach.",
     "metaTitle": "Jupio SolarPower60 Solar Panel",
-    "metaDescription": "Portable power station from Jupio. Run devices and gear off-grid. The Jupio SolarPower60 Solar Panel is a portable power station from Jupio. Run devices and…",
+    "metaDescription": "Portable solar panel from Jupio. Charges devices from sunlight. The Jupio SolarPower60 Solar Panel is a portable solar panel from Jupio. Charges devices…",
     "content": [
       {
         "h2": "Jupio SolarPower60 Solar Panel Overview",
-        "body": "The Jupio SolarPower60 Solar Panel is a portable power station from Jupio. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The Jupio SolarPower60 Solar Panel is a portable solar panel from Jupio. Charges devices from sunlight. Useful when mains power is out of reach."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Solar Charging",
+            "body": "Charges devices from sunlight."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Off-Grid Use",
+            "body": "Useful when mains power is out of reach."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For camping, location shoots and backup power."
+        "body": "For camping, hiking and location shoots."
       }
     ],
     "images": [
@@ -9632,35 +9632,35 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 271,
     "sku": "carbo20-usbc-fast-charge-powerbank",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Nitecore. Run devices and gear off-grid.",
-    "description": "The Nitecore Carbo 20 20,000mAh 65W Waterproof USB-C Power Bank is a portable power station from Nitecore. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Power bank from Nitecore. Recharges phones, cameras and other USB devices.",
+    "description": "The Nitecore Carbo 20 20,000mAh 65W Waterproof USB-C Power Bank is a power bank from Nitecore. Recharges phones, cameras and other USB devices. Capacity as listed in the product name.",
     "metaTitle": "Nitecore Carbo 20 20,000mAh 65W Waterproof USB-C Power Bank",
-    "metaDescription": "Portable power station from Nitecore. Run devices and gear off-grid. The Nitecore Carbo 20 20,000mAh 65W Waterproof USB-C Power Bank is a portable power…",
+    "metaDescription": "Power bank from Nitecore. Recharges phones, cameras and other USB devices. The Nitecore Carbo 20 20,000mAh 65W Waterproof USB-C Power Bank is a power bank…",
     "content": [
       {
         "h2": "Nitecore Carbo 20 20,000mAh 65W Waterproof USB-C Power Bank Overview",
-        "body": "The Nitecore Carbo 20 20,000mAh 65W Waterproof USB-C Power Bank is a portable power station from Nitecore. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The Nitecore Carbo 20 20,000mAh 65W Waterproof USB-C Power Bank is a power bank from Nitecore. Recharges phones, cameras and other USB devices. Capacity as listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Charge Anywhere",
+            "body": "Recharges phones, cameras and other USB devices."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Capacity as Listed",
+            "body": "Capacity as listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For camping, location shoots and backup power."
+        "body": "For travel, hiking and location shoots."
       }
     ],
     "images": [
@@ -9722,35 +9722,35 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 226,
     "sku": "nitecore-summit-20000-low-temperature-power-bank-20000mah",
     "stockShort": "In stock",
-    "shortDescription": "Portable power station from Nitecore. Run devices and gear off-grid.",
-    "description": "The NITECORE Summit 20000 Power Bank, 20,000mAh for Low Temperature is a portable power station from Nitecore. Run devices and gear off-grid. Charge cameras, laptops and lights.",
+    "shortDescription": "Power bank from Nitecore. Recharges phones, cameras and other USB devices.",
+    "description": "The NITECORE Summit 20000 Power Bank, 20,000mAh for Low Temperature is a power bank from Nitecore. Recharges phones, cameras and other USB devices. Capacity as listed in the product name.",
     "metaTitle": "NITECORE Summit 20000 Power Bank, 20,000mAh for Low…",
-    "metaDescription": "Portable power station from Nitecore. Run devices and gear off-grid. The NITECORE Summit 20000 Power Bank, 20,000mAh for Low Temperature is a portable power…",
+    "metaDescription": "Power bank from Nitecore. Recharges phones, cameras and other USB devices. The NITECORE Summit 20000 Power Bank, 20,000mAh for Low Temperature is a power…",
     "content": [
       {
         "h2": "NITECORE Summit 20000 Power Bank, 20,000mAh for Low Temperature Overview",
-        "body": "The NITECORE Summit 20000 Power Bank, 20,000mAh for Low Temperature is a portable power station from Nitecore. Run devices and gear off-grid. Charge cameras, laptops and lights."
+        "body": "The NITECORE Summit 20000 Power Bank, 20,000mAh for Low Temperature is a power bank from Nitecore. Recharges phones, cameras and other USB devices. Capacity as listed in the product name."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Portable Power",
-            "body": "Run devices and gear off-grid."
+            "h3": "Charge Anywhere",
+            "body": "Recharges phones, cameras and other USB devices."
           },
           {
-            "h3": "Multiple Outputs",
-            "body": "Charge cameras, laptops and lights."
+            "h3": "Capacity as Listed",
+            "body": "Capacity as listed in the product name."
           },
           {
-            "h3": "Expandable",
-            "body": "Add batteries or solar on supported models."
+            "h3": "Local Support",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For camping, location shoots and backup power."
+        "body": "For travel, hiking and location shoots."
       }
     ],
     "images": [

@@ -1356,30 +1356,30 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
   "name": "ZGCINE USB-C PD to NP-F L-Series Dummy Battery Cable (60cm)",
   "brand": "ZGCINE",
   "category": "cables-connectors",
-  "subcategory": "Video Cables",
+  "subcategory": "Power & Data Cables",
   "price": 33,
   "sku": "zgcine-usb-c-pd-to-np-f-l-series-dummy-battery-cable-60cm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video cable from ZGCINE. Reliable video connection. 60cm length.",
-  "description": "The ZGCINE USB-C PD to NP-F L-Series Dummy Battery Cable (60cm) is a video cable from ZGCINE. Reliable video connection. Length as listed in the product name. Key details from the model name: 60cm length.",
+  "shortDescription": "Power cable from ZGCINE. Connects batteries and devices. 60cm length.",
+  "description": "The ZGCINE USB-C PD to NP-F L-Series Dummy Battery Cable (60cm) is a power cable from ZGCINE. Connects batteries and devices. Connectors as listed in the product name. Key details from the model name: 60cm length.",
   "metaTitle": "ZGCINE USB-C PD to NP-F L-Series Dummy Battery Cable (60cm)",
-  "metaDescription": "Video cable from ZGCINE. Reliable video connection. 60cm length. The ZGCINE USB-C PD to NP-F L-Series Dummy Battery Cable (60cm) is a video cable from…",
+  "metaDescription": "Power cable from ZGCINE. Connects batteries and devices. 60cm length. The ZGCINE USB-C PD to NP-F L-Series Dummy Battery Cable (60cm) is a power cable from…",
   "content": [
    {
     "h2": "ZGCINE USB-C PD to NP-F L-Series Dummy Battery Cable Overview",
-    "body": "The ZGCINE USB-C PD to NP-F L-Series Dummy Battery Cable (60cm) is a video cable from ZGCINE. Reliable video connection. Length as listed in the product name. Key details from the model name: 60cm length."
+    "body": "The ZGCINE USB-C PD to NP-F L-Series Dummy Battery Cable (60cm) is a power cable from ZGCINE. Connects batteries and devices. Connectors as listed in the product name. Key details from the model name: 60cm length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clean Signal",
-      "body": "Reliable video connection."
+      "h3": "Reliable Power",
+      "body": "Connects batteries and devices."
      },
      {
-      "h3": "Length as Listed",
-      "body": "Length as listed in the product name."
+      "h3": "Fit as Listed",
+      "body": "Connectors as listed in the product name."
      },
      {
       "h3": "Pro Build",
@@ -1389,7 +1389,7 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and AV installs."
+    "body": "For film crews."
    }
   ],
   "images": [
@@ -2931,30 +2931,30 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
   "name": "ZGCINE USB-C PD to NP-FZ100 Dummy Battery Cable (60cm)",
   "brand": "ZGCINE",
   "category": "cables-connectors",
-  "subcategory": "Video Cables",
+  "subcategory": "Power & Data Cables",
   "price": 57,
   "sku": "zgcine-usb-c-pd-to-np-fz100-dummy-battery-cable-60cm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video cable from ZGCINE. Reliable video connection. 60cm length.",
-  "description": "The ZGCINE USB-C PD to NP-FZ100 Dummy Battery Cable (60cm) is a video cable from ZGCINE. Reliable video connection. Length as listed in the product name. Key details from the model name: 60cm length.",
+  "shortDescription": "Power cable from ZGCINE. Connects batteries and devices. 60cm length.",
+  "description": "The ZGCINE USB-C PD to NP-FZ100 Dummy Battery Cable (60cm) is a power cable from ZGCINE. Connects batteries and devices. Connectors as listed in the product name. Key details from the model name: 60cm length.",
   "metaTitle": "ZGCINE USB-C PD to NP-FZ100 Dummy Battery Cable (60cm)",
-  "metaDescription": "Video cable from ZGCINE. Reliable video connection. 60cm length. The ZGCINE USB-C PD to NP-FZ100 Dummy Battery Cable (60cm) is a video cable from ZGCINE.…",
+  "metaDescription": "Power cable from ZGCINE. Connects batteries and devices. 60cm length. The ZGCINE USB-C PD to NP-FZ100 Dummy Battery Cable (60cm) is a power cable from…",
   "content": [
    {
     "h2": "ZGCINE USB-C PD to NP-FZ100 Dummy Battery Cable Overview",
-    "body": "The ZGCINE USB-C PD to NP-FZ100 Dummy Battery Cable (60cm) is a video cable from ZGCINE. Reliable video connection. Length as listed in the product name. Key details from the model name: 60cm length."
+    "body": "The ZGCINE USB-C PD to NP-FZ100 Dummy Battery Cable (60cm) is a power cable from ZGCINE. Connects batteries and devices. Connectors as listed in the product name. Key details from the model name: 60cm length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clean Signal",
-      "body": "Reliable video connection."
+      "h3": "Reliable Power",
+      "body": "Connects batteries and devices."
      },
      {
-      "h3": "Length as Listed",
-      "body": "Length as listed in the product name."
+      "h3": "Fit as Listed",
+      "body": "Connectors as listed in the product name."
      },
      {
       "h3": "Pro Build",
@@ -2964,7 +2964,7 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and AV installs."
+    "body": "For film crews."
    }
   ],
   "images": [
@@ -2976,30 +2976,30 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
   "name": "ZGCINE USB-C PD to 2-Pin Power Cable for BMPCC 6K/4K (60cm)",
   "brand": "ZGCINE",
   "category": "cables-connectors",
-  "subcategory": "Video Cables",
+  "subcategory": "Power & Data Cables",
   "price": 37,
   "sku": "zgcine-usb-c-pd-to-2-pin-power-cable-for-bmpcc-6k-4k-60cm",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video cable from ZGCINE. Reliable video connection. 60cm length.",
-  "description": "The ZGCINE USB-C PD to 2-Pin Power Cable for BMPCC 6K/4K (60cm) is a video cable from ZGCINE. Reliable video connection. Length as listed in the product name. Key details from the model name: 60cm length.",
+  "shortDescription": "Power cable from ZGCINE. Connects batteries and devices. 60cm length.",
+  "description": "The ZGCINE USB-C PD to 2-Pin Power Cable for BMPCC 6K/4K (60cm) is a power cable from ZGCINE. Connects batteries and devices. Connectors as listed in the product name. Key details from the model name: 60cm length.",
   "metaTitle": "ZGCINE USB-C PD to 2-Pin Power Cable for BMPCC 6K/4K (60cm)",
-  "metaDescription": "Video cable from ZGCINE. Reliable video connection. 60cm length. The ZGCINE USB-C PD to 2-Pin Power Cable for BMPCC 6K/4K (60cm) is a video cable from…",
+  "metaDescription": "Power cable from ZGCINE. Connects batteries and devices. 60cm length. The ZGCINE USB-C PD to 2-Pin Power Cable for BMPCC 6K/4K (60cm) is a power cable from…",
   "content": [
    {
     "h2": "ZGCINE USB-C PD to 2-Pin Power Cable for BMPCC 6K/4K Overview",
-    "body": "The ZGCINE USB-C PD to 2-Pin Power Cable for BMPCC 6K/4K (60cm) is a video cable from ZGCINE. Reliable video connection. Length as listed in the product name. Key details from the model name: 60cm length."
+    "body": "The ZGCINE USB-C PD to 2-Pin Power Cable for BMPCC 6K/4K (60cm) is a power cable from ZGCINE. Connects batteries and devices. Connectors as listed in the product name. Key details from the model name: 60cm length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clean Signal",
-      "body": "Reliable video connection."
+      "h3": "Reliable Power",
+      "body": "Connects batteries and devices."
      },
      {
-      "h3": "Length as Listed",
-      "body": "Length as listed in the product name."
+      "h3": "Fit as Listed",
+      "body": "Connectors as listed in the product name."
      },
      {
       "h3": "Pro Build",
@@ -3009,7 +3009,7 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and AV installs."
+    "body": "For film crews."
    }
   ],
   "images": [
@@ -5586,30 +5586,30 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
   "name": "SmallRig 3266 USB-C to D-Tap Cable",
   "brand": "SmallRig",
   "category": "cables-connectors",
-  "subcategory": "Video Cables",
+  "subcategory": "Power & Data Cables",
   "price": 54,
   "sku": "smallrig-3266-usb-c-to-d-tap-cable",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video cable from SmallRig. Reliable video connection.",
-  "description": "The SmallRig 3266 USB-C to D-Tap Cable is a video cable from SmallRig. Reliable video connection. Length as listed in the product name.",
+  "shortDescription": "Power cable from SmallRig. Connects batteries and devices.",
+  "description": "The SmallRig 3266 USB-C to D-Tap Cable is a power cable from SmallRig. Connects batteries and devices. Connectors as listed in the product name.",
   "metaTitle": "SmallRig 3266 USB-C to D-Tap Cable",
-  "metaDescription": "Video cable from SmallRig. Reliable video connection. The SmallRig 3266 USB-C to D-Tap Cable is a video cable from SmallRig. Reliable video connection.…",
+  "metaDescription": "Power cable from SmallRig. Connects batteries and devices. The SmallRig 3266 USB-C to D-Tap Cable is a power cable from SmallRig. Connects batteries and…",
   "content": [
    {
     "h2": "SmallRig 3266 USB-C to D-Tap Cable Overview",
-    "body": "The SmallRig 3266 USB-C to D-Tap Cable is a video cable from SmallRig. Reliable video connection. Length as listed in the product name."
+    "body": "The SmallRig 3266 USB-C to D-Tap Cable is a power cable from SmallRig. Connects batteries and devices. Connectors as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clean Signal",
-      "body": "Reliable video connection."
+      "h3": "Reliable Power",
+      "body": "Connects batteries and devices."
      },
      {
-      "h3": "Length as Listed",
-      "body": "Length as listed in the product name."
+      "h3": "Fit as Listed",
+      "body": "Connectors as listed in the product name."
      },
      {
       "h3": "Pro Build",
@@ -5619,7 +5619,7 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and AV installs."
+    "body": "For film crews."
    }
   ],
   "images": [
@@ -5630,41 +5630,41 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
   "slug": "tilta-nucleus-autofocus-adapter-and-dual-nano-ii-motor-kit",
   "name": "Tilta Nucleus Autofocus Adapter & Dual Nano II Motor Kit",
   "brand": "Tilta",
-  "category": "cables-connectors",
-  "subcategory": "Adapters & Connectors",
+  "category": "video",
+  "subcategory": "Rigs & Wireless Video",
   "price": 1022,
   "sku": "tilta-nucleus-autofocus-adapter-dual-nano-ii-motor-kit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Adapter from Tilta. Bridges different connectors and mounts.",
-  "description": "The Tilta Nucleus Autofocus Adapter & Dual Nano II Motor Kit is an adapter from Tilta. Bridges different connectors and mounts. Connections as listed in the product name.",
+  "shortDescription": "Production accessory from Tilta. Supports a professional video workflow.",
+  "description": "The Tilta Nucleus Autofocus Adapter & Dual Nano II Motor Kit is a production accessory from Tilta. Supports a professional video workflow. Designed for the system listed in the name.",
   "metaTitle": "Tilta Nucleus Autofocus Adapter & Dual Nano II Motor Kit",
-  "metaDescription": "Adapter from Tilta. Bridges different connectors and mounts. The Tilta Nucleus Autofocus Adapter & Dual Nano II Motor Kit is an adapter from Tilta. Bridges…",
+  "metaDescription": "Production accessory from Tilta. Supports a professional video workflow. The Tilta Nucleus Autofocus Adapter & Dual Nano II Motor Kit is a production…",
   "content": [
    {
     "h2": "Tilta Nucleus Autofocus Adapter & Dual Nano II Motor Kit Overview",
-    "body": "The Tilta Nucleus Autofocus Adapter & Dual Nano II Motor Kit is an adapter from Tilta. Bridges different connectors and mounts. Connections as listed in the product name."
+    "body": "The Tilta Nucleus Autofocus Adapter & Dual Nano II Motor Kit is a production accessory from Tilta. Supports a professional video workflow. Designed for the system listed in the name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Connect Anything",
-      "body": "Bridges different connectors and mounts."
+      "h3": "Production Ready",
+      "body": "Supports a professional video workflow."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Connections as listed in the product name."
+      "body": "Designed for the system listed in the name."
      },
      {
-      "h3": "Compact",
-      "body": "Small enough to keep in any kit."
+      "h3": "Reliable",
+      "body": "Built for working crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For crews and engineers."
+    "body": "For film, broadcast and live production."
    }
   ],
   "images": [
@@ -5901,30 +5901,30 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
   "name": "Panasonic USB-C AC Power Adapter and Cable for Select Cameras",
   "brand": "Panasonic",
   "category": "cables-connectors",
-  "subcategory": "Video Cables",
+  "subcategory": "Power & Data Cables",
   "price": 170,
   "sku": "panasonic-usb-c-ac-power-adapter-and-cable-for-select-cameras",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video cable from Panasonic. Reliable video connection.",
-  "description": "The Panasonic USB-C AC Power Adapter and Cable for Select Cameras is a video cable from Panasonic. Reliable video connection. Length as listed in the product name.",
+  "shortDescription": "Power cable from Panasonic. Connects batteries and devices.",
+  "description": "The Panasonic USB-C AC Power Adapter and Cable for Select Cameras is a power cable from Panasonic. Connects batteries and devices. Connectors as listed in the product name.",
   "metaTitle": "Panasonic USB-C AC Power Adapter and Cable for Select…",
-  "metaDescription": "Video cable from Panasonic. Reliable video connection. The Panasonic USB-C AC Power Adapter and Cable for Select Cameras is a video cable from Panasonic.…",
+  "metaDescription": "Power cable from Panasonic. Connects batteries and devices. The Panasonic USB-C AC Power Adapter and Cable for Select Cameras is a power cable from…",
   "content": [
    {
     "h2": "Panasonic USB-C AC Power Adapter and Cable for Select Cameras Overview",
-    "body": "The Panasonic USB-C AC Power Adapter and Cable for Select Cameras is a video cable from Panasonic. Reliable video connection. Length as listed in the product name."
+    "body": "The Panasonic USB-C AC Power Adapter and Cable for Select Cameras is a power cable from Panasonic. Connects batteries and devices. Connectors as listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clean Signal",
-      "body": "Reliable video connection."
+      "h3": "Reliable Power",
+      "body": "Connects batteries and devices."
      },
      {
-      "h3": "Length as Listed",
-      "body": "Length as listed in the product name."
+      "h3": "Fit as Listed",
+      "body": "Connectors as listed in the product name."
      },
      {
       "h3": "Pro Build",
@@ -5934,7 +5934,7 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and AV installs."
+    "body": "For film crews."
    }
   ],
   "images": [
@@ -6306,30 +6306,30 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
   "name": "DigitalFoto USB-C PD to NP-FW50 Dummy Battery Coiled Power Cable (1m)",
   "brand": "DigitalFoto",
   "category": "cables-connectors",
-  "subcategory": "Video Cables",
+  "subcategory": "Power & Data Cables",
   "price": 37,
   "sku": "digitalfoto-usb-c-pd-to-np-fw50-dummy-battery-coiled-power-cable-1m",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Video cable from DigitalFoto. Reliable video connection. 1m length.",
-  "description": "The DigitalFoto USB-C PD to NP-FW50 Dummy Battery Coiled Power Cable (1m) is a video cable from DigitalFoto. Reliable video connection. Length as listed in the product name. Key details from the model name: 1m length.",
+  "shortDescription": "Power cable from DigitalFoto. Connects batteries and devices. 1m length.",
+  "description": "The DigitalFoto USB-C PD to NP-FW50 Dummy Battery Coiled Power Cable (1m) is a power cable from DigitalFoto. Connects batteries and devices. Connectors as listed in the product name. Key details from the model name: 1m length.",
   "metaTitle": "DigitalFoto USB-C PD to NP-FW50 Dummy Battery Coiled Power…",
-  "metaDescription": "Video cable from DigitalFoto. Reliable video connection. 1m length. The DigitalFoto USB-C PD to NP-FW50 Dummy Battery Coiled Power Cable (1m) is a video…",
+  "metaDescription": "Power cable from DigitalFoto. Connects batteries and devices. 1m length. The DigitalFoto USB-C PD to NP-FW50 Dummy Battery Coiled Power Cable (1m) is a…",
   "content": [
    {
     "h2": "DigitalFoto USB-C PD to NP-FW50 Dummy Battery Coiled Power Cable Overview",
-    "body": "The DigitalFoto USB-C PD to NP-FW50 Dummy Battery Coiled Power Cable (1m) is a video cable from DigitalFoto. Reliable video connection. Length as listed in the product name. Key details from the model name: 1m length."
+    "body": "The DigitalFoto USB-C PD to NP-FW50 Dummy Battery Coiled Power Cable (1m) is a power cable from DigitalFoto. Connects batteries and devices. Connectors as listed in the product name. Key details from the model name: 1m length."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Clean Signal",
-      "body": "Reliable video connection."
+      "h3": "Reliable Power",
+      "body": "Connects batteries and devices."
      },
      {
-      "h3": "Length as Listed",
-      "body": "Length as listed in the product name."
+      "h3": "Fit as Listed",
+      "body": "Connectors as listed in the product name."
      },
      {
       "h3": "Pro Build",
@@ -6339,7 +6339,7 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film, broadcast and AV installs."
+    "body": "For film crews."
    }
   ],
   "images": [
@@ -6755,41 +6755,41 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
   "slug": "maha-powerex-mh-c401fs-100-min-cool-charger-with-car-adapter",
   "name": "Maha Powerex MH-C401FS 100 Min Cool Charger with Car Adapter",
   "brand": "Maha Powerex",
-  "category": "cables-connectors",
-  "subcategory": "Adapters & Connectors",
+  "category": "video",
+  "subcategory": "Batteries & Power",
   "price": 61,
   "sku": "maha-powerex-mh-c401fs-100-min-cool-charger-with-car-adapter",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Adapter from Maha Powerex. Bridges different connectors and mounts.",
-  "description": "The Maha Powerex MH-C401FS 100 Min Cool Charger with Car Adapter is an adapter from Maha Powerex. Bridges different connectors and mounts. Connections as listed in the product name.",
+  "shortDescription": "Battery and power product from Maha Powerex. Powers cameras, lights or monitors on location.",
+  "description": "The Maha Powerex MH-C401FS 100 Min Cool Charger with Car Adapter is a battery and power product from Maha Powerex. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
   "metaTitle": "Maha Powerex MH-C401FS 100 Min Cool Charger with Car Adapter",
-  "metaDescription": "Adapter from Maha Powerex. Bridges different connectors and mounts. The Maha Powerex MH-C401FS 100 Min Cool Charger with Car Adapter is an adapter from Maha…",
+  "metaDescription": "Battery and power product from Maha Powerex. Powers cameras, lights or monitors on location. The Maha Powerex MH-C401FS 100 Min Cool Charger with Car…",
   "content": [
    {
     "h2": "Maha Powerex MH-C401FS 100 Min Cool Charger with Car Adapter Overview",
-    "body": "The Maha Powerex MH-C401FS 100 Min Cool Charger with Car Adapter is an adapter from Maha Powerex. Bridges different connectors and mounts. Connections as listed in the product name."
+    "body": "The Maha Powerex MH-C401FS 100 Min Cool Charger with Car Adapter is a battery and power product from Maha Powerex. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Connect Anything",
-      "body": "Bridges different connectors and mounts."
+      "h3": "Keep Shooting",
+      "body": "Powers cameras, lights or monitors on location."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Connections as listed in the product name."
+      "body": "Designed for the mount or device listed in the product name."
      },
      {
-      "h3": "Compact",
-      "body": "Small enough to keep in any kit."
+      "h3": "Reliable",
+      "body": "Built for professional crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For crews and engineers."
+    "body": "For film crews, photographers and content creators."
    }
   ],
   "images": [

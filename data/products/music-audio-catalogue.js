@@ -1284,7 +1284,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Sony F112 ENG Microphone",
     "brand": "Sony",
     "category": "music-audio",
-    "subcategory": "Studio Condenser & Ribbon Mics",
+    "subcategory": "Shotgun, Camera & Lavalier Mics",
     "price": 186,
     "sku": "sony-f112-eng-microphone",
     "stockShort": "In stock",
@@ -2063,39 +2063,39 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Zoom VRH-8 Ambisonic Microphone Capsule for H8 Recorder",
     "brand": "Zoom",
     "category": "music-audio",
-    "subcategory": "Wireless Systems",
+    "subcategory": "Studio Condenser & Ribbon Mics",
     "price": 267,
     "sku": "zoom-vrh-8-ambisonic-microphone-capsule-for-h8-recorder",
     "stockShort": "In stock",
-    "shortDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models.",
-    "description": "The Zoom VRH-8 Ambisonic Microphone Capsule for H8 is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered.",
+    "shortDescription": "Condenser microphone from Zoom. Captures nuance in vocals and instruments.",
+    "description": "The Zoom VRH-8 Ambisonic Microphone Capsule for H8 is a condenser microphone from Zoom. Captures nuance in vocals and instruments. Low self-noise for recording.",
     "metaTitle": "Zoom VRH-8 Ambisonic Microphone Capsule for H8 Recorder",
-    "metaDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models. The Zoom VRH-8 Ambisonic Microphone Capsule for H8 is a portable…",
+    "metaDescription": "Condenser microphone from Zoom. Captures nuance in vocals and instruments. The Zoom VRH-8 Ambisonic Microphone Capsule for H8 is a condenser microphone from…",
     "content": [
       {
         "h2": "Zoom VRH-8 Ambisonic Microphone Capsule for H8 Recorder Overview",
-        "body": "The Zoom VRH-8 Ambisonic Microphone Capsule for H8 is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered."
+        "body": "The Zoom VRH-8 Ambisonic Microphone Capsule for H8 is a condenser microphone from Zoom. Captures nuance in vocals and instruments. Low self-noise for recording."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multitrack Recording",
-            "body": "Record several sources at once on supported models."
+            "h3": "Detailed Sound",
+            "body": "Captures nuance in vocals and instruments."
           },
           {
-            "h3": "Field Ready",
-            "body": "Portable and battery powered."
+            "h3": "Studio Performance",
+            "body": "Low self-noise for recording."
           },
           {
-            "h3": "High-Resolution Audio",
-            "body": "Professional-quality files for post-production."
+            "h3": "Versatile Use",
+            "body": "Vocals, voice-over and instruments."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For film sound, podcasts, music and field recording."
+        "body": "For home studios, voice-over, podcasts and music recording."
       }
     ],
     "images": [
@@ -4999,35 +4999,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 281,
     "sku": "zoom-f2-ultracompact-portable-field-recorder-with-lavalier-microphone",
     "stockShort": "In stock",
-    "shortDescription": "Lavalier microphone from Zoom. Clips onto clothing and hides easily.",
-    "description": "The Zoom F2 Ultracompact Portable Field Recorder with Lavalier Microphone is a lavalier microphone from Zoom. Clips onto clothing and hides easily. Tuned for natural voice pickup.",
+    "shortDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models.",
+    "description": "The Zoom F2 Ultracompact Portable Field Recorder with Lavalier Microphone is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered.",
     "metaTitle": "Zoom F2 Ultracompact Portable Field Recorder with Lavalier…",
-    "metaDescription": "Lavalier microphone from Zoom. Clips onto clothing and hides easily. The Zoom F2 Ultracompact Portable Field Recorder with Lavalier Microphone is a lavalier…",
+    "metaDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models. The Zoom F2 Ultracompact Portable Field Recorder with Lavalier…",
     "content": [
       {
         "h2": "Zoom F2 Ultracompact Portable Field Recorder with Lavalier Microphone Overview",
-        "body": "The Zoom F2 Ultracompact Portable Field Recorder with Lavalier Microphone is a lavalier microphone from Zoom. Clips onto clothing and hides easily. Tuned for natural voice pickup."
+        "body": "The Zoom F2 Ultracompact Portable Field Recorder with Lavalier Microphone is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Discreet Size",
-            "body": "Clips onto clothing and hides easily."
+            "h3": "Multitrack Recording",
+            "body": "Record several sources at once on supported models."
           },
           {
-            "h3": "Clear Speech",
-            "body": "Tuned for natural voice pickup."
+            "h3": "Field Ready",
+            "body": "Portable and battery powered."
           },
           {
-            "h3": "Wireless Ready",
-            "body": "Pairs with bodypacks and recorders, depending on connector."
+            "h3": "High-Resolution Audio",
+            "body": "Professional-quality files for post-production."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For interviews, presenters, theatre and video production."
+        "body": "For film sound, podcasts, music and field recording."
       }
     ],
     "images": [
@@ -5643,35 +5643,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 266,
     "sku": "zoom-h2essential-multi-mic-handy-recorder",
     "stockShort": "In stock",
-    "shortDescription": "Wireless microphone system from Zoom. Record without cables between talent and camera.",
-    "description": "The Zoom H2essential Multi-Mic 32-Bit Float Handy Recorder is a wireless microphone system from Zoom. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
+    "shortDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models.",
+    "description": "The Zoom H2essential Multi-Mic 32-Bit Float Handy Recorder is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered.",
     "metaTitle": "ZOOM H2Essential Multi-Mic Handy Recorder",
-    "metaDescription": "Wireless microphone system from Zoom. Record without cables between talent and camera. The Zoom H2essential Multi-Mic 32-Bit Float Handy Recorder is a…",
+    "metaDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models. The Zoom H2essential Multi-Mic 32-Bit Float Handy Recorder is a…",
     "content": [
       {
         "h2": "ZOOM H2Essential Multi-Mic Handy Recorder Overview",
-        "body": "The Zoom H2essential Multi-Mic 32-Bit Float Handy Recorder is a wireless microphone system from Zoom. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
+        "body": "The Zoom H2essential Multi-Mic 32-Bit Float Handy Recorder is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Wireless Freedom",
-            "body": "Record without cables between talent and camera."
+            "h3": "Multitrack Recording",
+            "body": "Record several sources at once on supported models."
           },
           {
-            "h3": "Reliable Link",
-            "body": "Stable digital or UHF transmission, depending on model."
+            "h3": "Field Ready",
+            "body": "Portable and battery powered."
           },
           {
-            "h3": "Compact Units",
-            "body": "Small transmitters that clip on easily."
+            "h3": "High-Resolution Audio",
+            "body": "Professional-quality files for post-production."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For interviews, vlogging, corporate video, events and broadcast."
+        "body": "For film sound, podcasts, music and field recording."
       }
     ],
     "images": [
@@ -5689,35 +5689,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 259,
     "sku": "zoom-f1-lp-2-input-2-track-portable-field-recorder-with-lavalier-microphone",
     "stockShort": "In stock",
-    "shortDescription": "Lavalier microphone from Zoom. Clips onto clothing and hides easily.",
-    "description": "The Zoom F1-LP 2-Input / 2-Track Portable Field Recorder with Lavalier Microphone is a lavalier microphone from Zoom. Clips onto clothing and hides easily. Tuned for natural voice pickup.",
+    "shortDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models.",
+    "description": "The Zoom F1-LP 2-Input / 2-Track Portable Field Recorder with Lavalier Microphone is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered.",
     "metaTitle": "Zoom F1-LP 2-Input / 2-Track Portable Field Recorder with…",
-    "metaDescription": "Lavalier microphone from Zoom. Clips onto clothing and hides easily. The Zoom F1-LP 2-Input / 2-Track Portable Field Recorder with Lavalier Microphone is a…",
+    "metaDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models. The Zoom F1-LP 2-Input / 2-Track Portable Field Recorder with…",
     "content": [
       {
         "h2": "Zoom F1-LP 2-Input / 2-Track Portable Field Recorder with Lavalier Microphone Overview",
-        "body": "The Zoom F1-LP 2-Input / 2-Track Portable Field Recorder with Lavalier Microphone is a lavalier microphone from Zoom. Clips onto clothing and hides easily. Tuned for natural voice pickup."
+        "body": "The Zoom F1-LP 2-Input / 2-Track Portable Field Recorder with Lavalier Microphone is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Discreet Size",
-            "body": "Clips onto clothing and hides easily."
+            "h3": "Multitrack Recording",
+            "body": "Record several sources at once on supported models."
           },
           {
-            "h3": "Clear Speech",
-            "body": "Tuned for natural voice pickup."
+            "h3": "Field Ready",
+            "body": "Portable and battery powered."
           },
           {
-            "h3": "Wireless Ready",
-            "body": "Pairs with bodypacks and recorders, depending on connector."
+            "h3": "High-Resolution Audio",
+            "body": "Professional-quality files for post-production."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For interviews, presenters, theatre and video production."
+        "body": "For film sound, podcasts, music and field recording."
       }
     ],
     "images": [
@@ -6650,35 +6650,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 462,
     "sku": "roland-go-mixer-studio",
     "stockShort": "In stock",
-    "shortDescription": "Wireless microphone system from Roland. Record without cables between talent and camera.",
-    "description": "The Roland GO:MIXER STUDIO is a wireless microphone system from Roland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
+    "shortDescription": "Audio mixer and production console from Roland. Mix microphones and sources together.",
+    "description": "The Roland GO:MIXER STUDIO is an audio mixer and production console from Roland. Mix microphones and sources together. Record or send audio to a computer, depending on model.",
     "metaTitle": "Roland GO:MIXER STUDIO",
-    "metaDescription": "Wireless microphone system from Roland. Record without cables between talent and camera. The Roland GO:MIXER STUDIO is a wireless microphone system from…",
+    "metaDescription": "Audio mixer and production console from Roland. Mix microphones and sources together. The Roland GO:MIXER STUDIO is an audio mixer and production console…",
     "content": [
       {
         "h2": "Roland GO:MIXER STUDIO Overview",
-        "body": "The Roland GO:MIXER STUDIO is a wireless microphone system from Roland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
+        "body": "The Roland GO:MIXER STUDIO is an audio mixer and production console from Roland. Mix microphones and sources together. Record or send audio to a computer, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Wireless Freedom",
-            "body": "Record without cables between talent and camera."
+            "h3": "Multiple Inputs",
+            "body": "Mix microphones and sources together."
           },
           {
-            "h3": "Reliable Link",
-            "body": "Stable digital or UHF transmission, depending on model."
+            "h3": "Recording and Streaming",
+            "body": "Record or send audio to a computer, depending on model."
           },
           {
-            "h3": "Compact Units",
-            "body": "Small transmitters that clip on easily."
+            "h3": "Hands-On Control",
+            "body": "Physical faders and controls."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For interviews, vlogging, corporate video, events and broadcast."
+        "body": "For podcasts, live sound, streaming and studios."
       }
     ],
     "images": [
@@ -6742,35 +6742,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 263,
     "sku": "roland-go-mixer-pro-x-audio-mixer-for-smartphones",
     "stockShort": "In stock",
-    "shortDescription": "Wireless microphone system from Roland. Record without cables between talent and camera.",
-    "description": "The Roland GO:MIXER PRO-X is a wireless microphone system from Roland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
+    "shortDescription": "Audio mixer and production console from Roland. Mix microphones and sources together.",
+    "description": "The Roland GO:MIXER PRO-X is an audio mixer and production console from Roland. Mix microphones and sources together. Record or send audio to a computer, depending on model.",
     "metaTitle": "Roland GO:MIXER PRO-X Audio Mixer for Smartphones",
-    "metaDescription": "Wireless microphone system from Roland. Record without cables between talent and camera. The Roland GO:MIXER PRO-X is a wireless microphone system from…",
+    "metaDescription": "Audio mixer and production console from Roland. Mix microphones and sources together. The Roland GO:MIXER PRO-X is an audio mixer and production console…",
     "content": [
       {
         "h2": "Roland GO:MIXER PRO-X Audio Mixer for Smartphones Overview",
-        "body": "The Roland GO:MIXER PRO-X is a wireless microphone system from Roland. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
+        "body": "The Roland GO:MIXER PRO-X is an audio mixer and production console from Roland. Mix microphones and sources together. Record or send audio to a computer, depending on model."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Wireless Freedom",
-            "body": "Record without cables between talent and camera."
+            "h3": "Multiple Inputs",
+            "body": "Mix microphones and sources together."
           },
           {
-            "h3": "Reliable Link",
-            "body": "Stable digital or UHF transmission, depending on model."
+            "h3": "Recording and Streaming",
+            "body": "Record or send audio to a computer, depending on model."
           },
           {
-            "h3": "Compact Units",
-            "body": "Small transmitters that clip on easily."
+            "h3": "Hands-On Control",
+            "body": "Physical faders and controls."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For interviews, vlogging, corporate video, events and broadcast."
+        "body": "For podcasts, live sound, streaming and studios."
       }
     ],
     "images": [
@@ -7109,35 +7109,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 379,
     "sku": "zoom-f2-bt-ultracompact-bluetooth-enabled-portable-field-recorder-with-lavalier-microphone",
     "stockShort": "In stock",
-    "shortDescription": "Lavalier microphone from Zoom. Clips onto clothing and hides easily.",
-    "description": "The Zoom F2-BT Ultracompact Bluetooth-Enabled Portable Field Recorder with Lavalier Microphone is a lavalier microphone from Zoom. Clips onto clothing and hides easily. Tuned for natural voice pickup.",
+    "shortDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models.",
+    "description": "The Zoom F2-BT Ultracompact Bluetooth-Enabled Portable Field Recorder with Lavalier Microphone is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered.",
     "metaTitle": "Zoom F2-BT Ultracompact Bluetooth-Enabled Portable Field…",
-    "metaDescription": "Lavalier microphone from Zoom. Clips onto clothing and hides easily. The Zoom F2-BT Ultracompact Bluetooth-Enabled Portable Field Recorder with Lavalier…",
+    "metaDescription": "Portable audio recorder from Zoom. Record several sources at once on supported models. The Zoom F2-BT Ultracompact Bluetooth-Enabled Portable Field Recorder…",
     "content": [
       {
         "h2": "Zoom F2-BT Ultracompact Bluetooth-Enabled Portable Field Recorder with Lavalier Microphone Overview",
-        "body": "The Zoom F2-BT Ultracompact Bluetooth-Enabled Portable Field Recorder with Lavalier Microphone is a lavalier microphone from Zoom. Clips onto clothing and hides easily. Tuned for natural voice pickup."
+        "body": "The Zoom F2-BT Ultracompact Bluetooth-Enabled Portable Field Recorder with Lavalier Microphone is a portable audio recorder from Zoom. Record several sources at once on supported models. Portable and battery powered."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Discreet Size",
-            "body": "Clips onto clothing and hides easily."
+            "h3": "Multitrack Recording",
+            "body": "Record several sources at once on supported models."
           },
           {
-            "h3": "Clear Speech",
-            "body": "Tuned for natural voice pickup."
+            "h3": "Field Ready",
+            "body": "Portable and battery powered."
           },
           {
-            "h3": "Wireless Ready",
-            "body": "Pairs with bodypacks and recorders, depending on connector."
+            "h3": "High-Resolution Audio",
+            "body": "Professional-quality files for post-production."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For interviews, presenters, theatre and video production."
+        "body": "For film sound, podcasts, music and field recording."
       }
     ],
     "images": [
@@ -8206,7 +8206,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "PreSonus Eris Studio 8 Powered 8\" 140W Studio Monitor with EBM Waveguide (Single)",
     "brand": "Presonus",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 353,
     "sku": "presonus-eris-studio-8-powered-8-140w-studio-monitor-with-ebm-waveguide-single",
     "stockShort": "In stock",
@@ -8297,7 +8297,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Yamaha HS7 Powered Studio Monitor (Single, White)",
     "brand": "Yamaha",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 328,
     "sku": "yamaha-hs7-powered-studio-monitor-single-white",
     "stockShort": "In stock",
@@ -8347,35 +8347,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 324,
     "sku": "shure-aonic-40-wireless-headphones-premium-noise-cancelling-black",
     "stockShort": "In stock",
-    "shortDescription": "Wireless microphone system from Shure. Record without cables between talent and camera.",
-    "description": "The Shure AONIC 40 - Wireless Active Noise Cancelling Over-Ear Headphones - Black is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
+    "shortDescription": "Pair of headphones from Shure. Hear the detail for recording and mixing.",
+    "description": "The Shure AONIC 40 - Wireless Active Noise Cancelling Over-Ear Headphones - Black is a pair of headphones from Shure. Hear the detail for recording and mixing. Designed for long sessions.",
     "metaTitle": "Shure AONIC 40 - Wireless Active Noise Cancelling Over-Ear…",
-    "metaDescription": "Wireless microphone system from Shure. Record without cables between talent and camera. The Shure AONIC 40 - Wireless Active Noise Cancelling Over-Ear…",
+    "metaDescription": "Pair of headphones from Shure. Hear the detail for recording and mixing. The Shure AONIC 40 - Wireless Active Noise Cancelling Over-Ear Headphones - Black…",
     "content": [
       {
         "h2": "Shure AONIC 40 - Wireless Active Noise Cancelling Over-Ear Headphones - Black Overview",
-        "body": "The Shure AONIC 40 - Wireless Active Noise Cancelling Over-Ear Headphones - Black is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
+        "body": "The Shure AONIC 40 - Wireless Active Noise Cancelling Over-Ear Headphones - Black is a pair of headphones from Shure. Hear the detail for recording and mixing. Designed for long sessions."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Wireless Freedom",
-            "body": "Record without cables between talent and camera."
+            "h3": "Detailed Monitoring",
+            "body": "Hear the detail for recording and mixing."
           },
           {
-            "h3": "Reliable Link",
-            "body": "Stable digital or UHF transmission, depending on model."
+            "h3": "Comfortable Fit",
+            "body": "Designed for long sessions."
           },
           {
-            "h3": "Compact Units",
-            "body": "Small transmitters that clip on easily."
+            "h3": "Durable",
+            "body": "Built for daily use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For interviews, vlogging, corporate video, events and broadcast."
+        "body": "For recording, mixing, DJing and listening."
       }
     ],
     "images": [
@@ -8435,7 +8435,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Yamaha HS5 Powered Studio Monitor (Single, White)",
     "brand": "Yamaha",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 262,
     "sku": "yamaha-hs5-powered-studio-monitor-single-white",
     "stockShort": "In stock",
@@ -8525,7 +8525,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "PreSonus Eris Studio 5 Compact 5\" 80W Studio Monitor with EBM Waveguide (Single)",
     "brand": "Presonus",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 241,
     "sku": "presonus-eris-studio-5-compact-5-80w-studio-monitor-with-ebm-waveguide-single",
     "stockShort": "In stock",
@@ -8661,7 +8661,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "PreSonus Eris Studio 4 Powered 4\" 50W Studio Monitor with EBM Waveguide (Single)",
     "brand": "Presonus",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 205,
     "sku": "presonus-eris-studio-4-powered-4-50w-studio-monitor-with-ebm-waveguide-single",
     "stockShort": "In stock",
@@ -8710,35 +8710,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 169,
     "sku": "sony-mdr7506-pro-monitor-headphones",
     "stockShort": "In stock",
-    "shortDescription": "Portable audio recorder from Sony. Record several sources at once on supported models.",
-    "description": "The Sony MDR-7506 Headphones is a portable audio recorder from Sony. Record several sources at once on supported models. Portable and battery powered.",
+    "shortDescription": "Pair of headphones from Sony. Hear the detail for recording and mixing.",
+    "description": "The Sony MDR-7506 Headphones is a pair of headphones from Sony. Hear the detail for recording and mixing. Designed for long sessions.",
     "metaTitle": "Sony MDR-7506 Professional Monitoring Headphones",
-    "metaDescription": "Portable audio recorder from Sony. Record several sources at once on supported models. The Sony MDR-7506 Headphones is a portable audio recorder from Sony.…",
+    "metaDescription": "Pair of headphones from Sony. Hear the detail for recording and mixing. The Sony MDR-7506 Headphones is a pair of headphones from Sony. Hear the detail for…",
     "content": [
       {
         "h2": "Sony MDR-7506 Professional Monitoring Headphones Overview",
-        "body": "The Sony MDR-7506 Headphones is a portable audio recorder from Sony. Record several sources at once on supported models. Portable and battery powered."
+        "body": "The Sony MDR-7506 Headphones is a pair of headphones from Sony. Hear the detail for recording and mixing. Designed for long sessions."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multitrack Recording",
-            "body": "Record several sources at once on supported models."
+            "h3": "Detailed Monitoring",
+            "body": "Hear the detail for recording and mixing."
           },
           {
-            "h3": "Field Ready",
-            "body": "Portable and battery powered."
+            "h3": "Comfortable Fit",
+            "body": "Designed for long sessions."
           },
           {
-            "h3": "High-Resolution Audio",
-            "body": "Professional-quality files for post-production."
+            "h3": "Durable",
+            "body": "Built for daily use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For film sound, podcasts, music and field recording."
+        "body": "For recording, mixing, DJing and listening."
       }
     ],
     "images": [
@@ -8751,40 +8751,40 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "slug": "sennheiser-ie-100-pro-professional-in-ear-monitors-red",
     "name": "Sennheiser IE 100 PRO Professional In Ear Monitors (Red)",
     "brand": "Sennheiser",
-    "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "category": "dj-live-sound",
+    "subcategory": "In-Ear Monitoring",
     "price": 166,
     "sku": "sennheiser-ie-100-pro-professional-in-ear-monitors-red",
     "stockShort": "In stock",
-    "shortDescription": "Pair of headphones from Sennheiser. Hear detail for recording and editing.",
-    "description": "The Sennheiser IE 100 PRO In-Ear Headphones - Red is a pair of headphones from Sennheiser. Hear detail for recording and editing. Designed for long sessions.",
+    "shortDescription": "In-ear monitoring product from Sennheiser. A clear personal mix on stage.",
+    "description": "The Sennheiser IE 100 PRO In-Ear Headphones - Red is an in-ear monitoring product from Sennheiser. A clear personal mix on stage. Lower stage volume than wedge monitors.",
     "metaTitle": "Sennheiser IE 100 PRO Professional In Ear Monitors (Red)",
-    "metaDescription": "Pair of headphones from Sennheiser. Hear detail for recording and editing. The Sennheiser IE 100 PRO In-Ear Headphones - Red is a pair of headphones from…",
+    "metaDescription": "In-ear monitoring product from Sennheiser. A clear personal mix on stage. The Sennheiser IE 100 PRO In-Ear Headphones - Red is an in-ear monitoring product…",
     "content": [
       {
         "h2": "Sennheiser IE 100 PRO Professional In Ear Monitors Overview",
-        "body": "The Sennheiser IE 100 PRO In-Ear Headphones - Red is a pair of headphones from Sennheiser. Hear detail for recording and editing. Designed for long sessions."
+        "body": "The Sennheiser IE 100 PRO In-Ear Headphones - Red is an in-ear monitoring product from Sennheiser. A clear personal mix on stage. Lower stage volume than wedge monitors."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Detailed Monitoring",
-            "body": "Hear detail for recording and editing."
+            "h3": "Hear Yourself",
+            "body": "A clear personal mix on stage."
           },
           {
-            "h3": "Comfortable Fit",
-            "body": "Designed for long sessions."
+            "h3": "Protect Your Hearing",
+            "body": "Lower stage volume than wedge monitors."
           },
           {
-            "h3": "Durable Build",
-            "body": "Built for daily use."
+            "h3": "Stage Ready",
+            "body": "Backed by local warranty and support."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For recording, editing, monitoring on set and listening."
+        "body": "For singers, musicians and worship teams."
       }
     ],
     "images": [
@@ -8798,7 +8798,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Genelec 8350A SAM Series 8 Inch 350W Active Studio Monitor (Single)",
     "brand": "Genelec",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 3925,
     "sku": "genelec-8350a-sam-series-8-inch-350w-active-studio-monitor-single",
     "stockShort": "In stock",
@@ -8844,7 +8844,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Genelec 8340A SAM Series 6.5 Inch 300W Active Studio Monitor (Single)",
     "brand": "Genelec",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 2626,
     "sku": "genelec-8340a-sam-series-6-5-inch-300w-active-studio-monitor-single",
     "stockShort": "In stock",
@@ -8890,7 +8890,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Genelec 8330A SAM Series 5 Inch 100W Active Studio Monitor (Single)",
     "brand": "Genelec",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 1629,
     "sku": "genelec-8330a-sam-series-5-inch-100w-active-studio-monitor-single",
     "stockShort": "In stock",
@@ -8935,7 +8935,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Genelec 8030C 5 Inch 100W Active Studio Monitor (Single)",
     "brand": "Genelec",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 1246,
     "sku": "genelec-8030c-5-inch-100w-active-studio-monitor-single",
     "stockShort": "In stock",
@@ -8980,7 +8980,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Genelec 8320A SAM Series 4 Inch 100W Active Studio Monitor (Single)",
     "brand": "Genelec",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 1230,
     "sku": "genelec-8320a-sam-series-4-inch-100w-active-studio-monitor-single",
     "stockShort": "In stock",
@@ -9163,7 +9163,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "IK Multimedia iLoud Micro Monitor Pro - Pair",
     "brand": "IK Multimedia",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 909,
     "sku": "ik-iloud-micro-monitors-pro-black-pair-w-arc-mic",
     "stockShort": "In stock",
@@ -9212,35 +9212,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 877,
     "sku": "beyerdynamic-dt1990-pro-mkii-open-back-studio-reference-headphones",
     "stockShort": "In stock",
-    "shortDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections.",
-    "description": "The Beyerdynamic DT 1990 PRO MKII Open-Back Reference Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel.",
+    "shortDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing.",
+    "description": "The Beyerdynamic DT 1990 PRO MKII Open-Back Reference Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions.",
     "metaTitle": "Beyerdynamic DT1990 PRO MKII Open-Back Studio Reference…",
-    "metaDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. The Beyerdynamic DT 1990 PRO MKII Open-Back Reference Headphones is…",
+    "metaDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. The Beyerdynamic DT 1990 PRO MKII Open-Back Reference Headphones is a pair…",
     "content": [
       {
         "h2": "Beyerdynamic DT1990 PRO MKII Open-Back Studio Reference Headphones Overview",
-        "body": "The Beyerdynamic DT 1990 PRO MKII Open-Back Reference Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel."
+        "body": "The Beyerdynamic DT 1990 PRO MKII Open-Back Reference Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Rejects Room Noise",
-            "body": "Focuses on close sources and ignores reflections."
+            "h3": "Detailed Monitoring",
+            "body": "Hear the detail for recording and mixing."
           },
           {
-            "h3": "Rugged Build",
-            "body": "Handles live use and travel."
+            "h3": "Comfortable Fit",
+            "body": "Designed for long sessions."
           },
           {
-            "h3": "Broadcast Tone",
-            "body": "Warm, present voice reproduction."
+            "h3": "Durable",
+            "body": "Built for daily use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasting, broadcast, live vocals and voice-over."
+        "body": "For recording, mixing, DJing and listening."
       }
     ],
     "images": [
@@ -9257,35 +9257,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 877,
     "sku": "beyerdynamic-dt1770-pro-mkii-closed-studio-reference-headphones",
     "stockShort": "In stock",
-    "shortDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections.",
-    "description": "The Beyerdynamic DT 1770 PRO MKII Closed Reference Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel.",
+    "shortDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing.",
+    "description": "The Beyerdynamic DT 1770 PRO MKII Closed Reference Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions.",
     "metaTitle": "Beyerdynamic DT1770 PRO MKII Closed Studio Reference…",
-    "metaDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. The Beyerdynamic DT 1770 PRO MKII Closed Reference Headphones is a…",
+    "metaDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. The Beyerdynamic DT 1770 PRO MKII Closed Reference Headphones is a pair of…",
     "content": [
       {
         "h2": "Beyerdynamic DT1770 PRO MKII Closed Studio Reference Headphones Overview",
-        "body": "The Beyerdynamic DT 1770 PRO MKII Closed Reference Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel."
+        "body": "The Beyerdynamic DT 1770 PRO MKII Closed Reference Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Rejects Room Noise",
-            "body": "Focuses on close sources and ignores reflections."
+            "h3": "Detailed Monitoring",
+            "body": "Hear the detail for recording and mixing."
           },
           {
-            "h3": "Rugged Build",
-            "body": "Handles live use and travel."
+            "h3": "Comfortable Fit",
+            "body": "Designed for long sessions."
           },
           {
-            "h3": "Broadcast Tone",
-            "body": "Warm, present voice reproduction."
+            "h3": "Durable",
+            "body": "Built for daily use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasting, broadcast, live vocals and voice-over."
+        "body": "For recording, mixing, DJing and listening."
       }
     ],
     "images": [
@@ -9299,7 +9299,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Yamaha HS8I 2-Way Bi-Amp Powered Studio Monitor in White",
     "brand": "Yamaha",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 504,
     "sku": "yamaha-hs8i-2-way-bi-amp-powered-studio-monitor-in-white",
     "stockShort": "In stock",
@@ -9344,7 +9344,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "IK Multimedia iLoud Micro Monitor White Special Edition",
     "brand": "IK Multimedia",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 496,
     "sku": "ik-iloud-micro-monitors-white-ultra-compact-studio-monitors-pair",
     "stockShort": "In stock",
@@ -9393,35 +9393,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 460,
     "sku": "shure-aonic-50-wireless-active-noise-cancelling-over-ear-headphones-black",
     "stockShort": "In stock",
-    "shortDescription": "Wireless microphone system from Shure. Record without cables between talent and camera.",
-    "description": "The Shure AONIC 50 - Wireless Active Noise Cancelling Over-Ear Headphones - Black is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
+    "shortDescription": "Pair of headphones from Shure. Hear the detail for recording and mixing.",
+    "description": "The Shure AONIC 50 - Wireless Active Noise Cancelling Over-Ear Headphones - Black is a pair of headphones from Shure. Hear the detail for recording and mixing. Designed for long sessions.",
     "metaTitle": "Shure AONIC 50 - Wireless Active Noise Cancelling Over-Ear…",
-    "metaDescription": "Wireless microphone system from Shure. Record without cables between talent and camera. The Shure AONIC 50 - Wireless Active Noise Cancelling Over-Ear…",
+    "metaDescription": "Pair of headphones from Shure. Hear the detail for recording and mixing. The Shure AONIC 50 - Wireless Active Noise Cancelling Over-Ear Headphones - Black…",
     "content": [
       {
         "h2": "Shure AONIC 50 - Wireless Active Noise Cancelling Over-Ear Headphones - Black Overview",
-        "body": "The Shure AONIC 50 - Wireless Active Noise Cancelling Over-Ear Headphones - Black is a wireless microphone system from Shure. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
+        "body": "The Shure AONIC 50 - Wireless Active Noise Cancelling Over-Ear Headphones - Black is a pair of headphones from Shure. Hear the detail for recording and mixing. Designed for long sessions."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Wireless Freedom",
-            "body": "Record without cables between talent and camera."
+            "h3": "Detailed Monitoring",
+            "body": "Hear the detail for recording and mixing."
           },
           {
-            "h3": "Reliable Link",
-            "body": "Stable digital or UHF transmission, depending on model."
+            "h3": "Comfortable Fit",
+            "body": "Designed for long sessions."
           },
           {
-            "h3": "Compact Units",
-            "body": "Small transmitters that clip on easily."
+            "h3": "Durable",
+            "body": "Built for daily use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For interviews, vlogging, corporate video, events and broadcast."
+        "body": "For recording, mixing, DJing and listening."
       }
     ],
     "images": [
@@ -9439,35 +9439,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 435,
     "sku": "beyerdynamic-dt-700-pro-x-closed-back-studio-headphones",
     "stockShort": "In stock",
-    "shortDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections.",
-    "description": "The Beyerdynamic DT 700 PRO X Closed-Back Studio Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel.",
+    "shortDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing.",
+    "description": "The Beyerdynamic DT 700 PRO X Closed-Back Studio Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions.",
     "metaTitle": "Beyerdynamic DT 700 PRO X Closed-Back Studio Headphones",
-    "metaDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. The Beyerdynamic DT 700 PRO X Closed-Back Studio Headphones is a…",
+    "metaDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. The Beyerdynamic DT 700 PRO X Closed-Back Studio Headphones is a pair of…",
     "content": [
       {
         "h2": "Beyerdynamic DT 700 PRO X Closed-Back Studio Headphones Overview",
-        "body": "The Beyerdynamic DT 700 PRO X Closed-Back Studio Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel."
+        "body": "The Beyerdynamic DT 700 PRO X Closed-Back Studio Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Rejects Room Noise",
-            "body": "Focuses on close sources and ignores reflections."
+            "h3": "Detailed Monitoring",
+            "body": "Hear the detail for recording and mixing."
           },
           {
-            "h3": "Rugged Build",
-            "body": "Handles live use and travel."
+            "h3": "Comfortable Fit",
+            "body": "Designed for long sessions."
           },
           {
-            "h3": "Broadcast Tone",
-            "body": "Warm, present voice reproduction."
+            "h3": "Durable",
+            "body": "Built for daily use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasting, broadcast, live vocals and voice-over."
+        "body": "For recording, mixing, DJing and listening."
       }
     ],
     "images": [
@@ -9527,7 +9527,7 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "name": "Yamaha HS8 Powered Studio Monitor Single in White",
     "brand": "Yamaha",
     "category": "music-audio",
-    "subcategory": "Audio Interfaces",
+    "subcategory": "Studio Monitors & Subwoofers",
     "price": 387,
     "sku": "yamaha-hs8-powered-studio-monitor-single-in-white",
     "stockShort": "In stock",
@@ -9623,35 +9623,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 350,
     "sku": "beyerdynamic-dj-300-pro-x-club-dj-headphones",
     "stockShort": "In stock",
-    "shortDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections.",
-    "description": "The Beyerdynamic DJ 300 PRO X CLUB DJ Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel.",
+    "shortDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing.",
+    "description": "The Beyerdynamic DJ 300 PRO X CLUB DJ Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions.",
     "metaTitle": "Beyerdynamic DJ 300 PRO X CLUB DJ Headphones",
-    "metaDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. The Beyerdynamic DJ 300 PRO X CLUB DJ Headphones is a dynamic…",
+    "metaDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. The Beyerdynamic DJ 300 PRO X CLUB DJ Headphones is a pair of headphones…",
     "content": [
       {
         "h2": "Beyerdynamic DJ 300 PRO X CLUB DJ Headphones Overview",
-        "body": "The Beyerdynamic DJ 300 PRO X CLUB DJ Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel."
+        "body": "The Beyerdynamic DJ 300 PRO X CLUB DJ Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Rejects Room Noise",
-            "body": "Focuses on close sources and ignores reflections."
+            "h3": "Detailed Monitoring",
+            "body": "Hear the detail for recording and mixing."
           },
           {
-            "h3": "Rugged Build",
-            "body": "Handles live use and travel."
+            "h3": "Comfortable Fit",
+            "body": "Designed for long sessions."
           },
           {
-            "h3": "Broadcast Tone",
-            "body": "Warm, present voice reproduction."
+            "h3": "Durable",
+            "body": "Built for daily use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasting, broadcast, live vocals and voice-over."
+        "body": "For recording, mixing, DJing and listening."
       }
     ],
     "images": [
@@ -9760,35 +9760,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 222,
     "sku": "audio-technica-ath-s300bt-wireless-noise-cancelling-over-ear-headphones-black",
     "stockShort": "In stock",
-    "shortDescription": "Wireless microphone system from Audio Technica. Record without cables between talent and camera.",
-    "description": "The Audio-Technica ATH-S300BT Wireless Over-Ear Headphones - Beige is a wireless microphone system from Audio Technica. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model.",
+    "shortDescription": "Pair of headphones from Audio Technica. Hear the detail for recording and mixing.",
+    "description": "The Audio-Technica ATH-S300BT Wireless Over-Ear Headphones - Beige is a pair of headphones from Audio Technica. Hear the detail for recording and mixing. Designed for long sessions.",
     "metaTitle": "Audio-Technica ATH-S300BT Wireless Over-Ear Headphones -…",
-    "metaDescription": "Wireless microphone system from Audio Technica. Record without cables between talent and camera. The Audio-Technica ATH-S300BT Wireless Over-Ear Headphones…",
+    "metaDescription": "Pair of headphones from Audio Technica. Hear the detail for recording and mixing. The Audio-Technica ATH-S300BT Wireless Over-Ear Headphones - Beige is a…",
     "content": [
       {
         "h2": "Audio-Technica ATH-S300BT Wireless Over-Ear Headphones - Beige Overview",
-        "body": "The Audio-Technica ATH-S300BT Wireless Over-Ear Headphones - Beige is a wireless microphone system from Audio Technica. Record without cables between talent and camera. Stable digital or UHF transmission, depending on model."
+        "body": "The Audio-Technica ATH-S300BT Wireless Over-Ear Headphones - Beige is a pair of headphones from Audio Technica. Hear the detail for recording and mixing. Designed for long sessions."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Wireless Freedom",
-            "body": "Record without cables between talent and camera."
+            "h3": "Detailed Monitoring",
+            "body": "Hear the detail for recording and mixing."
           },
           {
-            "h3": "Reliable Link",
-            "body": "Stable digital or UHF transmission, depending on model."
+            "h3": "Comfortable Fit",
+            "body": "Designed for long sessions."
           },
           {
-            "h3": "Compact Units",
-            "body": "Small transmitters that clip on easily."
+            "h3": "Durable",
+            "body": "Built for daily use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For interviews, vlogging, corporate video, events and broadcast."
+        "body": "For recording, mixing, DJing and listening."
       }
     ],
     "images": [
@@ -9806,35 +9806,35 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "price": 166,
     "sku": "beyerdynamic-dt-270-pro-closed-back-over-ear-headphones",
     "stockShort": "In stock",
-    "shortDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections.",
-    "description": "The Beyerdynamic DT 270 PRO Compact Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel.",
+    "shortDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing.",
+    "description": "The Beyerdynamic DT 270 PRO Compact Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions.",
     "metaTitle": "Beyerdynamic DT 270 PRO Closed-Back, Over-Ear Headphones",
-    "metaDescription": "Dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. The Beyerdynamic DT 270 PRO Compact Headphones is a dynamic…",
+    "metaDescription": "Pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. The Beyerdynamic DT 270 PRO Compact Headphones is a pair of headphones from…",
     "content": [
       {
         "h2": "Beyerdynamic DT 270 PRO Closed-Back, Over-Ear Headphones Overview",
-        "body": "The Beyerdynamic DT 270 PRO Compact Headphones is a dynamic microphone from Beyerdynamic. Focuses on close sources and ignores reflections. Handles live use and travel."
+        "body": "The Beyerdynamic DT 270 PRO Compact Headphones is a pair of headphones from Beyerdynamic. Hear the detail for recording and mixing. Designed for long sessions."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Rejects Room Noise",
-            "body": "Focuses on close sources and ignores reflections."
+            "h3": "Detailed Monitoring",
+            "body": "Hear the detail for recording and mixing."
           },
           {
-            "h3": "Rugged Build",
-            "body": "Handles live use and travel."
+            "h3": "Comfortable Fit",
+            "body": "Designed for long sessions."
           },
           {
-            "h3": "Broadcast Tone",
-            "body": "Warm, present voice reproduction."
+            "h3": "Durable",
+            "body": "Built for daily use."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For podcasting, broadcast, live vocals and voice-over."
+        "body": "For recording, mixing, DJing and listening."
       }
     ],
     "images": [

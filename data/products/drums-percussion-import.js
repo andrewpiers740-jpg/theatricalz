@@ -5,41 +5,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "cordoba-requinto-1-2-classical-w-bag",
   "name": "Cordoba REQUINTO 1/2 Classical w/Bag",
   "brand": "Cordoba",
-  "category": "drums-percussion",
-  "subcategory": "Hand & Orchestral Percussion",
+  "category": "guitars-basses",
+  "subcategory": "Classical & Nylon Guitars",
   "price": 664,
   "sku": "cordoba-requinto-1-2-classical-w-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Percussion instrument from Cordoba. Adds texture and groove to any ensemble. Gig bag included.",
-  "description": "The Cordoba REQUINTO 1/2 Classical w/Bag is a percussion instrument from Cordoba. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: gig bag included.",
+  "shortDescription": "Classical guitar from Cordoba. Nylon strings give the soft, rounded sound of classical and Latin music. Gig bag included.",
+  "description": "The Cordoba REQUINTO 1/2 Classical w/Bag is a classical guitar from Cordoba. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: gig bag included.",
   "metaTitle": "Cordoba REQUINTO 1/2 Classical w/Bag",
-  "metaDescription": "Percussion instrument from Cordoba. Adds texture and groove to any ensemble. Gig bag included. The Cordoba REQUINTO 1/2 Classical w/Bag is a percussion…",
+  "metaDescription": "Classical guitar from Cordoba. Nylon strings give the soft, rounded sound of classical and Latin music. Gig bag included.",
   "content": [
    {
     "h2": "Cordoba REQUINTO 1/2 Classical w/Bag Overview",
-    "body": "The Cordoba REQUINTO 1/2 Classical w/Bag is a percussion instrument from Cordoba. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: gig bag included."
+    "body": "The Cordoba REQUINTO 1/2 Classical w/Bag is a classical guitar from Cordoba. Nylon strings give the soft, rounded sound of classical and Latin music. A traditional neck profile for fingerstyle technique. Key details from the model name: gig bag included."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rhythmic Colour",
-      "body": "Adds texture and groove to any ensemble."
+      "h3": "Warm Nylon Tone",
+      "body": "Nylon strings give the soft, rounded sound of classical and Latin music."
      },
      {
-      "h3": "Easy to Play",
-      "body": "Enjoyable for beginners and pros."
+      "h3": "Wide Classical Neck",
+      "body": "A traditional neck profile for fingerstyle technique."
      },
      {
-      "h3": "Versatile",
-      "body": "At home in classrooms, worship, stages and studios."
+      "h3": "Gentle on Fingers",
+      "body": "Nylon strings are easier on beginners’ fingertips."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For percussionists, schools and bands."
+    "body": "For classical students, flamenco and bossa players, and teachers."
    }
   ],
   "images": [
@@ -50,41 +50,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "roland-pm-03-personal-drum-monitor-pm3",
   "name": "Roland PM-03 Personal Drum Monitor (PM3)",
   "brand": "Roland",
-  "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "category": "dj-live-sound",
+  "subcategory": "PA Speakers & Subwoofers",
   "price": 375,
   "sku": "roland-pm-03-personal-drum-monitor-pm03",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Roland. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Roland PM-03 Personal Drum Monitor (PM3) is a drum accessory from Roland. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "PA speaker from Roland. Delivers music and voice to an audience.",
+  "description": "The Roland PM-03 Personal Drum Monitor (PM3) is a PA speaker from Roland. Delivers music and voice to an audience. As listed in the product name.",
   "metaTitle": "Roland PM-03 Personal Drum Monitor (PM3)",
-  "metaDescription": "Drum accessory from Roland. Keeps your kit protected, tuned or practice-ready. The Roland PM-03 Personal Drum Monitor (PM3) is a drum accessory from Roland.…",
+  "metaDescription": "PA speaker from Roland. Delivers music and voice to an audience. The Roland PM-03 Personal Drum Monitor (PM3) is a PA speaker from Roland. Delivers music…",
   "content": [
    {
     "h2": "Roland PM-03 Personal Drum Monitor Overview",
-    "body": "The Roland PM-03 Personal Drum Monitor (PM3) is a drum accessory from Roland. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Roland PM-03 Personal Drum Monitor (PM3) is a PA speaker from Roland. Delivers music and voice to an audience. As listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Clear Projection",
+      "body": "Delivers music and voice to an audience."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Powered or Passive",
+      "body": "As listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Event Ready",
+      "body": "For bands, DJs, venues and functions."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For live music, events, worship and functions."
    }
   ],
   "images": [
@@ -95,41 +95,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "yamaha-ms45dr-dtx-2-1-drum-monitor-system",
   "name": "Yamaha MS45DR DTX 2.1 Drum Monitor System",
   "brand": "Yamaha",
-  "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "category": "dj-live-sound",
+  "subcategory": "PA Speakers & Subwoofers",
   "price": 485,
   "sku": "yamaha-ms45dr",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Yamaha MS45DR DTX 2.1 Drum Monitor System is a drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "PA speaker from Yamaha. Delivers music and voice to an audience.",
+  "description": "The Yamaha MS45DR DTX 2.1 Drum Monitor System is a PA speaker from Yamaha. Delivers music and voice to an audience. As listed in the product name.",
   "metaTitle": "Yamaha MS45DR DTX 2.1 Drum Monitor System",
-  "metaDescription": "Drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready. The Yamaha MS45DR DTX 2.1 Drum Monitor System is a drum accessory from…",
+  "metaDescription": "PA speaker from Yamaha. Delivers music and voice to an audience. The Yamaha MS45DR DTX 2.1 Drum Monitor System is a PA speaker from Yamaha. Delivers music…",
   "content": [
    {
     "h2": "Yamaha MS45DR DTX 2.1 Drum Monitor System Overview",
-    "body": "The Yamaha MS45DR DTX 2.1 Drum Monitor System is a drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Yamaha MS45DR DTX 2.1 Drum Monitor System is a PA speaker from Yamaha. Delivers music and voice to an audience. As listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Clear Projection",
+      "body": "Delivers music and voice to an audience."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Powered or Passive",
+      "body": "As listed in the product name."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Event Ready",
+      "body": "For bands, DJs, venues and functions."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For live music, events, worship and functions."
    }
   ],
   "images": [
@@ -140,41 +140,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "yamaha-ysl456a-intermediate-trombone-with-f-bb-trigger-ysl-456a",
   "name": "Yamaha YSL456A Intermediate Trombone with F/Bb Trigger (YSL-456A)",
   "brand": "Yamaha",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "category": "brass-woodwind",
+  "subcategory": "Trombones & Tubas",
   "price": 2611,
   "sku": "yamaha-ysl-456-intermediate-trombone-ysl-456",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples.",
-  "description": "The Yamaha YSL456A Intermediate Trombone with F/Bb Trigger (YSL-456A) is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
+  "shortDescription": "Low brass instrument from Yamaha. Warm, full sound for ensembles.",
+  "description": "The Yamaha YSL456A Intermediate Trombone with F/Bb Trigger (YSL-456A) is a low brass instrument from Yamaha. Warm, full sound for ensembles. Designed for comfortable slide or valve playing.",
   "metaTitle": "Yamaha YSL456A Intermediate Trombone with F/Bb Trigger",
-  "metaDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples. The Yamaha YSL456A Intermediate Trombone with F/Bb Trigger (YSL-456A) is an…",
+  "metaDescription": "Low brass instrument from Yamaha. Warm, full sound for ensembles. The Yamaha YSL456A Intermediate Trombone with F/Bb Trigger (YSL-456A) is a low brass…",
   "content": [
    {
     "h2": "Yamaha YSL456A Intermediate Trombone with F/Bb Trigger Overview",
-    "body": "The Yamaha YSL456A Intermediate Trombone with F/Bb Trigger (YSL-456A) is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
+    "body": "The Yamaha YSL456A Intermediate Trombone with F/Bb Trigger (YSL-456A) is a low brass instrument from Yamaha. Warm, full sound for ensembles. Designed for comfortable slide or valve playing."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Rich Low Brass",
+      "body": "Warm, full sound for ensembles."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Smooth Action",
+      "body": "Designed for comfortable slide or valve playing."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Band Ready",
+      "body": "For concert, jazz and brass bands."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For students, teachers and band players."
    }
   ],
   "images": [
@@ -185,41 +185,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "yamaha-ybl421ge-bass-trombone-with-f-bb-trigger-ysl-421",
   "name": "Yamaha YBL421GE Bass Trombone with F/Bb Trigger (YSL-421)",
   "brand": "Yamaha",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "category": "brass-woodwind",
+  "subcategory": "Trombones & Tubas",
   "price": 3704,
   "sku": "yamaha-ybl421e-bass-trombone-with-f-bb-trigger-ysl-456",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples.",
-  "description": "The Yamaha YBL421GE Bass Trombone with F/Bb Trigger (YSL-421) is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
+  "shortDescription": "Low brass instrument from Yamaha. Warm, full sound for ensembles.",
+  "description": "The Yamaha YBL421GE Bass Trombone with F/Bb Trigger (YSL-421) is a low brass instrument from Yamaha. Warm, full sound for ensembles. Designed for comfortable slide or valve playing.",
   "metaTitle": "Yamaha YBL421GE Bass Trombone with F/Bb Trigger (YSL-421)",
-  "metaDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples. The Yamaha YBL421GE Bass Trombone with F/Bb Trigger (YSL-421) is an electronic…",
+  "metaDescription": "Low brass instrument from Yamaha. Warm, full sound for ensembles. The Yamaha YBL421GE Bass Trombone with F/Bb Trigger (YSL-421) is a low brass instrument…",
   "content": [
    {
     "h2": "Yamaha YBL421GE Bass Trombone with F/Bb Trigger Overview",
-    "body": "The Yamaha YBL421GE Bass Trombone with F/Bb Trigger (YSL-421) is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
+    "body": "The Yamaha YBL421GE Bass Trombone with F/Bb Trigger (YSL-421) is a low brass instrument from Yamaha. Warm, full sound for ensembles. Designed for comfortable slide or valve playing."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Rich Low Brass",
+      "body": "Warm, full sound for ensembles."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Smooth Action",
+      "body": "Designed for comfortable slide or valve playing."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Band Ready",
+      "body": "For concert, jazz and brass bands."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For students, teachers and band players."
    }
   ],
   "images": [
@@ -230,41 +230,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "bach-stradivarius-trombone-42bo-bb-f-trigger-ba42bo",
   "name": "Bach Stradivarius Trombone 42BO Bb/F Trigger (BA42BO)",
   "brand": "Bach",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "category": "brass-woodwind",
+  "subcategory": "Trombones & Tubas",
   "price": 6250,
   "sku": "bach-stradivarius-trombone-42bo-ba42bo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from Bach. Trigger extra sounds and samples.",
-  "description": "The Bach Stradivarius Trombone 42BO Bb/F Trigger (BA42BO) is an electronic percussion pad from Bach. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
+  "shortDescription": "Low brass instrument from Bach. Warm, full sound for ensembles.",
+  "description": "The Bach Stradivarius Trombone 42BO Bb/F Trigger (BA42BO) is a low brass instrument from Bach. Warm, full sound for ensembles. Designed for comfortable slide or valve playing.",
   "metaTitle": "Bach Stradivarius Trombone 42BO Bb/F Trigger (BA42BO)",
-  "metaDescription": "Electronic percussion pad from Bach. Trigger extra sounds and samples. The Bach Stradivarius Trombone 42BO Bb/F Trigger (BA42BO) is an electronic percussion…",
+  "metaDescription": "Low brass instrument from Bach. Warm, full sound for ensembles. The Bach Stradivarius Trombone 42BO Bb/F Trigger (BA42BO) is a low brass instrument from…",
   "content": [
    {
     "h2": "Bach Stradivarius Trombone 42BO Bb/F Trigger Overview",
-    "body": "The Bach Stradivarius Trombone 42BO Bb/F Trigger (BA42BO) is an electronic percussion pad from Bach. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
+    "body": "The Bach Stradivarius Trombone 42BO Bb/F Trigger (BA42BO) is a low brass instrument from Bach. Warm, full sound for ensembles. Designed for comfortable slide or valve playing."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Rich Low Brass",
+      "body": "Warm, full sound for ensembles."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Smooth Action",
+      "body": "Designed for comfortable slide or valve playing."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Band Ready",
+      "body": "For concert, jazz and brass bands."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For students, teachers and band players."
    }
   ],
   "images": [
@@ -276,40 +276,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Yamaha FGDP-50 Finger Drum Pad",
   "brand": "Yamaha",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 521,
   "sku": "yamaha-fgdp-50-finger-drum-pad",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Yamaha FGDP-50 Finger Drum Pad is a drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples.",
+  "description": "The Yamaha FGDP-50 Finger Drum Pad is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Yamaha FGDP-50 Finger Drum Pad",
-  "metaDescription": "Drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready. The Yamaha FGDP-50 Finger Drum Pad is a drum accessory from Yamaha. Keeps…",
+  "metaDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples. The Yamaha FGDP-50 Finger Drum Pad is an electronic percussion pad from Yamaha.…",
   "content": [
    {
     "h2": "Yamaha FGDP-50 Finger Drum Pad Overview",
-    "body": "The Yamaha FGDP-50 Finger Drum Pad is a drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Yamaha FGDP-50 Finger Drum Pad is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -321,40 +321,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Yamaha FGDP-30 Finger Drum Pad",
   "brand": "Yamaha",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 331,
   "sku": "yamaha-fgdp-30-finger-drum-pad",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Yamaha FGDP-30 Finger Drum Pad is a drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples.",
+  "description": "The Yamaha FGDP-30 Finger Drum Pad is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Yamaha FGDP-30 Finger Drum Pad",
-  "metaDescription": "Drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready. The Yamaha FGDP-30 Finger Drum Pad is a drum accessory from Yamaha. Keeps…",
+  "metaDescription": "Electronic percussion pad from Yamaha. Trigger extra sounds and samples. The Yamaha FGDP-30 Finger Drum Pad is an electronic percussion pad from Yamaha.…",
   "content": [
    {
     "h2": "Yamaha FGDP-30 Finger Drum Pad Overview",
-    "body": "The Yamaha FGDP-30 Finger Drum Pad is a drum accessory from Yamaha. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Yamaha FGDP-30 Finger Drum Pad is an electronic percussion pad from Yamaha. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -365,41 +365,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "polyend-drums-hybrid-analog-digital-drum-machine-silver",
   "name": "Polyend Drums Hybrid Analog / Digital Drum Machine - Silver",
   "brand": "Polyend",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 4464,
   "sku": "polyend-drums-hybrid-analog-digital-drum-machine-silver",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Polyend. Play with headphones without disturbing others. Silver finish.",
-  "description": "The Polyend Drums Hybrid Analog / Digital Drum Machine - Silver is an electronic drum kit from Polyend. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: Silver finish.",
+  "shortDescription": "Groovebox from Polyend. Program drum patterns and grooves. Silver finish.",
+  "description": "The Polyend Drums Hybrid Analog / Digital Drum Machine - Silver is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live. Key details from the model name: Silver finish.",
   "metaTitle": "Polyend Drums Hybrid Analog / Digital Drum Machine - Silver",
-  "metaDescription": "Electronic drum kit from Polyend. Play with headphones without disturbing others. Silver finish. The Polyend Drums Hybrid Analog / Digital Drum Machine -…",
+  "metaDescription": "Groovebox from Polyend. Program drum patterns and grooves. Silver finish. The Polyend Drums Hybrid Analog / Digital Drum Machine - Silver is a groovebox…",
   "content": [
    {
     "h2": "Polyend Drums Hybrid Analog / Digital Drum Machine - Silver Overview",
-    "body": "The Polyend Drums Hybrid Analog / Digital Drum Machine - Silver is an electronic drum kit from Polyend. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: Silver finish."
+    "body": "The Polyend Drums Hybrid Analog / Digital Drum Machine - Silver is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live. Key details from the model name: Silver finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -410,41 +410,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "polyend-drums-hybrid-analog-digital-drum-machine-black",
   "name": "Polyend Drums Hybrid Analog / Digital Drum Machine - Black",
   "brand": "Polyend",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "category": "keys-synths",
+  "subcategory": "Drum Machines, Samplers & Grooveboxes",
   "price": 4464,
   "sku": "polyend-drums-hybrid-analog-digital-drum-machine-black",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Polyend. Play with headphones without disturbing others. Black finish.",
-  "description": "The Polyend Drums Hybrid Analog / Digital Drum Machine - Black is an electronic drum kit from Polyend. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: Black finish.",
+  "shortDescription": "Groovebox from Polyend. Program drum patterns and grooves. Black finish.",
+  "description": "The Polyend Drums Hybrid Analog / Digital Drum Machine - Black is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live. Key details from the model name: Black finish.",
   "metaTitle": "Polyend Drums Hybrid Analog / Digital Drum Machine - Black",
-  "metaDescription": "Electronic drum kit from Polyend. Play with headphones without disturbing others. Black finish. The Polyend Drums Hybrid Analog / Digital Drum Machine -…",
+  "metaDescription": "Groovebox from Polyend. Program drum patterns and grooves. Black finish. The Polyend Drums Hybrid Analog / Digital Drum Machine - Black is a groovebox from…",
   "content": [
    {
     "h2": "Polyend Drums Hybrid Analog / Digital Drum Machine - Black Overview",
-    "body": "The Polyend Drums Hybrid Analog / Digital Drum Machine - Black is an electronic drum kit from Polyend. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: Black finish."
+    "body": "The Polyend Drums Hybrid Analog / Digital Drum Machine - Black is a groovebox from Polyend. Program drum patterns and grooves. Play patterns live. Key details from the model name: Black finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Beat Making",
+      "body": "Program drum patterns and grooves."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Performance Ready",
+      "body": "Play patterns live."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Production Tool",
+      "body": "Write, sample and sequence ideas quickly."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For producers, live electronic acts and beat makers."
    }
   ],
   "images": [
@@ -456,40 +456,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Korg MPS-10 Electronic Drum Percussion + Sampler Pad",
   "brand": "Korg",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 1324,
   "sku": "korg-mps-10-electronic-drum-percussion-sampler-pad",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Korg. Play with headphones without disturbing others.",
-  "description": "The Korg MPS-10 Electronic Drum Percussion + Sampler Pad is an electronic drum kit from Korg. Play with headphones without disturbing others. A drum module with kits and training features.",
+  "shortDescription": "Electronic percussion pad from Korg. Trigger extra sounds and samples.",
+  "description": "The Korg MPS-10 Electronic Drum Percussion + Sampler Pad is an electronic percussion pad from Korg. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Korg MPS-10 Electronic Drum Percussion + Sampler Pad",
-  "metaDescription": "Electronic drum kit from Korg. Play with headphones without disturbing others. The Korg MPS-10 Electronic Drum Percussion + Sampler Pad is an electronic…",
+  "metaDescription": "Electronic percussion pad from Korg. Trigger extra sounds and samples. The Korg MPS-10 Electronic Drum Percussion + Sampler Pad is an electronic percussion…",
   "content": [
    {
     "h2": "Korg MPS-10 Electronic Drum Percussion + Sampler Pad Overview",
-    "body": "The Korg MPS-10 Electronic Drum Percussion + Sampler Pad is an electronic drum kit from Korg. Play with headphones without disturbing others. A drum module with kits and training features."
+    "body": "The Korg MPS-10 Electronic Drum Percussion + Sampler Pad is an electronic percussion pad from Korg. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -545,41 +545,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "behringer-911a-analog-dual-trigger-delay-eurorack-module",
   "name": "Behringer 911A Analog Dual Trigger Delay Eurorack Module",
   "brand": "Behringer",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "category": "keys-synths",
+  "subcategory": "Eurorack & Modular",
   "price": 37,
   "sku": "behringer-911a-analog-dual-trigger-delay-eurorack-module",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from Behringer. Trigger extra sounds and samples.",
-  "description": "The Behringer 911A Analog Dual Trigger Delay Eurorack Module is an electronic percussion pad from Behringer. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
+  "shortDescription": "Modular synth module from Behringer. Patch your own signal path with cables.",
+  "description": "The Behringer 911A Analog Dual Trigger Delay Eurorack Module is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
   "metaTitle": "Behringer 911A Analog Dual Trigger Delay Eurorack Module",
-  "metaDescription": "Electronic percussion pad from Behringer. Trigger extra sounds and samples. The Behringer 911A Analog Dual Trigger Delay Eurorack Module is an electronic…",
+  "metaDescription": "Modular synth module from Behringer. Patch your own signal path with cables. The Behringer 911A Analog Dual Trigger Delay Eurorack Module is a modular synth…",
   "content": [
    {
     "h2": "Behringer 911A Analog Dual Trigger Delay Eurorack Module Overview",
-    "body": "The Behringer 911A Analog Dual Trigger Delay Eurorack Module is an electronic percussion pad from Behringer. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
+    "body": "The Behringer 911A Analog Dual Trigger Delay Eurorack Module is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Modular Flexibility",
+      "body": "Patch your own signal path with cables."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Eurorack Format",
+      "body": "Fits standard Eurorack cases where listed."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Experimental Sounds",
+      "body": "Endless sound-design possibilities."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For modular synth builders and sound designers."
    }
   ],
   "images": [
@@ -590,41 +590,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "behringer-961-analog-multi-channel-trigger-converter-eurorack-module",
   "name": "Behringer 961 Analog Multi-Channel Trigger Converter Eurorack Module",
   "brand": "Behringer",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "category": "keys-synths",
+  "subcategory": "Eurorack & Modular",
   "price": 65,
   "sku": "behringer-961-analog-multi-channel-trigger-converter-eurorack-module",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from Behringer. Trigger extra sounds and samples.",
-  "description": "The Behringer 961 Analog Multi-Channel Trigger Converter Eurorack Module is an electronic percussion pad from Behringer. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
+  "shortDescription": "Modular synth module from Behringer. Patch your own signal path with cables.",
+  "description": "The Behringer 961 Analog Multi-Channel Trigger Converter Eurorack Module is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed.",
   "metaTitle": "Behringer 961 Analog Multi-Channel Trigger Converter…",
-  "metaDescription": "Electronic percussion pad from Behringer. Trigger extra sounds and samples. The Behringer 961 Analog Multi-Channel Trigger Converter Eurorack Module is an…",
+  "metaDescription": "Modular synth module from Behringer. Patch your own signal path with cables. The Behringer 961 Analog Multi-Channel Trigger Converter Eurorack Module is a…",
   "content": [
    {
     "h2": "Behringer 961 Analog Multi-Channel Trigger Converter Eurorack Module Overview",
-    "body": "The Behringer 961 Analog Multi-Channel Trigger Converter Eurorack Module is an electronic percussion pad from Behringer. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
+    "body": "The Behringer 961 Analog Multi-Channel Trigger Converter Eurorack Module is a modular synth module from Behringer. Patch your own signal path with cables. Fits standard Eurorack cases where listed."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Modular Flexibility",
+      "body": "Patch your own signal path with cables."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Eurorack Format",
+      "body": "Fits standard Eurorack cases where listed."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Experimental Sounds",
+      "body": "Endless sound-design possibilities."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For modular synth builders and sound designers."
    }
   ],
   "images": [
@@ -635,41 +635,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "roland-vmh-d1-v-drums-headphones",
   "name": "Roland VMH-D1 V-Drums Headphones",
   "brand": "Roland",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "category": "music-audio",
+  "subcategory": "Studio Headphones",
   "price": 278,
   "sku": "roland-vmh-d1-v-drums-headphones",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others.",
-  "description": "The Roland VMH-D1 V-Drums Headphones is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features.",
+  "shortDescription": "Pair of headphones from Roland. Hear the detail for recording and mixing.",
+  "description": "The Roland VMH-D1 V-Drums Headphones is a pair of headphones from Roland. Hear the detail for recording and mixing. Designed for long sessions.",
   "metaTitle": "Roland VMH-D1 V-Drums Headphones",
-  "metaDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. The Roland VMH-D1 V-Drums Headphones is an electronic drum kit from Roland.…",
+  "metaDescription": "Pair of headphones from Roland. Hear the detail for recording and mixing. The Roland VMH-D1 V-Drums Headphones is a pair of headphones from Roland. Hear the…",
   "content": [
    {
     "h2": "Roland VMH-D1 V-Drums Headphones Overview",
-    "body": "The Roland VMH-D1 V-Drums Headphones is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features."
+    "body": "The Roland VMH-D1 V-Drums Headphones is a pair of headphones from Roland. Hear the detail for recording and mixing. Designed for long sessions."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Detailed Monitoring",
+      "body": "Hear the detail for recording and mixing."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Comfortable Fit",
+      "body": "Designed for long sessions."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Durable",
+      "body": "Built for daily use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For recording, mixing, DJing and listening."
    }
   ],
   "images": [
@@ -681,40 +681,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-C16 16\" Crash / Ride Pad",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 494,
   "sku": "ef-note-efd-c16-16-crash-ride-pad",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 16-inch size.",
-  "description": "The EFNOTE EFD-C16 16\" Crash / Ride Pad is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 16-inch size.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 16-inch size.",
+  "description": "The EFNOTE EFD-C16 16\" Crash / Ride Pad is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 16-inch size.",
   "metaTitle": "EFNOTE EFD-C16 16\" Crash / Ride Pad",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 16-inch size. The EFNOTE EFD-C16 16\" Crash / Ride Pad is an electronic drum…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 16-inch size. The EFNOTE EFD-C16 16\" Crash / Ride Pad is an electronic percussion…",
   "content": [
    {
     "h2": "EFNOTE EFD-C16 16\" Crash / Ride Pad Overview",
-    "body": "The EFNOTE EFD-C16 16\" Crash / Ride Pad is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 16-inch size."
+    "body": "The EFNOTE EFD-C16 16\" Crash / Ride Pad is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 16-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -1131,40 +1131,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-18CH 18 inch China Cymbal",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 654,
   "sku": "ef-note-efd-18ch-18-inch-china-cymbal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 18-inch size.",
-  "description": "The EFNOTE EFD-18CH 18 inch China Cymbal is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 18-inch size.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 18-inch size.",
+  "description": "The EFNOTE EFD-18CH 18 inch China Cymbal is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 18-inch size.",
   "metaTitle": "EFNOTE EFD-18CH 18 inch China Cymbal",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 18-inch size. The EFNOTE EFD-18CH 18 inch China Cymbal is an electronic…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 18-inch size. The EFNOTE EFD-18CH 18 inch China Cymbal is an electronic percussion…",
   "content": [
    {
     "h2": "EFNOTE EFD-18CH 18 inch China Cymbal Overview",
-    "body": "The EFNOTE EFD-18CH 18 inch China Cymbal is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 18-inch size."
+    "body": "The EFNOTE EFD-18CH 18 inch China Cymbal is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 18-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -1176,40 +1176,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-18D 18 inch Dark Cymbal",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 599,
   "sku": "ef-note-efd-18d-18-inch-dark-cymbal",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 18-inch size.",
-  "description": "The EFNOTE EFD-18D 18 inch Dark Cymbal is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 18-inch size.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 18-inch size.",
+  "description": "The EFNOTE EFD-18D 18 inch Dark Cymbal is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 18-inch size.",
   "metaTitle": "EFNOTE EFD-18D 18 inch Dark Cymbal",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 18-inch size. The EFNOTE EFD-18D 18 inch Dark Cymbal is an electronic drum…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 18-inch size. The EFNOTE EFD-18D 18 inch Dark Cymbal is an electronic percussion…",
   "content": [
    {
     "h2": "EFNOTE EFD-18D 18 inch Dark Cymbal Overview",
-    "body": "The EFNOTE EFD-18D 18 inch Dark Cymbal is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 18-inch size."
+    "body": "The EFNOTE EFD-18D 18 inch Dark Cymbal is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 18-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -1311,40 +1311,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland VH-14D V-Drums Digital Hi-Hat w/Advanced Multi-Sensor Triggering",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 1412,
   "sku": "roland-vh14d",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others.",
-  "description": "The Roland VH-14D V-Drums Digital Hi-Hat w/Advanced Multi-Sensor Triggering is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples.",
+  "description": "The Roland VH-14D V-Drums Digital Hi-Hat w/Advanced Multi-Sensor Triggering is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Roland VH-14D V-Drums Digital Hi-Hat w/Advanced…",
-  "metaDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. The Roland VH-14D V-Drums Digital Hi-Hat w/Advanced Multi-Sensor Triggering…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. The Roland VH-14D V-Drums Digital Hi-Hat w/Advanced Multi-Sensor Triggering is an…",
   "content": [
    {
     "h2": "Roland VH-14D V-Drums Digital Hi-Hat w/Advanced Multi-Sensor Triggering Overview",
-    "body": "The Roland VH-14D V-Drums Digital Hi-Hat w/Advanced Multi-Sensor Triggering is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features."
+    "body": "The Roland VH-14D V-Drums Digital Hi-Hat w/Advanced Multi-Sensor Triggering is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -1401,19 +1401,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland PDA140FMS 14\" Floor Tom Drum - Metallic Sparkle",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 1139,
   "sku": "roland-pda140fms",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Roland. Drums configured as listed in the product name. 14-inch size, Metallic Sparkle finish.",
-  "description": "The Roland PDA140FMS 14\" Floor Tom Drum - Metallic Sparkle is an acoustic drum kit from Roland. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 14-inch size, Metallic Sparkle finish.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. 14-inch size, Metallic Sparkle finish.",
+  "description": "The Roland PDA140FMS 14\" Floor Tom Drum - Metallic Sparkle is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 14-inch size, Metallic Sparkle finish.",
   "metaTitle": "Roland PDA140FMS 14\" Floor Tom Drum - Metallic Sparkle",
-  "metaDescription": "Acoustic drum kit from Roland. Drums configured as listed in the product name. 14-inch size, Metallic Sparkle finish. The Roland PDA140FMS 14\" Floor Tom…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. 14-inch size, Metallic Sparkle finish. The Roland PDA140FMS 14\" Floor Tom Drum -…",
   "content": [
    {
     "h2": "Roland PDA140FMS 14\" Floor Tom Drum - Metallic Sparkle Overview",
-    "body": "The Roland PDA140FMS 14\" Floor Tom Drum - Metallic Sparkle is an acoustic drum kit from Roland. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 14-inch size, Metallic Sparkle finish."
+    "body": "The Roland PDA140FMS 14\" Floor Tom Drum - Metallic Sparkle is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 14-inch size, Metallic Sparkle finish."
    },
    {
     "h2": "Key Features",
@@ -1423,18 +1423,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "14-inch size, Metallic Sparkle finish."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -1446,19 +1446,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland PDA120MS 12\" Tom Tom Drum - Metallic Sparkle",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 909,
   "sku": "roland-pda120ms",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Roland. Drums configured as listed in the product name. 12-inch size, Metallic Sparkle finish.",
-  "description": "The Roland PDA120MS 12\" Tom Tom Drum - Metallic Sparkle is an acoustic drum kit from Roland. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 12-inch size, Metallic Sparkle finish.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. 12-inch size, Metallic Sparkle finish.",
+  "description": "The Roland PDA120MS 12\" Tom Tom Drum - Metallic Sparkle is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 12-inch size, Metallic Sparkle finish.",
   "metaTitle": "Roland PDA120MS 12\" Tom Tom Drum - Metallic Sparkle",
-  "metaDescription": "Acoustic drum kit from Roland. Drums configured as listed in the product name. 12-inch size, Metallic Sparkle finish. The Roland PDA120MS 12\" Tom Tom Drum -…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. 12-inch size, Metallic Sparkle finish. The Roland PDA120MS 12\" Tom Tom Drum -…",
   "content": [
    {
     "h2": "Roland PDA120MS 12\" Tom Tom Drum - Metallic Sparkle Overview",
-    "body": "The Roland PDA120MS 12\" Tom Tom Drum - Metallic Sparkle is an acoustic drum kit from Roland. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 12-inch size, Metallic Sparkle finish."
+    "body": "The Roland PDA120MS 12\" Tom Tom Drum - Metallic Sparkle is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 12-inch size, Metallic Sparkle finish."
    },
    {
     "h2": "Key Features",
@@ -1468,18 +1468,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "12-inch size, Metallic Sparkle finish."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -1716,40 +1716,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Yamaha CYAT500 Cymbal Attachment (Suit DTX Kits)",
   "brand": "Yamaha",
   "category": "drums-percussion",
-  "subcategory": "Splash, China & FX Cymbals",
+  "subcategory": "Stands & Hardware",
   "price": 69,
   "sku": "yamaha-cyat500-cymbal-attachment-suit-dtx-kits",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Effects cymbal from Yamaha. Short splashes, trashy chinas and stacks for colour.",
-  "description": "The Yamaha CYAT500 Cymbal Attachment (Suit DTX Kits) is an effects cymbal from Yamaha. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides.",
+  "shortDescription": "Drum hardware item from Yamaha. Holds drums or cymbals securely.",
+  "description": "The Yamaha CYAT500 Cymbal Attachment (Suit DTX Kits) is a drum hardware item from Yamaha. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Yamaha CYAT500 Cymbal Attachment (Suit DTX Kits)",
-  "metaDescription": "Effects cymbal from Yamaha. Short splashes, trashy chinas and stacks for colour. The Yamaha CYAT500 Cymbal Attachment (Suit DTX Kits) is an effects cymbal…",
+  "metaDescription": "Drum hardware item from Yamaha. Holds drums or cymbals securely. The Yamaha CYAT500 Cymbal Attachment (Suit DTX Kits) is a drum hardware item from Yamaha.…",
   "content": [
    {
     "h2": "Yamaha CYAT500 Cymbal Attachment Overview",
-    "body": "The Yamaha CYAT500 Cymbal Attachment (Suit DTX Kits) is an effects cymbal from Yamaha. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides."
+    "body": "The Yamaha CYAT500 Cymbal Attachment (Suit DTX Kits) is a drum hardware item from Yamaha. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Character Accents",
-      "body": "Short splashes, trashy chinas and stacks for colour."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
-      "h3": "Expand Your Set-Up",
-      "body": "Adds variety beyond crashes and rides."
+      "h3": "Adjustable",
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Size as Listed",
-      "body": "Diameter as given in the product name."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers who want more sounds."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -2031,40 +2031,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Efnote EFD-H12 Mini Kit 12\" Hi-Hat Pads",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 529,
   "sku": "efnote-efd-h12-mini-kit-12-hi-hat-pads",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 12-inch size.",
-  "description": "The Efnote EFD-H12 Mini Kit 12\" Hi-Hat Pads is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 12-inch size.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 12-inch size.",
+  "description": "The Efnote EFD-H12 Mini Kit 12\" Hi-Hat Pads is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 12-inch size.",
   "metaTitle": "Efnote EFD-H12 Mini Kit 12\" Hi-Hat Pads",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 12-inch size. The Efnote EFD-H12 Mini Kit 12\" Hi-Hat Pads is an electronic…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 12-inch size. The Efnote EFD-H12 Mini Kit 12\" Hi-Hat Pads is an electronic…",
   "content": [
    {
     "h2": "Efnote EFD-H12 Mini Kit 12\" Hi-Hat Pads Overview",
-    "body": "The Efnote EFD-H12 Mini Kit 12\" Hi-Hat Pads is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 12-inch size."
+    "body": "The Efnote EFD-H12 Mini Kit 12\" Hi-Hat Pads is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 12-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -2256,40 +2256,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland KDQ8 Quiet Kick Pad",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 803,
   "sku": "roland-kdq8-quiet-kick-pad",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Roland. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Roland KDQ8 Quiet Kick Pad is a drum accessory from Roland. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples.",
+  "description": "The Roland KDQ8 Quiet Kick Pad is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Roland KDQ8 Quiet Kick Pad",
-  "metaDescription": "Drum accessory from Roland. Keeps your kit protected, tuned or practice-ready. The Roland KDQ8 Quiet Kick Pad is a drum accessory from Roland. Keeps your…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. The Roland KDQ8 Quiet Kick Pad is an electronic percussion pad from Roland. Trigger…",
   "content": [
    {
     "h2": "Roland KDQ8 Quiet Kick Pad Overview",
-    "body": "The Roland KDQ8 Quiet Kick Pad is a drum accessory from Roland. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Roland KDQ8 Quiet Kick Pad is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -2346,40 +2346,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland KD18BK Kick Drum Pad",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 1217,
   "sku": "roland-kd18bk-kick-drum-pad",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Roland. Drums configured as listed in the product name.",
-  "description": "The Roland KD18BK Kick Drum Pad is an acoustic drum kit from Roland. Drums configured as listed in the product name. The response and dynamics of acoustic drums.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples.",
+  "description": "The Roland KD18BK Kick Drum Pad is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Roland KD18BK Kick Drum Pad",
-  "metaDescription": "Acoustic drum kit from Roland. Drums configured as listed in the product name. The Roland KD18BK Kick Drum Pad is an acoustic drum kit from Roland. Drums…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. The Roland KD18BK Kick Drum Pad is an electronic percussion pad from Roland.…",
   "content": [
    {
     "h2": "Roland KD18BK Kick Drum Pad Overview",
-    "body": "The Roland KD18BK Kick Drum Pad is an acoustic drum kit from Roland. Drums configured as listed in the product name. The response and dynamics of acoustic drums."
+    "body": "The Roland KD18BK Kick Drum Pad is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete Setup",
-      "body": "Drums configured as listed in the product name."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -2481,19 +2481,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-S1455BO 14\" Snare Drum Pad - Black Oak",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 838,
   "sku": "efnote-efd-s1455bo-14-snare-drum-pad-black-oak",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 14-inch size, Black Oak finish.",
-  "description": "The EFNOTE EFD-S1455BO 14\" Snare Drum Pad - Black Oak is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 14-inch size, Black Oak finish.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 14-inch size, Black Oak finish.",
+  "description": "The EFNOTE EFD-S1455BO 14\" Snare Drum Pad - Black Oak is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 14-inch size, Black Oak finish.",
   "metaTitle": "EFNOTE EFD-S1455BO 14\" Snare Drum Pad - Black Oak",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 14-inch size, Black Oak finish. The EFNOTE EFD-S1455BO 14\" Snare Drum Pad -…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 14-inch size, Black Oak finish. The EFNOTE EFD-S1455BO 14\" Snare Drum Pad - Black…",
   "content": [
    {
     "h2": "EFNOTE EFD-S1455BO 14\" Snare Drum Pad - Black Oak Overview",
-    "body": "The EFNOTE EFD-S1455BO 14\" Snare Drum Pad - Black Oak is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 14-inch size, Black Oak finish."
+    "body": "The EFNOTE EFD-S1455BO 14\" Snare Drum Pad - Black Oak is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 14-inch size, Black Oak finish."
    },
    {
     "h2": "Key Features",
@@ -2503,18 +2503,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "14-inch size, Black Oak finish."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -2526,19 +2526,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-T1313WS 13x13\" Floor Tom - White Sparkle",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 644,
   "sku": "efnote-efd-t1313ws-13x13-floor-tom-white-sparkle",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 13-inch size, 13x13 drum size.",
-  "description": "The EFNOTE EFD-T1313WS 13x13\" Floor Tom - White Sparkle is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 13-inch size, 13x13 drum size, White Sparkle finish.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 13-inch size, 13x13 drum size.",
+  "description": "The EFNOTE EFD-T1313WS 13x13\" Floor Tom - White Sparkle is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 13-inch size, 13x13 drum size, White Sparkle finish.",
   "metaTitle": "EFNOTE EFD-T1313WS 13x13\" Floor Tom - White Sparkle",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 13-inch size, 13x13 drum size. The EFNOTE EFD-T1313WS 13x13\" Floor Tom -…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 13-inch size, 13x13 drum size. The EFNOTE EFD-T1313WS 13x13\" Floor Tom - White…",
   "content": [
    {
     "h2": "EFNOTE EFD-T1313WS 13x13\" Floor Tom - White Sparkle Overview",
-    "body": "The EFNOTE EFD-T1313WS 13x13\" Floor Tom - White Sparkle is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 13-inch size, 13x13 drum size, White Sparkle finish."
+    "body": "The EFNOTE EFD-T1313WS 13x13\" Floor Tom - White Sparkle is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 13-inch size, 13x13 drum size, White Sparkle finish."
    },
    {
     "h2": "Key Features",
@@ -2548,18 +2548,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "13-inch size, 13x13 drum size, White Sparkle finish."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -2706,40 +2706,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-K12P Bass Drum Pad - Black Oak",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 550,
   "sku": "ef-note-efd-k12p-bass-drum-pad-black-oak",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. Black Oak finish.",
-  "description": "The EFNOTE EFD-K12P Bass Drum Pad - Black Oak is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: Black Oak finish.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Black Oak finish.",
+  "description": "The EFNOTE EFD-K12P Bass Drum Pad - Black Oak is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: Black Oak finish.",
   "metaTitle": "EFNOTE EFD-K12P Bass Drum Pad - Black Oak",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. Black Oak finish. The EFNOTE EFD-K12P Bass Drum Pad - Black Oak is an…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Black Oak finish. The EFNOTE EFD-K12P Bass Drum Pad - Black Oak is an electronic…",
   "content": [
    {
     "h2": "EFNOTE EFD-K12P Bass Drum Pad - Black Oak Overview",
-    "body": "The EFNOTE EFD-K12P Bass Drum Pad - Black Oak is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: Black Oak finish."
+    "body": "The EFNOTE EFD-K12P Bass Drum Pad - Black Oak is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: Black Oak finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -2751,40 +2751,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-K08P Bass Drum Pad - White Sparkle",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 356,
   "sku": "ef-note-efd-k08p-bass-drum-pad-white-sparkle",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. White Sparkle finish.",
-  "description": "The EFNOTE EFD-K08P Bass Drum Pad - White Sparkle is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: White Sparkle finish.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. White Sparkle finish.",
+  "description": "The EFNOTE EFD-K08P Bass Drum Pad - White Sparkle is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: White Sparkle finish.",
   "metaTitle": "EFNOTE EFD-K08P Bass Drum Pad - White Sparkle",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. White Sparkle finish. The EFNOTE EFD-K08P Bass Drum Pad - White Sparkle is…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. White Sparkle finish. The EFNOTE EFD-K08P Bass Drum Pad - White Sparkle is an…",
   "content": [
    {
     "h2": "EFNOTE EFD-K08P Bass Drum Pad - White Sparkle Overview",
-    "body": "The EFNOTE EFD-K08P Bass Drum Pad - White Sparkle is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: White Sparkle finish."
+    "body": "The EFNOTE EFD-K08P Bass Drum Pad - White Sparkle is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: White Sparkle finish."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -2796,40 +2796,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-H14 Hi-Hat Cymbal Pads",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 587,
   "sku": "ef-note-efd-h14-hi-hat-cymbal-pads",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others.",
-  "description": "The EFNOTE EFD-H14 Hi-Hat Cymbal Pads is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples.",
+  "description": "The EFNOTE EFD-H14 Hi-Hat Cymbal Pads is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "EFNOTE EFD-H14 Hi-Hat Cymbal Pads",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. The EFNOTE EFD-H14 Hi-Hat Cymbal Pads is an electronic drum kit from…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. The EFNOTE EFD-H14 Hi-Hat Cymbal Pads is an electronic percussion pad from EFNOTE.…",
   "content": [
    {
     "h2": "EFNOTE EFD-H14 Hi-Hat Cymbal Pads Overview",
-    "body": "The EFNOTE EFD-H14 Hi-Hat Cymbal Pads is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features."
+    "body": "The EFNOTE EFD-H14 Hi-Hat Cymbal Pads is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -2976,19 +2976,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland PDA100MS 10\" Tom Tom Drum - Metallic Sparkle",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 869,
   "sku": "roland-pda100ms",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Roland. Drums configured as listed in the product name. 10-inch size, Metallic Sparkle finish.",
-  "description": "The Roland PDA100MS 10\" Tom Tom Drum - Metallic Sparkle is an acoustic drum kit from Roland. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 10-inch size, Metallic Sparkle finish.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. 10-inch size, Metallic Sparkle finish.",
+  "description": "The Roland PDA100MS 10\" Tom Tom Drum - Metallic Sparkle is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 10-inch size, Metallic Sparkle finish.",
   "metaTitle": "Roland PDA100MS 10\" Tom Tom Drum - Metallic Sparkle",
-  "metaDescription": "Acoustic drum kit from Roland. Drums configured as listed in the product name. 10-inch size, Metallic Sparkle finish. The Roland PDA100MS 10\" Tom Tom Drum -…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. 10-inch size, Metallic Sparkle finish. The Roland PDA100MS 10\" Tom Tom Drum -…",
   "content": [
    {
     "h2": "Roland PDA100MS 10\" Tom Tom Drum - Metallic Sparkle Overview",
-    "body": "The Roland PDA100MS 10\" Tom Tom Drum - Metallic Sparkle is an acoustic drum kit from Roland. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 10-inch size, Metallic Sparkle finish."
+    "body": "The Roland PDA100MS 10\" Tom Tom Drum - Metallic Sparkle is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 10-inch size, Metallic Sparkle finish."
    },
    {
     "h2": "Key Features",
@@ -2998,18 +2998,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "10-inch size, Metallic Sparkle finish."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -3111,40 +3111,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland KDA-22 Kick-Drum Converter (KDA22)",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 578,
   "sku": "roland-kda-22-kick-drum-converter-kda22",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Roland. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Roland KDA-22 Kick-Drum Converter (KDA22) is a drum accessory from Roland. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples.",
+  "description": "The Roland KDA-22 Kick-Drum Converter (KDA22) is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Roland KDA-22 Kick-Drum Converter (KDA22)",
-  "metaDescription": "Drum accessory from Roland. Keeps your kit protected, tuned or practice-ready. The Roland KDA-22 Kick-Drum Converter (KDA22) is a drum accessory from…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. The Roland KDA-22 Kick-Drum Converter (KDA22) is an electronic percussion pad from…",
   "content": [
    {
     "h2": "Roland KDA-22 Kick-Drum Converter Overview",
-    "body": "The Roland KDA-22 Kick-Drum Converter (KDA22) is a drum accessory from Roland. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Roland KDA-22 Kick-Drum Converter (KDA22) is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -3291,40 +3291,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland OP-TD1C Cymbal and Arm to suit TD-1K and TD-1KV V-Drums (OPTD1C)",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 217,
   "sku": "roland-optd1c-cymbal-set",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others.",
-  "description": "The Roland OP-TD1C Cymbal and Arm to suit TD-1K and TD-1KV V-Drums (OPTD1C) is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features.",
+  "shortDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples.",
+  "description": "The Roland OP-TD1C Cymbal and Arm to suit TD-1K and TD-1KV V-Drums (OPTD1C) is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Roland OP-TD1C Cymbal and Arm to suit TD-1K and TD-1KV…",
-  "metaDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. The Roland OP-TD1C Cymbal and Arm to suit TD-1K and TD-1KV V-Drums (OPTD1C)…",
+  "metaDescription": "Electronic percussion pad from Roland. Trigger extra sounds and samples. The Roland OP-TD1C Cymbal and Arm to suit TD-1K and TD-1KV V-Drums (OPTD1C) is an…",
   "content": [
    {
     "h2": "Roland OP-TD1C Cymbal and Arm to suit TD-1K and TD-1KV V-Drums Overview",
-    "body": "The Roland OP-TD1C Cymbal and Arm to suit TD-1K and TD-1KV V-Drums (OPTD1C) is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features."
+    "body": "The Roland OP-TD1C Cymbal and Arm to suit TD-1K and TD-1KV V-Drums (OPTD1C) is an electronic percussion pad from Roland. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -3516,40 +3516,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Alesis SamplePad PRO 8-Pad Percussion and Sample-Triggering Instrument",
   "brand": "Alesis",
   "category": "drums-percussion",
-  "subcategory": "Hand & Orchestral Percussion",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 458,
   "sku": "alesis-samplepad-pro",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Percussion instrument from Alesis. Adds texture and groove to any ensemble.",
-  "description": "The Alesis SamplePad PRO 8-Pad Percussion and Sample-Triggering Instrument is a percussion instrument from Alesis. Adds texture and groove to any ensemble. Enjoyable for beginners and pros.",
+  "shortDescription": "Electronic percussion pad from Alesis. Trigger extra sounds and samples.",
+  "description": "The Alesis SamplePad PRO 8-Pad Percussion and Sample-Triggering Instrument is an electronic percussion pad from Alesis. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Alesis SamplePad PRO 8-Pad Percussion and…",
-  "metaDescription": "Percussion instrument from Alesis. Adds texture and groove to any ensemble. The Alesis SamplePad PRO 8-Pad Percussion and Sample-Triggering Instrument is a…",
+  "metaDescription": "Electronic percussion pad from Alesis. Trigger extra sounds and samples. The Alesis SamplePad PRO 8-Pad Percussion and Sample-Triggering Instrument is an…",
   "content": [
    {
     "h2": "Alesis SamplePad PRO 8-Pad Percussion and Sample-Triggering Instrument Overview",
-    "body": "The Alesis SamplePad PRO 8-Pad Percussion and Sample-Triggering Instrument is a percussion instrument from Alesis. Adds texture and groove to any ensemble. Enjoyable for beginners and pros."
+    "body": "The Alesis SamplePad PRO 8-Pad Percussion and Sample-Triggering Instrument is an electronic percussion pad from Alesis. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rhythmic Colour",
-      "body": "Adds texture and groove to any ensemble."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Easy to Play",
-      "body": "Enjoyable for beginners and pros."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Versatile",
-      "body": "At home in classrooms, worship, stages and studios."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For percussionists, schools and bands."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -3696,40 +3696,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Alesis SamplePad 4 4-Pad Percussion and Sample-Triggering Instrument",
   "brand": "Alesis",
   "category": "drums-percussion",
-  "subcategory": "Hand & Orchestral Percussion",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 264,
   "sku": "alesis-samplepad4",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Percussion instrument from Alesis. Adds texture and groove to any ensemble.",
-  "description": "The Alesis SamplePad 4 4-Pad Percussion and Sample-Triggering Instrument is a percussion instrument from Alesis. Adds texture and groove to any ensemble. Enjoyable for beginners and pros.",
+  "shortDescription": "Electronic percussion pad from Alesis. Trigger extra sounds and samples.",
+  "description": "The Alesis SamplePad 4 4-Pad Percussion and Sample-Triggering Instrument is an electronic percussion pad from Alesis. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
   "metaTitle": "Alesis SamplePad 4 4-Pad Percussion and Sample-Triggering…",
-  "metaDescription": "Percussion instrument from Alesis. Adds texture and groove to any ensemble. The Alesis SamplePad 4 4-Pad Percussion and Sample-Triggering Instrument is a…",
+  "metaDescription": "Electronic percussion pad from Alesis. Trigger extra sounds and samples. The Alesis SamplePad 4 4-Pad Percussion and Sample-Triggering Instrument is an…",
   "content": [
    {
     "h2": "Alesis SamplePad 4 4-Pad Percussion and Sample-Triggering Instrument Overview",
-    "body": "The Alesis SamplePad 4 4-Pad Percussion and Sample-Triggering Instrument is a percussion instrument from Alesis. Adds texture and groove to any ensemble. Enjoyable for beginners and pros."
+    "body": "The Alesis SamplePad 4 4-Pad Percussion and Sample-Triggering Instrument is an electronic percussion pad from Alesis. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rhythmic Colour",
-      "body": "Adds texture and groove to any ensemble."
+      "h3": "Expand Your Kit",
+      "body": "Trigger extra sounds and samples."
      },
      {
-      "h3": "Easy to Play",
-      "body": "Enjoyable for beginners and pros."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Versatile",
-      "body": "At home in classrooms, worship, stages and studios."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For percussionists, schools and bands."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -4146,40 +4146,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland MH212 12\" V-Drum Mesh Head",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 95,
   "sku": "roland-mh212-12-v-drum-mesh-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. 12-inch size.",
-  "description": "The Roland MH212 12\" V-Drum Mesh Head is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 12-inch size.",
+  "shortDescription": "Drum head from Roland. A new head restores tone and response. 12-inch size.",
+  "description": "The Roland MH212 12\" V-Drum Mesh Head is a drum head from Roland. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 12-inch size.",
   "metaTitle": "Roland MH212 12\" V-Drum Mesh Head",
-  "metaDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. 12-inch size. The Roland MH212 12\" V-Drum Mesh Head is an electronic drum…",
+  "metaDescription": "Drum head from Roland. A new head restores tone and response. 12-inch size. The Roland MH212 12\" V-Drum Mesh Head is a drum head from Roland. A new head…",
   "content": [
    {
     "h2": "Roland MH212 12\" V-Drum Mesh Head Overview",
-    "body": "The Roland MH212 12\" V-Drum Mesh Head is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 12-inch size."
+    "body": "The Roland MH212 12\" V-Drum Mesh Head is a drum head from Roland. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 12-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -4191,40 +4191,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland MH210 10\" V-Drum Mesh Head",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 78,
   "sku": "roland-mh210-10-v-drum-mesh-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. 10-inch size.",
-  "description": "The Roland MH210 10\" V-Drum Mesh Head is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 10-inch size.",
+  "shortDescription": "Drum head from Roland. A new head restores tone and response. 10-inch size.",
+  "description": "The Roland MH210 10\" V-Drum Mesh Head is a drum head from Roland. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 10-inch size.",
   "metaTitle": "Roland MH210 10\" V-Drum Mesh Head",
-  "metaDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. 10-inch size. The Roland MH210 10\" V-Drum Mesh Head is an electronic drum…",
+  "metaDescription": "Drum head from Roland. A new head restores tone and response. 10-inch size. The Roland MH210 10\" V-Drum Mesh Head is a drum head from Roland. A new head…",
   "content": [
    {
     "h2": "Roland MH210 10\" V-Drum Mesh Head Overview",
-    "body": "The Roland MH210 10\" V-Drum Mesh Head is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 10-inch size."
+    "body": "The Roland MH210 10\" V-Drum Mesh Head is a drum head from Roland. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 10-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -4236,40 +4236,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland MH28 8\" V-Drum Mesh Head",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 69,
   "sku": "roland-mh28-8-v-drum-mesh-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. 8-inch size.",
-  "description": "The Roland MH28 8\" V-Drum Mesh Head is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 8-inch size.",
+  "shortDescription": "Drum head from Roland. A new head restores tone and response. 8-inch size.",
+  "description": "The Roland MH28 8\" V-Drum Mesh Head is a drum head from Roland. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 8-inch size.",
   "metaTitle": "Roland MH28 8\" V-Drum Mesh Head",
-  "metaDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. 8-inch size. The Roland MH28 8\" V-Drum Mesh Head is an electronic drum kit…",
+  "metaDescription": "Drum head from Roland. A new head restores tone and response. 8-inch size. The Roland MH28 8\" V-Drum Mesh Head is a drum head from Roland. A new head…",
   "content": [
    {
     "h2": "Roland MH28 8\" V-Drum Mesh Head Overview",
-    "body": "The Roland MH28 8\" V-Drum Mesh Head is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 8-inch size."
+    "body": "The Roland MH28 8\" V-Drum Mesh Head is a drum head from Roland. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 8-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -4281,40 +4281,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Roland MH214 14\" V-Drum Mesh Head",
   "brand": "Roland",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 105,
   "sku": "roland-mh214-14-v-drum-mesh-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. 14-inch size.",
-  "description": "The Roland MH214 14\" V-Drum Mesh Head is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 14-inch size.",
+  "shortDescription": "Drum head from Roland. A new head restores tone and response. 14-inch size.",
+  "description": "The Roland MH214 14\" V-Drum Mesh Head is a drum head from Roland. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 14-inch size.",
   "metaTitle": "Roland MH214 14\" V-Drum Mesh Head",
-  "metaDescription": "Electronic drum kit from Roland. Play with headphones without disturbing others. 14-inch size. The Roland MH214 14\" V-Drum Mesh Head is an electronic drum…",
+  "metaDescription": "Drum head from Roland. A new head restores tone and response. 14-inch size. The Roland MH214 14\" V-Drum Mesh Head is a drum head from Roland. A new head…",
   "content": [
    {
     "h2": "Roland MH214 14\" V-Drum Mesh Head Overview",
-    "body": "The Roland MH214 14\" V-Drum Mesh Head is an electronic drum kit from Roland. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 14-inch size."
+    "body": "The Roland MH214 14\" V-Drum Mesh Head is a drum head from Roland. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 14-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -4596,40 +4596,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Behringer XD80USB Electronic Drumkit",
   "brand": "Behringer",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Electronic Drum Kits",
   "price": 920,
   "sku": "behringer-xd80usb-electronic-drumkit",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Behringer. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Behringer XD80USB Electronic Drumkit is a drum accessory from Behringer. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Electronic drum kit from Behringer. Play with headphones without disturbing others.",
+  "description": "The Behringer XD80USB Electronic Drumkit is an electronic drum kit from Behringer. Play with headphones without disturbing others. A drum module with kits and training features.",
   "metaTitle": "Behringer XD80USB Electronic Drumkit",
-  "metaDescription": "Drum accessory from Behringer. Keeps your kit protected, tuned or practice-ready. The Behringer XD80USB Electronic Drumkit is a drum accessory from…",
+  "metaDescription": "Electronic drum kit from Behringer. Play with headphones without disturbing others. The Behringer XD80USB Electronic Drumkit is an electronic drum kit from…",
   "content": [
    {
     "h2": "Behringer XD80USB Electronic Drumkit Overview",
-    "body": "The Behringer XD80USB Electronic Drumkit is a drum accessory from Behringer. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Behringer XD80USB Electronic Drumkit is an electronic drum kit from Behringer. Play with headphones without disturbing others. A drum module with kits and training features."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Quiet Practice",
+      "body": "Play with headphones without disturbing others."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Built-In Sounds",
+      "body": "A drum module with kits and training features."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Recording Friendly",
+      "body": "Connects to a computer on many models."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For home practice, students and studio work."
    }
   ],
   "images": [
@@ -4956,40 +4956,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Pearl Compact Traveller Slimline Drum Kit w/Carry Bag",
   "brand": "Pearl Drums",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Acoustic Drum Kits & Shells",
   "price": 483,
   "sku": "pearl-compact-traveller-slimline-drum-kit-w-carry-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Pearl Drums. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Pearl Compact Traveller Slimline Drum Kit w/Carry Bag is a drum accessory from Pearl Drums. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Acoustic drum kit from Pearl Drums. Drums configured as listed in the product name.",
+  "description": "The Pearl Compact Traveller Slimline Drum Kit w/Carry Bag is an acoustic drum kit from Pearl Drums. Drums configured as listed in the product name. The response and dynamics of acoustic drums.",
   "metaTitle": "Pearl Compact Traveller Slimline Drum Kit w/Carry Bag",
-  "metaDescription": "Drum accessory from Pearl Drums. Keeps your kit protected, tuned or practice-ready. The Pearl Compact Traveller Slimline Drum Kit w/Carry Bag is a drum…",
+  "metaDescription": "Acoustic drum kit from Pearl Drums. Drums configured as listed in the product name. The Pearl Compact Traveller Slimline Drum Kit w/Carry Bag is an acoustic…",
   "content": [
    {
     "h2": "Pearl Compact Traveller Slimline Drum Kit w/Carry Bag Overview",
-    "body": "The Pearl Compact Traveller Slimline Drum Kit w/Carry Bag is a drum accessory from Pearl Drums. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Pearl Compact Traveller Slimline Drum Kit w/Carry Bag is an acoustic drum kit from Pearl Drums. Drums configured as listed in the product name. The response and dynamics of acoustic drums."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Complete Setup",
+      "body": "Drums configured as listed in the product name."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Real Acoustic Feel",
+      "body": "The response and dynamics of acoustic drums."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Gig and Practice",
+      "body": "Suited to rehearsal, gigs and home practice spaces."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For drummers, schools, churches and studios."
    }
   ],
   "images": [
@@ -14766,19 +14766,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Efnote EFD-T1070WS 10 X 7\" Tom - White Sparkle",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Electronic Percussion & Pads",
   "price": 573,
   "sku": "efnote-efd-t1070ws-10-x-7-tom-white-sparkle",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 7-inch size, White Sparkle finish.",
-  "description": "The Efnote EFD-T1070WS 10 X 7\" Tom - White Sparkle is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 7-inch size, White Sparkle finish.",
+  "shortDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 7-inch size, White Sparkle finish.",
+  "description": "The Efnote EFD-T1070WS 10 X 7\" Tom - White Sparkle is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 7-inch size, White Sparkle finish.",
   "metaTitle": "Efnote EFD-T1070WS 10 X 7\" Tom - White Sparkle",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 7-inch size, White Sparkle finish. The Efnote EFD-T1070WS 10 X 7\" Tom -…",
+  "metaDescription": "Electronic percussion pad from EFNOTE. Trigger extra sounds and samples. 7-inch size, White Sparkle finish. The Efnote EFD-T1070WS 10 X 7\" Tom - White…",
   "content": [
    {
     "h2": "Efnote EFD-T1070WS 10 X 7\" Tom - White Sparkle Overview",
-    "body": "The Efnote EFD-T1070WS 10 X 7\" Tom - White Sparkle is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 7-inch size, White Sparkle finish."
+    "body": "The Efnote EFD-T1070WS 10 X 7\" Tom - White Sparkle is an electronic percussion pad from EFNOTE. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 7-inch size, White Sparkle finish."
    },
    {
     "h2": "Key Features",
@@ -14788,18 +14788,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "7-inch size, White Sparkle finish."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Compact",
+      "body": "Fits on a drum kit or tabletop."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Stage and Studio",
+      "body": "For live performance and production."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers, percussionists and producers."
    }
   ],
   "images": [
@@ -15891,40 +15891,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Yamaha Stage Custom 14\" x 5.5\" Steel Snare Drum",
   "brand": "Yamaha",
   "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "subcategory": "Snare Drums",
   "price": 216,
   "sku": "yamaha-sss1455",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Yamaha. Drums configured as listed in the product name. 14-inch size.",
-  "description": "The Yamaha Stage Custom 14\" x 5.5\" Steel Snare Drum is an acoustic drum kit from Yamaha. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 14-inch size.",
+  "shortDescription": "Snare drum from Yamaha. The centre of a drummer’s sound. 14-inch size.",
+  "description": "The Yamaha Stage Custom 14\" x 5.5\" Steel Snare Drum is a snare drum from Yamaha. The centre of a drummer’s sound. Diameter and depth as given in the product name. Key details from the model name: 14-inch size.",
   "metaTitle": "Yamaha Stage Custom 14\" x 5.5\" Steel Snare Drum",
-  "metaDescription": "Acoustic drum kit from Yamaha. Drums configured as listed in the product name. 14-inch size. The Yamaha Stage Custom 14\" x 5.5\" Steel Snare Drum is an…",
+  "metaDescription": "Snare drum from Yamaha. The centre of a drummer’s sound. 14-inch size. The Yamaha Stage Custom 14\" x 5.5\" Steel Snare Drum is a snare drum from Yamaha. The…",
   "content": [
    {
     "h2": "Yamaha Stage Custom 14\" x 5.5\" Steel Snare Drum Overview",
-    "body": "The Yamaha Stage Custom 14\" x 5.5\" Steel Snare Drum is an acoustic drum kit from Yamaha. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 14-inch size."
+    "body": "The Yamaha Stage Custom 14\" x 5.5\" Steel Snare Drum is a snare drum from Yamaha. The centre of a drummer’s sound. Diameter and depth as given in the product name. Key details from the model name: 14-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete Setup",
-      "body": "Drums configured as listed in the product name."
+      "h3": "Signature Crack",
+      "body": "The centre of a drummer’s sound."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Sized as Listed",
+      "body": "Diameter and depth as given in the product name."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Tunable",
+      "body": "Tune high and crisp or low and fat."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers upgrading or adding to their kit."
    }
   ],
   "images": [
@@ -19986,40 +19986,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "DW Collector's Series 6.5x14 Polished Bell Brass Snare Drum",
   "brand": "DW",
   "category": "drums-percussion",
-  "subcategory": "Splash, China & FX Cymbals",
+  "subcategory": "Snare Drums",
   "price": 1847,
   "sku": "dw-collector-s-series-6-5x14-polished-bell-brass-snare-drum",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Effects cymbal from DW. Short splashes, trashy chinas and stacks for colour. 6.5x14 drum size.",
-  "description": "The DW Collector's Series 6.5x14 Polished Bell Brass Snare Drum is an effects cymbal from DW. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 6.5x14 drum size.",
+  "shortDescription": "Snare drum from DW. The centre of a drummer’s sound. 6.5x14 drum size.",
+  "description": "The DW Collector's Series 6.5x14 Polished Bell Brass Snare Drum is a snare drum from DW. The centre of a drummer’s sound. Diameter and depth as given in the product name. Key details from the model name: 6.5x14 drum size.",
   "metaTitle": "DW Collector's Series 6.5x14 Polished Bell Brass Snare Drum",
-  "metaDescription": "Effects cymbal from DW. Short splashes, trashy chinas and stacks for colour. 6.5x14 drum size. The DW Collector's Series 6.5x14 Polished Bell Brass Snare…",
+  "metaDescription": "Snare drum from DW. The centre of a drummer’s sound. 6.5x14 drum size. The DW Collector's Series 6.5x14 Polished Bell Brass Snare Drum is a snare drum from…",
   "content": [
    {
     "h2": "DW Collector's Series 6.5x14 Polished Bell Brass Snare Drum Overview",
-    "body": "The DW Collector's Series 6.5x14 Polished Bell Brass Snare Drum is an effects cymbal from DW. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 6.5x14 drum size."
+    "body": "The DW Collector's Series 6.5x14 Polished Bell Brass Snare Drum is a snare drum from DW. The centre of a drummer’s sound. Diameter and depth as given in the product name. Key details from the model name: 6.5x14 drum size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Character Accents",
-      "body": "Short splashes, trashy chinas and stacks for colour."
+      "h3": "Signature Crack",
+      "body": "The centre of a drummer’s sound."
      },
      {
-      "h3": "Expand Your Set-Up",
-      "body": "Adds variety beyond crashes and rides."
+      "h3": "Sized as Listed",
+      "body": "Diameter and depth as given in the product name."
      },
      {
-      "h3": "Size as Listed",
-      "body": "Diameter as given in the product name."
+      "h3": "Tunable",
+      "body": "Tune high and crisp or low and fat."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers who want more sounds."
+    "body": "For drummers upgrading or adding to their kit."
    }
   ],
   "images": [
@@ -23496,19 +23496,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Zildjian 20\" Student Cymbal Backpack - Black Raincloud",
   "brand": "Zildjian",
   "category": "drums-percussion",
-  "subcategory": "Splash, China & FX Cymbals",
+  "subcategory": "Drum Accessories & Cases",
   "price": 113,
   "sku": "zildjian-20-student-cymbal-backpack-black-raincloud",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. 20-inch size, Black Raincloud finish.",
-  "description": "The Zildjian 20\" Student Cymbal Backpack - Black Raincloud is an effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 20-inch size, Black Raincloud finish.",
+  "shortDescription": "Drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. 20-inch size, Black Raincloud finish.",
+  "description": "The Zildjian 20\" Student Cymbal Backpack - Black Raincloud is a drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name. Key details from the model name: 20-inch size, Black Raincloud finish.",
   "metaTitle": "Zildjian 20\" Student Cymbal Backpack - Black Raincloud",
-  "metaDescription": "Effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. 20-inch size, Black Raincloud finish.",
+  "metaDescription": "Drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. 20-inch size, Black Raincloud finish. The Zildjian 20\" Student Cymbal…",
   "content": [
    {
     "h2": "Zildjian 20\" Student Cymbal Backpack - Black Raincloud Overview",
-    "body": "The Zildjian 20\" Student Cymbal Backpack - Black Raincloud is an effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 20-inch size, Black Raincloud finish."
+    "body": "The Zildjian 20\" Student Cymbal Backpack - Black Raincloud is a drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name. Key details from the model name: 20-inch size, Black Raincloud finish."
    },
    {
     "h2": "Key Features",
@@ -23518,18 +23518,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "20-inch size, Black Raincloud finish."
      },
      {
-      "h3": "Expand Your Set-Up",
-      "body": "Adds variety beyond crashes and rides."
+      "h3": "Proper Fit",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Size as Listed",
-      "body": "Diameter as given in the product name."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers who want more sounds."
+    "body": "For drummers at home, in rehearsal and on tour."
    }
   ],
   "images": [
@@ -27141,40 +27141,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Sabian Cymbits O-Zone Chains",
   "brand": "Sabian",
   "category": "drums-percussion",
-  "subcategory": "Splash, China & FX Cymbals",
+  "subcategory": "Drum Accessories & Cases",
   "price": 85,
   "sku": "sabian-cymbits-o-zone-chains",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour.",
-  "description": "The Sabian Cymbits O-Zone Chains is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides.",
+  "shortDescription": "Drum accessory from Sabian. Keeps your kit protected, tuned or practice-ready.",
+  "description": "The Sabian Cymbits O-Zone Chains is a drum accessory from Sabian. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
   "metaTitle": "Sabian Cymbits O-Zone Chains",
-  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. The Sabian Cymbits O-Zone Chains is an effects cymbal from Sabian. Short…",
+  "metaDescription": "Drum accessory from Sabian. Keeps your kit protected, tuned or practice-ready. The Sabian Cymbits O-Zone Chains is a drum accessory from Sabian. Keeps your…",
   "content": [
    {
     "h2": "Sabian Cymbits O-Zone Chains Overview",
-    "body": "The Sabian Cymbits O-Zone Chains is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides."
+    "body": "The Sabian Cymbits O-Zone Chains is a drum accessory from Sabian. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Character Accents",
-      "body": "Short splashes, trashy chinas and stacks for colour."
+      "h3": "Kit Essential",
+      "body": "Keeps your kit protected, tuned or practice-ready."
      },
      {
-      "h3": "Expand Your Set-Up",
-      "body": "Adds variety beyond crashes and rides."
+      "h3": "Proper Fit",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Size as Listed",
-      "body": "Diameter as given in the product name."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers who want more sounds."
+    "body": "For drummers at home, in rehearsal and on tour."
    }
   ],
   "images": [
@@ -28266,40 +28266,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Paiste PST3 Essential 2pc Cymbal Set - 14HH/18CR",
   "brand": "Paiste",
   "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "subcategory": "Cymbal Packs",
   "price": 322,
   "sku": "paiste-pst3-essential-2pc-cymbal-set-14hh-18cr",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Paiste. Drums configured as listed in the product name. 2-piece configuration.",
-  "description": "The Paiste PST3 Essential 2pc Cymbal Set - 14HH/18CR is an acoustic drum kit from Paiste. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 2-piece configuration.",
+  "shortDescription": "Cymbal pack from Paiste. Cymbals chosen to work together. 2-piece configuration.",
+  "description": "The Paiste PST3 Essential 2pc Cymbal Set - 14HH/18CR is a cymbal pack from Paiste. Cymbals chosen to work together. A complete set-up in one purchase. Key details from the model name: 2-piece configuration.",
   "metaTitle": "Paiste PST3 Essential 2pc Cymbal Set - 14HH/18CR",
-  "metaDescription": "Acoustic drum kit from Paiste. Drums configured as listed in the product name. 2-piece configuration. The Paiste PST3 Essential 2pc Cymbal Set - 14HH/18CR…",
+  "metaDescription": "Cymbal pack from Paiste. Cymbals chosen to work together. 2-piece configuration. The Paiste PST3 Essential 2pc Cymbal Set - 14HH/18CR is a cymbal pack from…",
   "content": [
    {
     "h2": "Paiste PST3 Essential 2pc Cymbal Set - 14HH/18CR Overview",
-    "body": "The Paiste PST3 Essential 2pc Cymbal Set - 14HH/18CR is an acoustic drum kit from Paiste. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 2-piece configuration."
+    "body": "The Paiste PST3 Essential 2pc Cymbal Set - 14HH/18CR is a cymbal pack from Paiste. Cymbals chosen to work together. A complete set-up in one purchase. Key details from the model name: 2-piece configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete Setup",
-      "body": "Drums configured as listed in the product name."
+      "h3": "Matched Set",
+      "body": "Cymbals chosen to work together."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Great Value",
+      "body": "A complete set-up in one purchase."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Sizes as Listed",
+      "body": "Sizes as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers starting or upgrading a set-up."
    }
   ],
   "images": [
@@ -29166,19 +29166,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Zildjian 20\" Student Cymbal Backpack - Orange Burst",
   "brand": "Zildjian",
   "category": "drums-percussion",
-  "subcategory": "Splash, China & FX Cymbals",
+  "subcategory": "Drum Accessories & Cases",
   "price": 113,
   "sku": "zildjian-20-student-cymbal-backpack-orange-burst",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. 20-inch size, Orange Burst finish.",
-  "description": "The Zildjian 20\" Student Cymbal Backpack - Orange Burst is an effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 20-inch size, Orange Burst finish.",
+  "shortDescription": "Drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. 20-inch size, Orange Burst finish.",
+  "description": "The Zildjian 20\" Student Cymbal Backpack - Orange Burst is a drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name. Key details from the model name: 20-inch size, Orange Burst finish.",
   "metaTitle": "Zildjian 20\" Student Cymbal Backpack - Orange Burst",
-  "metaDescription": "Effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. 20-inch size, Orange Burst finish. The Zildjian 20\" Student Cymbal…",
+  "metaDescription": "Drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. 20-inch size, Orange Burst finish. The Zildjian 20\" Student Cymbal Backpack…",
   "content": [
    {
     "h2": "Zildjian 20\" Student Cymbal Backpack - Orange Burst Overview",
-    "body": "The Zildjian 20\" Student Cymbal Backpack - Orange Burst is an effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 20-inch size, Orange Burst finish."
+    "body": "The Zildjian 20\" Student Cymbal Backpack - Orange Burst is a drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name. Key details from the model name: 20-inch size, Orange Burst finish."
    },
    {
     "h2": "Key Features",
@@ -29188,18 +29188,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "20-inch size, Orange Burst finish."
      },
      {
-      "h3": "Expand Your Set-Up",
-      "body": "Adds variety beyond crashes and rides."
+      "h3": "Proper Fit",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Size as Listed",
-      "body": "Diameter as given in the product name."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers who want more sounds."
+    "body": "For drummers at home, in rehearsal and on tour."
    }
   ],
   "images": [
@@ -29211,19 +29211,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Zildjian 20\" Student Cymbal Backpack - Purple Galaxy",
   "brand": "Zildjian",
   "category": "drums-percussion",
-  "subcategory": "Splash, China & FX Cymbals",
+  "subcategory": "Drum Accessories & Cases",
   "price": 113,
   "sku": "zildjian-20-student-cymbal-backpack-purple-galaxy",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. 20-inch size, Purple Galaxy finish.",
-  "description": "The Zildjian 20\" Student Cymbal Backpack - Purple Galaxy is an effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 20-inch size, Purple Galaxy finish.",
+  "shortDescription": "Drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. 20-inch size, Purple Galaxy finish.",
+  "description": "The Zildjian 20\" Student Cymbal Backpack - Purple Galaxy is a drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name. Key details from the model name: 20-inch size, Purple Galaxy finish.",
   "metaTitle": "Zildjian 20\" Student Cymbal Backpack - Purple Galaxy",
-  "metaDescription": "Effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. 20-inch size, Purple Galaxy finish. The Zildjian 20\" Student Cymbal…",
+  "metaDescription": "Drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. 20-inch size, Purple Galaxy finish. The Zildjian 20\" Student Cymbal…",
   "content": [
    {
     "h2": "Zildjian 20\" Student Cymbal Backpack - Purple Galaxy Overview",
-    "body": "The Zildjian 20\" Student Cymbal Backpack - Purple Galaxy is an effects cymbal from Zildjian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 20-inch size, Purple Galaxy finish."
+    "body": "The Zildjian 20\" Student Cymbal Backpack - Purple Galaxy is a drum accessory from Zildjian. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name. Key details from the model name: 20-inch size, Purple Galaxy finish."
    },
    {
     "h2": "Key Features",
@@ -29233,18 +29233,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "20-inch size, Purple Galaxy finish."
      },
      {
-      "h3": "Expand Your Set-Up",
-      "body": "Adds variety beyond crashes and rides."
+      "h3": "Proper Fit",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Size as Listed",
-      "body": "Diameter as given in the product name."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers who want more sounds."
+    "body": "For drummers at home, in rehearsal and on tour."
    }
   ],
   "images": [
@@ -33036,40 +33036,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Sabian Mike Portnoy 3pc AA Max Bell Chime Set",
   "brand": "Sabian",
   "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 546,
   "sku": "sabian-mike-portnoy-3pc-aa-max-bell-chime-set",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Sabian. Drums configured as listed in the product name. 3-piece configuration.",
-  "description": "The Sabian Mike Portnoy 3pc AA Max Bell Chime Set is an acoustic drum kit from Sabian. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 3-piece configuration.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 3-piece configuration.",
+  "description": "The Sabian Mike Portnoy 3pc AA Max Bell Chime Set is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 3-piece configuration.",
   "metaTitle": "Sabian Mike Portnoy 3pc AA Max Bell Chime Set",
-  "metaDescription": "Acoustic drum kit from Sabian. Drums configured as listed in the product name. 3-piece configuration. The Sabian Mike Portnoy 3pc AA Max Bell Chime Set is…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 3-piece configuration. The Sabian Mike Portnoy 3pc AA Max Bell Chime Set is…",
   "content": [
    {
     "h2": "Sabian Mike Portnoy 3pc AA Max Bell Chime Set Overview",
-    "body": "The Sabian Mike Portnoy 3pc AA Max Bell Chime Set is an acoustic drum kit from Sabian. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 3-piece configuration."
+    "body": "The Sabian Mike Portnoy 3pc AA Max Bell Chime Set is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 3-piece configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete Setup",
-      "body": "Drums configured as listed in the product name."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -40686,40 +40686,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Sabian SBR 2pc Cymbal Pack - 14/18 (SBR5002)",
   "brand": "Sabian",
   "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "subcategory": "Cymbal Packs",
   "price": 312,
   "sku": "sabian-sbr-2-pack",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Sabian. Drums configured as listed in the product name. 2-piece configuration.",
-  "description": "The Sabian SBR 2pc Cymbal Pack - 14/18 (SBR5002) is an acoustic drum kit from Sabian. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 2-piece configuration.",
+  "shortDescription": "Cymbal pack from Sabian. Cymbals chosen to work together. 2-piece configuration.",
+  "description": "The Sabian SBR 2pc Cymbal Pack - 14/18 (SBR5002) is a cymbal pack from Sabian. Cymbals chosen to work together. A complete set-up in one purchase. Key details from the model name: 2-piece configuration.",
   "metaTitle": "Sabian SBR 2pc Cymbal Pack - 14/18 (SBR5002)",
-  "metaDescription": "Acoustic drum kit from Sabian. Drums configured as listed in the product name. 2-piece configuration. The Sabian SBR 2pc Cymbal Pack - 14/18 (SBR5002) is an…",
+  "metaDescription": "Cymbal pack from Sabian. Cymbals chosen to work together. 2-piece configuration. The Sabian SBR 2pc Cymbal Pack - 14/18 (SBR5002) is a cymbal pack from…",
   "content": [
    {
     "h2": "Sabian SBR 2pc Cymbal Pack - 14/18 Overview",
-    "body": "The Sabian SBR 2pc Cymbal Pack - 14/18 (SBR5002) is an acoustic drum kit from Sabian. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 2-piece configuration."
+    "body": "The Sabian SBR 2pc Cymbal Pack - 14/18 (SBR5002) is a cymbal pack from Sabian. Cymbals chosen to work together. A complete set-up in one purchase. Key details from the model name: 2-piece configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete Setup",
-      "body": "Drums configured as listed in the product name."
+      "h3": "Matched Set",
+      "body": "Cymbals chosen to work together."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Great Value",
+      "body": "A complete set-up in one purchase."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Sizes as Listed",
+      "body": "Sizes as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers starting or upgrading a set-up."
    }
   ],
   "images": [
@@ -41856,40 +41856,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Sabian Aax 8\" Airsplash Brilliant (20805XAB)",
   "brand": "Sabian",
   "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "subcategory": "Splash, China & FX Cymbals",
   "price": 255,
   "sku": "sabian-aax-8-airsplash-br",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from Sabian. Trigger extra sounds and samples. 8-inch size.",
-  "description": "The Sabian Aax 8\" Airsplash Brilliant (20805XAB) is an electronic percussion pad from Sabian. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 8-inch size.",
+  "shortDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 8-inch size.",
+  "description": "The Sabian Aax 8\" Airsplash Brilliant (20805XAB) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 8-inch size.",
   "metaTitle": "Sabian Aax 8\" Airsplash Brilliant (20805XAB)",
-  "metaDescription": "Electronic percussion pad from Sabian. Trigger extra sounds and samples. 8-inch size. The Sabian Aax 8\" Airsplash Brilliant (20805XAB) is an electronic…",
+  "metaDescription": "Effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. 8-inch size. The Sabian Aax 8\" Airsplash Brilliant (20805XAB) is an effects…",
   "content": [
    {
     "h2": "Sabian Aax 8\" Airsplash Brilliant Overview",
-    "body": "The Sabian Aax 8\" Airsplash Brilliant (20805XAB) is an electronic percussion pad from Sabian. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 8-inch size."
+    "body": "The Sabian Aax 8\" Airsplash Brilliant (20805XAB) is an effects cymbal from Sabian. Short splashes, trashy chinas and stacks for colour. Adds variety beyond crashes and rides. Key details from the model name: 8-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Character Accents",
+      "body": "Short splashes, trashy chinas and stacks for colour."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Expand Your Set-Up",
+      "body": "Adds variety beyond crashes and rides."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Size as Listed",
+      "body": "Diameter as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For drummers who want more sounds."
    }
   ],
   "images": [
@@ -44961,40 +44961,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Zildjian K Series 4pc Cymbal Pack (K0800)",
   "brand": "Zildjian",
   "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "subcategory": "Cymbal Packs",
   "price": 2165,
   "sku": "zildjian-k-series-4pc-cymbal-pack",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Zildjian. Drums configured as listed in the product name. 4-piece configuration.",
-  "description": "The Zildjian K Series 4pc Cymbal Pack (K0800) is an acoustic drum kit from Zildjian. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 4-piece configuration.",
+  "shortDescription": "Cymbal pack from Zildjian. Cymbals chosen to work together. 4-piece configuration.",
+  "description": "The Zildjian K Series 4pc Cymbal Pack (K0800) is a cymbal pack from Zildjian. Cymbals chosen to work together. A complete set-up in one purchase. Key details from the model name: 4-piece configuration.",
   "metaTitle": "Zildjian K Series 4pc Cymbal Pack (K0800)",
-  "metaDescription": "Acoustic drum kit from Zildjian. Drums configured as listed in the product name. 4-piece configuration. The Zildjian K Series 4pc Cymbal Pack (K0800) is an…",
+  "metaDescription": "Cymbal pack from Zildjian. Cymbals chosen to work together. 4-piece configuration. The Zildjian K Series 4pc Cymbal Pack (K0800) is a cymbal pack from…",
   "content": [
    {
     "h2": "Zildjian K Series 4pc Cymbal Pack Overview",
-    "body": "The Zildjian K Series 4pc Cymbal Pack (K0800) is an acoustic drum kit from Zildjian. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 4-piece configuration."
+    "body": "The Zildjian K Series 4pc Cymbal Pack (K0800) is a cymbal pack from Zildjian. Cymbals chosen to work together. A complete set-up in one purchase. Key details from the model name: 4-piece configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete Setup",
-      "body": "Drums configured as listed in the product name."
+      "h3": "Matched Set",
+      "body": "Cymbals chosen to work together."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Great Value",
+      "body": "A complete set-up in one purchase."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Sizes as Listed",
+      "body": "Sizes as given in the product name."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers starting or upgrading a set-up."
    }
   ],
   "images": [
@@ -47526,40 +47526,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-MDH12 12\" Mesh Drum Head",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 70,
   "sku": "ef-note-efd-mdh12-12-mesh-drum-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 12-inch size.",
-  "description": "The EFNOTE EFD-MDH12 12\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 12-inch size.",
+  "shortDescription": "Drum head from EFNOTE. A new head restores tone and response. 12-inch size.",
+  "description": "The EFNOTE EFD-MDH12 12\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 12-inch size.",
   "metaTitle": "EFNOTE EFD-MDH12 12\" Mesh Drum Head",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 12-inch size. The EFNOTE EFD-MDH12 12\" Mesh Drum Head is an electronic drum…",
+  "metaDescription": "Drum head from EFNOTE. A new head restores tone and response. 12-inch size. The EFNOTE EFD-MDH12 12\" Mesh Drum Head is a drum head from EFNOTE. A new head…",
   "content": [
    {
     "h2": "EFNOTE EFD-MDH12 12\" Mesh Drum Head Overview",
-    "body": "The EFNOTE EFD-MDH12 12\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 12-inch size."
+    "body": "The EFNOTE EFD-MDH12 12\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 12-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -50541,40 +50541,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-MDH20 20\" Mesh Drum Head",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 114,
   "sku": "ef-note-efd-mdh20-20-mesh-drum-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 20-inch size.",
-  "description": "The EFNOTE EFD-MDH20 20\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 20-inch size.",
+  "shortDescription": "Drum head from EFNOTE. A new head restores tone and response. 20-inch size.",
+  "description": "The EFNOTE EFD-MDH20 20\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 20-inch size.",
   "metaTitle": "EFNOTE EFD-MDH20 20\" Mesh Drum Head",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 20-inch size. The EFNOTE EFD-MDH20 20\" Mesh Drum Head is an electronic drum…",
+  "metaDescription": "Drum head from EFNOTE. A new head restores tone and response. 20-inch size. The EFNOTE EFD-MDH20 20\" Mesh Drum Head is a drum head from EFNOTE. A new head…",
   "content": [
    {
     "h2": "EFNOTE EFD-MDH20 20\" Mesh Drum Head Overview",
-    "body": "The EFNOTE EFD-MDH20 20\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 20-inch size."
+    "body": "The EFNOTE EFD-MDH20 20\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 20-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -50586,40 +50586,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-MDH16 16\" Mesh Drum Head",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 95,
   "sku": "ef-note-efd-mdh16-16-mesh-drum-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 16-inch size.",
-  "description": "The EFNOTE EFD-MDH16 16\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 16-inch size.",
+  "shortDescription": "Drum head from EFNOTE. A new head restores tone and response. 16-inch size.",
+  "description": "The EFNOTE EFD-MDH16 16\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 16-inch size.",
   "metaTitle": "EFNOTE EFD-MDH16 16\" Mesh Drum Head",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 16-inch size. The EFNOTE EFD-MDH16 16\" Mesh Drum Head is an electronic drum…",
+  "metaDescription": "Drum head from EFNOTE. A new head restores tone and response. 16-inch size. The EFNOTE EFD-MDH16 16\" Mesh Drum Head is a drum head from EFNOTE. A new head…",
   "content": [
    {
     "h2": "EFNOTE EFD-MDH16 16\" Mesh Drum Head Overview",
-    "body": "The EFNOTE EFD-MDH16 16\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 16-inch size."
+    "body": "The EFNOTE EFD-MDH16 16\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 16-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -50631,40 +50631,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-MDH15 15\" Mesh Drum Head",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 83,
   "sku": "ef-note-efd-mdh15-15-mesh-drum-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 15-inch size.",
-  "description": "The EFNOTE EFD-MDH15 15\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 15-inch size.",
+  "shortDescription": "Drum head from EFNOTE. A new head restores tone and response. 15-inch size.",
+  "description": "The EFNOTE EFD-MDH15 15\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 15-inch size.",
   "metaTitle": "EFNOTE EFD-MDH15 15\" Mesh Drum Head",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 15-inch size. The EFNOTE EFD-MDH15 15\" Mesh Drum Head is an electronic drum…",
+  "metaDescription": "Drum head from EFNOTE. A new head restores tone and response. 15-inch size. The EFNOTE EFD-MDH15 15\" Mesh Drum Head is a drum head from EFNOTE. A new head…",
   "content": [
    {
     "h2": "EFNOTE EFD-MDH15 15\" Mesh Drum Head Overview",
-    "body": "The EFNOTE EFD-MDH15 15\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 15-inch size."
+    "body": "The EFNOTE EFD-MDH15 15\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 15-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -50676,40 +50676,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-MDH14 14\" Mesh Drum Head",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 79,
   "sku": "ef-note-efd-mdh14-14-mesh-drum-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 14-inch size.",
-  "description": "The EFNOTE EFD-MDH14 14\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 14-inch size.",
+  "shortDescription": "Drum head from EFNOTE. A new head restores tone and response. 14-inch size.",
+  "description": "The EFNOTE EFD-MDH14 14\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 14-inch size.",
   "metaTitle": "EFNOTE EFD-MDH14 14\" Mesh Drum Head",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 14-inch size. The EFNOTE EFD-MDH14 14\" Mesh Drum Head is an electronic drum…",
+  "metaDescription": "Drum head from EFNOTE. A new head restores tone and response. 14-inch size. The EFNOTE EFD-MDH14 14\" Mesh Drum Head is a drum head from EFNOTE. A new head…",
   "content": [
    {
     "h2": "EFNOTE EFD-MDH14 14\" Mesh Drum Head Overview",
-    "body": "The EFNOTE EFD-MDH14 14\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 14-inch size."
+    "body": "The EFNOTE EFD-MDH14 14\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 14-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -50721,40 +50721,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-MDH13 13\" Mesh Drum Head",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 75,
   "sku": "ef-note-efd-mdh13-13-mesh-drum-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 13-inch size.",
-  "description": "The EFNOTE EFD-MDH13 13\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 13-inch size.",
+  "shortDescription": "Drum head from EFNOTE. A new head restores tone and response. 13-inch size.",
+  "description": "The EFNOTE EFD-MDH13 13\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 13-inch size.",
   "metaTitle": "EFNOTE EFD-MDH13 13\" Mesh Drum Head",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 13-inch size. The EFNOTE EFD-MDH13 13\" Mesh Drum Head is an electronic drum…",
+  "metaDescription": "Drum head from EFNOTE. A new head restores tone and response. 13-inch size. The EFNOTE EFD-MDH13 13\" Mesh Drum Head is a drum head from EFNOTE. A new head…",
   "content": [
    {
     "h2": "EFNOTE EFD-MDH13 13\" Mesh Drum Head Overview",
-    "body": "The EFNOTE EFD-MDH13 13\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 13-inch size."
+    "body": "The EFNOTE EFD-MDH13 13\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 13-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -50766,40 +50766,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-MDH11 11\" Mesh Drum Head",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 61,
   "sku": "ef-note-efd-mdh11-11-mesh-drum-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 11-inch size.",
-  "description": "The EFNOTE EFD-MDH11 11\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 11-inch size.",
+  "shortDescription": "Drum head from EFNOTE. A new head restores tone and response. 11-inch size.",
+  "description": "The EFNOTE EFD-MDH11 11\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 11-inch size.",
   "metaTitle": "EFNOTE EFD-MDH11 11\" Mesh Drum Head",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 11-inch size. The EFNOTE EFD-MDH11 11\" Mesh Drum Head is an electronic drum…",
+  "metaDescription": "Drum head from EFNOTE. A new head restores tone and response. 11-inch size. The EFNOTE EFD-MDH11 11\" Mesh Drum Head is a drum head from EFNOTE. A new head…",
   "content": [
    {
     "h2": "EFNOTE EFD-MDH11 11\" Mesh Drum Head Overview",
-    "body": "The EFNOTE EFD-MDH11 11\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 11-inch size."
+    "body": "The EFNOTE EFD-MDH11 11\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 11-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -50811,40 +50811,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "EFNOTE EFD-MDH10 10\" Mesh Drum Head",
   "brand": "EFNOTE",
   "category": "drums-percussion",
-  "subcategory": "Electronic Drum Kits",
+  "subcategory": "Drum Heads",
   "price": 52,
   "sku": "ef-note-efd-mdh10-10-mesh-drum-head",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 10-inch size.",
-  "description": "The EFNOTE EFD-MDH10 10\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 10-inch size.",
+  "shortDescription": "Drum head from EFNOTE. A new head restores tone and response. 10-inch size.",
+  "description": "The EFNOTE EFD-MDH10 10\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 10-inch size.",
   "metaTitle": "EFNOTE EFD-MDH10 10\" Mesh Drum Head",
-  "metaDescription": "Electronic drum kit from EFNOTE. Play with headphones without disturbing others. 10-inch size. The EFNOTE EFD-MDH10 10\" Mesh Drum Head is an electronic drum…",
+  "metaDescription": "Drum head from EFNOTE. A new head restores tone and response. 10-inch size. The EFNOTE EFD-MDH10 10\" Mesh Drum Head is a drum head from EFNOTE. A new head…",
   "content": [
    {
     "h2": "EFNOTE EFD-MDH10 10\" Mesh Drum Head Overview",
-    "body": "The EFNOTE EFD-MDH10 10\" Mesh Drum Head is an electronic drum kit from EFNOTE. Play with headphones without disturbing others. A drum module with kits and training features. Key details from the model name: 10-inch size."
+    "body": "The EFNOTE EFD-MDH10 10\" Mesh Drum Head is a drum head from EFNOTE. A new head restores tone and response. Diameter as given in the product name. Key details from the model name: 10-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Quiet Practice",
-      "body": "Play with headphones without disturbing others."
+      "h3": "Fresh Sound",
+      "body": "A new head restores tone and response."
      },
      {
-      "h3": "Built-In Sounds",
-      "body": "A drum module with kits and training features."
+      "h3": "Sized as Listed",
+      "body": "Diameter as given in the product name."
      },
      {
-      "h3": "Recording Friendly",
-      "body": "Connects to a computer on many models."
+      "h3": "Tuning Range",
+      "body": "Holds tuning for gigs and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For home practice, students and studio work."
+    "body": "For drummers maintaining their kit."
    }
   ],
   "images": [
@@ -54906,40 +54906,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Gator GP-007A Drum Stick and Mallet Bag",
   "brand": "Gator",
   "category": "drums-percussion",
-  "subcategory": "Drumsticks & Mallets",
+  "subcategory": "Drum Accessories & Cases",
   "price": 34,
   "sku": "gator-drum-stick-and-mallet-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Set of drumsticks or mallets from Gator. Shaped for control and comfort.",
-  "description": "The Gator GP-007A Drum Stick and Mallet Bag is a set of drumsticks or mallets from Gator. Shaped for control and comfort. Tips and materials change the sound you get.",
+  "shortDescription": "Drum accessory from Gator. Keeps your kit protected, tuned or practice-ready.",
+  "description": "The Gator GP-007A Drum Stick and Mallet Bag is a drum accessory from Gator. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
   "metaTitle": "Gator GP-007A Drum Stick and Mallet Bag",
-  "metaDescription": "Set of drumsticks or mallets from Gator. Shaped for control and comfort. The Gator GP-007A Drum Stick and Mallet Bag is a set of drumsticks or mallets from…",
+  "metaDescription": "Drum accessory from Gator. Keeps your kit protected, tuned or practice-ready. The Gator GP-007A Drum Stick and Mallet Bag is a drum accessory from Gator.…",
   "content": [
    {
     "h2": "Gator GP-007A Drum Stick and Mallet Bag Overview",
-    "body": "The Gator GP-007A Drum Stick and Mallet Bag is a set of drumsticks or mallets from Gator. Shaped for control and comfort. Tips and materials change the sound you get."
+    "body": "The Gator GP-007A Drum Stick and Mallet Bag is a drum accessory from Gator. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Feel and Balance",
-      "body": "Shaped for control and comfort."
+      "h3": "Kit Essential",
+      "body": "Keeps your kit protected, tuned or practice-ready."
      },
      {
-      "h3": "Sound Options",
-      "body": "Tips and materials change the sound you get."
+      "h3": "Proper Fit",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Player Essential",
-      "body": "Every drummer needs spares."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers and percussionists."
+    "body": "For drummers at home, in rehearsal and on tour."
    }
   ],
   "images": [
@@ -56211,40 +56211,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Vater Acoustick (VMAS)",
   "brand": "Vater",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Drumsticks & Mallets",
   "price": 65,
   "sku": "vater-acoustick-speciality-sticks-vp-vmas",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Vater. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Vater Acoustick (VMAS) is a drum accessory from Vater. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Acoustick (VMAS) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Acoustick (VMAS)",
-  "metaDescription": "Drum accessory from Vater. Keeps your kit protected, tuned or practice-ready. The Vater Acoustick (VMAS) is a drum accessory from Vater. Keeps your kit…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Acoustick (VMAS) is a set of drumsticks or mallets from Vater. Shaped for…",
   "content": [
    {
     "h2": "Vater Acoustick Overview",
-    "body": "The Vater Acoustick (VMAS) is a drum accessory from Vater. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Vater Acoustick (VMAS) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -56616,40 +56616,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "CPK DB757 Clamp-Style Drum Stick Holder",
   "brand": "CPK",
   "category": "drums-percussion",
-  "subcategory": "Drumsticks & Mallets",
+  "subcategory": "Drum Accessories & Cases",
   "price": 15.85,
   "sku": "db757-drum-stick-holder-clamp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Set of drumsticks or mallets from CPK. Shaped for control and comfort.",
-  "description": "The CPK DB757 Clamp-Style Drum Stick Holder is a set of drumsticks or mallets from CPK. Shaped for control and comfort. Tips and materials change the sound you get.",
+  "shortDescription": "Drum accessory from CPK. Keeps your kit protected, tuned or practice-ready.",
+  "description": "The CPK DB757 Clamp-Style Drum Stick Holder is a drum accessory from CPK. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
   "metaTitle": "CPK DB757 Clamp-Style Drum Stick Holder",
-  "metaDescription": "Set of drumsticks or mallets from CPK. Shaped for control and comfort. The CPK DB757 Clamp-Style Drum Stick Holder is a set of drumsticks or mallets from…",
+  "metaDescription": "Drum accessory from CPK. Keeps your kit protected, tuned or practice-ready. The CPK DB757 Clamp-Style Drum Stick Holder is a drum accessory from CPK. Keeps…",
   "content": [
    {
     "h2": "CPK DB757 Clamp-Style Drum Stick Holder Overview",
-    "body": "The CPK DB757 Clamp-Style Drum Stick Holder is a set of drumsticks or mallets from CPK. Shaped for control and comfort. Tips and materials change the sound you get."
+    "body": "The CPK DB757 Clamp-Style Drum Stick Holder is a drum accessory from CPK. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Feel and Balance",
-      "body": "Shaped for control and comfort."
+      "h3": "Kit Essential",
+      "body": "Keeps your kit protected, tuned or practice-ready."
      },
      {
-      "h3": "Sound Options",
-      "body": "Tips and materials change the sound you get."
+      "h3": "Proper Fit",
+      "body": "Designed for the use listed in the product name."
      },
      {
-      "h3": "Player Essential",
-      "body": "Every drummer needs spares."
+      "h3": "Durable",
+      "body": "Built for regular use."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers and percussionists."
+    "body": "For drummers at home, in rehearsal and on tour."
    }
   ],
   "images": [
@@ -57876,40 +57876,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Vater Bamboo Splashstick (VSPSB)",
   "brand": "Vater",
   "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "subcategory": "Drumsticks & Mallets",
   "price": 58,
   "sku": "vater-bamboo-splash-sticks-vp-vspsb",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from Vater. Trigger extra sounds and samples.",
-  "description": "The Vater Bamboo Splashstick (VSPSB) is an electronic percussion pad from Vater. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
+  "shortDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort.",
+  "description": "The Vater Bamboo Splashstick (VSPSB) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get.",
   "metaTitle": "Vater Bamboo Splashstick (VSPSB)",
-  "metaDescription": "Electronic percussion pad from Vater. Trigger extra sounds and samples. The Vater Bamboo Splashstick (VSPSB) is an electronic percussion pad from Vater.…",
+  "metaDescription": "Set of drumsticks or mallets from Vater. Shaped for control and comfort. The Vater Bamboo Splashstick (VSPSB) is a set of drumsticks or mallets from Vater.…",
   "content": [
    {
     "h2": "Vater Bamboo Splashstick Overview",
-    "body": "The Vater Bamboo Splashstick (VSPSB) is an electronic percussion pad from Vater. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
+    "body": "The Vater Bamboo Splashstick (VSPSB) is a set of drumsticks or mallets from Vater. Shaped for control and comfort. Tips and materials change the sound you get."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Feel and Balance",
+      "body": "Shaped for control and comfort."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Sound Options",
+      "body": "Tips and materials change the sound you get."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Player Essential",
+      "body": "Every drummer needs spares."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For drummers and percussionists."
    }
   ],
   "images": [
@@ -60756,40 +60756,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Tama MXA73 Closed Hi-Hat Attachment",
   "brand": "Tama",
   "category": "drums-percussion",
-  "subcategory": "Drum Pedals",
+  "subcategory": "Stands & Hardware",
   "price": 175,
   "sku": "tama-mxa73-closed-hi-hat-attachment",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum pedal from Tama. Responsive feel for fast and dynamic playing.",
-  "description": "The Tama MXA73 Closed Hi-Hat Attachment is a drum pedal from Tama. Responsive feel for fast and dynamic playing. Set spring tension and beater angle to suit your style.",
+  "shortDescription": "Drum hardware item from Tama. Holds drums or cymbals securely.",
+  "description": "The Tama MXA73 Closed Hi-Hat Attachment is a drum hardware item from Tama. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Tama MXA73 Closed Hi-Hat Attachment",
-  "metaDescription": "Drum pedal from Tama. Responsive feel for fast and dynamic playing. The Tama MXA73 Closed Hi-Hat Attachment is a drum pedal from Tama. Responsive feel for…",
+  "metaDescription": "Drum hardware item from Tama. Holds drums or cymbals securely. The Tama MXA73 Closed Hi-Hat Attachment is a drum hardware item from Tama. Holds drums or…",
   "content": [
    {
     "h2": "Tama MXA73 Closed Hi-Hat Attachment Overview",
-    "body": "The Tama MXA73 Closed Hi-Hat Attachment is a drum pedal from Tama. Responsive feel for fast and dynamic playing. Set spring tension and beater angle to suit your style."
+    "body": "The Tama MXA73 Closed Hi-Hat Attachment is a drum hardware item from Tama. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Smooth Action",
-      "body": "Responsive feel for fast and dynamic playing."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
       "h3": "Adjustable",
-      "body": "Set spring tension and beater angle to suit your style."
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Durable",
-      "body": "Built for heavy use."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers upgrading their hardware."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -61566,40 +61566,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Pearl H830 Hi-Hat Stand (H-830)",
   "brand": "Pearl Drums",
   "category": "drums-percussion",
-  "subcategory": "Drum Pedals",
+  "subcategory": "Stands & Hardware",
   "price": 179,
   "sku": "pearl-h830-hi-hat-stand-h-830",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing.",
-  "description": "The Pearl H830 Hi-Hat Stand (H-830) is a drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing. Set spring tension and beater angle to suit your style.",
+  "shortDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely.",
+  "description": "The Pearl H830 Hi-Hat Stand (H-830) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Pearl H830 Hi-Hat Stand (H-830)",
-  "metaDescription": "Drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing. The Pearl H830 Hi-Hat Stand (H-830) is a drum pedal from Pearl Drums. Responsive…",
+  "metaDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely. The Pearl H830 Hi-Hat Stand (H-830) is a drum hardware item from Pearl Drums. Holds…",
   "content": [
    {
     "h2": "Pearl H830 Hi-Hat Stand Overview",
-    "body": "The Pearl H830 Hi-Hat Stand (H-830) is a drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing. Set spring tension and beater angle to suit your style."
+    "body": "The Pearl H830 Hi-Hat Stand (H-830) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Smooth Action",
-      "body": "Responsive feel for fast and dynamic playing."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
       "h3": "Adjustable",
-      "body": "Set spring tension and beater angle to suit your style."
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Durable",
-      "body": "Built for heavy use."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers upgrading their hardware."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -61611,40 +61611,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Pearl H930 Hi-Hat Stand (H-930)",
   "brand": "Pearl Drums",
   "category": "drums-percussion",
-  "subcategory": "Drum Pedals",
+  "subcategory": "Stands & Hardware",
   "price": 259,
   "sku": "pearl-h930-hi-hat-stand-h-930",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing.",
-  "description": "The Pearl H930 Hi-Hat Stand (H-930) is a drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing. Set spring tension and beater angle to suit your style.",
+  "shortDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely.",
+  "description": "The Pearl H930 Hi-Hat Stand (H-930) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Pearl H930 Hi-Hat Stand (H-930)",
-  "metaDescription": "Drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing. The Pearl H930 Hi-Hat Stand (H-930) is a drum pedal from Pearl Drums. Responsive…",
+  "metaDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely. The Pearl H930 Hi-Hat Stand (H-930) is a drum hardware item from Pearl Drums. Holds…",
   "content": [
    {
     "h2": "Pearl H930 Hi-Hat Stand Overview",
-    "body": "The Pearl H930 Hi-Hat Stand (H-930) is a drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing. Set spring tension and beater angle to suit your style."
+    "body": "The Pearl H930 Hi-Hat Stand (H-930) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Smooth Action",
-      "body": "Responsive feel for fast and dynamic playing."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
       "h3": "Adjustable",
-      "body": "Set spring tension and beater angle to suit your style."
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Durable",
-      "body": "Built for heavy use."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers upgrading their hardware."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -63096,40 +63096,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Pearl CLH930 X-Hat Holder with Uni-Lock Tilter (CLH-930)",
   "brand": "Pearl Drums",
   "category": "drums-percussion",
-  "subcategory": "Drum Pedals",
+  "subcategory": "Stands & Hardware",
   "price": 141,
   "sku": "pearl-clh930-x-hat-holder-with-uni-lock-tilter-clh-930",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing.",
-  "description": "The Pearl CLH930 X-Hat Holder with Uni-Lock Tilter (CLH-930) is a drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing. Set spring tension and beater angle to suit your style.",
+  "shortDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely.",
+  "description": "The Pearl CLH930 X-Hat Holder with Uni-Lock Tilter (CLH-930) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Pearl CLH930 X-Hat Holder with Uni-Lock Tilter (CLH-930)",
-  "metaDescription": "Drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing. The Pearl CLH930 X-Hat Holder with Uni-Lock Tilter (CLH-930) is a drum pedal from…",
+  "metaDescription": "Drum hardware item from Pearl Drums. Holds drums or cymbals securely. The Pearl CLH930 X-Hat Holder with Uni-Lock Tilter (CLH-930) is a drum hardware item…",
   "content": [
    {
     "h2": "Pearl CLH930 X-Hat Holder with Uni-Lock Tilter Overview",
-    "body": "The Pearl CLH930 X-Hat Holder with Uni-Lock Tilter (CLH-930) is a drum pedal from Pearl Drums. Responsive feel for fast and dynamic playing. Set spring tension and beater angle to suit your style."
+    "body": "The Pearl CLH930 X-Hat Holder with Uni-Lock Tilter (CLH-930) is a drum hardware item from Pearl Drums. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Smooth Action",
-      "body": "Responsive feel for fast and dynamic playing."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
       "h3": "Adjustable",
-      "body": "Set spring tension and beater angle to suit your style."
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Durable",
-      "body": "Built for heavy use."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers upgrading their hardware."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -63771,40 +63771,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Gibraltar GUBR Universal Back Rest for Drum Thrones",
   "brand": "Gibraltar",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Drum Thrones",
   "price": 185,
   "sku": "gibraltar-gigubr",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Gibraltar. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Gibraltar GUBR Universal Back Rest for Drum Thrones is a drum accessory from Gibraltar. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Drum throne from Gibraltar. Support for long practice sessions and gigs.",
+  "description": "The Gibraltar GUBR Universal Back Rest for Drum Thrones is a drum throne from Gibraltar. Support for long practice sessions and gigs. Set the right playing height.",
   "metaTitle": "Gibraltar GUBR Universal Back Rest for Drum Thrones",
-  "metaDescription": "Drum accessory from Gibraltar. Keeps your kit protected, tuned or practice-ready. The Gibraltar GUBR Universal Back Rest for Drum Thrones is a drum…",
+  "metaDescription": "Drum throne from Gibraltar. Support for long practice sessions and gigs. The Gibraltar GUBR Universal Back Rest for Drum Thrones is a drum throne from…",
   "content": [
    {
     "h2": "Gibraltar GUBR Universal Back Rest for Drum Thrones Overview",
-    "body": "The Gibraltar GUBR Universal Back Rest for Drum Thrones is a drum accessory from Gibraltar. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Gibraltar GUBR Universal Back Rest for Drum Thrones is a drum throne from Gibraltar. Support for long practice sessions and gigs. Set the right playing height."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Comfortable Seat",
+      "body": "Support for long practice sessions and gigs."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Height Adjustment",
+      "body": "Set the right playing height."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Stable Base",
+      "body": "Steady legs for confident playing."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For drummers at every level."
    }
   ],
   "images": [
@@ -68451,19 +68451,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Meinl HD18AB Hand Drum - Siam Oak - Goatskin - 18\" - Antique Brown",
   "brand": "Meinl",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 175,
   "sku": "meinl-hd18ab-hand-drum-siam-oak-goatskin-18-antique-brown",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Meinl. Keeps your kit protected, tuned or practice-ready. 18-inch size, Antique Brown finish.",
-  "description": "The Meinl HD18AB Hand Drum - Siam Oak - Goatskin - 18\" - Antique Brown is a drum accessory from Meinl. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name. Key details from the model name: 18-inch size, Antique Brown finish.",
+  "shortDescription": "Percussion instrument from Meinl. Adds texture and groove to any ensemble. 18-inch size, Antique Brown finish.",
+  "description": "The Meinl HD18AB Hand Drum - Siam Oak - Goatskin - 18\" - Antique Brown is a percussion instrument from Meinl. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 18-inch size, Antique Brown finish.",
   "metaTitle": "Meinl HD18AB Hand Drum - Siam Oak - Goatskin - 18\" -…",
-  "metaDescription": "Drum accessory from Meinl. Keeps your kit protected, tuned or practice-ready. 18-inch size, Antique Brown finish. The Meinl HD18AB Hand Drum - Siam Oak -…",
+  "metaDescription": "Percussion instrument from Meinl. Adds texture and groove to any ensemble. 18-inch size, Antique Brown finish. The Meinl HD18AB Hand Drum - Siam Oak -…",
   "content": [
    {
     "h2": "Meinl HD18AB Hand Drum - Siam Oak - Goatskin - 18\" - Antique Brown Overview",
-    "body": "The Meinl HD18AB Hand Drum - Siam Oak - Goatskin - 18\" - Antique Brown is a drum accessory from Meinl. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name. Key details from the model name: 18-inch size, Antique Brown finish."
+    "body": "The Meinl HD18AB Hand Drum - Siam Oak - Goatskin - 18\" - Antique Brown is a percussion instrument from Meinl. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 18-inch size, Antique Brown finish."
    },
    {
     "h2": "Key Features",
@@ -68473,18 +68473,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "18-inch size, Antique Brown finish."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -70026,40 +70026,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Tama MT810STBK Mini Tymp Drums",
   "brand": "Tama",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 331,
   "sku": "tama-mt810stbk-mini-tymp-snare-drum",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Tama. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Tama MT810STBK Mini Tymp Drums is a drum accessory from Tama. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Percussion instrument from Tama. Adds texture and groove to any ensemble.",
+  "description": "The Tama MT810STBK Mini Tymp Drums is a percussion instrument from Tama. Adds texture and groove to any ensemble. Enjoyable for beginners and pros.",
   "metaTitle": "Tama MT810STBK Mini Tymp Drums",
-  "metaDescription": "Drum accessory from Tama. Keeps your kit protected, tuned or practice-ready. The Tama MT810STBK Mini Tymp Drums is a drum accessory from Tama. Keeps your…",
+  "metaDescription": "Percussion instrument from Tama. Adds texture and groove to any ensemble. The Tama MT810STBK Mini Tymp Drums is a percussion instrument from Tama. Adds…",
   "content": [
    {
     "h2": "Tama MT810STBK Mini Tymp Drums Overview",
-    "body": "The Tama MT810STBK Mini Tymp Drums is a drum accessory from Tama. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Tama MT810STBK Mini Tymp Drums is a percussion instrument from Tama. Adds texture and groove to any ensemble. Enjoyable for beginners and pros."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -71061,40 +71061,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Pearl Percussion Spirit Chimes w/Mount + Mallet",
   "brand": "Pearl Drums",
   "category": "drums-percussion",
-  "subcategory": "Drumsticks & Mallets",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 90,
   "sku": "pearl-pppsc-30br",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Set of drumsticks or mallets from Pearl Drums. Shaped for control and comfort.",
-  "description": "The Pearl Percussion Spirit Chimes w/Mount + Mallet is a set of drumsticks or mallets from Pearl Drums. Shaped for control and comfort. Tips and materials change the sound you get.",
+  "shortDescription": "Percussion instrument from Pearl Drums. Adds texture and groove to any ensemble.",
+  "description": "The Pearl Percussion Spirit Chimes w/Mount + Mallet is a percussion instrument from Pearl Drums. Adds texture and groove to any ensemble. Enjoyable for beginners and pros.",
   "metaTitle": "Pearl Percussion Spirit Chimes w/Mount + Mallet",
-  "metaDescription": "Set of drumsticks or mallets from Pearl Drums. Shaped for control and comfort. The Pearl Percussion Spirit Chimes w/Mount + Mallet is a set of drumsticks or…",
+  "metaDescription": "Percussion instrument from Pearl Drums. Adds texture and groove to any ensemble. The Pearl Percussion Spirit Chimes w/Mount + Mallet is a percussion…",
   "content": [
    {
     "h2": "Pearl Percussion Spirit Chimes w/Mount + Mallet Overview",
-    "body": "The Pearl Percussion Spirit Chimes w/Mount + Mallet is a set of drumsticks or mallets from Pearl Drums. Shaped for control and comfort. Tips and materials change the sound you get."
+    "body": "The Pearl Percussion Spirit Chimes w/Mount + Mallet is a percussion instrument from Pearl Drums. Adds texture and groove to any ensemble. Enjoyable for beginners and pros."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Feel and Balance",
-      "body": "Shaped for control and comfort."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Sound Options",
-      "body": "Tips and materials change the sound you get."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Player Essential",
-      "body": "Every drummer needs spares."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers and percussionists."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -71331,40 +71331,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Remo 22\" Buffalo Drum w/Mallet",
   "brand": "Remo",
   "category": "drums-percussion",
-  "subcategory": "Drumsticks & Mallets",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 315,
   "sku": "remo-e1-0322-00",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Set of drumsticks or mallets from Remo. Shaped for control and comfort. 22-inch size.",
-  "description": "The Remo 22\" Buffalo Drum w/Mallet is a set of drumsticks or mallets from Remo. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 22-inch size.",
+  "shortDescription": "Percussion instrument from Remo. Adds texture and groove to any ensemble. 22-inch size.",
+  "description": "The Remo 22\" Buffalo Drum w/Mallet is a percussion instrument from Remo. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 22-inch size.",
   "metaTitle": "Remo 22\" Buffalo Drum w/Mallet",
-  "metaDescription": "Set of drumsticks or mallets from Remo. Shaped for control and comfort. 22-inch size. The Remo 22\" Buffalo Drum w/Mallet is a set of drumsticks or mallets…",
+  "metaDescription": "Percussion instrument from Remo. Adds texture and groove to any ensemble. 22-inch size. The Remo 22\" Buffalo Drum w/Mallet is a percussion instrument from…",
   "content": [
    {
     "h2": "Remo 22\" Buffalo Drum w/Mallet Overview",
-    "body": "The Remo 22\" Buffalo Drum w/Mallet is a set of drumsticks or mallets from Remo. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 22-inch size."
+    "body": "The Remo 22\" Buffalo Drum w/Mallet is a percussion instrument from Remo. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 22-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Feel and Balance",
-      "body": "Shaped for control and comfort."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Sound Options",
-      "body": "Tips and materials change the sound you get."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Player Essential",
-      "body": "Every drummer needs spares."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers and percussionists."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -71376,40 +71376,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Remo 10\" Buffalo Drum w/Mallet",
   "brand": "Remo",
   "category": "drums-percussion",
-  "subcategory": "Drumsticks & Mallets",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 120,
   "sku": "remo-e1-0310-00",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Set of drumsticks or mallets from Remo. Shaped for control and comfort. 10-inch size.",
-  "description": "The Remo 10\" Buffalo Drum w/Mallet is a set of drumsticks or mallets from Remo. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 10-inch size.",
+  "shortDescription": "Percussion instrument from Remo. Adds texture and groove to any ensemble. 10-inch size.",
+  "description": "The Remo 10\" Buffalo Drum w/Mallet is a percussion instrument from Remo. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 10-inch size.",
   "metaTitle": "Remo 10\" Buffalo Drum w/Mallet",
-  "metaDescription": "Set of drumsticks or mallets from Remo. Shaped for control and comfort. 10-inch size. The Remo 10\" Buffalo Drum w/Mallet is a set of drumsticks or mallets…",
+  "metaDescription": "Percussion instrument from Remo. Adds texture and groove to any ensemble. 10-inch size. The Remo 10\" Buffalo Drum w/Mallet is a percussion instrument from…",
   "content": [
    {
     "h2": "Remo 10\" Buffalo Drum w/Mallet Overview",
-    "body": "The Remo 10\" Buffalo Drum w/Mallet is a set of drumsticks or mallets from Remo. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 10-inch size."
+    "body": "The Remo 10\" Buffalo Drum w/Mallet is a percussion instrument from Remo. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 10-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Feel and Balance",
-      "body": "Shaped for control and comfort."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Sound Options",
-      "body": "Tips and materials change the sound you get."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Player Essential",
-      "body": "Every drummer needs spares."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers and percussionists."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -71466,19 +71466,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Opus Percussion 12\" Metal 11-Note Lotus Tongue Drum w/Mallets & Carry Bag",
   "brand": "OPUS Percussion",
   "category": "drums-percussion",
-  "subcategory": "Drumsticks & Mallets",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 272,
   "sku": "opus-perc-etdsl1211-i",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. 12-inch size, 11-note keyboard.",
-  "description": "The Opus Percussion 12\" Metal 11-Note Lotus Tongue Drum w/Mallets & Carry Bag is a set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 12-inch size, 11-note keyboard.",
+  "shortDescription": "Percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. 12-inch size, 11-note keyboard.",
+  "description": "The Opus Percussion 12\" Metal 11-Note Lotus Tongue Drum w/Mallets & Carry Bag is a percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 12-inch size, 11-note keyboard.",
   "metaTitle": "Opus Percussion 12\" Metal 11-Note Lotus Tongue Drum…",
-  "metaDescription": "Set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. 12-inch size, 11-note keyboard. The Opus Percussion 12\" Metal 11-Note…",
+  "metaDescription": "Percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. 12-inch size, 11-note keyboard. The Opus Percussion 12\" Metal 11-Note…",
   "content": [
    {
     "h2": "Opus Percussion 12\" Metal 11-Note Lotus Tongue Drum w/Mallets & Carry Bag Overview",
-    "body": "The Opus Percussion 12\" Metal 11-Note Lotus Tongue Drum w/Mallets & Carry Bag is a set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 12-inch size, 11-note keyboard."
+    "body": "The Opus Percussion 12\" Metal 11-Note Lotus Tongue Drum w/Mallets & Carry Bag is a percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 12-inch size, 11-note keyboard."
    },
    {
     "h2": "Key Features",
@@ -71488,18 +71488,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "12-inch size, 11-note keyboard."
      },
      {
-      "h3": "Sound Options",
-      "body": "Tips and materials change the sound you get."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Player Essential",
-      "body": "Every drummer needs spares."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers and percussionists."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -71646,40 +71646,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Opus Percussion 20 Bar Chime Set on Wooden Frame Stand w/Mallet",
   "brand": "OPUS Percussion",
   "category": "drums-percussion",
-  "subcategory": "Drumsticks & Mallets",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 85,
   "sku": "opus-percussion-20-bar-chime-set-on-wooden-frame-stand-w-mallet",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort.",
-  "description": "The Opus Percussion 20 Bar Chime Set on Wooden Frame Stand w/Mallet is a set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. Tips and materials change the sound you get.",
+  "shortDescription": "Percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble.",
+  "description": "The Opus Percussion 20 Bar Chime Set on Wooden Frame Stand w/Mallet is a percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. Enjoyable for beginners and pros.",
   "metaTitle": "Opus Percussion 20 Bar Chime Set on Wooden Frame Stand…",
-  "metaDescription": "Set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. The Opus Percussion 20 Bar Chime Set on Wooden Frame Stand w/Mallet is a…",
+  "metaDescription": "Percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. The Opus Percussion 20 Bar Chime Set on Wooden Frame Stand w/Mallet is…",
   "content": [
    {
     "h2": "Opus Percussion 20 Bar Chime Set on Wooden Frame Stand w/Mallet Overview",
-    "body": "The Opus Percussion 20 Bar Chime Set on Wooden Frame Stand w/Mallet is a set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. Tips and materials change the sound you get."
+    "body": "The Opus Percussion 20 Bar Chime Set on Wooden Frame Stand w/Mallet is a percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. Enjoyable for beginners and pros."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Feel and Balance",
-      "body": "Shaped for control and comfort."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Sound Options",
-      "body": "Tips and materials change the sound you get."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Player Essential",
-      "body": "Every drummer needs spares."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers and percussionists."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -71736,40 +71736,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Opus Percussion 32-Note Rosewood Bar Xylophone with Mallets, Stand & Bag",
   "brand": "OPUS Percussion",
   "category": "drums-percussion",
-  "subcategory": "Drumsticks & Mallets",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 529,
   "sku": "opus-percussion-32-note-rosewood-bar-xylophone-with-mallets-stand-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. 32-note keyboard.",
-  "description": "The Opus Percussion 32-Note Rosewood Bar Xylophone with Mallets, Stand & Bag is a set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 32-note keyboard.",
+  "shortDescription": "Percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. 32-note keyboard.",
+  "description": "The Opus Percussion 32-Note Rosewood Bar Xylophone with Mallets, Stand & Bag is a percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 32-note keyboard.",
   "metaTitle": "Opus Percussion 32-Note Rosewood Bar Xylophone with…",
-  "metaDescription": "Set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. 32-note keyboard. The Opus Percussion 32-Note Rosewood Bar Xylophone with…",
+  "metaDescription": "Percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. 32-note keyboard. The Opus Percussion 32-Note Rosewood Bar Xylophone…",
   "content": [
    {
     "h2": "Opus Percussion 32-Note Rosewood Bar Xylophone with Mallets, Stand & Bag Overview",
-    "body": "The Opus Percussion 32-Note Rosewood Bar Xylophone with Mallets, Stand & Bag is a set of drumsticks or mallets from OPUS Percussion. Shaped for control and comfort. Tips and materials change the sound you get. Key details from the model name: 32-note keyboard."
+    "body": "The Opus Percussion 32-Note Rosewood Bar Xylophone with Mallets, Stand & Bag is a percussion instrument from OPUS Percussion. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 32-note keyboard."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Feel and Balance",
-      "body": "Shaped for control and comfort."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Sound Options",
-      "body": "Tips and materials change the sound you get."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Player Essential",
-      "body": "Every drummer needs spares."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers and percussionists."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -72276,40 +72276,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Suzuki MP-8 Music Pads Set",
   "brand": "Suzuki",
   "category": "drums-percussion",
-  "subcategory": "Drum Accessories & Cases",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 664,
   "sku": "suzuki-mp-8-music-pads-set",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum accessory from Suzuki. Keeps your kit protected, tuned or practice-ready.",
-  "description": "The Suzuki MP-8 Music Pads Set is a drum accessory from Suzuki. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name.",
+  "shortDescription": "Percussion instrument from Suzuki. Adds texture and groove to any ensemble.",
+  "description": "The Suzuki MP-8 Music Pads Set is a percussion instrument from Suzuki. Adds texture and groove to any ensemble. Enjoyable for beginners and pros.",
   "metaTitle": "Suzuki MP-8 Music Pads Set",
-  "metaDescription": "Drum accessory from Suzuki. Keeps your kit protected, tuned or practice-ready. The Suzuki MP-8 Music Pads Set is a drum accessory from Suzuki. Keeps your…",
+  "metaDescription": "Percussion instrument from Suzuki. Adds texture and groove to any ensemble. The Suzuki MP-8 Music Pads Set is a percussion instrument from Suzuki. Adds…",
   "content": [
    {
     "h2": "Suzuki MP-8 Music Pads Set Overview",
-    "body": "The Suzuki MP-8 Music Pads Set is a drum accessory from Suzuki. Keeps your kit protected, tuned or practice-ready. Designed for the use listed in the product name."
+    "body": "The Suzuki MP-8 Music Pads Set is a percussion instrument from Suzuki. Adds texture and groove to any ensemble. Enjoyable for beginners and pros."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Kit Essential",
-      "body": "Keeps your kit protected, tuned or practice-ready."
+      "h3": "Rhythmic Colour",
+      "body": "Adds texture and groove to any ensemble."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Designed for the use listed in the product name."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Durable",
-      "body": "Built for regular use."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers at home, in rehearsal and on tour."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -72681,19 +72681,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Meinl PD1415 Timbales - Patricio \"El Chino\" Diaz -14\"&15\" - Bronze",
   "brand": "Meinl",
   "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 2184,
   "sku": "meinl-pd1415-timbales-patricio-el-chino-diaz-14-15-bronze",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from Meinl. Trigger extra sounds and samples. 14-inch size, Bronze finish.",
-  "description": "The Meinl PD1415 Timbales - Patricio \"El Chino\" Diaz -14\"&15\" - Bronze is an electronic percussion pad from Meinl. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 14-inch size, Bronze finish.",
+  "shortDescription": "Percussion instrument from Meinl. Adds texture and groove to any ensemble. 14-inch size, Bronze finish.",
+  "description": "The Meinl PD1415 Timbales - Patricio \"El Chino\" Diaz -14\"&15\" - Bronze is a percussion instrument from Meinl. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 14-inch size, Bronze finish.",
   "metaTitle": "Meinl PD1415 Timbales - Patricio \"El Chino\" Diaz -14\"&15\"…",
-  "metaDescription": "Electronic percussion pad from Meinl. Trigger extra sounds and samples. 14-inch size, Bronze finish. The Meinl PD1415 Timbales - Patricio \"El Chino\" Diaz…",
+  "metaDescription": "Percussion instrument from Meinl. Adds texture and groove to any ensemble. 14-inch size, Bronze finish. The Meinl PD1415 Timbales - Patricio \"El Chino\" Diaz…",
   "content": [
    {
     "h2": "Meinl PD1415 Timbales - Patricio \"El Chino\" Diaz -14\"&15\" - Bronze Overview",
-    "body": "The Meinl PD1415 Timbales - Patricio \"El Chino\" Diaz -14\"&15\" - Bronze is an electronic percussion pad from Meinl. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 14-inch size, Bronze finish."
+    "body": "The Meinl PD1415 Timbales - Patricio \"El Chino\" Diaz -14\"&15\" - Bronze is a percussion instrument from Meinl. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 14-inch size, Bronze finish."
    },
    {
     "h2": "Key Features",
@@ -72703,18 +72703,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "14-inch size, Bronze finish."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -73176,19 +73176,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Meinl BB16CW-CH Barril de Bomba - Chrome Hardware - 16\" - Buleador",
   "brand": "Meinl",
   "category": "drums-percussion",
-  "subcategory": "Stands & Hardware",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 1424,
   "sku": "meinl-bb16cw-ch-barril-de-bomba-chrome-hardware-16-buleador",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum hardware item from Meinl. Holds drums or cymbals securely. 16-inch size, Buleador finish.",
-  "description": "The Meinl BB16CW-CH Barril de Bomba - Chrome Hardware - 16\" - Buleador is a drum hardware item from Meinl. Holds drums or cymbals securely. Position everything where you need it. Key details from the model name: 16-inch size, Buleador finish.",
+  "shortDescription": "Percussion instrument from Meinl. Adds texture and groove to any ensemble. 16-inch size, Buleador finish.",
+  "description": "The Meinl BB16CW-CH Barril de Bomba - Chrome Hardware - 16\" - Buleador is a percussion instrument from Meinl. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 16-inch size, Buleador finish.",
   "metaTitle": "Meinl BB16CW-CH Barril de Bomba - Chrome Hardware - 16\" -…",
-  "metaDescription": "Drum hardware item from Meinl. Holds drums or cymbals securely. 16-inch size, Buleador finish. The Meinl BB16CW-CH Barril de Bomba - Chrome Hardware - 16\" -…",
+  "metaDescription": "Percussion instrument from Meinl. Adds texture and groove to any ensemble. 16-inch size, Buleador finish. The Meinl BB16CW-CH Barril de Bomba - Chrome…",
   "content": [
    {
     "h2": "Meinl BB16CW-CH Barril de Bomba - Chrome Hardware - 16\" - Buleador Overview",
-    "body": "The Meinl BB16CW-CH Barril de Bomba - Chrome Hardware - 16\" - Buleador is a drum hardware item from Meinl. Holds drums or cymbals securely. Position everything where you need it. Key details from the model name: 16-inch size, Buleador finish."
+    "body": "The Meinl BB16CW-CH Barril de Bomba - Chrome Hardware - 16\" - Buleador is a percussion instrument from Meinl. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 16-inch size, Buleador finish."
    },
    {
     "h2": "Key Features",
@@ -73198,18 +73198,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "16-inch size, Buleador finish."
      },
      {
-      "h3": "Adjustable",
-      "body": "Position everything where you need it."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Road Ready",
-      "body": "Built for setting up and packing down."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers building or upgrading a kit."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -73221,19 +73221,19 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Meinl BB14CW-CH Barril de Bomba - Chrome Hardware - 14\" - Primo",
   "brand": "Meinl",
   "category": "drums-percussion",
-  "subcategory": "Stands & Hardware",
+  "subcategory": "Hand & Orchestral Percussion",
   "price": 1329,
   "sku": "meinl-bb14cw-ch-barril-de-bomba-chrome-hardware-14-primo",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Drum hardware item from Meinl. Holds drums or cymbals securely. 14-inch size, Primo finish.",
-  "description": "The Meinl BB14CW-CH Barril de Bomba - Chrome Hardware - 14\" - Primo is a drum hardware item from Meinl. Holds drums or cymbals securely. Position everything where you need it. Key details from the model name: 14-inch size, Primo finish.",
+  "shortDescription": "Percussion instrument from Meinl. Adds texture and groove to any ensemble. 14-inch size, Primo finish.",
+  "description": "The Meinl BB14CW-CH Barril de Bomba - Chrome Hardware - 14\" - Primo is a percussion instrument from Meinl. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 14-inch size, Primo finish.",
   "metaTitle": "Meinl BB14CW-CH Barril de Bomba - Chrome Hardware - 14\" -…",
-  "metaDescription": "Drum hardware item from Meinl. Holds drums or cymbals securely. 14-inch size, Primo finish. The Meinl BB14CW-CH Barril de Bomba - Chrome Hardware - 14\" -…",
+  "metaDescription": "Percussion instrument from Meinl. Adds texture and groove to any ensemble. 14-inch size, Primo finish. The Meinl BB14CW-CH Barril de Bomba - Chrome Hardware…",
   "content": [
    {
     "h2": "Meinl BB14CW-CH Barril de Bomba - Chrome Hardware - 14\" - Primo Overview",
-    "body": "The Meinl BB14CW-CH Barril de Bomba - Chrome Hardware - 14\" - Primo is a drum hardware item from Meinl. Holds drums or cymbals securely. Position everything where you need it. Key details from the model name: 14-inch size, Primo finish."
+    "body": "The Meinl BB14CW-CH Barril de Bomba - Chrome Hardware - 14\" - Primo is a percussion instrument from Meinl. Adds texture and groove to any ensemble. Enjoyable for beginners and pros. Key details from the model name: 14-inch size, Primo finish."
    },
    {
     "h2": "Key Features",
@@ -73243,18 +73243,18 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
       "body": "14-inch size, Primo finish."
      },
      {
-      "h3": "Adjustable",
-      "body": "Position everything where you need it."
+      "h3": "Easy to Play",
+      "body": "Enjoyable for beginners and pros."
      },
      {
-      "h3": "Road Ready",
-      "body": "Built for setting up and packing down."
+      "h3": "Versatile",
+      "body": "At home in classrooms, worship, stages and studios."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers building or upgrading a kit."
+    "body": "For percussionists, schools and bands."
    }
   ],
   "images": [
@@ -73760,41 +73760,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "audix-adx-dp7-7pc-pro-drum-mic-package",
   "name": "Audix ADX-DP7 7pc Pro Drum Mic Package",
   "brand": "Audix",
-  "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "category": "music-audio",
+  "subcategory": "Instrument & Drum Mics",
   "price": 1942,
   "sku": "audix-adx-dp7-7-piece-pro-drum-mic-package",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Audix. Drums configured as listed in the product name. 7-piece configuration.",
-  "description": "The Audix ADX-DP7 7pc Pro Drum Mic Package is an acoustic drum kit from Audix. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 7-piece configuration.",
+  "shortDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. 7-piece configuration.",
+  "description": "The Audix ADX-DP7 7pc Pro Drum Mic Package is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources. Key details from the model name: 7-piece configuration.",
   "metaTitle": "Audix ADX-DP7 7pc Pro Drum Mic Package",
-  "metaDescription": "Acoustic drum kit from Audix. Drums configured as listed in the product name. 7-piece configuration. The Audix ADX-DP7 7pc Pro Drum Mic Package is an…",
+  "metaDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. 7-piece configuration. The Audix ADX-DP7 7pc Pro Drum Mic Package is an…",
   "content": [
    {
     "h2": "Audix ADX-DP7 7pc Pro Drum Mic Package Overview",
-    "body": "The Audix ADX-DP7 7pc Pro Drum Mic Package is an acoustic drum kit from Audix. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 7-piece configuration."
+    "body": "The Audix ADX-DP7 7pc Pro Drum Mic Package is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources. Key details from the model name: 7-piece configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete Setup",
-      "body": "Drums configured as listed in the product name."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -73805,41 +73805,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "audix-adx-dp5a-5-piece-pro-drum-mic-package",
   "name": "Audix ADX-DP5A 5 Piece Pro Drum Mic Package",
   "brand": "Audix",
-  "category": "drums-percussion",
-  "subcategory": "Acoustic Drum Kits & Shells",
+  "category": "music-audio",
+  "subcategory": "Instrument & Drum Mics",
   "price": 931,
   "sku": "audix-adx-dp5a-5-piece-pro-drum-mic-package",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Acoustic drum kit from Audix. Drums configured as listed in the product name. 5-piece configuration.",
-  "description": "The Audix ADX-DP5A 5 Piece Pro Drum Mic Package is an acoustic drum kit from Audix. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 5-piece configuration.",
+  "shortDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. 5-piece configuration.",
+  "description": "The Audix ADX-DP5A 5 Piece Pro Drum Mic Package is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources. Key details from the model name: 5-piece configuration.",
   "metaTitle": "Audix ADX-DP5A 5 Piece Pro Drum Mic Package",
-  "metaDescription": "Acoustic drum kit from Audix. Drums configured as listed in the product name. 5-piece configuration. The Audix ADX-DP5A 5 Piece Pro Drum Mic Package is an…",
+  "metaDescription": "Instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. 5-piece configuration. The Audix ADX-DP5A 5 Piece Pro Drum Mic Package…",
   "content": [
    {
     "h2": "Audix ADX-DP5A 5 Piece Pro Drum Mic Package Overview",
-    "body": "The Audix ADX-DP5A 5 Piece Pro Drum Mic Package is an acoustic drum kit from Audix. Drums configured as listed in the product name. The response and dynamics of acoustic drums. Key details from the model name: 5-piece configuration."
+    "body": "The Audix ADX-DP5A 5 Piece Pro Drum Mic Package is an instrument microphone from Audix. Tailored for drums, amps or acoustic instruments. Copes with loud sources. Key details from the model name: 5-piece configuration."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Complete Setup",
-      "body": "Drums configured as listed in the product name."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Real Acoustic Feel",
-      "body": "The response and dynamics of acoustic drums."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Gig and Practice",
-      "body": "Suited to rehearsal, gigs and home practice spaces."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, schools, churches and studios."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -76146,40 +76146,40 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "name": "Gibraltar GI7716 Bongo Stand",
   "brand": "Gibraltar",
   "category": "drums-percussion",
-  "subcategory": "Hand & Orchestral Percussion",
+  "subcategory": "Stands & Hardware",
   "price": 190,
   "sku": "gibraltar-gi7716",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Percussion instrument from Gibraltar. Adds texture and groove to any ensemble.",
-  "description": "The Gibraltar GI7716 Bongo Stand is a percussion instrument from Gibraltar. Adds texture and groove to any ensemble. Enjoyable for beginners and pros.",
+  "shortDescription": "Drum hardware item from Gibraltar. Holds drums or cymbals securely.",
+  "description": "The Gibraltar GI7716 Bongo Stand is a drum hardware item from Gibraltar. Holds drums or cymbals securely. Position everything where you need it.",
   "metaTitle": "Gibraltar GI7716 Bongo Stand",
-  "metaDescription": "Percussion instrument from Gibraltar. Adds texture and groove to any ensemble. The Gibraltar GI7716 Bongo Stand is a percussion instrument from Gibraltar.…",
+  "metaDescription": "Drum hardware item from Gibraltar. Holds drums or cymbals securely. The Gibraltar GI7716 Bongo Stand is a drum hardware item from Gibraltar. Holds drums or…",
   "content": [
    {
     "h2": "Gibraltar GI7716 Bongo Stand Overview",
-    "body": "The Gibraltar GI7716 Bongo Stand is a percussion instrument from Gibraltar. Adds texture and groove to any ensemble. Enjoyable for beginners and pros."
+    "body": "The Gibraltar GI7716 Bongo Stand is a drum hardware item from Gibraltar. Holds drums or cymbals securely. Position everything where you need it."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Rhythmic Colour",
-      "body": "Adds texture and groove to any ensemble."
+      "h3": "Solid Support",
+      "body": "Holds drums or cymbals securely."
      },
      {
-      "h3": "Easy to Play",
-      "body": "Enjoyable for beginners and pros."
+      "h3": "Adjustable",
+      "body": "Position everything where you need it."
      },
      {
-      "h3": "Versatile",
-      "body": "At home in classrooms, worship, stages and studios."
+      "h3": "Road Ready",
+      "body": "Built for setting up and packing down."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For percussionists, schools and bands."
+    "body": "For drummers building or upgrading a kit."
    }
   ],
   "images": [
@@ -77495,41 +77495,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "lauten-audio-ls408-snare-mic",
   "name": "Lauten Audio LS408 Snare Mic",
   "brand": "Lauten Audio",
-  "category": "drums-percussion",
-  "subcategory": "Snare Drums",
+  "category": "music-audio",
+  "subcategory": "Instrument & Drum Mics",
   "price": 635,
   "sku": "lauten-audio-ls408-snare-mic",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Snare drum from Lauten Audio. The centre of a drummer’s sound.",
-  "description": "The Lauten Audio LS408 Snare Mic is a snare drum from Lauten Audio. The centre of a drummer’s sound. Diameter and depth as given in the product name.",
+  "shortDescription": "Instrument microphone from Lauten Audio. Tailored for drums, amps or acoustic instruments.",
+  "description": "The Lauten Audio LS408 Snare Mic is an instrument microphone from Lauten Audio. Tailored for drums, amps or acoustic instruments. Copes with loud sources.",
   "metaTitle": "Lauten Audio LS408 Snare Mic",
-  "metaDescription": "Snare drum from Lauten Audio. The centre of a drummer’s sound. The Lauten Audio LS408 Snare Mic is a snare drum from Lauten Audio. The centre of a drummer’s…",
+  "metaDescription": "Instrument microphone from Lauten Audio. Tailored for drums, amps or acoustic instruments. The Lauten Audio LS408 Snare Mic is an instrument microphone from…",
   "content": [
    {
     "h2": "Lauten Audio LS408 Snare Mic Overview",
-    "body": "The Lauten Audio LS408 Snare Mic is a snare drum from Lauten Audio. The centre of a drummer’s sound. Diameter and depth as given in the product name."
+    "body": "The Lauten Audio LS408 Snare Mic is an instrument microphone from Lauten Audio. Tailored for drums, amps or acoustic instruments. Copes with loud sources."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Signature Crack",
-      "body": "The centre of a drummer’s sound."
+      "h3": "Made for Instruments",
+      "body": "Tailored for drums, amps or acoustic instruments."
      },
      {
-      "h3": "Sized as Listed",
-      "body": "Diameter and depth as given in the product name."
+      "h3": "Handles High Levels",
+      "body": "Copes with loud sources."
      },
      {
-      "h3": "Tunable",
-      "body": "Tune high and crisp or low and fat."
+      "h3": "Stage and Studio",
+      "body": "For live sound and recording."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers upgrading or adding to their kit."
+    "body": "For drummers, engineers and bands."
    }
   ],
   "images": [
@@ -77540,41 +77540,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "benq-pd2706qn-27in-2k-qhd-100hz-5ms-ips-designer-monitor-with-usb-c",
   "name": "BenQ PD2706QN 27\" 2K QHD 100Hz 5ms IPS Designer Monitor with USB-C",
   "brand": "BenQ",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "category": "computers",
+  "subcategory": "Monitors & Calibration",
   "price": 521,
   "sku": "benq-pd2706qn-27-2k-qhd-100hz-5ms-ips-designer-monitor-with-usb-c",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from BenQ. Trigger extra sounds and samples. 27-inch size.",
-  "description": "The BenQ PD2706QN 27\" 2K QHD 100Hz 5ms IPS Designer Monitor with USB-C is an electronic percussion pad from BenQ. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 27-inch size.",
+  "shortDescription": "Professional monitor from BenQ. Designed for colour-critical work. 27-inch size.",
+  "description": "The BenQ PD2706QN 27\" 2K QHD 100Hz 5ms IPS Designer Monitor with USB-C is a professional monitor from BenQ. Designed for colour-critical work. Modern inputs for workstations. Key details from the model name: 27-inch size.",
   "metaTitle": "BenQ PD2706QN 27\" 2K QHD 100Hz 5ms IPS Designer Monitor…",
-  "metaDescription": "Electronic percussion pad from BenQ. Trigger extra sounds and samples. 27-inch size. The BenQ PD2706QN 27\" 2K QHD 100Hz 5ms IPS Designer Monitor with USB-C…",
+  "metaDescription": "Professional monitor from BenQ. Designed for colour-critical work. 27-inch size. The BenQ PD2706QN 27\" 2K QHD 100Hz 5ms IPS Designer Monitor with USB-C is a…",
   "content": [
    {
     "h2": "BenQ PD2706QN 27\" 2K QHD 100Hz 5ms IPS Designer Monitor with USB-C Overview",
-    "body": "The BenQ PD2706QN 27\" 2K QHD 100Hz 5ms IPS Designer Monitor with USB-C is an electronic percussion pad from BenQ. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 27-inch size."
+    "body": "The BenQ PD2706QN 27\" 2K QHD 100Hz 5ms IPS Designer Monitor with USB-C is a professional monitor from BenQ. Designed for colour-critical work. Modern inputs for workstations. Key details from the model name: 27-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Colour Accuracy",
+      "body": "Designed for colour-critical work."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Pro Connectivity",
+      "body": "Modern inputs for workstations."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Studio Build",
+      "body": "Built for long editing sessions."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For photographers, editors and designers."
    }
   ],
   "images": [
@@ -77585,41 +77585,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "benq-pd2732u-27in-creative-pro-4k-adobe-rgb-designer-monitor-with-thunderbolt-4",
   "name": "BenQ PD2732U 27\" Creative Pro 4K Adobe RGB Designer Monitor with Thunderbolt 4",
   "brand": "BenQ",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "category": "computers",
+  "subcategory": "Monitors & Calibration",
   "price": 1233,
   "sku": "benq-pd2732u-27-creative-pro-4k-adobe-rgb-designer-monitor-with-thunderbolt-4",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from BenQ. Trigger extra sounds and samples. 27-inch size.",
-  "description": "The BenQ PD2732U 27\" Creative Pro 4K Adobe RGB Designer Monitor with Thunderbolt 4 is an electronic percussion pad from BenQ. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 27-inch size.",
+  "shortDescription": "Professional monitor from BenQ. Designed for colour-critical work. 27-inch size.",
+  "description": "The BenQ PD2732U 27\" Creative Pro 4K Adobe RGB Designer Monitor with Thunderbolt 4 is a professional monitor from BenQ. Designed for colour-critical work. Modern inputs for workstations. Key details from the model name: 27-inch size.",
   "metaTitle": "BenQ PD2732U 27\" Creative Pro 4K Adobe RGB Designer…",
-  "metaDescription": "Electronic percussion pad from BenQ. Trigger extra sounds and samples. 27-inch size. The BenQ PD2732U 27\" Creative Pro 4K Adobe RGB Designer Monitor with…",
+  "metaDescription": "Professional monitor from BenQ. Designed for colour-critical work. 27-inch size. The BenQ PD2732U 27\" Creative Pro 4K Adobe RGB Designer Monitor with…",
   "content": [
    {
     "h2": "BenQ PD2732U 27\" Creative Pro 4K Adobe RGB Designer Monitor with Thunderbolt 4 Overview",
-    "body": "The BenQ PD2732U 27\" Creative Pro 4K Adobe RGB Designer Monitor with Thunderbolt 4 is an electronic percussion pad from BenQ. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 27-inch size."
+    "body": "The BenQ PD2732U 27\" Creative Pro 4K Adobe RGB Designer Monitor with Thunderbolt 4 is a professional monitor from BenQ. Designed for colour-critical work. Modern inputs for workstations. Key details from the model name: 27-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Colour Accuracy",
+      "body": "Designed for colour-critical work."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Pro Connectivity",
+      "body": "Modern inputs for workstations."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Studio Build",
+      "body": "Built for long editing sessions."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For photographers, editors and designers."
    }
   ],
   "images": [
@@ -77630,41 +77630,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "benq-pd2770u-27in-4k-uhd-ips-designer-monitor",
   "name": "BenQ PD2770U 27\" 4K UHD IPS Designer Monitor",
   "brand": "BenQ",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "category": "computers",
+  "subcategory": "Monitors & Calibration",
   "price": 2849,
   "sku": "benq-pd2770u-27-4k-uhd-ips",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from BenQ. Trigger extra sounds and samples. 27-inch size.",
-  "description": "The BenQ PD2770U 27\" 4K UHD IPS Designer Monitor is an electronic percussion pad from BenQ. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 27-inch size.",
+  "shortDescription": "Professional monitor from BenQ. Designed for colour-critical work. 27-inch size.",
+  "description": "The BenQ PD2770U 27\" 4K UHD IPS Designer Monitor is a professional monitor from BenQ. Designed for colour-critical work. Modern inputs for workstations. Key details from the model name: 27-inch size.",
   "metaTitle": "BenQ PD2770U 27\" 4K UHD IPS Designer Monitor",
-  "metaDescription": "Electronic percussion pad from BenQ. Trigger extra sounds and samples. 27-inch size. The BenQ PD2770U 27\" 4K UHD IPS Designer Monitor is an electronic…",
+  "metaDescription": "Professional monitor from BenQ. Designed for colour-critical work. 27-inch size. The BenQ PD2770U 27\" 4K UHD IPS Designer Monitor is a professional monitor…",
   "content": [
    {
     "h2": "BenQ PD2770U 27\" 4K UHD IPS Designer Monitor Overview",
-    "body": "The BenQ PD2770U 27\" 4K UHD IPS Designer Monitor is an electronic percussion pad from BenQ. Trigger extra sounds and samples. Fits on a drum kit or tabletop. Key details from the model name: 27-inch size."
+    "body": "The BenQ PD2770U 27\" 4K UHD IPS Designer Monitor is a professional monitor from BenQ. Designed for colour-critical work. Modern inputs for workstations. Key details from the model name: 27-inch size."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Colour Accuracy",
+      "body": "Designed for colour-critical work."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Pro Connectivity",
+      "body": "Modern inputs for workstations."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Studio Build",
+      "body": "Built for long editing sessions."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For photographers, editors and designers."
    }
   ],
   "images": [
@@ -77675,41 +77675,41 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "slug": "idx-system-technology-uc-pd2-two-channel-usb-power-delivery-charger",
   "name": "IDX System Technology UC-PD2 Two-Channel USB Power Delivery Charger",
   "brand": "IDX",
-  "category": "drums-percussion",
-  "subcategory": "Electronic Percussion & Pads",
+  "category": "video",
+  "subcategory": "Batteries & Power",
   "price": 234,
   "sku": "idx-system-technology-uc-pd2-two-channel-usb-power-delivery-charger",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Electronic percussion pad from IDX. Trigger extra sounds and samples.",
-  "description": "The IDX System Technology UC-PD2 Two-Channel USB Power Delivery Charger is an electronic percussion pad from IDX. Trigger extra sounds and samples. Fits on a drum kit or tabletop.",
+  "shortDescription": "Battery and power product from IDX. Powers cameras, lights or monitors on location.",
+  "description": "The IDX System Technology UC-PD2 Two-Channel USB Power Delivery Charger is a battery and power product from IDX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
   "metaTitle": "IDX System Technology UC-PD2 Two-Channel USB Power…",
-  "metaDescription": "Electronic percussion pad from IDX. Trigger extra sounds and samples. The IDX System Technology UC-PD2 Two-Channel USB Power Delivery Charger is an…",
+  "metaDescription": "Battery and power product from IDX. Powers cameras, lights or monitors on location. The IDX System Technology UC-PD2 Two-Channel USB Power Delivery Charger…",
   "content": [
    {
     "h2": "IDX System Technology UC-PD2 Two-Channel USB Power Delivery Charger Overview",
-    "body": "The IDX System Technology UC-PD2 Two-Channel USB Power Delivery Charger is an electronic percussion pad from IDX. Trigger extra sounds and samples. Fits on a drum kit or tabletop."
+    "body": "The IDX System Technology UC-PD2 Two-Channel USB Power Delivery Charger is a battery and power product from IDX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Expand Your Kit",
-      "body": "Trigger extra sounds and samples."
+      "h3": "Keep Shooting",
+      "body": "Powers cameras, lights or monitors on location."
      },
      {
-      "h3": "Compact",
-      "body": "Fits on a drum kit or tabletop."
+      "h3": "Fit as Listed",
+      "body": "Designed for the mount or device listed in the product name."
      },
      {
-      "h3": "Stage and Studio",
-      "body": "For live performance and production."
+      "h3": "Reliable",
+      "body": "Built for professional crews."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For drummers, percussionists and producers."
+    "body": "For film crews, photographers and content creators."
    }
   ],
   "images": [

@@ -28,6 +28,7 @@ import SubcategoryListing from '@/components/SubcategoryListing';
 import { subSlug, findSubcategory } from '@/lib/subcategory';
 import { getDescription } from '@/lib/descriptions';
 import { fitTitle, fitDescription } from '@/lib/seoText';
+import { SUBCATEGORY_CONTENT } from '@/config/subcategoryContent';
 
 // Bullet list for description sections; "Why You'll Love It" items carry a bold benefit lead.
 function DescBullets({ items }) {
@@ -67,9 +68,10 @@ export async function generateMetadata({ params }) {
     const category = CATEGORIES.find((c) => c.slug === catSlug);
     const sub = findSubcategory(category, slug);
     if (sub) {
+      const content = SUBCATEGORY_CONTENT[`${category.slug}/${slug}`];
       return {
-        title: fitTitle(`${sub} — ${category.name}`),
-        description: `Shop ${sub} in ${category.name} at Theatricalz. AUD pricing incl. GST, genuine Australian stock with local warranty, and quotes on request.`.slice(0, 158),
+        title: content?.title || fitTitle(`${sub} — ${category.name}`),
+        description: content?.description || `Shop ${sub} in ${category.name} at Theatricalz. AUD pricing incl. GST, genuine Australian stock with local warranty, and quotes on request.`.slice(0, 158),
         alternates: { canonical: `https://${SITE.domain}/shop/${category.slug}/${slug}/` },
       };
     }
@@ -102,7 +104,14 @@ export default async function ProductDetailPage({ params }) {
     const sub = findSubcategory(category, slug);
     if (sub) {
       const rangeProducts = PRODUCTS.filter((p) => p.category === category.slug && p.subcategory === sub);
-      return <SubcategoryListing category={category} sub={sub} products={rangeProducts} />;
+      return (
+        <SubcategoryListing
+          category={category}
+          sub={sub}
+          products={rangeProducts}
+          content={SUBCATEGORY_CONTENT[`${category.slug}/${slug}`]}
+        />
+      );
     }
   }
 

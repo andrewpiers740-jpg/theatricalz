@@ -2868,6 +2868,274 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | nitecore edc37 flashlight | IC | 50 | 17 |
 | nitecore australia | N | 320 | 18 |
 
+## Brand page secondary keywords, batch 4 (Semrush Australia, approved 2026-12-27)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Presonus | presonus studio one | presonus speakers |
+| Sonor | sonor drum kit | sonor drums |
+| NUX | nux guitar effects | nux pedals |
+| BAM Cases | bam cases violin | bam cases |
+| Arturia | arturia keyboard midi | arturia midi keyboard |
+| Bach | bach piano music | bach trumpet |
+| Cort | guitar cort | cort guitars |
+| DZOFilm | dzofilm anamorphic lens | dzofilm lenses |
+| Aquarian | aquarian | aquarian drum heads |
+| Pioneer | controller pioneer dj | pioneer dj |
+| Gard Bags | gard bags trumpet | gard bags |
+| Ampeg | ampeg bass amplifiers | ampeg bass amp |
+
+### `/brands/presonus/` Presonus (primary: presonus speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| presonus eris | T | 110 | 21 |
+| presonus eris speakers | IT | 90 | 18 |
+| presonus eris 3.5 studio monitors | (none) | 40 | n/a |
+| presonus studio monitor speakers | C | 90 | 17 |
+| presonus studiolive | T | 90 | 19 |
+| presonus studio live mixer | IT | 90 | 18 |
+| presonus faderport | N | 70 | 7 |
+
+### `/brands/canare/` Canare (primary: canare cable)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| canare 4s11 speaker cable | (none) | 20 | n/a |
+| canare l-4e6s xlr | (none) | 20 | n/a |
+| canare 12g sdi cable | (none) | 20 | n/a |
+| canare star quad | (none) | 20 | n/a |
+| canare bnc connectors | (none) | 20 | n/a |
+| canare crimp tool | (none) | 20 | n/a |
+| canare cable australia | (none) | 20 | n/a |
+| canare microphone cable | (none) | 20 | n/a |
+
+### `/brands/casio/` Casio (primary: casio keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| casio digital piano | C | 590 | 30 |
+| casio electric piano | IT | 260 | 32 |
+| casio keyboards | C | 320 | 22 |
+| casio piano keyboard | IC | 480 | 25 |
+| casio celviano | C | 140 | 4 |
+| casio ct-s1 | (none) | 170 | 24 |
+| casio privia electric piano | T | 90 | 17 |
+| casio keyboard stand | IT | 90 | 17 |
+| casio 88 key keyboard | IC | 70 | 25 |
+
+### `/brands/katoh/` Katoh (primary: katoh guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| katoh guitar | (none) | 40 | n/a |
+| katoh classical guitar | C | 50 | 14 |
+| katoh flamenco guitar | (none) | 20 | n/a |
+| katoh mcg20 classical guitar | (none) | 20 | n/a |
+| katoh mcg40c | (none) | 20 | n/a |
+| katoh mcg80c | (none) | 20 | n/a |
+| katoh hispania | (none) | 30 | n/a |
+| katoh madrid | (none) | 20 | n/a |
+| katoh nylon string guitar | (none) | 20 | n/a |
+
+### `/brands/sonor/` Sonor (primary: sonor drums)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sonor drum kit | IT | 210 | 23 |
+| sonor drum set | IT | 170 | 23 |
+| sonor drum kits | IT | 50 | 17 |
+| sonor aq1 | (none) | 30 | n/a |
+| sonor aq2 | C | 90 | 16 |
+| sonor sq1 | (none) | 30 | n/a |
+| sonor sq2 | C | 90 | 18 |
+| sonor drums australia | C | 50 | 10 |
+| sonor benny greb snare drum | (none) | 30 | n/a |
+
+### `/brands/nux/` NUX (primary: nux pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| nux amp | C | 170 | 28 |
+| nux mg 300 | IC | 140 | 18 |
+| nux guitar pedals | NC | 110 | 18 |
+| nux guitar effect pedal | C | 110 | 17 |
+| nux mighty plug | IC | 70 | 15 |
+| nux dual loop stereo | C | 70 | 7 |
+| nux drum kit | C | 50 | 26 |
+| nux mg-50 li | (none) | 40 | n/a |
+| nux looper | (none) | 30 | n/a |
+
+### `/brands/bam-cases/` BAM Cases (primary: bam cases)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bam violin case | C | 210 | 8 |
+| bam cello case | C | 70 | 6 |
+| bam alto sax case | (none) | 20 | n/a |
+| bam cabine tenor sax case | (none) | 20 | n/a |
+| bam clarinet case | (none) | 20 | n/a |
+| bam hightech violin case | (none) | 20 | n/a |
+| bam classical guitar case | (none) | 20 | n/a |
+| bam cases australia | (none) | 20 | n/a |
+
+### `/brands/arturia/` Arturia (primary: arturia midi keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| arturia keylab | IC | 210 | 27 |
+| arturia minilab | NC | 210 | 27 |
+| arturia keystep pro | N | 170 | 20 |
+| arturia keylab 88 | IC | 110 | 16 |
+| arturia minifuse | IT | 110 | 32 |
+| arturia minifuse 2 | IT | 110 | 20 |
+| arturia beatstep | N | 110 | 26 |
+| arturia synthesizer | IT | 90 | 7 |
+| arturia astrolab 37 | C | 110 | 20 |
+
+### `/brands/bach/` Bach (primary: bach trumpet)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vincent bach trumpet | NC | 90 | 20 |
+| bach trumpet mouthpiece | (none) | 20 | n/a |
+| bach 3c trumpet mouthpiece | (none) | 20 | n/a |
+| bach 7c trumpet mouthpiece | (none) | 20 | n/a |
+| bach symphonic trumpet mouthpiece | (none) | 20 | n/a |
+| bach trombone | (none) | 30 | n/a |
+| bach flugelhorn mouthpiece | (none) | 20 | n/a |
+| bach french horn mouthpiece | (none) | 20 | n/a |
+| bach tuba mouthpiece | (none) | 20 | n/a |
+
+### `/brands/canon/` Canon (primary: canon digital camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| canon cameras | C | 2,900 | 24 |
+| canon cameras australia | NC | 590 | 26 |
+| canon lenses | (none) | 1,600 | 28 |
+| canon rf lenses | IC | 1,300 | 30 |
+| canon r6 mark ii | T | 3,600 | 31 |
+| canon r5 mark ii | C | 2,400 | 28 |
+| canon c50 | IT | 1,900 | 21 |
+| canon ef to rf adapter | IC | 390 | 14 |
+| canon video camera | T | 320 | 32 |
+
+### `/brands/cort/` Cort (primary: cort guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cort acoustic guitar | C | 390 | 17 |
+| cort acoustic electric guitar | C | 50 | 20 |
+| cort acoustic guitar ad810 | T | 50 | 13 |
+| cort mr710f | IT | 140 | 11 |
+| cort earth mini | C | 50 | 6 |
+| cort gold | (none) | 50 | n/a |
+| cort bass | IT | 260 | 16 |
+| cort guitars australia | NC | 170 | 15 |
+
+### `/brands/dzofilm/` DZOFilm (primary: dzofilm lenses)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dzofilm vespid | (none) | 30 | n/a |
+| dzofilm arles | (none) | 20 | n/a |
+| dzofilm pavo anamorphic | (none) | 20 | n/a |
+| dzofilm octopus adapter | (none) | 20 | n/a |
+| dzofilm catta ace | (none) | 20 | n/a |
+| dzofilm pictor zoom | (none) | 20 | n/a |
+| dzofilm gnosis | (none) | 20 | n/a |
+| dzofilm prime lenses | (none) | 20 | n/a |
+| dzofilm vespid prime 7 lens kit | (none) | 20 | n/a |
+
+### `/brands/aquarian/` Aquarian (primary: aquarian drum heads)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| aquarian drum head | (none) | 20 | n/a |
+| aquarian snare drum heads | (none) | 20 | n/a |
+| aquarian bass drum heads | (none) | 20 | n/a |
+| aquarian drum heads australia | (none) | 20 | n/a |
+| aquarian super kick 22 | (none) | 20 | n/a |
+| aquarian super kick 2 22 | (none) | 20 | n/a |
+| aquarian texture coated 14 | (none) | 20 | n/a |
+| aquarian black drum heads | (none) | 20 | n/a |
+
+### `/brands/think-tank/` Think Tank (primary: think tank camera bag)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| think tank bags | NC | 90 | 11 |
+| think tank luggage | NC | 90 | 17 |
+| think tank photo bags | C | 90 | 17 |
+| think tank camera bags | NC | 70 | 13 |
+| think tank airport international | (none) | 20 | n/a |
+| think tank airport security v3 | (none) | 20 | n/a |
+| think tank photo mirrorless mover | (none) | 20 | n/a |
+| think tank photo backpack | (none) | 20 | n/a |
+| thinktank digital holster | (none) | 20 | n/a |
+
+### `/brands/bosphorus-cymbals/` Bosphorus Cymbals (primary: bosphorus cymbals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bosphorus ride cymbal | (none) | 20 | n/a |
+| bosphorus cymbal set | (none) | 20 | n/a |
+| bosphorus turk cymbals | (none) | 20 | n/a |
+| bosphorus cymbals australia | (none) | 20 | n/a |
+| bosphorus cymbals for sale | (none) | 20 | n/a |
+
+### `/brands/efnote/` EFNOTE (primary: efnote drums)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| efnote electronic drum kit | (none) | 20 | n/a |
+| efnote drums australia | (none) | 20 | n/a |
+| efnote mini | (none) | 20 | n/a |
+| efnote 7x | (none) | 30 | n/a |
+| efnote pro 500x | (none) | 20 | n/a |
+| efnote pro 703x | (none) | 20 | n/a |
+| efnote cymbals | (none) | 20 | n/a |
+| efnote hi hat | (none) | 40 | n/a |
+| efnote aura | (none) | 20 | n/a |
+
+### `/brands/pioneer/` Pioneer (primary: pioneer dj)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pioneer dj controller | C | 480 | 26 |
+| pioneer dj decks | NC | 1,000 | 20 |
+| pioneer dj mixer | C | 210 | 28 |
+| pioneer dj headphones | C | 170 | 14 |
+| pioneer dj speakers | C | 90 | 15 |
+| pioneer turntable | IC | 260 | 17 |
+| pioneer cdj | C | 210 | 17 |
+| pioneer xdj | IC | 260 | 21 |
+| pioneer ddj | NC | 210 | 8 |
+
+### `/brands/gard-bags/` Gard Bags (primary: gard bags)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| gard gig bags | (none) | 20 | n/a |
+| gard trumpet bag | (none) | 20 | n/a |
+| gard trumpet bags | (none) | 20 | n/a |
+| gard triple trumpet gig bag | (none) | 20 | n/a |
+| gard tuba gig bag | (none) | 20 | n/a |
+| gard trumpet flugelhorn case | (none) | 20 | n/a |
+
+### `/brands/ampeg/` Ampeg (primary: ampeg bass amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ampeg bass amps | (none) | 40 | n/a |
+| ampeg svt | C | 170 | 13 |
+| ampeg svt-cl classic | (none) | 40 | n/a |
+| ampeg svt-3pro bass head | (none) | 30 | n/a |
+| ampeg venture v3 | (none) | 30 | n/a |
+| ampeg venture v7 | IT | 50 | 11 |
+| ampeg bass cabinet | (none) | 20 | n/a |
+| ampeg 8x10 cab | (none) | 20 | n/a |
+| ampeg rb 110 | (none) | 40 | n/a |
+| ampeg scrambler bass overdrive pedal | (none) | 20 | n/a |
+
+### `/brands/magnatone/` Magnatone (primary: magnatone amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| magnatone amps australia | (none) | 40 | n/a |
+| magnatone guitar amps | (none) | 20 | n/a |
+| magnatone starlite | (none) | 20 | n/a |
+| magnatone starlite reverb | (none) | 20 | n/a |
+| magnatone kingston | (none) | 20 | n/a |
+| magnatone twilighter | (none) | 20 | n/a |
+| magnatone varsity reverb | (none) | 20 | n/a |
+| magnatone super fifteen | (none) | 20 | n/a |
+| magnatone slash | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -2954,25 +3222,25 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: NiSi | nisi filters | N | 320 | 19 |
 | Brand: Audix | audix drum mic kit | (none) | 30 | n/a |
 | Brand: Nitecore | nitecore torch | NC | 260 | 11 |
-| Brand: Presonus | presonus studio one | NT | 210 | 31 |
+| Brand: Presonus | presonus speakers | IT | 70 | 11 |
 | Brand: Canare | canare cable | T | 50 | 22 |
 | Brand: Casio | casio keyboard | IT | 1300 | 23 |
 | Brand: Katoh | katoh guitars | NC | 210 | 16 |
-| Brand: Sonor | sonor drum kit | IT | 210 | 23 |
-| Brand: NUX | nux guitar effects | IT | 110 | 23 |
-| Brand: BAM Cases | bam cases violin | (none) | 20 | n/a |
-| Brand: Arturia | arturia keyboard midi | IT | 110 | 14 |
-| Brand: Bach | bach piano music | IT | 110 | 28 |
+| Brand: Sonor | sonor drums | NT | 210 | 26 |
+| Brand: NUX | nux pedals | N | 110 | 19 |
+| Brand: BAM Cases | bam cases | NC | 70 | 7 |
+| Brand: Arturia | arturia midi keyboard | T | 110 | 31 |
+| Brand: Bach | bach trumpet | C | 110 | 10 |
 | Brand: Canon | canon digital camera | T | 4400 | 21 |
-| Brand: Cort | guitar cort | IT | 880 | 15 |
-| Brand: DZOFilm | dzofilm anamorphic lens | (none) | 20 | n/a |
-| Brand: Aquarian | aquarian | I | 390 | 48 |
+| Brand: Cort | cort guitars | N | 1300 | 22 |
+| Brand: DZOFilm | dzofilm lenses | (none) | 20 | n/a |
+| Brand: Aquarian | aquarian drum heads | (none) | 20 | n/a |
 | Brand: Think Tank | think tank camera bag | NC | 210 | 15 |
 | Brand: Bosphorus Cymbals | bosphorus cymbals | N | 90 | 13 |
 | Brand: EFNOTE | efnote drums | C | 140 | 15 |
-| Brand: Pioneer | controller pioneer dj | IT | 390 | 10 |
-| Brand: Gard Bags | gard bags trumpet | (none) | 20 | n/a |
-| Brand: Ampeg | ampeg bass amplifiers | IT | 70 | 14 |
+| Brand: Pioneer | pioneer dj | (none) | 1600 | 26 |
+| Brand: Gard Bags | gard bags | (none) | 20 | n/a |
+| Brand: Ampeg | ampeg bass amp | C | 260 | 23 |
 | Brand: Magnatone | magnatone amps | C | 90 | 10 |
 | Brand: Stagg | stagg guitars | IC | 90 | 14 |
 | Brand: Titan | titan audio visual | I | 1300 | 27 |

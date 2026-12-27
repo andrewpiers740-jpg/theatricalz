@@ -1741,4 +1741,584 @@ export const BRAND_CONTENT = {
       { q: 'Can I order Nitecore Australia wide?', a: 'Yes. We ship from Melbourne. Orders under $500 have a $15 freight charge, and orders over $500 ship free.' },
     ],
   },
+
+  presonus: {
+    title: 'PreSonus Speakers, Mixers & Studio Gear',
+    description: 'Shop PreSonus speakers, StudioLive mixers, headphone amps and FaderPort controllers. Genuine Australian stock with local warranty. AUD inc. GST.',
+    h1: 'PreSonus Speakers, Mixers & Studio Gear',
+    intro: 'Build a desk, studio or live rig around PreSonus speakers, from small Eris pairs to coaxial monitors, then add a mixer, headphone amp or fader controller.',
+    sections: [
+      {
+        heading: 'Which PreSonus speakers suit your room?',
+        paragraphs: [
+          'Match the speaker to the size of your room and how close you sit. A small pair is right for a desk, where big woofers can sound boomy. Larger monitors reach lower and play louder, so they suit a treated room with space behind them. If you are unsure, go smaller and add a subwoofer later.',
+          'The [Eris 3.5](/shop/music-audio/presonus-eris-3-5-2nd-gen-3-5-inch-active-media-reference-monitors-pair/) is sold as a pair, so PreSonus Eris 3.5 studio monitors are an easy start. The [Eris Studio 5](/shop/music-audio/presonus-eris-studio-5-active-5-inch-studio-monitor-single/) and [Eris Studio 8](/shop/music-audio/presonus-eris-studio-8-active-8-inch-studio-monitor-single/) are priced each, so order two for stereo. Among PreSonus Eris speakers, the [Eris Pro 6](/shop/music-audio/presonus-eris-pro-6-active-6-inch-coax-monitor-single/) uses a coaxial design.',
+        ],
+      },
+      {
+        heading: 'Which StudioLive mixer should you choose?',
+        paragraphs: [
+          'Count your microphones and instruments first, then leave a few spare channels. A mixer with physical faders is quick to use at a gig. A rack mixer has no faders and is controlled from a computer or tablet, which saves space. Either way, check how many outputs you need for stage monitors.',
+          'The [StudioLive AR12c](/shop/dj-live-sound/presonus-studiolive-ar12c-usb-c-recording-mixer-w-studio-one-ableton-live-lite/) is a hands-on PreSonus StudioLive model that also records over USB-C. The [StudioLive SE 24R](/shop/music-audio/presonus-studiolive-se-24r-digital-rack-mixer/) is the rack version, and the [SE 32](/shop/dj-live-sound/presonus-se32-digital-mixer/) is the largest PreSonus Studio Live mixer here.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are PreSonus speakers sold singly or in pairs?', a: 'Both. Eris media speakers such as the 3.5 come as a pair. Eris Studio and Eris Pro models are single speakers. The product name tells you which.' },
+      { q: 'What does the PreSonus FaderPort do?', a: 'The [FaderPort](/shop/keys-synths/presonus-faderport-usb-daw-controller/) gives you a real motorised fader and transport buttons for recording software. The FaderPort 16 has sixteen faders.' },
+      { q: 'Which PreSonus studio monitor speakers have Bluetooth?', a: 'Look for BT in the name, such as the [Eris 4.5BT](/shop/music-audio/presonus-eris-4-5bt-2nd-gen-4-5-inch-bluetooth-active-media-monitors-pair/).' },
+      { q: 'Can several people listen on headphones?', a: 'Yes. The [HP4](/shop/music-audio/presonus-hp4-4-channel-headphone-amplifier/) sends one mix to four pairs of headphones, each with its own volume.' },
+    ],
+  },
+
+  canare: {
+    title: 'Canare Cable: SDI, Star Quad & BNC',
+    description: 'Shop Canare cable for 12G-SDI video, star quad microphones and speakers, plus BNC parts, tools and patchbays. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Canare Cable, Connectors & Patchbays',
+    intro: 'Wire a truck, studio or venue with Canare cable, sold as ready-made leads and full reels, with the BNC parts, tools and panels to finish the job.',
+    sections: [
+      {
+        heading: 'Which Canare cable do you need for SDI video?',
+        paragraphs: [
+          'Check two things: the highest signal you will send, and the length of the run. Higher video rates travel shorter distances on the same coaxial lead. Choose 12G-SDI for UHD at high frame rates. HD-SDI cable is fine for HD work. Thin cable is easier to carry, but thicker cable reaches further.',
+          'A ready-made Canare 12G SDI cable starts with short leads such as the [6ft BNC cable](/shop/cables-connectors/canare-12g-sdi-uhd-4k-single-channel-bnc-cable-6/) and goes up to the [300ft version](/shop/cables-connectors/canare-12g-sdi-uhd-4k-single-channel-bnc-cable-300/). For tight camera rigs, look at the [slim Micro BNC lead](/shop/cables-connectors/canare-mini-rg59-12g-sdi-uhd-4k-micro-bnc-to-bnc-cable-3m/). Installers can order the [100m flexible reel](/shop/cables-connectors/canare-l-5-5cuhws-12g-sdi-flexible-coaxial-cable-100m/) and cut it to length.',
+        ],
+      },
+      {
+        heading: 'What is star quad cable and when does it help?',
+        paragraphs: [
+          'Star quad has four inner conductors twisted together instead of two. The layout helps a balanced line reject hum from power leads, lights and dimmers. It is most useful for microphones, where the signal is small. In a quiet room with short runs, a normal twisted pair cable may be all you need.',
+          'The [L-4E6S lead](/shop/cables-connectors/canare-star-quad-l-4e6s-microphone-cable-75-22-86-m/) is a long Canare microphone cable, and a Canare L-4E6S XLR lead also comes in short [white versions](/shop/cables-connectors/canare-starquad-xlrf-xlrm-cable-white-3/). For amplifiers, the [Canare 4S11 speaker cable](/shop/cables-connectors/canare-4s11-starquad-4-pole-speakon-cable-3/) has speakON plugs. Speaker cable and microphone cable are not interchangeable.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I make my own Canare cable?', a: 'Yes. You need the right plug, a stripper such as the [TS100U](/shop/cables-connectors/canare-ts100u-coaxial-cable-stripper-5-in-1/), and a Canare crimp tool such as the [TC-1](/shop/cables-connectors/canare-tc-1-handheld-crimp-tool/) with a matching die.' },
+      { q: 'Do Canare BNC connectors fit every coaxial cable?', a: 'No. Each plug is made for certain cable sizes. The [3GHz BNC plug](/shop/cables-connectors/canare-3-0-ghz-75-ohm-bnc-plug-for-belden-1694a-cable/), for example, is for Belden 1694A.' },
+      { q: 'Is there Canare star quad for permanent installs?', a: 'Ask us before you order. Fixed wiring can have fire-rating rules, so [contact us](/contact/) with the job details.' },
+      { q: 'Where can I buy Canare cable in Australia?', a: 'You can order it here. Canare cable Australia-wide delivery is covered on our [shipping page](/shipping/).' },
+    ],
+  },
+
+  casio: {
+    title: 'Casio Keyboard & Digital Piano Range',
+    description: 'Find a Casio keyboard or digital piano, from light Casiotone models to Privia and Celviano. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'Casio Keyboards & Digital Pianos',
+    intro: 'Start playing on a light Casio keyboard, or choose a full-size digital piano with weighted keys, then add the stand, bench or pedal to match.',
+    sections: [
+      {
+        heading: 'Which Casio keyboard is best for a beginner?',
+        paragraphs: [
+          'Think about what the player wants to learn. A light 61-note board is easy to carry and good for songs, chords and fun. For piano lessons, a full 88-note model with weighted keys is the better choice, because it builds finger strength. Touch-sensitive keys matter too, as they let you play softly or loudly.',
+          'Among Casio keyboards, the [CT-S300](/shop/keys-synths/casio-ct-s300bk-casiotone-keyboard-black/) is simple and portable. The [Casio CT-S1](/shop/keys-synths/casio-cts1-casiotone-keyboard-red/) has a cleaner look and fewer buttons. The [LK-S450](/shop/keys-synths/casio-casiotone-lk-s450-61-note-light-up-keyboard/) lights up keys to show you what to play. If you want a Casio 88 key keyboard, begin with the [CDP-S110](/shop/keys-synths/casio-cdp-s110-digital-piano-black/).',
+        ],
+      },
+      {
+        heading: 'Should you choose a Privia or a Celviano?',
+        paragraphs: [
+          'Choose by where it will live. Privia models are slim, so they suit small rooms, shared spaces and players who travel. Celviano models sit in a furniture-style cabinet with fixed pedals, so they feel more like an upright piano at home. Measure your space and the doorways before you order the larger ones.',
+          'The [PX-S1100](/shop/keys-synths/casio-px-s1100-privia-portable-digital-piano-black/) is a compact Casio Privia electric piano. The [AP-550](/shop/keys-synths/casio-celviano-ap550bk-digital-piano-w-matching-bench-black/) is a Casio Celviano with a matching bench. At the top, the [GP-510](/shop/keys-synths/casio-gp-510-grand-hybrid-digital-piano-w-matching-bench-black-polish/) Grand Hybrid is a Casio digital piano designed to feel closer to a grand.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Casio keyboard come with a stand?', a: 'Usually not for portable models. Check for a matching Casio keyboard stand, such as the [CS-68P](/shop/keys-synths/casio-cs68pbk-timber-stand-black-suits-pxs1100-3100-5000-models/) for the PX-S1100.' },
+      { q: 'Can I practise silently?', a: 'Yes. Plug headphones into the piano and only you will hear it. A Casio electric piano is useful in flats for this reason.' },
+      { q: 'Is a Casio piano keyboard good enough for exams?', a: 'Many exam boards and teachers want 88 weighted keys. Ask your teacher before you buy.' },
+      { q: 'Can I spread the cost?', a: 'Pay in 4 is available on products from $400 AUD, interest-free and subject to eligibility checks. See [financing](/financing/).' },
+    ],
+  },
+
+  katoh: {
+    title: 'Katoh Guitars: Classical & Flamenco',
+    description: 'Shop Katoh guitars, from student and 3/4 classical models to flamenco and cased concert styles. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'Katoh Guitars: Classical, Flamenco & Hispania',
+    intro: 'Compare Katoh guitars for first lessons, exams and performance, with nylon strings, smaller sizes for children and models with a pickup built in.',
+    sections: [
+      {
+        heading: 'Which Katoh guitars are good for students?',
+        paragraphs: [
+          'Get the size right first. A child may need a three-quarter guitar, a smaller teenager may suit seven-eighths, and most adults play full size. Nylon strings are gentle on new fingers. After size, look at the top. A solid top costs more, but its sound can open up as the guitar is played.',
+          'The [MCG20](/shop/guitars-basses/katoh-mcg20-student-classical-guitar/) is made for beginners, and the Katoh MCG20 classical guitar also comes in [3/4 size](/shop/guitars-basses/katoh-mcg20-3-3-4-nylon-string-classical-guitar/). The [Katoh MCG40C](/shop/guitars-basses/katoh-mcg40c-classical-guitar-cedar-mahogany/) is a common next step with a cedar top. The [EV10](/shop/guitars-basses/katoh-ev10-evolution-classical-guitar-w-solid-spruce-top/) has a solid spruce top at a modest price.',
+        ],
+      },
+      {
+        heading: 'Should you choose a cedar or a spruce top?',
+        paragraphs: [
+          'Neither is better. Cedar tends to sound warm and responds easily to a light touch. Spruce tends to sound clearer and holds together when you play hard. Many players pick with their ears, so listen to recordings of both. The letter C or S in most model names tells you which one it is.',
+          'The [Katoh MCG80C](/shop/guitars-basses/katoh-mcg80c-classical-guitar-cedar-rosewood/) has a cedar top, and the [MCG80S](/shop/guitars-basses/katoh-mcg80s-classical-guitar-spruce-rosewood/) is the spruce partner. For concert use, the [Katoh Madrid](/shop/guitars-basses/katoh-madrid-classical-guitar-w-case-spruce-rosewood/) includes a case. If you play Spanish styles, the [KF](/shop/guitars-basses/katoh-kf-flamenco-guitar-spruce-agathis/) is a Katoh flamenco guitar with a spruce top.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Katoh guitars use nylon strings?', a: 'The classical and flamenco models do. Do not fit steel strings to a Katoh nylon string guitar, because the extra tension can damage it.' },
+      { q: 'Which Katoh guitar can I plug in?', a: 'Look for EQ in the name, such as the [MCG40CEQ](/shop/guitars-basses/katoh-mcg40ceq-classical-guitar-w-pickup-cedar-mahogany/). The [Katoh Hispania](/shop/guitars-basses/katoh-hispania-chambered-solidbody-nylon-string-guitar-w-bag-natural/) range includes chambered models for stage use.' },
+      { q: 'Is there a left-handed Katoh classical guitar?', a: 'Yes. The [MCG40CEQL](/shop/guitars-basses/katoh-mcg40ceql-classical-guitar-w-pickup-left-handed-cedar/) is left-handed and has a pickup.' },
+      { q: 'Is a case included?', a: 'Only where the name says “w/Case” or “w/Bag”. Check the product page before you order.' },
+    ],
+  },
+
+  sonor: {
+    title: 'Sonor Drums: Kits, Shell Packs & Snares',
+    description: 'Shop Sonor drums, including AQX, AQ1, AQ2, SQ1 and SQ2 kits, plus Kompressor and artist snares. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'Sonor Drums: Kits, Shell Packs & Snare Drums',
+    intro: 'Choose Sonor drums by room, style and budget, from compact AQX kits for small spaces to SQ1 and SQ2 shell packs for stage and studio.',
+    sections: [
+      {
+        heading: 'Which Sonor drums suit your style?',
+        paragraphs: [
+          'Start with the bass drum size, because it shapes the whole kit. A small bass drum is quick, light and easy to fit in a car. A 22-inch bass drum gives more weight for rock and pop. Then think about the wood. Maple is often described as warm, and birch as focused and punchy.',
+          'The [Sonor AQ2](/shop/drums-percussion/sonor-bop-aq2-all-maple-drum-shell-pack-white-pearl/) range is all maple, with small Bop, Safari and Martini sizes for jazz and tight stages. The [Sonor AQ1](/shop/drums-percussion/sonor-stage-aq1-5pc-drum-kit-w-hardware-piano-white/) is a birch Sonor drum kit that includes hardware. For more output, compare the [Sonor SQ1](/shop/drums-percussion/sonor-sq1-3pc-drum-kit-shell-pack-cruiser-blue-12tt-14ft-20bd/) shell packs.',
+        ],
+      },
+      {
+        heading: 'What is included in a shell pack?',
+        paragraphs: [
+          'A shell pack is the drums only. Cymbals, stands, pedals and a stool are extra, and some packs leave out the snare as well. A full kit with hardware costs more at first but may be cheaper than buying each part. Write down what you already own, then compare the lists.',
+          'If you need everything, the [AQX Stage](/shop/drums-percussion/sonor-aqx-stage-drum-kit-w-hardware-cymbals-black-midnight-sparkle/) is a Sonor drum set with hardware and cymbals. The [AQX Jungle](/shop/drums-percussion/sonor-aqx-jungle-drum-kit-blue-ocean-sparkle-shell-pack-only/) is shells only. At the top of the range, the [Sonor SQ2](/shop/drums-percussion/sonor-sq2-4pc-beech-wood-drum-kit-shell-pack-grey-white-finish-black-hw-10x8-12x/) pack here is beech.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Sonor drums a good choice for beginners?', a: 'AQX is the simplest place to start, as some Sonor drum kits in that series come ready with hardware and cymbals.' },
+      { q: 'Which Sonor snare should I add?', a: 'The [Kompressor steel snare](/shop/drums-percussion/sonor-kompressor-14x6-5-steel-snare-drum/) is bright and loud. The [Sonor Benny Greb snare drum](/shop/drums-percussion/sonor-benny-greb-13x5-75in-snare-drum-vintage-brass-w-centred-stripe/) is a smaller brass artist model.' },
+      { q: 'Can I buy Sonor drums in Australia with a local warranty?', a: 'Yes. We sell Sonor drums Australia-wide with an official local warranty. See [shipping](/shipping/) for large item delivery.' },
+      { q: 'Can I pay in instalments?', a: 'Pay in 4 is available on products from $400 AUD with no interest, subject to eligibility checks. See [financing](/financing/).' },
+    ],
+  },
+
+  nux: {
+    title: 'NUX Pedals, Multi-Effects & Mighty Amps',
+    description: 'Shop NUX pedals, MG multi-effects, Mighty amps and wireless in-ear systems for guitar and bass. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'NUX Pedals, Multi-Effects & Practice Amps',
+    intro: 'Build a board with small NUX pedals, or replace it with one MG processor, then practise anywhere with a Mighty headphone amp or portable combo.',
+    sections: [
+      {
+        heading: 'Which NUX pedals should you start with?',
+        paragraphs: [
+          'Buy for the sound you miss most. An overdrive warms up a clean amp and is the usual first pedal. A delay adds space to lead lines. A tuner and a proper power supply come next. If you want many sounds but only need one at a time, a multi-effects unit may cost less overall.',
+          'For drive, the [Tube Man MKII](/shop/amps-effects/nux-nu-x-nod-2-tube-man-mkii-overdrive-pedal/) is a low-cost NUX guitar effect pedal. The [Atlantic](/shop/amps-effects/nux-nu-x-ndr-5-atlantic-delay-and-reverb-pedal/) puts delay and reverb in one box. To practise over your own chords, the [JTC Drum and Loop Pro](/shop/amps-effects/nux-nu-x-ndl-5-jtc-drum-and-loop-pro-dual-switch-looper-pedal/) is a NUX looper with drum patterns.',
+        ],
+      },
+      {
+        heading: 'Is a multi-effects unit better than separate pedals?',
+        paragraphs: [
+          'It depends on how you play. One processor is lighter, saves presets and can send a finished sound straight to a PA or a computer. Separate pedals are quicker to adjust with your hands, and you can change one at a time. Many players use both, with a favourite drive in front.',
+          'The [NUX MG 300](/shop/amps-effects/nux-nu-x-mg-300-modelling-guitar-processor/) is a compact all-in-one, and the [MKII](/shop/amps-effects/nux-nu-x-mg-300mkii-guitar-modeling-processor/) is the newer version. The [NUX MG-50 Li](/shop/amps-effects/nux-mg-50li-guitar-bass-modeler-and-profiler-black/) is the larger option for guitar and bass. If you prefer single stompboxes, the [Cerberus](/shop/amps-effects/nux-nu-x-nme-3-cerberus-integrated-effects-and-controller/) brings several into one board.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do NUX pedals work with bass?', a: 'Many do, but some are voiced for guitar. Check the product page, or [contact us](/contact/) with the model name.' },
+      { q: 'What is the NUX Mighty Plug?', a: 'The [Mighty Plug Pro](/shop/amps-effects/nux-nu-x-mighty-plug-pro-bt-guitar-and-bass-amp-modelling-earphone-amplug/) plugs into your guitar and sends amp sounds to headphones. If you want a speaker, a NUX amp such as the [Mighty 8BT MKII](/shop/amps-effects/nux-nu-x-mighty-8bt-mkii-portable-digital-8w-guitar-amplifier-w-bluetooth/) is portable.' },
+      { q: 'Can NUX guitar pedals be used in stereo?', a: 'Some can. The [NUX Dual Loop stereo](/shop/amps-effects/nux-nu-x-monarch-series-dual-loop-stereo-pedal/) pedal lets you switch two effect loops.' },
+      { q: 'Is there a NUX drum kit?', a: 'Yes. The [DM210](/shop/drums-percussion/nux-nu-x-dm210-portable-8-piece-electronic-drum-kit/) is a portable electronic kit.' },
+    ],
+  },
+
+  'bam-cases': {
+    title: 'BAM Cases for Violin, Sax, Cello & More',
+    description: 'Shop BAM cases for violin, saxophone, cello, clarinet, oboe and trombone, from Classic to Hightech. Genuine Australian stock, AUD prices inc. 10% GST.',
+    h1: 'BAM Cases for Strings, Woodwind & Brass',
+    intro: 'Protect an instrument you care about with BAM cases, made in fitted shapes for violin, saxophone, cello, clarinet, oboe, trombone and classical guitar.',
+    sections: [
+      {
+        heading: 'Which BAM cases are best for travel?',
+        paragraphs: [
+          'Decide how you will carry it. For walking and trains, low weight and good straps matter most. For flights, size matters more, so check your airline’s cabin limits before you buy. A shaped case is smaller and lighter, while an oblong case has more room for a shoulder rest, music and spare strings.',
+          'The [Hightech Cabin](/shop/brass-woodwind/bam-hightech-cabin-violin-case-black-carbon-2003xlc/) is a BAM Hightech violin case in a short shape for travel. The [Hightech Slim](/shop/brass-woodwind/bam-hightech-slim-violin-case-navy-blue-2000xlb/) is a close-fitting alternative. If you carry more accessories, choose the [Hightech Oblong](/shop/brass-woodwind/bam-hightech-oblong-violin-case-black-carbon-2001xlc/). No case makes an instrument safe in the hold, so ask the airline first.',
+        ],
+      },
+      {
+        heading: 'How do you choose a case for saxophone?',
+        paragraphs: [
+          'Match the case to your exact instrument: alto or tenor, and any unusual bell or key shape. A soft-sided case is cheaper and easy to store. A hard shell protects better in a full van. Pockets help if you carry reeds, a neck and sheet music, but they make the case bulkier.',
+          'The [Softpack Alto](/shop/brass-woodwind/bam-softpack-alto-sax-case-black-4001sn/) is a lighter BAM alto sax case. For more protection, compare the [Cabine Tenor](/shop/brass-woodwind/bam-4012snn-cabine-tenor-saxophone-case-black/), a BAM Cabine tenor sax case with a compact shape. The [Hightech Tenor](/shop/brass-woodwind/bam-hightech-tenor-sax-case-with-pocket-black-carbon-4102xlpc/) adds a pocket.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will BAM cases fit my instrument?', a: 'Measure the body length, the widest point and the depth, then [contact us](/contact/) before you order. Older and handmade instruments can vary.' },
+      { q: 'Is there a BAM cello case?', a: 'Yes. The [Hightech Compact](/shop/brass-woodwind/bam-hightech-compact-cello-case-black-carbon-1004xlc/) comes in black carbon and silver carbon looks.' },
+      { q: 'What is the lowest-cost BAM violin case here?', a: 'The [Classic III](/shop/brass-woodwind/bam-st-germain-classic-iii-violin-case-black-sg5003sn/) styles are the most affordable. A [BAM clarinet case](/shop/brass-woodwind/bam-trekking-bb-clarinet-case-black-3027sbn/) costs less again.' },
+      { q: 'Do you sell BAM cases in Australia for guitar?', a: 'Yes. The [Classic ABS](/shop/guitars-basses/bam-classic-abs-classical-guitar-case-black/) is a BAM classical guitar case. We deliver BAM cases Australia-wide.' },
+    ],
+  },
+
+  arturia: {
+    title: 'Arturia MIDI Keyboard, Synth & MiniFuse',
+    description: 'Shop an Arturia MIDI keyboard, synth or MiniFuse interface, from MicroLab to KeyLab and PolyBrute. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'Arturia MIDI Keyboards, Synths & Interfaces',
+    intro: 'Pick an Arturia MIDI keyboard for your software, a hardware synth for the stage, or a MiniFuse interface to record vocals and guitar.',
+    sections: [
+      {
+        heading: 'Which Arturia MIDI keyboard should you buy?',
+        paragraphs: [
+          'Choose the number of keys first. Twenty-five keys fit beside a laptop and are fine for beats and bass lines. Forty-nine or sixty-one let you play with two hands. Eighty-eight suits pianists. After that, decide if you want pads, faders and knobs, because they add cost and take up room on the desk.',
+          'The [Arturia MiniLab](/shop/keys-synths/arturia-minilab-37-keyboard-controller-black/) 37 gives you more notes than the usual mini board. The [KeyLab Essential 61](/shop/keys-synths/arturia-keylab-essential-3-61-key-controller-black/) is a good all-rounder. The [Arturia KeyLab](/shop/keys-synths/arturia-keylab-61-mk3-midi-controller-61-keys-black/) MK3 adds more hands-on control, and the [Arturia KeyLab 88](/shop/keys-synths/arturia-keylab-88-mkiii-keyboard-controller-black/) is the full-size choice.',
+        ],
+      },
+      {
+        heading: 'Do you need a controller or a synth?',
+        paragraphs: [
+          'A controller makes no sound of its own. It plays software on a computer or another instrument. A synth makes sound by itself, so you can take it on stage without a laptop. If you already record with software, a controller costs less. If you want to turn real knobs and explore, choose a synth.',
+          'The [MicroFreak](/shop/keys-synths/arturia-microfreak-experimental-hybrid-synth/) is an unusual small Arturia synthesizer, and the [MiniFreak](/shop/keys-synths/arturia-minifreak-6-voice-polyphonic-hybrid-keyboard-synth/) plays up to six voices. The [Arturia AstroLab 37](/shop/keys-synths/arturia-astrolab-37-synth/) is a compact stage keyboard. To run several instruments in time, the [Arturia KeyStep Pro](/shop/keys-synths/arturia-keystep-pro-keyboard-controller/) is a keyboard and sequencer in one.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does an Arturia MIDI keyboard need a computer?', a: 'For most sounds, yes. Models with MIDI out can also play a hardware synth directly.' },
+      { q: 'Which Arturia MiniFuse should I choose?', a: 'The [MiniFuse 1](/shop/music-audio/arturia-minifuse-1-audio-interface-black/) records one microphone. The [Arturia MiniFuse 2](/shop/music-audio/arturia-minifuse-2-audio-interface-black/) records two sources, such as voice and guitar.' },
+      { q: 'What is the Arturia BeatStep for?', a: 'The [BeatStep](/shop/keys-synths/arturia-beatstep-compact-control-powerhouse/) has pads and knobs for triggering sounds and simple patterns. The BeatStep Pro is a larger sequencer.' },
+      { q: 'Can I return it if it does not suit me?', a: 'See our [returns page](/returns/) for the time limits and conditions.' },
+    ],
+  },
+
+  bach: {
+    title: 'Bach Trumpet, Trombone & Mouthpieces',
+    description: 'Shop a Bach trumpet, trombone or mouthpiece, from student models to Stradivarius, plus oils and care. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'Bach Trumpets, Trombones & Mouthpieces',
+    intro: 'Find a Bach trumpet for school or stage, compare Stradivarius models, and choose a mouthpiece for trumpet, cornet, flugelhorn, horn, trombone or tuba.',
+    sections: [
+      {
+        heading: 'Which Bach trumpet is right for your level?',
+        paragraphs: [
+          'Beginners need an instrument that is easy to blow, tough and simple to service. A step-up model suits a student who practises daily and plays in a band. Professional models cost much more, and the differences are subtle, so try to play before you decide. Ask your teacher which bell and bore they suggest.',
+          'The [BTR212](/shop/brass-woodwind/bach-btr212-student-bb-trumpet-lacquer/) is the student choice, and the [BAVB400S](/shop/brass-woodwind/bach-intermediate-step-up-bb-trumpet-silver-bavb400s/) is a silver step-up model. For advanced players, the [180S37](/shop/brass-woodwind/bach-180-stradivarius-bb-trumpet-37-bell-silver-plated-csb180s37/) is a Vincent Bach trumpet from the Stradivarius line with a 37 bell. The [180S43](/shop/brass-woodwind/bach-180-stradivarius-bb-trumpet-43-bell-silver-plated-csb180s43/) has a 43 bell.',
+        ],
+      },
+      {
+        heading: 'How do you choose a mouthpiece size?',
+        paragraphs: [
+          'With this brand, a smaller number usually means a wider cup, and a letter closer to A means a deeper one. Wide and deep gives a fuller tone but takes more strength. Shallow helps with high notes. Change one thing at a time, and give your lips a few weeks to adjust.',
+          'A [Bach 7C trumpet mouthpiece](/shop/brass-woodwind/bach-trumpet-mouthpiece-7c/) is a common starting size. A Bach 3C trumpet mouthpiece is a little wider, and the [Megatone 3C](/shop/brass-woodwind/bach-megatone-trumpet-mouthpiece-3c/) has a heavier body. Orchestral players can compare each [Bach Symphonic trumpet mouthpiece](/shop/brass-woodwind/bach-symphonic-trumpet-mouthpiece-1-5c-25-thr-csbs6511hc5/) by throat size.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will any mouthpiece fit my Bach trumpet?', a: 'A standard Bach trumpet mouthpiece will. Cornet and flugelhorn mouthpieces have different shanks, so buy the one made for your instrument.' },
+      { q: 'Is there a Bach trombone for students?', a: 'Yes. The [BTB212](/shop/brass-woodwind/bach-btb212-student-bb-tenor-trombone/) is the student tenor. For trombone mouthpieces, check if you need a small or large shank.' },
+      { q: 'Do you stock other brass mouthpieces?', a: 'Yes. There is a [Bach flugelhorn mouthpiece](/shop/brass-woodwind/bach-flugelhorn-mouthpiece-5c/), a [Bach French horn mouthpiece](/shop/brass-woodwind/bach-classic-french-horn-mouthpiece-11-csb33611/) and a [Bach tuba mouthpiece](/shop/brass-woodwind/bach-classic-tuba-mouthpiece-24w-csb33524w/).' },
+      { q: 'Which oil should I use?', a: 'Use [valve oil](/shop/brass-woodwind/bach-valve-oil-bavo1885/) for valves and [slide grease](/shop/brass-woodwind/bach-tuning-slide-grease-ba1887/) for tuning slides. They are not the same.' },
+    ],
+  },
+
+  canon: {
+    title: 'Canon Digital Camera, Lens & Cinema Range',
+    description: 'Shop a Canon digital camera, RF or EF lens, camcorder or Cinema EOS body. Genuine Australian stock with official local warranty. AUD prices inc. GST.',
+    h1: 'Canon Digital Cameras, Lenses & Video',
+    intro: 'Choose a Canon digital camera for travel, family, paid photo work or film sets, then match it with the right lens, battery and flash.',
+    sections: [
+      {
+        heading: 'Which Canon digital camera should you buy?',
+        paragraphs: [
+          'Start with what you shoot. For holidays, a compact is easy to carry. For learning, choose a small mirrorless body with a kit lens. For weddings and sport, a full-frame body handles low light better. Keep part of your budget for lenses, because you will probably own them for longer than the camera.',
+          'The [EOS R50](/shop/photography/canon-eos-r50-mirrorless-camera-with-18-45mm-lens/) is a friendly start with interchangeable lenses. The [Canon R6 Mark II](/shop/photography/canon-eos-r6-mark-ii-mirrorless-camera-body-only/) is a full-frame body for photo and video. The [Canon R5 Mark II](/shop/photography/canon-eos-r5-mark-ii-mirrorless-digital-camera-body-only/) adds more resolution. In compact Canon cameras, see the [PowerShot G7 X Mark III](/shop/photography/canon-powershot-g7-x-mark-iii-digital-camera-silver/).',
+        ],
+      },
+      {
+        heading: 'Which model is best for video work?',
+        paragraphs: [
+          'A camcorder is simplest for long events, because the zoom, screen and audio inputs are built in. A cinema body gives you more control over the picture and accepts different lenses, but you need to add support, sound and power. Hybrid mirrorless cameras sit between the two, so they suit small crews.',
+          'The [XA60](/shop/video/canon-xa60-professional-uhd-4k-camcorder/) is a compact Canon video camera for events and interviews. The [Canon C50](/shop/video/canon-eos-c50-full-frame-cinema-camera/) is a full-frame cinema body, and the [EOS C80](/shop/video/canon-eos-c80-cinema-body/) sits above it in price. For rooms and live streams, the [CR-N300](/shop/streaming-podcasting/canon-cr-n300-4k-ndi-ptz-camera-with-20x-zoom-black/) is a remote-controlled camera.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use older Canon lenses on a new body?', a: 'Yes. The [Canon EF to RF adapter](/shop/video/canon-ef-eos-r-mount-adapter/) lets EF and EF-S lenses work on EOS R bodies. Canon RF lenses do not fit DSLR cameras.' },
+      { q: 'Does a Canon digital camera come with a lens?', a: 'Only if the name lists one. “Body only” means you need to buy a lens as well.' },
+      { q: 'Are your Canon cameras Australian stock?', a: 'Yes. We sell genuine stock with the official local warranty, so you can buy Canon cameras Australia-wide with support here.' },
+      { q: 'Which lens should I add first?', a: 'The [RF 50mm f/1.8](/shop/video/canon-rf-50mm-f-1-8-stm-lens/) is small, bright and good for portraits.' },
+    ],
+  },
+
+  cort: {
+    title: 'Cort Guitars: Acoustic, Electro & Mini',
+    description: 'Shop Cort guitars, from the AD810 and Earth Mini to MR710F and the Gold series, with left-handed options. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Cort Guitars: Acoustic, Acoustic Electric & Mini',
+    intro: 'Compare Cort guitars for first lessons, travel, songwriting and stage, with small bodies, left-handed models and pickups ready for a PA.',
+    sections: [
+      {
+        heading: 'Which Cort guitars are best for beginners?',
+        paragraphs: [
+          'Pick a body that feels comfortable when you sit down. A dreadnought is loud and full, but it can feel large for smaller players. A mini or concert body is easier to hold. A guitar that is comfortable gets played more, and that matters more than extra features when you are starting out.',
+          'The [AD810](/shop/guitars-basses/cort-ad810-acoustic-guitar-natural/) is a simple dreadnought, and the Cort acoustic guitar AD810 also comes [left-handed](/shop/guitars-basses/cort-ad810-dreadnought-acoustic-guitar-natural-left-handed/). For small hands or travel, look at the [Cort Earth Mini](/shop/guitars-basses/cort-earth-mini-acoustic-guitar-open-pore-natural/) or the [AD Mini](/shop/guitars-basses/cort-ad-mini-acoustic-guitar-mahogany-admm/). The [Trailblazer pack](/shop/guitars-basses/cort-trailblazer-acoustic-guitar-package-cap810/) is a starter package, which saves choosing each part yourself.',
+        ],
+      },
+      {
+        heading: 'When do you need a pickup?',
+        paragraphs: [
+          'You need one if you play through a PA, record without a microphone or use effects. At home, you may never plug in, so a plain acoustic gives you more guitar for the money. If you might perform later, choosing a pickup now is easier than having one fitted, and most still sound natural unplugged.',
+          'The [Cort MR710F](/shop/guitars-basses/cort-mr710f-acoustic-electric-guitar-w-gig-bag/) is a Cort acoustic electric guitar with a gig bag, and there is a [12-string version](/shop/guitars-basses/cort-mr710f-12-12-string-acoustic-electric-guitar/). The [SFX-ME](/shop/guitars-basses/cort-sfx-me-acoustic-electric-guitar-natural/) costs less. For a finer instrument, the [Cort Gold](/shop/guitars-basses/cort-gold-a8-acoustic-electric-guitar-w-deluxe-soft-case-light-burst/) A8 includes a deluxe soft case.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you stock left-handed Cort guitars?', a: 'Yes. The AD810, [AD880CE](/shop/guitars-basses/cort-ad880cel-standard-series-acoustic-electric-guitar-left-handed/) and [MR710F](/shop/guitars-basses/cort-mr710fl-acoustic-electric-guitar-left-handed/) each have a left-handed version.' },
+      { q: 'Do you have a Cort bass?', a: 'Yes. The [A4 Plus Artisan](/shop/guitars-basses/cort-a4pl-artisan-bass-open-pore-black-cherry/) is a four-string bass.' },
+      { q: 'Does a Cort acoustic guitar come with a bag?', a: 'Some do. Look for “w/Bag”, “w/Gigbag” or “w/Soft Case” in the name.' },
+      { q: 'Where can I buy Cort guitars in Australia?', a: 'You can order them here with a local warranty. We ship Cort guitars Australia-wide, and [delivery details](/shipping/) are on our shipping page.' },
+    ],
+  },
+
+  dzofilm: {
+    title: 'DZOFilm Lenses: Vespid, Arles & Pavo',
+    description: 'Shop DZOFilm lenses: Vespid and Arles primes, Pictor and Catta zooms, Pavo anamorphics and Octopus adapters. Genuine Australian stock, AUD inc. GST.',
+    h1: 'DZOFilm Lenses: Cine Primes, Zooms & Anamorphic',
+    intro: 'Build a matched cine set with DZOFilm lenses, from Vespid primes and Pictor zooms to fast Arles glass and Pavo 2x anamorphics.',
+    sections: [
+      {
+        heading: 'Which DZOFilm lenses should you choose first?',
+        paragraphs: [
+          'Decide between primes and zooms. Primes are faster and lighter on a gimbal, and they push you to plan each shot. A zoom covers several focal lengths, so a small crew loses less time changing lenses. Also check your sensor size, because a Super 35 lens may not cover a full-frame camera.',
+          'The [Vespid 35mm](/shop/video/dzofilm-vespid-35mm-t2-1-lens-pl-and-ef-mounts/) is an easy way into DZOFilm prime lenses. The [seven-lens set](/shop/video/dzofilm-vespid-prime-7-lens-kit-v2-pl-and-ef-mounts/) is the DZOFilm Vespid Prime 7 lens kit for a complete range. For Super 35, the [DZOFilm Pictor Zoom](/shop/video/dzofilm-pictor-zoom-20-55mm-t2-8/) covers 20 to 55mm. The full-frame [DZOFilm Catta Ace](/shop/video/dzofilm-catta-ace-35-80mm-t2-9/) starts at 35mm.',
+        ],
+      },
+      {
+        heading: 'When should you use Arles, Gnosis or Pavo?',
+        paragraphs: [
+          'Choose Arles when you need a very fast aperture for low light or shallow focus. Gnosis is for close detail, such as products, food and eyes. Pavo is anamorphic, so it squeezes a wide view onto the sensor, and you stretch the picture back in the edit. Hire or borrow before you commit to a full set.',
+          'The [DZOFilm Arles](/shop/video/dzofilm-arles-35mm-t1-4-ff-vv-prime-cine-lens-pl-mount-metres/) 35mm opens to T1.4. The [DZOFilm Gnosis](/shop/video/dzofilm-65mm-t2-8-gnosis-macro-prime-lens-lpl-with-pl-and-ef-mounts-imperial/) 65mm is a macro prime. For a DZOFilm Pavo anamorphic look, compare the [40mm](/shop/video/dzofilm-pavo-40mm-t2-1-2x-anamorphic-prime-lens-blue-coating-pl-ef-mount-metres/) with the [three-lens set](/shop/video/dzofilm-pavo-2x-anamorphic-32-55-t2-1-and-100mm-t2-4-3-lens-set-neutral-coating/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will DZOFilm lenses fit my camera?', a: 'Check the mount in the name. Many are PL or EF. A [DZOFilm Octopus adapter](/shop/video/dzofilm-octopus-lens-adapter-pl-to-sony-e-body/) can put a PL lens on a mirrorless body.' },
+      { q: 'Are focus scales in feet or metres?', a: 'Both exist. The product name says metres, metric, feet or imperial, so match it to the way your focus puller works.' },
+      { q: 'What is the difference between DZOFilm Vespid and Vespid II?', a: 'The [Vespid II 35mm](/shop/video/dzofilm-vespid-ii-35mm-t1-9-prime-lens-arri-pl-metres/) is faster at T1.9, compared with T2.1 on the first version.' },
+      { q: 'Can I pay by card?', a: 'Yes, on orders from $1,999. We email a secure payment link after you place the order. See [financing](/financing/) for other options.' },
+    ],
+  },
+
+  aquarian: {
+    title: 'Aquarian Drum Heads: Snare, Tom & Kick',
+    description: 'Shop Aquarian drum heads for snare, toms and bass drum, including Super-Kick, Response 2 and Studio-X. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'Aquarian Drum Heads for Snare, Toms & Bass Drum',
+    intro: 'Refresh a tired kit with Aquarian drum heads in clear or coated finishes, one or two plies, with sizes from 8 to 22 inches.',
+    sections: [
+      {
+        heading: 'Which Aquarian drum heads should you choose?',
+        paragraphs: [
+          'Start with the number of plies. A single-ply head is open, bright and sensitive, which suits jazz, funk and lighter playing. A two-ply head is thicker, has a shorter ring and lasts better if you hit hard. Then pick the surface. Clear sounds brighter, while coated is warmer and works with brushes.',
+          'For an open sound, try the [Classic Clear 12](/shop/drums-percussion/aquarian-12-inch-drum-head-clear-single-ply-cc12-classic-clear/). For a stronger attack, use the two-ply [Response 2](/shop/drums-percussion/aquarian-12-inch-drum-head-clear-2-ply-rsp2-12-response-2/). The [Studio-X 13](/shop/drums-percussion/aquarian-tcsx13-studio-x-13in-drum-head-coated/) has a ring that reduces overtones. If you play brushes, choose a coated head from 10 to 16 inches.',
+        ],
+      },
+      {
+        heading: 'What do you need for snare and bass drum?',
+        paragraphs: [
+          'A snare uses two different heads. The top one is struck, and the bottom one is very thin so the wires can respond. Never swap them. A bass drum also has a batter side and a front side. A built-in muffling ring on the batter side can save you from adding a pillow.',
+          'Among Aquarian snare drum heads, the [Power Dot 14](/shop/drums-percussion/aquarian-14-inch-drum-head-coated-w-power-dot-tcpd14-texture-coated/) is an Aquarian Texture Coated 14-inch head with extra strength in the centre. Fit the [snare side head](/shop/drums-percussion/aquarian-14-inch-snare-drum-head-clear-snare-side-ccsn14-classic-clear/) underneath. For bass drum, compare the [Super-Kick I](/shop/drums-percussion/aquarian-22-inch-bass-drum-head-clear-single-ply-ski22-super-kick-i/), listed as an Aquarian Super Kick 22-inch single ply.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do I measure for Aquarian drum heads?', a: 'Measure across the drum shell without the hoop. A shell that is 14 inches wide takes a 14-inch head.' },
+      { q: 'What is the difference between Super-Kick I and II?', a: 'Super-Kick I has one ply and is more open. The [Super-Kick II](/shop/drums-percussion/aquarian-22-inch-bass-drum-head-clear-2-ply-skii22-super-kick-ii/), or Aquarian Super Kick 2 22-inch, has two plies and more punch.' },
+      { q: 'Do you have Aquarian black drum heads?', a: 'Yes. The [black ported 22](/shop/drums-percussion/aquarian-22-inch-bass-drum-head-black-s-hole-smptcc22bbk-ported/) is for the front of the bass drum. Other Aquarian bass drum heads come clear or coated.' },
+      { q: 'How often should I change an Aquarian drum head?', a: 'Replace it when it will not hold its tuning, or when you see dents or worn coating. We post Aquarian drum heads Australia-wide.' },
+    ],
+  },
+
+  'think-tank': {
+    title: 'Think Tank Camera Bag, Backpack & Roller',
+    description: 'Find a Think Tank camera bag for travel or location work: backpacks, slings, holsters and rolling cases. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Think Tank Camera Bags, Backpacks & Rollers',
+    intro: 'Choose a Think Tank camera bag by the gear you carry and how you travel, from a small holster to a backpack or a rolling airport case.',
+    sections: [
+      {
+        heading: 'Which Think Tank camera bag suits you?',
+        paragraphs: [
+          'Lay out the gear you take on a normal day, not everything you own. One camera with a lens fits a holster or small shoulder bag. Two bodies and several lenses need a backpack. Heavy lights, or long walks through airports, call for wheels. Leave a little room for the next lens you buy.',
+          'The [Digital Holster 30](/shop/cases-bags/thinktank-digital-holster-30-v3-0/) is a ThinkTank digital holster for a camera with a longer lens attached. The Think Tank Photo [Mirrorless Mover 20](/shop/cases-bags/think-tank-photo-mirrorless-mover-20-marine-blue/) is for smaller systems. For a day out with a laptop, compare the [Urban Access 15](/shop/cases-bags/think-tank-photo-urban-access-backpack-15/), a slim Think Tank Photo backpack.',
+        ],
+      },
+      {
+        heading: 'Will a rolling case fit in the cabin?',
+        paragraphs: [
+          'Do not assume it will. Airlines set their own size and weight limits, and small regional planes are stricter than large jets. Measure the outside of the case, including wheels and handles, then compare it with your fare rules. Camera gear is heavy, so weigh the packed case at home before you leave.',
+          'The [Think Tank Airport International](/shop/cases-bags/think-tank-airport-international-v3-0/) and [Airport Navigator](/shop/cases-bags/think-tank-airport-navigator-v2-0/) are smaller rolling styles. The [Think Tank Airport Security V3](/shop/cases-bags/think-tank-photo-airport-security-v3/) holds more. For lights and stands that travel by road, look at the [Production Manager 50](/shop/cases-bags/think-tank-photo-production-manager-50-v2-rolling-gear-case/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Think Tank camera bag waterproof?', a: 'Treat it as weather resistant, not waterproof. Use a rain cover in heavy rain, and never put a bag in water.' },
+      { q: 'What Think Tank luggage works on rough ground?', a: 'A backpack with wheels gives you both options. See the [StreetWalker Rolling Backpack](/shop/cases-bags/thinktank-streetwalker-rolling-backpack-v2-0/).' },
+      { q: 'Which Think Tank bags are for wildlife lenses?', a: 'The [FirstLight 46L+](/shop/cases-bags/thinktank-firstlight-46l-backpack/) is among the largest Think Tank Photo bags here. Check your lens length against the inside measurements.' },
+      { q: 'Can I return Think Tank camera bags?', a: 'Eligible items can be returned under our [returns policy](/returns/). Keep the tags on until you have tested the fit.' },
+    ],
+  },
+
+  'bosphorus-cymbals': {
+    title: 'Bosphorus Cymbals: Ride, Crash & Hi-Hats',
+    description: 'Shop Bosphorus cymbals, including Traditional, Antique, Turk and New Orleans rides, crashes and hi-hats. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Bosphorus Cymbals: Rides, Crashes & Hi-Hats',
+    intro: 'Compare Bosphorus cymbals by series, size and weight, then build a set of ride, hi-hats, crash and splash that works for your music.',
+    sections: [
+      {
+        heading: 'Which Bosphorus cymbals should you choose?',
+        paragraphs: [
+          'Listen for tone first, then think about volume. Thin cymbals open quickly, sound darker and blend with quiet music. Heavier ones are brighter and cut through loud guitars. If you play small rooms, choose thin or medium. If you play loud stages, go heavier, because a cymbal that is too thin can crack when hit hard.',
+          'The Gold series has bright and rock choices, such as the [16-inch Power Crash](/shop/drums-percussion/bosphorus-gold-series-16in-power-crash-cymbal/). The Traditional series covers a wide mix, including the [14-inch Dark Hi-Hats](/shop/drums-percussion/bosphorus-traditional-series-14in-dark-hi-hats/). For thin, drier sounds, look at Bosphorus Turk cymbals such as the [18-inch Thin Crash](/shop/drums-percussion/bosphorus-turk-series-18in-thin-crash-cymbal/).',
+        ],
+      },
+      {
+        heading: 'How do you build a set?',
+        paragraphs: [
+          'Buy the ride and hi-hats first, because you play them the most. Add one crash next, usually 16 to 18 inches. A second crash should be at least an inch or two different, so you can hear the change. Leave splash and china cymbals until last. They are fun, but you will use them less.',
+          'A 20-inch Bosphorus ride cymbal is a flexible size. Compare the [Traditional Light Ride](/shop/drums-percussion/bosphorus-traditional-series-20in-light-ride-cymbal/) with the [New Orleans Ride](/shop/drums-percussion/bosphorus-new-orleans-series-20in-ride-cymbal/). Add the [Antique 14-inch Hi-Hats](/shop/drums-percussion/bosphorus-antique-series-14in-crisp-hi-hats/) and a [New Orleans 16-inch Crash](/shop/drums-percussion/bosphorus-new-orleans-series-16in-crash-cymbal/). You can mix series in one Bosphorus cymbal set, so choose by sound and not by logo.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Bosphorus cymbals good for jazz?', a: 'Several suit it well. Start with thin or light rides, and see the [Antique Jazz Crash Ride](/shop/drums-percussion/bosphorus-antique-series-18in-jazz-crash-ride-cymbal/).' },
+      { q: 'Do hi-hats come as a pair?', a: 'Yes. Hi-hats are sold as a matched top and bottom.' },
+      { q: 'How do I stop a cymbal cracking?', a: 'Use a felt and sleeve, leave the wing nut a little loose, and strike with a glancing blow. Never clamp it tight.' },
+      { q: 'Where can I find Bosphorus cymbals for sale locally?', a: 'You can order Bosphorus cymbals Australia-wide from this page. See [shipping](/shipping/) for delivery times.' },
+    ],
+  },
+
+  efnote: {
+    title: 'EFNOTE Drums: Electronic Kits & Pads',
+    description: 'Shop EFNOTE drums, from the Mini and 3 series to Aura and Pro electronic kits, plus pads and cymbals. Genuine Australian stock, AUD inc. GST.',
+    h1: 'EFNOTE Drums: Electronic Kits, Pads & Cymbals',
+    intro: 'Play an electronic kit that looks like an acoustic one. EFNOTE drums range from the small Mini to full-size Pro kits for stage and studio.',
+    sections: [
+      {
+        heading: 'Which EFNOTE drums are right for your room?',
+        paragraphs: [
+          'Measure the floor before you choose. Small kits fit a bedroom corner and are easier to move. Full-size kits feel closer to acoustic drums, but they need the same space. Think about neighbours too. Mesh heads are quiet, yet a kick pedal still sends thumps through the floor, so plan for a thick mat.',
+          'The [EFNOTE Mini](/shop/drums-percussion/efnote-mini-compact-electronic-drum-kit/) is the compact choice. The [EFD3B](/shop/drums-percussion/efnote-efd3b-electronic-drum-kit-w-hardware/) is an EFNOTE electronic drum kit that comes with hardware. If you want more drums and cymbals, the [EFNOTE 7X](/shop/drums-percussion/efnote-est7x-electronic-drum-kit-w-a-c-e-package/) package is larger, and the [EFNOTE Aura](/shop/drums-percussion/efnote-aura-70-electronic-drum-kit/) 70 is another full-size option.',
+        ],
+      },
+      {
+        heading: 'What is different about the Pro series?',
+        paragraphs: [
+          'Pro kits are aimed at players who perform, and they use their own Pro sound module. They cost more, so they make sense if you perform often or need the kit to look right on camera. For home practice, a smaller series will do the job. Check what hardware is included in each package.',
+          'The [Pro 500 Series](/shop/drums-percussion/efnote-pro-500-series-electronic-drum-kit-w-hardware/) kit includes hardware, and the [EFNOTE Pro 500X](/shop/drums-percussion/efnote-pro-500x-electronic-drum-kit/) is a bigger version. The [EFNOTE Pro 703X](/shop/drums-percussion/efnote-pro-703x-electronic-drum-kit-w-hardware/) is the highest-priced kit here. The [Pro module package](/shop/drums-percussion/efnote-pro-sound-module-base-control-accessories/) is sold separately.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I add more pads to EFNOTE drums?', a: 'Yes, if the module has a free input. Extension packs and single EFNOTE cymbals, such as the [16-inch crash ride](/shop/drums-percussion/efnote-efd-c16-16in-crash-ride-pad/), are available.' },
+      { q: 'Is the EFNOTE hi hat sold separately?', a: 'Yes. The [14-inch hi-hat pads](/shop/drums-percussion/efnote-efd-h14-hi-hat-cymbal-pads/) can be ordered on their own. Check that your module supports them first.' },
+      { q: 'Can I replace a worn mesh head?', a: 'Yes. Mesh heads come in sizes from 10 to 20 inches. Match the size to your pad.' },
+      { q: 'Do you deliver EFNOTE drums in Australia?', a: 'Yes. We send EFNOTE drums Australia-wide. Large kits arrive in several boxes, so see [shipping](/shipping/) before you order.' },
+    ],
+  },
+
+  pioneer: {
+    title: 'Pioneer DJ Controllers, Decks & Mixers',
+    description: 'Shop Pioneer DJ controllers, decks, mixers, turntables, headphones and speakers for home or club. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'Pioneer DJ Controllers, Decks, Mixers & Headphones',
+    intro: 'Learn, stream or play out with Pioneer DJ gear, from a two-channel controller for a laptop to all-in-one systems, mixers and turntables.',
+    sections: [
+      {
+        heading: 'Which Pioneer DJ controller is best for beginners?',
+        paragraphs: [
+          'A two-channel controller teaches you everything you need: matching beats, setting levels and mixing two songs. It connects to a laptop and costs far less than club gear. Check which software it works with before you buy, because changing later means moving your music library. You will also need headphones and speakers.',
+          'The [DDJ-FLX4](/shop/dj-live-sound/pioneer-ddj-flx4-2-channel-dj-controller/) is a common first Pioneer DJ controller. The [DDJ-REV1](/shop/dj-live-sound/pioneer-dj-ddj-rev-1-dj-controller/) uses a scratch-style layout. When you want four channels, the [DDJ-FLX10](/shop/dj-live-sound/pioneer-ddj-flx10-4-channel-dj-controller/) is the bigger Pioneer DDJ. For pads only, the [DDJ-XP2](/shop/dj-live-sound/pioneer-ddj-xp2-add-on-controller-for-rekordbox-dj-and-serato-dj-pro/) adds to the setup you have.',
+        ],
+      },
+      {
+        heading: 'Do you need a laptop to play?',
+        paragraphs: [
+          'Not always. An all-in-one system reads music from a USB drive, so you can play with no computer at all. Separate players and a mixer work the same way, and they are what many venues use. Controllers do need a laptop or another device. Always carry a second USB drive as a backup.',
+          'The [XDJ-RX3](/shop/dj-live-sound/pioneer-dj-xdj-rx3-all-in-one-dj-system-for-rekordbox/) is a complete Pioneer XDJ system. The [OPUS-QUAD](/shop/dj-live-sound/pioneer-dj-opus-quad-all-in-one-dj-system/) has four channels. For separate Pioneer DJ decks, pair the [CDJ-900NXS](/shop/dj-live-sound/pioneer-dj-cdj-900nxs-pro-dj-multi-player/), a Pioneer CDJ player, with a Pioneer DJ mixer such as the [DJM-750MK2](/shop/dj-live-sound/pioneer-djm750mk2-4-channel-dj-mixer/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Pioneer DJ headphones should I buy?', a: 'The [HDJ-X5](/shop/dj-live-sound/pioneer-hdj-x5k-dj-headphones-black-hdjx5k/) is the starting point. The [HDJ-X10](/shop/dj-live-sound/pioneer-hdj-x10k-dj-headphones-black-hdjx10k/) is the top model here. Try to buy closed cups that block noise.' },
+      { q: 'Which Pioneer turntable is good for scratching?', a: 'Direct drive is what you want. Compare the [PLX-500](/shop/dj-live-sound/pioneer-plx-500-high-torque-direct-drive-turntable-black/) and the [PLX-1000](/shop/dj-live-sound/pioneer-plx-1000-pro-turntable/).' },
+      { q: 'Do you sell Pioneer DJ speakers?', a: 'Yes. The [DM-40D BT](/shop/music-audio/pioneer-dm-40dbt-4in-compact-monitor-speakers-w-bluetooth-black/) is a small pair for a desk, and the VM series is larger.' },
+      { q: 'Can I pay in four instalments?', a: 'Pay in 4 is available on products from $400 AUD, interest-free and subject to eligibility checks. See [financing](/financing/).' },
+    ],
+  },
+
+  'gard-bags': {
+    title: 'Gard Bags for Trumpet, Trombone & Tuba',
+    description: 'Shop Gard bags for trumpet, cornet, flugelhorn, trombone, euphonium and tuba in leather or synthetic. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'Gard Bags for Trumpet, Low Brass & More',
+    intro: 'Carry brass comfortably with Gard bags, made in single, double and triple trumpet sizes and in shapes for horn, trombone, euphonium and tuba.',
+    sections: [
+      {
+        heading: 'Which Gard bags fit your trumpet setup?',
+        paragraphs: [
+          'Count the instruments you take to most jobs. A single bag is light and easy on a train. A double holds two trumpets, or often a trumpet and something similar. A triple saves trips but is heavier when full. Compact versions take less space, so check there is still room for your mutes.',
+          'The [single trumpet bag](/shop/brass-woodwind/gard-single-trumpet-gig-bag-synthetic-black-gatr1msk/) is the simplest Gard trumpet bag. The [compact double](/shop/brass-woodwind/gard-compact-double-trumpet-gig-bag-synthetic-black-gatr4mcsk/) suits two instruments. For three, choose a Gard triple trumpet gig bag such as the [compact triple](/shop/brass-woodwind/gard-compact-triple-trumpet-gig-bag-synthetic-black-gatr5mcsk/). If you double on flugel, the [Elite Trumpet and Flugel](/shop/brass-woodwind/gard-elite-trumpet-flugel-gig-bag-synthetic-black-w-tan-trim-gatr17esk/) works in place of a Gard trumpet flugelhorn case.',
+        ],
+      },
+      {
+        heading: 'Should you choose leather or synthetic?',
+        paragraphs: [
+          'Synthetic is lighter, costs less and is easier to wipe clean, so it suits students and daily use. Leather looks smart and ages well, but it needs occasional care and should be dried slowly if it gets wet. Both types are soft bags. If your instrument goes in a truck or a plane hold, use a hard case.',
+          'Compare the two in the same shape. The [flugelhorn bag in synthetic](/shop/brass-woodwind/gard-single-flugelhorn-gig-bag-synthetic-black-gaflu2msk/) also comes in [brown leather](/shop/brass-woodwind/gard-single-flugelhorn-gig-bag-leather-brown-gaflu2mln/). For trombone there is a [synthetic version](/shop/brass-woodwind/gard-trombone-8in-bell-gig-bag-synthetic-black-slide-compartment-outside-gatb21m/) and a [leather version](/shop/brass-woodwind/gard-trombone-8in-bell-gig-bag-leather-black-slide-compartment-outside-gatb21mlk/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do I pick Gard bags for tuba?', a: 'Measure the bell width and the full height, then match both to the name. A Gard tuba gig bag may list a bell up to 19.5 inches, for example.' },
+      { q: 'Are there Gard gig bags with wheels?', a: 'Yes. The [small 4/4 wheelie](/shop/brass-woodwind/gard-tuba-small-4-4-wheelie-gig-bag-synthetic-black-gatu62wbfsk/) and [large 4/4 wheelie](/shop/brass-woodwind/gard-tuba-large-4-4-wheelie-gig-bag-synthetic-black-gatu64wbfsk/) are for tuba.' },
+      { q: 'Do Gard trumpet bags hold mutes?', a: 'It depends on the size. There is also a separate [mute bag](/shop/brass-woodwind/gard-trumpet-mute-bag-synthetic-gatr6msk/).' },
+      { q: 'What if the bag does not fit?', a: '[Contact us](/contact/) before you order if you are unsure, and read our [returns page](/returns/) for the conditions.' },
+    ],
+  },
+
+  ampeg: {
+    title: 'Ampeg Bass Amp Heads, Combos & Cabs',
+    description: 'Shop an Ampeg bass amp, from Rocket Bass combos to SVT and Venture heads, with cabs and pedals. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'Ampeg Bass Amps, Cabinets & Pedals',
+    intro: 'Find an Ampeg bass amp for the bedroom, rehearsal room or a large stage, then match the head with the right cabinet and pedals.',
+    sections: [
+      {
+        heading: 'Which Ampeg bass amp do you need?',
+        paragraphs: [
+          'Match the power to your drummer, not to your bedroom. A small combo is enough for practice. For rehearsals and small gigs, you need more power and at least a 12-inch or 15-inch speaker. If you play larger rooms, a separate head and cabinet lets you change one part without replacing everything.',
+          'For home, the [Rocket Bass 108](/shop/amps-effects/ampeg-rocket-bass-rb-108-30w-bass-combo/) is the smallest combo, and the [Ampeg RB 110](/shop/amps-effects/ampeg-rocket-bass-rb-110-50w-bass-combo/) steps up to 50 watts. For gigs, the [RB-115](/shop/amps-effects/ampeg-rocket-bass-rb-115-200w-bass-combo/) has 200 watts. Light heads include the [Ampeg Venture V3](/shop/amps-effects/ampeg-venture-v3-bass-amp-head/) and the more powerful [Ampeg Venture V7](/shop/amps-effects/ampeg-venture-v7-bass-amp-head/).',
+        ],
+      },
+      {
+        heading: 'How do you match a head and cabinet?',
+        paragraphs: [
+          'Check two numbers: impedance in ohms and power in watts. The cabinet must not go below the lowest impedance the head allows. Its power rating should be higher than the head can deliver. Valve heads need special care, because running one with no speaker or the wrong setting can damage it.',
+          'The [Ampeg SVT-CL Classic](/shop/amps-effects/ampeg-svt-cl-classic-bass-amp-head/) is an all-valve head that is often paired with an Ampeg 8x10 cab such as the [SVT-810E](/shop/amps-effects/ampeg-svt-810e-8x10-bass-cab/). The [Ampeg SVT-3PRO bass head](/shop/amps-effects/ampeg-svt-3pro-bass-head/) is a rack-size alternative. For easier lifting, use a smaller Ampeg bass cabinet like the [SVT-210AV](/shop/amps-effects/ampeg-svt-210av-2x10in-bass-cab/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use an Ampeg bass amp for guitar?', a: 'You can, but it will sound plain. Bass amps are voiced for low notes, so most guitarists prefer a guitar amp.' },
+      { q: 'Which Ampeg SVT is easiest to carry?', a: 'The [Micro-VR](/shop/amps-effects/ampeg-micro-vr-bass-amp-head/) is a small head with the classic look. Ampeg bass amps in the Venture range are made to be light as well.' },
+      { q: 'Is there an Ampeg pedal for overdrive?', a: 'Yes. The [Scrambler](/shop/amps-effects/ampeg-scrambler-bass-overdrive-pedal/) is the Ampeg Scrambler bass overdrive pedal. There are chorus, compressor and preamp pedals too.' },
+      { q: 'Can I pay over time?', a: 'Pay in 4 is available on products from $400 AUD with no interest, subject to eligibility checks. See [financing](/financing/).' },
+    ],
+  },
+
+  magnatone: {
+    title: 'Magnatone Amps: Combos, Heads & Cabs',
+    description: 'Shop Magnatone amps, from the Starlite and Kingston to the Twilighter, Panoramic and Slash models. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'Magnatone Amps: Combos, Heads & Cabinets',
+    intro: 'Compare Magnatone amps by size, sound and power, from small studio combos to stereo models with vibrato, plus matching heads and cabinets.',
+    sections: [
+      {
+        heading: 'Which Magnatone amps suit home and studio?',
+        paragraphs: [
+          'Low power is an advantage here. A small valve amp reaches its best tone at a level you can live with, and it is easier to record. Eight to fifteen watts is still loud in a house, so think about your walls and neighbours. If you need clean sound with a drummer, choose something bigger.',
+          'The [Magnatone Starlite](/shop/amps-effects/magnatone-starlite-1x8-combo/) is the smallest combo, with one 8-inch speaker. The [Magnatone Starlite Reverb](/shop/amps-effects/magnatone-starlite-reverb-10-8w-1x10in-combo-black/) adds reverb and comes with a 10-inch speaker too. The [Magnatone Kingston](/shop/amps-effects/magnatone-kingston-12w-1x12in-combo-brown/) has 12 watts and a 12-inch speaker, and the [Magnatone Varsity Reverb](/shop/amps-effects/magnatone-varsity-reverb-1x12-combo-green/) is a step up again.',
+        ],
+      },
+      {
+        heading: 'Which model is right for the stage?',
+        paragraphs: [
+          'Think about clean volume and weight. A larger combo with two speakers fills a room, but you have to carry it. A head and separate cabinet splits the load. Stereo models spread the sound across two sides, which is lovely on stage, though a sound engineer needs two microphones to capture it.',
+          'The [Magnatone Twilighter](/shop/amps-effects/magnatone-twilighter-1x12-combo-brown/) is a 1x12 combo, and it also comes as a [2x12 stereo version](/shop/amps-effects/magnatone-twilighter-2x12-stereo-combo-brown/). The [Magnatone Super Fifteen](/shop/amps-effects/magnatone-super-fifteen-1x12-combo-black/) is a simpler choice. For harder rock, the [SL-100](/shop/amps-effects/magnatone-slash-collection-sl-100-guitar-amp-head-black-croc/) is a Magnatone Slash head.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Magnatone amps valve amps?', a: 'The guitar amps on this page use valves. Let them warm up before you play, and always connect a speaker first.' },
+      { q: 'Can I buy an extra cabinet?', a: 'Yes. Several Magnatone guitar amps have matching extension cabinets, such as the [Traditional 2x12](/shop/amps-effects/magnatone-traditional-2x12-ext-cabinet/). Check the impedance before you connect one.' },
+      { q: 'How can I pay for a larger order?', a: 'You can pay by card on orders from $1,999, as well as by bank transfer, PayID or crypto. See [financing](/financing/) for Pay in 4.' },
+      { q: 'Do you sell Magnatone amps in Australia with a warranty?', a: 'Yes. We supply Magnatone amps Australia-wide with an official local warranty. [Contact us](/contact/) if you want help choosing.' },
+    ],
+  },
 };

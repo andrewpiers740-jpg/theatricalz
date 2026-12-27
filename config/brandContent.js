@@ -2906,4 +2906,588 @@ export const BRAND_CONTENT = {
       { q: 'What is the difference between a mono set and a studio set?', a: 'The set decides which mount or box you get, not the sound. Read the product name, and [ask us](/contact/) if it is unclear.' },
     ],
   },
+
+  engl: {
+    title: 'ENGL Amps, Cabinets & Preamp Pedals',
+    description: 'Shop ENGL amps, from 20 watt heads to the Powerball, Savage and Invader, plus cabinets, pedals and footswitches. Genuine stock, AUD inc. GST.',
+    h1: 'ENGL Amps, Cabinets & Pedals',
+    intro: 'Get tight, clear high gain from ENGL amps, with small heads for home and studio, 100 watt heads for the stage and cabinets to match.',
+    sections: [
+      {
+        heading: 'Which ENGL amps should you compare first?',
+        paragraphs: [
+          'Decide how loud you need to be. A 20 or 25 watt head is easier to push at home and in the studio, and it can still keep up with a drummer in a small room. A 100 watt head has more headroom, so low tunings stay firm on a large stage. Then compare channels and footswitch options.',
+          'The [ENGL Fireball 25](/shop/amps-effects/engl-e633-fireball-25-guitar-amp-head/) is a compact choice for metal, and the [Ironball](/shop/amps-effects/engl-e606-ironball-20w-guitar-amp-head-w-reverb-powersoak/) has reverb and a power soak for quieter playing. The [ENGL Artist Edition 50](/shop/amps-effects/engl-e653-artist-edition-50-guitar-amp-head/) sits in the middle. For full power, look at the [Powerball II](/shop/amps-effects/engl-e645ii-powerball-ii-100w-guitar-amp-head/) or the [Savage 120](/shop/amps-effects/engl-e610ii-savage-120-mark-ii-guitar-amp-head/).',
+        ],
+      },
+      {
+        heading: 'Do you need a cabinet or a cab simulator?',
+        paragraphs: [
+          'Use a cabinet if you play with a band and want to feel the speakers. Use a cab simulator if you record, play through a PA or practise with headphones. Some players own both. With a real cabinet, match the ohms on the amp and use a speaker lead, not a guitar lead.',
+          'An ENGL 2x12 cab, such as the [vertical Pro](/shop/amps-effects/engl-e212vb-2x12in-vertical-pro-guitar-cab/), is easier to move than an [ENGL 4x12 cab](/shop/amps-effects/engl-e412vgb-4x12in-straight-guitar-cab/) and still sounds full. The [ENGL Cabloader](/shop/amps-effects/engl-cabloader-impulse-response-cabinet-simulator/) is the simulator option for recording.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are ENGL amps only for metal?', a: 'No. They are known for high gain, but many have good clean and crunch channels. The [Ritchie Blackmore model](/shop/amps-effects/engl-e650-ritchie-blackmore-signature-guitar-amp-head/) is built around classic rock.' },
+      { q: 'Can I run an ENGL amp head without a cabinet?', a: 'Not unless it has a suitable built-in load or you add one. Running a valve head with nothing connected can damage it.' },
+      { q: 'Is there an ENGL distortion pedal?', a: 'Yes. The [Powerball pedal](/shop/amps-effects/engl-ep645-powerball-preamp-distortion-pedal/) and [Fireball IR pedal](/shop/amps-effects/engl-ep635-fireball-ir-pedal/) bring those sounds to a pedalboard.' },
+      { q: 'Which footswitch works with ENGL amplifiers?', a: 'It depends on the model. The [Z4](/shop/amps-effects/engl-z4-dual-button-footswitch/) is a simple two-button switch, and the [Z9](/shop/amps-effects/engl-z9-midi-s-a-c-footswitch/) does more. [Ask us](/contact/) before you order.' },
+    ],
+  },
+
+  laney: {
+    title: 'Laney Amps: Cub, Lionheart & Digbeth',
+    description: 'Compare Laney amps for guitar, bass, acoustic and drums, plus FRFR cabinets and Black Country Customs pedals. Genuine stock, AUD inc. GST.',
+    h1: 'Laney Amps, Cabinets & Pedals',
+    intro: 'Choose from Laney amps for bedroom, studio and stage, including valve combos, bass heads and full-range cabinets for modellers.',
+    sections: [
+      {
+        heading: 'Which Laney amps suit home and small gigs?',
+        paragraphs: [
+          'A valve combo of around 10 to 15 watts is a flexible place to start. It breaks up at a level you can use in a small room, and it can handle rehearsals and pub gigs. For bedroom practice only, a small battery or Bluetooth amp is cheaper, quieter and easier to move around the house.',
+          'The [Laney Cub Super 12](/shop/amps-effects/laney-cub-super12-class-ab-1x12in-guitar-amp/) is a 1x12 valve combo, and the [Laney Cub Supertop](/shop/amps-effects/laney-cub-supertop-15w-guitar-amp-head/) is a 15 watt head. The [Laney Lionheart](/shop/amps-effects/laney-l20t-112-lionheart-1x12in-guitar-amp-combo/) 20 watt combo is the step up for warm cleans. For travel and practice, the [Laney Prism Mini](/shop/amps-effects/laney-prism-mini-portable-stereo-multi-fx-guitar-amp-and-bluetooth-speaker/) adds effects and Bluetooth.',
+        ],
+      },
+      {
+        heading: 'What is an FRFR cabinet and who needs one?',
+        paragraphs: [
+          'FRFR stands for full range, flat response. It plays back your modeller or profiler without adding much of its own colour, so the amp sound you programmed is what you hear. If you use a normal guitar amp and pedals, you do not need one. If your amp lives in a floor unit, it makes sense.',
+          'The [LFR-112](/shop/amps-effects/laney-lfr-112-1x12in-fr-fr-guitar-cab/) is the smaller Laney FRFR cabinet. The [Laney LFR-212](/shop/amps-effects/laney-lfr-212-800w-2x12-fr-fr-guitar-cab/) moves more air for louder bands, and the [LFR-412](/shop/amps-effects/laney-lfr-412-4x12in-fr-fr-guitar-cab/) is the full stack version.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Laney bass amp should I choose?', a: 'The [Laney Digbeth 2x10 combo](/shop/amps-effects/laney-db200-210-digbeth-200w-2x10in-bass-combo/) is an all-in-one. The [DB500H](/shop/amps-effects/laney-db500h-digbeth-500w-bass-amp-head/) head suits larger stages with a separate cabinet.' },
+      { q: 'What is the Laney Ironheart Foundry?', a: 'It is a series of compact 60 watt heads for heavier styles. The [Leadtop](/shop/amps-effects/laney-irf-leadtop-ironheart-foundry-series-60w-guitar-head/) costs less, and the [Dualtop](/shop/amps-effects/laney-irf-dualtop-ironheart-foundry-series-2-ch-60w-guitar-head/) has two channels.' },
+      { q: 'Does Laney make amps for drummers?', a: 'Yes. The [DrumHub 80](/shop/amps-effects/laney-dh80-drumhub-80w-1x10in-drum-monitor-amplifier/) is a monitor amp for electronic kits.' },
+      { q: 'Do you ship Laney amps Australia-wide?', a: 'Yes. Orders over $500 AUD ship free within the country. See [shipping](/shipping/).' },
+    ],
+  },
+
+  schagerl: {
+    title: 'Schagerl Instruments: Trumpet, Sax & Brass',
+    description: 'Explore Schagerl instruments for students and performers, with trumpets, saxophones, trombones, horns and tubas. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Schagerl Instruments: Brass & Saxophones',
+    intro: 'Compare Schagerl instruments for school bands, jazz players and professionals, from advanced student models to a Meister trumpet.',
+    sections: [
+      {
+        heading: 'Which Schagerl instruments suit a student?',
+        paragraphs: [
+          'Look for a model named for students, with a case included and a size the player can hold comfortably. Ask the teacher or band director what the school uses, because they may prefer a certain key or mouthpiece. Avoid buying a professional model early, as it can be harder to play and costs more to repair.',
+          'The advanced student range includes a [Schagerl trumpet](/shop/brass-woodwind/schagerl-sltr355-advanced-student-trumpet/), an [alto sax](/shop/brass-woodwind/schagerl-slas355-advanced-student-eb-alto-sax/) and a [tenor sax](/shop/brass-woodwind/schagerl-slts355-advanced-student-tenor-saxophone/). If you want a trombone, Schagerl offers the [355 student model](/shop/brass-woodwind/schagerl-sltb355-advanced-student-trombone/) and a [valve version](/shop/brass-woodwind/schagerl-slvtb700-valve-trombone/). Young horn players can look at the compact [children’s horn](/shop/brass-woodwind/schagerl-bb-compact-children-s-horn-slfh701/).',
+        ],
+      },
+      {
+        heading: 'When should you move up to a better model?',
+        paragraphs: [
+          'Move up when the instrument is holding you back, not because of a birthday. Signs include notes that will not sit in tune, keys or valves that feel slow, or a tone that will not grow. Take your own mouthpiece when you compare models, and play the same few passages on each one.',
+          'The Schagerl James Morrison trumpet comes in a [Jazz M1](/shop/brass-woodwind/schagerl-in-james-morrisonin-jazz-m1-trumpet-sljm-1/) and a [Klassic M2](/shop/brass-woodwind/schagerl-in-james-morrisonin-klassic-m2-trumpet-sljm-2/) version. For sax players, the Model 66 [Schagerl alto saxophone](/shop/brass-woodwind/schagerl-model-66-alto-saxophone-un-lacquered-sla66u/) is unlacquered, and the [Superior straight soprano](/shop/brass-woodwind/schagerl-sls-1l-superior-straight-soprano-saxophone-lacquer/) is the first Schagerl soprano saxophone in the range.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Schagerl saxophone available in tenor?', a: 'Yes. Choices run from the student 355 to the [Superior vintage lacquer tenor](/shop/brass-woodwind/schagerl-superior-vintage-lacquer-tenor-saxophone-slt-1vb/).' },
+      { q: 'Which Schagerl flugelhorn do you sell?', a: 'The [SLFL850](/shop/brass-woodwind/schagerl-slfl850-intermediate-bb-flugelhorn/) is an intermediate Bb model.' },
+      { q: 'Is there a four-valve Schagerl euphonium?', a: 'Yes. The [SLEP900S](/shop/brass-woodwind/schagerl-slep900s-4-valve-bb-euphonium-silver-plate/) has four valves, which helps with low notes and tuning.' },
+      { q: 'Do Schagerl instruments come with a mouthpiece?', a: 'Many student models do, but check the listing before you order. A separate [Schagerl mouthpiece](/shop/brass-woodwind/schagerl-apredato-james-morrison-mouthpiece-silver-plate/) is also available for trumpet.' },
+    ],
+  },
+
+  'universal-audio': {
+    title: 'Universal Audio Interface & UAFX Range',
+    description: 'Choose a Universal Audio interface, from Volt to Apollo X, plus UAFX pedals, OX and studio microphones. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Universal Audio Interfaces, Pedals & Mics',
+    intro: 'Start recording with a Universal Audio interface, then add UAFX pedals, a modelling microphone or an OX load box for your amp.',
+    sections: [
+      {
+        heading: 'Which Universal Audio interface do you need?',
+        paragraphs: [
+          'Count the microphones and instruments you record at once. One person usually needs two inputs. A band or drum kit needs eight or more. Next, check your computer, because some models connect by USB and others by Thunderbolt. Last, decide whether you want built-in processing for UAD effects while you record.',
+          'The [Universal Audio Volt 2](/shop/music-audio/universal-audio-ua-volt-2-gen-2-2-in-4-out-usb-w-2-mic-preamps-mac-win/) is a simple USB choice for singers and podcasters. The [Volt 4](/shop/music-audio/universal-audio-ua-volt-4-gen-2-12-in-6-out-usb-w-2-mic-preamps-and-2-line-input/) adds line inputs. The [Apollo Solo](/shop/music-audio/universal-audio-apollo-solo-thunderbolt-3-interface-heritage-edition/) brings UAD processing in a small box, and the [Apollo X8](/shop/music-audio/universal-audio-ua-apollo-x8-gen-2-stu-rack-tb3-mac-win/) is a studio rack unit.',
+        ],
+      },
+      {
+        heading: 'What is the difference between Volt and Apollo?',
+        paragraphs: [
+          'Both record your sound into a computer. Universal Audio Volt models are simpler and cost less, and they rely on your computer to run effects. Universal Audio Apollo models have their own processors, so you can record through UAD preamps and compressors with very little delay. Choose Apollo if you will use those effects often.',
+          'If you are not sure yet, a Volt is a low-risk start. If you already own UAD plug-ins, the [Universal Audio Apollo Twin X DUO Gen 2](/shop/music-audio/universal-audio-ua-apollo-twin-x-duo-gen-2-stu-desktop-tb3-mac-win/) fits on a desk. A [Satellite](/shop/music-audio/universal-audio-thunderbolt-satellite-quad-uad-2-dsp-accelerator-thunderbolt/) adds more processing later.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Universal Audio interface work with Windows?', a: 'Volt models do. For Apollo, check the connection first. The [Apollo Solo USB](/shop/music-audio/universal-audio-apollo-solo-usb-interface-for-windows-heritage-edition/) is made for Windows.' },
+      { q: 'What does the Universal Audio OX do?', a: 'The [OX](/shop/amps-effects/universal-audio-ox-amp-top-box-reactive-load-box-attenuator/) takes the place of your speaker, so you can play a valve amp quietly and record it direct.' },
+      { q: 'Which Universal Audio pedals are good for reverb?', a: 'The [Golden Reverberator](/shop/amps-effects/universal-audio-uafx-golden-reverberator-pedal/) covers several types. The [Heavenly Plate](/shop/amps-effects/universal-audio-uafx-heavenly-plate-reverb-pedal/) does one sound and takes up less space.' },
+      { q: 'Do you stock the Universal Audio Volt 876?', a: 'It is not listed at the moment. [Contact us](/contact/) and we will check supply.' },
+    ],
+  },
+
+  'bad-cat-amplifiers': {
+    title: 'Bad Cat Amplifiers: Heads, Combos & Cabs',
+    description: 'Shop Bad Cat amplifiers, including the Cub, Hot Cat, Lynx, Jet Black and Era 30, with matching cabinets. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Bad Cat Amplifiers, Combos & Cabinets',
+    intro: 'Compare Bad Cat amplifiers by gain, power and build, from the Player Series to hand-wired heads with matching cabinets.',
+    sections: [
+      {
+        heading: 'Which Bad Cat amplifiers suit your style?',
+        paragraphs: [
+          'Choose by the amount of gain you need. A lower-gain amp responds to your touch and takes pedals well, so it suits blues, country and indie. A mid-gain amp covers classic rock without pedals. High-gain models are for modern rock and metal. Power matters less than you might think, because all of these can be loud.',
+          'The [Bad Cat Cub head](/shop/amps-effects/bad-cat-player-series-ii-cub-head-30w/) is the touch-sensitive one, and the [Jet Black combo](/shop/amps-effects/bad-cat-jet-black-38w-1x12-guitar-combo/) sits near it at 38 watts. The [Hot Cat](/shop/amps-effects/bad-cat-player-series-ii-hot-cat-head-45w/) adds gain for rock. The [Lynx](/shop/amps-effects/bad-cat-player-series-ii-lynx-head-50w/) has the most gain, while the small [Ocelot](/shop/amps-effects/bad-cat-ocelot-20w-lunchbox-amp-head/) gives you 20 watts in a lunchbox size.',
+        ],
+      },
+      {
+        heading: 'What do Player Series, Mod Shop and hand-wired mean?',
+        paragraphs: [
+          'They are different build levels, and price follows the build. Player Series models are the starting point. Mod Shop models are special versions of known designs. Hand-wired amps take longer to make, because a person connects the parts one by one. All of them are valve amps, so allow for new valves in time.',
+          'In the Mod Shop range, compare the [Bad Cat Cub 15](/shop/amps-effects/bad-cat-cub-15-mod-shop-guitar-amp-head/), the Bad Cat [Hot Cat 50 Mod Shop](/shop/amps-effects/bad-cat-mod-shop-hot-cat-50-guitar-amp-head/) and the Bad Cat Mod Shop [Black Cat 30](/shop/amps-effects/bad-cat-mod-shop-mark-samson-edition-black-cat-30-guitar-amp-head/). The [Bad Cat Cub V](/shop/amps-effects/bad-cat-cub-v-el84-hand-wired-guitar-amp-head/) is hand-wired and comes with EL84 or EL34 valves. The [Bad Cat Era 30](/shop/amps-effects/bad-cat-era-30-guitar-amp-head-black/) sits at the top.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Should I buy a head or a combo?', a: 'A combo is one box and quick to set up. A head lets you choose the cabinet. A [1x12 cabinet](/shop/amps-effects/bad-cat-1x12-black-cat-extension-cabinet/) is easier to carry than a [2x12](/shop/amps-effects/bad-cat-2x12-lynx-extension-cabinet-closed-back/).' },
+      { q: 'Can Bad Cat amplifiers be used at home?', a: 'Yes, with care. Keep the volume low, or use a load box that suits the amp’s power and ohms.' },
+      { q: 'What is the difference between EL84 and EL34 valves?', a: 'EL84 valves are often described as chimey and quick to break up. EL34 valves give a thicker midrange with more push.' },
+      { q: 'Is there a Bad Cat pedal?', a: 'Yes. The [Double Drive](/shop/amps-effects/bad-cat-double-drive-overdrive-pedal/) is an overdrive that works with any amp.' },
+    ],
+  },
+
+  pdp: {
+    title: 'PDP Drum Kit Range: Concept & Centerstage',
+    description: 'Find a PDP drum kit for a beginner or gigging player, from Centerstage and New Yorker to Concept Maple, plus hardware. AUD inc. GST.',
+    h1: 'PDP Drum Kits, Snares & Hardware',
+    intro: 'Pick a PDP drum kit that fits your room and your playing, with complete starter sets and maple shell packs for the stage.',
+    sections: [
+      {
+        heading: 'Which PDP drum kit is best for a beginner?',
+        paragraphs: [
+          'Buy a complete set with hardware and cymbals, so you can play on the first day. Check the bass drum size too. A 20 inch bass drum suits smaller rooms and younger players. A 22 inch gives a deeper, louder sound. You will also need a throne, sticks and some ear protection.',
+          'The [Centerstage 20in](/shop/drums-percussion/pdp-centerstage-20in-5pc-drum-kit-w-hw-cymbals-black-sparkle/) and [Centerstage 22in](/shop/drums-percussion/pdp-centerstage-22in-5pc-drum-kit-w-hw-cymbals-iridescent-black-sparkle/) both include hardware and cymbals. The [PDP Mainstage](/shop/drums-percussion/pdp-mainstage-5pc-drum-kit-w-hw-cymbals-pale-rose/) is the next PDP 5 piece drum kit up. For small stages and flats, the [PDP New Yorker](/shop/drums-percussion/pdp-new-yorker-4pc-compact-drum-kit-shell-pack-black-onyx-sparkle/) is a compact four-piece shell pack.',
+        ],
+      },
+      {
+        heading: 'Is the Concept Maple worth the upgrade?',
+        paragraphs: [
+          'It is worth it if you record, gig often or want drums to keep for years. Maple has a warm, even tone, and better shells are easier to tune. If you are still learning, new heads and a good tuning will improve a starter set for much less money.',
+          'PDP Concept Maple drums come as a [3-piece](/shop/drums-percussion/pdp-concept-maple-3-piece-drum-kit-shell-pack-w-hw815-pack-satin-black/), a [5-piece](/shop/drums-percussion/pdp-concept-maple-5-piece-drum-kit-shell-pack-w-hw815-pack-satin-charcoal-burst/) and a PDP 7 piece drum kit [version](/shop/drums-percussion/pdp-concept-maple-7-piece-drum-kit-shell-pack-w-hw815-pack-satin-black/), each with a hardware pack. The PDP Concept Maple drum kit does not include cymbals. PDP Concept drums also come in a [Classic](/shop/drums-percussion/pdp-concept-classic-3-piece-drum-kit-shell-pack-ebony-stain/) style with wood hoops.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What does shell pack mean?', a: 'It means the drums only. You add cymbals, stands, a pedal and sometimes the snare. Read the name for “w/HW” or “w/Cymbals”.' },
+      { q: 'Is there a PDP drum throne?', a: 'Yes. The [700 Series throne](/shop/drums-percussion/pdp-700-series-12in-round-top-lightweight-throne/) is light and easy to carry.' },
+      { q: 'Which PDP drum pedal do you sell?', a: 'The [800 Series single pedal](/shop/drums-percussion/pdp-800-series-single-pedal-double-chain/) has a double chain for a solid feel.' },
+      { q: 'Are PDP maple drums loud?', a: 'Any acoustic kit is loud. Use low-volume heads, mutes or a treated room if you have neighbours close by.' },
+      { q: 'How is a PDP drum kit delivered?', a: 'Kits arrive in several boxes and need to be put together. Orders over $500 AUD ship free in Australia. See [shipping](/shipping/).' },
+    ],
+  },
+
+  benro: {
+    title: 'Benro Tripod, Video Head & Monopod Range',
+    description: 'Find a Benro tripod for travel, video or landscapes, plus fluid heads, monopods and the Polaris smart head. Genuine stock, AUD inc. GST.',
+    h1: 'Benro Tripods, Heads & Monopods',
+    intro: 'Keep your camera steady with a Benro tripod, whether you hike with a small body or film all day with a full video setup.',
+    sections: [
+      {
+        heading: 'Which Benro tripod should you buy?',
+        paragraphs: [
+          'Start with the weight of your heaviest camera and lens, then choose legs and a head rated above it. If you walk a lot, carbon fibre saves weight and settles quickly. Aluminium costs less and is fine near the car. For video, pick a kit with a fluid head, because a ball head cannot pan smoothly.',
+          'The [T980](/shop/video/benro-t980-photo-and-video-hybrid-tripod-with-fluid-head/) is a low-cost start for photos and video. The [Benro Tortoise](/shop/photography/benro-tortoise-columnless-carbon-fiber-two-series-tripod-with-gx30-ball-head/) is a columnless Benro carbon fiber tripod with a ball head. The [Benro Mammoth](/shop/photography/benro-mammoth-carbon-fiber-tripod/) is made for heavier loads. As a Benro travel tripod, the [Theta Max](/shop/photography/benro-theta-max-self-leveling-carbon-fiber-heavy-duty-travel-tripod-67in/) levels itself.',
+        ],
+      },
+      {
+        heading: 'What should you look for in a Benro video tripod?',
+        paragraphs: [
+          'Look for a levelling bowl, so you can level the head without moving the legs. Check that the head’s counterbalance suits your camera weight, or the camera will tip when you let go. Twin-leg tripods are stiffer than single-tube ones, which helps with long lenses. Set the drag light, then add more as needed.',
+          'The [KH25P](/shop/video/benro-kh25p-video-head-and-tripod-kit-1-56m-max/) is a simple kit for small cameras, and the [BV6 Pro](/shop/video/benro-bv6-pro-video-tripod-kit/) suits larger rigs. If you already own legs, the [S4 Pro](/shop/video/benro-s4pro-fluid-video-head/) or [S8 Pro](/shop/video/benro-s8pro-fluid-video-head/) Benro video head can be bought alone.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Benro monopod enough for video?', a: 'It helps with events and sport. A model with a [three-leg base](/shop/video/benro-a48fd-series-4-aluminium-monopod-with-3-leg-locking/) is steadier, but it is not a full replacement for Benro tripods.' },
+      { q: 'What does the Benro Polaris do?', a: 'It is a motorised head you control from your phone. The [Timelapse edition](/shop/photography/benro-polaris-timelapse-edition-2-axis-smart-tripod-head/) has two axes, and the [Astro edition](/shop/photography/benro-polaris-astro-edition-3-axis-smart-tripod-head/) has three for tracking stars.' },
+      { q: 'Who needs a Benro geared head?', a: 'Architecture and product photographers. The [GD3WH](/shop/photography/benro-gd3wh-3-way-geared-head/) moves in small, exact steps.' },
+      { q: 'Can I use a Benro tripod with a phone?', a: 'Yes, with a phone clamp. The [PocketPod](/shop/video/benro-pp1-pocketpod-tabletop-tripod-with-smartphone-adapter/) comes with a smartphone adaptor.' },
+    ],
+  },
+
+  'earthquaker-devices': {
+    title: 'EarthQuaker Devices Pedals in Australia',
+    description: 'Shop EarthQuaker Devices pedals, from Plumes overdrive to Afterneath reverb and Rainbow Machine. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'EarthQuaker Devices Pedals',
+    intro: 'Browse EarthQuaker Devices for everyday drives, unusual fuzz and reverbs that turn one note into a whole soundscape.',
+    sections: [
+      {
+        heading: 'Which EarthQuaker Devices pedal should you try first?',
+        paragraphs: [
+          'Start with the one you will use in most songs. For many players that is an overdrive, since it works for rhythm and lead. If you already have a drive you like, a delay and reverb pedal gives you the biggest change next. Leave the stranger pitch and fuzz pedals until you know what your music needs.',
+          'The [EarthQuaker Devices Plumes](/shop/amps-effects/earthquaker-devices-plumes-overdrive-pedal/) is an overdrive with three voices. For drive with a rawer edge, try the [Special Cranker](/shop/amps-effects/earthquaker-devices-special-cranker-analog-overdrive-preamp-pedal/). The [EarthQuaker Devices Dispatch Master](/shop/amps-effects/earthquaker-devices-dispatch-master-v3-digital-delay-pedal/) puts delay and reverb together. The [Hoof](/shop/amps-effects/earthquaker-devices-hoof-v2-hybrid-fuzz-pedal/) is a thick fuzz.',
+        ],
+      },
+      {
+        heading: 'Which pedals are best for ambient sounds?',
+        paragraphs: [
+          'Look for reverbs and delays with long tails and controls you can move while you play. Put them after your drives, so the repeats stay clear. If your amp has an effects loop, try them there. Stereo outputs help if you use two amps or record into an interface, but they are not essential.',
+          'The [Afterneath](/shop/amps-effects/earthquaker-devices-afterneath-v3-otherworldly-reverberator-pedal/) makes scattered, cave-like echoes. The [Astral Destiny](/shop/amps-effects/earthquaker-devices-astral-destiny-modulated-octave-reverb-pedal/) adds octaves to the reverb. The [Avalanche Run](/shop/amps-effects/earthquaker-devices-avalanche-run-v2-stereo-reverb-and-delay-pedal-w-tap-tempo/) is a stereo delay and reverb with tap tempo.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What does the EarthQuaker Devices Rainbow Machine do?', a: 'The [Rainbow Machine](/shop/amps-effects/earthquaker-devices-rainbow-machine-v2-polyphonic-pitch-mesmerizer-pedal/) shifts pitch and layers the result, from light chorus to very odd sounds.' },
+      { q: 'Is there a pedal for bass players?', a: 'Yes. The EarthQuaker Devices Blumes [bass overdrive pedal](/shop/amps-effects/earthquaker-devices-blumes-bass-overdrive-pedal/) keeps more low end than a guitar drive.' },
+      { q: 'What power supply do these pedals need?', a: 'Most use a standard 9V centre-negative supply. Check the current draw on the listing or manual, as larger digital pedals need more.' },
+      { q: 'Can I use these pedals with a synth?', a: 'Often, yes. Lower the synth output first. There is also an [Afterneath Eurorack module](/shop/keys-synths/earthquaker-devices-afterneath-eurorack-module/).' },
+      { q: 'Do you ship across the country?', a: 'Yes. EarthQuaker Devices Australia stock ships with a local warranty. See [shipping](/shipping/).' },
+    ],
+  },
+
+  evans: {
+    title: 'Evans Drum Heads: G1, G2, EC2 & EMAD',
+    description: 'Shop Evans drum heads for toms, snare and bass drum, including coated G1, G2 and EC2 plus EMAD kicks. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Evans Drum Heads for Toms, Snare & Kick',
+    intro: 'Freshen up your kit with Evans drum heads, chosen by drum size, thickness and the amount of ring you want to hear.',
+    sections: [
+      {
+        heading: 'Which Evans drum heads should you choose for toms?',
+        paragraphs: [
+          'Thickness is the main choice. A single-ply head rings longer and responds to a light touch, so it suits jazz and lighter playing. A two-ply head is stronger, with a shorter and deeper note, so it suits rock. Coated heads sound warmer than clear ones and are the usual choice for brushes.',
+          'The [Evans G1](/shop/drums-percussion/evans-g1-coated-12in-drum-head/) is the single-ply option, and the [Evans G2](/shop/drums-percussion/evans-g2-coated-12in-drum-head/) is two-ply. The [Evans EC2](/shop/drums-percussion/evans-ec2-coated-12in-drum-head/) has a ring around the edge to control overtones, which helps with tuning. All three come as Evans coated drum heads, in sizes from 8 to 16 inches.',
+        ],
+      },
+      {
+        heading: 'What about the snare and bass drum?',
+        paragraphs: [
+          'A snare has two different heads. The top one is hit and often coated. The bottom one is very thin and sits against the wires, so never swap them. On a bass drum, a head with built-in damping gives a short, punchy sound without a pillow. The front head changes how long the drum rings.',
+          'For snare, compare the [HD Dry](/shop/drums-percussion/evans-genera-hd-dry-coated-14in-snare-drum-head/) with the [Reverse Dot](/shop/drums-percussion/evans-reverse-dot-14in-snare-drum-head/), and use the [Hazy 300](/shop/drums-percussion/evans-hazy-300-14in-snare-side-drum-head/) underneath. For kick, the [Evans EMAD bass drum head](/shop/drums-percussion/evans-emad-22in-clear-bass-drum-head/) comes with foam rings so you can adjust the damping.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do I measure for new drum skins?', a: 'Measure straight across the shell, without the hoops. Most toms are 10 to 16 inches, and most snares are 14 inches.' },
+      { q: 'How often should Evans drum skins be changed?', a: 'Change them when they are dented, will not stay in tune or sound dull. Players who gig weekly may need new tom heads every few months.' },
+      { q: 'Do I need to buy two Evans bass drum heads?', a: 'Only if both are worn. The batter side wears first. A [resonant head](/shop/drums-percussion/evans-22in-emad-resonant-bass-drum-head/) on the front lasts much longer.' },
+      { q: 'Is there an Evans EMAD for a 20 inch drum?', a: 'Yes. The [20in EMAD](/shop/drums-percussion/evans-emad-20in-clear-bass-drum-head-bd20emad/) is made for smaller kicks.' },
+      { q: 'Can I buy Evans drum heads Australia-wide?', a: 'Yes. We ship Evans drum heads Australia-wide, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  jupiter: {
+    title: 'Jupiter Saxophone, Flute & Brass Range',
+    description: 'Find a Jupiter saxophone, clarinet, flute, trumpet or horn for school, band or stage. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'Jupiter Saxophones, Woodwind & Brass',
+    intro: 'Choose a Jupiter saxophone for school or stage, or fill out the band with flutes, clarinets, trumpets, horns and tubas.',
+    sections: [
+      {
+        heading: 'Which Jupiter saxophone is right for you?',
+        paragraphs: [
+          'Most beginners start on alto, because it is lighter and the notes sit closer together. Tenor is larger, with a deeper sound, and suits older students. Soprano is small but harder to keep in tune. Baritone is heavy and usually bought by schools. Ask the teacher before you choose, as bands need a balance.',
+          'The [JAS700Q](/shop/brass-woodwind/jupiter-jas700q-alto-saxophone-700-series-w-backpack-case/) is a Jupiter alto saxophone for students, with a backpack case. Tenor players can begin with the [JTS500](/shop/brass-woodwind/jupiter-500-series-jts500a-tenor-saxophone/). The [Jupiter 1100 alto sax](/shop/brass-woodwind/jupiter-1100-performance-series-jas1100q-alto-saxophone/) is the step up for ensembles. For low parts, there is the Jupiter [JBS1000 baritone saxophone](/shop/brass-woodwind/jupiter-1000-series-jbs1000-baritone-saxophone/).',
+        ],
+      },
+      {
+        heading: 'What do the 500, 700, 1000 and 1100 series mean?',
+        paragraphs: [
+          'The number shows the level. The 500 and 700 series are for students, built to be reliable and easy to play. The 1000 series suits players who are moving on. The 1100 Performance Series is for advanced players. Letters after the number describe the finish, key system or case, so read the full name.',
+          'In the student range, look at the [Jupiter 700 flute](/shop/brass-woodwind/jupiter-jfl700ec-flute-700-series-w-split-e-and-silver-lip-riser/), [Jupiter 700 clarinet](/shop/brass-woodwind/jupiter-jcl700na-clarinet-700-series-stackable-case/) and [Jupiter 700 trumpet](/shop/brass-woodwind/jupiter-700-series-jtr700a-trumpet-includes-abs-case/). Brass players can add a [Jupiter trombone](/shop/brass-woodwind/jupiter-700-series-jtb730a-tenor-trombone/) or the 1100 series [Jupiter flugelhorn](/shop/brass-woodwind/jupiter-1100-performance-series-jfh1100rq-flugelhorn/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Jupiter saxophone come with a case?', a: 'Yes, most models do. Several include a backpack case, which makes the trip to school easier.' },
+      { q: 'What else does a new player need?', a: 'Reeds for sax and clarinet, a cleaning cloth, cork grease and a stand. Ask the teacher which reed strength to buy.' },
+      { q: 'Is a Jupiter clarinet good for beginners?', a: 'Yes. The 700 series is made for students. The [JCL750](/shop/brass-woodwind/jupiter-jcl750sq-700-series-bb-clarinet-w-soft-case/) is the dearer model in that series.' },
+      { q: 'Can schools order several instruments?', a: 'Yes. [Contact us](/contact/) with your list and we will prepare a quote.' },
+    ],
+  },
+
+  angelbird: {
+    title: 'Angelbird CFexpress, SD Cards & SSDs',
+    description: 'Shop Angelbird CFexpress Type A and Type B cards, V60 and V90 SD cards, SSDs and card readers. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Angelbird CFexpress, SD Cards & SSDs',
+    intro: 'Find Angelbird CFexpress and SD cards that fit your camera, plus portable drives and readers for moving footage quickly.',
+    sections: [
+      {
+        heading: 'Which Angelbird CFexpress card fits your camera?',
+        paragraphs: [
+          'There are two common sizes, and they are not interchangeable. Type A is smaller and is used in many Sony cameras. Type B is larger and is used in cameras from several other brands. Check the slot in your camera manual first. Then check which speed and capacity the maker lists for the video mode you want.',
+          'For smaller slots, the [Angelbird CFexpress Type A](/shop/computers/angelbird-256gb-av-pro-cfexpress-4-0-type-a-memory-card/) starts at a few hundred gigabytes and goes up to [1600GB](/shop/computers/angelbird-1600gb-av-pro-mk3-cfexpress-v4-type-a-memory-card/). The [Angelbird CFexpress Type B](/shop/computers/angelbird-512gb-av-pro-se-cfexpress-v4-type-b-memory-card/) comes in sizes from 256GB to [2TB](/shop/computers/angelbird-2tb-av-pro-se-cfexpress-v4-type-b-memory-card/).',
+        ],
+      },
+      {
+        heading: 'Should you buy a V60 or V90 SD card?',
+        paragraphs: [
+          'The number is the lowest speed the card should hold while recording. V60 means 60 megabytes per second, and V90 means 90. V60 covers most 4K video and photo work. V90 is for high-bitrate video, such as All-Intra modes. Your camera also needs a UHS-II slot to use the full speed.',
+          'The [Angelbird 128GB V60](/shop/computers/angelbird-av-pro-sd-mk2-128gb-v60-1-pack/) is a sensible first Angelbird SD card. The [Angelbird V90](/shop/computers/angelbird-av-pro-sd-mk2-128gb-v90-1-pack/) costs more and suits demanding video. Two medium cards are safer than one very large card.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do I need a special reader for Angelbird CFexpress cards?', a: 'Yes. A normal SD reader will not fit them. The [Angelbird card reader](/shop/computers/angelbird-pkt-cfexpress-2-0-type-a-card-reader/) is for Type A cards.' },
+      { q: 'What is the Angelbird AtomX SSDmini for?', a: 'The [AtomX SSDmini](/shop/computers/angelbird-atomx-ssdmini-1tb/) is a drive for compatible Atomos recorders. Check the recorder’s media list first.' },
+      { q: 'Do you sell an Angelbird CFast card?', a: 'Yes. The [512GB CFast 2.0 card](/shop/computers/angelbird-512gb-av-pro-cf-cfast-2-0-memory-card/) is for cameras with a CFast slot. It does not fit a CFexpress slot.' },
+      { q: 'Is there a portable Angelbird drive for backups?', a: 'Yes. The [Angelbird SSD2GO](/shop/computers/angelbird-ssd2go-pkt-2tb-mk3/) is a small external SSD. Keep a second copy somewhere else as well.' },
+    ],
+  },
+
+  sandisk: {
+    title: 'SanDisk Extreme PRO Cards & SSDs',
+    description: 'Compare SanDisk Extreme PRO SD, microSD, CFexpress and CFast cards, plus portable SSDs for photo and video. Genuine stock, AUD inc. GST.',
+    h1: 'SanDisk Extreme PRO Cards & Portable SSDs',
+    intro: 'Choose a SanDisk Extreme PRO card for your camera, drone or phone, then add a portable SSD to back up your work.',
+    sections: [
+      {
+        heading: 'Which SanDisk Extreme PRO card do you need?',
+        paragraphs: [
+          'Match the card to the slot first. Most mirrorless cameras take SD, drones and action cameras take microSD, and some professional cameras take CFexpress or CFast. Next, look at the video speed class. V30 is enough for most 4K recording. Higher-bitrate modes need V60 or V90. Your camera manual lists the minimum.',
+          'A [256GB UHS-I card](/shop/computers/sandisk-256gb-extreme-pro-uhs-i-sdxc-memory-card/) is a good everyday SanDisk SD card. For heavier video, look at the [V60 version](/shop/computers/sandisk-extreme-pro-sdxc-256gb-280-150mb-s-v60-memory-card/) or the faster [300MB/s card](/shop/computers/sandisk-extreme-pro-sdxc-128gb-300-300mb-s-memory-card/). For CFexpress slots, there is a [512GB Type B](/shop/computers/sandisk-512gb-extreme-pro-cfexpress-card-type-b/).',
+        ],
+      },
+      {
+        heading: 'What is the difference between Extreme and Extreme PRO?',
+        paragraphs: [
+          'Extreme PRO is the faster line, so it clears burst photos sooner and copies files more quickly. Extreme costs less and is still fine for general photos and most 4K video. The gap only matters if your camera and reader can use the extra speed. For a drone or action camera, either can work well.',
+          'The [SanDisk Extreme microSD card](/shop/computers/sandisk-extreme-microsdxc-512gb-190mb-s-memory-card/) gives you 512GB for drones and action cameras. The [Extreme PRO microSD](/shop/computers/sandisk-extreme-pro-microsdxc-512gb-200mb-s-memory-card/) is the quicker choice. microSD Express is a different standard, so buy it only if your device asks for it.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How large should a SanDisk memory card be?', a: 'For photos, 128GB or 256GB is comfortable. For 4K video, start at 256GB. Several cards are safer than one, because a single fault will not lose the whole job.' },
+      { q: 'Is a SanDisk Extreme Portable SSD good for editing?', a: 'Yes, for many projects. The [2TB model](/shop/computers/sandisk-2tb-extreme-portable-ssd-v2/) is quick enough for most 4K footage over a suitable USB port.' },
+      { q: 'Which SanDisk card reader works with CFexpress?', a: 'The [Extreme PRO USB-C reader](/shop/computers/sandisk-extreme-pro-usb-c-cfexpress-type-b-card-reader/) is for Type B cards.' },
+      { q: 'Are these SanDisk Extreme PRO cards genuine?', a: 'Yes. All cards are genuine Australian stock with a local manufacturer warranty. See our [returns and warranty page](/returns/).' },
+    ],
+  },
+
+  strymon: {
+    title: 'Strymon Pedals: Reverb, Delay & Drive',
+    description: 'Shop Strymon pedals, including BigSky, TimeLine, Flint, Deco and Iridium, plus Zuma and Ojai power supplies. Genuine stock, AUD inc. GST.',
+    h1: 'Strymon Pedals & Power Supplies',
+    intro: 'Explore Strymon pedals for detailed reverbs, delays, modulation and drive, with clean power supplies to run your whole board.',
+    sections: [
+      {
+        heading: 'Which Strymon pedals should you start with?',
+        paragraphs: [
+          'Pick the effect you use most, then decide between a small pedal and a large one. Small pedals focus on a few sounds and have most controls on top. Large pedals have many machines, saved presets and MIDI, which suits players who change sounds between songs. If you use one or two reverbs, a small pedal is easier.',
+          'The [Cloudburst](/shop/amps-effects/strymon-cloudburst-ambient-reverb-pedal/) is a compact Strymon reverb pedal. The [BigSky](/shop/amps-effects/strymon-bigsky-multidimensional-reverb-pedal/) has many reverb types, and the [Strymon BigSky MX](/shop/amps-effects/strymon-bigsky-mx-multi-reverb-effect-pedal/) is the larger, newer version. The [Strymon Flint](/shop/amps-effects/strymon-flint-mkii-reverb-and-tremolo-pedal/) pairs reverb with tremolo for vintage amp sounds.',
+        ],
+      },
+      {
+        heading: 'What about delay, tape and amp sounds?',
+        paragraphs: [
+          'For delay, think about the character you want. Tape and bucket brigade sounds are warm and fade softly, while digital repeats stay clear. An amp and cabinet pedal is a different tool. It replaces the amp at the end of your board, so you can play through headphones, a PA or a recording interface.',
+          'The [Strymon TimeLine pedal](/shop/amps-effects/strymon-timeline-multidimensional-digital-delay-pedal/) covers many delay types, and the [El Capistan](/shop/amps-effects/strymon-el-capistan-mkii-dtape-echo-delay-pedal/) focuses on tape echo. The [Strymon Deco](/shop/amps-effects/strymon-deco-mkii-tape-saturation-and-doubletracker-pedal/) adds tape saturation and doubling. For direct playing, choose the [Iridium](/shop/amps-effects/strymon-iridium-amp-modeller-and-cab-i-r-pedal/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Strymon power supply do I need?', a: 'Add up the current each pedal draws. The [Ojai](/shop/amps-effects/strymon-ojai-compact-hi-current-dc-pedal-power-supply/) suits small boards, and the [Zuma](/shop/amps-effects/strymon-zuma-hi-current-dc-pedal-power-supply/) has more outputs.' },
+      { q: 'What is the Strymon NightSky?', a: 'The [NightSky](/shop/amps-effects/strymon-nightsky-time-warped-reverberator-pedal/) is a reverb for building your own sounds, with hands-on controls and a sequencer.' },
+      { q: 'Can Strymon pedals run in stereo?', a: 'Many can, but the setup varies. Some small models need a special cable or switch setting, so check the manual.' },
+      { q: 'Do Strymon pedals work with keyboards and synths?', a: 'Yes, many players use them that way. Check the input setting so a strong signal does not overload the pedal.' },
+    ],
+  },
+
+  tenba: {
+    title: 'Tenba Camera Bag, Backpack & Roller Range',
+    description: 'Find a Tenba camera bag for travel, video or studio work, including Axis, Fulton, Cineluxe and Roadie. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Tenba Camera Bags, Backpacks & Rollers',
+    intro: 'Protect your kit with a Tenba camera bag, from a light daily backpack to rollers and air cases for location work.',
+    sections: [
+      {
+        heading: 'Which Tenba camera bag suits how you work?',
+        paragraphs: [
+          'Think about how far you carry it. A backpack spreads the weight for long walks. A shoulder bag gives faster access when you film events. A roller saves your back in airports and car parks but is awkward on sand or stairs. Lay out your usual kit and measure it before you pick a size.',
+          'The [Tenba Fulton v2 16L backpack](/shop/cases-bags/tenba-fulton-v2-16l-all-weather-backpack-black-black-camo/) is a light choice for one body and a few lenses. The [Tenba Axis v2](/shop/cases-bags/tenba-axis-v2-backpack-black-20l/) is a more technical pack with room to attach extra gear. The Tenba Axis v2 [24L backpack](/shop/cases-bags/tenba-axis-v2-backpack-black-24l/) and [32L](/shop/cases-bags/tenba-axis-v2-32l-backpack-black/) versions hold larger kits.',
+        ],
+      },
+      {
+        heading: 'What should video crews and travellers look for?',
+        paragraphs: [
+          'A video camera with a handle and microphone needs height, so check the inside depth and not only the litres. For flights, compare the outside size and packed weight with your airline’s limits, because they differ. For monitors and computers, use a case made for that shape, so the screen is supported on all sides.',
+          'The [Tenba Cineluxe](/shop/cases-bags/tenba-cineluxe-v2-shoulder-bag-21-black-32l/) range is made for video cameras, with shoulder bags, backpacks and rollers. The [Tenba Roadie](/shop/cases-bags/tenba-roadie-roller-21/) rollers suit photographers who travel. For a studio display, there is a [Tenba air case](/shop/cases-bags/tenba-air-case-w-wheels-for-eizo-coloredge-or-flexscan-27in-rs-e27/) with wheels.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I take a Tenba backpack on a plane?', a: 'Often, yes, but the rules depend on the airline and the bag. Check the size and weight of the full bag before you leave.' },
+      { q: 'Does a Tenba camera bag hold a laptop?', a: 'Many do. The sleeve size changes by model, so compare it with your laptop’s real measurements, not only the screen size.' },
+      { q: 'How do I keep cables tidy?', a: 'Use a small organiser. The [Tool Box 8](/shop/cases-bags/tenba-tools-series-tool-box-8-black/) and [Cable Duo 8](/shop/cases-bags/tenba-tools-series-duo-8-cable-pouch-black/) fit inside larger bags.' },
+      { q: 'Where can I buy Tenba Australia-wide?', a: 'You can order here. We send Tenba Australia-wide, with free freight on orders over $500 AUD. See [shipping](/shipping/).' },
+    ],
+  },
+
+  pgytech: {
+    title: 'PGYTECH Camera Bag & Backpack Range',
+    description: 'Choose a PGYTECH camera bag, from small slings to OneMo and OnePro backpacks, plus phone grips and holders. Genuine stock, AUD inc. GST.',
+    h1: 'PGYTECH Camera Bags & Phone Accessories',
+    intro: 'Pick a PGYTECH camera bag for daily carry, hiking or drone flights, then add a grip or holder for shooting on your phone.',
+    sections: [
+      {
+        heading: 'Which PGYTECH camera bag should you choose?',
+        paragraphs: [
+          'Start with what you carry most days. A sling holds a small camera and one or two lenses, and you can swing it to the front. A backpack around 20 to 25 litres fits a camera, a few lenses and a jacket. Go to 30 litres or more for a drone or long lens.',
+          'The [OneGo Pocket](/shop/cases-bags/pgytech-onego-pocket-sling/) is the smallest PGYTECH sling here, and the [OneMo Sling 11L](/shop/cases-bags/pgytech-onemo-sling-11l/) holds more. The [PGYTECH OneGo Lite](/shop/cases-bags/pgytech-onego-lite-backpack-16l/) is a simple 16 litre pack. The [PGYTECH OneMo 2](/shop/cases-bags/pgytech-onemo-2-backpack-25l/) is a larger all-rounder and also comes in [35 litres](/shop/cases-bags/pgytech-onemo-2-backpack-35l-space-black/).',
+        ],
+      },
+      {
+        heading: 'Which backpack is best for travel and hiking?',
+        paragraphs: [
+          'For hiking, look for a light pack with a waist strap and side pockets for water or a tripod. For city travel, a roller saves your shoulders. Side access matters more than extra pockets, because you can reach the camera without taking everything out. Try the packed weight at home before a long day.',
+          'The [PGYTECH OnePro](/shop/cases-bags/pgytech-onepro-ultralight-backpack-20l-space-black/) Ultralight is made to save weight, with a [30 litre version](/shop/cases-bags/pgytech-onepro-ultralight-backpack-30l-space-black/) for longer trips. The [roller backpack](/shop/cases-bags/pgytech-roller-camera-backpack-black/) suits airports. If you film with a Ronin 4D, there is a [made-to-fit backpack](/shop/cases-bags/pgytech-dji-ronin-4d-backpack/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will a PGYTECH backpack fit a drone?', a: 'Many will hold a small folding drone and controller beside a camera. Measure the folded drone and compare it with the inside size on the listing.' },
+      { q: 'Is a PGYTECH camera bag waterproof?', a: 'Do not treat any fabric bag as fully waterproof. Use a rain cover in heavy rain, and dry the bag before you store your camera.' },
+      { q: 'What does the MagCam grip do?', a: 'The [MagCam 2](/shop/mobile/pgytech-magcam-2-phone-grip/) gives your phone a camera-style handle, so it is easier to hold steady with one hand.' },
+      { q: 'Do you have a holder for filming on a phone?', a: 'Yes. The [full wrap holder](/shop/mobile/pgytech-full-wrap-phone-holder/) and [MagFlex stand](/shop/mobile/pgytech-magflex-phone-photography-stand-classic-black/) are both low-cost choices.' },
+    ],
+  },
+
+  'vic-firth': {
+    title: 'Vic Firth Drumsticks, Brushes & Mallets',
+    description: 'Shop Vic Firth drumsticks in 7A, 5A, 5B and 2B, plus brushes, rutes, mallets and isolation headphones. Genuine stock, AUD inc. GST.',
+    h1: 'Vic Firth Drumsticks, Brushes & Mallets',
+    intro: 'Find Vic Firth drumsticks that feel right in your hands, along with brushes, rutes and mallets for quieter or orchestral playing.',
+    sections: [
+      {
+        heading: 'Which Vic Firth drumsticks are the right size?',
+        paragraphs: [
+          'The number and letter tell you the feel. A 7A is thin and light, a 5A is medium, a 5B is thicker and a 2B is heavy. Most beginners do well with a 5A. Go lighter for jazz, small hands or quiet rooms. Go heavier for rock, marching practice or a louder sound.',
+          'The [Vic Firth 5A drumsticks](/shop/drums-percussion/vic-firth-5a-wood-tip-drumsticks/) are the safe starting point. The [7A](/shop/drums-percussion/vic-firth-7a-wood-tip-drumsticks/) is lighter, and the [5B](/shop/drums-percussion/vic-firth-5b-wood-tip-drumsticks/) has more weight. The Vic Firth 5A also comes as an [Extreme](/shop/drums-percussion/vic-firth-5a-extreme-nylon-tip-drumsticks/) model with a nylon tip. For children, there are [Kidsticks](/shop/drums-percussion/vic-firth-kidsticks-kid-size-drum-sticks-blue/).',
+        ],
+      },
+      {
+        heading: 'When should you use brushes, rutes or mallets?',
+        paragraphs: [
+          'Use brushes for jazz, ballads and very quiet rooms. Use rutes when sticks are too loud but brushes are too soft, such as acoustic gigs and churches. Mallets are for cymbal swells, timpani and tuned percussion. Match mallet hardness to the instrument, since a hard mallet can damage soft wooden bars.',
+          'For Vic Firth brushes, compare the [Heritage](/shop/drums-percussion/vic-firth-heritage-wire-brushes/) with the [Steve Gadd](/shop/drums-percussion/vic-firth-steve-gadd-wire-brushes/) model. The [Rute-X](/shop/drums-percussion/vic-firth-rute-x-sticks-medium/) comes in several weights. Vic Firth mallets include the [T1 for timpani](/shop/drums-percussion/vic-firth-t1-general-timpani-mallets/) and the [M124 for marimba](/shop/drums-percussion/vic-firth-m124-medium-marimba-mallet/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Should I choose a wood or nylon tip?', a: 'A wood tip sounds warmer. A nylon tip is brighter on cymbals and does not chip, so many people like it on electronic kits.' },
+      { q: 'How long do Vic Firth drumsticks last?', a: 'It depends on how hard you play and how many rimshots you use. Replace a stick when it splits, frays badly or loses its tip.' },
+      { q: 'Are Vic Firth isolation headphones good for practice?', a: 'They lower the sound of the kit while you play along to music. The [Bluetooth model](/shop/music-audio/vic-firth-bluetooth-isolation-headphones/) is the one in this range of Vic Firth headphones.' },
+      { q: 'Are Vic Firth sticks 5A size good for electronic drums?', a: 'Yes. Choose nylon tips, because rough wood can mark mesh heads.' },
+      { q: 'Do Vic Firth drum sticks come in pairs?', a: 'Yes, sticks are sold as a pair. Buy a spare set, as one always breaks at the wrong time.' },
+    ],
+  },
+
+  atomos: {
+    title: 'Atomos Camera Monitor & Recorder Range',
+    description: 'Compare every Atomos camera monitor and recorder, from Shinobi and Ninja to Shogun and Sumo, plus cables and power. AUD inc. GST.',
+    h1: 'Atomos Camera Monitors & Recorders',
+    intro: 'Choose an Atomos camera monitor to check focus and exposure, or a recorder that also saves high-quality video to a separate drive.',
+    sections: [
+      {
+        heading: 'Which Atomos camera monitor do you need?',
+        paragraphs: [
+          'First decide whether you need to record. A Shinobi shows the picture and helps you judge focus and exposure, but the camera does the recording. A Ninja or Shogun also records to its own media. Then pick a size. Five inches suits gimbals and handheld work, while seven inches is easier to share.',
+          'The [Atomos Shinobi GO](/shop/video/atomos-shinobi-go-5-2in-touchscreen-hdr-video-photo-monitor/) is the lower-cost start, and the [Atomos Shinobi II monitor](/shop/video/atomos-shinobi-ii-5-2in-hdmi-hdr-monitor/) sits above it. The [Atomos Shinobi 7](/shop/video/atomos-shinobi-7-ii-4k-hdmi-hdr-monitor-with-camera-control/) gives you a larger screen. To record as well, look at the [Ninja](/shop/video/atomos-ninja-5-2in-4k-hdmi-recording-monitor/).',
+        ],
+      },
+      {
+        heading: 'When is an external recorder worth it?',
+        paragraphs: [
+          'It is worth it when your camera has a better picture over HDMI or SDI than it can save inside. It also helps on long jobs, because the files go to a larger drive in an editing-friendly format. If your camera already records what you need, a monitor alone is lighter, cheaper and uses less power.',
+          'The [Atomos Ninja RAW](/shop/video/atomos-ninja-raw-5-2in-hdmi-monitor-recorder/) is aimed at cameras that send RAW over HDMI. The [Atomos Ninja TX GO](/shop/video/atomos-ninja-tx-go-5-2in-hdmi-wi-fi-enabled-camera-monitor-recorder/) adds Wi-Fi. For a set or studio, the [Atomos Shogun](/shop/video/atomos-7in-shogun-ultra-monitor-recorder/) is a 7 inch unit, and the [Atomos Sumo](/shop/video/atomos-sumo-19in-se-hdr-monitor-recorder-and-switcher/) is 19 inches.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does an Atomos camera monitor come with a battery?', a: 'Often it does not. Check the box contents on the listing. The [universal power kit](/shop/video/atomos-universal-power-kit/) is one way to run it.' },
+      { q: 'What is the Atomos battery eliminator for?', a: 'It powers the screen from the wall, so you can film for hours. The [stand version](/shop/video/atomos-battery-eliminator-stand-for-ninja-series-monitors/) also holds a Ninja on a desk.' },
+      { q: 'What does the Atomos Ninja Phone do?', a: 'The [Ninja Phone](/shop/video/atomos-ninja-phone-video-co-processor/) lets a compatible phone act as a monitor and recorder for an HDMI camera. Check your phone model first.' },
+      { q: 'Which HDMI cable should I buy?', a: 'Check the camera’s port, as it may be full size, mini or micro. A [coiled cable](/shop/cables-connectors/atomos-atomflex-hdmi-type-a-male-to-hdmi-type-a-male-coiled-cable-40-to-80cm/) keeps a small rig tidy.' },
+    ],
+  },
+
+  wampler: {
+    title: 'Wampler Pedals: Drive, Comp & Delay',
+    description: 'Shop Wampler pedals, including Tumnus, Pantheon, Belle, Ego compressor, Terraform and Catacombs. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Wampler Pedals for Guitar',
+    intro: 'Build your tone with Wampler pedals, from gentle overdrives and compressors to high-gain distortion, delay and modulation.',
+    sections: [
+      {
+        heading: 'Which Wampler pedals are best for overdrive?',
+        paragraphs: [
+          'Choose by how much you want the pedal to change your amp. A transparent drive keeps your tone and adds a little push. A mid-focused drive helps solos cut through. An amp-style drive makes a clean amp sound like a cranked one. If your amp is already breaking up, start with a low-gain pedal.',
+          'The [Wampler Tumnus pedal](/shop/amps-effects/wampler-tumnus-overdrive-pedal/) is a small boost and drive, and the [Tumnus Deluxe](/shop/amps-effects/wampler-tumnus-deluxe-overdrive-pedal/) adds tone controls. The [Wampler Pantheon](/shop/amps-effects/wampler-pantheon-overdrive-pedal/) suits blues, and the [Wampler Belle](/shop/amps-effects/wampler-belle-overdrive-pedal/) is another low-gain choice. The Wampler [Plexi Drive Mini overdrive pedal](/shop/amps-effects/wampler-plexi-drive-mini-overdrive-pedal/) gives a British amp sound.',
+        ],
+      },
+      {
+        heading: 'What else belongs on the board?',
+        paragraphs: [
+          'A compressor near the start evens out your picking and adds sustain, which helps country and funk players. Distortion and drive come next. Modulation, delay and reverb usually go last, so the repeats stay clear. This order is only a guide. Try changes at home, because small swaps can make a big difference.',
+          'The [Ego](/shop/amps-effects/wampler-ego-compressor-pedal/) is the main Wampler compressor pedal, with a [mini version](/shop/amps-effects/wampler-mini-ego-compressor-pedal/) for small boards. The [Wampler Terraform](/shop/amps-effects/wampler-terraform-modulation-pedal/) covers modulation. The [Wampler Catacombs](/shop/amps-effects/wampler-catacombs-delay-reverb-effects-pedal/) joins delay and reverb in one pedal.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Wampler distortion pedal suits heavy music?', a: 'The [Dracarys](/shop/amps-effects/wampler-dracarys-distortion-pedal/) is the high-gain option. The [Sovereign](/shop/amps-effects/wampler-sovereign-distortion-pedal/) covers a wider range from crunch to lead.' },
+      { q: 'What is the Wampler Dual Fusion?', a: 'The [Dual Fusion](/shop/amps-effects/wampler-dual-fusion-overdrive-pedal/) puts two overdrives in one box. You can use each one alone or stack them.' },
+      { q: 'What power do Wampler pedals use?', a: 'Most run on a 9V centre-negative supply. Digital models such as delays need more current, so check the listing or manual.' },
+      { q: 'Can I use Wampler pedals with a bass?', a: 'Many work, but some drives reduce low end. Ask us if you need help choosing one that keeps your bass full. [Contact us](/contact/).' },
+    ],
+  },
+
+  dell: {
+    title: 'Dell Monitor Range: 22 to 49 Inch Screens',
+    description: 'Find a Dell monitor for office, editing or multitasking, from 22 inch Full HD to 4K and curved UltraSharp, plus laptops. AUD inc. GST.',
+    h1: 'Dell Monitors & Laptops',
+    intro: 'Compare each Dell monitor by size, resolution and ports, from simple office screens to 4K and ultrawide UltraSharp displays.',
+    sections: [
+      {
+        heading: 'Which Dell monitor should you buy?',
+        paragraphs: [
+          'Match the size to the resolution. Full HD looks fine up to about 24 inches. At 27 inches, QHD is sharper and gives you more room. At 32 inches, 4K is a good fit for photo and video work. Then check the ports, because one USB-C cable can carry picture, data and power.',
+          'The [E2225H](/shop/computers/dell-e2225h-21-5in-fhd-va-monitor/) is a basic Dell 22 monitor for email and web. The [P2425H](/shop/computers/dell-p2425h-23-8in-100hz-fhd-monitor/) is a solid Dell 24 monitor for the office. If you want a Dell 27 inch monitor with QHD, look at the [U2724D](/shop/computers/dell-ultrasharp-u2724d-27in-qhd-ips-120hz-monitor/). The [Dell U3225QE](/shop/computers/dell-ultrasharp-u3225qe-32in-4k-uhd-120hz-dci-p3-99-ips-monitor-with-thunderbolt/) is the 4K choice.',
+        ],
+      },
+      {
+        heading: 'What do the E, P and UltraSharp names mean?',
+        paragraphs: [
+          'They are three levels. E Series screens are the simplest and cheapest. P Series screens are made for work, with better stands and more ports. Dell UltraSharp models start with U and have the strongest colour and connections. For photo or video editing, start with UltraSharp and plan to calibrate the screen.',
+          'A Dell UltraSharp monitor can also replace two smaller screens. The [U3425WE](/shop/computers/dell-ultrasharp-u3425we-34in-120hz-wqhd-curved-monitor-with-hub/) is a Dell 34 inch monitor with a curve, and the [U4924DW](/shop/computers/dell-ultrasharp-u4924dw-49in-qhd-ips-curved-usb-c-hub-monitor/) is 49 inches wide. A Dell curved monitor needs a deep desk, so measure first.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I connect a Dell monitor to a MacBook?', a: 'Yes. A USB-C or Thunderbolt model is simplest. Check that the screen supplies enough power for your laptop.' },
+      { q: 'Is a Dell computer monitor good for photo editing?', a: 'An UltraSharp model is the better pick, as it covers more colour. Compare the colour figures on each listing before you decide.' },
+      { q: 'Do you have a Dell touch screen monitor?', a: 'Yes. The [P Series 23.8 inch touch model](/shop/computers/dell-p-series-23-8in-fhd-touch-ips-120hz-monitor/) lets you tap and scroll on the screen. It is a display only, so you still need a computer to run it.' },
+      { q: 'Do you sell Dell laptops too?', a: 'Yes. Compare the [Inspiron 14](/shop/computers/dell-inspiron-14-5440-laptop-with-i5-1334u-16gb-1tb-ssd/) for everyday work with the lighter [XPS 13](/shop/computers/dell-xps-13-9350-laptop-with-u7-258v-32gb-1tb-ssd/).' },
+    ],
+  },
+
+  'jim-dunlop': {
+    title: 'Jim Dunlop Crybaby Wah, Fuzz & MXR',
+    description: 'Shop the Jim Dunlop Crybaby wah range, from Classic and Mini to signature models, plus Fuzz Face, MXR and Echoplex pedals. AUD inc. GST.',
+    h1: 'Jim Dunlop Crybaby Wah & Effects Pedals',
+    intro: 'Find a Jim Dunlop Crybaby wah for guitar or bass, then add a Fuzz Face, an MXR pedal or an Echoplex delay to your board.',
+    sections: [
+      {
+        heading: 'Which Jim Dunlop Crybaby wah should you choose?',
+        paragraphs: [
+          'Decide how much control you want. A simple wah has one voice and a switch under the toe, so you step on it and play. A 535Q or 95Q lets you change the range and the width of the sweep. Signature models are set up to suit one player, which saves time if you like that sound.',
+          'The [Cry Baby Classic](/shop/amps-effects/jim-dunlop-gcb95fl-cry-baby-classic-wah/) is a traditional choice. The [95Q](/shop/amps-effects/jim-dunlop-cry-baby-95q-wah-gcb95q/) turns on when you press the pedal and off when you let go. Signature versions include [Slash](/shop/amps-effects/jim-dunlop-sw95-slash-signature-cry-baby-wah-pedal/), [Dimebag](/shop/amps-effects/jim-dunlop-dunlop-dimebag-crybaby-from-hell-wah-pedal/) and [Jimi Hendrix](/shop/amps-effects/jim-dunlop-jh1b-jimi-hendrix-signature-wah/).',
+        ],
+      },
+      {
+        heading: 'Is a mini wah as good as a full-size one?',
+        paragraphs: [
+          'It can sound just as good, but it feels different. The shorter pedal has less travel, so small foot movements make a bigger change. That suits crowded boards and players who leave the wah in one spot. If you make long, slow sweeps, or wear big boots, a full-size pedal is easier to control.',
+          'The [535Q Mini](/shop/amps-effects/jim-dunlop-cbm535q-crybaby-mini-wah-pedal/) is a Dunlop mini wah pedal with extra controls. The [Crybaby Junior](/shop/amps-effects/jim-dunlop-dunlop-cbj95-crybaby-junior-wah-pedal/) sits between mini and full size. Bass players should pick a [Jim Dunlop bass wah](/shop/amps-effects/jim-dunlop-gcb105q-cry-baby-bass-wah-gcb105q/), as it keeps the low notes.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Where does a Jim Dunlop Crybaby wah pedal go in the chain?', a: 'Most people put it first, before drive. Place it after distortion if you want a stronger, more synth-like sweep.' },
+      { q: 'What is the difference between the Jim Dunlop Fuzz Face models?', a: 'The [germanium version](/shop/amps-effects/jim-dunlop-dunlop-fuzz-face-mini-germanium-distortion-fuzz-pedal/) is softer and warmer. The [silicon version](/shop/amps-effects/jim-dunlop-dunlop-fuzz-face-mini-silicon-distortion-fuzz-pedal/) is brighter with more bite.' },
+      { q: 'Do you sell Jim Dunlop MXR pedals?', a: 'Yes. MXR is part of the Dunlop family. The [Smart Gate](/shop/amps-effects/jim-dunlop-mxr-m135-smart-gate-effect-pedal/) cuts noise, and the [Micro Amp Plus](/shop/amps-effects/jim-dunlop-mxr-micro-amp-plus-boost-pedal/) is a clean boost.' },
+      { q: 'Which Jim Dunlop guitar strings are listed?', a: 'We list Jim Dunlop classical guitar strings in [tie-end](/shop/guitars-basses/jim-dunlop-dunlop-dcv100-performance-classical-guitar-strings/) and [ball-end](/shop/guitars-basses/jim-dunlop-dunlop-dcv100b-performance-classical-guitar-strings-ball-end/) sets. Both are nylon-string sets, not for steel-string guitars.' },
+    ],
+  },
 };

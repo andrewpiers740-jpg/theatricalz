@@ -3399,6 +3399,268 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | neumann km 184 mic | C | 110 | 10 |
 | neumann kh 150 | (none) | 40 | n/a |
 
+## Brand page secondary keywords, batch 6 (Semrush Australia, approved 2026-12-27)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Engl | amp engl | engl amps |
+| Schagerl | trombone schagerl | schagerl instruments |
+| Universal Audio | audio interface universal audio | universal audio interface |
+| PDP | pdp maple drums | pdp drum kit |
+| EarthQuaker Devices | best earthquaker devices pedals | earthquaker devices |
+| Evans | evans | evans drum heads |
+| Jupiter | jupiter | jupiter saxophone |
+| Angelbird | angelbird cable | angelbird cfexpress |
+| Sandisk | sandisk usb disk | sandisk extreme pro |
+| Strymon | bluesky pedal strymon | strymon pedals |
+| Tenba | tenba camera bags | tenba camera bag |
+| Vic Firth | vic firth drum sticks | vic firth drumsticks |
+| Wampler | pedal wampler | wampler pedals |
+| Dell | dell keyboard | dell monitor |
+| Jim Dunlop | jim dunlop guitar picks | jim dunlop crybaby wah |
+
+### `/brands/engl/` Engl (primary: engl amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| engl amplifiers | N | 110 | 22 |
+| engl fireball 25 | IT | 140 | 11 |
+| engl amp head | (none) | 20 | n/a |
+| engl 2x12 cab | (none) | 20 | n/a |
+| engl 4x12 cab | (none) | 20 | n/a |
+| engl cabloader | (none) | 20 | n/a |
+| engl artist edition 50 | (none) | 20 | n/a |
+| engl distortion pedal | (none) | 20 | n/a |
+
+### `/brands/laney/` Laney (primary: laney amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| laney frfr | C | 90 | 14 |
+| laney lionheart | C | 70 | 20 |
+| laney bass amp | IT | 50 | 9 |
+| laney cub super 12 | (none) | 50 | n/a |
+| laney lfr-212 | (none) | 50 | n/a |
+| laney ironheart | (none) | 40 | n/a |
+| laney cub supertop | (none) | 30 | n/a |
+| laney digbeth | (none) | 30 | n/a |
+| laney amps australia | (none) | 30 | n/a |
+| laney prism mini | (none) | 30 | n/a |
+
+### `/brands/schagerl/` Schagerl (primary: schagerl instruments)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| schagerl trumpet | (none) | 20 | n/a |
+| schagerl james morrison trumpet | (none) | 20 | n/a |
+| schagerl saxophone | (none) | 20 | n/a |
+| schagerl soprano saxophone | (none) | 20 | n/a |
+| schagerl flugelhorn | (none) | 20 | n/a |
+| schagerl euphonium | (none) | 20 | n/a |
+| schagerl mouthpiece | (none) | 20 | n/a |
+| schagerl alto saxophone | (none) | 20 | n/a |
+
+### `/brands/universal-audio/` Universal Audio (primary: universal audio interface)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| universal audio apollo | N | 210 | 17 |
+| universal audio volt 2 | IT | 140 | 22 |
+| universal audio volt | NT | 90 | 29 |
+| universal audio ox | C | 70 | 28 |
+| apollo solo | T | 170 | 14 |
+| apollo x8 | IC | 110 | 14 |
+| universal audio pedals | (none) | 30 | n/a |
+| universal audio volt 876 | (none) | 30 | n/a |
+| universal audio apollo twin x duo gen 2 | (none) | 40 | n/a |
+
+### `/brands/bad-cat-amplifiers/` Bad Cat Amplifiers (primary: bad cat amplifiers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bad cat cub | (none) | 20 | n/a |
+| bad cat era 30 | (none) | 20 | n/a |
+| bad cat cub v | (none) | 20 | n/a |
+| bad cat hot cat 50 mod shop | (none) | 20 | n/a |
+| bad cat mod shop black cat 30 | (none) | 20 | n/a |
+| bad cat cub 15 | (none) | 20 | n/a |
+
+### `/brands/pdp/` PDP (primary: pdp drum kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pdp concept maple | C | 140 | 6 |
+| pdp maple drums | T | 110 | 8 |
+| pdp concept maple drum kit | C | 110 | 6 |
+| pdp new yorker | (none) | 50 | n/a |
+| pdp 5 piece drum kit | (none) | 40 | n/a |
+| pdp mainstage | (none) | 30 | n/a |
+| pdp drum throne | (none) | 20 | n/a |
+| pdp drum pedal | (none) | 20 | n/a |
+| pdp concept drums | C | 110 | 13 |
+| pdp 7 piece drum kit | (none) | 20 | n/a |
+
+### `/brands/benro/` Benro (primary: benro tripod)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| benro tripods | NC | 110 | 26 |
+| benro polaris | IC | 70 | 6 |
+| benro travel tripod | (none) | 30 | n/a |
+| benro carbon fiber tripod | (none) | 20 | n/a |
+| benro video tripod | (none) | 20 | n/a |
+| benro monopod | (none) | 20 | n/a |
+| benro tortoise | (none) | 20 | n/a |
+| benro geared head | (none) | 20 | n/a |
+| benro video head | (none) | 20 | n/a |
+| benro mammoth | (none) | 20 | n/a |
+
+### `/brands/earthquaker-devices/` EarthQuaker Devices (primary: earthquaker devices)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| earthquaker devices plumes | (none) | 30 | n/a |
+| earthquaker devices dispatch master | (none) | 30 | n/a |
+| earthquaker devices rainbow machine | (none) | 40 | n/a |
+| earthquaker devices blumes bass overdrive pedal | (none) | 30 | n/a |
+| earthquaker devices australia | (none) | 20 | n/a |
+
+### `/brands/evans/` Evans (primary: evans drum heads)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| evans drum skins | IC | 140 | 6 |
+| evans g2 | (none) | 30 | n/a |
+| evans g1 | (none) | 20 | n/a |
+| evans emad | (none) | 20 | n/a |
+| evans ec2 | (none) | 20 | n/a |
+| evans bass drum heads | (none) | 20 | n/a |
+| evans emad bass drum head | (none) | 20 | n/a |
+| evans coated drum heads | (none) | 20 | n/a |
+| evans drum heads australia | (none) | 20 | n/a |
+
+### `/brands/jupiter/` Jupiter (primary: jupiter saxophone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| jupiter clarinet | IC | 140 | 9 |
+| jupiter alto saxophone | C | 90 | 8 |
+| jupiter trombone | (none) | 30 | n/a |
+| jupiter flugelhorn | (none) | 20 | n/a |
+| jupiter 700 flute | (none) | 20 | n/a |
+| jupiter 700 trumpet | (none) | 20 | n/a |
+| jupiter 1100 alto sax | (none) | 20 | n/a |
+| jupiter 700 clarinet | (none) | 20 | n/a |
+| jupiter jbs1000 baritone saxophone | (none) | 40 | n/a |
+
+### `/brands/angelbird/` Angelbird (primary: angelbird cfexpress)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| angelbird cfexpress type a | (none) | 20 | n/a |
+| angelbird cfexpress type b | (none) | 20 | n/a |
+| angelbird sd card | (none) | 20 | n/a |
+| angelbird v90 | (none) | 20 | n/a |
+| angelbird 128gb v60 | (none) | 20 | n/a |
+| angelbird card reader | (none) | 20 | n/a |
+| angelbird atomx ssdmini | (none) | 20 | n/a |
+| angelbird cfast | (none) | 20 | n/a |
+| angelbird ssd2go | (none) | 20 | n/a |
+
+### `/brands/sandisk/` Sandisk (primary: sandisk extreme pro)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sandisk sd card | IC | 2,400 | 26 |
+| sandisk memory card | C | 390 | 26 |
+| sandisk extreme portable ssd | C | 1,300 | 27 |
+| sandisk extreme microsd card | IC | 720 | 22 |
+| sandisk card reader | T | 590 | 28 |
+
+### `/brands/strymon/` Strymon (primary: strymon pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| strymon nightsky | (none) | 30 | n/a |
+| strymon bigsky mx | (none) | 30 | n/a |
+| strymon timeline pedal | C | 210 | 29 |
+| strymon reverb pedal | C | 170 | 17 |
+| strymon power supply | T | 70 | 18 |
+| strymon deco | C | 260 | 20 |
+
+### `/brands/tenba/` Tenba (primary: tenba camera bag)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tenba axis v2 | (none) | 50 | n/a |
+| tenba axis v2 24l backpack | (none) | 30 | n/a |
+| tenba backpack | NT | 50 | 20 |
+| tenba fulton v2 16l backpack | (none) | 30 | n/a |
+| tenba cineluxe | (none) | 20 | n/a |
+| tenba roadie | (none) | 20 | n/a |
+| tenba air case | (none) | 20 | n/a |
+| tenba australia | (none) | 20 | n/a |
+
+### `/brands/pgytech/` PGYTECH (primary: pgytech camera bag)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pgytech backpack | (none) | 20 | n/a |
+| pgytech onemo 2 | IC | 70 | 14 |
+| pgytech onego lite | IT | 70 | 15 |
+| pgytech onepro | (none) | 20 | n/a |
+| pgytech sling | (none) | 20 | n/a |
+
+### `/brands/vic-firth/` Vic Firth (primary: vic firth drumsticks)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vic firth drum sticks | IT | 90 | 12 |
+| vic firth 5a drumsticks | IC | 110 | 7 |
+| vic firth isolation headphones | C | 110 | 13 |
+| vic firth headphones | C | 140 | 17 |
+| vic firth 5a | IC | 90 | 14 |
+| vic firth brushes | (none) | 20 | n/a |
+| vic firth mallets | (none) | 20 | n/a |
+| vic firth sticks 5a | C | 90 | 15 |
+
+### `/brands/atomos/` Atomos (primary: atomos camera monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| atomos shinobi ii monitor | (none) | 40 | n/a |
+| atomos shinobi 7 | IT | 70 | 26 |
+| atomos shinobi go | C | 50 | 28 |
+| atomos ninja raw | (none) | 50 | n/a |
+| atomos ninja phone | (none) | 40 | n/a |
+| atomos ninja tx go | (none) | 30 | n/a |
+| atomos shogun | T | 50 | 17 |
+| atomos sumo | (none) | 30 | n/a |
+| atomos battery eliminator | (none) | 20 | n/a |
+
+### `/brands/wampler/` Wampler (primary: wampler pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| wampler tumnus pedal | (none) | 40 | n/a |
+| wampler compressor pedal | (none) | 30 | n/a |
+| wampler belle | (none) | 30 | n/a |
+| wampler catacombs | (none) | 30 | n/a |
+| wampler pantheon | (none) | 30 | n/a |
+| wampler terraform | (none) | 30 | n/a |
+| wampler distortion pedal | (none) | 20 | n/a |
+| wampler dual fusion | (none) | 20 | n/a |
+| wampler plexi drive mini overdrive pedal | (none) | 30 | n/a |
+
+### `/brands/dell/` Dell (primary: dell monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dell ultrasharp | T | 1,300 | 28 |
+| dell 27 inch monitor | T | 880 | 28 |
+| dell 24 monitor | IT | 720 | 27 |
+| dell curved monitor | T | 720 | 30 |
+| dell ultrasharp monitor | C | 720 | 22 |
+| dell computer monitor | T | 720 | 17 |
+| dell 22 monitor | T | 480 | 27 |
+| dell 34 inch monitor | IC | 260 | 28 |
+| dell u3225qe | C | 590 | 20 |
+
+### `/brands/jim-dunlop/` Jim Dunlop (primary: jim dunlop crybaby wah)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| jim dunlop fuzz face | (none) | 20 | n/a |
+| dunlop mini wah pedal | C | 70 | 9 |
+| jim dunlop bass wah | (none) | 20 | n/a |
+| jim dunlop classical guitar strings | (none) | 20 | n/a |
+| jim dunlop mxr | (none) | 20 | n/a |
+| jim dunlop crybaby wah pedal | (none) | 20 | n/a |
+| jim dunlop guitar strings | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -3525,26 +3787,26 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Line 6 | line 6 helix pedal | NC | 1000 | 14 |
 | Brand: Maton | maton guitars | NC | 2400 | 29 |
 | Brand: Neumann | neumann microphone | T | 260 | 20 |
-| Brand: Engl | amp engl | NC | 70 | 13 |
+| Brand: Engl | engl amps | N | 90 | 17 |
 | Brand: Laney | laney amps | NT | 260 | 22 |
-| Brand: Schagerl | trombone schagerl | (none) | 50 | n/a |
-| Brand: Universal Audio | audio interface universal audio | IT | 210 | 18 |
+| Brand: Schagerl | schagerl instruments | (none) | 20 | n/a |
+| Brand: Universal Audio | universal audio interface | IC | 210 | 22 |
 | Brand: Bad Cat Amplifiers | bad cat amplifiers | C | 110 | 15 |
-| Brand: PDP | pdp maple drums | T | 110 | 8 |
+| Brand: PDP | pdp drum kit | C | 90 | 7 |
 | Brand: Benro | benro tripod | T | 320 | 15 |
-| Brand: EarthQuaker Devices | best earthquaker devices pedals | (none) | 20 | n/a |
-| Brand: Evans | evans | I | 1900 | 26 |
-| Brand: Jupiter | jupiter | I | 18100 | 65 |
-| Brand: Angelbird | angelbird cable | (none) | 20 | n/a |
-| Brand: Sandisk | sandisk usb disk | T | 140 | 31 |
-| Brand: Strymon | bluesky pedal strymon | IT | 110 | 17 |
-| Brand: Tenba | tenba camera bags | NT | 110 | 22 |
+| Brand: EarthQuaker Devices | earthquaker devices | IC | 260 | 18 |
+| Brand: Evans | evans drum heads | C | 210 | 22 |
+| Brand: Jupiter | jupiter saxophone | IC | 90 | 9 |
+| Brand: Angelbird | angelbird cfexpress | (none) | 20 | n/a |
+| Brand: Sandisk | sandisk extreme pro | C | 3600 | 19 |
+| Brand: Strymon | strymon pedals | IT | 90 | 19 |
+| Brand: Tenba | tenba camera bag | NC | 140 | 14 |
 | Brand: Atomos | atomos camera monitor | (none) | 30 | n/a |
 | Brand: PGYTECH | pgytech camera bag | T | 210 | 19 |
-| Brand: Vic Firth | vic firth drum sticks | IT | 90 | 12 |
-| Brand: Wampler | pedal wampler | IT | 90 | 28 |
-| Brand: Dell | dell keyboard | IT | 880 | 31 |
-| Brand: Jim Dunlop | jim dunlop guitar picks | NT | 210 | 31 |
+| Brand: Vic Firth | vic firth drumsticks | IT | 260 | 6 |
+| Brand: Wampler | wampler pedals | N | 90 | 24 |
+| Brand: Dell | dell monitor | (none) | 5400 | 28 |
+| Brand: Jim Dunlop | jim dunlop crybaby wah | (none) | 20 | n/a |
 | Brand: ProGrade Digital | prograde digital | (none) | 30 | n/a |
 | Brand: SmallHD | smallhd monitor | NC | 70 | 19 |
 | Brand: Vater | vater 1a sticks | (none) | 20 | n/a |

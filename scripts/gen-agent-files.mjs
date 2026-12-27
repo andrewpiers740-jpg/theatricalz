@@ -8,7 +8,7 @@ const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
 
 async function main() {
-  const { SITE, CONTACT, SHOP, BRAND, CATEGORIES, REDIRECTS = [] } = await import('../config/site.js');
+  const { SITE, CONTACT, SHOP, BRAND, CATEGORIES } = await import('../config/site.js');
   const domain = SITE.domain;
   const name = SITE.name;
   const tagline = SITE.tagline;
@@ -441,7 +441,7 @@ Human-in-the-loop required. Agents may browse catalog items and prepare order dr
         destination: `https://${domain}/:path*`,
         permanent: true,
       },
-      ...REDIRECTS.map((r) => ({ source: `${r.from}:path*`, destination: `${r.to}:path*`, permanent: true })),
+      // REDIRECTS from config/site.js are applied in next.config.ts: vercel.json patterns do not match URLs that end in a slash.
     ],
     headers: [
       {

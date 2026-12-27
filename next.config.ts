@@ -1,4 +1,5 @@
 import type {NextConfig} from 'next';
+import { REDIRECTS } from './config/site.js';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
@@ -27,6 +28,14 @@ const nextConfig: NextConfig = {
         pathname: '/**',
       },
     ],
+  },
+  async redirects() {
+    // Retired category URLs (/shop/<old>/) also forward everything beneath them; product URLs are matched exactly.
+    return REDIRECTS.flatMap(({ from, to }) => {
+      const exact = { source: from, destination: to, permanent: true };
+      const isCategory = from.split('/').filter(Boolean).length === 2;
+      return isCategory ? [exact, { source: `${from}:path+`, destination: `${to}:path+/`, permanent: true }] : [exact];
+    });
   },
   async rewrites() {
     // Extensionless /.well-known documents are served by a route so they get a proper Content-Type.

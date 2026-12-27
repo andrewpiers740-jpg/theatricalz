@@ -391,7 +391,7 @@ export const COMPLIANCE = {
   disclaimer: 'Theatricalz is a registered Australian business (ABN: 28 614 589 481, ACN: 614 589 481). All trademarks, brand names, and logos are the property of their respective owners.',
 };
 
-// Permanent redirects for retired URLs (written into vercel.json by scripts/gen-agent-files.mjs)
+// Permanent redirects for retired URLs (applied by redirects() in next.config.ts)
 export const REDIRECTS = [
   { from: '/shop/video-cinema/', to: '/shop/video/' },
   { from: '/shop/photo-lenses/', to: '/shop/photography/' },

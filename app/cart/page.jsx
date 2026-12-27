@@ -27,6 +27,7 @@ import AddressFields from '@/components/AddressFields';
 import { DEFAULT_COUNTRY } from '@/config/countries';
 import PaymentMethodPicker from '@/components/PaymentMethodPicker';
 import Honeypot from '@/components/Honeypot';
+import { PAY_IN_FOUR, payInFourPlan } from '@/lib/payInFour';
 import { getToken, getNetwork } from '@/config/wallets';
 
 export default function CartPage() {
@@ -62,6 +63,8 @@ export default function CartPage() {
   const discountRate = isCrypto ? SHOP.cryptoDiscount : 0;
   const discountAmount = isCrypto ? (subtotal * discountRate) / 100 : 0;
   const finalTotal = subtotal - discountAmount;
+  const isPayInFour = pay.type === PAY_IN_FOUR;
+  const payInFour = payInFourPlan(cartItems);
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -115,6 +118,7 @@ export default function CartPage() {
       total: finalTotal,
       totalFormatted: money(finalTotal),
       paymentMethod,
+      ...(isPayInFour && payInFour ? { payInFour } : {}),
       ...(opts.crypto && cryptoNetwork ? { cryptoNetwork: cryptoNetwork.label } : {}),
       channel,
       status: 'pending',
@@ -198,7 +202,7 @@ customer: customerPayload,
           Your Equipment Cart & Checkout
         </h1>
         <p className="text-xs sm:text-sm text-slate-400 mt-1">
-          Review gear quantities, calculate your 10% cryptocurrency discount, and submit your delivery details.
+          Review your gear, choose how to pay, and enter your delivery details. Pay in 4 interest-free on products from $400, or save 10% with cryptocurrency.
         </p>
       </div>
 
@@ -349,6 +353,7 @@ customer: customerPayload,
                 <Honeypot value={honeypot} onChange={setHoneypot} />
                 <PaymentMethodPicker
                   country={formData.country}
+                  items={cartItems}
                   pay={pay}
                   onChange={setPay}
                   onReady={() => openCryptoPopup(cryptoChannel)}
@@ -386,6 +391,12 @@ customer: customerPayload,
                   <span>Total Payable:</span>
                   <span className="text-amber-400 font-mono text-xl">{money(finalTotal)} AUD</span>
                 </div>
+                {isPayInFour && payInFour ? (
+                  <div className="flex justify-between font-semibold text-amber-400">
+                    <span>First payment (Pay in 4)</span>
+                    <span className="font-mono">{money(payInFour.payments[0])}</span>
+                  </div>
+                ) : null}
               </div>
 
               {/* Submit Buttons */}
@@ -396,7 +407,7 @@ customer: customerPayload,
                   onClick={() => startCheckout('email')}
                   className="w-full py-3.5 px-4 bg-amber-500 hover:bg-amber-400 active:scale-[0.99] text-slate-950 font-bold rounded-xl transition duration-150 flex items-center justify-center gap-2 text-sm shadow-lg shadow-amber-500/20 disabled:opacity-50"
                 >
-                  <span>{loading ? 'Processing Order...' : `Place Order — ${money(finalTotal)} AUD`}</span>
+                  <span>{loading ? 'Processing Order...' : isPayInFour && payInFour ? 'Place Order with Pay in 4' : `Place Order — ${money(finalTotal)} AUD`}</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
 

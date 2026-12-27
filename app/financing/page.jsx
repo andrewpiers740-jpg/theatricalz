@@ -186,7 +186,7 @@ export default function FinancingPage() {
             </div>
             <h3 className="text-sm font-bold text-white">Add Gear to Cart</h3>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Select any in-stock camera, lens, microphone, lighting or music item up to $4,000 AUD.
+              Select any camera, lens, microphone, light or instrument priced from {money(MIN_AMOUNT)} AUD.
             </p>
           </div>
 
@@ -196,7 +196,7 @@ export default function FinancingPage() {
             </div>
             <h3 className="text-sm font-bold text-white">Select Pay in 4</h3>
             <p className="text-xs text-slate-400 leading-relaxed">
-              At checkout, choose Pay in 4 as your payment option. Connect your Australian debit or credit card.
+              Tap Pay in 4 in your cart or at checkout. You will see all four payments before you place the order.
             </p>
           </div>
 
@@ -206,7 +206,7 @@ export default function FinancingPage() {
             </div>
             <h3 className="text-sm font-bold text-white">Pay the First Instalment</h3>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Pay the first 25% instalment at checkout. The remaining instalments follow every fortnight.
+              We email you the payment details. Pay the first 25% by bank transfer or PayID and we prepare your order.
             </p>
           </div>
 
@@ -216,7 +216,7 @@ export default function FinancingPage() {
             </div>
             <h3 className="text-sm font-bold text-white">Spread the Rest</h3>
             <p className="text-xs text-slate-400 leading-relaxed">
-              The remaining 3 payments are automatically deducted every fortnight. Zero interest, zero stress.
+              Make the remaining 3 payments every fortnight by bank transfer or PayID, using your order reference. Zero interest.
             </p>
           </div>
         </div>

@@ -27,6 +27,7 @@ import AddressFields from '@/components/AddressFields';
 import { DEFAULT_COUNTRY } from '@/config/countries';
 import PaymentMethodPicker from '@/components/PaymentMethodPicker';
 import Honeypot from '@/components/Honeypot';
+import { PAY_IN_FOUR, payInFourPlan } from '@/lib/payInFour';
 import { getToken, getNetwork } from '@/config/wallets';
 
 export default function CartDrawer() {
@@ -72,6 +73,8 @@ export default function CartDrawer() {
   const discountRate = isCrypto ? SHOP.cryptoDiscount : 0;
   const discountAmount = isCrypto ? (subtotal * discountRate) / 100 : 0;
   const finalTotal = subtotal - discountAmount;
+  const isPayInFour = pay.type === PAY_IN_FOUR;
+  const payInFour = payInFourPlan(cartItems);
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -125,6 +128,7 @@ export default function CartDrawer() {
       total: finalTotal,
       totalFormatted: money(finalTotal),
       paymentMethod,
+      ...(isPayInFour && payInFour ? { payInFour } : {}),
       ...(opts.crypto && cryptoNetwork ? { cryptoNetwork: cryptoNetwork.label } : {}),
       channel,
       status: 'pending',
@@ -352,6 +356,7 @@ customer: customerPayload,
                   <Honeypot value={honeypot} onChange={setHoneypot} />
                   <PaymentMethodPicker
                     country={formData.country}
+                    items={cartItems}
                     pay={pay}
                     onChange={setPay}
                     onReady={() => openCryptoPopup(cryptoChannel)}
@@ -400,7 +405,7 @@ customer: customerPayload,
                     onClick={() => startCheckout('email')}
                     className="w-full py-3 px-4 bg-amber-500 hover:bg-amber-400 active:scale-[0.99] text-slate-950 font-bold rounded-xl transition duration-150 flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20 disabled:opacity-50"
                   >
-                    <span>{loading ? 'Processing Order...' : `Place Order — ${money(finalTotal)} AUD`}</span>
+                    <span>{loading ? 'Processing Order...' : isPayInFour && payInFour ? 'Place Order with Pay in 4' : `Place Order — ${money(finalTotal)} AUD`}</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
 
@@ -528,6 +533,19 @@ customer: customerPayload,
                   <ArrowRight className="w-4 h-4" />
                 </button>
 
+                {payInFour ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setPay({ type: PAY_IN_FOUR, token: '', network: '' });
+                      setCheckoutMode('form');
+                    }}
+                    className="w-full py-2.5 px-4 bg-slate-900 hover:bg-slate-800 text-amber-300 font-semibold rounded-xl transition duration-150 flex items-center justify-center gap-2 text-xs border border-amber-500/50"
+                  >
+                    <span>Pay in 4: {money(payInFour.payments[0])} now, interest-free</span>
+                  </button>
+                ) : null}
+
                 <button
                   type="button"
                   onClick={() => setCheckoutMode('whatsapp')}
@@ -546,7 +564,7 @@ customer: customerPayload,
                 <span>·</span>
                 <span>StarTrack Express</span>
                 <span>·</span>
-                <span>Bank Transfer / PayID / Crypto</span>
+                <span>Bank Transfer / PayID / Pay in 4 / Crypto</span>
               </div>
             </div>
           )}

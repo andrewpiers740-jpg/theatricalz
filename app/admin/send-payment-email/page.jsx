@@ -9,6 +9,7 @@ import { useAdminPasscode } from '@/components/admin/AdminPasscodeContext';
 import WhatsAppSendPanel from '@/components/admin/WhatsAppSendPanel';
 import { REPLY, SITE } from '@/config/site';
 import { parsePaymentDetail, money, paymentMethodParts } from '@/lib/order';
+import { PAY_IN_FOUR, amountDueNow } from '@/lib/payInFour';
 
 function SendPaymentEmailContent() {
   const searchParams = useSearchParams();
@@ -72,7 +73,7 @@ function SendPaymentEmailContent() {
       setPaymentDetailText(
         'PayID Type: \nPayID: \nAccount Name: THEATRICALZ PTY LTD\nBank: '
       );
-    } else if (m === 'bank-transfer') {
+    } else if (m === 'bank-transfer' || m === PAY_IN_FOUR) {
       setPaymentDetailText(
         'Bank: \nAccount Name: THEATRICALZ PTY LTD\nBSB: \nAccount Number: '
       );
@@ -92,7 +93,7 @@ function SendPaymentEmailContent() {
 
   const parsedFields = parsePaymentDetail(paymentDetailText);
   const ref = selectedOrder?.ref || selectedOrderId || 'TH-XXXXXX';
-  const amountStr = selectedOrder ? money(selectedOrder.total) : '$0.00 AUD';
+  const amountStr = selectedOrder ? money(amountDueNow(selectedOrder)) : '$0.00 AUD';
   const defaultParts = paymentMethodParts(methodId, amountStr, ref);
 
   const handleSend = async () => {

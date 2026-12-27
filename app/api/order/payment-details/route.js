@@ -5,6 +5,7 @@ import { getOrder } from '@/lib/orderStore';
 import { accessAllowed } from '@/lib/orderToken';
 import { rateLimit, clientIp, tooManyResponse } from '@/lib/formGuard';
 import { money, paymentTermsLines, paymentMethodParts, findMethod } from '@/lib/order';
+import { amountDueNow } from '@/lib/payInFour';
 
 const NOT_FOUND = 'We could not find that order. Please use the link in your payment-details email.';
 
@@ -25,7 +26,7 @@ export async function GET(request) {
     return Response.json({ error: NOT_FOUND }, { status: 404 });
   }
 
-  const amountStr = money(order.total);
+  const amountStr = money(amountDueNow(order));
   const method = findMethod(order.paymentMethod);
   const { opening, closing } = paymentMethodParts(order.paymentMethod, amountStr, id);
 
@@ -38,6 +39,7 @@ export async function GET(request) {
     ref: order.ref || order.id,
     total: order.total,
     totalFormatted: amountStr,
+    payInFour: order.payInFour || null,
     status: order.status || 'pending',
     paymentMethod: order.paymentMethod,
     methodLabel: method?.label || order.paymentMethod || 'Bank Transfer / PayID',

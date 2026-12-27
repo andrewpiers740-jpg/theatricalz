@@ -20,7 +20,7 @@ const QUICK = [
   {
     icon: CreditCard,
     q: 'How do I pay?',
-    a: 'After you order we email your payment details and order reference. Pay by bank transfer (OSKO), PayID or crypto (BTC, USDT, ETH, BNB, SOL) — crypto takes 10% off. Prices are in AUD including GST.',
+    a: 'After you order we email your payment details and order reference. Pay by bank transfer (OSKO), PayID, Pay in 4 on products from $400, or crypto (BTC, USDT, ETH, BNB, SOL) — crypto takes 10% off. Prices are in AUD including GST.',
     href: '/faq/',
   },
   {

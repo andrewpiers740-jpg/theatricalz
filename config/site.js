@@ -49,6 +49,7 @@ export const SHOP = {
     'crypto-SOL',
     'payid',
     'bank-transfer',
+    'pay-in-4',
   ],
 };
 
@@ -130,6 +131,12 @@ export const REPLY = {
       label: 'Bank Transfer (OSKO)',
       opening: 'Please transfer {amount} using the BSB and Account details below for order {ref}.',
       closing: 'Use your order reference {ref} as the transfer description for instant matching.',
+    },
+    {
+      id: 'pay-in-4',
+      label: 'Pay in 4 (interest-free)',
+      opening: 'Thank you for choosing Pay in 4. Your first payment for order {ref} is {amount}. The other three payments follow every two weeks, with no interest.',
+      closing: 'Please use your order reference {ref} as the payment reference for every payment. We prepare your order for dispatch once the first payment is received.',
     },
   ],
 };
@@ -361,7 +368,7 @@ export const FAQ = [
   },
   {
     question: 'Can I pay in instalments?',
-    answer: 'Yes. Products priced from $400 AUD can be split into 4 equal fortnightly payments with Pay in 4, with 0% interest. Products under $400 AUD are a one-time purchase.',
+    answer: 'Yes. Choose Pay in 4 in your cart or at checkout. Products priced from $400 AUD are split into 4 equal fortnightly payments with 0% interest. Products under $400 AUD are a one-time purchase, paid with the first payment. Pay in 4 is for Australian residents aged 18 or over, subject to our eligibility checks.',
   },
   {
     question: 'What does "Price on request" mean?',

@@ -39,7 +39,7 @@ export const PAGE_CONTENT = {
       {
         heading: 'How do ordering, payment and delivery work?',
         paragraphs: [
-          'Add items to your cart, enter your delivery details and choose a payment method. We then email payment details with your order reference. You can pay by bank transfer, PayID or cryptocurrency, and crypto orders get 10% off the subtotal. Orders over $500 ship free within Australia.',
+          'Add items to your cart, enter your delivery details and choose a payment method. We then email payment details with your order reference. You can pay by bank transfer, PayID, Pay in 4 on products from $400, or cryptocurrency, and crypto orders get 10% off the subtotal. Orders over $500 ship free within Australia.',
           'Orders placed before 2:00 PM AEST on business days are normally dispatched the same day from Melbourne. See [Delivery & Shipping](/shipping/) for times by region and [Returns & Warranty](/returns/) for the 30-day policy on eligible unopened items.',
         ],
       },
@@ -57,7 +57,7 @@ export const PAGE_CONTENT = {
     title: 'Camera Deals — Save on Cinema & Audio Gear',
     description: 'Shop camera deals on Sony, Canon, Blackmagic and RED, plus reduced lenses, lights and microphones. Genuine Australian stock, AUD prices inc. GST.',
     h1: 'Camera Deals & Clearance Pro Gear',
-    intro: 'These camera deals cover cinema cameras, lenses, lighting, monitors and microphones now listed below their earlier price. Every item is genuine Australian stock with the local manufacturer warranty.',
+    intro: 'These camera deals cover cinema cameras, lenses, lighting, monitors and microphones now listed below their earlier price. We also sell ex-demo gear, so ask us what is available. Every item is genuine Australian stock with the local manufacturer warranty.',
     sections: [
       {
         heading: 'Which camera deals are available now?',
@@ -96,6 +96,7 @@ export const PAGE_CONTENT = {
       },
     ],
     faq: [
+      { q: 'Do you sell ex-demo cameras and gear?', a: 'Yes. Ex-demo stock changes often, so [contact our Melbourne team](/contact/) with the model you want. We will tell you whether an ex-demo unit is available, its condition and its price before you order.' },
       { q: 'Do camera deals come with a full warranty?', a: 'Yes. Reduced items are genuine Australian stock and carry the same local manufacturer warranty as our full-price gear. Your rights under the Australian Consumer Law also apply.' },
       { q: 'Can I return something I bought at a reduced price?', a: 'Eligible products can be returned within 30 days if they are unopened and in their original sealed packaging. Any product that is not eligible will be noted. See [Returns & Warranty](/returns/).' },
       { q: 'Is delivery free on these camera deals?', a: 'Delivery within Australia is free by StarTrack Express on orders over $500 AUD. Orders are sent from our Melbourne warehouse.' },

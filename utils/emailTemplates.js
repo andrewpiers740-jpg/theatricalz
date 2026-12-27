@@ -1,6 +1,7 @@
 // utils/emailTemplates.js - Light shell branded HTML email templates for Theatricalz
 import { SITE, REPLY, CONTACT } from '@/config/site';
-import { money, paymentTermsHtml } from '@/lib/order';
+import { money, paymentTermsHtml, findMethod } from '@/lib/order';
+import { PAY_IN_FOUR, PAY_IN_FOUR_DUE, amountDueNow } from '@/lib/payInFour';
 
 export function escapeHtml(str) {
   if (!str) return '';
@@ -24,6 +25,15 @@ export function field(labelStr, valueHtml, marginBottom = 16) {
     </div>
   `;
 }
+
+// Pay in 4 orders show the friendly name; every other method keeps its id.
+const methodText = (order) => (order.paymentMethod === PAY_IN_FOUR ? findMethod(PAY_IN_FOUR).label : order.paymentMethod);
+
+// "Due now: $x / In 2 weeks: $y ..." for Pay in 4 orders, otherwise nothing.
+const payInFourField = (order, marginBottom = 12) =>
+  order.paymentMethod === PAY_IN_FOUR && order.payInFour
+    ? field('Pay in 4 Schedule', order.payInFour.payments.map((p, i) => `${PAY_IN_FOUR_DUE[i]}: <strong>${money(p)}</strong>`).join('<br>'), marginBottom)
+    : '';
 
 export const divider = `<div style="height: 1px; background-color: #e2e8f0; margin: 24px 0;"></div>`;
 
@@ -137,7 +147,8 @@ export function orderNotificationAdminEmail(order, customer, appUrl = '') {
       <tr>
         <td>
           ${field('Order Reference', `<strong style="font-size: 18px; color: #0f172a;">${escapeHtml(order.ref || order.id)}</strong>`, 12)}
-          ${field('Selected Payment Rail', escapeHtml(order.paymentMethod || 'Not specified'), 12)}
+          ${field('Selected Payment Rail', escapeHtml(methodText(order) || 'Not specified'), 12)}
+          ${payInFourField(order)}
           ${field('Total Payable (AUD inc. GST)', `<strong style="color: #0f172a; font-size: 16px;">${money(order.total)}</strong>`, 0)}
         </td>
       </tr>
@@ -209,7 +220,8 @@ export function orderConfirmationEmail(order, customer, appUrl = '') {
         <tr>
           <td>
             ${field('Order Reference', `<strong style="font-size: 18px; color: #0f172a;">${escapeHtml(order.ref || order.id)}</strong>`, 12)}
-            ${field('Payment Method', escapeHtml(order.paymentMethod || 'PayID / Bank Transfer / Crypto'), 12)}
+            ${field('Payment Method', escapeHtml(methodText(order) || 'PayID / Bank Transfer / Crypto'), 12)}
+            ${payInFourField(order)}
             ${field('Total Order Amount', `<strong style="font-size: 18px; color: #0f172a;">${money(order.total)} AUD (inc. GST)</strong>`, 0)}
           </td>
         </tr>
@@ -260,6 +272,7 @@ export function orderConfirmationEmail(order, customer, appUrl = '') {
 export function paymentDetailsEmail(opts) {
   const { order, customer, methodLabel, opening, fields = [], closing, appUrl = '' } = opts;
   const ref = order.ref || order.id;
+  const amountDue = money(amountDueNow(order)); // the first payment on Pay in 4 orders
   const baseUrl = appUrl || `https://${SITE.domain}`;
   const tokenQuery = order.accessToken ? `&token=${encodeURIComponent(order.accessToken)}` : '';
   const paymentPageUrl = `${baseUrl}/order/payment-details/?id=${encodeURIComponent(ref)}${tokenQuery}`;
@@ -286,7 +299,8 @@ export function paymentDetailsEmail(opts) {
 
     <div style="background-color: #f8fafc; border-radius: 8px; padding: 20px; margin: 20px 0; border: 1px solid #e2e8f0;">
       ${field('Order Reference', `<strong style="font-size: 18px; color: #0f172a;">${escapeHtml(ref)}</strong>`, 12)}
-      ${field('Amount Due', `<strong style="font-size: 22px; color: #0f172a;">${money(order.total)} AUD</strong>`, 12)}
+      ${field('Amount Due', `<strong style="font-size: 22px; color: #0f172a;">${amountDue} AUD</strong>`, 12)}
+      ${payInFourField(order)}
       ${field('Payment Rail', escapeHtml(methodLabel), 16)}
 
       <div style="margin-top: 16px;">
@@ -320,14 +334,14 @@ export function paymentDetailsEmail(opts) {
   `;
 
   return {
-    subject: `Payment Details for Order ${ref} — ${money(order.total)} (${SITE.name})`,
+    subject: `Payment Details for Order ${ref} — ${amountDue} (${SITE.name})`,
     html: shell({
       eyebrow: 'Payment Required',
       title: `Payment for Order ${ref}`,
-      meta: `${money(order.total)} AUD · ${methodLabel}`,
+      meta: `${amountDue} AUD · ${methodLabel}`,
       body,
     }),
-    text: `Payment details for order ${ref}. Total: ${money(order.total)}. View and copy details at: ${paymentPageUrl}`,
+    text: `Payment details for order ${ref}. Amount due: ${amountDue}. View and copy details at: ${paymentPageUrl}`,
   };
 }
 

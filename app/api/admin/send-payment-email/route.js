@@ -5,6 +5,7 @@ import { newAccessToken } from '@/lib/orderToken';
 import { sendMail } from '@/lib/mailer';
 import { paymentDetailsEmail } from '@/utils/emailTemplates';
 import { parsePaymentDetail, money, paymentMethodParts, findMethod } from '@/lib/order';
+import { amountDueNow } from '@/lib/payInFour';
 import { SITE } from '@/config/site';
 
 export async function POST(request) {
@@ -35,7 +36,7 @@ export async function POST(request) {
     }
 
     const parsedFields = parsePaymentDetail(paymentDetailText || '');
-    const amountStr = money(order.total);
+    const amountStr = money(amountDueNow(order));
     const method = findMethod(methodId || order.paymentMethod);
     const defaultParts = paymentMethodParts(methodId || order.paymentMethod, amountStr, order.ref || order.id);
 

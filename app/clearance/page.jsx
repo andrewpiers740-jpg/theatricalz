@@ -31,13 +31,13 @@ export default function ClearancePage() {
       <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-slate-400">
         <Link href="/" className="hover:text-amber-400 transition">Home</Link>
         <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-        <span className="text-white font-medium">Clearance</span>
+        <span className="text-white font-medium">Clearance & Ex-Demo</span>
       </nav>
 
       <div className="pb-6 border-b border-slate-800 space-y-2">
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-950/60 text-red-400 text-xs font-bold border border-red-900/40">
           <Percent className="w-3.5 h-3.5" />
-          <span>REDUCED PRICES</span>
+          <span>REDUCED PRICES & EX-DEMO</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">
           {content.h1}

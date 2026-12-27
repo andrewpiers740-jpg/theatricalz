@@ -111,7 +111,8 @@
         "crypto-BNB",
         "crypto-SOL",
         "payid",
-        "bank-transfer"
+        "bank-transfer",
+        "pay-in-4"
       ],
       "currency": "AUD",
       "minimumOrder": "0 AUD",

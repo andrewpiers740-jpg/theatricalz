@@ -2397,6 +2397,248 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | remo drum skins | T | 110 | 12 |
 | remo drum head | (none) | 50 | n/a |
 
+## Brand page secondary keywords, batch 2 (Semrush Australia, approved 2026-12-27)
+The next 20 brands by number of products. Theatricalz Props was skipped because `/prop-money` already covers those searches; MXR took its place. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Paiste | paiste cymbal pack | paiste cymbals |
+| Pearl Drums | drum pearl drums | pearl drum kit |
+| Blackstar | blackstar mini amp | blackstar amps |
+| Sigma | sigma lenses | sigma guitars |
+| Zoom | canon zoom lens | zoom recorder |
+| Kondor Blue | kondor blue battery plate | kondor blue cables |
+| Shure | shure sm58s mic | shure microphone |
+| Hollyland | microphone hollyland | hollyland solidcom |
+| Meinl | meinl cajon drum | meinl cymbals |
+| Martin | the martin guitar | martin guitars |
+| NanLite | nanlite 120 softbox | nanlite forza |
+| DW | dw drum kit | dw drums |
+| Fender | fender tele guitars | fender guitars |
+| Marshall | marshall speaker | marshall amplifiers |
+| Pelican | pelican products case | pelican cases |
+| MXR | mxr delay pedal | mxr pedals |
+
+### `/brands/paiste/` Paiste (primary: paiste cymbals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| paiste cymbal pack | C | 70 | 18 |
+| paiste cymbal set | C | 70 | 13 |
+| paiste 2002 | C | 90 | 17 |
+| paiste 900 series crash | (none) | 50 | n/a |
+| paiste pst7 | (none) | 50 | n/a |
+| paiste ride cymbals | (none) | 20 | n/a |
+| paiste hi hat cymbals | (none) | 20 | n/a |
+| paiste crash cymbals | (none) | 20 | n/a |
+
+### `/brands/pearl-drums/` Pearl Drums (primary: pearl drum kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pearl drum set | IT | 140 | 21 |
+| pearl snare drum | C | 90 | 27 |
+| pearl decade maple drum kit | IT | 140 | 8 |
+| pearl masters | IC | 90 | 17 |
+| pearl midtown | IC | 90 | 15 |
+| pearl double kick pedal | C | 70 | 8 |
+| pearl eliminator double pedal | IT | 70 | 8 |
+
+### `/brands/audio-technica/` Audio Technica (primary: audio technica microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| audio technica headphones | C | 1,600 | 30 |
+| audio technica record player | C | 1,300 | 29 |
+| audio-technica turntable | T | 390 | 24 |
+| audio technica ath-m50x | IC | 1,900 | 30 |
+| audio-technica at2020 | IC | 720 | 28 |
+| audio technica stylus | C | 210 | 27 |
+
+### `/brands/blackstar/` Blackstar (primary: blackstar amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| blackstar beam mini | T | 590 | 19 |
+| blackstar fly 3 | IT | 260 | 20 |
+| blackstar mini amp | IC | 70 | 19 |
+| blackstar idx | IC | 50 | 15 |
+| blackstar idx floor | IC | 70 | 10 |
+| blackstar amped | C | 50 | 18 |
+| blackstar frfr | C | 50 | 8 |
+| blackstar bass amp | (none) | 30 | n/a |
+
+### `/brands/sigma/` Sigma (primary: sigma guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sigma lenses | IT | 1,000 | 28 |
+| sigma 18-50mm | IC | 720 | 16 |
+| sigma 150-600mm | IC | 590 | 15 |
+| sigma 35mm 1.4 | IC | 260 | 15 |
+| sigma 85mm 1.4 | C | 260 | 17 |
+| sigma lenses for sony | NC | 170 | 14 |
+| sigma acoustic guitar | C | 140 | 9 |
+
+### `/brands/zoom/` Zoom (primary: zoom recorder)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| zoom h6 | IC | 720 | 26 |
+| zoom h5 | IC | 480 | 14 |
+| zoom h5 handy recorder | IC | 390 | 19 |
+| zoom f6 | IC | 260 | 29 |
+| zoom livetrak l6 | IT | 110 | 21 |
+| zoom livetrak | IT | 70 | 13 |
+| zoom audio recorder | IT | 110 | 28 |
+| zoom multi effects pedal | IT | 90 | 15 |
+
+### `/brands/hosa/` Hosa (primary: hosa cables)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hosa audio cables | (none) | 20 | n/a |
+| hosa adapters | (none) | 20 | n/a |
+| hosa cable snake | (none) | 20 | n/a |
+| hosa balanced patch cables | (none) | 20 | n/a |
+| hosa guitar cable | (none) | 20 | n/a |
+| hosa midi cable | (none) | 20 | n/a |
+| hosa insert cable | (none) | 20 | n/a |
+
+### `/brands/kondor-blue/` Kondor Blue (primary: kondor blue cables)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| kondor blue hdmi cable | (none) | 20 | n/a |
+| kondor blue coiled hdmi cable | (none) | 20 | n/a |
+| kondor blue d-tap | (none) | 20 | n/a |
+| kondor blue usb c cable | (none) | 20 | n/a |
+| kondor blue sdi cable | (none) | 20 | n/a |
+| kondor blue xlr cable | (none) | 20 | n/a |
+| kondor blue cage | (none) | 20 | n/a |
+
+### `/brands/shure/` Shure (primary: shure microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| shure sm58s mic | T | 1,900 | 17 |
+| shure sm7db | IT | 720 | 21 |
+| shure sm58 microphone | IT | 590 | 25 |
+| shure wireless microphone | IT | 480 | 21 |
+| shure wireless mic | T | 320 | 7 |
+| shure headphones | T | 260 | 18 |
+
+### `/brands/taylor/` Taylor (primary: taylor guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| taylor acoustic guitar | IT | 320 | 19 |
+| taylor gs mini acoustic | C | 320 | 11 |
+| taylor gs mini-e mahogany | (none) | 50 | n/a |
+| taylor acoustic electric guitar | C | 70 | 12 |
+| taylor 214ce plus | (none) | 50 | n/a |
+| taylor classical guitar | C | 50 | 10 |
+
+### `/brands/hollyland/` Hollyland (primary: hollyland solidcom)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hollyland lark a1 | IC | 260 | 14 |
+| hollyland mics | C | 90 | 11 |
+| hollyland lark m2 wireless microphone | IC | 140 | 20 |
+| hollyland lyra | IC | 90 | 16 |
+| hollyland astra p1 | NT | 70 | 14 |
+| hollyland mars 4k | (none) | 40 | n/a |
+| hollyland headset | (none) | 40 | n/a |
+
+### `/brands/aputure/` Aputure (primary: aputure lighting)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| aputure mc | IT | 140 | 17 |
+| aputure 60x | IC | 90 | 17 |
+| aputure 1200x | T | 90 | 20 |
+| aputure amaran | C | 90 | 17 |
+| aputure storm 400x | C | 90 | 11 |
+| aputure storm 80c | C | 90 | 11 |
+| aputure light dome | (none) | 30 | n/a |
+| aputure lantern | (none) | 30 | n/a |
+
+### `/brands/meinl/` Meinl (primary: meinl cymbals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| meinl cymbal | NC | 140 | 16 |
+| meinl crash cymbal | (none) | 20 | n/a |
+| meinl hi hat cymbals | (none) | 30 | n/a |
+| meinl byzance | (none) | 40 | n/a |
+| meinl australia | (none) | 20 | n/a |
+
+### `/brands/martin/` Martin (primary: martin guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| martin acoustic guitar | C | 590 | 10 |
+| martin x series | IC | 90 | 9 |
+| martin guitar road series | IT | 70 | 7 |
+| martin dreadnought junior guitar | IC | 70 | 13 |
+| martin lx1 travel guitar | (none) | 40 | n/a |
+| martin travel guitar | (none) | 30 | n/a |
+
+### `/brands/nanlite/` NanLite (primary: nanlite forza)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| nanlite forza 60b | (none) | 50 | n/a |
+| nanlite forza 500 | (none) | 40 | n/a |
+| nanlite pavotube ii 30x | (none) | 40 | n/a |
+| nanlite pavotube ii 6c | (none) | 30 | n/a |
+| nanlite pavoslim | (none) | 30 | n/a |
+| nanlite fs-300b | (none) | 30 | n/a |
+| nanlite 120 softbox | (none) | 20 | n/a |
+| nanlite australia | (none) | 20 | n/a |
+
+### `/brands/dw/` DW (primary: dw drums)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dw drum kit | IT | 170 | 16 |
+| dw collectors series | C | 110 | 12 |
+| dw design series | C | 50 | 6 |
+| dw 5000 double pedal | C | 70 | 31 |
+| dw 9000 double pedal | C | 90 | 17 |
+| dw drums australia | NC | 90 | 13 |
+
+### `/brands/fender/` Fender (primary: fender guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fender stratocaster | T | 5,400 | 28 |
+| fender acoustic guitar | T | 1,000 | 22 |
+| fender electric guitar | NC | 1,000 | 24 |
+| fender precision bass | C | 1,300 | 20 |
+| fender amps | IT | 880 | 21 |
+| fender amp | T | 720 | 21 |
+| fender blues junior | T | 720 | 9 |
+| fender bass | T | 720 | 10 |
+
+### `/brands/marshall/` Marshall (primary: marshall amplifiers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| marshall amps | T | 1,000 | 20 |
+| marshall jcm 800 | IC | 320 | 17 |
+| marshall guitar amp | T | 140 | 9 |
+| marshall dsl 40c | (none) | 50 | n/a |
+| marshall origin 20c | (none) | 30 | n/a |
+| marshall studio vintage sv20c | (none) | 30 | n/a |
+
+### `/brands/pelican/` Pelican (primary: pelican cases)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pelican 1510 case | T | 210 | 8 |
+| pelican air case | C | 210 | 14 |
+| pelican hard case | T | 210 | 17 |
+| pelican camera case | IT | 170 | 12 |
+| pelican case with wheels | IT | 70 | 28 |
+| pelican 1450 | C | 70 | 6 |
+| pelican box | C | 390 | 7 |
+
+### `/brands/mxr/` MXR (primary: mxr pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mxr carbon copy | IC | 320 | 10 |
+| mxr delay pedal | IC | 320 | 17 |
+| mxr analog chorus | IT | 90 | 11 |
+| mxr ten band eq | IT | 170 | 12 |
+| mxr phase 90 pedal | (none) | 50 | n/a |
+| mxr guitar effects | C | 110 | 8 |
+| mxr reverb | IT | 70 | 21 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -2443,26 +2685,26 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Korg | korg synth | IT | 170 | 21 |
 | Brand: Manfrotto | manfrotto tripod | IT | 1300 | 19 |
 | Brand: Remo | remo drum heads | NC | 140 | 12 |
-| Brand: Paiste | paiste cymbal pack | C | 70 | 18 |
-| Brand: Pearl Drums | drum pearl drums | T | 390 | 28 |
+| Brand: Paiste | paiste cymbals | N | 210 | 16 |
+| Brand: Pearl Drums | pearl drum kit | C | 590 | 24 |
 | Brand: Audio Technica | audio technica microphone | T | 390 | 30 |
-| Brand: Blackstar | blackstar mini amp | IC | 70 | 19 |
-| Brand: Sigma | sigma lenses | IT | 1000 | 28 |
-| Brand: Zoom | canon zoom lens | IT | 390 | 30 |
+| Brand: Blackstar | blackstar amps | N | 480 | 27 |
+| Brand: Sigma | sigma guitars | N | 390 | 19 |
+| Brand: Zoom | zoom recorder | C | 590 | 16 |
 | Brand: Hosa | hosa cables | (none) | 40 | n/a |
-| Brand: Kondor Blue | kondor blue battery plate | (none) | 20 | n/a |
-| Brand: Shure | shure sm58s mic | T | 1900 | 17 |
+| Brand: Kondor Blue | kondor blue cables | (none) | 20 | n/a |
+| Brand: Shure | shure microphone | IT | 1600 | 19 |
 | Brand: Taylor | taylor guitars | N | 1300 | 22 |
-| Brand: Hollyland | microphone hollyland | T | 50 | 24 |
+| Brand: Hollyland | hollyland solidcom | T | 210 | 15 |
 | Brand: Aputure | aputure lighting | NC | 70 | 28 |
-| Brand: Meinl | meinl cajon drum | C | 140 | 16 |
-| Brand: Martin | the martin guitar | NT | 1000 | 31 |
-| Brand: NanLite | nanlite 120 softbox | (none) | 20 | n/a |
-| Brand: DW | dw drum kit | IT | 170 | 16 |
-| Brand: Fender | fender tele guitars | T | 2400 | 25 |
-| Brand: Marshall | marshall speaker | T | 8100 | 26 |
-| Brand: Pelican | pelican products case | IT | 1900 | 23 |
-| Brand: MXR | mxr delay pedal | IC | 320 | 17 |
+| Brand: Meinl | meinl cymbals | N | 210 | 27 |
+| Brand: Martin | martin guitars | IC | 1300 | 25 |
+| Brand: NanLite | nanlite forza | (none) | 30 | n/a |
+| Brand: DW | dw drums | N | 590 | 23 |
+| Brand: Fender | fender guitars | N | 1600 | 29 |
+| Brand: Marshall | marshall amplifiers | NT | 720 | 17 |
+| Brand: Pelican | pelican cases | NT | 1300 | 26 |
+| Brand: MXR | mxr pedals | C | 140 | 29 |
 | Brand: Vox | vox ac10 amplifier | IT | 210 | 10 |
 | Brand: Logitech | logitech keyboard | IT | 6600 | 26 |
 | Brand: Orange | orange | I | 40500 | 33 |

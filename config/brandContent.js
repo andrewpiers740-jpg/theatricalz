@@ -581,4 +581,584 @@ export const BRAND_CONTENT = {
       { q: 'Do Remo drum heads fit any brand of drum?', a: 'They fit most modern kits with standard sizes. Some vintage drums have unusual measurements, so measure first or ask us.' },
     ],
   },
+
+  paiste: {
+    title: 'Paiste Cymbals: Packs, Crashes & Rides',
+    description: 'Shop Paiste cymbals from PST3 packs to 2002, 900 Series, Masters and Signature. Genuine Australian stock with local warranty. AUD prices inc. GST.',
+    h1: 'Paiste Cymbals, Packs & Gongs',
+    intro: 'Choose Paiste cymbals one at a time, or start with a matched pack. The range covers hi-hats, crashes, rides, splashes, chinas and two deco gongs.',
+    sections: [
+      {
+        heading: 'Which Paiste cymbals should you buy first?',
+        paragraphs: [
+          'Start with a pack if you own no cymbals. A Paiste cymbal pack gives you hi-hats, a crash and a ride made to work together, usually for less thought and effort than choosing singles. If you already have a set, replace the cymbal you hit most often first.',
+          'The [PST3 Universal pack](/shop/drums-percussion/paiste-pst3-universal-cymbal-pack-14-16-20/) suits a first kit. A Paiste PST7 set such as the [Light / Session pack](/shop/drums-percussion/paiste-pst7-light-session-cymbal-pack-14-16-20/) is a step up for rehearsal and recording. Compare every Paiste cymbal set in [Cymbal Packs](/shop/drums-percussion/cymbal-packs/).',
+        ],
+      },
+      {
+        heading: 'How do the Paiste ranges differ?',
+        paragraphs: [
+          'They differ mainly in brightness, volume and how much detail you hear. The 900 Series and Paiste 2002 lines are strong choices for louder music. Masters and Formula 602 models lean towards a darker or more delicate response. Signature sits between them, with many weights to compare.',
+          'A Paiste 900 Series crash, such as the [17-inch Heavy Crash](/shop/drums-percussion/paiste-17in-900-series-heavy-crash-cymbal/), cuts through guitars. The [2002 Power Crash](/shop/drums-percussion/paiste-18in-2002-power-crash/) is another loud option. See all [Paiste crash cymbals](/shop/drums-percussion/crash-cymbals/), [Paiste ride cymbals](/shop/drums-percussion/ride-cymbals/) and [Paiste hi hat cymbals](/shop/drums-percussion/hi-hat-cymbals/) beside other brands.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Paiste cymbals good for beginners?', a: 'Yes. The PST3 and PST5 packs are the simplest place to begin, because the sizes are already matched.' },
+      { q: 'What sizes come in a Universal pack?', a: 'The PST3, PST5 and PST7 Universal sets use 14-inch hi-hats, a 16-inch crash and a 20-inch ride. Smaller packs contain fewer cymbals.' },
+      { q: 'Should I choose a thin or heavy crash?', a: 'Thin crashes open quickly and suit lower volumes. Heavy crashes are louder and need a harder hit to speak.' },
+      { q: 'How should I look after my cymbals?', a: 'Use felts and sleeves on every stand, leave the wing nut slightly loose, and wipe off fingerprints after playing.' },
+    ],
+  },
+
+  'pearl-drums': {
+    title: 'Pearl Drum Kit, Snare & Pedal Shop',
+    description: 'Shop a Pearl drum kit, snare, double pedal, throne or stand. Roadshow to Masters Maple, genuine Australian stock. AUD prices inc. GST.',
+    h1: 'Pearl Drum Kits, Snares, Pedals & Hardware',
+    intro: 'Find a Pearl drum kit for a first lesson or a professional stage, then add the snare, pedal, throne and stands to finish it.',
+    sections: [
+      {
+        heading: 'Which Pearl drum kit is right for you?',
+        paragraphs: [
+          'Choose by what you already own. A beginner needs a complete set with cymbals, stands and a pedal. An experienced player usually has those parts and only needs shells. Room size matters too, because a smaller bass drum is easier to fit, move and control at home.',
+          'The Roadshow [22-inch Fusion Plus](/shop/drums-percussion/pearl-roadshow-22in-fusion-plus-drum-kit-w-cymbals-and-hardware-black/) is a complete Pearl drum set. The Pearl Midtown [4-piece](/shop/drums-percussion/pearl-midtown-4pc-drum-kit-w-hardware-pure-white/) is compact and includes hardware. The [Pearl Decade Maple drum kit](/shop/drums-percussion/pearl-decade-maple-5pc-fusion-drum-kit-shell-pack-gloss-deep-red-burst/) and Pearl [Masters Maple](/shop/drums-percussion/pearl-masters-maple-4-piece-shell-pack-kobalt-blue-fade-metallic/) are shell packs.',
+        ],
+      },
+      {
+        heading: 'Which Pearl snare and pedal should you add?',
+        paragraphs: [
+          'Match the snare to the sound you want and the pedal to how you play. Wood shells are usually warmer, while steel and brass are brighter and louder. A single pedal suits most styles. A double pedal lets both feet play the same bass drum, which many metal players need.',
+          'For a Pearl snare drum with a clear metal sound, compare the [Primal Collective Steel](/shop/drums-percussion/pearl-primal-collective-14x5-5-steel-snare-drum/). The [Demonator P-932](/shop/drums-percussion/pearl-demonator-double-bass-drum-pedal-p-932/) is a simple Pearl double kick pedal. A Pearl Eliminator double pedal such as the [Mono Pro](/shop/drums-percussion/pearl-p-2502cx-eliminator-mono-pro-double-bass-drum-pedal/) gives you more to adjust.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Pearl drum kit come with cymbals?', a: 'Roadshow kits do. Shell packs do not, and they also leave out stands and pedals. Read the contents on each listing.' },
+      { q: 'Is there a kit for children?', a: 'Yes. The [Roadshow Junior](/shop/drums-percussion/pearl-roadshow-junior-drum-kit-w-cymbals-jet-black/) is a smaller set with cymbals, sized for younger players.' },
+      { q: 'Do you sell left-footed double pedals?', a: 'Yes. Left-footed versions of the Demonator and Eliminator Redline are listed in [Drum Pedals](/shop/drums-percussion/drum-pedals/).' },
+      { q: 'Can I pay for a kit in instalments?', a: 'Pay in 4 is available on products from $400 AUD with no interest, subject to eligibility checks. See [financing](/financing/).' },
+    ],
+  },
+
+  'audio-technica': {
+    title: 'Audio Technica Microphone & Turntable Shop',
+    description: 'Shop an Audio Technica microphone, M50x headphones or a turntable. Genuine Australian stock with local warranty and AUD prices inc. GST.',
+    h1: 'Audio Technica Microphones, Headphones & Turntables',
+    intro: 'Pick an Audio Technica microphone for a voice or instrument, headphones for monitoring, or a turntable for your records. All three ranges are here.',
+    sections: [
+      {
+        heading: 'Which Audio Technica microphone should you choose?',
+        paragraphs: [
+          'Choose by your room and how you will connect it. A condenser captures more detail and suits a quiet space. A dynamic model picks up less of an untreated room. USB plugs straight into a computer, while XLR needs an interface or mixer but gives you more room to upgrade.',
+          'The [Audio-Technica AT2020](/shop/streaming-podcasting/audio-technica-at2020-cardioid-condenser-microphone-black/) is a popular first condenser, and it needs phantom power. The [AT2020USB-X](/shop/streaming-podcasting/audio-technica-at2020usb-x-usb-microphone/) works without an interface. For speech in a normal room, try the dynamic [AT2040](/shop/streaming-podcasting/audio-technica-at2040-hypercardioid-dynamic-podcast-microphone/).',
+        ],
+      },
+      {
+        heading: 'Which headphones and turntables are worth comparing?',
+        paragraphs: [
+          'For headphones, decide between closed and open backs. Closed designs keep sound out of a microphone while you record. Open designs feel more spacious but leak. For turntables, decide between automatic play, which is simplest, and manual play, which gives you more control over the arm and cartridge.',
+          'Popular closed Audio Technica headphones include the [Audio Technica ATH-M50x](/shop/music-audio/audio-technica-m50x-studio-headphones-black/) and the lower-cost [M20x](/shop/music-audio/audio-technica-m20x-studio-headphones-black/). The automatic [LP60X](/shop/dj-live-sound/audio-technica-lp60x-fully-automatic-belt-drive-stereo-turntable-black/) is an easy Audio Technica record player to live with. The direct-drive [LP120X](/shop/dj-live-sound/audio-technica-lp120xusb-direct-drive-turntable-w-usb-black/) is an Audio-Technica turntable with USB for copying records to a computer.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does an Audio Technica microphone need phantom power?', a: 'XLR condensers such as the AT2020 do. Dynamic and USB models do not. Most audio interfaces have a phantom power switch, often marked 48V.' },
+      { q: 'Can I replace an Audio Technica stylus myself?', a: 'On many cartridges, yes. The [VMN95E](/shop/dj-live-sound/audio-technica-vmn95e-stylus/) fits VM95 Series cartridges. Check your cartridge model before ordering.' },
+      { q: 'Do these turntables need a phono preamp?', a: 'Some have one built in, so they can connect to powered speakers. Others need a phono input. Ask us if you are unsure about a model.' },
+      { q: 'Are the M50x headphones wireless?', a: 'The standard M50x is wired. The [M50x BT2](/shop/music-audio/audio-technica-m50x-bt2-wireless-over-ear-headphones/) adds Bluetooth.' },
+    ],
+  },
+
+  blackstar: {
+    title: 'Blackstar Amps: Shop Guitar & Bass Amps',
+    description: 'Shop Blackstar amps from the FLY 3 mini to HT valve combos, heads, cabs and Unity bass amps. Genuine Australian stock. AUD prices inc. GST.',
+    h1: 'Blackstar Amps for Guitar & Bass',
+    intro: 'Compare Blackstar amps for a desk, bedroom, rehearsal room or stage. The range runs from battery-powered minis to 100-watt heads.',
+    sections: [
+      {
+        heading: 'Which Blackstar amps suit home practice?',
+        paragraphs: [
+          'Choose a small digital or battery model for home. These sound good at low volume, take headphones and often include effects, so you need fewer pedals. A valve amp can work at home too, but it tends to sound its best louder, and that may not suit your neighbours.',
+          'The [Blackstar FLY 3](/shop/amps-effects/blackstar-fly-3-mini-guitar-amp/) is a Blackstar mini amp that runs on batteries. The [Blackstar Beam Mini](/shop/amps-effects/blackstar-beam-mini-portable-mini-guitar-amp-w-bluetooth/) adds Bluetooth. For one amp that covers many sounds, look at the [ID:CORE 10](/shop/amps-effects/blackstar-id-core-10-v4-stereo-guitar-amp/).',
+        ],
+      },
+      {
+        heading: 'What should you use for rehearsal and stage?',
+        paragraphs: [
+          'Use enough clean volume to keep up with your drummer. A 40 or 50-watt valve combo is plenty for many small venues, especially with a microphone in front of it. If you use a modeller, a powered speaker or a compact pedal-style amplifier may be easier to carry.',
+          'The [HT Club 40](/shop/amps-effects/blackstar-ht-club-40-1x12-mkiii-guitar-amp-combo/) is a valve combo. The [Blackstar IDX](/shop/amps-effects/blackstar-idx-50-1x12-50w-digital-guitar-amp/) 50 is digital, and the [Blackstar IDX Floor 1](/shop/amps-effects/blackstar-idx-floor-1-multi-fx-unit/) puts effects at your feet. A [Blackstar Amped 1](/shop/amps-effects/blackstar-amped-1-100w-guitar-pedal-amplifier/) fits on a pedalboard. For modellers, compare the [Blackstar FRFR](/shop/amps-effects/blackstar-artist-frfr-standard-powered-cab-50w/) powered cab.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Blackstar amps valve or digital?', a: 'Both. HT, St. James and Series One models use valves. ID:CORE, IDX and Silverline models are digital. Try to compare both types at the volume you will really use.' },
+      { q: 'Is there a Blackstar bass amp?', a: 'Yes. The Unity range includes combos from 30 to 500 watts, such as the [Unity 30](/shop/amps-effects/blackstar-unity-30w-1x8in-bass-combo-u-30/), plus a separate head and cabinets.' },
+      { q: 'Does an amp head work without a cabinet?', a: 'You need a speaker cabinet that matches its impedance. Never run a valve head without a suitable load connected.' },
+      { q: 'Is delivery free?', a: 'Orders over $500 ship free within Australia. See [shipping](/shipping/) for smaller and heavier items.' },
+    ],
+  },
+
+  sigma: {
+    title: 'Sigma Guitars & Lenses: Shop Online',
+    description: 'Shop Sigma guitars, from dreadnoughts to travel models, plus Sigma Art, Sports and cine lenses. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'Sigma Guitars & Sigma Lenses',
+    intro: 'This page covers two separate makers that share a name: Sigma guitars for acoustic players, and Sigma lenses for photographers and film crews.',
+    sections: [
+      {
+        heading: 'Which Sigma guitars should you compare?',
+        paragraphs: [
+          'Start with body shape, because it changes both comfort and volume. A dreadnought is full and loud, which suits strumming. A 000 or OM body is smaller and more even, which many fingerpickers prefer. Then decide whether you need a pickup for stage use or a solid top for tone.',
+          'The [DM-1](/shop/guitars-basses/sigma-dm-1-1-series-dreadnought-acoustic-guitar/) is a simple Sigma acoustic guitar in the dreadnought shape. The [000ME](/shop/guitars-basses/sigma-000me-se-series-acoustic-electric-guitar/) has a smaller body and a pickup. For trips, look at the [TM-12](/shop/guitars-basses/sigma-tm-12-travel-guitar-w-bag/) with its bag. See more in [Acoustic Guitars](/shop/guitars-basses/acoustic-guitars/).',
+        ],
+      },
+      {
+        heading: 'Which Sigma lenses fit your camera?',
+        paragraphs: [
+          'Match the mount first, then the sensor size. The lenses here are mainly for Sony E and Leica L mounts, and one cannot be swapped for the other. DG lenses cover full-frame sensors. DC lenses are made for smaller APS-C sensors and will crop the image on full frame.',
+          'Popular Sigma lenses for Sony include the compact [Sigma 18-50mm](/shop/photography/sigma-18-50mm-f-2-8-dc-dn-contemporary-lens-for-sony-e-mount/) f/2.8 for APS-C and the [Sigma 150-600mm](/shop/photography/sigma-150-600mm-f-5-6-3-dg-dn-os-sports-lens-for-sony-e/) for wildlife and sport. Among the Art primes, a [Sigma 35mm 1.4](/shop/photography/sigma-35mm-f-1-4-dg-dn-art-lens-for-sony-e-mount/) suits people in their surroundings, and the [Sigma 85mm 1.4](/shop/photography/sigma-85mm-f-1-4-dg-dn-art-lens-for-sony-e/) suits portraits.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Sigma guitars and Sigma lenses made by the same company?', a: 'No. They are separate businesses with the same name. We list both here because they share a brand name, so check the product type before you order.' },
+      { q: 'Do any of the guitars suit left-handed players?', a: 'Yes. The [000MEL](/shop/guitars-basses/sigma-000mel-se-series-acoustic-electric-guitar-left-handed/) is a left-handed acoustic electric.' },
+      { q: 'Will an L-mount lens fit a Sony camera?', a: 'No. Order the Sony E version. Contact us if you are not sure which mount your camera uses.' },
+      { q: 'Do you have cinema lenses?', a: 'Yes. T1.5 primes and T2 zooms are in [Cinema Lenses](/shop/video/cinema-lenses/).' },
+    ],
+  },
+
+  zoom: {
+    title: 'Zoom Recorder, Mixer & Effects Shop',
+    description: 'Shop a Zoom recorder for film, music or podcasts, plus LiveTrak mixers and multi-effects pedals. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'Zoom Recorders, LiveTrak Mixers & Effects',
+    intro: 'Choose a Zoom recorder for interviews, film sound, rehearsals or podcasts. You will also find LiveTrak mixers, interfaces and guitar effects here.',
+    sections: [
+      {
+        heading: 'Which Zoom recorder do you need?',
+        paragraphs: [
+          'Count the microphones you want to connect. A small two-track model is enough for notes, practice or one voice. Choose more XLR inputs for several people or a film set. If levels change suddenly, 32-bit float recording is helpful, because loud peaks can usually be recovered later.',
+          'The [H1essential](/shop/music-audio/zoom-h1essential-handy-recorder-fxr001e/) is the pocket option. The [Zoom H5 Handy Recorder](/shop/music-audio/zoom-h5-handy-portable-recorder/) takes swappable microphone capsules. In the Zoom H6 family, compare the [H6essential](/shop/music-audio/zoom-h6essential-6-track-32-bit-float-portable-audio-recorder/) and H6studio. For location sound, the [Zoom F6](/shop/music-audio/zoom-f6-multitrack-field-recorder/) is a compact field unit.',
+        ],
+      },
+      {
+        heading: 'What else does Zoom make for musicians and podcasters?',
+        paragraphs: [
+          'Zoom makes mixers that record, podcast consoles and guitar effects. A recording mixer saves each channel as its own track, so you can rebalance a show later. A podcast unit adds headphone outputs and sound pads. A multi-effects pedal gives a guitarist many sounds in one box.',
+          'The [Zoom LiveTrak L6](/shop/music-audio/zoom-livetrak-l-6-portable-6-channel-digital-mixer-and-multitrack-recorder/) is a small mixer and recorder, while the larger Zoom LiveTrak [L-20](/shop/music-audio/zoom-livetrak-l-20-20-input-digital-mixer-and-multitrack-recorder/) handles a full band. The [PodTrak P4](/shop/music-audio/zoom-podtrak-p4-podcast-recorder/) is made for talk shows. For guitar, the [G1 FOUR](/shop/amps-effects/zoom-g1-four-guitar-multi-effects-pedal/) is an affordable Zoom multi effects pedal.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can a Zoom recorder work as a USB microphone?', a: 'Many models can act as a USB microphone or audio interface. Confirm support for your computer or phone before you order.' },
+      { q: 'Is a Zoom audio recorder better than a camera microphone?', a: 'Usually, because you can place it closer to the sound. You will need to sync the audio with your video while editing.' },
+      { q: 'Are memory cards included?', a: 'Do not assume so. Check what is in the box and which card size and type your model accepts.' },
+      { q: 'What does 32-bit float mean?', a: 'It is a recording format with a very wide range between quiet and loud. It reduces the need to set perfect levels, but microphone placement still matters.' },
+    ],
+  },
+
+  hosa: {
+    title: 'Hosa Cables, Adapters & Snakes Shop',
+    description: 'Shop Hosa cables, adapters, patch leads and snakes for studio and stage. Genuine Australian stock sent from Melbourne. AUD prices inc. 10% GST.',
+    h1: 'Hosa Cables, Adapters & Snakes',
+    intro: 'Find Hosa cables for microphones, instruments, synths, mixers and patch bays, plus the small adapters that solve a last-minute connection problem.',
+    sections: [
+      {
+        heading: 'Which Hosa cables do you need?',
+        paragraphs: [
+          'Look at the socket at each end, then check whether the connection is balanced. XLR and TRS plugs can carry a balanced signal, which helps reject noise over longer runs. TS and RCA plugs are unbalanced, so keep those runs short. Measure the path and allow a little slack.',
+          'Common Hosa audio cables include the [HXS-003](/shop/cables-connectors/hosa-hxs-003-pro-xlr-to-1-4-cable-3ft/) for XLR to quarter-inch TRS and the [CMS-110](/shop/cables-connectors/hosa-cms-110-3-5-mini-to-1-4-cable-3m/) for headphone-size sockets. The [HGTR-015](/shop/cables-connectors/hosa-hgtr-015-pro-guitar-cable-15ft/) is a Hosa guitar cable with REAN jacks, and the [MID-305BK](/shop/cables-connectors/hosa-mid-305bk-midi-cable-5ft-black/) is a standard five-pin Hosa MIDI cable.',
+        ],
+      },
+      {
+        heading: 'When should you use a snake or patch cables?',
+        paragraphs: [
+          'Use a snake when several signals travel the same path. It keeps eight channels in one tidy bundle instead of eight loose leads. Use short patch cables between units in a rack or patch bay, where long leads would tangle. Label both ends before you install anything.',
+          'The [CSS-803](/shop/cables-connectors/hosa-css-803-1-4-snake-cable-3m/) is an eight-channel Hosa cable snake with TRS plugs. [CSS-830](/shop/cables-connectors/hosa-css-830-1-4-patch-cables-1ft-8pk/) is a pack of eight Hosa balanced patch cables. To connect a compressor through one mixer socket, use a Hosa insert cable such as the [STP-202](/shop/cables-connectors/hosa-stp-202-1-4-insert-cable-2m/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Hosa cables balanced?', a: 'Some are. XLR and TRS versions can be balanced when both devices support it. TS and RCA versions are not.' },
+      { q: 'Which Hosa adapters are useful to keep in a kit?', a: 'A [headphone adapter](/shop/cables-connectors/hosa-ghp-105-3-5mm-trs-to-1-4-trs-headphone-plug-adaptor/), an XLR to TRS adapter and a 3.5mm coupler solve many common problems.' },
+      { q: 'What is the difference between TS and TRS?', a: 'TS has two contacts and carries one unbalanced signal. TRS has three, so it can carry balanced mono, stereo or an insert send and return.' },
+      { q: 'How much is delivery?', a: 'Orders under $500 have a $15 freight charge within Australia. Orders over $500 ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  'kondor-blue': {
+    title: 'Kondor Blue Cables: HDMI, SDI & D-Tap',
+    description: 'Shop Kondor Blue cables for camera rigs: coiled HDMI, SDI, D-Tap, USB-C and mini XLR, plus handles and a cage. AUD prices inc. 10% GST.',
+    h1: 'Kondor Blue Cables & Camera Accessories',
+    intro: 'Tidy up your rig with Kondor Blue cables made for camera work, including short, coiled and right-angle versions in several colours.',
+    sections: [
+      {
+        heading: 'Which Kondor Blue cables does your rig need?',
+        paragraphs: [
+          'List every link in your rig: picture, power, sound and data. Then check the exact socket on each device, because full, mini and micro HDMI look similar. Short or coiled leads keep weight close to the camera. Right-angle plugs stick out less, so they are less likely to be knocked.',
+          'A Kondor Blue coiled HDMI cable such as the [30–60cm Raven Black](/shop/cables-connectors/kondor-blue-coiled-hdmi-cable-black-30-5-to-61cm/) stretches when a monitor moves. For a fixed run, choose a straight Kondor Blue HDMI cable like the [45cm red](/shop/cables-connectors/kondor-blue-ultra-high-speed-hdmi-cable-45cm-red/). Compare more in [Video Cables](/shop/cables-connectors/video-cables/).',
+        ],
+      },
+      {
+        heading: 'How do you power and connect accessories?',
+        paragraphs: [
+          'Use one large battery where you can, then split its power to each device. D-Tap outputs are common on V-mount and Gold Mount batteries. Check the voltage and current each accessory accepts before you connect it, because a plug that fits is not always a safe match.',
+          'The [D-Tap splitter hub](/shop/cables-connectors/kondor-blue-male-d-tap-to-4-port-female-d-tap-splitter-hub-with-voltmeter-40cm/) turns one Kondor Blue D-Tap lead into four outputs. A [Kondor Blue USB C cable](/shop/cables-connectors/kondor-blue-usb-c-to-usb-c-high-speed-cable-for-ssd-recording-right-angle-30cm/) can link a camera to an SSD. For sound, a Kondor Blue XLR cable with a [mini XLR plug](/shop/cables-connectors/kondor-blue-mini-xlr-to-xlr-for-blackmagic-pocket-4k-6k-camera-blue-40cm/) suits Blackmagic Pocket cameras.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Kondor Blue cables suitable for 4K?', a: 'Many are, but the rating depends on the lead. Match the HDMI or SDI version to your resolution and frame rate.' },
+      { q: 'Which Kondor Blue SDI cable handles 4K60?', a: 'Choose a [12G-SDI version](/shop/cables-connectors/kondor-blue-12g-sdi-cable-for-4k60-camera-monitors-and-transmitters-right-angle-56cm/). The 3G and 6G types are for lower data rates.' },
+      { q: 'Do you stock a Kondor Blue cage?', a: 'Yes. The [full cage](/shop/video/kondor-blue-canon-r5-r6-full-cage/) is made for the Canon R5, R6 and R.' },
+      { q: 'How long is a coiled lead?', a: 'Most product names give two figures. The first is the relaxed length and the second is the maximum stretch.' },
+    ],
+  },
+
+  shure: {
+    title: 'Shure Microphone, Wireless & In-Ear Shop',
+    description: 'Shop a Shure microphone for stage, studio or podcast, plus wireless systems, in-ear monitors and headphones. Genuine stock, AUD prices inc. GST.',
+    h1: 'Shure Microphones, Wireless Systems & In-Ears',
+    intro: 'Choose a Shure microphone for singing, speech, instruments or streaming, then add the wireless system or in-ear monitors your setup needs.',
+    sections: [
+      {
+        heading: 'Which Shure microphone is best for your voice?',
+        paragraphs: [
+          'For live singing, start with a handheld dynamic model, because it handles volume and rejects sound from the sides. For podcasts and broadcast, use a dynamic model on an arm, close to your mouth. For detailed studio vocals in a treated room, compare a condenser instead.',
+          'The [Shure SM58 microphone](/shop/streaming-podcasting/shure-sm58-cardioid-dynamic-microphone/) is a familiar sight on stages. The [Shure SM58S mic](/shop/streaming-podcasting/shure-sm58s-vocal-microphone-with-on-off-switch/) adds an on/off switch. The [Shure SM7dB](/shop/streaming-podcasting/shure-sm7db-vocal-microphone-with-built-in-preamp/) has a built-in preamp, which helps if your interface has little gain. The [MV7+](/shop/music-audio/shure-mv7-podcast-xlr-usb-microphone-black/) connects by USB or XLR.',
+        ],
+      },
+      {
+        heading: 'How do you choose a Shure wireless system?',
+        paragraphs: [
+          'Decide what each person will wear or hold, then count the channels. Handheld suits singers and hosts. A lavalier or headset leaves the hands free. Check the frequency band against current Australian rules and other equipment at the venue before you buy, especially if you plan to add channels.',
+          'The [BLX24 with SM58](/shop/music-audio/shure-blx24-handheld-wireless-system-with-sm58-mic-k14-614-638-mhz/) is a straightforward Shure wireless microphone set. The [GLXD24R+](/shop/music-audio/shure-glxd24r-dual-band-wireless-vocal-rack-system-with-sm58-microphone/) is a rack-mounted digital Shure wireless mic that works in the 2.4 and 5.8 GHz bands. See others in [Wireless Systems](/shop/music-audio/wireless-systems/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Shure microphone need phantom power?', a: 'The SM58 and SM7B do not. The SM7dB needs it to run the built-in preamp, and condenser models need it too. Wireless and USB models do not.' },
+      { q: 'What is the difference between the SM7B and SM7dB?', a: 'The SM7dB adds a preamp inside the body, with a bypass. The SM7B needs more gain from your interface or mixer.' },
+      { q: 'Which Shure headphones are for mixing?', a: 'The closed-back [SRH840A](/shop/music-audio/shure-srh840a-professional-studio-headphones/) and [SRH440A](/shop/music-audio/shure-srh440a-professional-studio-headphones/) are both studio models.' },
+      { q: 'Do you sell in-ear monitors?', a: 'Yes. The [SE215](/shop/dj-live-sound/shure-se215-sound-isolating-earphones-clear-shrse215-cl/) is a common starting point. The PSM300 is a wireless stage system.' },
+    ],
+  },
+
+  taylor: {
+    title: 'Taylor Guitars: Shop Acoustic & GS Mini',
+    description: 'Shop Taylor guitars: GS Mini, Baby Taylor, Academy, 200 Series and Next Generation models. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'Taylor Guitars: Acoustic & Acoustic Electric',
+    intro: 'Compare Taylor guitars by size, wood and electronics, from travel-friendly minis to full-size models with solid wood and a case.',
+    sections: [
+      {
+        heading: 'Which Taylor guitars suit a first purchase?',
+        paragraphs: [
+          'Begin with size and comfort. A smaller body is easier to hold and carry, while a full-size guitar gives more volume and bass. Then decide whether you need a pickup. If you may play on stage, choose a model with electronics now, because adding them later costs extra.',
+          'The Taylor GS Mini acoustic is a favourite small guitar. Compare the [Sapele](/shop/guitars-basses/taylor-gs-mini-sapele-acoustic-guitar-w-hard-bag-sapele/) version with the [Taylor GS Mini-e Mahogany](/shop/guitars-basses/taylor-gs-mini-e-mahogany-acoustic-electric-guitar-w-hard-bag/), which has a pickup. For a full-size Taylor acoustic guitar, start with the [Academy 10E](/shop/guitars-basses/taylor-academy-10e-acoustic-electric-guitar-w-bag/).',
+        ],
+      },
+      {
+        heading: 'What do the model numbers mean?',
+        paragraphs: [
+          'The number and letters describe the guitar. The first digit usually shows the series, and the last digit points to the body shape. The letter C means a cutaway for reaching high frets. The letter E means electronics, so you can plug into an amplifier or PA.',
+          'The [Taylor 214ce Plus](/shop/guitars-basses/taylor-214ce-plus-acoustic-electric-guitar-w-aerocase-natural/), for example, is a cutaway Taylor acoustic electric guitar from the 200 Series. The [Next Generation 314ce](/shop/guitars-basses/taylor-next-generation-314ce-acoustic-electric-guitar/) is a step up. If you want nylon strings, the [Taylor Academy 12E-N](/shop/guitars-basses/taylor-academy-12e-n-nylon-electric-guitar-w-bag/) is a modern take on a classical guitar.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Taylor guitars come with a case?', a: 'Most listings include a gig bag, hard bag, AeroCase or case. The type depends on the model, so check the product name.' },
+      { q: 'Is the GS Mini only for children?', a: 'No. Adults use it for travel, couch playing and stage work. The Baby Taylor is smaller again.' },
+      { q: 'Is there a Taylor classical guitar?', a: 'Not in the traditional sense, but three nylon-string models are listed. They have pickups and narrower necks than many classical guitars.' },
+      { q: 'How should I store a solid-wood guitar?', a: 'Keep it in its case, away from heat and direct sun. Avoid very dry or damp rooms, and use a humidity pack if needed.' },
+    ],
+  },
+
+  hollyland: {
+    title: 'Hollyland Solidcom, Lark & Pyro Shop',
+    description: 'Shop Hollyland Solidcom intercoms, Lark wireless mics and Pyro video links. Genuine Australian stock with local warranty. AUD prices inc. GST.',
+    h1: 'Hollyland Solidcom Intercoms, Lark Mics & Video',
+    intro: 'Keep a crew talking with a Hollyland Solidcom headset system, record clear speech with a Lark kit, or send pictures to a monitor without a cable.',
+    sections: [
+      {
+        heading: 'Which Hollyland Solidcom system should you choose?',
+        paragraphs: [
+          'Count the people who need to talk, then add a spare if you can. The number and S in each name show how many headsets are included. The SE models are the simpler choice for small teams. The C1 Pro adds stronger noise cancelling for loud venues.',
+          'Compare the [SE Pro 2S](/shop/radio-security/hollyland-solidcom-se-pro-2s-2-person-full-duplex-single-ear-headset-intercom-sy/) for two people with the [C1 Pro-4S](/shop/radio-security/hollyland-solidcom-c1-pro-4s-full-duplex-enc-wireless-intercom-system-with-4-hea/) for four. Every Hollyland headset in these kits is full duplex, so people can speak at the same time. See them all in [Crew Intercom](/shop/radio-security/crew-intercom/).',
+        ],
+      },
+      {
+        heading: 'What else should creators and crews look at?',
+        paragraphs: [
+          'Look at Lark for sound and Pyro or Mars for picture. A Lark kit clips to the speaker and sends audio to a camera, phone or computer. A Pyro or Mars set sends HDMI or SDI video to a monitor, so a director or client can watch from elsewhere.',
+          'Popular Hollyland mics include the low-cost [Hollyland Lark A1](/shop/mobile/hollyland-lark-a1-duo-2-person-wireless-microphone-system-with-usb-c-connector-f/). The [Hollyland Lark M2 wireless microphone](/shop/mobile/hollyland-lark-m2-ultimate-combo-kit-suits-cameras-android-and-apple-ios/) combo suits cameras and phones. For streaming, compare the [Hollyland Lyra](/shop/streaming-podcasting/hollyland-lyra-4k-streaming-web-camera/) webcam with the [Hollyland Astra P1](/shop/streaming-podcasting/hollyland-astra-p1-uhd-4k-ndi-ptz-camera-with-30x-optical-zoom/) PTZ camera.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I add headsets to a Hollyland Solidcom kit?', a: 'Often, but there is a limit for each model, and ranges do not all mix. Check compatibility, or [contact us](/contact/) with your kit name.' },
+      { q: 'Does the Lark A1 work with an iPhone?', a: 'Choose a version with the right connector. USB-C suits newer iPhones, and the [Combo](/shop/mobile/hollyland-lark-a1-combo-2-person-wireless-microphone-system-with-usb-c-and-light/) also includes Lightning.' },
+      { q: 'What is the Hollyland Mars 4K for?', a: 'The [Mars 4K](/shop/video/hollyland-mars-4k/) sends camera video to a receiver or a compatible mobile device for monitoring.' },
+      { q: 'Will I get the full wireless range?', a: 'Quoted ranges assume a clear line of sight. Walls, crowds and other wireless gear reduce them, so test at your venue.' },
+    ],
+  },
+
+  aputure: {
+    title: 'Aputure Lighting: STORM, MC & Amaran',
+    description: 'Shop Aputure lighting: STORM and Light Storm LEDs, MC pocket lights, amaran panels, softboxes and lenses. Genuine stock, AUD prices inc. GST.',
+    h1: 'Aputure Lighting for Film, Photo & Studio',
+    intro: 'Build a set with Aputure lighting, from a pocket MC to a high-output STORM, then shape it with domes, lanterns, fresnels and spotlight lenses.',
+    sections: [
+      {
+        heading: 'Which Aputure lighting should you start with?',
+        paragraphs: [
+          'Start with one strong key light and a large softbox. That pairing covers interviews, products and portraits. Add a small colour light for the background later. Choose bi-colour if you only need warm to cool white, or full colour if you want saturated looks as well.',
+          'The [Aputure 60x](/shop/lighting-studio/aputure-light-storm-60x-bi-color-led-light/) is a compact bi-colour light. The [Aputure STORM 80c](/shop/lighting-studio/aputure-storm-80c-blair-cg-led-monolight/) adds full colour. The small [Aputure MC](/shop/lighting-studio/aputure-mc-rgbww-led-light/) hides behind props. If you are watching your budget, the Aputure amaran family is the place to look, such as the [Ace 25x](/shop/lighting-studio/aputure-amaran-ace-25x-charcoal-bi-colour-led-light-kit/).',
+        ],
+      },
+      {
+        heading: 'How much power do you need on location?',
+        paragraphs: [
+          'You need more output for daylight, large rooms and thick diffusion. Indoors, a smaller light close to the subject is often enough. Before you choose a very powerful model, check the circuit at your location, the weight your stand can hold and whether you need battery power.',
+          'The [Aputure STORM 400x](/shop/lighting-studio/aputure-storm-400x-led-light-with-v-mount/) has a V-mount option, so it can work away from mains power. The [Aputure 1200x](/shop/lighting-studio/aputure-storm-1200x-bi-colour-led-monolight/) is for bigger sets. Soften either with an [Aputure Light Dome](/shop/lighting-studio/aputure-light-dome-150-softbox/) for one direction, or an [Aputure Lantern](/shop/lighting-studio/aputure-lantern-90-softbox-90cm/) to spread light around a room.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is amaran the same as Aputure lighting?', a: 'Amaran is a sister range from the same company. It is aimed at creators who want simpler, lower-cost lights.' },
+      { q: 'What do the letters x, c and d mean?', a: 'An x usually means bi-colour, c means full colour and d means daylight only. Names can vary, so ask if you are unsure.' },
+      { q: 'Will other brands’ softboxes fit?', a: 'Many of these lights use a Bowens mount, so Bowens modifiers often fit. Small and very large models can use a different mount.' },
+      { q: 'Can I control the lights by phone?', a: 'Many models work with the Sidus Link app. Ask us to confirm a model before you order if app control is essential.' },
+    ],
+  },
+
+  meinl: {
+    title: 'Meinl Cymbals & Percussion Shop',
+    description: 'Shop Meinl cymbals including Byzance, Pure Alloy and Classics Custom, plus sticks and hand percussion. Genuine stock, AUD prices inc. GST.',
+    h1: 'Meinl Cymbals, Sticks & Percussion',
+    intro: 'Explore Meinl cymbals for jazz, rock, metal and studio work, along with drumsticks, tongue drums and hand percussion from the same maker.',
+    sections: [
+      {
+        heading: 'How do you choose between Meinl cymbals?',
+        paragraphs: [
+          'Decide how bright and how loud you want them. Brilliant finishes tend to sound brighter. Traditional, Dark and Vintage finishes are usually drier or darker. Thin models respond quickly to a light touch, while heavier ones project more. Listen to recordings of the exact size before you decide.',
+          'Meinl Byzance is the largest group here, with Brilliant, Jazz, Vintage, Dual and Traditional versions. Classics Custom Dark and Pure Alloy are worth comparing as well. If you want one Meinl cymbal to change your sound, start with the ride, because you hear it in most songs.',
+        ],
+      },
+      {
+        heading: 'Which Meinl crash, ride and hi-hats work together?',
+        paragraphs: [
+          'Keep to one series if you want an even blend, or mix finishes for contrast. A common starting set is 14-inch hi-hats, crashes around 16 and 18 inches, and a 20 or 22-inch ride. Your music and your room matter more than any fixed recipe.',
+          'For a darker set, pair the [Classics Custom Dark 16-inch crash](/shop/drums-percussion/meinl-classics-custom-dark-16in-crash/) with the matching [20-inch ride](/shop/drums-percussion/meinl-classics-custom-dark-20in-ride/) and [14-inch hi-hats](/shop/drums-percussion/meinl-classics-custom-dark-14in-hi-hats/). For jazz, a Meinl crash cymbal from the [Byzance Jazz](/shop/drums-percussion/meinl-byzance-jazz-extra-thin-16in-crash/) line opens softly. Compare Meinl hi hat cymbals with other brands in [Hi-Hat Cymbals](/shop/drums-percussion/hi-hat-cymbals/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Meinl cymbals suitable for metal?', a: 'Yes. Many players choose Brilliant or Classics Custom Dark models. Pick medium or heavier weights if you need more volume.' },
+      { q: 'Does Meinl make percussion too?', a: 'Yes. You can browse shakers, timbales, congas and [steel tongue drums](/shop/drums-percussion/meinl-se-mini-steel-tongue-drum-a-major-navy-blue/) in this range.' },
+      { q: 'Do you sell a Meinl cajon?', a: 'We currently list cajon brushes, not the cajon itself. See [Hand & Orchestral Percussion](/shop/drums-percussion/hand-orchestral-percussion/) for other options.' },
+      { q: 'Can I buy Meinl Australia wide?', a: 'Yes. We ship from Melbourne to every state and territory, and orders over $500 ship free.' },
+    ],
+  },
+
+  martin: {
+    title: 'Martin Guitars & Strings: Shop Online',
+    description: 'Shop Martin guitars from Little Martin and X Series to Road and Standard Series, plus acoustic strings. Genuine stock, AUD prices inc. GST.',
+    h1: 'Martin Guitars & Acoustic Strings',
+    intro: 'Compare Martin guitars for travel, home and stage, from the Little Martin to the D-28, and pick up a fresh set of strings while you are here.',
+    sections: [
+      {
+        heading: 'Which Martin guitars should you compare first?',
+        paragraphs: [
+          'Set your budget, then compare body shapes within it. The X Series is the most affordable full-size group and copes well with everyday use. The Road Series is made with performing in mind and includes electronics. The Standard Series holds the classic D-18 and D-28 models.',
+          'In the Martin X Series, look at the [000-X2E](/shop/guitars-basses/martin-x-series-000-x2e-brazilian-acoustic-electric-guitar/). From the Martin guitar Road Series, compare the [SC-10E](/shop/guitars-basses/martin-sc-10e-road-series-acoustic-electric-guitar-sapele/), which has a deep cutaway. For a traditional Martin acoustic guitar, consider the [D-28 Satin](/shop/guitars-basses/martin-d-28-satin-acoustic-guitar-w-case/) with its case.',
+        ],
+      },
+      {
+        heading: 'Is a small Martin guitar a good choice?',
+        paragraphs: [
+          'Yes, if you travel, have smaller hands or want something relaxed for the couch. A short scale is easier to fret, and the body takes up less space. You give up some volume and bass compared with a full dreadnought, so try to compare recordings of both sizes.',
+          'The [Martin LX1](/shop/guitars-basses/martin-lx1-little-martin-acoustic-guitar-w-gigbag/) travel guitar is the best-known small model, and the [LX1E](/shop/guitars-basses/martin-lx1e-little-martin-acoustic-electric-guitar-w-gigbag/) adds a pickup. A Martin Dreadnought Junior guitar such as the [D-JRE](/shop/guitars-basses/martin-junior-series-d-jre-travel-dreadnought-acoustic-electric-guitar/) is larger and fuller, but still easy to carry. See every Martin travel guitar in [Travel & Mini Guitars](/shop/guitars-basses/travel-mini-guitars/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Martin guitars include a case?', a: 'Most include either a gig bag, a soft case or a hard case. The product name or description shows which one.' },
+      { q: 'What is the difference between 000 and D bodies?', a: 'A 000 is smaller with a narrower waist and an even sound. A D, or dreadnought, is larger with more bass and volume.' },
+      { q: 'Which strings should I use?', a: 'Check the gauge your guitar was set up for. Light and medium sets are in [Strings & Guitar Accessories](/shop/guitars-basses/strings-guitar-accessories/).' },
+      { q: 'Can I pay for a guitar over time?', a: 'Pay in 4 is available on products from $400 AUD with no interest, subject to eligibility checks. See [financing](/financing/).' },
+    ],
+  },
+
+  nanlite: {
+    title: 'Nanlite Forza, PavoTube & LED Panel Shop',
+    description: 'Shop Nanlite Forza monolights, PavoTube tubes, PavoSlim panels and softboxes for film and photo. Genuine stock, AUD prices inc. 10% GST.',
+    h1: 'Nanlite Forza Lights, PavoTubes & Panels',
+    intro: 'Light interviews, products and film sets with a Nanlite Forza spotlight, a colour tube or a slim panel, and shape the result with a softbox.',
+    sections: [
+      {
+        heading: 'Which Nanlite Forza light should you buy?',
+        paragraphs: [
+          'Choose by output first and colour second. A 60-watt model is easy to carry and works well close to a person. A 300 or 500-watt model suits larger rooms and thicker diffusion. In the name, B means bi-colour, C means full colour, and no letter usually means daylight.',
+          'The [Nanlite Forza 60B](/shop/lighting-studio/nanlite-forza-60b-ii-bi-colour-led-light/) II is the travel-friendly choice. The [Forza 300B II](/shop/lighting-studio/nanlite-forza-300b-ii-bi-colour-led-monolight/) sits in the middle, and the [Nanlite Forza 500](/shop/lighting-studio/nanlite-forza-500-led-ii-monolight-5600k-led-light/) II gives more output. If you want fewer extras, the [Nanlite FS-300B](/shop/lighting-studio/nanlite-fs-300b-led-bi-colour-monolight/) is a simpler studio light.',
+        ],
+      },
+      {
+        heading: 'When are tubes and panels a better choice?',
+        paragraphs: [
+          'Choose a tube when the light may appear in shot, or when you need a thin strip of colour. Choose a panel when you want soft light without fitting a separate softbox. Both are quick to set up in small rooms, although neither throws light as far as a spotlight.',
+          'The [Nanlite PavoTube II 6C](/shop/lighting-studio/nanlite-pavotube-ii-6c-2-light-kit/) kit gives you two short tubes. The [Nanlite PavoTube II 30X](/shop/lighting-studio/nanlite-pavotube-ii-30x-4ft-rgbw-led-tube/) is four feet long. For a thin panel, compare the [Nanlite PavoSlim](/shop/lighting-studio/nanlite-pavoslim-60c-rgb-led-panel/) 60C. A Nanlite 120 softbox such as the [Para 120](/shop/lighting-studio/nanlite-para-120-quick-open-softbox-with-bowens-mount-47in/) suits spotlights with a Bowens mount.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does the Nanlite Forza use a Bowens mount?', a: 'Larger models do. The Forza 60 uses a smaller mount and needs an adaptor, which some kits include.' },
+      { q: 'Can these lights run on batteries?', a: 'Some can, with the correct handle or plate. Batteries may be sold separately, so ask us which type fits your light.' },
+      { q: 'What is the difference between Forza and FS lights?', a: 'Forza models are aimed at location work, with options such as battery power. FS models are designed mainly for studio use on mains power.' },
+      { q: 'Do you ship Nanlite Australia wide?', a: 'Yes. Orders leave from Melbourne, and orders over $500 ship free. See [shipping](/shipping/) for details.' },
+    ],
+  },
+
+  dw: {
+    title: 'DW Drums, Pedals & Hardware Shop',
+    description: 'Shop DW drums, snares, 5000 and 9000 pedals, stands and thrones. Genuine Australian stock with local warranty and AUD prices inc. 10% GST.',
+    h1: 'DW Drums, Pedals & Hardware',
+    intro: 'Browse DW drums for stage and studio, from Design Series shell packs to Collectors Series snares, plus pedals, stands, thrones and DWe electronic kits.',
+    sections: [
+      {
+        heading: 'Which DW drums should you choose?',
+        paragraphs: [
+          'Choose the series by budget and how much choice you want. Design Series is the simplest way into a DW drum kit. Performance Series snares sit in the middle. Collectors Series is the premium line, with more shell and finish options. Most kits here are shell packs, so plan for hardware.',
+          'The [DW Design Series 4-piece](/shop/drums-percussion/dw-design-series-4pc-drum-kit-shell-pack-cherry-red-10-12-16-22/) covers most gigs, and the [Mini-Pro](/shop/drums-percussion/dw-design-series-mini-pro-4pc-drum-kit-shell-pack-black-satin/) is easier to transport. The [DW Collectors Series 5-piece](/shop/drums-percussion/dw-collectors-series-5pc-drum-kit-w-tom-mounts-broken-glass/) is a statement kit. For one new voice, compare the [Performance Series steel snare](/shop/drums-percussion/dw-performance-series-14in-x-5-5in-steel-snare-drum/).',
+        ],
+      },
+      {
+        heading: 'How do DW pedals compare?',
+        paragraphs: [
+          'The number shows where each pedal sits in the range. The 2000 and 3000 are lower-cost choices for practice and regular playing. The 5000 is the long-running standard. The 9000 has more adjustment, and the MDD2 is a machined direct-drive design for players who want a very quick response.',
+          'The [DW 5000 double pedal](/shop/drums-percussion/dw-5000-double-bass-drum-pedal/) suits most heavy styles. The [DW 9000 double pedal](/shop/drums-percussion/dw-9000-series-double-bass-drum-pedal/) lets you tune the feel in more detail. If you are upgrading from an entry-level kit, the [3000 single](/shop/drums-percussion/dw-3000-double-chain-single-bass-drum-pedal-dwcp3000a/) is a sensible first step.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do DW drums come with stands and cymbals?', a: 'Shell packs do not. Some DWe electronic packs include cymbals and hardware, so read the full product name.' },
+      { q: 'What is a DWe kit?', a: 'It is a DW kit that can be played with electronic sounds through a V51 module. The product name shows whether cymbals and hardware are included.' },
+      { q: 'Does PDP belong to DW?', a: 'Yes. PDP is the more affordable sister brand. See other options in [Snare Drums](/shop/drums-percussion/snare-drums/).' },
+      { q: 'Can I get DW drums Australia wide?', a: 'Yes. We ship nationally from Melbourne, and orders over $500 ship free.' },
+    ],
+  },
+
+  fender: {
+    title: 'Fender Guitars, Basses & Amps Shop',
+    description: 'Shop Fender guitars, Precision basses, Mustang and Rumble amps, pedals and strings. Genuine Australian stock, AUD prices inc. 10% GST.',
+    h1: 'Fender Guitars, Basses & Amps',
+    intro: 'See Fender guitars and basses beside the amps, pedals and strings that go with them. Acoustics and amplifiers make up most of this range.',
+    sections: [
+      {
+        heading: 'Which Fender guitars are in the range?',
+        paragraphs: [
+          'Most are acoustics, with a smaller choice of electrics and basses. Beginners often start with the CD-60 family, while the California models offer brighter colours and different body shapes. If you want an electric or a bass, look at the Player II models, which keep the classic Fender outlines.',
+          'The [CD-60S](/shop/guitars-basses/fender-cd-60s-acoustic-guitar-natural/) is an easy first Fender acoustic guitar. The [Player II](/shop/guitars-basses/fender-player-ii-stratocaster-maple-fingerboard-black/) Fender Stratocaster is the Fender electric guitar to compare. For low notes, a [Player II](/shop/guitars-basses/fender-75th-anniversary-player-ii-precision-bass-maple-fingerboard-candy-apple-r/) Fender Precision Bass works in almost any style.',
+        ],
+      },
+      {
+        heading: 'Which Fender amp should you pair with it?',
+        paragraphs: [
+          'Pick a digital amp for practice and variety, or a valve amp for touch and stage volume. Mustang and Champion models include several sounds and suit most homes. A valve combo reacts more to how hard you play, but it is heavier, louder and needs new valves from time to time.',
+          'Among smaller Fender amps, the [Mustang LT25](/shop/amps-effects/fender-mustang-lt25-guitar-amplifier/) is simple to use. The [Fender Blues Junior](/shop/amps-effects/fender-blues-junior-iv-15w-guitar-amp-combo/) is a 15-watt valve combo that takes pedals well. For a Fender bass, choose a proper bass amp such as the [Rumble 25](/shop/amps-effects/fender-rumble-25-v3-1x8in-bass-combo/) or [Rumble 100](/shop/amps-effects/fender-rumble-100-v3-1x12in-bass-combo/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Fender guitars good for beginners?', a: 'Yes. The CD-60S is a comfortable steel-string acoustic at the lower end of the range. You will also need a tuner and spare strings.' },
+      { q: 'Do you stock left-handed models?', a: 'Yes. The [CD-60S LH](/shop/guitars-basses/fender-cd-60s-lh-dreadnought-acoustic-natural-wn-left-handed/) is a left-handed acoustic. Choice changes, so ask us about electrics.' },
+      { q: 'Can I play a bass through a guitar amp?', a: 'Only at low volume, and with care. Low notes can damage a small guitar speaker, so a bass amp is the safer choice.' },
+      { q: 'Is the Acoustasonic electric or acoustic?', a: 'It is a hybrid. The [Acoustasonic Player Telecaster](/shop/guitars-basses/fender-acoustasonic-player-telecaster-w-gigbag-shadow-burst-rw/) has a hollow body and blends acoustic and electric sounds.' },
+    ],
+  },
+
+  marshall: {
+    title: 'Marshall Amplifiers, Heads & Cabs Shop',
+    description: 'Shop Marshall amplifiers: DSL, Origin, CODE, JCM800, Studio heads, combos and cabinets. Genuine Australian stock, AUD prices inc. 10% GST.',
+    h1: 'Marshall Amplifiers: Combos, Heads & Cabinets',
+    intro: 'Compare Marshall amplifiers for home, studio and stage, from small digital combos to vintage reissue heads and 4x12 cabinets.',
+    sections: [
+      {
+        heading: 'Which Marshall amplifiers suit you best?',
+        paragraphs: [
+          'Match the power and features to where you play. CODE and MG combos include effects and suit practice. DSL models give you valve clean and high-gain sounds in one amp. Origin is simpler and takes pedals well. Vintage reissues are for players who want one classic sound and plenty of volume.',
+          'For home, look at the [MG15GFX](/shop/amps-effects/marshall-mg15gfx-guitar-amplifier-w-effects/). The [Marshall DSL 40C](/shop/amps-effects/marshall-dsl40c-1x12in-guitar-amp-combo/) is a flexible valve-driven Marshall guitar amp for rehearsals and gigs. A [Marshall Origin 20C](/shop/amps-effects/marshall-origin-20c-1x10-guitar-amp-combo/) is a good base if your sound comes from pedals.',
+        ],
+      },
+      {
+        heading: 'Can you get a classic Marshall sound at lower volume?',
+        paragraphs: [
+          'Yes. The Studio models take well-known circuits and reduce the power to 20 watts, with a lower setting as well. They are still loud for a bedroom, but far easier to manage than a 100-watt head. Studio Classic follows the JCM800, and Studio Vintage follows the older Plexi style.',
+          'Compare the [Studio Classic SC20C](/shop/amps-effects/marshall-studio-classic-sc20c-1x10in-guitar-amp/) and [Marshall Studio Vintage SV20C](/shop/amps-effects/marshall-studio-vintage-sv20c-1x10in-guitar-amp-combo/) combos. If you want the full-size version, the [Marshall JCM 800](/shop/amps-effects/marshall-jcm800-2203-vintage-re-issue-guitar-amp-head/) 2203 reissue is here too. Find a matching cabinet in [Guitar Speaker Cabinets](/shop/amps-effects/guitar-speaker-cabinets/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are all Marshall amplifiers valve powered?', a: 'No. CODE is digital and MG is solid state. DSL, Origin, Studio, JVM and the vintage reissues use valves.' },
+      { q: 'Do I need a cabinet with a Marshall head?', a: 'Yes. Connect a speaker cabinet with the correct impedance before you switch it on. Running a valve head without a load can damage it.' },
+      { q: 'Do you sell Marshall Bluetooth speakers?', a: 'Not at the moment. This range covers guitar and acoustic amps, cabinets and pedals.' },
+      { q: 'Are Marshall amps the same brand as Marshall Electronics?', a: 'No. Marshall Electronics is a separate company that makes compact video cameras and lenses. A few of its products appear on this page because of the shared name.' },
+    ],
+  },
+
+  pelican: {
+    title: 'Pelican Cases: Hard, Air & Wheeled',
+    description: 'Shop Pelican cases for cameras, audio, laptops and tools. Foam, dividers, Air and wheeled models. Genuine stock, AUD prices inc. 10% GST.',
+    h1: 'Pelican Cases for Camera, Audio & Travel',
+    intro: 'Protect valuable equipment with Pelican cases in sizes from a pocket micro case to a wheeled transport case, with foam, dividers or an empty shell.',
+    sections: [
+      {
+        heading: 'Which Pelican cases fit your equipment?',
+        paragraphs: [
+          'Measure your equipment first, then compare it with the interior size, not the outside size. Leave room for foam or dividers on every side. Think about weight as well, because a full hard case can be difficult to lift. Wheels help once you carry more than a few items.',
+          'A small Pelican box such as the [1200](/shop/cases-bags/pelican-1200-case-with-foam-black/) suits meters, drives and microphones. The [Pelican 1450](/shop/cases-bags/pelican-1450-case-with-padded-dividers/) holds a camera body and a few lenses. For heavier kits, choose a Pelican case with wheels from [Wheeled Cases](/shop/cases-bags/wheeled-cases/).',
+        ],
+      },
+      {
+        heading: 'Should you choose a standard or Air model?',
+        paragraphs: [
+          'Choose Air if weight matters, for example when you fly often. The Air series uses a lighter shell than the original Protector models while still sealing against dust and water. Choose a standard Pelican hard case if you want the traditional heavy-duty shell and do not mind the extra weight.',
+          'The [Pelican 1510 case](/shop/cases-bags/pelican-1510-case-black-with-trekpak-dividers/) is a wheeled carry-on size with a TrekPak layout. The [1535 Air](/shop/cases-bags/pelican-1535-air-carry-on-case-with-padded-dividers-in-black/) is a lighter Pelican Air case of a similar size. For check-in, compare the [1615 Air](/shop/cases-bags/pelican-1615-air-case-with-foam-in-black/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Pelican cases waterproof?', a: 'Most are built to be watertight when closed correctly, but ratings differ by model. Keep the seal clean and free of grit.' },
+      { q: 'Should I choose foam or dividers?', a: 'Foam holds one fixed set of gear firmly. Padded or TrekPak dividers are better if your kit changes, and they suit a Pelican camera case well.' },
+      { q: 'Can I take one on a plane?', a: 'The 1510 and 1535 Air are made as carry-on sizes. Airlines set their own size and weight limits, so check before you fly.' },
+      { q: 'Can I return a case if the foam is cut?', a: 'Change-of-mind returns only cover unopened products, so confirm the size before you open the box. Faulty items are a separate matter. See [returns](/returns/).' },
+    ],
+  },
+
+  mxr: {
+    title: 'MXR Pedals: Phase 90, Carbon Copy & More',
+    description: 'Shop MXR pedals: Phase 90, Carbon Copy, Dyna Comp, 10-band EQ, distortion and bass effects. Genuine Australian stock, AUD prices inc. GST.',
+    h1: 'MXR Pedals for Guitar & Bass',
+    intro: 'Compare MXR pedals by the job they do: phasers, chorus, delay, overdrive, distortion, fuzz, compression and EQ for guitar and bass.',
+    sections: [
+      {
+        heading: 'Which MXR pedals should you try first?',
+        paragraphs: [
+          'Start with the sound you are missing. A phaser or chorus adds movement. A delay adds space. An overdrive or distortion adds grit, and a compressor evens out your playing. Most MXR guitar effects have only a few knobs, so they are quick to learn and easy to set on stage.',
+          'The [MXR Phase 90 pedal](/shop/amps-effects/mxr-phase-90-phaser-pedal/) has a single speed knob. The [MXR Carbon Copy](/shop/amps-effects/mxr-carbon-copy-analog-delay-pedal/) is an MXR delay pedal with a warm analogue tone. For a gentle shimmer, try the [MXR Analog Chorus](/shop/amps-effects/mxr-analog-chorus-pedal/).',
+        ],
+      },
+      {
+        heading: 'How should you order and power them?',
+        paragraphs: [
+          'A common order is compressor, drive, modulation, then delay and reverb. It is a starting point, not a rule, so move things around and listen. For power, use a supply with isolated outputs, and match the voltage, current and plug polarity printed on each pedal.',
+          'Put a [Dyna Comp](/shop/amps-effects/mxr-dyna-comp-compressor-pedal/) near the front, followed by a drive such as the [GT-OD](/shop/amps-effects/mxr-gt-od-overdrive-pedal/). An MXR ten band EQ like the [M1085](/shop/amps-effects/mxr-m1085-10-band-graphic-eq-pedal/) can shape your tone or lift a solo. Finish with an [MXR Reverb](/shop/amps-effects/mxr-reverb-pedal-m300/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do MXR pedals come with a power supply?', a: 'Usually not. Many run from a standard 9-volt pedal supply, but some differ. See [Pedal Power, Boards & Cables](/shop/amps-effects/pedal-power-boards-cables/).' },
+      { q: 'Can I use them with a bass?', a: 'Yes, but some guitar pedals reduce low notes. Bass versions such as the [Bass Octave Deluxe](/shop/amps-effects/mxr-bass-octave-deluxe-pedal/) are designed for the job.' },
+      { q: 'What is the difference between the Carbon Copy versions?', a: 'The MINI saves space, and the [Deluxe](/shop/amps-effects/mxr-carbon-copy-deluxe-analog-delay-pedal/) adds more delay time and controls such as tap tempo.' },
+      { q: 'Do I need a buffer in my chain?', a: 'It can help if you use long cables or many true-bypass pedals and notice a loss of brightness.' },
+    ],
+  },
 };

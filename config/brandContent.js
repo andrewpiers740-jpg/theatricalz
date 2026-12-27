@@ -3490,4 +3490,584 @@ export const BRAND_CONTENT = {
       { q: 'Which Jim Dunlop guitar strings are listed?', a: 'We list Jim Dunlop classical guitar strings in [tie-end](/shop/guitars-basses/jim-dunlop-dunlop-dcv100-performance-classical-guitar-strings/) and [ball-end](/shop/guitars-basses/jim-dunlop-dunlop-dcv100b-performance-classical-guitar-strings-ball-end/) sets. Both are nylon-string sets, not for steel-string guitars.' },
     ],
   },
+
+  'prograde-digital': {
+    title: 'ProGrade Digital Memory Cards & Readers',
+    description: 'Shop ProGrade Digital SD, microSD and CFexpress cards, from V60 to Iridium, plus fast card readers. Genuine Australian stock, AUD inc. GST.',
+    h1: 'ProGrade Digital Memory Cards & Readers',
+    intro: 'Pick a ProGrade Digital card that fits your camera and keeps up with your video settings, then add a reader for quicker copying.',
+    sections: [
+      {
+        heading: 'Which ProGrade Digital card do you need?',
+        paragraphs: [
+          'Look at the slot in your camera first, then the video mode you use most. SD is the most common slot. V60 cards suit most 4K work, and V90 cards suit high-bitrate video. If your camera takes CFexpress, check whether it needs Type A or Type B, because they are different sizes.',
+          'The [V60 128GB](/shop/computers/prograde-digital-128gb-v60-uhs-ii-sdxc-memory-card/) is a good everyday ProGrade Digital SD card. The Iridium line is the faster one, and the [Iridium 256GB](/shop/computers/prograde-digital-256gb-uhs-ii-v90-sdxc-iridium-memory-card/) is a ProGrade Digital V90 SD card. Both also come in two-packs, such as the [V60 pair](/shop/computers/prograde-digital-128gb-v60-uhs-ii-sdxc-memory-card-2-pack/).',
+        ],
+      },
+      {
+        heading: 'What do Gold, Cobalt and Iridium mean?',
+        paragraphs: [
+          'They are names for different speed levels. Gold is the value choice for photos and most video. Cobalt and Iridium cards are built to hold higher write speeds for longer, which matters for RAW video and long bursts. Compare the minimum sustained write speed with what your camera asks for, not only the top speed.',
+          'For ProGrade Digital CFexpress Type B, compare the [512GB Gold](/shop/computers/prograde-digital-512gb-cfexpress-4-0-type-b-gold-memory-card/) with the [400GB Iridium](/shop/computers/prograde-digital-400gb-cfexpress-4-0-type-b-iridium-memory-card/). For ProGrade Digital CFexpress Type A, start with the [160GB Cobalt](/shop/computers/prograde-digital-160gb-cfexpress-type-a-cobalt-memory-card/) or the [480GB Gold](/shop/computers/prograde-digital-480gb-cfexpress-2-0-type-a-gold-memory-card/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which ProGrade Digital card reader should I buy?', a: 'Match it to your cards. The [dual-slot SD reader](/shop/computers/prograde-digital-dual-slot-uhs-ii-sdxc-usb-3-2-gen-2-type-c-card-reader/) copies two SD cards. There are separate readers for [Type A](/shop/computers/prograde-digital-cfexpress-type-a-usb-4-0-single-slot-card-reader/) and [Type B](/shop/computers/prograde-digital-cfexpress-type-b-usb-4-0-single-slot-card-reader/).' },
+      { q: 'Can I use a CFexpress 4.0 card in an older camera?', a: 'In most cases, yes, but it will run at the speed of the camera. Check your camera maker’s approved card list before you buy.' },
+      { q: 'Is one large card better than two small ones?', a: 'Two are safer. If one card is lost or fails, you still have half the job. Two-packs also cost less than buying the same cards one by one.' },
+      { q: 'Should I format a new card?', a: 'Yes. Format it in the camera you will use, and do it again after every job once your files are safely backed up.' },
+    ],
+  },
+
+  smallhd: {
+    title: 'SmallHD Monitor Range: 5 to 24 Inch',
+    description: 'Compare every SmallHD monitor, from Indie 5 and Cine 7 to 4K production displays, with cables, hoods and mounts. AUD inc. GST.',
+    h1: 'SmallHD Monitors & Accessories',
+    intro: 'Choose a SmallHD monitor for your camera, focus puller or video village, with hoods, cables and power parts to finish the setup.',
+    sections: [
+      {
+        heading: 'Which SmallHD monitor is right for your shoot?',
+        paragraphs: [
+          'Start with who will look at it. For one operator on a gimbal, five inches is light and enough to check framing. For a focus puller or a shoulder rig, seven inches is easier to read. For a director or client area, go to 13 inches or more. Then compare brightness if you film outside.',
+          'The [Indie 5](/shop/video/smallhd-indie-5-touchscreen-on-camera-monitor/) is the lower-cost start. The [SmallHD Cine 5 monitor](/shop/video/smallhd-cine-5-touchscreen-on-camera-monitor/) is brighter, and the [Ultra 5](/shop/video/smallhd-ultra-5-bright-touchscreen-monitor/) is brighter again. For a SmallHD 7 inch monitor, compare the [Indie 7](/shop/video/smallhd-indie-7/) with the [SmallHD Cine 7](/shop/video/smallhd-cine-7-touchscreen-monitor/).',
+        ],
+      },
+      {
+        heading: 'How bright does the screen need to be?',
+        paragraphs: [
+          'Brightness is measured in nits. About 1000 nits is comfortable indoors and in shade. For direct sun, 2000 nits or more makes a clear difference, and a hood helps at any level. Brighter screens use more power, so plan for bigger or extra batteries. Indoors, you can turn the brightness down and save power.',
+          'On set, the [SmallHD Cine 13](/shop/video/smallhd-cine-13-uhd-4k-high-bright-monitor/) and [SmallHD Cine 24](/shop/video/smallhd-cine-24in-4k-high-bright-pro-monitor/) are high-bright displays for group viewing. If you want a SmallHD 4K monitor that is easier to carry, look at the [Ultra 10](/shop/video/smallhd-ultra-10-4k-portable-production-monitor/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a SmallHD camera monitor record video?', a: 'Most are made for viewing, not recording. Check the listing, and use the camera or a separate recorder to capture the picture.' },
+      { q: 'Can I control my camera from a SmallHD monitor?', a: 'Yes, with some cameras. A paid licence or kit may be needed, such as the [Cine 7 with ARRI control](/shop/video/smallhd-cine-7-touchscreen-on-camera-monitor-with-arri-control-kit-l-series/).' },
+      { q: 'What cables should I buy?', a: 'Use a short, thin cable for a small rig. There is a [thin SDI cable](/shop/cables-connectors/smallhd-24-inch-thin-sdi-cable/) and a [4K HDMI cable](/shop/cables-connectors/smallhd-4k-hdmi-to-4k-hdmi-cable-90cm/).' },
+      { q: 'How do I power the monitor from my camera battery?', a: 'A [D-Tap cable](/shop/cables-connectors/smallhd-d-tap-to-barrel-power-cable/) can take power from a V-Mount battery. Check the plug and voltage for your model first.' },
+    ],
+  },
+
+  vater: {
+    title: 'Vater Drumsticks, Brushes & Rods',
+    description: 'Shop Vater drumsticks in 7A, 5A, 5B and 2B, in hickory or sugar maple, plus brushes, rods and signature models. Genuine stock, AUD inc. GST.',
+    h1: 'Vater Drumsticks, Brushes & Rods',
+    intro: 'Find Vater drumsticks in the size, wood and tip that suit your playing, with brushes and rods for quieter songs.',
+    sections: [
+      {
+        heading: 'Which Vater drumsticks should you start with?',
+        paragraphs: [
+          'A 5A is the usual starting point, because it is medium in weight and works for most styles. Choose a 7A if you want something lighter for jazz or smaller hands. Choose a 5B or 2B if you play loud music or like more weight. Hold a pair and check that both feel the same.',
+          'The [Vater 5A](/shop/drums-percussion/vater-5a-wood-tip-vh5aw/) has a wood tip and also comes in [nylon](/shop/drums-percussion/vater-5a-nylon-tip-vh5an/). The [Vater 7A](/shop/drums-percussion/vater-7a-wood-tip-vh7aw/) is lighter, and the [Vater 5B](/shop/drums-percussion/vater-5b-wood-tip-vh5bw/) is heavier. The [Vater Goodwood 5A](/shop/drums-percussion/vater-goodwood-5a-wood-tip-gw5aw/) is the lowest-priced pair, which suits practice and schools.',
+        ],
+      },
+      {
+        heading: 'What is the difference between hickory and maple?',
+        paragraphs: [
+          'Hickory is the common choice. It is strong, absorbs shock and has some weight behind it. Maple is lighter for the same thickness, so you can hold a bigger stick without extra weight. That suits lighter touch and faster playing. Maple also wears sooner if you hit hard rimshots, so keep spares.',
+          'The Sugar Maple range includes a [5A](/shop/drums-percussion/vater-sugar-maple-classics-5a-wood-vsmc5aw/), a [Big Band](/shop/drums-percussion/vater-sugar-maple-classics-big-band-wood-vsmcbbw/) and a [Phat Ride](/shop/drums-percussion/vater-sugar-maple-phat-ride-vsmptrw/). [Vater Fusion drumsticks](/shop/drums-percussion/vater-fusion-wood-tip-vhfw/) sit between common sizes, and there are signature sticks from [Stewart Copeland](/shop/drums-percussion/vater-stewart-copeland-standard-vhscstd/) and Chad Smith.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What are Extended Play sticks?', a: 'They have a protective layer where the stick meets the rim and cymbal edge. The [Extended Play 5A](/shop/drums-percussion/vater-extended-play-5a-wood-tip-vep5aw/) is made to last longer with hard hitters.' },
+      { q: 'Which Vater brushes should I choose?', a: 'The [retractable wire brush](/shop/drums-percussion/vater-brush-retractable-vwtr/) folds away safely. Vater cajon brushes, like the [Cajon Brush](/shop/drums-percussion/vater-cajon-brush-vcs/), are shaped for playing a cajon.' },
+      { q: 'What is the Vater Acoustick for?', a: 'The [Acoustick](/shop/drums-percussion/vater-acoustick-vmas/) is quieter than a normal stick, so it suits acoustic sets and small rooms.' },
+      { q: 'Can I order Vater drumsticks Australia-wide?', a: 'Yes. We ship Vater drumsticks Australia-wide, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  zo: {
+    title: 'ZO Plastic Instruments & Academy Range',
+    description: 'Explore ZO plastic instruments, from trumpets and trombones to tubas, plus ZO Academy flutes, clarinets and saxophones. AUD inc. GST.',
+    h1: 'ZO Plastic Instruments & Academy Range',
+    intro: 'Bright, light and easy to carry, ZO plastic instruments suit beginners, marching bands and anyone who plays outdoors.',
+    sections: [
+      {
+        heading: 'Are ZO plastic instruments good for beginners?',
+        paragraphs: [
+          'Yes, for many players. Plastic brass is lighter than metal, so it is easier for a child to hold up. It also copes better with small bumps. The mouthpiece technique is the same, so the skill carries over. Ask the teacher first, because some schools and exams prefer a normal metal instrument.',
+          'The [ZO plastic trumpet](/shop/brass-woodwind/zo-plastic-trumpet-blue-blast/) and the [ZO plastic trombone](/shop/brass-woodwind/zo-plastic-trombone-racing-red/) come in several bright colours. There is also a [cornet](/shop/brass-woodwind/zo-plastic-cornet-racing-red/), and a small [piccolo trumpet](/shop/brass-woodwind/zo-plastic-piccolo-trumpet-empire-black/) for experienced players. Choose a colour the child likes, since that helps with practice at home.',
+        ],
+      },
+      {
+        heading: 'When is a metal or hybrid model better?',
+        paragraphs: [
+          'Choose metal if the player is joining a formal band, sitting exams or wants a richer tone. Plastic has a softer sound and a different feel at the valves or slide. A hybrid mixes materials to save weight in larger instruments. For big brass, that weight saving is a real help over a long parade.',
+          'The [ZO plastic tuba](/shop/brass-woodwind/zo-plastic-tuba-empire-black/) is far easier to carry than a brass one, and there is a [hybrid piston tuba](/shop/brass-woodwind/zo-hybrid-piston-tuba-empire-black/) too. ZO Academy models are the traditional choice, with a [trumpet](/shop/brass-woodwind/zo-academy-bb-trumpet-lacquer-finish-zoactpt/), a [flute](/shop/brass-woodwind/zo-academy-flute-w-split-e-mechanism-silver-plate-finish-zoacfl/) and an [alto sax](/shop/brass-woodwind/zo-academy-alto-saxophone-w-high-f-lacquer-finish-zoacas/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do I clean ZO plastic instruments?', a: 'Use lukewarm water and a soft brush, then let every part dry. Avoid hot water, because it can bend plastic parts.' },
+      { q: 'Can I use my own mouthpiece?', a: 'Often, yes, if it has a standard shank. A metal mouthpiece can change the feel and balance, so test it gently.' },
+      { q: 'Is there a ZO plastic flugelhorn?', a: 'Yes. The [flugelhorn](/shop/brass-woodwind/zo-plastic-flugelhorn-blue-blast/) comes in three colours and has a rounder sound than the trumpet.' },
+      { q: 'Do you supply schools?', a: 'Yes. [Contact us](/contact/) with the instruments and numbers you need, and we will prepare a quote for your music program.' },
+    ],
+  },
+
+  beyerdynamic: {
+    title: 'Beyerdynamic Headphones & Microphones',
+    description: 'Compare Beyerdynamic headphones for studio, mixing and stage, including DT 770, DT 990 and DT 1770 PRO, plus microphones. AUD inc. GST.',
+    h1: 'Beyerdynamic Headphones & Microphones',
+    intro: 'Choose Beyerdynamic headphones for recording, mixing or long editing days, with studio microphones and spare parts to match.',
+    sections: [
+      {
+        heading: 'Which Beyerdynamic headphones should you buy?',
+        paragraphs: [
+          'Decide between closed and open first. Closed headphones keep sound in, so they are right for recording with a microphone nearby. Open headphones let sound out and feel wider, so they are better for mixing in a quiet room. Do not use open models next to a live mic, as the sound will leak.',
+          'The [Beyerdynamic DT 770](/shop/music-audio/beyerdynamic-dt770-pro-isolating-monitor-headphones-closed-80ohm/) is the closed choice for tracking. The [Beyerdynamic DT 990](/shop/music-audio/beyerdynamic-dt990-pro-250ohm-studio-headphones-open/) is open and good for mixing. The [Beyerdynamic DT 880 PRO](/shop/music-audio/beyerdynamic-dt880-pro-reference-studio-headphones-semi-open/) sits between them. For a top closed pair, see the [Beyerdynamic DT 1770 PRO](/shop/music-audio/beyerdynamic-dt1770-pro-mkii-closed-studio-reference-headphones/).',
+        ],
+      },
+      {
+        heading: 'What does the ohm number mean?',
+        paragraphs: [
+          'It tells you how hard the headphones are to drive. Low numbers, around 32 to 48 ohms, get loud enough from a laptop or phone. An 80 ohm pair works with most audio interfaces. A 250 ohm pair needs a proper headphone amp or a strong interface. A higher number does not mean better sound by itself.',
+          'The DT 770 comes in [32 ohm](/shop/music-audio/beyerdynamic-dt770-pro-isolating-monitor-headphones-closed-32ohm/) and [250 ohm](/shop/music-audio/beyerdynamic-dt770-pro-isolating-monitor-headphones-closed-250ohm/) versions too. The newer X models, such as the [DT 770 PRO X](/shop/music-audio/beyerdynamic-dt-770-pro-x-closed-back-studio-headphones-48ohm/), are 48 ohms. [Beyerdynamic DT 900 PRO X headphones](/shop/music-audio/beyerdynamic-dt-900-pro-x-open-studio-grade-pro-headphones/) are open and easy to drive.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Beyerdynamic headphones comfortable for long sessions?', a: 'Many people wear the DT models for hours, because the pads are soft and sit around the ear. Take short breaks, and replace the pads when they go flat.' },
+      { q: 'Which model is best on a small budget?', a: 'The [Beyerdynamic DT 270 PRO](/shop/music-audio/beyerdynamic-dt-270-pro-closed-back-over-ear-headphones/) is a closed pair at a lower price.' },
+      { q: 'Is there a Beyerdynamic microphone for home recording?', a: 'Yes. The [FOX](/shop/streaming-podcasting/beyerdynamic-fox-usb-microphone/) plugs in by USB. The [M 90 PRO X](/shop/music-audio/beyerdynamic-m90-pro-x-cardioid-condenser-microphone/) is a condenser that needs an interface.' },
+      { q: 'Can I buy spare parts?', a: 'Yes, for some models. There are [ear cushions](/shop/radio-security/beyer-dynamic-edt-250v-ear-cushions-pair/) and a [hard case](/shop/radio-security/beyerdynamic-hardcase-pro-for-dt-1770-1990-pro-and-select-headphones-headsets/). Check the model number first.' },
+    ],
+  },
+
+  focusrite: {
+    title: 'Focusrite Audio Interface & Preamp Range',
+    description: 'Find a Focusrite audio interface for home or studio, from Scarlett Solo and 2i2 to Clarett and ISA, plus Vocaster for podcasts. AUD inc. GST.',
+    h1: 'Focusrite Audio Interfaces & Preamps',
+    intro: 'Plug in and record with a Focusrite audio interface, whether you sing alone, host a podcast or track a full band.',
+    sections: [
+      {
+        heading: 'Which Focusrite audio interface do you need?',
+        paragraphs: [
+          'Count how many microphones you will use at the same time. One singer who also plays guitar can use a small two-input model. Two people talking or a stereo pair need two mic inputs. For drums, you will want eight. Buy a little more than you need now, because it is hard to add inputs later.',
+          'The [Focusrite Scarlett Solo audio interface](/shop/music-audio/focusrite-scarlett-solo-4th-gen-usb-audio-interface/) has one mic input and one for guitar. The [Focusrite Scarlett 2i2](/shop/music-audio/focusrite-scarlett-2i2-4th-gen-usb-audio-interface/) has two mic inputs. The [Focusrite Scarlett 4i4](/shop/music-audio/focusrite-scarlett-4i4-4th-gen-usb-audio-interface/) adds line connections, and the [Focusrite Scarlett 18i20](/shop/music-audio/focusrite-scarlett-18i20-4th-gen-audio-interface/) is the rack unit for bands.',
+        ],
+      },
+      {
+        heading: 'What about Vocaster, Clarett and ISA?',
+        paragraphs: [
+          'Focusrite Scarlett suits most home studios. Vocaster is made for speech, with simple controls for podcasts. Clarett is a step up in sound for music studios. ISA preamps are for engineers who want a certain character and strong headroom. Start with what you record, not the price, because a good room and mic placement matter more.',
+          'The [Vocaster One](/shop/music-audio/focusrite-vocaster-one-podcast-interface/) is for one host, and the [Vocaster Two](/shop/music-audio/focusrite-vocaster-two-podcast-interface/) has room for a guest. The [Focusrite Clarett 4Pre](/shop/music-audio/focusrite-clarett-4pre-usb-interface/) suits small studios. The [ISA One](/shop/music-audio/focusrite-isa-one-microphone-preamp/) is a single preamp, and the [Focusrite ISA C8X](/shop/music-audio/focusrite-isa-c8x-usb-c-audio-interface-w-2-built-in-isa-preamps/) is a USB-C interface with two ISA preamps built in.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Focusrite audio interface bundle with a mic?', a: 'Yes. The [Scarlett 2i2 Studio](/shop/music-audio/focusrite-scarlett-2i2-studio-4th-gen-usb-audio-interface-bundle/) and [Solo Studio](/shop/music-audio/focusrite-scarlett-solo-studio-4th-gen-usb-audio-interface-bundle/) bundles include a microphone and headphones.' },
+      { q: 'Can I add more mic inputs later?', a: 'Yes, if your interface has an ADAT input. The [Scarlett OctoPre](/shop/music-audio/focusrite-scarlett-octopre-8ch-microphone-preamp-w-adat/) adds eight channels.' },
+      { q: 'Does it work with a Mac and a PC?', a: 'Yes, the USB models work with both. Check the current system requirements on the Focusrite site if your computer is older.' },
+      { q: 'Do I need phantom power?', a: 'Only for condenser microphones and some active ones. The Scarlett mic inputs can switch 48V on and off.' },
+    ],
+  },
+
+  'on-stage': {
+    title: 'On-Stage Stands, Benches & Pedalboards',
+    description: 'Shop On-Stage stands for keyboards, amps and studio monitors, plus benches, pedalboards and mic boom arms. Genuine stock, AUD inc. GST.',
+    h1: 'On-Stage Stands, Benches & Pedalboards',
+    intro: 'Set up your stage or studio with On-Stage stands for keyboards, amps and speakers, and a bench that sits at the right height.',
+    sections: [
+      {
+        heading: 'Which On-Stage stands suit your keyboard?',
+        paragraphs: [
+          'Weigh the keyboard and measure its width first. A Z-style stand is steady and leaves room for your knees and pedals. An A-frame folds neatly and can hold more than one keyboard. A wide platform stand spreads the load of a heavy digital piano. Always stay under the weight limit printed on the listing.',
+          'The [Pro Z-Style](/shop/keys-synths/onstage-pro-z-style-keyboard-stand/) is a solid OnStage Z stand, and it is an adjustable keyboard stand too. If you need a 2 tier keyboard stand, compare the [2-tier Z](/shop/keys-synths/onstage-2-tier-z-style-keyboard-stand/) with the [A-frame](/shop/keys-synths/onstage-osks7902-2-tier-a-frame-keyboard-stand/). The [KS7903](/shop/keys-synths/onstage-osks7903-3-tier-a-frame-keyboard-stand/) is the 3 tier keyboard stand.',
+        ],
+      },
+      {
+        heading: 'Why use an amp or studio monitor stand?',
+        paragraphs: [
+          'Lifting an amp off the floor makes it clearer, because the speaker points at you and not at your knees. It also cuts some of the boom you get from a hollow stage. In a studio, stands put your monitors at ear height and away from the desk, so you hear fewer false bass notes.',
+          'The On-Stage [RS7000 tilt back amp stand](/shop/amps-effects/onstage-rs7000-tiltback-amp-stand/) angles a combo towards you. The [RS4000](/shop/amps-effects/onstage-rs4000-small-tiltback-amp-stand-for-small-practice-amps/) is made for small practice amps. For speakers, choose the [studio monitor stands](/shop/music-audio/onstage-studio-monitor-stands-pair/) or the pair with a [hex base](/shop/music-audio/onstage-ossms6600p-studio-monitor-stands-w-hex-base/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which On-Stage piano bench is best for two people?', a: 'The [duet bench](/shop/keys-synths/onstage-kb8904b-duet-keyboard-piano-bench-w-storage-black/) is wide enough for a teacher and student, with storage for music.' },
+      { q: 'What height should a keyboard sit at?', a: 'Your forearms should be level with the floor when you play. Set the bench first, then the stand.' },
+      { q: 'Do On-Stage stands fold for travel?', a: 'Most do. Check the folded size and weight on the listing if you carry gear in a small car.' },
+      { q: 'Does the pedalboard include pedals?', a: 'No. The [small board](/shop/amps-effects/onstage-osgpb2000-small-pedal-board-w-bag-pedals-not-included/) comes with a bag, but pedals and power are separate.' },
+    ],
+  },
+
+  aguilar: {
+    title: 'Aguilar Bass Amp, Cabinet & Pedal Range',
+    description: 'Find an Aguilar bass amp, from Tone Hammer and AG heads to combos, plus SL and DB cabinets and bass pedals. Genuine stock, AUD inc. GST.',
+    h1: 'Aguilar Bass Amps, Cabinets & Pedals',
+    intro: 'Build a rig around an Aguilar bass amp, with light heads for travel, strong cabinets for the stage and pedals made for bass.',
+    sections: [
+      {
+        heading: 'Which Aguilar bass amp suits your sound?',
+        paragraphs: [
+          'Listen for how much colour you want. One line leans warm, with a drive control for grit. The other stays cleaner, with a clear top end. Then choose power. Around 500 watts is enough for most band work, while 700 watts gives more headroom for loud drummers, big stages and low strings.',
+          'The [Aguilar Tone Hammer 500](/shop/amps-effects/aguilar-th-500v2-tone-hammer-500w-bass-head-v2/) is the warmer head, and the [AG 500](/shop/amps-effects/aguilar-ag-500v2-500w-bass-head-v2/) is the cleaner one. The Aguilar Tone Hammer also comes as a [700 watt head](/shop/amps-effects/aguilar-th-700v2-tone-hammer-700w-bass-head-v2/). The [DB 751](/shop/amps-effects/aguilar-db-751-750w-bass-amp-head/) is the large, heavier option for a fixed rig.',
+        ],
+      },
+      {
+        heading: 'How do you choose a bass cabinet?',
+        paragraphs: [
+          'Think about how you travel and how loud you play. A single 1x12 is easy to carry and fine for small gigs. A 2x10 has more punch. A 4x10 is for bigger rooms and usually needs two people to lift. Match the ohms with your head, and never go below its minimum rating.',
+          'The SL range is made to be light, with a [1x12](/shop/amps-effects/aguilar-sl112-1x12-bass-speaker-cabinet/) and a [2x10](/shop/amps-effects/aguilar-super-light-sl210-2x10-bass-cabinet-8ohm/). The [DB 410](/shop/amps-effects/aguilar-db-410-4x10in-bass-cabinet-8-ohm/) is the Aguilar 4x10 bass cabinet for larger stages. If you want one box, the [TH210C](/shop/amps-effects/aguilar-th210c-tonehammer-2x10-bass-combo/) is an Aguilar bass combo.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I practise quietly with an Aguilar bass amp sound?', a: 'Yes. The [Aguilar amPlug](/shop/amps-effects/aguilar-amplug-tonehammer-headphone-bass-amp/) plugs into your bass and lets you play through headphones.' },
+      { q: 'What does the Aguilar AGRO do?', a: 'The [AGRO](/shop/amps-effects/aguilar-agro-overdrive-pedal-v2/) is a bass overdrive that adds grit while keeping the low end.' },
+      { q: 'Can I connect two Aguilar bass cabinet models to one head?', a: 'Yes, if the total load stays at or above the head’s minimum. Two 8 ohm cabinets make a 4 ohm load.' },
+      { q: 'Which pedal evens out my playing?', a: 'A compressor. The [TLC](/shop/amps-effects/aguilar-tlc-compressor-pedal-v2/) is made for bass and helps notes sit at the same level.' },
+    ],
+  },
+
+  'altamira-guitars': {
+    title: 'Altamira Guitars: Classical & Gypsy Jazz',
+    description: 'Explore Altamira guitars for classical, flamenco and gypsy jazz, from small student sizes to concert models. Genuine stock, AUD inc. GST.',
+    h1: 'Altamira Guitars: Classical, Flamenco & Jazz',
+    intro: 'Compare Altamira guitars for a first lesson, a flamenco class or the concert stage, in full size and smaller student sizes.',
+    sections: [
+      {
+        heading: 'Which Altamira guitars are best for students?',
+        paragraphs: [
+          'Get the size right before anything else. A child of about five to seven often uses a half size, and a three-quarter size suits many up to about eleven. Taller children and adults use full size. A solid cedar top is a real benefit, because it sounds warmer and gets better as it is played.',
+          'The [Basico](/shop/guitars-basses/altamira-guitars-basico-classical-nylon-string-guitar-solid-cedar-top/) and [N100](/shop/guitars-basses/altamira-guitars-n100-classical-nylon-string-guitar-solid-cedar-top/) are the starting points. The N100 also comes as a [3/4 classical guitar](/shop/guitars-basses/altamira-guitars-n100-3-4-size-classical-nylon-string-guitar/), in [half size](/shop/guitars-basses/altamira-guitars-n100-1-2-size-classical-nylon-string-guitar/) and as a [left-handed model](/shop/guitars-basses/altamira-guitars-n100-classical-nylon-string-guitar-left-handed/).',
+        ],
+      },
+      {
+        heading: 'What changes as you move up the range?',
+        paragraphs: [
+          'Better models use more solid wood, which gives a fuller sound and more control over loud and soft notes. The finish and neck work also improve. A flamenco guitar is lighter and brighter, with a quicker attack than a classical one. Gypsy jazz models are different again, with steel strings and a strong midrange.',
+          'The [N500](/shop/guitars-basses/altamira-guitars-n500-all-solid-classical-nylon-string-guitar-cedar-ovangkol/) is all solid wood, and the [N600](/shop/guitars-basses/altamira-guitars-n600-classical-guitar-solid-cedar-rosewood/) pairs cedar with rosewood. For flamenco, see the [N300F](/shop/guitars-basses/altamira-guitars-n300f-flamenco-guitar-spruce-cypress/). Among gypsy jazz guitars, the [Model M](/shop/guitars-basses/altamira-guitars-model-m-solid-top-gypsy-jazz-guitar-w-padded-bag-spruce-maple/) is the first Altamira gypsy jazz guitar to consider.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I plug an Altamira classical guitar in?', a: 'Yes, if it has a pickup. The [N100CE](/shop/guitars-basses/altamira-n100ce-classical-guitar-w-cutaway-pickup/) has a cutaway and pickup for stage use.' },
+      { q: 'Do you have Altamira guitars for sale with a case?', a: 'Some include one, such as the [L’Orfeo](/shop/guitars-basses/altamira-guitars-l-orfeo-cr-concert-level-classical-guitar-w-case-solid-cedar-ro/). A [light case](/shop/guitars-basses/altamira-guitars-standard-light-case-for-classical-guitar/) is also sold alone.' },
+      { q: 'How do I look after a solid top?', a: 'Keep the guitar in its closed case with a humidity pack, away from hot cars, heaters and direct sun.' },
+      { q: 'Do you ship Altamira Guitars Australia-wide?', a: 'Yes. We send these classical guitars Australia-wide, with free freight over $500 AUD. See [shipping](/shipping/).' },
+    ],
+  },
+
+  'fryette-amplification': {
+    title: 'Fryette Amplification: Amps & Power Station',
+    description: 'Shop Fryette Amplification, including Power Station attenuators, Deliverance heads, power amps and FatBottom cabinets. AUD inc. GST.',
+    h1: 'Fryette Amplification: Amps, Cabs & Power Station',
+    intro: 'Fryette Amplification makes high-gain valve amps, matching cabinets and the Power Station, which helps you control the volume of a loud amp.',
+    sections: [
+      {
+        heading: 'What is the Fryette Amplification Power Station?',
+        paragraphs: [
+          'It sits between your amp and your speaker cabinet. It takes the full power of your amp as a load, then uses its own valve power amp to drive the cabinet. That means you can turn a loud amp down, or make a small amp louder, while keeping most of the feel you like.',
+          'The [PS-2A](/shop/amps-effects/fryette-amplification-power-station-v2a-50w-integrated-reactance-amplifier-ps-2a/) is the 50 watt model. The [PS-100](/shop/amps-effects/fryette-amplification-power-station-ps-100-integrated-reactance-amplifier-ps100/) has more power for loud stages. Unlike a basic guitar amp attenuator, both can add volume as well as reduce it. If you only record, the [Power Load IR](/shop/amps-effects/fryette-amplification-power-load-ir/) is the Fryette load box to look at.',
+        ],
+      },
+      {
+        heading: 'Which amp head and cabinet should you compare?',
+        paragraphs: [
+          'Pick the head by how you play. A tight, dry amp rewards accurate picking and suits heavy rhythm parts. An amp with more channels suits players who move between clean and lead. For the cabinet, two speakers are easier to carry, and four give more low end and spread. Always match the ohms.',
+          'The [Deliverance Sixty](/shop/amps-effects/fryette-deliverance-sixty-ii-guitar-amp-head/) and [One Twenty](/shop/amps-effects/fryette-deliverance-one-twenty-ii-guitar-amp-head/) are the direct, fast amps. The [Pittbull Ultra-Lead](/shop/amps-effects/fryette-amplification-pittbull-ultra-lead-ii-120w-guitar-amp/) is the larger high-gain head. For a 2x12 guitar speaker cabinet, try the [FatBottom 2x12](/shop/amps-effects/fryette-amplification-fatbottom-2x12in-speaker-cab-p50e-loaded/). The 4x12 guitar speaker cabinet is the [FatBottom 4x12](/shop/amps-effects/fryette-amplification-fatbottom-4x12in-straight-speaker-cab-f70g-loaded/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use the Power Station with any valve amp?', a: 'It works with most guitar valve amps when the power and ohm settings suit. Check the limits in the manual before you connect it.' },
+      { q: 'Does a guitar amp load box replace a cabinet?', a: 'For recording and silent practice, yes. On stage you still need a cabinet, a PA or monitors so people can hear you.' },
+      { q: 'Is there a Fryette Amplification power amp for a rack?', a: 'Yes. The [LX II](/shop/amps-effects/fryette-amplification-lx-ii-stereo-50w-valve-power-amp-gl240s-240vau/) is a stereo 50 watt valve power amp, listed as a 240V Australian model.' },
+      { q: 'Can I fit a Power Station in a rack?', a: 'Yes, with the right kit. There is a [basic kit](/shop/amps-effects/fryette-amplification-basic-power-station-rackmount-kit/) and a [deluxe kit](/shop/amps-effects/fryette-amplification-deluxe-power-station-rackmount-kit/).' },
+    ],
+  },
+
+  tanglewood: {
+    title: 'Tanglewood Guitar Range: Acoustic & Electro',
+    description: 'Find a Tanglewood guitar for a beginner or gigging player, from Strada and Crossroads to Union and Discovery. Genuine stock, AUD inc. GST.',
+    h1: 'Tanglewood Guitars: Acoustic & Electro-Acoustic',
+    intro: 'Choose a Tanglewood guitar by body size and sound, with small travel models, full dreadnoughts and versions you can plug in.',
+    sections: [
+      {
+        heading: 'Which Tanglewood guitar is best for a beginner?',
+        paragraphs: [
+          'Choose the body size that feels comfortable when you sit down. A dreadnought is loud and full, but it is deep and wide. A folk or parlour body is smaller and easier to hold, so it suits children, small adults and finger picking. Sound matters, but a guitar that hurts your shoulder will stay in its case.',
+          'The [Strada folk](/shop/guitars-basses/tanglewood-strada-folk-acoustic-guitar-spruce-mahogany-ts3/) and [Strada dreadnought](/shop/guitars-basses/tanglewood-strada-dreadnought-acoustic-guitar-spruce-mahogany-ts5/) are the lowest-priced pair. A [Tanglewood Crossroads guitar](/shop/guitars-basses/tanglewood-tc3-crossroads-orchestra-acoustic-guitar/) costs a little more, and the [Crossroads parlour](/shop/guitars-basses/tanglewood-crossroads-parlour-acoustic-guitar-tc8/) is a neat small size.',
+        ],
+      },
+      {
+        heading: 'Do you need a pickup?',
+        paragraphs: [
+          'You need one if you plan to play through a PA or amp, or record without a microphone. If you only play at home, put the money towards a better guitar. A cutaway is a separate choice. It makes the high frets easier to reach, but it does not affect whether the guitar can plug in.',
+          'The [Roadster II](/shop/guitars-basses/tanglewood-tr3-roadster-ii-acoustic-electric-guitar/) is a Tanglewood acoustic electric guitar at a lower price. The [Union solid top parlour](/shop/guitars-basses/tanglewood-twupe-union-solid-top-parlour-acoustic-electric-guitar/) has a pickup and a small body. For a plain Tanglewood acoustic guitar, look at the [Discovery Exotic](/shop/guitars-basses/tanglewood-tdbtfeb-discovery-exotic-dreadnought-acoustic-guitar-spruce-ebony/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a left-handed Tanglewood guitar?', a: 'Yes. The [Crossroads orchestra model](/shop/guitars-basses/tanglewood-tc3-lh-crossroads-orchestra-acoustic-guitar-left-handed/) comes left-handed.' },
+      { q: 'Which one is good for travel?', a: 'The [TC2 Crossroads Traveller](/shop/guitars-basses/tanglewood-tc2-crossroads-traveller-acoustic-guitar/) is small enough for holidays and school camps, and it also comes with a [pickup](/shop/guitars-basses/tanglewood-tc2-e-crossroads-traveller-acoustic-electric-guitar/).' },
+      { q: 'What is a Tanglewood 6 string banjo?', a: 'The [Union banjo](/shop/guitars-basses/tanglewood-twb18-m6-union-banjo-6-string/) is tuned like a guitar, so guitar players can use the chords they already know and still get that bright banjo sound.' },
+      { q: 'Can I buy Tanglewood guitars Australia-wide?', a: 'Yes. We ship Tanglewood guitars Australia-wide, with free freight over $500 AUD. See [shipping](/shipping/).' },
+    ],
+  },
+
+  accsoon: {
+    title: 'Accsoon CineView Wireless Video & Monitors',
+    description: 'Compare Accsoon CineView wireless video kits and monitors, plus SeeMo adapters, iPad cages and CoMo headsets. Genuine stock, AUD inc. GST.',
+    h1: 'Accsoon CineView Wireless Video & SeeMo',
+    intro: 'Send a live picture from your camera with Accsoon CineView, or turn an iPhone or iPad into a monitor with SeeMo.',
+    sections: [
+      {
+        heading: 'Which Accsoon CineView kit should you choose?',
+        paragraphs: [
+          'Check your camera’s output first. If it only has HDMI, an HDMI kit is simpler and costs less. If it has SDI, or you hire different cameras, choose a kit with both. Then decide who needs to see the picture. A phone or tablet may be enough for one person, while a crew needs receivers and monitors.',
+          'The [Accsoon CineView HE](/shop/video/accsoon-cineview-he-hdmi-wireless-video-transmitter/) is the HDMI option. The [CineView SE](/shop/video/accsoon-cineview-se-multi-spectrum-sdi-hdmi-wireless-video-transmission-system/) has SDI and HDMI. The [Accsoon CineView Master 4K](/shop/video/accsoon-cineview-master-4k60-sdi-hdmi-wireless-video-transmitter-receiver-kit/) is the one for 4K signals. The small [Accsoon CineView Nano](/shop/video/accsoon-cineview-nano-wireless-video-transmitter/) sends to a phone or tablet.',
+        ],
+      },
+      {
+        heading: 'Can a phone or tablet replace a camera monitor?',
+        paragraphs: [
+          'Often, yes. An adapter connects the camera to your iPhone or iPad, so you can see the picture on a large, sharp screen you already own. It works well for interviews and studio work. For bright sun or rough handling, a real camera monitor is stronger, brighter and easier to mount.',
+          'The [Accsoon SeeMo 4K](/shop/cables-connectors/accsoon-seemo-4k-hdmi-smartphone-adapter-for-iphone/) connects HDMI cameras to an iPhone, and the [SeeMo Pro](/shop/mobile/accsoon-seemo-pro-sdi-hdmi-to-usb-c-video-capture-adapter-for-iphone-and-ipad/) takes SDI too. If you want a real monitor with wireless built in, look at the [Accsoon M7 Pro](/shop/video/accsoon-cineview-m7-pro-7in-4k-recording-monitor-with-wireless-transmitter-recei/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I add another receiver to an Accsoon CineView set?', a: 'Usually, yes. Buy a receiver from the same family, such as the [SE receiver](/shop/video/accsoon-cineview-se-sdi-hdmi-wireless-video-receiver/), and check how many your transmitter supports.' },
+      { q: 'What is the Accsoon CoMo?', a: 'The [CoMo](/shop/radio-security/accsoon-como-wireless-intercom-headset-kit-1-host-2-remotes/) is a wireless headset kit, so a small crew can talk hands-free.' },
+      { q: 'How do I mount an iPad on set?', a: 'Use a cage. The [Accsoon PowerCage Mini](/shop/mobile/accsoon-powercage-mini/) is for the smaller iPad, and the [PowerCage II](/shop/mobile/accsoon-powercage-ii-for-ipad/) is for larger ones. Check the iPad model first.' },
+      { q: 'Will walls reduce the range?', a: 'Yes. Walls, people and busy Wi-Fi all shorten it. Keep a clear line of sight and test on location.' },
+    ],
+  },
+
+  celestion: {
+    title: 'Celestion Speakers for Guitar Amps',
+    description: 'Shop Celestion speakers for guitar amps and cabs, including Vintage 30, Greenback, Creamback and Alnico Blue. Genuine stock, AUD inc. GST.',
+    h1: 'Celestion Speakers for Guitar Amps & Cabs',
+    intro: 'Replace a worn speaker or change your tone with Celestion speakers, listed by model, power and ohms.',
+    sections: [
+      {
+        heading: 'Which Celestion speakers suit your style?',
+        paragraphs: [
+          'Think about what you want to change. If your amp sounds dull, a speaker with more upper midrange will help. If it sounds harsh, a warmer one will smooth it out. Lower-power speakers start to break up sooner, which suits blues and classic rock. Higher-power ones stay tight for heavy music and loud, clean playing.',
+          'The [Celestion Vintage 30](/shop/amps-effects/celestion-classic-vintage-30-12in-60w-speaker-8ohm/) has strong mids for rock and metal. The [Celestion Greenback](/shop/amps-effects/celestion-classic-greenback-12in-25w-speaker-8ohm/) is warm and breaks up early. The [Celestion Creamback 12](/shop/amps-effects/celestion-classic-creamback-12in-65w-speaker-8ohm/) inch model keeps some of that warmth with more power. The [Celestion Classic Lead 80](/shop/amps-effects/celestion-classic-lead-80-12in-80w-speaker-8ohm/) stays tighter.',
+        ],
+      },
+      {
+        heading: 'How do you match ohms and watts?',
+        paragraphs: [
+          'The total ohms of your speakers must match the setting on your amp. A single 8 ohm speaker is an 8 ohm load. Two 16 ohm speakers in parallel also make 8 ohms. For watts, the speakers together should handle more than the amp puts out. If you are unsure, ask a technician before you wire it.',
+          'Most models here come in 8 and 16 ohm versions, such as the [G12T-75](/shop/amps-effects/celestion-classic-g12t-75-12in-75w-speaker-16ohm/) and the [Seventy 80](/shop/amps-effects/celestion-original-seventy-80-12in-80w-speaker-16ohm/). Check the listing twice, because the wrong ohms is the most common ordering mistake. The [Copperback](/shop/amps-effects/celestion-copperback-12in-neodymium-guitar-speaker-8ohm/) uses a neodymium magnet to save weight.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Celestion V30 the same as the Vintage 30?', a: 'Yes. V30 is just the short name players use. Choose the ohms to suit your cabinet.' },
+      { q: 'What is special about the Celestion Alnico Blue?', a: 'The [Alnico Blue](/shop/amps-effects/celestion-alnico-blue-12in-15w-speaker-8ohm/) is a 15 watt speaker known for chime. The [Celestion Alnico Gold](/shop/amps-effects/celestion-alnico-gold-12in-50w-speaker-8ohm/) handles 50 watts.' },
+      { q: 'Do new Celestion speakers need time to break in?', a: 'Many players find they loosen up after some hours of normal playing. A new speaker can sound a little stiff at first.' },
+      { q: 'Can I mix two different speakers in one cabinet?', a: 'Yes, if both have the same ohms. Stay within the lower power rating of the two.' },
+    ],
+  },
+
+  lexar: {
+    title: 'Lexar SD Cards, CFexpress & Portable SSDs',
+    description: 'Shop Lexar SD cards for photo and video, plus CFexpress Type A and B, card readers and portable SSDs. Genuine stock, AUD inc. GST.',
+    h1: 'Lexar SD Cards, CFexpress & SSDs',
+    intro: 'Compare Lexar SD cards by speed and size, then add a reader or a portable SSD to keep your files moving.',
+    sections: [
+      {
+        heading: 'Which Lexar SD cards are best for video?',
+        paragraphs: [
+          'Check the video speed class your camera asks for. The 1667x cards are a good fit for most 4K recording and photo work. The 2000x cards are faster and suit high-bitrate video and long bursts. Both use UHS-II, so you need a UHS-II camera slot and reader to get the full speed.',
+          'A [1667x 256GB](/shop/computers/lexar-professional-1667x-sdxc-uhs-ii-sd-card-256gb/) is a sensible Lexar 256GB SD card for most people. The [2000x 128GB](/shop/computers/lexar-128gb-professional-2000x-uhs-ii-sdxc-memory-card/) is the quicker choice. For long recordings, the [Lexar Professional 1800x SD card](/shop/computers/lexar-professional-1800x-sdxc-uhs-ii-sd-card-1tb/) holds 1TB.',
+        ],
+      },
+      {
+        heading: 'Do you need CFexpress or a portable SSD?',
+        paragraphs: [
+          'They do different jobs. CFexpress is a camera card for high-end stills and video, and it only fits cameras with that slot. A portable SSD is for storing and editing files after the shoot. Some cameras and phones can record straight to an SSD, but check that yours can, and use a secure cable.',
+          '[Lexar CFexpress Type A](/shop/computers/lexar-256gb-professional-gold-cfexpress-4-0-type-a-memory-card/) and [Lexar CFexpress Type B](/shop/computers/lexar-256gb-professional-gold-cfexpress-4-0-type-b-memory-card/) are different sizes, so check your slot. The [Armor 700](/shop/computers/lexar-armor-700-usb-3-2-gen-2x2-portable-ssd-1tb/) is a tough Lexar portable SSD, and the [SL500](/shop/computers/lexar-sl500-portable-ssd-1tb/) is slim.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is the Lexar Professional Go portable SSD for?', a: 'The [Professional Go](/shop/computers/lexar-professional-go-sl400-ssd-black-with-hub-2tb/) is a tiny drive with a hub, made for recording video from a compatible phone.' },
+      { q: 'Which Lexar card reader should I get?', a: 'The [3-in-1 reader](/shop/computers/lexar-professional-multi-card-3-in-1-usb-3-0-reader/) suits common cards. For CFexpress, use the [Type B reader](/shop/computers/lexar-professional-workflow-cfexpress-4-0-type-b-card-reader/).' },
+      { q: 'Will Lexar SD cards work in an older camera?', a: 'Usually, at the camera’s slower speed. Very old cameras may not accept SDXC cards of 64GB or more.' },
+      { q: 'How do I keep my files safe?', a: 'Copy each card to two drives before you format it. Replace a card if your camera ever shows an error.' },
+    ],
+  },
+
+  mono: {
+    title: 'Mono Guitar Case, Gig Bag & Pedalboard Range',
+    description: 'Find a Mono guitar case for acoustic, classical or parlour guitars, plus pedalboards, power supplies and stealth bags. AUD inc. GST.',
+    h1: 'Mono Guitar Cases, Pedalboards & Bags',
+    intro: 'Carry your instrument with a Mono guitar case, and keep your pedals tidy with a matching board, bag and power supply.',
+    sections: [
+      {
+        heading: 'Which Mono guitar case fits your guitar?',
+        paragraphs: [
+          'Go by body shape, not brand. Dreadnoughts are wide and deep, while parlour and classical bodies are smaller, so a wrong bag will let the guitar move. Measure the body length, the widest point and the depth. Then decide how much padding you need. Walking to a lesson is easier on a guitar than touring.',
+          'The [Mono M80 dreadnought sleeve](/shop/guitars-basses/mono-m80-dreadnought-acoustic-sleeve-2-0-electric-black/) is slim and light for daily use. For more structure, there is a [parlour case](/shop/guitars-basses/mono-m80-acoustic-parlour-guitar-case-black/) and a [classical and OM case](/shop/guitars-basses/mono-m80-classical-om-acoustic-guitar-case-black/). The [Vertigo Ultra](/shop/guitars-basses/mono-m80-vertigo-ultra-acoustic-guitar-bag-black/) is the higher-level Mono M80 acoustic guitar case.',
+        ],
+      },
+      {
+        heading: 'What size pedalboard do you need?',
+        paragraphs: [
+          'Lay your pedals on the floor in the order you use them, with gaps for cables. Measure that space, then add room for one more pedal. A small board suits four or five compact pedals. Medium and large boards suit bigger rigs. Check that your power supply fits under the board before you buy both.',
+          'A Mono pedalboard can come as a set with a bag, such as the [small PFX](/shop/amps-effects/mono-pfx-small-pedalboard-w-club-2-0-case-black/), [medium PFX](/shop/amps-effects/mono-pfx-medium-pedalboard-w-tour-2-0-case-black/) or [large PFX](/shop/amps-effects/mono-pfx-large-pedalboard-w-pro-2-0-case-black/). The [Pedalboard Lite](/shop/amps-effects/mono-pedalboard-lite-black/) is the compact choice. Power supplies come in [small](/shop/amps-effects/mono-small-pedalboard-power-supply/) to large.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Mono guitar gig bag as safe as a hard case?', a: 'It gives good protection for daily travel and is easier to carry. For checked flights or a packed truck, a hard case is safer.' },
+      { q: 'Is there a Mono M80 dual guitar case?', a: 'Yes. The [dual bag](/shop/guitars-basses/mono-m80-dual-acoustic-and-electric-guitar-gig-bag/) carries one acoustic and one electric guitar.' },
+      { q: 'Do Mono cases have room for accessories?', a: 'Most have a pocket for leads and strings. The [Tick](/shop/guitars-basses/mono-m80-tick-v2-accessory-case-black/) is a small add-on case for extra items.' },
+      { q: 'Does a Mono guitar case suit rain?', a: 'It will handle a short walk in light rain. Dry it fully afterwards, and do not leave your guitar in a wet bag.' },
+    ],
+  },
+
+  philips: {
+    title: 'Philips Monitor Range: Office & Evnia Gaming',
+    description: 'Compare every Philips monitor we sell, from 24 inch office screens to 4K, ultrawide and Evnia gaming displays. Genuine stock, AUD inc. GST.',
+    h1: 'Philips Monitors for Work & Gaming',
+    intro: 'Pick a Philips monitor for the office, a portable second screen, or an Evnia display for faster games.',
+    sections: [
+      {
+        heading: 'Which Philips monitor should you choose?',
+        paragraphs: [
+          'Start with the desk and the job. A 24 inch Full HD screen is fine for email and web work. At 27 inches, QHD or 4K keeps text sharper. If you work with many windows, a curved ultrawide can replace two screens. Then check the ports, because USB-C can charge a laptop with one cable.',
+          'The [24E1N1200A](/shop/computers/philips-24e1n1200a-23-8in-fhd-1ms-100hz-ips-monitor/) is a simple Philips computer monitor. For a sharper Philips 27 inch monitor, compare the [QHD model](/shop/computers/philips-27b2u4601-27in-qhd-120hz-4ms-ips-monitor-with-type-c/) with the [4K model](/shop/computers/philips-27b1u3900-27in-4k-uhd-60hz-4ms-ips-monitor-with-type-c-90w/). The [34 inch curved model](/shop/computers/philips-34b2u5600c-34in-uwqhd-4ms-100hz-va-curved-monitor/) suits busy desks.',
+        ],
+      },
+      {
+        heading: 'Is Philips Evnia worth it for gaming?',
+        paragraphs: [
+          'It is if your computer or console can send more than 60 frames per second. A higher refresh rate makes motion smoother. A curved screen fills more of your view, which suits racing and flight games. OLED gives deep blacks, but avoid leaving a still picture on it for many hours at a time.',
+          'The [Philips Evnia 32M2C3500L](/shop/computers/philips-evnia-32m2c3500l-31-5in-180hz-qhd-ips-curved-gaming-monitor/) is a curved QHD screen at 180Hz. The [Philips Evnia 34](/shop/computers/philips-evnia-34in-uwqhd-0-5ms-180hz-fast-va-curved-gaming-monitor/) inch model is ultrawide. The [49 inch OLED](/shop/computers/philips-evnia-49m2c8900-48-9in-240hz-super-ultra-wide-oled-gaming-monitor/) is the largest, so measure your desk first.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you sell portable Philips monitors?', a: 'Yes. The [16B1P3300](/shop/computers/philips-16b1p3300-15-6in-fhd-w-led-usb-c-ips-portable-monitor/) is a 15.6 inch USB-C screen that travels with a laptop.' },
+      { q: 'Can one USB-C cable run a Philips monitor and charge my laptop?', a: 'Yes, on models with power delivery. Check that the watts listed match what your laptop charger supplies.' },
+      { q: 'Is a Philips PC monitor good for photo editing?', a: 'A 4K IPS model is a good start. Calibrate it with a colour tool if you print or work for clients.' },
+      { q: 'Is there a touch screen model?', a: 'Yes. The [242B9T](/shop/computers/philips-b-line-242b9t-23-8in-fhd-touch-ips-monitor/) is a 23.8 inch touch monitor for counters and shared desks.' },
+    ],
+  },
+
+  mammoth: {
+    title: 'Mammoth Acoustic Guitar Cases & Gig Bags',
+    description: 'Shop Mammoth acoustic guitar cases and gig bags, plus keyboard stands, benches and speaker cables. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Mammoth Acoustic Guitar Cases, Bags & Stands',
+    intro: 'Protect your instrument with Mammoth acoustic guitar cases and padded bags, and pick up the stands and cables you need for a gig.',
+    sections: [
+      {
+        heading: 'How do you choose between acoustic guitar cases and bags?',
+        paragraphs: [
+          'Choose a hard case if the guitar travels in a van, sits under other gear or is stored for long periods. Choose a gig bag if you walk or take public transport, because it is lighter and has shoulder straps. Thick padding is worth paying for. Check the body shape too, since a loose fit lets the guitar knock around.',
+          'The Woody range has a hard acoustic guitar case for a [dreadnought](/shop/guitars-basses/mammoth-woodyw-dreadnaught-acoustic-guitar-case/), a [jumbo](/shop/guitars-basses/mammoth-woodyj-jumbo-acoustic-guitar-case/) and an [OM body](/shop/guitars-basses/mammoth-woodyom-om-acoustic-guitar-case/). There is also a [12 string acoustic guitar case](/shop/guitars-basses/mammoth-woody12-12-string-acoustic-guitar-case/). The [Royal W](/shop/guitars-basses/mammoth-royal-w-premium-heavy-duty-acoustic-guitar-gigbag/) is the premium padded bag.',
+        ],
+      },
+      {
+        heading: 'Which bag or case suits a classical guitar?',
+        paragraphs: [
+          'A classical guitar has a wider neck and a shorter body than a dreadnought, so buy a bag made for that shape. Students often carry a guitar to school each week, and a padded bag with straps is enough for that. If the guitar is valuable or goes in a car boot often, a hard case is better.',
+          'The [Woody C](/shop/guitars-basses/mammoth-woodyc-classical-guitar-case/) is the hard classical guitar case. For a classical guitar gig bag, compare the simple [MAM10C](/shop/guitars-basses/mammoth-mam10c-classical-guitar-gig-bag/) with the thicker [Royal C](/shop/guitars-basses/mammoth-royal-c-premium-heavy-duty-classical-guitar-gigbag/). Smaller students can use the [3/4 size bag](/shop/guitars-basses/mammoth-3-4-size-heavy-duty-classical-nylon-string-acoustic-bag/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I take acoustic guitar cases on a plane?', a: 'Rules differ by airline. Some allow a small guitar in the cabin, and others do not. Loosen the strings a little before you check a guitar in.' },
+      { q: 'Which Mammoth keyboard stand is stronger?', a: 'Both are an X style keyboard stand. The [Key Two](/shop/keys-synths/mammoth-key-two-double-braced-x-frame-keyboard-stand/) is double braced, so it is steadier than the [Key One](/shop/keys-synths/mammoth-key-one-single-braced-x-frame-keyboard-stand/).' },
+      { q: 'Can I use a guitar lead as a speaker cable?', a: 'No. Use a real guitar cabinet speaker cable between the head and cabinet, such as the [3ft jack cable](/shop/cables-connectors/mammoth-mam-spk-jj3-speaker-cable-3ft-jack-to-jack/). A guitar lead can overheat.' },
+      { q: 'Do you have longer speaker cables?', a: 'Yes. Jack and Speakon versions go up to [50ft](/shop/cables-connectors/mammoth-mam-spkn-nn50-speaker-cable-50ft-speakon-to-speakon/).' },
+    ],
+  },
+
+  adam: {
+    title: 'ADAM Audio Studio Monitors & Subwoofers',
+    description: 'Compare ADAM Audio studio monitors, from T5V and D3V to the A and S Series, plus subwoofers and headphones. AUD inc. GST.',
+    h1: 'ADAM Audio Studio Monitors & Subwoofers',
+    intro: 'Hear more detail in your mix with ADAM Audio, from compact desktop speakers to large three-way studio monitors for treated rooms.',
+    sections: [
+      {
+        heading: 'Which ADAM Audio studio monitors suit your room?',
+        paragraphs: [
+          'Match the speaker to the size of the room. Four or five inch woofers suit a bedroom or small office. Seven inch models work in a medium room with some space behind you. Eight inches and larger need a bigger, treated room, or the bass will sound uneven. Leave some budget for stands and simple acoustic panels.',
+          'The [ADAM Audio T5V](/shop/music-audio/adam-audio-t5v-2-way-studio-monitor-single/) is a popular size for home studios, and the [ADAM Audio T7V](/shop/music-audio/adam-audio-t7v-2-way-studio-monitor-single/) reaches lower. For a very small desk, look at the [D3V](/shop/music-audio/adam-audio-d3v-active-desktop-monitor-system-black/) system. The [A4V](/shop/music-audio/adam-audio-a-series-a4v-4in-nearfield-active-studio-monitor-single/) and [A7V](/shop/music-audio/adam-audio-a-series-a7v-7in-nearfield-active-studio-monitor-single/) are the next step up.',
+        ],
+      },
+      {
+        heading: 'Do you need a subwoofer?',
+        paragraphs: [
+          'Not always. In a small, untreated room a sub can cause more problems than it solves. It helps if you mix bass-heavy music or film sound, or if your monitors are small and the room is treated. Set the level low, so you notice it only when you turn it off. Then check mixes on other speakers.',
+          'The [ADAM Audio T10S](/shop/music-audio/adam-audio-t10s-active-10in-studio-subwoofer/) matches the T Series. The [Sub8 Pro](/shop/music-audio/adam-audio-sub8-pro-studio-subwoofer/) and [Sub10 Pro](/shop/music-audio/adam-audio-sub10-pro-studio-subwoofer/) suit larger setups, and the [Sub15](/shop/music-audio/adam-audio-sub15-15-5in-active-studio-subwoofer/) is for big rooms.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are these speakers sold as a pair?', a: 'Most are sold one at a time, and the name says “single”. Order two for stereo. The D3V is a complete system.' },
+      { q: 'How far apart should studio monitors be?', a: 'Place them the same distance from each other as from your head, with the tweeters at ear height.' },
+      { q: 'Is there an ADAM Audio A4V in white?', a: 'Yes. The [limited edition A4V](/shop/music-audio/adam-audio-limited-edition-a4v-white-4in-studio-monitor-single/) comes in white.' },
+      { q: 'Do you sell ADAM Audio studio headphones?', a: 'Yes. The [SP-5](/shop/music-audio/adam-audio-sp5-studio-pro-headphones-sp-5/) is useful for checking a mix late at night or away from the studio.' },
+    ],
+  },
+
+  hercules: {
+    title: 'Hercules Music Stand & Instrument Stands',
+    description: 'Find a Hercules music stand, keyboard stand or stand for sax, trumpet, flute, clarinet and tuba. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Hercules Music Stand, Keyboard & Instrument Range',
+    intro: 'Choose a Hercules music stand for rehearsals, or a stand that holds your saxophone, trumpet or keyboard safely between songs.',
+    sections: [
+      {
+        heading: 'Which Hercules music stand should you buy?',
+        paragraphs: [
+          'Think about how often you carry it. A folding stand with a bag is best for students and players who move between venues. A stronger folding stand suits people who use thick folders. Set the desk so your eyes look slightly down, not at the floor, because that keeps your neck and breathing relaxed.',
+          'The [three-section stand](/shop/brass-woodwind/hercules-three-section-music-stand-with-bag/) comes with a bag, so it is easy to take to lessons. The [BS301B](/shop/brass-woodwind/hercules-bs301b-folding-music-stand/) is a sturdier folding model. If you play outside, clip your pages down. Wind can tip any light stand, so place it with care and keep the legs wide.',
+        ],
+      },
+      {
+        heading: 'How do you pick an instrument stand?',
+        paragraphs: [
+          'Choose one made for your exact instrument, because the bell and body need the right support. If you play more than one instrument in a show, a multi stand saves floor space. In-bell stands fold small and travel inside the instrument. Always test the balance slowly before you let go of an expensive instrument.',
+          'The [alto or tenor stand](/shop/brass-woodwind/hercules-alto-or-tenor-sax-stand/) works as an alto saxophone stand and also holds a tenor. The [Hercules TravLite trumpet stand](/shop/brass-woodwind/hercules-travlite-in-bell-trumpet-cornet-stand/) and [Hercules TravLite trombone stand](/shop/brass-woodwind/hercules-travlite-in-bell-trombone-stand/) fit in the bell. Need a clarinet stand that holds more? Try the [combination stand](/shop/brass-woodwind/hercules-combination-stand-2-clarinets-flutes-and-piccolo/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Hercules keyboard stand is most stable?', a: 'The [Z-style KS400B](/shop/keys-synths/hercules-ks400b-z-style-autolock-keyboard-stand/) gives good support and leg room. For lighter keyboards, the [Hercules EZ-LOK keyboard stand](/shop/keys-synths/hercules-ks110b-ez-lok-single-x-keyboard-stand/) folds flat.' },
+      { q: 'Is there a Hercules 2 tier keyboard stand?', a: 'Yes. The [KS410B](/shop/keys-synths/hercules-ks410b-z-style-autolock-keyboard-stand-2-tier/) holds two keyboards.' },
+      { q: 'Do you have stands for large brass?', a: 'Yes. There is a [tuba and euphonium stand](/shop/brass-woodwind/hercules-tuba-euphonium-baritone-horn-alto-horn-stand/) and a [sousaphone stand](/shop/brass-woodwind/hercules-sousaphone-stand/).' },
+      { q: 'Can a Hercules music stand hold a tablet?', a: 'It can hold a tablet on the desk, but it may slide. A tablet clamp is safer for concerts.' },
+    ],
+  },
+
+  warwick: {
+    title: 'Warwick Bass Amps, Gnome Cabs & RockBoard',
+    description: 'Shop Warwick bass amps, Gnome cabinets, RockBoard pedalboards and a fretless RockBass Streamer. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Warwick Bass Amps, Cabinets & RockBoard',
+    intro: 'Put together a light Warwick bass rig with a Gnome head and cabinet, and carry your pedals on a RockBoard.',
+    sections: [
+      {
+        heading: 'Which Warwick bass amp should you choose?',
+        paragraphs: [
+          'Pick the power by where you play. Around 200 watts is enough for home, recording and small rehearsals. For band gigs with a drummer, 300 watts is more comfortable. For larger stages, 600 watts gives you clean headroom. Models with USB can also connect to a computer, which is handy for recording practice and lessons.',
+          'The [Warwick Gnome](/shop/amps-effects/warwick-gnome-200w-mini-bass-amp-head/) is a 200 watt head small enough for a gig bag pocket. The [Gnome i](/shop/amps-effects/warwick-gnome-i-200w-mini-bass-amp-head-w-usb/) adds USB. The [Gnome i Pro V2](/shop/amps-effects/warwick-gnome-i-pro-v2-300w-mini-bass-amp-head-w-usb/) has 300 watts, and the [600 watt model](/shop/amps-effects/warwick-gnome-600w-mini-bass-amp-head-w-usb/) is the strongest Warwick Gnome bass amp here.',
+        ],
+      },
+      {
+        heading: 'What cabinet and pedalboard should go with it?',
+        paragraphs: [
+          'A small head still needs a cabinet that moves enough air. One 10 inch speaker is fine for home. A 2x10 or 1x15 is better with a band. Check the ohms, because most small heads give full power only at 4 ohms. For pedals, measure your layout first and leave space for a power supply.',
+          'A [1x10 Warwick Gnome cabinet](/shop/amps-effects/warwick-amplification-1x10in-gnome-cabinet-8ohm/) is easy to carry, and the [2x10](/shop/amps-effects/warwick-amplification-2x10in-gnome-cabinet-4ohm/) suits rehearsals and gigs. For pedals, the [Warwick RockBoard Tres 3.1](/shop/amps-effects/warwick-rockboard-tres-3-1-pedalboard-w-bag/) is a mid-size board with a bag, and the [Duo 2.1](/shop/amps-effects/warwick-rockboard-duo-2-1-pedalboard-w-bag/) is smaller.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you sell a Warwick bass guitar?', a: 'Yes. The [RockBass Streamer NT](/shop/guitars-basses/warwick-rockbass-streamer-nt-fretless-4-string-natural-transparent-high-polish/) is a fretless four-string.' },
+      { q: 'Is a fretless Warwick bass hard to play?', a: 'It takes more practice, because you must place your fingers exactly to stay in tune. Players with some experience usually adapt faster.' },
+      { q: 'Should I get a RockBoard pedalboard with a bag or a flight case?', a: 'A bag is lighter for local gigs. A [flight case](/shop/cases-bags/warwick-rockboard-duo-2-2-pedalboard-w-flight-case/) is safer for touring and shared vans.' },
+      { q: 'Can I add a second cabinet?', a: 'Yes, if the total ohms stay at or above the head’s minimum. Two 8 ohm cabinets equal 4 ohms.' },
+    ],
+  },
 };

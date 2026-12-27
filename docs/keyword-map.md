@@ -3661,6 +3661,236 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | jim dunlop crybaby wah pedal | (none) | 20 | n/a |
 | jim dunlop guitar strings | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 7 (Semrush Australia, approved 2026-12-27)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Vater | vater 1a sticks | vater drumsticks |
+| Zo | dj zo | zo plastic instruments |
+| Focusrite | focusrite interface 2i2 | focusrite audio interface |
+| On Stage | piano on stage | on stage stands |
+| Accsoon | accsoon cage | accsoon cineview |
+| Celestion | celestion speaker | celestion speakers |
+| Lexar | usb lexar | lexar sd cards |
+| Mono | mono amp | mono guitar case |
+| Philips | philips earbud headphones | philips monitor |
+| Mammoth | mammoth | acoustic guitar cases |
+| ADAM | adam | adam audio |
+| Hercules | hercules mic stand | hercules music stand |
+
+### `/brands/prograde-digital/` ProGrade Digital (primary: prograde digital)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| prograde digital v90 sd card | (none) | 30 | n/a |
+| prograde digital cfexpress type a | (none) | 20 | n/a |
+| prograde digital cfexpress type b | (none) | 20 | n/a |
+| prograde digital card reader | (none) | 20 | n/a |
+| prograde digital sd card | (none) | 20 | n/a |
+
+### `/brands/smallhd/` SmallHD (primary: smallhd monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| smallhd cine 7 | (none) | 50 | n/a |
+| smallhd cine 5 monitor | (none) | 20 | n/a |
+| smallhd cine 13 | (none) | 20 | n/a |
+| smallhd cine 24 | (none) | 20 | n/a |
+| smallhd 4k monitor | (none) | 20 | n/a |
+| smallhd 7 inch monitor | (none) | 20 | n/a |
+| smallhd camera monitor | (none) | 20 | n/a |
+
+### `/brands/vater/` Vater (primary: vater drumsticks)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vater 5a | (none) | 20 | n/a |
+| vater 5b | (none) | 20 | n/a |
+| vater 7a | (none) | 20 | n/a |
+| vater goodwood 5a | (none) | 20 | n/a |
+| vater fusion drumsticks | (none) | 20 | n/a |
+| vater brushes | (none) | 20 | n/a |
+| vater cajon brushes | (none) | 20 | n/a |
+| vater acoustick | (none) | 20 | n/a |
+| vater drumsticks australia | (none) | 20 | n/a |
+
+### `/brands/zo/` Zo (primary: zo plastic instruments)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| zo plastic trumpet | (none) | 20 | n/a |
+| zo plastic trombone | (none) | 20 | n/a |
+| zo plastic tuba | (none) | 20 | n/a |
+| zo plastic flugelhorn | (none) | 20 | n/a |
+| zo academy | (none) | 20 | n/a |
+
+### `/brands/beyerdynamic/` Beyerdynamic (primary: beyerdynamic headphones)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| beyerdynamic dt 770 | C | 880 | 24 |
+| beyerdynamic dt 990 | IC | 170 | 24 |
+| beyerdynamic dt 1770 pro | IC | 140 | 19 |
+| beyerdynamic dt 880 pro | IT | 110 | 16 |
+| beyerdynamic dt 270 pro | N | 90 | 23 |
+| beyerdynamic microphone | IT | 70 | 23 |
+| beyerdynamic dt 900 pro x headphones | (none) | 50 | n/a |
+
+### `/brands/focusrite/` Focusrite (primary: focusrite audio interface)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| focusrite scarlett 2i2 | (none) | 1,900 | 31 |
+| focusrite scarlett | T | 1,300 | 26 |
+| focusrite scarlett solo audio interface | IC | 320 | 28 |
+| focusrite scarlett 4i4 | N | 210 | 19 |
+| focusrite scarlett 18i20 | N | 390 | 19 |
+| focusrite clarett | NT | 140 | 21 |
+| focusrite isa c8x | (none) | 50 | n/a |
+
+### `/brands/on-stage/` On Stage (primary: on stage stands)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| on stage piano bench | (none) | 20 | n/a |
+| on stage rs7000 tilt back amp stand | (none) | 30 | n/a |
+| 2 tier keyboard stand | IC | 90 | 7 |
+| 3 tier keyboard stand | (none) | 30 | n/a |
+| onstage z stand | (none) | 20 | n/a |
+| adjustable keyboard stand | (none) | 30 | n/a |
+
+### `/brands/aguilar/` Aguilar (primary: aguilar bass amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| aguilar tone hammer | C | 110 | 17 |
+| aguilar tone hammer 500 | (none) | 40 | n/a |
+| aguilar bass cabinet | (none) | 20 | n/a |
+| aguilar 4x10 bass cabinet | (none) | 20 | n/a |
+| aguilar bass combo | (none) | 20 | n/a |
+| aguilar amplug | (none) | 20 | n/a |
+| aguilar agro | (none) | 20 | n/a |
+
+### `/brands/altamira-guitars/` Altamira Guitars (primary: altamira guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| altamira guitars australia | (none) | 20 | n/a |
+| altamira guitars for sale | (none) | 20 | n/a |
+| altamira gypsy jazz guitar | (none) | 20 | n/a |
+| gypsy jazz guitars | C | 110 | 18 |
+| 3/4 classical guitar | C | 50 | 7 |
+| classical guitars australia | C | 50 | 6 |
+
+### `/brands/fryette-amplification/` Fryette Amplification (primary: fryette amplification)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fryette load box | (none) | 20 | n/a |
+| guitar amp attenuator | IC | 110 | 18 |
+| guitar amp load box | (none) | 20 | n/a |
+| 2x12 guitar speaker cabinet | (none) | 20 | n/a |
+| 4x12 guitar speaker cabinet | (none) | 30 | n/a |
+
+### `/brands/tanglewood/` Tanglewood (primary: tanglewood guitar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tanglewood guitars | N | 590 | 20 |
+| tanglewood acoustic guitar | IT | 210 | 10 |
+| tanglewood acoustic electric guitar | C | 70 | 6 |
+| tanglewood crossroads guitar | (none) | 30 | n/a |
+| tanglewood 6 string banjo | (none) | 20 | n/a |
+| tanglewood guitars australia | (none) | 40 | n/a |
+
+### `/brands/accsoon/` Accsoon (primary: accsoon cineview)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| accsoon cineview he | (none) | 30 | n/a |
+| accsoon cineview master 4k | (none) | 30 | n/a |
+| accsoon m7 pro | T | 50 | 18 |
+| accsoon seemo 4k | (none) | 30 | n/a |
+| accsoon cineview nano | (none) | 20 | n/a |
+| accsoon como | (none) | 20 | n/a |
+| accsoon powercage mini | (none) | 20 | n/a |
+
+### `/brands/celestion/` Celestion (primary: celestion speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| celestion vintage 30 | IC | 170 | 9 |
+| celestion greenback | IT | 90 | 14 |
+| celestion creamback 12 | (none) | 20 | n/a |
+| celestion alnico blue | (none) | 20 | n/a |
+| celestion alnico gold | (none) | 20 | n/a |
+| celestion classic lead 80 | (none) | 20 | n/a |
+| celestion v30 | (none) | 50 | n/a |
+
+### `/brands/lexar/` Lexar (primary: lexar sd cards)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lexar portable ssd | IC | 260 | 23 |
+| lexar professional go portable ssd | T | 110 | 21 |
+| lexar cfexpress type a | (none) | 30 | n/a |
+| lexar cfexpress type b | (none) | 30 | n/a |
+| lexar card reader | (none) | 50 | n/a |
+| lexar 256gb sd card | (none) | 30 | n/a |
+| lexar professional 1800x sd card | (none) | 30 | n/a |
+
+### `/brands/mono/` Mono (primary: mono guitar case)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mono pedalboard | IT | 110 | 9 |
+| mono cases | IT | 90 | 9 |
+| mono m80 | (none) | 40 | n/a |
+| mono m80 acoustic guitar case | (none) | 20 | n/a |
+| mono guitar gig bag | (none) | 20 | n/a |
+| mono m80 dreadnought | (none) | 20 | n/a |
+| mono m80 dual guitar case | (none) | 20 | n/a |
+
+### `/brands/philips/` Philips (primary: philips monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| philips monitors | N | 590 | 21 |
+| philips 27 inch monitor | C | 210 | 25 |
+| philips evnia | T | 210 | 25 |
+| philips computer monitor | IT | 90 | 22 |
+| philips evnia 32m2c3500l | (none) | 30 | n/a |
+| philips evnia 34 | (none) | 30 | n/a |
+| philips pc monitor | T | 90 | 18 |
+
+### `/brands/mammoth/` Mammoth (primary: acoustic guitar cases)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| classical guitar case | T | 50 | 6 |
+| classical guitar gig bag | (none) | 20 | n/a |
+| 12 string acoustic guitar case | (none) | 20 | n/a |
+| hard acoustic guitar case | (none) | 30 | n/a |
+| guitar cabinet speaker cable | (none) | 20 | n/a |
+| x style keyboard stand | (none) | 50 | n/a |
+
+### `/brands/adam/` ADAM (primary: adam audio)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| adam audio t5v | IT | 480 | 21 |
+| adam audio t7v | N | 260 | 29 |
+| adam audio studio monitors | NC | 70 | 16 |
+| adam audio a4v | (none) | 50 | n/a |
+| adam audio t10s | (none) | 50 | n/a |
+| adam audio studio headphones | (none) | 30 | n/a |
+
+### `/brands/hercules/` Hercules (primary: hercules music stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hercules keyboard stand | (none) | 20 | n/a |
+| hercules ez lok keyboard stand | (none) | 20 | n/a |
+| hercules 2 tier keyboard stand | (none) | 20 | n/a |
+| hercules travlite trumpet stand | (none) | 20 | n/a |
+| hercules travlite trombone stand | (none) | 20 | n/a |
+| alto saxophone stand | (none) | 40 | n/a |
+| clarinet stand | IC | 140 | 8 |
+
+### `/brands/warwick/` Warwick (primary: warwick bass)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| warwick bass guitar | C | 320 | 17 |
+| warwick gnome bass amp | (none) | 20 | n/a |
+| warwick gnome cabinet | (none) | 20 | n/a |
+| warwick rockboard | NC | 140 | 12 |
+| rockboard pedalboard | N | 140 | 7 |
+| warwick rockboard tres 3.1 | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -3809,23 +4039,23 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Jim Dunlop | jim dunlop crybaby wah | (none) | 20 | n/a |
 | Brand: ProGrade Digital | prograde digital | (none) | 30 | n/a |
 | Brand: SmallHD | smallhd monitor | NC | 70 | 19 |
-| Brand: Vater | vater 1a sticks | (none) | 20 | n/a |
-| Brand: Zo | dj zo | (none) | 20 | n/a |
+| Brand: Vater | vater drumsticks | (none) | 20 | n/a |
+| Brand: Zo | zo plastic instruments | (none) | 20 | n/a |
 | Brand: Beyerdynamic | beyerdynamic headphones | NT | 320 | 18 |
-| Brand: Focusrite | focusrite interface 2i2 | T | 320 | 27 |
-| Brand: On Stage | piano on stage | I | 170 | 14 |
+| Brand: Focusrite | focusrite audio interface | NT | 210 | 8 |
+| Brand: On Stage | on stage stands | (none) | 30 | n/a |
 | Brand: Aguilar | aguilar bass amp | (none) | 30 | n/a |
 | Brand: Altamira Guitars | altamira guitars | NC | 70 | 13 |
 | Brand: Fryette Amplification | fryette amplification | (none) | 20 | n/a |
-| Brand: Lexar | usb lexar | IT | 70 | 17 |
+| Brand: Lexar | lexar sd cards | C | 170 | 22 |
 | Brand: Tanglewood | tanglewood guitar | IT | 880 | 10 |
-| Brand: Accsoon | accsoon cage | (none) | 20 | n/a |
-| Brand: Celestion | celestion speaker | NC | 170 | 16 |
-| Brand: Mono | mono amp | C | 260 | 12 |
-| Brand: Philips | philips earbud headphones | IT | 590 | 21 |
-| Brand: Mammoth | mammoth | IT | 5400 | 63 |
-| Brand: ADAM | adam | I | 5400 | 35 |
-| Brand: Hercules | hercules mic stand | IT | 170 | 8 |
+| Brand: Accsoon | accsoon cineview | N | 50 | 17 |
+| Brand: Celestion | celestion speakers | N | 170 | 24 |
+| Brand: Mono | mono guitar case | NT | 90 | 15 |
+| Brand: Philips | philips monitor | NC | 720 | 21 |
+| Brand: Mammoth | acoustic guitar cases | C | 110 | 8 |
+| Brand: ADAM | adam audio | N | 480 | 21 |
+| Brand: Hercules | hercules music stand | NT | 140 | 7 |
 | Brand: Warwick | warwick bass | C | 480 | 15 |
 | Brand: Saramonic | saramonic mic | IT | 70 | 15 |
 | Brand: Westcott | flash westcott | (none) | 20 | n/a |

@@ -50497,7 +50497,7 @@ export const DRUMS_PERCUSSION_IMPORT_PRODUCTS = [
   "brand": "Evans",
   "category": "drums-percussion",
   "subcategory": "Drum Heads",
-  "price": 1111,
+  "price": 161,
   "sku": "evans-db-one-20-bass-drum-batter",
   "stockShort": "In stock",
   "imported": true,

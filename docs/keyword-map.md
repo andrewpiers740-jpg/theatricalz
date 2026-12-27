@@ -2639,6 +2639,235 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | mxr guitar effects | C | 110 | 8 |
 | mxr reverb | IT | 70 | 21 |
 
+## Brand page secondary keywords, batch 3 (Semrush Australia, 2026-12-27, approved 2026-12-27)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Vox | vox ac10 amplifier | vox amps |
+| Orange | orange | orange amps |
+| Pro Tec | pro tec bag | protec cases |
+| Gibson Epiphone | gibson epiphone guitar | epiphone guitars |
+| Gibson | gibson paul guitar | gibson guitars |
+| TC Electronic | tc electronic flashback pedal | tc electronic pedals |
+| Friedman Amplification | friedman amplification | friedman amps |
+| Panasonic | camera video panasonic | panasonic lumix camera |
+| Uniden | uniden walkie talkie | uniden uhf |
+| Tilta | a7siii tilta cage | tilta camera cage |
+| NiSi | nisi nd filter | nisi filters |
+| Audix | audix d6 mic | audix drum mic kit |
+
+### `/brands/vox/` Vox (primary: vox amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vox ac10 | C | 260 | 25 |
+| vox ac4 amp | C | 170 | 16 |
+| vox amplug headphone amp | C | 70 | 13 |
+| vox mv50 ac | C | 90 | 10 |
+| vox wah pedal | IC | 110 | 18 |
+| vox bass amp | C | 70 | 7 |
+| vox guitar amp | C | 70 | 16 |
+
+### `/brands/logitech/` Logitech (primary: logitech keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| logitech wireless keyboard | IC | 1,300 | 31 |
+| logitech mx keys mini | IT | 720 | 28 |
+| logitech wireless keyboard and mouse | C | 720 | 24 |
+| logitech webcams | IC | 320 | 22 |
+| logitech streamcam | IC | 480 | 30 |
+| logitech rally bar | IC | 720 | 13 |
+| logitech rally bar mini | IT | 260 | 19 |
+
+### `/brands/orange/` Orange (primary: orange amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| orange amp | C | 720 | 21 |
+| orange bass amp | C | 210 | 28 |
+| orange crush amps | C | 90 | 17 |
+| orange crush 35rt | IC | 260 | 12 |
+| orange crush bass 50 | T | 90 | 15 |
+| orange guitar amplifier | C | 70 | 7 |
+
+### `/brands/pro-tec/` Pro Tec (primary: protec cases)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| protec double trumpet case | (none) | 20 | n/a |
+| protec alto sax case | (none) | 20 | n/a |
+| protec baritone sax case | (none) | 20 | n/a |
+| protec flute case | (none) | 20 | n/a |
+| protec clarinet case | (none) | 20 | n/a |
+| protec bassoon case | (none) | 20 | n/a |
+
+### `/brands/gibson-epiphone/` Gibson Epiphone (primary: epiphone guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| epiphone acoustic guitar | C | 320 | 16 |
+| epiphone acoustic guitars | C | 260 | 10 |
+| epiphone acoustic electric guitar | (none) | 40 | n/a |
+| epiphone electric guitar | C | 140 | 8 |
+| epiphone guitars australia | C | 140 | 8 |
+
+### `/brands/godox/` Godox (primary: godox light)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| godox flash | (none) | 880 | 27 |
+| godox lights | NC | 170 | 18 |
+| godox softbox | C | 140 | 12 |
+| godox flash for canon | IC | 90 | 24 |
+| godox flash for sony | T | 140 | 11 |
+| godox lux master | C | 90 | 8 |
+| godox ad600 pro ii | C | 90 | 9 |
+| godox flash trigger | C | 90 | 17 |
+| godox australia | C | 90 | 14 |
+
+### `/brands/gibson/` Gibson (primary: gibson guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| gibson hummingbird | C | 720 | 27 |
+| gibson acoustic guitar | C | 480 | 22 |
+| gibson acoustic guitars | C | 140 | 23 |
+| gibson j-45 acoustic guitar | IC | 390 | 18 |
+| gibson j45 standard | C | 70 | 17 |
+| gibson l-00 | IC | 50 | 12 |
+
+### `/brands/tc-electronic/` TC Electronic (primary: tc electronic pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tc electronic ditto looper | IC | 260 | 24 |
+| tc electronic flashback delay pedal | IT | 140 | 11 |
+| tc electronic hall of fame 2 | IT | 90 | 17 |
+| tc electronic spark booster | IC | 110 | 12 |
+| tc electronic ditto x4 looper | IT | 90 | 14 |
+| tc electronic guitar pedals | IT | 70 | 12 |
+| tc electronic plethora x3 | (none) | 40 | n/a |
+
+### `/brands/laowa/` Laowa (primary: laowa lenses)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| laowa lens | NT | 110 | 19 |
+| laowa 10mm | IT | 260 | 6 |
+| laowa 12mm | C | 110 | 22 |
+| laowa nanomorph anamorphic | (none) | 30 | n/a |
+| laowa nanomorph cinema lenses | (none) | 20 | n/a |
+
+### `/brands/friedman-amplification/` Friedman Amplification (primary: friedman amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| friedman amplifiers | C | 170 | 12 |
+| friedman amp | C | 90 | 9 |
+| friedman be amp | IC | 90 | 9 |
+| friedman overdrive pedal | (none) | 20 | n/a |
+| friedman distortion pedal | (none) | 20 | n/a |
+
+### `/brands/panasonic/` Panasonic (primary: panasonic lumix camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| panasonic lumix s9 | IT | 480 | 17 |
+| panasonic s5 ii | C | 210 | 26 |
+| lumix cameras | IC | 480 | 28 |
+| panasonic lumix lenses | (none) | 30 | n/a |
+| panasonic video camera | IT | 210 | 19 |
+| panasonic toughbook | IT | 880 | 17 |
+| panasonic toughbook laptop | T | 260 | 18 |
+
+### `/brands/uniden/` Uniden (primary: uniden uhf)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| uniden uhf radio | IT | 720 | 20 |
+| uniden walkie talkie | IT | 1,600 | 17 |
+| uniden uhf handheld | IT | 390 | 14 |
+| uniden xtrak 50 | IT | 390 | 18 |
+| uniden xtrak 80 pro | T | 390 | 18 |
+| uniden uhf antenna | IT | 390 | 17 |
+| uniden dash cam | IT | 2,900 | 22 |
+| uniden security camera | IT | 320 | 16 |
+
+### `/brands/tilta/` Tilta (primary: tilta camera cage)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tilta cage | (none) | 20 | n/a |
+| fx3 tilta cage | (none) | 20 | n/a |
+| fx6 tilta cage | (none) | 20 | n/a |
+| tilta nucleus nano ii | (none) | 20 | n/a |
+| tilta follow focus | (none) | 20 | n/a |
+| tilta matte box | (none) | 20 | n/a |
+| tilta battery plate | (none) | 20 | n/a |
+| tilta hydra alien | T | 50 | 5 |
+
+### `/brands/warm-audio/` Warm Audio (primary: warm audio microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| warm audio mic | C | 70 | 20 |
+| warm audio wa-47 | (none) | 30 | n/a |
+| warm audio wa 47jr microphone | (none) | 30 | n/a |
+| warm audio wa73 | (none) | 20 | n/a |
+| warm audio preamp | (none) | 20 | n/a |
+| warm audio compressor | (none) | 20 | n/a |
+| warm audio pedals | (none) | 30 | n/a |
+
+### `/brands/ashdown/` Ashdown (primary: ashdown bass amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ashdown bass amplifier | (none) | 30 | n/a |
+| ashdown bass cabinet | (none) | 20 | n/a |
+| ashdown bass combo | (none) | 20 | n/a |
+| ashdown studio 12 | (none) | 20 | n/a |
+| ashdown 4x10 bass cab | (none) | 20 | n/a |
+
+### `/brands/mesa-boogie/` Mesa Boogie (primary: mesa boogie amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mesa boogie amp | C | 140 | 20 |
+| mesa boogie triple rectifier | (none) | 40 | n/a |
+| mesa boogie california tweed | (none) | 30 | n/a |
+| mesa boogie mark vii | (none) | 20 | n/a |
+| mesa boogie bass amp | (none) | 20 | n/a |
+| mesa boogie tube amps | (none) | 40 | n/a |
+
+### `/brands/peak-design/` Peak Design (primary: peak design camera bag)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| peak design everyday backpack | IT | 390 | 25 |
+| peak design travel backpack 45l | T | 390 | 15 |
+| peak design everyday sling 6l | C | 140 | 15 |
+| peak design camera cube | IT | 140 | 16 |
+| peak design packing cubes | NT | 720 | 28 |
+| peak design tripod | IT | 320 | 31 |
+| peak design phone mount | C | 110 | 21 |
+
+### `/brands/nisi/` NiSi (primary: nisi filters)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| nisi nd filter | IT | 110 | 17 |
+| nisi filter | N | 90 | 17 |
+| nisi jetmag pro | C | 90 | 11 |
+| nisi filters australia | N | 50 | 14 |
+| nisi cpl | (none) | 20 | n/a |
+| nisi black mist | (none) | 20 | n/a |
+| nisi matte box | (none) | 20 | n/a |
+
+### `/brands/audix/` Audix (primary: audix drum mic kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| audix drum mics | (none) | 20 | n/a |
+| audix kick drum mic | (none) | 20 | n/a |
+| audix condenser microphones | (none) | 20 | n/a |
+| audix choir mic | (none) | 20 | n/a |
+| audix headphones | (none) | 20 | n/a |
+
+### `/brands/nitecore/` Nitecore (primary: nitecore torch)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| nitecore headlamp | C | 390 | 20 |
+| nitecore power bank | C | 390 | 11 |
+| nitecore flashlight | C | 90 | 11 |
+| nitecore head torch | C | 90 | 10 |
+| nitecore edc37 flashlight | IC | 50 | 17 |
+| nitecore australia | N | 320 | 18 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -2705,25 +2934,25 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Marshall | marshall amplifiers | NT | 720 | 17 |
 | Brand: Pelican | pelican cases | NT | 1300 | 26 |
 | Brand: MXR | mxr pedals | C | 140 | 29 |
-| Brand: Vox | vox ac10 amplifier | IT | 210 | 10 |
+| Brand: Vox | vox amps | N | 480 | 21 |
 | Brand: Logitech | logitech keyboard | IT | 6600 | 26 |
-| Brand: Orange | orange | I | 40500 | 33 |
-| Brand: Pro Tec | pro tec bag | (none) | 20 | n/a |
-| Brand: Gibson Epiphone | gibson epiphone guitar | IT | 90 | 26 |
+| Brand: Orange | orange amps | NC | 720 | 19 |
+| Brand: Pro Tec | protec cases | (none) | 50 | n/a |
+| Brand: Gibson Epiphone | epiphone guitars | N | 480 | 24 |
 | Brand: Godox | godox light | IT | 320 | 23 |
-| Brand: Gibson | gibson paul guitar | T | 2900 | 26 |
-| Brand: TC Electronic | tc electronic flashback pedal | IT | 90 | 12 |
+| Brand: Gibson | gibson guitars | N | 1600 | 32 |
+| Brand: TC Electronic | tc electronic pedals | IT | 70 | 18 |
 | Brand: Laowa | laowa lenses | NT | 140 | 16 |
-| Brand: Friedman Amplification | friedman amplification | N | 210 | 39 |
-| Brand: Panasonic | camera video panasonic | IT | 320 | 21 |
-| Brand: Uniden | uniden walkie talkie | IT | 1600 | 17 |
-| Brand: Tilta | a7siii tilta cage | (none) | 20 | n/a |
+| Brand: Friedman Amplification | friedman amps | N | 210 | 13 |
+| Brand: Panasonic | panasonic lumix camera | C | 320 | 29 |
+| Brand: Uniden | uniden uhf | T | 4400 | 13 |
+| Brand: Tilta | tilta camera cage | (none) | 20 | n/a |
 | Brand: Warm Audio | warm audio microphone | T | 70 | 11 |
 | Brand: Peak Design | peak design camera bag | IT | 320 | 26 |
 | Brand: Ashdown | ashdown bass amp | IC | 50 | 7 |
 | Brand: Mesa Boogie | mesa boogie amps | C | 170 | 25 |
-| Brand: NiSi | nisi nd filter | IT | 110 | 17 |
-| Brand: Audix | audix d6 mic | I | 210 | 11 |
+| Brand: NiSi | nisi filters | N | 320 | 19 |
+| Brand: Audix | audix drum mic kit | (none) | 30 | n/a |
 | Brand: Nitecore | nitecore torch | NC | 260 | 11 |
 | Brand: Presonus | presonus studio one | NT | 210 | 31 |
 | Brand: Canare | canare cable | T | 50 | 22 |

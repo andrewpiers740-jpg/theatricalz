@@ -1161,4 +1161,584 @@ export const BRAND_CONTENT = {
       { q: 'Do I need a buffer in my chain?', a: 'It can help if you use long cables or many true-bypass pedals and notice a loss of brightness.' },
     ],
   },
+
+  vox: {
+    title: 'Vox Amps: Shop AC15, AC30, Mini & amPlug',
+    description: 'Shop Vox amps from the amPlug and MINI GO to the AC10, AC15 and AC30, plus wah pedals. Genuine Australian stock with local warranty. AUD inc. GST.',
+    h1: 'Vox Amps, Wah Pedals & Accessories',
+    intro: 'Compare Vox amps for headphones, home practice and stage, from the tiny amPlug to hand-wired valve combos, then add a wah, cabinet or footswitch.',
+    sections: [
+      {
+        heading: 'Which Vox amps are best for home?',
+        paragraphs: [
+          'Choose a small model that sounds good at low volume. If you must play silently, a headphone unit that plugs into your guitar is the simplest answer. If you want to fill a room, look at a compact battery or mains combo. Low-watt valve models also work, but they can still be loud.',
+          'The [amPlug3 AC30](/shop/amps-effects/vox-amplug3-ac30/) is a Vox amPlug headphone amp that needs no cable. The [Pathfinder 10](/shop/amps-effects/vox-pathfinder-10w-guitar-amplifier/) is a simple practice combo, and the [MINI GO 10](/shop/amps-effects/vox-mini-go-10w-guitar-amp-green/) offers more sounds. For valves at home, compare the [Vox AC4 amp](/shop/amps-effects/vox-ac4c1-12-4w-guitar-amp-combo-ac4c1-12/).',
+        ],
+      },
+      {
+        heading: 'Which valve model should you take on stage?',
+        paragraphs: [
+          'The number in the name is a guide to the power. An AC10 suits small rooms and recording. An AC15 is a flexible size for rehearsals and many venues. An AC30 is louder, cleaner and heavier, so think about how often you will need to carry it up a flight of stairs.',
+          'The [Vox AC10](/shop/amps-effects/vox-ac10-custom-series-1x10-guitar-amp-combo-ac10c1/) is the easiest to move. The [AC15C1](/shop/amps-effects/vox-ac15-1x12-guitar-amp-combo-ac15c1/) has one 12-inch speaker, and the [AC30C2](/shop/amps-effects/vox-ac30-2x12-guitar-amp-combo-ac30c2/) has two. If you prefer a separate cabinet, the [Vox MV50 AC](/shop/amps-effects/vox-mv50-ac-50w-nutube-amp-head/) is a very small head.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are all Vox amps valve powered?', a: 'No. The AC range uses valves. Pathfinder is solid state, and the MV50 and Cambridge50 use a Nutube, which is a modern type of valve.' },
+      { q: 'Is there a Vox bass amp?', a: 'Yes. The [Pathfinder Bass 10](/shop/amps-effects/vox-pathfinder-bass-10w-bass-guitar-amplifier/) and VX50 BA are practice-size models. There is an amPlug3 for bass too.' },
+      { q: 'Which Vox wah pedal should I choose?', a: 'The [V845](/shop/amps-effects/vox-v845-wah-pedal/) is the lower-cost option. The [V847](/shop/amps-effects/vox-v847-wah-pedal/) and V846 models are built with a more vintage feel in mind.' },
+      { q: 'Can I pay for a Vox guitar amp over time?', a: 'Pay in 4 is available on products from $400 AUD with no interest, subject to eligibility checks. See [financing](/financing/).' },
+    ],
+  },
+
+  logitech: {
+    title: 'Logitech Keyboard, Mouse & Webcam Shop',
+    description: 'Shop a Logitech keyboard, mouse, webcam or Rally Bar for home, studio and meeting rooms. Genuine Australian stock, AUD prices inc. 10% GST.',
+    h1: 'Logitech Keyboards, Mice, Webcams & Rally Bars',
+    intro: 'Set up a desk or meeting room with a Logitech keyboard, a comfortable mouse, a clear webcam or a complete video conferencing bar.',
+    sections: [
+      {
+        heading: 'Which Logitech keyboard should you choose?',
+        paragraphs: [
+          'Choose by feel, size and computer. A slim board has short, quiet keys. A mechanical board has deeper travel and more feedback. A compact layout leaves room for a mouse or editing panel, but drops the number pad. Mac versions have the correct key labels, so check that before you order.',
+          'The [Logitech MX Keys Mini](/shop/computers/logitech-mx-keys-mini-for-mac-wireless-keyboard-pale-grey/) for Mac is a compact slim board. The [K580](/shop/computers/logitech-k580-slim-multi-device-wireless-keyboard-graphite/) is a lower-cost Logitech wireless keyboard that can switch between devices. To buy both parts together, compare a Logitech wireless keyboard and mouse set such as the [MK540](/shop/computers/logitech-mk540-advanced-wireless-keyboard-and-mouse-combo/).',
+        ],
+      },
+      {
+        heading: 'Which webcam or conference camera do you need?',
+        paragraphs: [
+          'One person at a desk needs a webcam. A group around a table needs a wider camera, better microphones and a proper speaker, which is what a video bar provides. Whichever you choose, put a light in front of you. It improves the picture more than extra resolution does.',
+          'Among Logitech webcams, the [C922](/shop/streaming-podcasting/logitech-c922-pro-stream-webcam/) is a common choice for streaming, and the [Logitech StreamCam](/shop/streaming-podcasting/logitech-streamcam-full-hd-webcam-graphite/) connects by USB-C. For meeting rooms, the [Logitech Rally Bar Mini](/shop/audio-visual/logitech-rally-bar-mini-graphite/) suits smaller spaces, while the full [Logitech Rally Bar](/shop/audio-visual/logitech-rally-bar-all-in-one-vc-system-graphite/) is for medium and larger rooms.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will a Logitech keyboard work with Mac and Windows?', a: 'Many do, but key labels and some functions differ. Models named “for Mac” are laid out for Apple computers.' },
+      { q: 'Do I need a separate microphone?', a: 'A webcam microphone is fine for calls. For podcasts or streams, a USB microphone such as the [Blue Yeti Nano](/shop/streaming-podcasting/logitech-blue-yeti-nano-usb-mic-black/) will sound fuller.' },
+      { q: 'Which mouse is best for long editing days?', a: 'Try a shape that relaxes your wrist. The [MX Vertical](/shop/computers/logitech-mx-vertical-advanced-ergonomic-mouse/) uses a handshake grip, and the MX Ergo S is a trackball.' },
+      { q: 'Can you help with a meeting room?', a: 'Yes. [Contact us](/contact/) with the room size, table shape and the meeting software you use.' },
+    ],
+  },
+
+  orange: {
+    title: 'Orange Amps, Cabs & Bass Amps Shop',
+    description: 'Shop Orange amps including Crush, Rocker, Rockerverb and Micro Dark, plus cabinets and bass amps. Genuine stock, AUD prices inc. 10% GST.',
+    h1: 'Orange Amps, Cabinets & Bass Amps',
+    intro: 'Find Orange amps for the bedroom, rehearsal room and stage. The range covers small Crush combos, valve heads, cabinets, bass amps and pedals.',
+    sections: [
+      {
+        heading: 'Which Orange amps suit practice?',
+        paragraphs: [
+          'Start with the Crush range. These are solid-state combos, so they need little care and sound consistent at low volume. Pick the smallest size if you only play at home. Step up if you want reverb, a tuner or enough volume to play along with a friend on bass.',
+          'The [Crush 12](/shop/amps-effects/orange-crush-12-combo-black/) is the simplest Orange guitar amplifier here. The [Crush 20RT](/shop/amps-effects/orange-crush-20rt-combo-w-reverb-black/) adds reverb, and the [Orange Crush 35RT](/shop/amps-effects/orange-crush-35rt-combo-w-reverb-black/) has a larger speaker. All three Orange Crush amps have a headphone output for quiet playing.',
+        ],
+      },
+      {
+        heading: 'Which model works for gigs and recording?',
+        paragraphs: [
+          'Look at the valve models if touch and tone matter most. The Rocker 15 has low-power settings, so it can move from studio to small venue. Rockerverb models add more gain, reverb and stage volume. A solid-state head is a sensible choice if you want lower weight and less upkeep.',
+          'Compare the [Rocker 15](/shop/amps-effects/orange-rocker-15-combo/) with the [Rockerverb 50C](/shop/amps-effects/orange-rockerverb-50c-neo-mkiii-2x12in-guitar-combo/). The [Super Crush 100](/shop/amps-effects/orange-super-crush-100-guitar-amp-head-black/) is a solid-state head. For a very small rig, pair the [Micro Dark](/shop/amps-effects/orange-md20-micro-dark-guitar-amp-head/) with a [PPC112](/shop/amps-effects/orange-ppc112-1x12in-guitar-cab/) cabinet.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Orange amps only for heavy music?', a: 'No. They are known for thick, driven sounds, but models with a clean channel suit blues, indie and country as well.' },
+      { q: 'Which Orange bass amp should I start with?', a: 'The [Crush Bass 25](/shop/amps-effects/orange-crush-bass-25-1x8in-bass-combo/) suits home practice. The [Orange Crush Bass 50](/shop/amps-effects/orange-crush-bass-50-1x12in-bass-combo/) has a 12-inch speaker and more room to grow.' },
+      { q: 'Can I use any cabinet with an Orange amp head?', a: 'Match the impedance and make sure the cabinet can handle the power. Never switch on a valve head without a speaker load.' },
+      { q: 'How much is freight on a large cabinet?', a: 'Orders over $500 ship free within Australia. See [shipping](/shipping/) for delivery times by region.' },
+    ],
+  },
+
+  'pro-tec': {
+    title: 'Protec Cases for Brass & Woodwind',
+    description: 'Shop Protec cases for trumpet, sax, flute, clarinet, trombone and French horn, plus reed cases and pouches. Genuine stock, AUD prices inc. GST.',
+    h1: 'Protec Cases & Gig Bags for Brass & Woodwind',
+    intro: 'Protect your instrument with Protec cases shaped for trumpet, saxophone, flute, clarinet, trombone and more, along with pouches and reed cases.',
+    sections: [
+      {
+        heading: 'Which Protec cases are right for your instrument?',
+        paragraphs: [
+          'Match the instrument first, then the amount of protection. A Pro Pac has a firm frame and storage for accessories. A MAX case is compact and light for daily travel. A gig bag is the lightest option, but it gives less protection, so it suits careful, short trips.',
+          'For trumpet, compare the standard [Pro Pac PB301](/shop/brass-woodwind/protec-standard-trumpet-pro-pac-case-pb301/) with the lighter [MAX MX301](/shop/brass-woodwind/protec-max-standard-trumpet-case-black-mx301/). If you play two horns, a Protec double trumpet case such as the [IPAC IP301D](/shop/brass-woodwind/protec-ipac-double-trumpet-case-ip301d/) carries both. See more in [Instrument Cases & Gig Bags](/shop/brass-woodwind/instrument-cases-gig-bags/).',
+        ],
+      },
+      {
+        heading: 'What about saxophone, flute and clarinet?',
+        paragraphs: [
+          'Decide between a contoured and a standard shape. A contoured case follows the instrument, so it is smaller and easier to carry on a bus or train. A standard rectangle has more room for music, a stand and reeds. Check the keywork layout if your instrument is an unusual or older design.',
+          'The [Pro Pac PB304CT](/shop/brass-woodwind/protec-contoured-alto-saxophone-pro-pac-case-pb304ct/) is a contoured Protec alto sax case. For larger horns, look at the [BLT311CT](/shop/brass-woodwind/protec-blt311ct-baritone-sax-case/) Protec baritone sax case. The [MAX MX308](/shop/brass-woodwind/protec-max-flute-case-black-mx308/) is a slim Protec flute case, and the [Slimline PB307](/shop/brass-woodwind/protec-slimline-clarinet-pro-pac-case-black-pb307/) is a tidy Protec clarinet case.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Protec cases include the instrument?', a: 'No. They are sold empty. Any instrument, mouthpiece or reeds shown are for display only.' },
+      { q: 'Is there a Protec bassoon case?', a: 'Yes. The [Pro Pac PB317](/shop/brass-woodwind/protec-pb317-pro-pac-bassoon-case/) is made for bassoon, and a matching style of reed case is available.' },
+      { q: 'Can I wear a case on my back?', a: 'Many can take straps. [Backpack straps](/shop/brass-woodwind/protec-backpack-straps-suits-most-protec-cases/) are sold separately and suit most models.' },
+      { q: 'How do I check the fit?', a: 'Measure the length and bell of your instrument, then [ask us](/contact/) before you open the box. Change-of-mind returns only cover unopened products.' },
+    ],
+  },
+
+  'gibson-epiphone': {
+    title: 'Epiphone Guitars: Acoustic & Electric',
+    description: 'Shop Epiphone guitars: Hummingbird, J-45, J-200, Dove and DR-100 acoustics, plus Les Paul electrics. Genuine stock, AUD prices inc. 10% GST.',
+    h1: 'Epiphone Guitars by Gibson',
+    intro: 'Shop Epiphone guitars with classic Gibson shapes at more approachable prices. Most of this range is acoustic, with a small group of electrics and basses.',
+    sections: [
+      {
+        heading: 'Which Epiphone guitars are best for beginners?',
+        paragraphs: [
+          'Start with a simple dreadnought. It has a full sound, suits strumming and works for most songs you will learn first. You do not need a pickup until you want to play through a PA. Spend what you save on a tuner, a strap, spare strings and a few lessons.',
+          'The [DR-100](/shop/guitars-basses/gibson-epiphone-epiphone-dr-100-acoustic-guitar-natural/) is the entry-level Epiphone acoustic guitar. The [J-45 Studio](/shop/guitars-basses/gibson-epiphone-epiphone-j-45-studio-natural/) is a step up in the round-shouldered shape. If you want 12 strings, compare the [Songmaker DR-212](/shop/guitars-basses/gibson-epiphone-epiphone-songmaker-dr-212-12-string-acoustic-guitar-natural/).',
+        ],
+      },
+      {
+        heading: 'What do Studio, Standard and EC mean?',
+        paragraphs: [
+          'They describe the trim and features. Studio models keep the main shape and sound with simpler decoration. Standard models look closer to the traditional design. EC means a cutaway for reaching high notes and electronics for plugging in. Reissue models follow the details of guitars from a particular year.',
+          'The [Hummingbird Studio EC](/shop/guitars-basses/gibson-epiphone-epiphone-hummingbird-studio-ec-natural/) is an Epiphone acoustic electric guitar with both features. The [J-200 Studio](/shop/guitars-basses/gibson-epiphone-epiphone-j-200-studio-natural/) has a much larger body. For an Epiphone electric guitar, look at the [Les Paul Tribute Plus](/shop/guitars-basses/gibson-epiphone-epiphone-les-paul-tribute-plus-heritage-cherry-sunburst/) or the [1962 ES-335 Reissue](/shop/guitars-basses/gibson-epiphone-epiphone-1962-es-335-reissue-vintage-burst/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Epiphone guitars made by Gibson?', a: 'Epiphone is owned by Gibson and uses many of its body shapes. The two brands differ in materials, construction and price, so compare them side by side if you can.' },
+      { q: 'Do you stock left-handed models?', a: 'Yes. Left-handed Epiphone acoustic guitars include the [Hummingbird Studio](/shop/guitars-basses/gibson-epiphone-epiphone-hummingbird-studio-natural-left-handed/), J-45 Studio, J-200 Studio and Dove Studio.' },
+      { q: 'Is a case included?', a: 'Not always. Models that include one usually say “w/Case” in the name. Ask us before you order if you are unsure.' },
+      { q: 'Do you deliver Epiphone guitars Australia wide?', a: 'Yes. Orders leave from Melbourne, and orders over $500 ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  godox: {
+    title: 'Godox Light, Flash & Softbox Shop',
+    description: 'Shop a Godox light for video or photo: SL, Litemons and Knowled LEDs, V1 and AD flashes, triggers and softboxes. AUD prices inc. 10% GST.',
+    h1: 'Godox Lights, Flashes & Softboxes',
+    intro: 'Choose a Godox light for video, portraits or location work. The range includes LED heads, panels, tubes, camera flashes, triggers and softboxes.',
+    sections: [
+      {
+        heading: 'Which Godox light should you buy for video?',
+        paragraphs: [
+          'Choose a continuous LED, because video needs light that stays on. Bi-colour lets you match daylight or warm room lamps. RGB adds creative colour. For one person at a desk, 60 to 100 watts with a softbox is a practical start. Larger rooms and thick diffusion need more output.',
+          'The [SL100Bi](/shop/lighting-studio/godox-sl100bi-bi-colour-100w-led-light-inc-reflector/) is a straightforward bi-colour head. Litemons models such as the [LA150Bi](/shop/lighting-studio/godox-litemons-la150bi-bi-colour-light/) suit small studios. Knowled is the professional line, including the [M600D](/shop/lighting-studio/godox-knowled-m600d-daylight-600w-led-light/). Soften any Bowens-mount head with a [Godox softbox](/shop/lighting-studio/godox-120cm-quick-release-parabolic-octa-softbox/).',
+        ],
+      },
+      {
+        heading: 'Which Godox flash fits your camera?',
+        paragraphs: [
+          'Buy the version made for your camera brand, because automatic exposure depends on it. An on-camera flash is best for events. A pocket or outdoor flash gives more power and can sit on a stand. Add a wireless trigger when you want the light away from the camera.',
+          'The V1 comes as a [Godox flash for Canon](/shop/photography/godox-v1-ttl-li-ion-round-head-camera-flash-for-canon/), a [Godox flash for Sony](/shop/photography/godox-v1-ttl-li-ion-round-head-speedlite-flash-for-sony/) and a Fujifilm version. The [Godox AD600 Pro II](/shop/photography/godox-ad600pro-ii-all-in-one-outdoor-flash/) is a powerful outdoor unit. For a small retro look, see the [Godox Lux Master](/shop/photography/godox-lux-master-retro-camera-flash/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use one Godox light for photo and video?', a: 'A continuous LED does both, but a flash freezes movement better and is far brighter for its size. Many studios own one of each.' },
+      { q: 'Which Godox flash trigger do I need?', a: 'Choose the one for your camera. The [X3-C](/shop/photography/godox-x3-c-touchscreen-ttl-wireless-flash-trigger-for-canon/) is for Canon. It will not give full control on other brands.' },
+      { q: 'Do Godox lights include a stand?', a: 'Usually not. Buy a stand rated for the head and softbox together, and add a sandbag for safety.' },
+      { q: 'Do I get a Godox Australia warranty?', a: 'We sell genuine Australian stock with local warranty support. Your Australian Consumer Law rights also apply. See [returns](/returns/).' },
+    ],
+  },
+
+  gibson: {
+    title: 'Gibson Guitars: J-45, Hummingbird & More',
+    description: 'Shop Gibson guitars: J-45, Hummingbird, SJ-200 and L-00 acoustics, left-handed models and Falcon amps. Genuine stock, AUD prices inc. GST.',
+    h1: 'Gibson Guitars: Acoustics & Falcon Amps',
+    intro: 'Browse Gibson guitars built around famous acoustic shapes. You will find the J-45, Hummingbird, SJ-200 and L-00, along with three Falcon amps.',
+    sections: [
+      {
+        heading: 'Which Gibson guitars suit your playing?',
+        paragraphs: [
+          'Choose by body shape. The J-45 is a round-shouldered dreadnought with a warm, balanced sound that suits singers. The Hummingbird has square shoulders and a rich strumming voice. The SJ-200 is a jumbo with a big, wide sound. The L-00 is small, clear and comfortable for fingerpicking.',
+          'Compare the [Gibson J45 Standard](/shop/guitars-basses/gibson-j-45-standard-w-case-vintage-sunburst/), the [Gibson Hummingbird](/shop/guitars-basses/gibson-hummingbird-standard-w-case-vintage-sunburst/) Standard and the [Gibson L-00](/shop/guitars-basses/gibson-l-00-standard-w-case-vintage-sunburst/) Standard. If you want the lowest price in a full-size Gibson acoustic guitar, start with the Special models in a satin finish.',
+        ],
+      },
+      {
+        heading: 'What separates Special, Standard and Custom Shop?',
+        paragraphs: [
+          'Finish, detail and build are the main differences. Special models have a plainer satin look. Standard models have the traditional gloss finish and trim. Original models follow designs from past decades. Custom Shop and Murphy Lab guitars are the most detailed, and some are finished to look aged.',
+          'A [J-45 Special in ebony](/shop/guitars-basses/gibson-j-45-special-satin-ebony/) is a practical working Gibson J-45 acoustic guitar. The [50s J-45 Original](/shop/guitars-basses/gibson-50s-j-45-original-w-case-vintage-sunburst/) looks back to an earlier era. Collectors can compare the [Murphy Lab 1942 Banner J-45](/shop/guitars-basses/gibson-custom-shop-murphy-lab-1942-banner-j-45-light-aged-vintage-sunburst/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you sell electric Gibson guitars?', a: 'Our current range is almost entirely acoustic, with one SG bass. The Les Paul Parlor listed here is an acoustic, not a solid-body electric.' },
+      { q: 'Are left-handed Gibson acoustic guitars available?', a: 'Yes. There is a good choice, including the [Hummingbird Special](/shop/guitars-basses/gibson-hummingbird-special-satin-natural-left-handed/), J-45 Special and L-00 Special.' },
+      { q: 'What does EC mean in the name?', a: 'It shows a cutaway body with electronics, so you can reach higher notes and plug into an amp or PA.' },
+      { q: 'How should I look after a Gibson?', a: 'Keep it in its case at a steady humidity. Avoid hot cars, and wipe the strings and body with a soft cloth after playing.' },
+    ],
+  },
+
+  'tc-electronic': {
+    title: 'TC Electronic Pedals: Ditto & Hall of Fame',
+    description: 'Shop TC Electronic pedals: Ditto loopers, Hall of Fame reverb, Flashback delay, Spark boost and more. Genuine stock, AUD prices inc. 10% GST.',
+    h1: 'TC Electronic Pedals, Loopers & Multi-Effects',
+    intro: 'Explore TC Electronic pedals for looping, delay, reverb, chorus, drive and noise control, plus Plethora multi-effects boards and compact bass heads.',
+    sections: [
+      {
+        heading: 'Which TC Electronic pedals should you start with?',
+        paragraphs: [
+          'Start with the effect you would use in most songs. For many guitarists that is a small amount of reverb or delay. If you practise alone, a looper may be more useful, because it lets you record a chord part and play over it. Add drive or modulation once the basics are covered.',
+          'The [TC Electronic Hall of Fame 2](/shop/amps-effects/tc-electronic-hall-of-fame-2-reverb-pedal/) covers many types of reverb. The [Triple Delay](/shop/amps-effects/tc-electronic-flashback-triple-delay-pedal-w-built-in-toneprints/) and [Mini](/shop/amps-effects/tc-electronic-flashback-2-mini-delay-pedal/) are both versions of the TC Electronic Flashback delay pedal. For more volume with little change in tone, use the [TC Electronic Spark Booster](/shop/amps-effects/tc-electronic-spark-booster-clean-boost-pedal/).',
+        ],
+      },
+      {
+        heading: 'Which looper is right for you?',
+        paragraphs: [
+          'Choose the simplest looper that does what you need. One switch is easy to learn and quick to use on stage. Extra switches help you stop, clear or change loops without tapping twice. A two-track model is better if you build verses and choruses as separate parts.',
+          'The [TC Electronic Ditto Looper](/shop/amps-effects/tc-electronic-ditto-looper-pedal/) is the small, simple option. The [Ditto X2](/shop/amps-effects/tc-electronic-ditto-x2-looper-pedal/) adds a second footswitch. The [TC Electronic Ditto X4 Looper](/shop/amps-effects/tc-electronic-ditto-x4-looper-pedal/) gives you two loops to control. Compare others in [Loopers](/shop/amps-effects/loopers/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is TonePrint?', a: 'It is a way to load different sounds into supported TC Electronic pedals from an app or computer. Not every model has it.' },
+      { q: 'Do these pedals run on batteries?', a: 'Some do, but many small ones do not. A 9-volt pedal supply is safer for regular use. Check the current each pedal needs.' },
+      { q: 'What does the Plethora do?', a: 'The [TC Electronic Plethora X3](/shop/amps-effects/tc-electronic-plethora-x3-toneprint-pedalboard-effects-unit/) runs several TonePrint effects from one unit. The X1 and X5 are smaller and larger versions.' },
+      { q: 'Can I use TC Electronic guitar pedals with bass?', a: 'Many work well with bass. Check that low notes stay full, particularly with drive and chorus effects.' },
+    ],
+  },
+
+  laowa: {
+    title: 'Laowa Lenses: Nanomorph & Zero-D Wide',
+    description: 'Shop Laowa lenses: Nanomorph anamorphic sets, Zero-D wide angles, fisheyes and cine primes for most mounts. Genuine stock, AUD inc. GST.',
+    h1: 'Laowa Lenses: Anamorphic, Wide & Fisheye',
+    intro: 'Explore Laowa lenses for looks that ordinary glass cannot give you, including compact anamorphic primes, very wide angles and circular fisheyes.',
+    sections: [
+      {
+        heading: 'Which Laowa lenses suit filmmakers?',
+        paragraphs: [
+          'Look at the Nanomorph series first. These small anamorphic lenses squeeze a wider view onto a Super 35 sensor, then you stretch the picture back in editing. You get a wide frame, oval background highlights and streak flares. They are manual focus, so allow time to practise or add a follow focus.',
+          'The three Laowa Nanomorph cinema lenses are 27mm, 35mm and 50mm. Buy one, such as the [35mm in Sony FE mount](/shop/photography/laowa-nanomorph-35mm-t2-4-anamorphic-lens-sony-fe-mount-amber/), or a [three-lens set](/shop/photography/laowa-nanomorph-s35-prime-3-lens-bundle-27mm-35mm-50mm-sony-fe-mount-blue/). Each Laowa Nanomorph anamorphic comes in amber, blue or silver, which sets the colour of the flare.',
+        ],
+      },
+      {
+        heading: 'Which wide or fisheye lens should you choose?',
+        paragraphs: [
+          'Choose a Zero-D model when straight lines matter, such as buildings and interiors. The name means very low distortion, so walls stay straight near the edge of the frame. Choose a fisheye when you want the opposite, with strong curves and an extreme view. Match the mount and sensor size first.',
+          'The [Laowa 12mm](/shop/photography/laowa-12mm-f-2-8-lite-zero-d-af-lens-sony-fe-mount/) f/2.8 Lite covers full-frame Sony and has autofocus. The [Laowa 10mm](/shop/photography/laowa-10mm-f-2-zero-d-lens-micro-four-thirds/) f/2 is made for Micro Four Thirds. The [4mm](/shop/photography/laowa-4mm-f-2-8-fisheye-lens-sony-e-mount/) is a tiny circular fisheye.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Laowa lenses manual focus?', a: 'Most are. A few newer models, including the 12mm f/2.8 Lite AF for Sony and Nikon, have autofocus.' },
+      { q: 'Can I change the mount later?', a: 'Do not rely on it. Buy the version for the camera you use now, and ask us about mount options before you order.' },
+      { q: 'Which flare colour should I pick?', a: 'Blue is the familiar cinema look, amber is warmer and silver is neutral. If you plan to buy a set, keep every Laowa lens the same colour.' },
+      { q: 'Will the Nanomorph work on full frame?', a: 'It is designed for Super 35. Use your camera’s Super 35 or APS-C crop mode to avoid dark corners.' },
+    ],
+  },
+
+  'friedman-amplification': {
+    title: 'Friedman Amps, Cabs & Pedals Shop',
+    description: 'Shop Friedman amps including BE-100, Runt, Dirty Shirley and Pink Taco, plus cabs, BE-OD pedals and pedalboards. AUD prices inc. 10% GST.',
+    h1: 'Friedman Amps, Cabinets, Pedals & Boards',
+    intro: 'Compare Friedman amps for classic rock and modern gain, then look at matching cabinets, overdrive pedals, tube preamps and Tour Pro pedalboards.',
+    sections: [
+      {
+        heading: 'Which Friedman amps should you compare?',
+        paragraphs: [
+          'Compare gain and power. The BE-100 is a full-size, high-gain head for loud stages. The Runt keeps a similar attitude in a smaller format. Dirty Shirley has less gain and suits classic rock and blues. The 20-watt models are the easiest to use in a studio or small venue.',
+          'The [BE-100 Deluxe](/shop/amps-effects/friedman-be-100-deluxe-guitar-amp-head/) is the full-size Friedman BE amp. The [Runt 20 combo](/shop/amps-effects/friedman-runt-20-1x12in-guitar-amp-combo/) is easier to carry, and the [Pink Taco V2](/shop/amps-effects/friedman-pink-taco-v2-20w-el84-guitar-amp-head/) uses EL84 valves. For a looser feel, try the [Dirty Shirley](/shop/amps-effects/friedman-dirty-shirley-guitar-amp-head/).',
+        ],
+      },
+      {
+        heading: 'Can a pedal give you a similar sound?',
+        paragraphs: [
+          'Yes, to a useful degree. A drive pedal in front of a clean amp gives you much of the gain character for less money and weight. A preamp pedal goes further, because it can feed a power amp, an interface or a PA. You still need a speaker or cabinet simulation.',
+          'The [BE-OD](/shop/amps-effects/friedman-be-od-overdrive-pedal/) is the simplest Friedman overdrive pedal here. The [BE-OD Deluxe](/shop/amps-effects/friedman-be-od-deluxe-dual-overdrive-pedal/) puts two drives in one box. The [IR-X](/shop/amps-effects/friedman-ir-x-dual-tube-high-voltage-preamp-pedal/) is a two-channel tube preamp with cabinet simulation, so it can connect directly for recording.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Friedman amps suitable for home use?', a: 'A 20-watt model with a master volume can work, but it is still loud. A preamp pedal with headphones or an interface is quieter.' },
+      { q: 'Does a Friedman amp head need a matching cabinet?', a: 'It needs one with the correct impedance and enough power handling. Any brand will do. See [Guitar Speaker Cabinets](/shop/amps-effects/guitar-speaker-cabinets/).' },
+      { q: 'Is the BE-OD a Friedman distortion pedal or an overdrive?', a: 'It is sold as an overdrive, but it has enough gain to cover distortion sounds too.' },
+      { q: 'Can I buy Friedman amplifiers in instalments?', a: 'Pay in 4 is available on products from $400 AUD with no interest, subject to eligibility checks. See [financing](/financing/).' },
+    ],
+  },
+
+  panasonic: {
+    title: 'Panasonic Lumix Camera & Toughbook Shop',
+    description: 'Shop a Panasonic Lumix camera, lens, pro camcorder or Toughbook laptop. Genuine Australian stock with local warranty. AUD prices inc. 10% GST.',
+    h1: 'Panasonic Lumix Cameras, Lenses & Toughbooks',
+    intro: 'Pick a Panasonic Lumix camera for photo and video work, add the right lens, or compare professional camcorders and rugged Toughbook laptops.',
+    sections: [
+      {
+        heading: 'Which Panasonic Lumix camera should you buy?',
+        paragraphs: [
+          'Decide on sensor size first. The S series is full frame, which helps in low light and gives a softer background. The G and GH models use Micro Four Thirds, so the lenses are smaller and reach further. Choose GH for long video work and S for a mix of stills and video.',
+          'Among full-frame Lumix cameras, the [Panasonic Lumix S9](/shop/photography/panasonic-lumix-s9-mirrorless-camera-body-only/) is compact, while the [Panasonic S5 II](/shop/photography/panasonic-lumix-s5-ii-mirrorless-camera-with-20-60mm-lens/) has a viewfinder and is available with a lens. The [GH7](/shop/photography/panasonic-lumix-gh7/) is the video-focused Micro Four Thirds model.',
+        ],
+      },
+      {
+        heading: 'Which lens, camcorder or Toughbook do you need?',
+        paragraphs: [
+          'Match Lumix S lenses to S cameras, and Lumix G or Leica DG lenses to Micro Four Thirds bodies. The two mounts are different. Choose a camcorder if you record long events and want a built-in zoom. Choose a Toughbook if your laptop must survive dust, rain or a hard working day outdoors.',
+          'Useful Panasonic Lumix lenses include the [G 25mm f/1.7](/shop/photography/panasonic-lumix-g-25mm-f-1-7-ii-asph-black-lens/) and the [S 24-105mm f/4](/shop/photography/panasonic-lumix-s-24-105mm-f-4-macro-o-i-s-lens/). The [HC-X1500](/shop/video/panasonic-hc-x1500-uhd-4k-hdmi-pro-camcorder-with-24x-zoom/) is a compact professional Panasonic video camera. Compare every Panasonic Toughbook in [Laptops & Notebooks](/shop/computers/laptops-notebooks/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Panasonic Lumix camera come with a lens?', a: 'Some are sold as a kit, and others are body only. “Body” in the product name means you need to buy a lens separately.' },
+      { q: 'Which Panasonic Toughbook laptop is the most rugged?', a: 'The Toughbook 40 is a fully rugged model. The 55 is lighter and semi-rugged. The CF-33 has a screen that detaches for tablet use.' },
+      { q: 'Will my old Micro Four Thirds lenses fit an S5 II?', a: 'No. The S5 II uses the L-Mount. Keep those lenses for a G or GH body.' },
+      { q: 'Can I ask for advice before buying?', a: 'Yes. [Contact our team](/contact/) and tell us what you shoot, what you own and your budget.' },
+    ],
+  },
+
+  uniden: {
+    title: 'Uniden UHF Radios, Antennas & Dash Cams',
+    description: 'Shop Uniden UHF radios, XTRAK handhelds, antennas, walkie talkies, dash cams and security cameras. Genuine stock, AUD prices inc. 10% GST.',
+    h1: 'Uniden UHF Radios, Antennas & Cameras',
+    intro: 'Keep in touch on the road, farm or worksite with Uniden UHF radios. You can also compare antennas, batteries, dash cams and home security cameras.',
+    sections: [
+      {
+        heading: 'Which Uniden UHF radio should you choose?',
+        paragraphs: [
+          'Choose handheld if you need to walk around, and in-vehicle if you mostly drive. More power and a better antenna usually improve range, but hills, trees and buildings matter just as much. For work or remote travel, look for a stronger battery and protection against dust and water.',
+          'The [UH825](/shop/radio-security/uniden-uh825-hand-held-uhf-radio/) is a 2-watt Uniden UHF handheld. The [Uniden XTRAK 50](/shop/radio-security/uniden-xtrak-50-smart-uhf-hand-held-radio/) is a smart handheld. For a four-wheel drive, the [Uniden XTRAK 80 Pro](/shop/radio-security/uniden-xtrak-80-pro-4x4-pack/) pack bundles a Uniden UHF radio with vehicle gear, and the [X76 Value Pack](/shop/radio-security/uniden-x76-value-pack-compact-uhf-and-5-5-dbi-antenna-and-dual-watch-function/) includes an antenna.',
+        ],
+      },
+      {
+        heading: 'How do you pick a UHF antenna?',
+        paragraphs: [
+          'Match the antenna to the land you drive on. A lower gain spreads the signal higher and wider, which helps in hills. A higher gain sends it further along flat, open country. The mount matters too, so check your bull bar or bracket and the cable plug before you order.',
+          'The [AT380](/shop/radio-security/uniden-at380-3db-flexible-uhf-antenna-kit/) is a flexible 3dB Uniden UHF antenna for hills and town use. The [AT850BK](/shop/radio-security/uniden-at850bk-antenna-elevated-feed-and-fibreglass-whip-black-6-6-dbi-gain/) is a 6.6 dBi whip for more open areas. The [AT880 Twin](/shop/radio-security/uniden-at880-twin-antenna-6-6-dbi-gain/) is another 6.6 dBi option.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do I need a licence for a Uniden UHF CB?', a: 'UHF CB radios are covered by a class licence, so you do not apply for your own, but its rules still apply. Channels 5 and 35 are for emergencies only. Check the ACMA website for current rules.' },
+      { q: 'Which Uniden walkie talkie suits a family?', a: 'The [UH45-3Max](/shop/radio-security/uniden-uh45-3max-walkie-talkie/) is light and simple for short distances, such as campsites and theme parks.' },
+      { q: 'Do you sell a Uniden dash cam?', a: 'Yes. The [iGO CAM 90](/shop/radio-security/uniden-igo-cam-90-smart-dash-cam-with-front-camera/) and 63R are listed, among others. Place it where it does not block your view.' },
+      { q: 'Is there a Uniden security camera that works without power?', a: 'The [SOLO X2K 4G Plus](/shop/radio-security/uniden-solo-x2k-4g-plus-4g-solar-security-camera-with-300-tilt/) uses solar power and a 4G connection. It needs a mobile signal and a suitable data plan.' },
+    ],
+  },
+
+  tilta: {
+    title: 'Tilta Camera Cage, Nucleus & Rig Shop',
+    description: 'Shop a Tilta camera cage for Sony, Canon or Blackmagic, plus Nucleus follow focus, matte boxes and Hydra Alien mounts. AUD prices inc. GST.',
+    h1: 'Tilta Camera Cages, Follow Focus & Car Mounts',
+    intro: 'Build a safer, faster rig with a Tilta camera cage made for your body, then add lens control, a matte box, battery plate or car mount.',
+    sections: [
+      {
+        heading: 'Which Tilta camera cage fits your camera?',
+        paragraphs: [
+          'Buy the cage made for your exact model, because buttons, doors and ports sit in different places. A basic kit is enough if you only need mounting points. A pro or advanced kit adds handles, a baseplate or power. Decide what you will attach before you pay for parts you may not use.',
+          'The [FX3 Tilta cage](/shop/video/tilta-full-camera-cage-for-sony-fx3-fx30-v2/) also fits the FX30. The [FX6 Tilta cage](/shop/video/tilta-camera-cage-sony-fx6-basic-kit/) comes as a basic kit. Canon users can choose a Tilta cage for the [C50](/shop/video/tilta-camera-cage-pro-kit-for-canon-c50-black/), C80 or C400, and there is a version for the [BMPCC 6K Pro](/shop/video/tilta-full-camera-cage-for-bmpcc-6k-pro-g2-bmpcc-6k-black/).',
+        ],
+      },
+      {
+        heading: 'What should you add to the rig next?',
+        paragraphs: [
+          'Add whatever slows you down today. If focus is hard to hold, choose a follow focus. If you change filters often, choose a matte box. If you swap batteries all day, choose a larger battery plate. Add one part at a time and check the balance, because every piece adds weight.',
+          'The [Tilta Nucleus Nano II](/shop/video/tilta-nucleus-nano-ii/) is a wireless Tilta follow focus for small rigs. The [MB-T12](/shop/video/tilta-mb-t12-matte-box/) is a clamp-on Tilta matte box. A Tilta battery plate such as the [PD V-Mount](/shop/video/tilta-pd-v-mount-battery-plate-black/) lets one battery run more of your kit.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I still change the battery with a Tilta camera cage fitted?', a: 'Usually, because cages are cut around the battery and card doors. Large plates or handles can get in the way, so check your full setup.' },
+      { q: 'What is the Tilta Hydra Alien?', a: 'It is a car mounting system for a camera and gimbal. The [Mini](/shop/mobile/tilta-hydra-alien-mini-car-mount-kit-with-electronic-suction-cup-titanium-grey/) is for lighter setups. Use safety cables, and check road rules and permits before filming in traffic.' },
+      { q: 'Do I need lens gears for the Nucleus?', a: 'Cinema lenses often have them built in. Photo lenses need a gear ring in the right size, and we list several.' },
+      { q: 'Can you help me plan a rig?', a: 'Yes. [Send us](/contact/) your camera, lens and accessory list, and we will check what fits.' },
+    ],
+  },
+
+  'warm-audio': {
+    title: 'Warm Audio Microphone, Preamp & Pedal Shop',
+    description: 'Shop a Warm Audio microphone, preamp, compressor or pedal inspired by classic studio gear. Genuine Australian stock, AUD prices inc. 10% GST.',
+    h1: 'Warm Audio Microphones, Preamps & Pedals',
+    intro: 'Choose a Warm Audio microphone for vocals and instruments, then add the preamps, compressors and pedals that bring vintage-style colour to a recording.',
+    sections: [
+      {
+        heading: 'Which Warm Audio microphone should you choose?',
+        paragraphs: [
+          'Choose between a tube and an FET design. Tube models tend to sound rich and full on vocals, but cost more and need their own power supply. FET models are simpler, run from phantom power and suit many sources. Your room matters as much as the model, so treat echoes first.',
+          'The [Warm Audio WA-47](/shop/music-audio/warm-audio-wa-47-tube-condenser-microphone/) is a tube condenser. The [Warm Audio WA 47jr microphone](/shop/music-audio/warm-audio-wa47jr-se-mic-black/) is the smaller FET version at a lower price. If you prefer a different classic flavour, the [WA-87 Junior](/shop/music-audio/warm-audio-wa-87-junior-fet-condenser-microphone-black/) is the Warm Audio mic to compare.',
+        ],
+      },
+      {
+        heading: 'What do the preamps, compressors and pedals add?',
+        paragraphs: [
+          'They add colour and control. A preamp lifts a microphone signal and can thicken it slightly. A compressor evens out loud and quiet parts. The pedals bring familiar drive, fuzz and chorus sounds to a guitar. Your interface already has a preamp, so treat these as upgrades, not essentials.',
+          'The [Warm Audio WA73](/shop/music-audio/warm-audio-wa73-single-channel-british-style-mic-preamp/) is a single-channel Warm Audio preamp in a British style. The [WA-2A](/shop/music-audio/warm-audio-wa-2a-opto-compressor/) is a smooth optical Warm Audio compressor for vocals. Among Warm Audio pedals, the [Centavo](/shop/amps-effects/warm-audio-wa-cv-centavo-overdrive-pedal/) overdrive is a good place to start.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Warm Audio microphone need phantom power?', a: 'FET condensers such as the WA-47jr do. Tube models such as the WA-47 use the power supply made for them instead.' },
+      { q: 'Are these exact copies of vintage gear?', a: 'No. They are modern products inspired by well-known designs. They are not made or endorsed by the original manufacturers.' },
+      { q: 'Do I need a separate preamp to begin?', a: 'No. Start with a good microphone, a pop filter and a quiet room. Upgrade the preamp later if you hear a need for it.' },
+      { q: 'Can I record guitar amps with the same mic?', a: 'Often, yes. Use the pad if it has one, keep some distance at first and listen for distortion.' },
+    ],
+  },
+
+  ashdown: {
+    title: 'Ashdown Bass Amp, Cab & Combo Shop',
+    description: 'Shop an Ashdown bass amp: Studio combos, ABM and Rootmaster heads and cabs, plus valve models. Genuine stock, AUD prices inc. 10% GST.',
+    h1: 'Ashdown Bass Amps, Cabinets & Combos',
+    intro: 'Find an Ashdown bass amp for practice, rehearsals or larger stages. Compare light combos, separate heads, matching cabinets and small valve models.',
+    sections: [
+      {
+        heading: 'Which Ashdown bass amp should you choose?',
+        paragraphs: [
+          'Begin with where you play. A 50-watt combo is enough for home and quiet rehearsals. With a drummer, look for about 300 watts or more, because low notes need plenty of clean power. If you play larger stages, a separate head and cabinet makes it easier to add speakers later.',
+          'The [Studio 10](/shop/amps-effects/ashdown-studio-10-lightweight-50w-10in-bass-combo/) is a compact Ashdown bass combo for home. The [Ashdown Studio 12](/shop/amps-effects/ashdown-studio-12-lightweight-110w-12in-bass-combo/) has 110 watts, and the [Studio 15](/shop/amps-effects/ashdown-studio-15-lightweight-300w-15in-bass-combo/) has 300. For a head, compare the [ABM-300 EVO IV](/shop/amps-effects/ashdown-abm-300-evo-iv-bass-amp-head/).',
+        ],
+      },
+      {
+        heading: 'How do you match a head and cabinet?',
+        paragraphs: [
+          'Check two numbers: impedance in ohms and power handling in watts. The total load must not drop below the minimum your head allows. Two 8-ohm cabinets together make a 4-ohm load, which is the lowest many heads accept. Use speaker cable, not a guitar lead, between them.',
+          'The [RM-210T](/shop/amps-effects/ashdown-rm-210t-evoiii-2x10in-bass-cab-8ohm/) is an 8-ohm Ashdown bass cabinet with two 10-inch speakers, so you can add another later. The [RM-414T](/shop/amps-effects/ashdown-rm-414t-evoiii-4x10-bass-cab-4-ohm/) is a 4-ohm Ashdown 4x10 bass cab. For deeper lows, look at the ABM [1x15](/shop/amps-effects/ashdown-abm-115h-evo-iv-compact-1x15in-bass-cabinet/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use an Ashdown bass amp with headphones?', a: 'Some models have a headphone output and some do not. Ask us to confirm before you buy if quiet practice is important.' },
+      { q: 'Is there an Ashdown bass amplifier with valves?', a: 'Yes. The [CTM-15](/shop/amps-effects/ashdown-ctm-15-mini-valve-bass-amp-head/) is a small valve head for recording and low-volume playing.' },
+      { q: 'Does Ashdown make guitar amps too?', a: 'Yes. A few SX valve amps and cabinets for guitar are listed in this range, from 5 to 50 watts.' },
+      { q: 'What are the Meters headphones?', a: 'They are a headphone line from Ashdown with moving level meters on the ear cups. Some versions have Bluetooth.' },
+    ],
+  },
+
+  'mesa-boogie': {
+    title: 'Mesa Boogie Amps, Cabs & Valves Shop',
+    description: 'Shop Mesa Boogie amps: Rectifier, Mark, Fillmore and Badlander, plus Subway bass, cabinets and valves. Genuine stock, AUD prices inc. GST.',
+    h1: 'Mesa Boogie Amps, Cabinets & Valves',
+    intro: 'Compare Mesa Boogie amps for guitar and bass, from smaller combos to Rectifier and Mark Series heads, and find replacement valves and cabinets.',
+    sections: [
+      {
+        heading: 'Which Mesa Boogie amps match your style?',
+        paragraphs: [
+          'Match the series to your main sound. Rectifier models have thick, heavy gain. Mark Series models are tighter and more focused, with detailed controls. Fillmore and California Tweed models lean towards clean and vintage drive. Badlander sits closer to a modern British style of high gain.',
+          'For heavy rhythm, compare the [Mesa Boogie Triple Rectifier](/shop/amps-effects/mesa-boogie-triple-rectifier-guitar-amp-head/) head with the smaller [Rectoverb 25](/shop/amps-effects/mesa-boogie-rectoverb-25-1x12-combo-amplifier/). The [Mesa Boogie Mark VII](/shop/amps-effects/mesa-boogie-mark-vii-guitar-amp-head/) covers several eras of the Mark sound. The [Mesa Boogie California Tweed](/shop/amps-effects/mesa-boogie-california-tweed-4-40-1x12in-guitar-combo/) is for players who prefer less gain.',
+        ],
+      },
+      {
+        heading: 'What should bass players look at?',
+        paragraphs: [
+          'Look at the Subway series. These heads are light and powerful, so they are easy to take to a gig. Pair one with a Subway Ultra-Lite cabinet for a rig that one person can move. Check the minimum impedance before you connect two cabinets to the same head.',
+          'The [Subway D-350](/shop/amps-effects/mesa-boogie-subway-d-350-class-d-bass-amp-head/) is the smaller Mesa Boogie bass amp. The [D-800+](/shop/amps-effects/mesa-boogie-subway-d800-bass-amp-head/) adds power and features. A [1x12 cabinet](/shop/amps-effects/mesa-boogie-subway-ultra-lite-1x12in-bass-cabinet/) suits smaller venues, and a 4x10 gives you more punch on larger stages.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Mesa Boogie amps all valve powered?', a: 'The guitar amps listed here are. The Subway bass heads use light Class D power sections, and some have a valve in the preamp.' },
+      { q: 'How often do Mesa Boogie tube amps need new valves?', a: 'It depends on use. Changes in volume, noise or tone are common signs. Ask a technician if you are not experienced, because these amps hold dangerous voltages.' },
+      { q: 'Which valves should I order?', a: 'Match the type printed in your manual, such as [12AX7](/shop/amps-effects/mesa-boogie-12ax7-preamp-valve-tube-single/) or 6L6. Do not swap types unless the amp is designed for it.' },
+      { q: 'Can I record a Mesa Boogie amp silently?', a: 'The [CabClone IR](/shop/amps-effects/mesa-boogie-cabclone-ir-cab-simulator-8ohm/) can act as a load and cabinet simulator. Buy the version that matches your amp’s impedance.' },
+    ],
+  },
+
+  'peak-design': {
+    title: 'Peak Design Camera Bag, Tripod & Mount Shop',
+    description: 'Shop a Peak Design camera bag, Everyday Backpack, sling, travel tripod or phone mount. Genuine Australian stock, AUD prices inc. 10% GST.',
+    h1: 'Peak Design Camera Bags, Tripods & Mounts',
+    intro: 'Choose a Peak Design camera bag for daily carry or travel, and compare packing cubes, compact tripods and phone mounts from the same system.',
+    sections: [
+      {
+        heading: 'Which Peak Design camera bag should you buy?',
+        paragraphs: [
+          'Pick the style by how much you carry and how quickly you need it. A sling suits one camera and a couple of small lenses. An Everyday bag has folding dividers and side access for a larger kit. A Travel bag is mainly for clothes, so add a camera cube to protect your gear.',
+          'The [Peak Design Everyday Sling 6L](/shop/cases-bags/peak-design-everyday-sling-6l-v3-black/) is a handy size for a mirrorless kit. The [Peak Design Everyday Backpack](/shop/cases-bags/peak-design-everyday-backpack-20l-v2/) comes in 20 and 30 litres. For trips, the [Peak Design Travel Backpack 45L](/shop/cases-bags/peak-design-travel-backpack-45l/) works with a [Peak Design camera cube](/shop/cases-bags/peak-design-camera-cube-v2-black-large/).',
+        ],
+      },
+      {
+        heading: 'Are the tripods and mounts worth a look?',
+        paragraphs: [
+          'Yes, if you value small size. The travel tripods fold down to a slim shape that slides into a bag pocket. Carbon is lighter, while aluminium costs less. The mobile mounts connect to a compatible case, so check which phone case you need before you order any mount.',
+          'Compare the [aluminium](/shop/photography/peak-design-aluminum-travel-tripod/) and [carbon](/shop/photography/peak-design-travel-tripod-carbon/) versions of the Peak Design tripod. For the car, a [vent mount](/shop/mobile/peak-design-mobile-car-mount-vent-v2-qi2-charging-black/) charges as it holds. The [bike mount](/shop/mobile/peak-design-mobile-bike-mount-out-front-v2-black/) is another Peak Design phone mount to consider.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will a Peak Design camera bag fit a laptop?', a: 'Backpacks and larger bags have a laptop sleeve, but sizes differ. Measure your laptop and compare it with the bag you want.' },
+      { q: 'Can I take the 45L backpack as carry-on?', a: 'It is designed around common carry-on sizes, but airlines set their own limits. Check your fare rules before you fly.' },
+      { q: 'What are Peak Design packing cubes for?', a: 'They keep clothes compressed and sorted. The [medium cube](/shop/cases-bags/peak-design-packing-cube-medium/) is a good first size. They do not have padding for cameras.' },
+      { q: 'Do you stock Peak Design straps and clips?', a: 'Not at the moment. This range covers bags, cubes, tripods, wallets and mobile mounts. [Ask us](/contact/) if you need something else.' },
+    ],
+  },
+
+  nisi: {
+    title: 'NiSi Filters: ND, CPL & Black Mist Kits',
+    description: 'Shop NiSi filters including variable ND, CPL, black mist, JetMag Pro magnetic kits and cinema 4x5.65. Genuine stock, AUD prices inc. 10% GST.',
+    h1: 'NiSi Filters, Magnetic Kits & Matte Boxes',
+    intro: 'Control light, reflections and highlights with NiSi filters for photo and video, in screw-in, magnetic and 4 x 5.65-inch cinema sizes.',
+    sections: [
+      {
+        heading: 'Which NiSi filters should you buy first?',
+        paragraphs: [
+          'Buy the one that solves your current problem. A neutral density filter cuts light, so you can use a slower shutter for smooth water or natural-looking video. A polariser reduces reflections and deepens skies. A mist filter softens highlights for portraits and film. Most people start with ND or a polariser.',
+          'A variable NiSi ND filter such as the [ND-VARIO 77mm](/shop/video/nisi-true-colour-nd-vario-pro-nano-1-to-5-stop-variable-nd-filter-77mm/) covers one to five stops. The [82mm CPL](/shop/photography/nisi-82mm-true-color-pro-nano-cpl-circular-polarising-filter-brass-frame/) is a NiSi CPL for outdoor work. For a softer look, try [NiSi Black Mist](/shop/photography/nisi-82mm-circular-black-mist-1-4-filter/) in 1/4 strength.',
+        ],
+      },
+      {
+        heading: 'Is a magnetic system worth paying for?',
+        paragraphs: [
+          'It is if you change filters often. Magnetic frames click on and off, so you spend less time turning threads and are less likely to cross-thread one. A screw-in filter costs less and stays put, which suits a lens that keeps the same filter most of the day.',
+          'The [NiSi JetMag Pro](/shop/photography/nisi-jetmag-pro-vnd-flex-kit-82mag-magnetic-filter-kit/) kits combine magnetic pieces for different light. The [Swift VND kit](/shop/video/nisi-77mm-swift-true-colour-vnd-kit-1-5-stop-vnd-and-4-stop-nd/) pairs a variable ND with a fixed four-stop. For cinema lenses, the [C5](/shop/video/nisi-cinema-c5-matte-box-starter-kit/) is a compact NiSi matte box.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do I find the right size for NiSi filters?', a: 'Look for the number beside the ø symbol on the front of your lens, such as ø77mm. It is not the focal length.' },
+      { q: 'Can I use one NiSi filter on several lenses?', a: 'Yes. Buy the size of your largest lens and use step-up rings on the smaller ones. Check that your lens hood still fits.' },
+      { q: 'Will a variable ND cause a dark cross?', a: 'It can on very wide lenses or near its strongest setting. Stay within the marked range and test your widest focal length.' },
+      { q: 'Do you ship NiSi filters Australia wide?', a: 'Yes, from Melbourne. Orders under $500 have a $15 freight charge, and orders over $500 ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  audix: {
+    title: 'Audix Drum Mic Kit, Vocal & Studio Mics',
+    description: 'Shop an Audix drum mic kit, D6 kick mic, studio condenser, choir or lavalier microphone. Genuine Australian stock, AUD prices inc. 10% GST.',
+    h1: 'Audix Drum Mic Kits, Condensers & Headphones',
+    intro: 'Mic a full kit in one purchase with an Audix drum mic kit, or choose single microphones for studio, choir, stage and speech.',
+    sections: [
+      {
+        heading: 'Which Audix drum mic kit do you need?',
+        paragraphs: [
+          'Count your drums, then count your mixer inputs. Four microphones can cover a small kit with a kick, snare and two overheads. Seven let you put one on each tom as well. More microphones give you more control, but they also take longer to set up and need more channels.',
+          'The [DP7](/shop/music-audio/audix-adx-dp7-7pc-pro-drum-mic-package/) is a seven-piece professional set. The [FP7](/shop/music-audio/audix-adx-fp7-7-piece-fusion-drum-microphone-package/) is a seven-piece set from the lower-priced Fusion line. For smaller kits, compare the four-piece [DP4](/shop/music-audio/audix-adx-dp4-4-piece-pro-drum-microphone-package/). These Audix drum mics are matched to the job each one does.',
+        ],
+      },
+      {
+        heading: 'Which single microphones are useful?',
+        paragraphs: [
+          'Choose by the sound source. A large dynamic model handles the force of a kick drum. A small dynamic suits toms and horns. A condenser captures more detail, so it works for overheads, acoustic instruments and voices. Hanging and miniature models help when a stand would be in the way.',
+          'The [D6](/shop/music-audio/audix-adx-d6-prof-dynamic-bass-and-kick-drum-mic-for-low-end/) is a well-known Audix kick drum mic. Audix condenser microphones include the [ADX51](/shop/music-audio/audix-adx-adx51-pencil-condenser-microphone/) pencil model and the large-diaphragm [A131](/shop/music-audio/audix-adx-a131-large-diaphragm-condenser-microphone/). For singers in a church or hall, the [ADX40](/shop/music-audio/audix-adx-adx40-c-hanging-choir-microphone/) is a hanging Audix choir mic.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does an Audix drum mic kit need phantom power?', a: 'The condenser overheads do. The dynamic kick, snare and tom microphones do not.' },
+      { q: 'Can I use the D6 on a bass amp?', a: 'Yes. It suits low sounds, so many engineers try it on bass cabinets too. Compare a few positions before you record.' },
+      { q: 'Do you sell Audix headphones?', a: 'Yes. The [A140](/shop/music-audio/audix-adx-a140-high-fidelity-headphones-w-case-and-1-8m-cable/) and [A150](/shop/music-audio/audix-adx-a150-studio-reference-headphones-w-case-and-1-8m-cable/) both come with a case and cable.' },
+      { q: 'How many inputs does my interface need?', a: 'You need one microphone input for each mic you want to record separately. A seven-piece set needs at least seven.' },
+    ],
+  },
+
+  nitecore: {
+    title: 'Nitecore Torch, Headlamp & Power Bank',
+    description: 'Shop a Nitecore torch, headlamp, lantern or power bank for work, camping and travel. Genuine Australian stock, AUD prices inc. 10% GST.',
+    h1: 'Nitecore Torches, Headlamps & Power Banks',
+    intro: 'Find a Nitecore torch for your pocket, vehicle, campsite or location kit, or free your hands with a rechargeable headlamp.',
+    sections: [
+      {
+        heading: 'Which Nitecore torch should you carry?',
+        paragraphs: [
+          'Think about size, distance and run time before brightness. A key ring light is enough for a lock or a dark bag. A flat pocket model suits daily use. A larger long-throw torch reaches further outdoors. The highest lumen setting usually lasts for a short burst, so look at the middle modes too.',
+          'The [Tiki](/shop/outdoor-optics/nitecore-tiki-300-lumen-key/) clips to your keys. The [EDC27 UHi](/shop/outdoor-optics/nitecore-edc27-uhi-3100-lumen-ultra-slim-flat-edc-flashlight/) is a slim Nitecore flashlight for a pocket, and the [Nitecore EDC37 flashlight](/shop/outdoor-optics/nitecore-edc37-8000-lumen-usb-c-rechargeable-flat-edc-flashlight/) is much brighter. For distance, compare the [MH40 Pro](/shop/outdoor-optics/nitecore-mh40-pro-3500-lumen-long-throw-flashlight/).',
+        ],
+      },
+      {
+        heading: 'When is a headlamp the better choice?',
+        paragraphs: [
+          'Choose a headlamp whenever you need both hands, such as rigging lights, setting up a tent, running or fixing a vehicle. A light model is more comfortable for hours at a time. A brighter model with a larger battery is better for work. A red or warm mode is easier on night vision.',
+          'The [NU21](/shop/outdoor-optics/nitecore-nu21-360-lumen-head-lamp/) is a small Nitecore head torch. The [UT6 MCT](/shop/outdoor-optics/nitecore-ut6-mct-1600-lumen-rechargeable-trail-running-headlamp/) is a Nitecore headlamp made for trail running. The [HC35](/shop/outdoor-optics/nitecore-hc35-2700-lumen-usb-rechargeable-headlamp/) is a stronger work light. See the rest in [Torches & Lighting](/shop/outdoor-optics/torches-lighting/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Nitecore torch rechargeable?', a: 'Many are, often by USB-C. Some use removable lithium cells, so check whether a battery is included before you order.' },
+      { q: 'Can I take a Nitecore power bank on a plane?', a: 'Lithium power banks normally go in carry-on, not checked bags, and size limits apply. The [Carbo 20](/shop/outdoor-optics/nitecore-carbo-20-20-000mah-65w-waterproof-usb-c-power-bank/) is 20,000mAh. Check with your airline first.' },
+      { q: 'How should I store lithium batteries?', a: 'Keep them cool and dry, and never carry loose cells with keys or coins. Stop using any battery that is swollen or damaged.' },
+      { q: 'Can I order Nitecore Australia wide?', a: 'Yes. We ship from Melbourne. Orders under $500 have a $15 freight charge, and orders over $500 ship free.' },
+    ],
+  },
 };

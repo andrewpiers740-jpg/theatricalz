@@ -2,11 +2,14 @@ import Link from 'next/link';
 import { Film, ShieldCheck, MapPin, Award, CheckCircle, ChevronRight, Phone, Mail } from 'lucide-react';
 import { SITE, BRAND, CONTACT } from '@/config/site';
 import JsonLd from '@/components/JsonLd';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
+
+const content = PAGE_CONTENT.about;
 
 export const metadata = {
-  title: 'About Us — Melbourne Pro Gear Supplier',
-  description:
-    'Theatricalz is a Melbourne supplier of genuine Australian-stock cameras, audio, lighting, music gear and more. Founded 2016, ABN 28 614 589 481.',
+  title: content.title,
+  description: content.description,
   alternates: {
     canonical: `https://${SITE.domain}/about/`,
   },
@@ -85,10 +88,10 @@ export default function AboutPage() {
             Founded 2016 · Melbourne, Victoria
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white uppercase tracking-tight">
-            About Theatricalz
+            {content.h1}
           </h1>
           <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-            Theatricalz is a Melbourne-based supplier of cameras, lenses, microphones, lighting, music instruments and production accessories — genuine Australian stock, priced in AUD including GST, and backed by official local warranties.
+            {content.intro}
           </p>
         </div>
 
@@ -135,14 +138,14 @@ export default function AboutPage() {
             Shipping From Melbourne To The World
           </h2>
           <p>
-            We dispatch from our Melbourne warehouse to every state and territory by StarTrack Express, and orders over $500 AUD within Australia ship free. We also ship to New Zealand and worldwide — Australia is our main market, then New Zealand. Our <Link href="/shipping/" className="text-amber-400 hover:underline">shipping policy</Link> sets out timeframes, insurance, signature and international shipping details in full.
+            We dispatch from our Melbourne warehouse to every state and territory by StarTrack Express, and orders of $500 AUD or more within Australia ship free. We also ship to New Zealand and worldwide — Australia is our main market, then New Zealand. Our <Link href="/shipping/" className="text-amber-400 hover:underline">shipping policy</Link> sets out timeframes, insurance, signature and international shipping details in full.
           </p>
 
           <h2 className="section-title text-xl sm:text-2xl font-bold text-white uppercase tracking-tight pt-4">
             Flexible Ways To Pay
           </h2>
           <p>
-            Pay by bank transfer, PayID or cryptocurrency (BTC, USDT, ETH, BNB or SOL) — and take 10% off when you pay with crypto. After you place an order we email your payment details and order reference so you can pay securely.
+            Pay by bank transfer, PayID, Pay in 4 on products from $400, or cryptocurrency (BTC, USDT, ETH, BNB or SOL), and take 10% off when you pay with crypto. After you place an order we email your payment details and order reference so you can pay securely.
           </p>
 
           <h2 className="section-title text-xl sm:text-2xl font-bold text-white uppercase tracking-tight pt-4">
@@ -153,11 +156,13 @@ export default function AboutPage() {
           </p>
         </div>
 
+        <PageGuide content={content} />
+
         {/* Company Registration Details */}
         <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
-          <h3 className="text-base font-bold text-white uppercase tracking-tight">
+          <h2 className="text-base font-bold text-white uppercase tracking-tight">
             Corporate & Regulatory Verification
-          </h3>
+          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
             <div>
               <span className="text-slate-400 block">Registered Entity:</span>

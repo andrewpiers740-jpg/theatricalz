@@ -1992,6 +1992,97 @@ Notes:
 | mackie brand | Navigational/Commercial | 480 | 28 |
 | gibson brands | Navigational | 2,900 | 26 |
 
+## Standalone pages, batch 2 (Semrush Australia, 2026-12-27, approved 2026-12-27)
+| Page | Primary focus keyphrase | Intent | Volume | KD |
+|---|---|---|---|---|
+| `/about/` | music shop melbourne | Commercial | 1,300 | 24 |
+| `/contact/` | audio visual melbourne | Commercial | 480 | 23 |
+| `/shipping/` | camera online shopping | Commercial | 70 | 10 |
+| `/returns/` | sennheiser warranty | Informational | 90 | 18 |
+| `/faq/` | where can you buy a guitar | Transactional | 90 | 16 |
+
+`/returns/` uses a fallback primary: the data has no generic returns or warranty phrase.
+
+### `/about/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera dealers near me | Transactional | 2,900 | 23 |
+| dj store near me | Transactional | 480 | 21 |
+| drum store | Commercial | 260 | 25 |
+| dj equipment | Commercial | 720 | 19 |
+| audio visual equipment | Commercial | 390 | 15 |
+| guitar store australia | Commercial | 170 | 15 |
+| drum shops melbourne | Commercial | 170 | 23 |
+| buy acoustic guitar | Transactional | 170 | 12 |
+| buy microphone | Transactional | 90 | 26 |
+| online guitar store | Informational | 90 | 17 |
+| audio visual company | Informational | 210 | 22 |
+| fender music australia | Navigational | 260 | 17 |
+| yamaha shop | Navigational | 390 | 16 |
+
+### `/contact/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera dealers near me | Transactional | 2,900 | 23 |
+| visual audio equipment | Commercial | 390 | 22 |
+| professional audio equipment | Commercial | 170 | 19 |
+| conference room audio visual equipment | Informational/Commercial | 140 | 16 |
+| buy microphone | Transactional | 90 | 26 |
+| audio visual equipment supplier near me | Transactional | 70 | 28 |
+| audio and visual equipment | Informational | 320 | 7 |
+| audio visual company | Informational | 210 | 22 |
+| roland australia | Navigational/Commercial | 390 | 28 |
+| rode australia | Navigational/Commercial | 390 | 27 |
+
+### `/shipping/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| buy canon camera | Transactional | 170 | 24 |
+| electric guitar online | Commercial | 110 | 24 |
+| buy music stand | Transactional | 110 | 12 |
+| buy a drone | Transactional | 110 | 31 |
+| brass instruments online | Commercial | 50 | 19 |
+| buy electronic drum kit | Transactional | 50 | 10 |
+| buy acoustic guitar australia | Transactional | 50 | 11 |
+| dji australia | Commercial | 2,900 | 20 |
+| synthesizer online | Informational | 110 | 10 |
+| canon au | Navigational | 590 | 31 |
+| sony au | Navigational | 880 | 29 |
+
+### `/returns/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| logitech warranty | Informational/Transactional | 140 | 27 |
+| western digital warranty check | Informational | 90 | 28 |
+| akg warranty | (none) | 40 | n/a |
+| uniden warranty | (none) | 40 | n/a |
+| audix warranty | (none) | 20 | n/a |
+| warm audio warranty | (none) | 20 | n/a |
+| benro warranty | (none) | 20 | n/a |
+| smallhd warranty | (none) | 20 | n/a |
+| saramonic warranty | (none) | 20 | n/a |
+| tenba warranty | (none) | 20 | n/a |
+| buy microphone | Transactional | 90 | 26 |
+| rode microphones australia | Navigational/Commercial | 320 | 26 |
+| fender au | Navigational/Commercial | 480 | 15 |
+
+### `/faq/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| best camera for beginners | Commercial | 720 | 27 |
+| best budget microphones | Commercial | 1,300 | 27 |
+| best acoustic guitar for beginners | Commercial | 320 | 17 |
+| buy acoustic guitar | Transactional | 170 | 12 |
+| buy canon camera | Transactional | 170 | 24 |
+| buy electronic drum kit | Transactional | 50 | 10 |
+| prop money australia | Commercial | 590 | 27 |
+| buy now pay later camera | (none) | 30 | n/a |
+| finance camera equipment | (none) | 20 | n/a |
+| what is a mirrorless camera | Informational | 720 | 30 |
+| dj equipment for beginners | Informational | 50 | 21 |
+| fender music australia | Navigational | 260 | 17 |
+| yamaha shop | Navigational | 390 | 16 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/

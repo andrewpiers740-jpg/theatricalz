@@ -1,13 +1,16 @@
 import Link from 'next/link';
 import PageSchema from '@/components/PageSchema';
 import EmailLink from '@/components/EmailLink';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
 import { RotateCcw, ShieldCheck, CheckCircle2, ChevronRight, AlertCircle } from 'lucide-react';
 import { SITE, CONTACT } from '@/config/site';
 
+const content = PAGE_CONTENT.returns;
+
 export const metadata = {
-  title: 'Returns & Warranty Policy',
-  description:
-    '30-day returns on eligible unopened items, Australian Consumer Law protections and local manufacturer warranty support for camera, audio, lighting and music gear.',
+  title: content.title,
+  description: content.description,
   alternates: {
     canonical: `https://${SITE.domain}/returns/`,
   },
@@ -31,10 +34,10 @@ export default function ReturnsPage() {
           Australian Consumer Law Protection
         </div>
         <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">
-          Returns & Manufacturer Warranty Policy
+          {content.h1}
         </h1>
         <p className="text-sm text-slate-300 leading-relaxed">
-          Confidence in every piece of equipment. Read our 30-day return policy and warranty repair commitments.
+          {content.intro}
         </p>
       </div>
 
@@ -62,6 +65,8 @@ export default function ReturnsPage() {
           <li>Upon inspection at 3 Kirks Lane, Melbourne, your refund or replacement will be processed within 2 business days.</li>
         </ol>
       </div>
+
+      <PageGuide content={content} />
     </div>
   );
 }

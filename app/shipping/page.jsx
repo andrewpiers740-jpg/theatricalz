@@ -1,13 +1,16 @@
 import Link from 'next/link';
 import PageSchema from '@/components/PageSchema';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
 import { Truck, ShieldCheck, Clock, MapPin, ChevronRight, CheckCircle2 } from 'lucide-react';
 import { SITE, CONTACT, SHOP } from '@/config/site';
 import { AU_RATES, INTL_RATES, RESTRICTED_DESTINATIONS, INTL_NOTE } from '@/config/shipping';
 
+const content = PAGE_CONTENT.shipping;
+
 export const metadata = {
-  title: 'Delivery & Shipping Policy',
-  description:
-    'Free StarTrack Express across Australia on orders over $500 AUD. We also ship to New Zealand and worldwide from our Melbourne warehouse.',
+  title: content.title,
+  description: content.description,
   alternates: {
     canonical: `https://${SITE.domain}/shipping/`,
   },
@@ -31,10 +34,10 @@ export default function ShippingPage() {
           Melbourne Warehouse Dispatch
         </div>
         <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">
-          Delivery & Shipping Policy
+          {content.h1}
         </h1>
         <p className="text-sm text-slate-300 leading-relaxed">
-          Cameras, lenses, audio gear and instruments need careful packaging and secure transit. Here is how we ship orders from our Melbourne warehouse to Australia, New Zealand and the rest of the world.
+          {content.intro}
         </p>
       </div>
 
@@ -97,6 +100,8 @@ export default function ShippingPage() {
           Upon dispatch from 3 Kirks Lane, Melbourne, you will receive an automated email containing your StarTrack / courier consignment number and direct tracking link. You can also monitor your delivery status live on our <Link href="/tracking/" className="text-amber-400 underline">Order Tracking Page</Link>.
         </p>
       </div>
+
+      <PageGuide content={content} />
     </div>
   );
 }

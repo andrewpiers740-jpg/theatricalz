@@ -73,7 +73,7 @@ export default function ContactPage() {
   const greetingWa = `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(`Hi ${SITE.name}, I would like to speak with a pro gear specialist.`)}`;
 
   return (
-    <div className="bg-slate-950 min-h-screen py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-10">
+    <div className="bg-slate-950 py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-10">
       <PageSchema type="ContactPage" path="/contact/" name="Contact Theatricalz" description="Contact the Theatricalz Melbourne team for gear advice, quotes, orders and support." />
       {/* Breadcrumb */}
       <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-slate-400">
@@ -88,10 +88,10 @@ export default function ContactPage() {
           Melbourne, Victoria
         </div>
         <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">
-          Contact Theatricalz
+          Contact Our Audio Visual Melbourne Team
         </h1>
         <p className="text-sm text-slate-300 leading-relaxed">
-          Need a quote, a stock check, order help or advice on compatibility? Call, message us on WhatsApp or send an enquiry below and our Melbourne team will get back to you.
+          Need audio visual Melbourne supply, a camera quote, a stock check or help with an order? Call, message us on WhatsApp or send an enquiry below, and our Melbourne team will get back to you.
         </p>
       </div>
 

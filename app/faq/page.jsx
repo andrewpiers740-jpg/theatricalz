@@ -2,11 +2,16 @@ import Link from 'next/link';
 import { HelpCircle, ChevronRight, ArrowRight, ShieldCheck, Truck, Coins, CreditCard } from 'lucide-react';
 import { FAQ, SITE, CONTACT } from '@/config/site';
 import JsonLd from '@/components/JsonLd';
+import CategoryGuide from '@/components/CategoryGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
+
+const content = PAGE_CONTENT.faq;
+// The store FAQ plus the extra questions written for this page, in one list so the page has a single FAQPage schema.
+const QUESTIONS = [...FAQ, ...content.faq.map((item) => ({ question: item.q, answer: item.a }))];
 
 export const metadata = {
-  title: 'Help & FAQ — Delivery, Payment & Returns',
-  description:
-    'Answers on genuine Australian stock, StarTrack delivery, PayID and crypto payment, Pay in 4, returns and prop money at Theatricalz.',
+  title: content.title,
+  description: content.description,
   alternates: {
     canonical: `https://${SITE.domain}/faq/`,
   },
@@ -20,7 +25,7 @@ export default function FAQPage() {
     {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      mainEntity: FAQ.map((item) => ({
+      mainEntity: QUESTIONS.map((item) => ({
         '@type': 'Question',
         name: item.question,
         acceptedAnswer: {
@@ -67,16 +72,16 @@ export default function FAQPage() {
             Support & Knowledge Base
           </div>
           <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">
-            Frequently Asked Questions
+            {content.h1}
           </h1>
           <p className="text-sm text-slate-300 leading-relaxed max-w-2xl">
-            Quick answers about genuine Australian stock, delivery, payment options, and returns. Can't find what you need? Our Melbourne team is happy to help.
+            {content.intro}
           </p>
         </div>
 
         {/* FAQ Accordion List */}
         <div className="space-y-4">
-          {FAQ.map((item, idx) => (
+          {QUESTIONS.map((item, idx) => (
             <div
               key={idx}
               className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-3 hover:border-slate-700 transition"
@@ -92,9 +97,11 @@ export default function FAQPage() {
           ))}
         </div>
 
+        <CategoryGuide content={{ sections: content.sections, faq: [] }} />
+
         {/* Still Have Questions Box */}
         <div className="bg-slate-900/60 border border-slate-800 rounded-2xl p-8 text-center space-y-4">
-          <h3 className="text-lg font-bold text-white">Still Need A Hand?</h3>
+          <h2 className="text-lg font-bold text-white">Still Need A Hand?</h2>
           <p className="text-xs sm:text-sm text-slate-400 max-w-lg mx-auto">
             Our Melbourne team can help with compatibility, stock and quotes — whether it's a lens mount, a wireless system, an audio interface or an instrument.
           </p>

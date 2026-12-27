@@ -1,12 +1,23 @@
 import { SITE } from '@/config/site';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
+
+const content = PAGE_CONTENT.contact;
 
 export const metadata = {
-  title: 'Contact Our Melbourne Team',
-  description: 'Contact Theatricalz in Melbourne for gear advice, quotes and order help by phone, WhatsApp or email. Genuine Australian stock, local support.',
+  title: content.title,
+  description: content.description,
   alternates: { canonical: `https://${SITE.domain}/contact/` },
   robots: { index: true, follow: true },
 };
 
 export default function Layout({ children }) {
-  return children;
+  return (
+    <>
+      {children}
+      <div className="bg-slate-950 pb-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <PageGuide content={content} />
+      </div>
+    </>
+  );
 }

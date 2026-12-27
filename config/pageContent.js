@@ -155,4 +155,213 @@ export const PAGE_CONTENT = {
       { q: 'What does the number beside each brand mean?', a: 'It is the number of products we currently list from that brand.' },
     ],
   },
+  about: {
+    title: 'Camera & Music Shop Melbourne: About Us',
+    description: 'Meet Theatricalz, a camera and music shop Melbourne creators have used since 2016. Genuine Australian stock, local warranty and AUD prices inc. GST.',
+    h1: 'About Theatricalz: Camera & Music Shop Melbourne',
+    intro: 'Theatricalz is an online camera and music shop Melbourne filmmakers, photographers, musicians and streamers have ordered from since 2016. Everything is genuine Australian stock, priced in AUD including GST and backed by official local warranties.',
+    sections: [
+      {
+        heading: 'What can you buy from a music shop Melbourne musicians can order from online?',
+        paragraphs: [
+          'You can order guitars, amps, pedals, drums, keyboards, brass, woodwind, DJ equipment and studio gear, all sent from our Melbourne warehouse. Because this music shop Melbourne buyers use is also a camera supplier, you can put a microphone, a lens and a guitar in the same order and track one delivery.',
+          'If you want to buy an acoustic guitar, start with [Acoustic Guitars](/shop/guitars-basses/acoustic-guitars/). For a drum store range, see [Drums & Percussion](/shop/drums-percussion/), from shell packs to sticks. For DJ equipment, compare [DJ Controllers & Mixers](/shop/dj-live-sound/dj-controllers-mixers/).',
+        ],
+      },
+      {
+        heading: 'Searching for camera dealers near me or a DJ store near me?',
+        paragraphs: [
+          'You do not need to live close by. If you searched for camera dealers near me or a DJ store near me, we deliver to every Australian state and territory from Melbourne. Metro orders usually arrive in one to three business days, and Australian orders of $500 or more ship free.',
+          'Local buyers comparing drum shops, Melbourne camera suppliers and audio stores can find all three ranges in our one catalogue. [Contact us](/contact/) before planning a visit so the team can confirm stock and arrangements.',
+        ],
+      },
+      {
+        heading: 'What makes an online guitar store worth trusting?',
+        paragraphs: [
+          'Look for a registered business, a street address, clear prices and a written returns policy. An online guitar store should also tell you who handles the warranty. Our ABN, ACN and address are at the bottom of this page, and our [returns and warranty policy](/returns/) sets out what happens if something goes wrong.',
+          'As a guitar store, Australia is our main market, so prices are in AUD with GST included. The [Fender](/brands/fender/) page is the place to start for Fender Music Australia buyers, and the [Yamaha](/brands/yamaha/) page works as a small Yamaha shop of its own, covering guitars, drums, keyboards and brass. We are an independent retailer, not the manufacturer.',
+        ],
+      },
+      {
+        heading: 'Is Theatricalz an audio visual company as well?',
+        paragraphs: [
+          'We supply the equipment an audio visual company, school, venue or production crew needs. That includes switchers, converters, projectors, PA speakers, cables and racks. You choose the products, and our team can help you check that connectors, formats and power requirements match before you order.',
+          'Browse [Audio Visual](/shop/audio-visual/) for audio visual equipment, or [Microphones & Audio](/shop/music-audio/) if you want to buy a microphone for a studio, stage or meeting room.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Theatricalz a music shop Melbourne customers can call?', a: 'Yes. Call 0489 980 653, message the same number on WhatsApp or use the [contact page](/contact/). The team answers questions about instruments, cameras, audio and lighting.' },
+      { q: 'How long has the business been operating?', a: 'Theatricalz was founded in Melbourne in 2016 and trades as THEATRICALZ PTY LTD, ABN 28 614 589 481.' },
+      { q: 'Do you sell genuine Australian stock?', a: 'Yes. Every product is genuine Australian stock with the official local manufacturer warranty, and your rights under the Australian Consumer Law apply.' },
+      { q: 'Can I pay in instalments?', a: 'Yes. Pay in 4 splits products priced from $400 into four fortnightly payments with no interest, for Australian residents aged 18 or over, subject to our eligibility checks. See [how financing works](/financing/).' },
+    ],
+  },
+  contact: {
+    title: 'Audio Visual Melbourne: Contact & Get a Quote',
+    description: 'Contact Theatricalz for audio visual Melbourne supply, camera and music gear quotes, stock checks and order help by phone, WhatsApp or email.',
+    h1: 'Contact Our Audio Visual Melbourne Team',
+    intro: 'Need audio visual Melbourne supply, a camera quote, a stock check or help with an order? Call, message us on WhatsApp or send an enquiry below, and our Melbourne team will get back to you.',
+    sections: [
+      {
+        heading: 'What audio visual Melbourne enquiries can we help with?',
+        paragraphs: [
+          'We help with quotes, stock checks, compatibility questions and orders for audio and visual equipment. Tell us what the room or production has to do, and we will suggest products from our range. We supply equipment; if you also need an installer, ask us early so you can plan both together.',
+          'Typical audio visual Melbourne requests cover [Projectors & Digital Signage](/shop/audio-visual/projectors-digital-signage/), [Video Conferencing & Cameras](/shop/audio-visual/video-conferencing-cameras/) and [PA Speakers & Amplifiers](/shop/audio-visual/pa-speakers-amplifiers/). We also supply cameras, lighting, instruments and professional audio equipment.',
+        ],
+      },
+      {
+        heading: 'What should you include when you ask for a quote?',
+        paragraphs: [
+          'Send the product names or model numbers, quantities, your delivery postcode and the date you need everything. If you have not chosen products yet, describe the space, the number of people and what you already own. With those details our team can check stock and reply with a price in AUD including GST.',
+          'For conference room audio visual equipment, add the room size, the screen type and the video calling software you use. For visual audio equipment on a shoot or stage, list your camera, mixer and connector types so we can check that everything fits together.',
+        ],
+      },
+      {
+        heading: 'Looking for an audio visual equipment supplier near me?',
+        paragraphs: [
+          'We are at 3 Kirks Lane in the Melbourne CBD, and we deliver across Australia. If you searched for an audio visual equipment supplier near me or camera dealers near me from another city, you can order online and have it sent by StarTrack Express. Please contact us before planning a visit.',
+          'Most metro deliveries take one to three business days. See the [delivery and shipping policy](/shipping/) for times by region, freight costs and overseas orders.',
+        ],
+      },
+      {
+        heading: 'Can we help with a brand, a warranty or an existing order?',
+        paragraphs: [
+          'Yes. Have your order reference ready, in the form TH-XXXXXX, and tell us the product and the problem. For delivery updates, use the [order tracking page](/tracking/) first. For a fault or a return, read the [returns and warranty policy](/returns/), then send photos and the serial number so we can act sooner.',
+          'We are an independent retailer. For Roland Australia or RODE Australia products, start with our [Roland](/brands/roland/) and [RØDE](/brands/rode/) pages, then ask us about any model. An audio visual company, school or venue placing repeat orders can also message us to buy a microphone set, cables and stands in one quote.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is the fastest way to reach the audio visual Melbourne team?', a: 'Call or WhatsApp 0489 980 653 during opening hours: Monday to Friday 8:30 AM to 6:00 PM, and Saturday 9:00 AM to 2:00 PM. Outside those hours, use the enquiry form.' },
+      { q: 'Can I get a price for a product marked Price on request?', a: 'Yes. Use the Get a Quote button on the product, or send the model here. We reply with a price in AUD including GST.' },
+      { q: 'Do you supply audio visual equipment outside Melbourne?', a: 'Yes. We deliver to every Australian state and territory, and we ship to New Zealand and many other countries.' },
+      { q: 'Can you check whether products work together?', a: 'Yes. Send the models you own and the ones you want, and we will check mounts, connectors and formats before you buy.' },
+    ],
+  },
+  shipping: {
+    title: 'Camera Online Shopping: Delivery & Shipping',
+    description: 'Camera online shopping with insured delivery from Melbourne. Free StarTrack Express in Australia from $500, flat $15 under that, plus overseas shipping.',
+    h1: 'Camera Online Shopping: Delivery & Shipping Policy',
+    intro: 'Camera online shopping only works if the gear arrives safely and on time. Here is how we pack, insure and ship cameras, lenses, audio gear and instruments from our Melbourne warehouse to Australia, New Zealand and the rest of the world.',
+    sections: [
+      {
+        heading: 'How much does delivery cost for camera online shopping?',
+        paragraphs: [
+          'Delivery within Australia is free on orders of $500 AUD or more and a flat $15 on smaller orders. The $15 appears in your cart and is included in the total before you place the order. For overseas addresses, we confirm the shipping cost with you before you pay.',
+          'So if you buy a Canon camera priced above $500, Australian freight costs nothing extra. If you buy a music stand or a cable on its own, add $15, or combine items to reach the free delivery level.',
+        ],
+      },
+      {
+        heading: 'Is it safe to buy a guitar, drum kit or synthesizer online?',
+        paragraphs: [
+          'Yes, when the seller insures the consignment and packs it properly. Every order we send is insured against loss or damage until it is signed for. An adult must sign at delivery, so an electric guitar bought online is not left at the door. Check the carton before the courier leaves and photograph any damage.',
+          'To buy an acoustic guitar, Australia-wide delivery works the same way as it does for cameras. Large boxes, such as when you buy an electronic drum kit, a synthesizer online or brass instruments online, may need a second person to carry them inside.',
+        ],
+      },
+      {
+        heading: 'Can you ship a drone or batteries?',
+        paragraphs: [
+          'Usually, yes, but some products have carrier or export limits. If you buy a drone, it comes with lithium batteries, which couriers handle under dangerous goods rules. Radios can also be restricted in some countries. We confirm any restriction before you pay, so ask us first if the order is going overseas.',
+          'See [Drones & Accessories](/shop/video/drones-accessories/) for DJI Australia favourites such as the Mini range, or [Batteries & Power](/shop/video/batteries-power/) for camera batteries.',
+        ],
+      },
+      {
+        heading: 'What should you check before ordering a camera online?',
+        paragraphs: [
+          'Check the exact model, lens mount, what is in the box, the warranty and the delivery address. Good camera online shopping habits also include comparing the full price with freight, not only the ticket price. Use a daytime address, because an adult needs to sign for the parcel.',
+          'Compare [Mirrorless Cameras](/shop/photography/mirrorless-cameras/), [Cinema Cameras](/shop/video/cinema-cameras/) or our [Canon](/brands/canon/) and [Sony](/brands/sony/) pages. Buyers who search for Canon AU or Sony AU will find Australian stock there, sold by us as an independent retailer.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How long does delivery take?', a: 'Melbourne metro orders usually take 1 business day after dispatch. Sydney, Canberra, Brisbane, Adelaide and Hobart metro take 1 to 2, Perth and Darwin metro 2 to 3, and regional areas 2 to 4.' },
+      { q: 'When will my order be dispatched?', a: 'Orders placed before 2:00 PM AEST on business days are normally dispatched the same day.' },
+      { q: 'Is freight insured when camera online shopping with Theatricalz?', a: 'Yes. Every consignment is insured against loss or damage until it is signed for.' },
+      { q: 'Do you ship to New Zealand?', a: 'Yes. Delivery to New Zealand usually takes 3 to 7 business days from dispatch. We confirm the freight cost before you pay.' },
+      { q: 'What if my parcel arrives damaged?', a: 'Contact us straight away with photos. The [returns and warranty policy](/returns/) explains how we arrange a pickup and replacement.' },
+    ],
+  },
+  returns: {
+    title: 'Returns, Refunds & Sennheiser Warranty Help',
+    description: '30-day returns on eligible unopened gear, plus help with Sennheiser warranty and other brand claims. Australian Consumer Law rights apply to every order.',
+    h1: 'Returns & Warranty Policy, Including Sennheiser Warranty',
+    intro: 'Read how our 30-day returns work, what the Australian Consumer Law gives you, and how to make a Sennheiser warranty claim or get help with any other brand you bought from us.',
+    sections: [
+      {
+        heading: 'How do you claim a Sennheiser warranty in Australia?',
+        paragraphs: [
+          'Contact us with your order reference, the model, the serial number and a short description of the fault. We check that the product was bought from us and help you with the Sennheiser warranty process. Keep your tax invoice, because it shows the purchase date that any Sennheiser warranty period is counted from.',
+          'Warranty length and terms are set by the manufacturer and can differ between a microphone, a wireless system and headphones, so read the terms supplied with your product. You can see the range on our [Sennheiser](/brands/sennheiser/) page.',
+        ],
+      },
+      {
+        heading: 'Which other brand warranties can we help with?',
+        paragraphs: [
+          'We can help with every brand we sold you, because each product is genuine Australian stock with an official local manufacturer warranty. The steps are the same: send the order reference, serial number and photos or a short video. We then tell you whether the claim goes through us or the local service agent.',
+          'For audio, that includes an AKG warranty, Audix warranty, Saramonic warranty or Warm Audio warranty. For camera and field gear, it includes a Benro warranty, SmallHD warranty, Tenba warranty or Uniden warranty. A Logitech warranty or a Western Digital warranty check normally starts with the serial number, so have it ready.',
+        ],
+      },
+      {
+        heading: 'What does a manufacturer warranty not cover?',
+        paragraphs: [
+          'Manufacturer warranties usually exclude accidental damage, liquid damage, normal wear and changes made by an unauthorised repairer. Consumable parts, such as windshields, ear pads and batteries, often have shorter cover. The exact exclusions are in the terms that come with each product, so check them before you send anything in.',
+          'A manufacturer warranty sits beside your rights under the Australian Consumer Law and does not replace them. If a product has a major failure, you can still ask us for a refund or replacement.',
+        ],
+      },
+      {
+        heading: 'How can you avoid needing a return?',
+        paragraphs: [
+          'Check compatibility before you open the box. Change-of-mind returns apply only to unopened products, so confirm the lens mount, connector, frequency band or case size first. [Contact our team](/contact/) with the models you own, and we will tell you whether the new item fits.',
+          'If you are about to buy a microphone, check whether it needs XLR, USB or a wireless receiver. Shoppers looking for RODE microphones, Australia-wide, can compare options on the [RØDE](/brands/rode/) page, and Fender AU shoppers can see guitars and amps on the [Fender](/brands/fender/) page.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How long do I have to return a product?', a: 'You have 30 days for eligible products that are unopened, brand new and in their original factory-sealed packaging. Products that cannot be returned are noted.' },
+      { q: 'Does a Sennheiser warranty apply to products bought here?', a: 'Yes. Sennheiser products we sell are genuine Australian stock with the official local manufacturer warranty. Keep your invoice and serial number.' },
+      { q: 'What if my item is faulty when it arrives?', a: 'Tell us within 7 days of delivery. We arrange the courier pickup at our expense and send a replacement. Your Australian Consumer Law rights continue after those 7 days.' },
+      { q: 'How quickly are refunds processed?', a: 'Refunds and replacements are processed within 2 business days of our inspection in Melbourne.' },
+    ],
+  },
+  faq: {
+    title: 'Where Can You Buy a Guitar or Camera? FAQ',
+    description: 'Where can you buy a guitar, camera or microphone with a local warranty? Answers on stock, delivery, Pay in 4, crypto payment, returns and prop money.',
+    h1: 'Where Can You Buy a Guitar, Camera or Mic? FAQ',
+    intro: 'Where can you buy a guitar, a camera or a microphone and still get a local warranty? Right here. These are quick answers about genuine Australian stock, delivery, payment and returns, with help choosing your first gear.',
+    sections: [
+      {
+        heading: 'Where can you buy a guitar with an Australian warranty?',
+        paragraphs: [
+          'You can buy one from any retailer that sells genuine Australian stock, including Theatricalz. Our guitars come with the official local manufacturer warranty and are sent from Melbourne. When you ask where can you buy a guitar, also ask who handles a fault, what freight costs and whether the price includes GST.',
+          'To buy an acoustic guitar, start with [Acoustic Guitars](/shop/guitars-basses/acoustic-guitars/). The best acoustic guitar for beginners is one that is comfortable to hold and stays in tune, so choose body size before looks. Fender Music Australia shoppers can go to our [Fender](/brands/fender/) page, and the [Yamaha](/brands/yamaha/) page works like a Yamaha shop.',
+        ],
+      },
+      {
+        heading: 'What is the best camera for beginners?',
+        paragraphs: [
+          'The best camera for beginners is one you will carry, with reliable autofocus and a lens range you can grow into. Decide first whether you shoot mostly photos or mostly video. Set aside part of the budget for a spare battery and memory card, because you will need both on your first long day.',
+          'If you are asking what is a mirrorless camera, it is an interchangeable-lens camera without the mirror found in a DSLR, and it suits most new buyers. Compare [Mirrorless Cameras](/shop/photography/mirrorless-cameras/), or see the [Canon](/brands/canon/) page if you want to buy a Canon camera.',
+        ],
+      },
+      {
+        heading: 'What gear do you need to start podcasting, drumming or DJing?',
+        paragraphs: [
+          'Start with the one item that makes the sound, then add what connects it. A podcaster needs a microphone, a stand and headphones. A drummer needs a kit, a throne and sticks. A DJ needs a controller, headphones and speakers. Buy those first and upgrade once you know what holds you back.',
+          'The best budget microphones for speech are often dynamic models, which pick up less room noise; see [Podcast Microphones](/shop/streaming-podcasting/podcast-microphones/). If neighbours are close, buy an electronic drum kit from [Electronic Drum Kits](/shop/drums-percussion/electronic-drum-kits/). For DJ equipment for beginners, look at [DJ Controllers & Mixers](/shop/dj-live-sound/dj-controllers-mixers/).',
+        ],
+      },
+      {
+        heading: 'Can you finance camera equipment or buy now and pay later?',
+        paragraphs: [
+          'Yes. Pay in 4 lets you finance camera equipment and other products priced from $400 AUD over four fortnightly payments with no interest. It works like a buy now, pay later camera purchase, but you make each payment by bank transfer or PayID. It is for Australian residents aged 18 or over, subject to our eligibility checks.',
+          'Select it in your cart or at checkout, where all four amounts are shown before you order. Read [how financing works](/financing/) for the steps.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Where can you buy a guitar if there is no store nearby?', a: 'Order it online. We deliver guitars across Australia by insured courier with a signature on delivery. Freight is free on Australian orders of $500 or more, and a flat $15 below that.' },
+      { q: 'Do you sell prop money in Australia?', a: 'Yes. We stock clearly marked prop money, Australia-wide, for film, TV, stage and photography. It is not legal tender and must never be spent.' },
+    ],
+  },
 };

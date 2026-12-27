@@ -360,7 +360,7 @@ export const FAQ = [
   },
   {
     question: 'How do I pay after I place an order?',
-    answer: 'We email you payment details and your order reference once your order is in. You can pay by bank transfer (OSKO), PayID or cryptocurrency (BTC, USDT, ETH, BNB or SOL). Please quote your order reference (for example TH-XXXXXX) so we can match your payment quickly.',
+    answer: 'We email you payment details and your order reference once your order is in. You can pay by bank transfer (OSKO), PayID, Pay in 4 on products from $400, or cryptocurrency (BTC, USDT, ETH, BNB or SOL). Please quote your order reference (for example TH-XXXXXX) so we can match your payment quickly.',
   },
   {
     question: 'How does the 10% cryptocurrency discount work?',

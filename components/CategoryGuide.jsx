@@ -38,6 +38,7 @@ export default function CategoryGuide({ content }) {
         ))}
       </div>
 
+      {content.faq.length ? (
       <section className="max-w-3xl space-y-4">
         <h2 className="text-lg sm:text-xl font-black text-white tracking-tight">Frequently asked questions</h2>
         {content.faq.map((item) => (
@@ -52,6 +53,7 @@ export default function CategoryGuide({ content }) {
           </div>
         ))}
       </section>
+      ) : null}
     </div>
   );
 }

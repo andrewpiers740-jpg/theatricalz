@@ -7,11 +7,14 @@ import { cardProduct } from '@/lib/cardProduct';
 import HeroSlideshow from '@/components/HeroSlideshow';
 import ShopBrowser from '@/components/ShopBrowser';
 import JsonLd from '@/components/JsonLd';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
+
+const content = PAGE_CONTENT.shop;
 
 export const metadata = {
-  title: 'Shop Pro Cinema, Video, Photo & Audio Gear',
-  description:
-    'Browse Australia’s complete inventory of digital cinema cameras, cine primes, wireless microphones, studio LED lights, and camera gimbals in Melbourne.',
+  title: content.title,
+  description: content.description,
   alternates: {
     canonical: `https://${SITE.domain}/shop/`,
   },
@@ -63,10 +66,10 @@ export default function ShopIndexPage() {
               Authorized Australian Stock
             </div>
             <h1 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">
-              Professional Cinema & Audio Gear
+              {content.h1}
             </h1>
             <p className="text-xs sm:text-sm text-slate-400 mt-1 max-w-2xl">
-              Equipping Australian feature films, broadcast commercials, and documentary productions with genuine gear backed by local manufacturer warranties.
+              {content.intro}
             </p>
           </div>
 
@@ -98,6 +101,8 @@ export default function ShopIndexPage() {
           );
         })}
         </ShopBrowser>
+
+        <PageGuide content={content} />
       </div>
     </>
   );

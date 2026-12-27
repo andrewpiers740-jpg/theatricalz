@@ -3,11 +3,14 @@ import { ChevronRight } from 'lucide-react';
 import { SITE } from '@/config/site';
 import JsonLd from '@/components/JsonLd';
 import { getBrands } from '@/lib/brands';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
+
+const content = PAGE_CONTENT.brands;
 
 export const metadata = {
-  title: 'Shop by Brand',
-  description:
-    'Browse every brand at Theatricalz: cinema, camera, audio, lighting and music gear from leading makers. Genuine Australian stock, AUD prices inc. GST.',
+  title: content.title,
+  description: content.description,
   alternates: { canonical: `https://${SITE.domain}/brands/` },
 };
 
@@ -27,7 +30,7 @@ export default function BrandsPage() {
         '@type': 'CollectionPage',
         '@id': `https://${SITE.domain}/brands/#page`,
         url: `https://${SITE.domain}/brands/`,
-        name: 'Shop by Brand',
+        name: content.h1,
         isPartOf: { '@type': 'WebSite', name: SITE.name, url: `https://${SITE.domain}/` },
       },
       {
@@ -52,9 +55,9 @@ export default function BrandsPage() {
 
         <div className="pb-6 border-b border-slate-800 space-y-3">
           <div className="text-xs font-bold uppercase tracking-wider text-amber-400">Genuine Australian stock</div>
-          <h1 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">Shop by Brand</h1>
+          <h1 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">{content.h1}</h1>
           <p className="text-xs sm:text-sm text-slate-400 max-w-2xl">
-            {brands.length} brands across cinema, photo, audio, lighting and music gear. Pick a brand to see everything we stock from it.
+            {content.intro} {brands.length} brands in total.
           </p>
           <div className="flex flex-wrap gap-1.5 pt-1" aria-label="Jump to letter">
             {letters.map((l) => (
@@ -80,6 +83,8 @@ export default function BrandsPage() {
             </ul>
           </section>
         ))}
+
+        <PageGuide content={content} />
       </div>
     </>
   );

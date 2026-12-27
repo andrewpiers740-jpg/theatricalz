@@ -1939,6 +1939,59 @@ Notes:
 | fake australian money prop | C | 140 | 28 |
 | prop money au | C | 50 | 18 |
 
+## Standalone pages, batch 1 (Semrush Australia, 2026-12-27, approved 2026-12-27)
+| Page | Primary focus keyphrase | Intent | Volume | KD |
+|---|---|---|---|---|
+| `/shop/` | camera and accessories | Commercial | 390 | 28 |
+| `/clearance/` | camera deals | Commercial | 320 | 22 |
+| `/brands/` | guitar brands | Informational/Commercial | 480 | 20 |
+
+### `/shop/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cameras and accessories | Commercial | 110 | 26 |
+| digital camera australia | Commercial | 320 | 29 |
+| camera for beginners | Informational/Commercial | 320 | 28 |
+| what is a mirrorless camera | Informational | 720 | 30 |
+| audio accessories | Commercial | 110 | 11 |
+| buy microphone | Transactional | 90 | 26 |
+| buy electric guitar | Transactional | 140 | 12 |
+| drum kits australia | Commercial | 110 | 8 |
+| dj equipment | Commercial | 720 | 19 |
+| canon cameras australia | Navigational/Commercial | 590 | 26 |
+| fender guitars australia | Navigational/Commercial | 140 | 17 |
+
+### `/clearance/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera sale | Transactional | 590 | 22 |
+| camera sales | Transactional | 590 | 26 |
+| camera on sale | Transactional | 260 | 22 |
+| cameras on sale | Transactional | 110 | 8 |
+| cheap video cameras | Commercial | 140 | 26 |
+| microphone sale | Transactional | 50 | 8 |
+| digital camera sale | Transactional | 320 | 30 |
+| camera black friday | Commercial | 90 | 13 |
+| black friday camera deals | Informational/Commercial | 90 | 14 |
+| canon camera australia | Navigational/Commercial | 170 | 25 |
+
+### `/brands/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| best acoustic guitar brands | Commercial | 210 | 23 |
+| acoustic guitar brands | Informational | 170 | 11 |
+| best electric guitar brands | Commercial | 110 | 19 |
+| electric guitar brands | Informational | 170 | 17 |
+| best drum kit brands | Informational/Commercial | 70 | 22 |
+| brands of drum kits | Informational/Commercial | 90 | 22 |
+| camera accessories brands | (none) | 20 | n/a |
+| camera lens filter brands | (none) | 20 | n/a |
+| condenser microphone brands | (none) | 20 | n/a |
+| podcast microphone brands | (none) | 20 | n/a |
+| lavalier microphone brands | (none) | 20 | n/a |
+| mackie brand | Navigational/Commercial | 480 | 28 |
+| gibson brands | Navigational | 2,900 | 26 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/

@@ -3,11 +3,14 @@ import { ChevronRight, AlertTriangle } from 'lucide-react';
 import { SITE, CONTACT, COMPLIANCE } from '@/config/site';
 import { DISCLAIMERS } from '@/lib/disclaimers';
 import JsonLd from '@/components/JsonLd';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
+
+const content = PAGE_CONTENT.disclaimer;
 
 export const metadata = {
-  title: 'Product Disclaimer',
-  description:
-    'Important notices for prop money, radio and wireless gear, drones, cameras, bladed tools and lithium batteries sold by Theatricalz, plus our general disclaimer.',
+  title: content.title,
+  description: content.description,
   alternates: {
     canonical: `https://${SITE.domain}/disclaimer/`,
   },
@@ -43,9 +46,9 @@ export default function DisclaimerPage() {
 
         <div className="space-y-3 pb-6 border-b border-slate-800">
           <div className="text-xs font-bold uppercase tracking-wider text-amber-400">Important Notices</div>
-          <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">Product Disclaimer</h1>
+          <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">{content.h1}</h1>
           <p className="text-sm text-slate-300 leading-relaxed">
-            Some products we sell are regulated or need extra care. Products with a notice on their product page are listed below. Nothing here limits your rights under the Australian Consumer Law.
+            {content.intro}
           </p>
         </div>
 
@@ -82,6 +85,8 @@ export default function DisclaimerPage() {
             Questions about a product or a notice on this page? <Link href="/contact/" className="text-amber-400 underline">Contact our team</Link> or call {CONTACT.phoneDisplay}.
           </p>
         </section>
+
+        <PageGuide content={content} />
       </div>
     </>
   );

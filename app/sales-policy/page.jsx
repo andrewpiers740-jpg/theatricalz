@@ -1,13 +1,16 @@
 import Link from 'next/link';
 import PageSchema from '@/components/PageSchema';
 import EmailLink from '@/components/EmailLink';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
 import { DollarSign, ChevronRight, FileText, CheckCircle2 } from 'lucide-react';
 import { SITE, CONTACT } from '@/config/site';
 
+const content = PAGE_CONTENT.salesPolicy;
+
 export const metadata = {
-  title: 'Sales Policy & Australian GST',
-  description:
-    'Australian sales policy, 10% GST breakdown on all tax invoices, payment rail verification, and corporate purchase order guidelines.',
+  title: content.title,
+  description: content.description,
   alternates: {
     canonical: `https://${SITE.domain}/sales-policy/`,
   },
@@ -31,10 +34,10 @@ export default function SalesPolicyPage() {
           GST & Commercial Billing
         </div>
         <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">
-          Sales & Tax Invoice Policy
+          {content.h1}
         </h1>
         <p className="text-sm text-slate-300 leading-relaxed">
-          Transparent Australian pricing, Goods and Services Tax (GST) compliance, and commercial procurement terms.
+          {content.intro}
         </p>
       </div>
 
@@ -59,6 +62,8 @@ export default function SalesPolicyPage() {
           We accommodate formal Purchase Orders (PO) from verified Australian universities, state schools, broadcasters, and registered production agencies. Contact our commercial desk at <EmailLink className="text-amber-400 underline" /> with your requisition documentation to establish 30-day corporate trading terms.
         </p>
       </div>
+
+      <PageGuide content={content} />
     </div>
   );
 }

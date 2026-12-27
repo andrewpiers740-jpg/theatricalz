@@ -364,4 +364,227 @@ export const PAGE_CONTENT = {
       { q: 'Do you sell prop money in Australia?', a: 'Yes. We stock clearly marked prop money, Australia-wide, for film, TV, stage and photography. It is not legal tender and must never be spent.' },
     ],
   },
+  compare: {
+    title: 'Camera Comparison: Compare & Buy Cinema Gear',
+    description: 'Use our camera comparison tool to put three cinema cameras side by side on price and key specs, then buy genuine Australian stock in AUD inc. GST.',
+    h1: 'Camera Comparison: Cinema Cameras Side by Side',
+    intro: 'This camera comparison tool puts three products side by side on price, sensor, mount, frame rates and audio. Change any model with the menus, then add your choice to the cart.',
+    sections: [
+      {
+        heading: 'How do you use a camera comparison to choose?',
+        paragraphs: [
+          'Start with the job, not the spec sheet. Write down what you shoot, where it will be shown and which lenses you own, then use the camera comparison to rule out models that miss one of those needs. Price and mount usually narrow the list faster than resolution does.',
+          'A dash in the table means we do not hold that figure yet, not that the camera lacks the feature. Open the product page or [ask our team](/contact/) if a missing detail matters to you.',
+        ],
+      },
+      {
+        heading: 'Which cinema cameras should you compare first?',
+        paragraphs: [
+          'To compare video cameras at a similar level, begin with the Sony FX3, Canon EOS C70 and Blackmagic PYXIS 6K shown above. The FX3 records 4K up to 120 frames per second, the C70 has built-in ND filters and an RF mount, and the PYXIS is a box camera made for rigging.',
+          'For Sony FX3 vs FX30, the main difference is the sensor: the [FX3](/shop/video/sony-fx3-cinema-line-camera/) is full frame, while the [FX30](/shop/video/sony-fx30-super-35-cinema-camera/) uses a smaller Super 35 sensor and costs less. Sony AU and Canon AU shoppers can see each full range on the [Sony](/brands/sony/) and [Canon](/brands/canon/) pages. Go to the Canon page if you are ready to buy a Canon camera.',
+        ],
+      },
+      {
+        heading: 'Digital DSLR vs mirrorless camera: what is the difference?',
+        paragraphs: [
+          'The difference between DSLR and mirrorless cameras is the mirror. A DSLR reflects light up to an optical viewfinder, while a mirrorless body sends the image from the sensor to a screen or electronic viewfinder. In a mirror vs mirrorless choice for video, mirrorless is usually easier, because autofocus and the viewfinder keep working as you record.',
+          'So what is a mirrorless camera good for? Travel, photos and most video work. See [Mirrorless Cameras](/shop/photography/mirrorless-cameras/) for bodies and [Lenses](/shop/photography/lenses/) to match.',
+        ],
+      },
+      {
+        heading: 'Condenser microphone vs dynamic microphone: which should you buy?',
+        paragraphs: [
+          'Choose a condenser for detail in a quiet, treated room, and a dynamic for loud sources or an untreated room. In a condenser mic vs dynamic mic test at home, the dynamic often sounds cleaner because it picks up less of the room. Most condensers also need phantom power from an interface or mixer.',
+          'Compare [Studio Condenser & Ribbon Mics](/shop/music-audio/studio-condenser-ribbon-mics/) with [Dynamic & Vocal Mics](/shop/music-audio/dynamic-vocal-mics/).',
+        ],
+      },
+      {
+        heading: 'Can you compare guitars as well?',
+        paragraphs: [
+          'The tool above is for cameras and selected pro gear, but the same method works for instruments. For classical vs acoustic guitar, the strings decide: classical guitars use nylon strings and a wider neck, while steel-string acoustics are louder and brighter. For bass guitar vs electric guitar, a standard bass has four thicker strings tuned an octave lower.',
+          'Browse [Classical & Nylon Guitars](/shop/guitars-basses/classical-nylon-guitars/), [Acoustic Guitars](/shop/guitars-basses/acoustic-guitars/) and [Bass Guitars](/shop/guitars-basses/bass-guitars/) by brand and price.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How many products can I put in one camera comparison?', a: 'Three at a time. Use the menu at the top of each column to change a model.' },
+      { q: 'Are the prices in the comparison current?', a: 'Yes. They are the same AUD prices, including GST, that we show on each product page.' },
+      { q: 'Can your team compare two models for me?', a: 'Yes. Call or WhatsApp 0489 980 653 with the two models and the work you do, and we will explain the differences that matter.' },
+      { q: 'Do compared cameras come with an Australian warranty?', a: 'Yes. Every camera is genuine Australian stock with the official local manufacturer warranty.' },
+    ],
+  },
+  blog: {
+    title: 'Best Camera for Videography & Gear Guides',
+    description: 'Find the best camera for videography, plus audio and lighting guides from our Melbourne team. Plain advice, then shop genuine Australian stock.',
+    h1: 'Best Camera for Videography, Audio & Lighting Guides',
+    intro: 'Looking for the best camera for videography, cleaner sound or better light? These guides from the Theatricalz team in Melbourne explain the choices in plain words, so you can buy the right gear once.',
+    sections: [
+      {
+        heading: 'What is the best camera for videography?',
+        paragraphs: [
+          'The best camera for videography is the one that suits your subject, lenses and delivery format. For solo work, look for dependable autofocus, long recording times and good sound inputs. For crewed shoots, built-in ND filters, professional video outputs and an easy-to-rig body matter more than small size.',
+          'Our [Sony FX3 vs Canon C70 guide](/blog/sony-fx3-vs-canon-c70-australian-production-guide/) compares two of the best videography cameras we stock. Other good cameras for videography are in [Cinema Cameras](/shop/video/cinema-cameras/), and you can line up three in the [camera comparison tool](/compare/).',
+        ],
+      },
+      {
+        heading: 'What do you need besides the camera?',
+        paragraphs: [
+          'You need steady support, clear sound and enough light, usually in that order. A tripod for videography should have a fluid head so pans stay smooth. A lavalier or shotgun microphone improves a video more than a sharper lens does. Then add a light, spare batteries and more memory cards than you expect to use.',
+          'Start with [Gimbals & Tripods](/shop/video/gimbals-tripods/), then buy a microphone from [Shotgun, Camera & Lavalier Mics](/shop/music-audio/shotgun-camera-lavalier-mics/). RODE Australia shoppers can go straight to our [RØDE](/brands/rode/) page.',
+        ],
+      },
+      {
+        heading: 'Which videography lights work best on set?',
+        paragraphs: [
+          'LED fixtures suit most sets because they run cool, use less power than tungsten and dim smoothly. Small LED panel light filmmaking kits are quick for interviews, while a monolight with a softbox gives a larger, softer source. For windows and big rooms, you need much higher output.',
+          'Read our guide to [high-output LED monolights](/blog/lighting-large-sets-with-high-output-led-monolights/), then compare [LED Monolights](/shop/lighting-studio/led-monolights/) with [Panel & Tube Lights](/shop/lighting-studio/panel-tube-lights/).',
+        ],
+      },
+      {
+        heading: 'How to learn photography and HD videography faster?',
+        paragraphs: [
+          'Practise one skill at a time with the gear you have. If you are working out how to learn photography, spend a week on shutter speed, then aperture, then light. HD videography adds movement and sound, so record short clips, watch them back and fix one fault each time before you buy anything new.',
+          'When sound becomes the weak point, our [32-bit float audio guide](/blog/demystifying-32-bit-float-audio-for-location-sound/) explains how to avoid clipped recordings.',
+        ],
+      },
+      {
+        heading: 'What about drones, sport and camcorders?',
+        paragraphs: [
+          'Drone videography needs planning as well as skill, so read the [drone rules](/disclaimer/#drone) before you fly and check the weather. Cameras for sports videography need fast autofocus and high frame rates. The best camcorders for filmmaking are those with long zooms, solid sound inputs and long recording times, which suits events and stage shows.',
+          'See [Drones & Accessories](/shop/video/drones-accessories/) and [Action & 360 Cameras](/shop/video/action-360-cameras/), or the [Canon](/brands/canon/) page if you are a Canon AU shopper.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is an expensive cinema camera always the best camera for videography?', a: 'No. If you work alone or publish online, a mirrorless camera with good autofocus and a separate microphone may serve you better than a larger cinema camera.' },
+      { q: 'Who writes these guides?', a: 'The Theatricalz team in Melbourne, a supplier of camera, audio, lighting and music gear since 2016.' },
+      { q: 'Can I ask for advice about my own setup?', a: 'Yes. [Send us an enquiry](/contact/) with your camera, lenses and the work you do.' },
+      { q: 'Can I buy the gear mentioned in a guide?', a: 'Yes, where it is in our range. We link to products and categories we sell, priced in AUD including GST.' },
+    ],
+  },
+  financing: {
+    title: 'Finance Camera Equipment with Pay in 4',
+    description: 'Finance camera equipment, audio, lighting and music gear with Pay in 4: four fortnightly payments, no interest, on products from $400 AUD inc. GST.',
+    h1: 'Finance Camera Equipment: Pay in 4 Interest-Free',
+    sections: [
+      {
+        heading: 'How can you finance camera equipment with Pay in 4?',
+        paragraphs: [
+          'Add a product priced from $400 AUD to your cart, choose Pay in 4 and place the order. The price is split into four equal payments: one now and one every two weeks. We email the payment details, and you pay by bank transfer or PayID. We prepare the order once the first payment arrives.',
+          'For example, a $2,000 camera becomes four payments of $500, and the total stays $2,000. Use the calculator above to finance camera equipment at any other price.',
+        ],
+      },
+      {
+        heading: 'What gear can you split into four payments?',
+        paragraphs: [
+          'Any product priced from $400 AUD can be split, not only cameras. That includes lenses, lights, microphones, instruments, DJ equipment and audio visual equipment. Products under $400 in the same order are paid in full with the first payment, along with any freight, so check the four amounts shown before you order.',
+          'Popular starting points are [Cinema Cameras](/shop/video/cinema-cameras/) and [Mirrorless Cameras](/shop/photography/mirrorless-cameras/) if you want a digital camera, Australia-wide. You can also buy an electric guitar from [Electric Guitars](/shop/guitars-basses/electric-guitars/), or buy an electronic drum kit from [Electronic Drum Kits](/shop/drums-percussion/electronic-drum-kits/).',
+        ],
+      },
+      {
+        heading: 'Who can use Pay in 4?',
+        paragraphs: [
+          'Pay in 4 is for Australian residents aged 18 or over, with delivery inside Australia, and approval is subject to our eligibility checks. It is not offered with the cryptocurrency discount, because each order uses one payment method. Overseas customers can still pay by bank transfer or cryptocurrency.',
+          'It works the same whether you buy a Canon camera, buy a drone or shop our [Yamaha](/brands/yamaha/) range as you would at a Yamaha shop. Sony AU shoppers can see eligible models on the [Sony](/brands/sony/) page.',
+        ],
+      },
+      {
+        heading: 'What should you think about before paying in instalments?',
+        paragraphs: [
+          'Make sure all four payments fit your budget before you order. Note the dates, because the payments fall every two weeks for six weeks and you send each one yourself. If your circumstances change, contact us before a payment is due, so we can talk through the options with you.',
+          'Buy only what the job needs. If you are still asking what is a mirrorless camera, or which is the best camera for beginners, read our [help and FAQ page](/faq/) first. When you use an online guitar store or camera shop, compare the full price as well as the instalment.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does it cost more to finance camera equipment this way?', a: 'No. The four payments add up to the order total, with no interest added.' },
+      { q: 'Are the payments taken from my card automatically?', a: 'No. You make each payment by bank transfer or PayID, using your order reference.' },
+      { q: 'Is freight included?', a: 'Australian orders of $500 or more ship free. Below that, a flat $15 is added to the first payment.' },
+      { q: 'Can I use Pay in 4 on a product under $400?', a: 'No. Products under $400 AUD are a one-time purchase, but they can go in the same order as an eligible product.' },
+    ],
+  },
+  salesPolicy: {
+    title: 'Commercial Audio Visual Orders & Sales Policy',
+    description: 'How we handle commercial audio visual, school and business orders: AUD prices inc. GST, tax invoices, purchase orders, quotes and payment terms.',
+    h1: 'Commercial Audio Visual Sales & Tax Invoice Policy',
+    intro: 'How Theatricalz prices, invoices and supplies every order, from one microphone to commercial audio visual equipment for a school, venue or office. All prices are in AUD including 10% GST.',
+    sections: [
+      {
+        heading: 'How do you place a commercial audio visual order?',
+        paragraphs: [
+          'Send us your product list, quantities, delivery address and ABN, and we will reply with a written quote in AUD including GST. If you have not chosen products, describe the room and its use instead. Commercial audio visual orders often mix displays, sound and cables, so one quote helps you check that everything is covered.',
+          'Use the [contact page](/contact/) for quotes. Verified schools, universities, broadcasters and production agencies can ask about purchase orders and trading terms.',
+        ],
+      },
+      {
+        heading: 'What audio visual equipment do businesses and schools buy?',
+        paragraphs: [
+          'Most projects need something to see, something to hear and something to connect them. Audio visual equipment for schools often means a touchscreen or projector, speakers and a wireless microphone. Conference room audio visual equipment adds a camera and a speakerphone. Larger venues need switchers, converters and rack power as well.',
+          'For commercial display screens and commercial display monitors, see [Projectors & Digital Signage](/shop/audio-visual/projectors-digital-signage/) and [Computer Monitors](/shop/computers/computer-monitors/). For professional audio equipment, see [PA Speakers & Amplifiers](/shop/audio-visual/pa-speakers-amplifiers/).',
+        ],
+      },
+      {
+        heading: 'Can you supply commercial CCTV camera systems?',
+        paragraphs: [
+          'We sell security cameras that suit small sites, and we can quote on what is in our range. Business security cameras should match the site: check power, internet or 4G coverage, night vision and how long footage is kept. Larger commercial CCTV camera systems usually need a licensed installer to design them, so speak to one first.',
+          'Browse [Security Cameras](/shop/radio-security/security-cameras/), and read our [product notices](/disclaimer/#surveillance) about recording people lawfully.',
+        ],
+      },
+      {
+        heading: 'Why buy from an audio visual equipment supplier instead of a reseller overseas?',
+        paragraphs: [
+          'You get a local warranty, a compliant tax invoice and someone to call. If you searched for an audio visual equipment supplier near me, we deliver from Melbourne to every state and territory. An audio visual company fitting out a client site also needs clear delivery dates, so ask us to confirm stock before you book installers.',
+          'Brand shoppers can start with [Roland](/brands/roland/) or [RØDE](/brands/rode/); we supply Roland AU and RODE Australia customers as an independent retailer.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do your prices include GST?', a: 'Yes. All prices are in AUD and include 10% GST, and the GST amount is shown on your tax invoice.' },
+      { q: 'Can a school or business pay on account?', a: 'Verified Australian universities, state schools, broadcasters and registered production agencies can apply for 30-day trading terms. Contact us with your documents.' },
+      { q: 'Can I get a quote for commercial audio visual equipment?', a: 'Yes. [Send your list](/contact/) with quantities and a delivery postcode, and we will reply with a price including GST.' },
+      { q: 'Is freight free on business orders?', a: 'Orders of $500 AUD or more delivered within Australia ship free. Smaller Australian orders pay a flat $15.' },
+    ],
+  },
+  disclaimer: {
+    title: 'Drone Rules Australia & Product Disclaimer',
+    description: 'Drone rules Australia buyers should know before they fly, plus notices on prop money, radios, security cameras, bladed tools and lithium batteries.',
+    h1: 'Drone Rules Australia & Product Disclaimer',
+    intro: 'Read the drone rules Australia pilots follow, and the notices for other regulated products we sell. Products with a notice on their product page are listed below. Nothing here limits your rights under the Australian Consumer Law.',
+    sections: [
+      {
+        heading: 'What are the drone rules in Australia for flying for fun?',
+        paragraphs: [
+          'The Civil Aviation Safety Authority (CASA) sets the drone rules Australia uses. Fly no higher than 120 metres above ground, stay at least 30 metres from other people, and keep the drone where you can see it with your own eyes. Never fly over people, including at beaches, parks and events.',
+          'Strict limits also apply near airports and helicopter landing sites. Councils and national parks can have their own drone laws; Australia has no single map of them all, so check the site you plan to use. The CASA rules drones must follow can change, so read the current CASA drone page before each trip.',
+        ],
+      },
+      {
+        heading: 'Do you need a drone licence in Australia?',
+        paragraphs: [
+          'You do not need a drone licence to fly for fun in Australia, according to CASA. Flying for work is different: paid jobs, and flying as part of your business, have extra requirements. Check what applies to your drone and your job with CASA before you accept any work, because the rules depend on both.',
+          'That applies to commercial drones and to small models used for real estate, inspections or video. This page is general information, not legal advice.',
+        ],
+      },
+      {
+        heading: 'What is the best drone for beginners who want to follow the rules?',
+        paragraphs: [
+          'The best drone for beginners is a small model with stable hovering, a clear camera view and return-to-home. Those features help you keep it in sight and bring it back safely. Practise in a wide open area away from people, and learn the controls before you try to film anything important.',
+          'When you are ready to buy a drone, DJI Australia shoppers can compare models in [Drones & Accessories](/shop/video/drones-accessories/) or on our [DJI](/brands/dji/) page. We are an independent retailer. See the [shipping policy](/shipping/) for battery limits.',
+        ],
+      },
+      {
+        heading: 'Is prop money legal to buy and use?',
+        paragraphs: [
+          'Prop money sold here is clearly marked and is made for film, TV, stage and photography. It becomes a serious legal problem if anyone tries to spend it or pass it off as real. Prop money laws differ between countries, so check the rules where you will film, and keep the notes under control on set.',
+          'You can see the range of [prop money](/shop/prop-money/) we supply. For prop money, Australia-wide productions often add a note to the call sheet telling cast and crew how it is counted and returned.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Where can I read the official drone rules Australia applies?', a: 'On the website of the Civil Aviation Safety Authority, CASA. It is the official source and is updated when the rules change.' },
+      { q: 'Can I fly a drone over a crowd or an event?', a: 'No. CASA says drones must not be flown over people at any time or height.' },
+      { q: 'Do wireless microphones and radios need a licence?', a: 'Some do. It depends on the frequency and power. Check with the Australian Communications and Media Authority before you use them.' },
+      { q: 'Can I return a product if I cannot use it lawfully?', a: 'Our [returns policy](/returns/) covers eligible unopened products for 30 days. Check the rules before you open the box.' },
+    ],
+  },
 };

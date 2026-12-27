@@ -1,12 +1,23 @@
 import { SITE } from '@/config/site';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
+
+const content = PAGE_CONTENT.compare;
 
 export const metadata = {
-  title: 'Compare Pro Cinema & Audio Gear',
-  description: 'Compare pro cinema cameras, lenses, audio and lighting side by side at Theatricalz. Specs and AUD prices incl. GST on genuine Australian stock.',
+  title: content.title,
+  description: content.description,
   alternates: { canonical: `https://${SITE.domain}/compare/` },
-  robots: { index: false, follow: true }, // a thin tool page: kept out of search results
+  robots: { index: true, follow: true },
 };
 
 export default function Layout({ children }) {
-  return children;
+  return (
+    <>
+      {children}
+      <div className="bg-slate-950 pb-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <PageGuide content={content} />
+      </div>
+    </>
+  );
 }

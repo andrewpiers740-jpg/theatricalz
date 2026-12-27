@@ -2083,6 +2083,97 @@ Notes:
 | fender music australia | Navigational | 260 | 17 |
 | yamaha shop | Navigational | 390 | 16 |
 
+## Standalone pages, batch 3 (Semrush Australia, 2026-12-27, approved 2026-12-27)
+| Page | Primary focus keyphrase | Intent | Volume | KD |
+|---|---|---|---|---|
+| `/compare/` | camera comparison | Commercial | 320 | 9 |
+| `/blog/` | best camera for videography | Commercial | 210 | 29 |
+| `/financing/` | finance camera equipment | (none) | 20 | n/a |
+| `/sales-policy/` | commercial audio visual | Navigational | 70 | 9 |
+| `/disclaimer/` | drone rules australia | Informational | 390 | 18 |
+
+`/privacy/` and `/terms/` have no primary yet: the collected data has no relevant phrase for either page. Wording unchanged.
+
+### `/compare/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| digital dslr vs mirrorless camera | Commercial | 260 | 28 |
+| condenser microphone vs dynamic microphone | Commercial | 320 | 11 |
+| condenser mic vs dynamic mic | Commercial | 210 | 26 |
+| classical vs acoustic guitar | Informational/Commercial | 390 | 9 |
+| bass guitar vs electric guitar | Informational/Commercial | 110 | 12 |
+| mirror vs mirrorless | Commercial | 70 | 25 |
+| compare video cameras | Commercial | 50 | 28 |
+| sony fx3 vs fx30 | (none) | 40 | n/a |
+| buy canon camera | Transactional | 170 | 24 |
+| what is a mirrorless camera | Informational | 720 | 30 |
+| difference between dslr and mirrorless cameras | Informational | 70 | 8 |
+| canon au | Navigational | 590 | 31 |
+| sony au | Navigational | 880 | 29 |
+
+### `/blog/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| drone videography | Commercial | 720 | 16 |
+| good cameras for videography | Informational/Commercial | 170 | 27 |
+| videography lights | Informational/Commercial | 170 | 6 |
+| tripod for videography | Commercial | 170 | 9 |
+| best videography cameras | Commercial | 140 | 29 |
+| cameras for sports videography | Commercial | 110 | 19 |
+| best camcorders for filmmaking | Commercial | 90 | 25 |
+| led panel light filmmaking | Informational/Commercial | 50 | 8 |
+| buy microphone | Transactional | 90 | 26 |
+| how to learn photography | Informational | 1,000 | 20 |
+| hd videography | Informational | 320 | 19 |
+| rode australia | Navigational/Commercial | 390 | 27 |
+| canon au | Navigational | 590 | 31 |
+
+### `/financing/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| digital camera australia | Commercial | 320 | 29 |
+| audio visual equipment | Commercial | 390 | 15 |
+| dj equipment | Commercial | 720 | 19 |
+| best camera for beginners | Commercial | 720 | 27 |
+| buy canon camera | Transactional | 170 | 24 |
+| buy electric guitar | Transactional | 140 | 12 |
+| buy a drone | Transactional | 110 | 31 |
+| buy electronic drum kit | Transactional | 50 | 10 |
+| what is a mirrorless camera | Informational | 720 | 30 |
+| online guitar store | Informational | 90 | 17 |
+| sony au | Navigational | 880 | 29 |
+| yamaha shop | Navigational | 390 | 16 |
+
+### `/sales-policy/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| commercial cctv camera systems | Commercial | 590 | 10 |
+| audio visual equipment | Commercial | 390 | 15 |
+| business security cameras | Commercial | 390 | 19 |
+| commercial display screens | Informational/Commercial | 260 | 8 |
+| professional audio equipment | Commercial | 170 | 19 |
+| conference room audio visual equipment | Informational/Commercial | 140 | 16 |
+| commercial display monitors | Transactional | 70 | 9 |
+| audio visual equipment supplier near me | Transactional | 70 | 28 |
+| audio visual company | Informational | 210 | 22 |
+| audio visual equipment for schools | Informational | 70 | 4 |
+| roland au | Navigational/Commercial | 320 | 19 |
+| rode australia | Navigational/Commercial | 390 | 27 |
+
+### `/disclaimer/` secondary keywords
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dji australia | Commercial | 2,900 | 20 |
+| prop money australia | Commercial | 590 | 27 |
+| best drone for beginners | Commercial | 320 | 19 |
+| commercial drones | Informational/Commercial | 260 | 13 |
+| buy a drone | Transactional | 110 | 31 |
+| prop money laws | (none) | 20 | n/a |
+| is prop money legal | (none) | 20 | n/a |
+| drone laws australia | Informational | 320 | 21 |
+| drone licence | Informational | 720 | 23 |
+| casa rules drones | Navigational/Transactional | 260 | 30 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/

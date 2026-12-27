@@ -27,6 +27,8 @@ export default async function sitemap({ id }) {
     '/',
     '/shop/',
     '/clearance/',
+    '/compare/',
+    '/blog/',
     '/financing/',
     '/about/',
     '/contact/',

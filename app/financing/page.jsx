@@ -22,7 +22,7 @@ export default function FinancingPage() {
   })();
 
   return (
-    <div className="bg-slate-950 min-h-screen py-10 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-12 text-white">
+    <div className="bg-slate-950 py-10 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-12 text-white">
       <PageSchema type="WebPage" path="/financing/" name="Pay in 4 Financing" description="Pay in 4 on products from $400 AUD: how it works and a payment calculator." />
       {/* Breadcrumb */}
       <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-slate-400">
@@ -38,10 +38,10 @@ export default function FinancingPage() {
           <span>EQUIPMENT FINANCING &bull; PAY IN 4</span>
         </div>
         <h1 className="text-3xl sm:text-5xl font-black text-white uppercase tracking-tight">
-          Equipment Financing &mdash; Pay in 4 Interest-Free
+          Finance Camera Equipment: Pay in 4 Interest-Free
         </h1>
         <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl">
-          Get the gear you need today, whether it's a camera, microphone, light or instrument. Split any product priced from $400 AUD across 4 equal fortnightly payments with 0% interest and zero surprise account keeping fees. Products under $400 AUD are a one-time purchase.
+          Finance camera equipment, microphones, lights or instruments without interest. Split any product priced from $400 AUD across 4 equal fortnightly payments with 0% interest and zero surprise account keeping fees. Products under $400 AUD are a one-time purchase.
         </p>
       </div>
 
@@ -225,7 +225,7 @@ export default function FinancingPage() {
       {/* Questions / CTA Section */}
       <div className="bg-gradient-to-r from-slate-900 to-slate-900/60 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
         <div className="space-y-1 text-center sm:text-left">
-          <h3 className="text-lg font-bold text-white">Have questions about equipment financing?</h3>
+          <h2 className="text-lg font-bold text-white">Have questions about equipment financing?</h2>
           <p className="text-xs text-slate-400">
             Our Melbourne gear desk is available Monday to Saturday to answer any questions.
           </p>

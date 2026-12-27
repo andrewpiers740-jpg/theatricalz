@@ -33,7 +33,7 @@ export default function ComparePage() {
   const SPEC_KEYS = ['Sensor', 'Video Format', 'Mount', 'Frame Rates', 'Audio', 'Dynamic Range', 'ND Filters', 'Weight'];
 
   return (
-    <div className="bg-slate-950 min-h-screen py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-10 text-white">
+    <div className="bg-slate-950 py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-10 text-white">
       <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-slate-400">
         <Link href="/" className="hover:text-amber-400 transition">Home</Link>
         <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
@@ -45,10 +45,10 @@ export default function ComparePage() {
           Side-By-Side Technical Benchmark
         </div>
         <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">
-          Compare Pro Cinema & Audio Kits
+          Camera Comparison: Cinema Cameras Side by Side
         </h1>
         <p className="text-sm text-slate-300 leading-relaxed max-w-2xl">
-          Evaluate sensors, dynamic range stops, audio inputs, internal ND mechanisms, and pricing across leading cinema rigs.
+          This camera comparison tool puts three products side by side on price, sensor, mount, frame rates and audio. Change any model with the menus, then add your choice to the cart.
         </p>
       </div>
 

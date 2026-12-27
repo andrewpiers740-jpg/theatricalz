@@ -3,11 +3,14 @@ import Image from 'next/image';
 import { Film, Calendar, Clock, ChevronRight, ArrowRight } from 'lucide-react';
 import { SITE, POSTS } from '@/config/site';
 import JsonLd from '@/components/JsonLd';
+import PageGuide from '@/components/PageGuide';
+import { PAGE_CONTENT } from '@/config/pageContent';
+
+const content = PAGE_CONTENT.blog;
 
 export const metadata = {
-  title: 'Camera, Audio & Music Gear Guides',
-  description:
-    'Camera comparisons, audio workflows, lighting setups and buying guides to help Australian creators choose the right gear.',
+  title: content.title,
+  description: content.description,
   alternates: {
     canonical: `https://${SITE.domain}/blog/`,
   },
@@ -42,10 +45,10 @@ export default function BlogIndexPage() {
             Field Notes & Technical Reviews
           </div>
           <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight">
-            Gear Guides & Workflows
+            {content.h1}
           </h1>
           <p className="text-sm text-slate-400 max-w-2xl leading-relaxed">
-            Camera comparisons, audio workflows, lighting setups and buying guides from the Theatricalz team in Melbourne.
+            {content.intro}
           </p>
         </div>
 
@@ -106,6 +109,8 @@ export default function BlogIndexPage() {
             </article>
           ))}
         </div>
+
+        <PageGuide content={content} />
       </div>
     </>
   );

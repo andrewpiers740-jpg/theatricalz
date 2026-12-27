@@ -1,14 +1,16 @@
 // app/api/contact/route.js - Central submission route for orders, contact, and wholesale
-import { saveOrder, getOrder } from '@/lib/orderStore';
+import { saveOrder, getOrder, markOrderSent } from '@/lib/orderStore';
 import { saveEnquiry } from '@/lib/enquiryStore';
 import { sendMail } from '@/lib/mailer';
-import { generateOrderRef } from '@/lib/order';
+import { generateOrderRef, money, methodLabelFor, parsePaymentDetail, paymentMethodParts } from '@/lib/order';
+import { createCardLink } from '@/lib/stripe';
 import { newAccessToken } from '@/lib/orderToken';
 import { buildServerOrder, validateEnquiry, isValidRef } from '@/lib/orderValidation';
 import { rateLimit, clientIp, tooManyResponse, looksLikeBot, emailKey } from '@/lib/formGuard';
 import {
   orderNotificationAdminEmail,
   orderConfirmationEmail,
+  paymentDetailsEmail,
   enquiryNotificationAdminEmail,
 } from '@/utils/emailTemplates';
 import { CONTACT, FORMS, SITE } from '@/config/site';
@@ -83,10 +85,26 @@ export async function POST(request) {
       };
 
       // Persist order in store
-      const saved = await saveOrder(orderRecord);
+      let saved = await saveOrder(orderRecord);
+
+      // Card orders paid in full get their Stripe link straight away. Two kinds wait for staff, who create the link from the
+      // admin page: Pay in 4 (eligibility is checked first) and orders whose freight is still to be confirmed.
+      let cardLink = '';
+      let cardLinkNote = '';
+      if (saved.paymentMethod === 'card') {
+        const manual = 'Send it from the admin dashboard: Compose Payment Details Email.';
+        if (saved.payInFour) cardLinkNote = `Not sent. Check Pay in 4 eligibility first. ${manual}`;
+        else if (saved.freight === null) cardLinkNote = `Not sent. Confirm the freight cost with the customer, then paste your own Stripe link for the full amount in the admin dashboard.`;
+        else {
+          const made = await createCardLink(saved);
+          cardLink = made.url || '';
+          cardLinkNote = cardLink ? 'Created in Stripe. We are emailing it to the customer now.' : `Not sent. ${made.error} ${manual}`;
+          if (cardLink) saved = await saveOrder({ ...saved, cardLinks: { full: cardLink } });
+        }
+      }
 
       // A: Notify shop admin
-      const adminEmailData = orderNotificationAdminEmail(saved, customer, appUrl);
+      const adminEmailData = orderNotificationAdminEmail(saved, customer, appUrl, cardLinkNote);
       const adminTo = process.env.ORDER_EMAIL || FORMS.destinations.order || CONTACT.orderEmail || CONTACT.email;
       await sendMail({
         to: adminTo,
@@ -104,6 +122,21 @@ export async function POST(request) {
         html: customerEmailData.html,
         text: customerEmailData.text,
       });
+
+      // C: Card payment link, when one was created above. The order stays "pending" if this email cannot be sent.
+      if (cardLink) {
+        const fields = parsePaymentDetail(cardLink);
+        const linkEmail = paymentDetailsEmail({
+          order: saved,
+          customer,
+          methodLabel: methodLabelFor('card'),
+          ...paymentMethodParts('card', money(saved.total), saved.ref),
+          fields,
+          appUrl,
+        });
+        const sent = await sendMail({ to: customer.email, subject: linkEmail.subject, html: linkEmail.html, text: linkEmail.text });
+        if (sent.sent) await markOrderSent(saved.ref, fields);
+      }
 
       return Response.json({
         success: true,

@@ -27,7 +27,7 @@ export async function GET(request) {
   }
 
   const amountStr = money(amountDueNow(order));
-  const { opening, closing } = paymentMethodParts(order.paymentMethod, amountStr, id, !!order.payInFour);
+  const { opening, closing } = paymentMethodParts(order.paymentMethod, amountStr, id, !!order.payInFour, order.payInFour?.current || 1);
 
   // Only show payment fields the admin has sent via the Reply Portal — never auto-filled defaults.
   const fields = order.parsedPaymentFields || [];

@@ -9,12 +9,12 @@ import { useAdminPasscode } from '@/components/admin/AdminPasscodeContext';
 import WhatsAppSendPanel from '@/components/admin/WhatsAppSendPanel';
 import { REPLY, SITE } from '@/config/site';
 import { parsePaymentDetail, money, paymentMethodParts } from '@/lib/order';
-import { amountDueNow } from '@/lib/payInFour';
+import { payInFourAmount } from '@/lib/payInFour';
 
 const BANK_TEMPLATE = 'Bank: \nAccount Name: THEATRICALZ PTY LTD\nBSB: \nAccount Number: ';
 const PAYID_TEMPLATE = 'PayID Type: \nPayID: \nAccount Name: THEATRICALZ PTY LTD\nBank: ';
 
-// Starting text for the paste box. Card needs only the secure link made in your card payment account.
+// Starting text for the paste box. Card starts empty, because the server then creates the Stripe link.
 function templateFor(m) {
   if (m === 'payid') return PAYID_TEMPLATE;
   if (m === 'card') return '';
@@ -43,6 +43,7 @@ function SendPaymentEmailContent() {
     setMethodId(m);
     setPaymentDetailText(templateFor(m));
   };
+  const [instalment, setInstalment] = useState(1); // which Pay in 4 payment to ask for
   const [customOpening, setCustomOpening] = useState('');
   const [customClosing, setCustomClosing] = useState('');
 
@@ -62,11 +63,13 @@ function SendPaymentEmailContent() {
           const match = ords.find((o) => (o.ref || o.id) === initialOrderId);
           if (match) {
             setSelectedOrder(match);
+            setInstalment(match.payInFour?.current || 1);
             if (match.paymentMethod) chooseMethod(match.paymentMethod);
           }
         } else if (ords.length > 0) {
           setSelectedOrderId(ords[0].ref || ords[0].id);
           setSelectedOrder(ords[0]);
+          setInstalment(ords[0].payInFour?.current || 1);
           if (ords[0].paymentMethod) chooseMethod(ords[0].paymentMethod);
         }
       });
@@ -79,6 +82,7 @@ function SendPaymentEmailContent() {
     const match = orders.find((o) => (o.ref || o.id) === newId);
     if (match) {
       setSelectedOrder(match);
+      setInstalment(match.payInFour?.current || 1);
       if (match.paymentMethod) chooseMethod(match.paymentMethod);
     }
   };
@@ -90,8 +94,8 @@ function SendPaymentEmailContent() {
 
   const parsedFields = parsePaymentDetail(paymentDetailText);
   const ref = selectedOrder?.ref || selectedOrderId || 'TH-XXXXXX';
-  const amountStr = selectedOrder ? money(amountDueNow(selectedOrder)) : '$0.00 AUD';
-  const defaultParts = paymentMethodParts(methodId, amountStr, ref, !!selectedOrder?.payInFour);
+  const amountStr = selectedOrder ? money(payInFourAmount(selectedOrder, instalment)) : '$0.00 AUD';
+  const defaultParts = paymentMethodParts(methodId, amountStr, ref, !!selectedOrder?.payInFour, instalment);
 
   const handleSend = async () => {
     if (!selectedOrderId) {
@@ -113,13 +117,16 @@ function SendPaymentEmailContent() {
           orderId: selectedOrderId,
           methodId,
           paymentDetailText,
+          instalment,
           customOpening: customOpening || defaultParts.opening,
           customClosing: customClosing || defaultParts.closing,
         }),
       });
 
       const data = await res.json();
-      if (res.ok && data.success) {
+      if (res.ok && data.success && !data.emailSent) {
+        setError('The details were saved, but the email was not sent. Check SMTP settings.');
+      } else if (res.ok && data.success) {
         setSuccess(true);
         setTimeout(() => setSuccess(false), 4000);
       } else {
@@ -206,6 +213,26 @@ function SendPaymentEmailContent() {
               </select>
             </div>
 
+            {/* Which Pay in 4 payment */}
+            {selectedOrder?.payInFour ? (
+              <div>
+                <label htmlFor="instalment" className="block text-slate-300 font-semibold mb-1">Pay in 4: Which Payment?</label>
+                <select
+                  id="instalment"
+                  value={instalment}
+                  onChange={(e) => {
+                    setInstalment(Number(e.target.value));
+                    if (methodId === 'card') setPaymentDetailText(''); // a link is for one payment only
+                  }}
+                  className="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-white"
+                >
+                  {selectedOrder.payInFour.payments.map((p, i) => (
+                    <option key={i} value={i + 1}>Payment {i + 1} of 4 — {money(p)}</option>
+                  ))}
+                </select>
+              </div>
+            ) : null}
+
             {/* Paste Real Payment Info */}
             <div>
               <label className="block text-slate-300 font-semibold mb-1">
@@ -215,12 +242,12 @@ function SendPaymentEmailContent() {
                 rows={4}
                 value={paymentDetailText}
                 onChange={(e) => setPaymentDetailText(e.target.value)}
-                placeholder={methodId === 'card' ? 'https://… (secure payment link from your card payment account)' : 'Bank: \nBSB: \nAccount: '}
+                placeholder={methodId === 'card' ? 'Leave empty to create a Stripe link' : 'Bank: \nBSB: \nAccount: '}
                 className="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white font-mono text-xs focus:outline-none focus:ring-1 focus:ring-amber-500"
               />
               <span className="text-[11px] text-slate-500 mt-1 block">
                 {methodId === 'card'
-                  ? `Create a payment link for ${amountStr} in your card payment account and paste it here. Customers see it as a pay button.`
+                  ? `Leave this empty and we create a Stripe payment link for ${amountStr}. You can also paste a link of your own.${selectedOrder?.freight === null ? ' Freight for this order is not in the total yet, so confirm it with the customer and paste your own link for the full amount.' : ''}`
                   : 'Works for any bank, PayID, BTC/USDT wallet, or SEPA rail with zero code changes.'}
               </span>
             </div>

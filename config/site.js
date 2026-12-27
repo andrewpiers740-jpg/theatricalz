@@ -50,7 +50,7 @@ export const SHOP = {
     'crypto-SOL',
     'payid',
     'bank-transfer',
-    'card', // paid through a secure link we email; remove this line to stop offering card payments
+    'card', // paid through a Stripe link we email (see lib/stripe.js); remove this line to stop offering card payments
   ],
 };
 

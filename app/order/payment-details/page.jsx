@@ -71,7 +71,7 @@ function PaymentDetailsContent() {
       <div className="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-6 shadow-2xl">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-slate-800 gap-2">
           <div>
-            <span className="text-xs text-slate-400 font-semibold uppercase">{orderData?.payInFour ? 'First Payment Due' : 'Total Amount Due'}</span>
+            <span className="text-xs text-slate-400 font-semibold uppercase">{orderData?.payInFour ? `Payment ${orderData.payInFour.current || 1} of 4 Due` : 'Total Amount Due'}</span>
             <div className="text-3xl font-black text-amber-400 font-mono">
               {orderData?.totalFormatted || '$0.00 AUD'}
             </div>

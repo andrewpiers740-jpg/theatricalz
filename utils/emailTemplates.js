@@ -1,7 +1,7 @@
 // utils/emailTemplates.js - Light shell branded HTML email templates for Theatricalz
 import { SITE, REPLY, CONTACT } from '@/config/site';
 import { money, paymentTermsHtml, methodLabelFor, isPaymentLink } from '@/lib/order';
-import { PAY_IN_FOUR_DUE, amountDueNow } from '@/lib/payInFour';
+import { payInFourLabels, amountDueNow } from '@/lib/payInFour';
 
 export function escapeHtml(str) {
   if (!str) return '';
@@ -32,7 +32,7 @@ const methodText = (order) => methodLabelFor(order.paymentMethod, !!order.payInF
 // "Due now: $x / In 2 weeks: $y ..." for Pay in 4 orders, otherwise nothing.
 const payInFourField = (order, marginBottom = 12) =>
   order.payInFour
-    ? field('Pay in 4 Schedule', order.payInFour.payments.map((p, i) => `${PAY_IN_FOUR_DUE[i]}: <strong>${money(p)}</strong>`).join('<br>'), marginBottom)
+    ? field('Pay in 4 Schedule', order.payInFour.payments.map((p, i) => `${payInFourLabels(order.payInFour)[i]}: <strong>${money(p)}</strong>`).join('<br>'), marginBottom)
     : '';
 
 // Orders placed before freight was recorded have no freight value, so they show nothing.
@@ -131,7 +131,8 @@ export function shell({ eyebrow, title, meta, body }) {
 }
 
 // 1. Order Notification (Admin)
-export function orderNotificationAdminEmail(order, customer, appUrl = '') {
+// cardLinkNote tells staff if a card payment link went out by itself or still needs sending.
+export function orderNotificationAdminEmail(order, customer, appUrl = '', cardLinkNote = '') {
   const itemsHtml = (order.items || [])
     .map((item) => `
       <tr style="border-bottom: 1px solid #f1f5f9;">
@@ -155,6 +156,7 @@ export function orderNotificationAdminEmail(order, customer, appUrl = '') {
         <td>
           ${field('Order Reference', `<strong style="font-size: 18px; color: #0f172a;">${escapeHtml(order.ref || order.id)}</strong>`, 12)}
           ${field('Selected Payment Rail', escapeHtml(methodText(order) || 'Not specified'), 12)}
+          ${cardLinkNote ? field('Card Payment Link', escapeHtml(cardLinkNote), 12) : ''}
           ${payInFourField(order)}
           ${freightField(order)}
           ${field('Total Payable (AUD inc. GST)', `<strong style="color: #0f172a; font-size: 16px;">${money(order.total)}</strong>`, 0)}

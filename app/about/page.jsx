@@ -145,7 +145,7 @@ export default function AboutPage() {
             Flexible Ways To Pay
           </h2>
           <p>
-            Pay by bank transfer, PayID, Pay in 4 on products from $400, or cryptocurrency (BTC, USDT, ETH, BNB or SOL), and take 10% off when you pay with crypto. After you place an order we email your payment details and order reference so you can pay securely.
+            Pay by bank transfer, PayID or cryptocurrency (BTC, USDT, ETH, BNB or SOL), or by card on orders from $1,999. You can pay in full, or choose Pay in 4 on products from $400. Take 10% off when you pay in full with crypto. After you place an order we email your payment details and order reference so you can pay securely.
           </p>
 
           <h2 className="section-title text-xl sm:text-2xl font-bold text-white uppercase tracking-tight pt-4">

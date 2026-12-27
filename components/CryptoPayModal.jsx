@@ -5,7 +5,7 @@ import { X, Copy, Check, AlertCircle, ShieldCheck } from 'lucide-react';
 
 // token   : an entry from WALLETS (name, symbol, ...)
 // network : one of that token's networks (label, address, memo)
-export default function CryptoPayModal({ open, token, network, totalLabel, amountAud, orderRef, loading, error, onClose, onPaid }) {
+export default function CryptoPayModal({ open, token, network, totalLabel, amountAud, dueNote = 'after 10% crypto discount', orderRef, loading, error, onClose, onPaid }) {
   const [rate, setRate] = useState(null); // AUD per 1 token
   const [rateTime, setRateTime] = useState('');
   const [rateState, setRateState] = useState('loading'); // loading | ok | error
@@ -128,7 +128,7 @@ export default function CryptoPayModal({ open, token, network, totalLabel, amoun
             <span className="font-mono font-bold text-white">{orderRef}</span>
           </div>
           <div className="flex justify-between">
-            <span className="text-slate-400">Amount due (after 10% crypto discount)</span>
+            <span className="text-slate-400">Amount due ({dueNote})</span>
             <span className="font-mono font-bold text-amber-400">{totalLabel} AUD</span>
           </div>
         </div>

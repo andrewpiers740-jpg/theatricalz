@@ -4,7 +4,7 @@
 import { getOrder } from '@/lib/orderStore';
 import { rateLimit, clientIp, tooManyResponse } from '@/lib/formGuard';
 import { cleanText, isValidRef } from '@/lib/orderValidation';
-import { findMethod } from '@/lib/order';
+import { methodLabelFor } from '@/lib/order';
 
 const NOT_FOUND = 'We could not match that reference and email. Check both, or contact our team.';
 
@@ -30,11 +30,10 @@ export async function POST(request) {
     return Response.json({ error: NOT_FOUND }, { status: 404 });
   }
 
-  const method = findMethod(order.paymentMethod);
   return Response.json({
     ref: order.ref || order.id,
     status: order.status || 'pending',
-    paymentMethod: method?.label || order.paymentMethod || '',
+    paymentMethod: methodLabelFor(order.paymentMethod, !!order.payInFour),
     createdAt: order.createdAt || '',
   });
 }

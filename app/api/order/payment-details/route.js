@@ -4,7 +4,7 @@
 import { getOrder } from '@/lib/orderStore';
 import { accessAllowed } from '@/lib/orderToken';
 import { rateLimit, clientIp, tooManyResponse } from '@/lib/formGuard';
-import { money, paymentTermsLines, paymentMethodParts, findMethod } from '@/lib/order';
+import { money, paymentTermsLines, paymentMethodParts, methodLabelFor } from '@/lib/order';
 import { amountDueNow } from '@/lib/payInFour';
 
 const NOT_FOUND = 'We could not find that order. Please use the link in your payment-details email.';
@@ -27,8 +27,7 @@ export async function GET(request) {
   }
 
   const amountStr = money(amountDueNow(order));
-  const method = findMethod(order.paymentMethod);
-  const { opening, closing } = paymentMethodParts(order.paymentMethod, amountStr, id);
+  const { opening, closing } = paymentMethodParts(order.paymentMethod, amountStr, id, !!order.payInFour);
 
   // Only show payment fields the admin has sent via the Reply Portal — never auto-filled defaults.
   const fields = order.parsedPaymentFields || [];
@@ -42,7 +41,7 @@ export async function GET(request) {
     payInFour: order.payInFour || null,
     status: order.status || 'pending',
     paymentMethod: order.paymentMethod,
-    methodLabel: method?.label || order.paymentMethod || 'Bank Transfer / PayID',
+    methodLabel: methodLabelFor(order.paymentMethod, !!order.payInFour) || 'Bank Transfer / PayID',
     opening,
     closing,
     fields,

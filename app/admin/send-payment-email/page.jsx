@@ -9,7 +9,23 @@ import { useAdminPasscode } from '@/components/admin/AdminPasscodeContext';
 import WhatsAppSendPanel from '@/components/admin/WhatsAppSendPanel';
 import { REPLY, SITE } from '@/config/site';
 import { parsePaymentDetail, money, paymentMethodParts } from '@/lib/order';
-import { PAY_IN_FOUR, amountDueNow } from '@/lib/payInFour';
+import { amountDueNow } from '@/lib/payInFour';
+
+const BANK_TEMPLATE = 'Bank: \nAccount Name: THEATRICALZ PTY LTD\nBSB: \nAccount Number: ';
+const PAYID_TEMPLATE = 'PayID Type: \nPayID: \nAccount Name: THEATRICALZ PTY LTD\nBank: ';
+
+// Starting text for the paste box. Card needs only the secure link made in your card payment account.
+function templateFor(m) {
+  if (m === 'payid') return PAYID_TEMPLATE;
+  if (m === 'card') return '';
+  if (m.startsWith('crypto-')) {
+    const tok = getToken(m.replace('crypto-', ''));
+    return (tok ? getNetworks(tok.symbol) : [])
+      .map((n) => `Currency: ${tok.name} (${tok.symbol})\nNetwork: ${n.label}\nAddress: ${n.address}${n.memo ? `\nMemo: ${n.memo}` : ''}`)
+      .join('\n\n');
+  }
+  return BANK_TEMPLATE;
+}
 
 function SendPaymentEmailContent() {
   const searchParams = useSearchParams();
@@ -22,9 +38,11 @@ function SendPaymentEmailContent() {
   const [selectedOrder, setSelectedOrder] = useState(null);
 
   const [methodId, setMethodId] = useState('payid');
-  const [paymentDetailText, setPaymentDetailText] = useState(
-    'PayID Type: \nPayID: \nAccount Name: THEATRICALZ PTY LTD\nBank: '
-  );
+  const [paymentDetailText, setPaymentDetailText] = useState(PAYID_TEMPLATE);
+  const chooseMethod = (m) => {
+    setMethodId(m);
+    setPaymentDetailText(templateFor(m));
+  };
   const [customOpening, setCustomOpening] = useState('');
   const [customClosing, setCustomClosing] = useState('');
 
@@ -44,12 +62,12 @@ function SendPaymentEmailContent() {
           const match = ords.find((o) => (o.ref || o.id) === initialOrderId);
           if (match) {
             setSelectedOrder(match);
-            if (match.paymentMethod) setMethodId(match.paymentMethod);
+            if (match.paymentMethod) chooseMethod(match.paymentMethod);
           }
         } else if (ords.length > 0) {
           setSelectedOrderId(ords[0].ref || ords[0].id);
           setSelectedOrder(ords[0]);
-          if (ords[0].paymentMethod) setMethodId(ords[0].paymentMethod);
+          if (ords[0].paymentMethod) chooseMethod(ords[0].paymentMethod);
         }
       });
   }, [passcode, initialOrderId]);
@@ -61,40 +79,19 @@ function SendPaymentEmailContent() {
     const match = orders.find((o) => (o.ref || o.id) === newId);
     if (match) {
       setSelectedOrder(match);
-      if (match.paymentMethod) setMethodId(match.paymentMethod);
+      if (match.paymentMethod) chooseMethod(match.paymentMethod);
     }
   };
 
   // Set default paste blobs based on selected method
   const handleMethodChange = (e) => {
-    const m = e.target.value;
-    setMethodId(m);
-    if (m === 'payid') {
-      setPaymentDetailText(
-        'PayID Type: \nPayID: \nAccount Name: THEATRICALZ PTY LTD\nBank: '
-      );
-    } else if (m === 'bank-transfer' || m === PAY_IN_FOUR) {
-      setPaymentDetailText(
-        'Bank: \nAccount Name: THEATRICALZ PTY LTD\nBSB: \nAccount Number: '
-      );
-    } else if (m.startsWith('crypto-')) {
-      const tok = getToken(m.replace('crypto-', ''));
-      const nets = tok ? getNetworks(tok.symbol) : [];
-      setPaymentDetailText(
-        nets
-          .map(
-            (n) =>
-              `Currency: ${tok.name} (${tok.symbol})\nNetwork: ${n.label}\nAddress: ${n.address}${n.memo ? `\nMemo: ${n.memo}` : ''}`
-          )
-          .join('\n\n')
-      );
-    }
+    chooseMethod(e.target.value);
   };
 
   const parsedFields = parsePaymentDetail(paymentDetailText);
   const ref = selectedOrder?.ref || selectedOrderId || 'TH-XXXXXX';
   const amountStr = selectedOrder ? money(amountDueNow(selectedOrder)) : '$0.00 AUD';
-  const defaultParts = paymentMethodParts(methodId, amountStr, ref);
+  const defaultParts = paymentMethodParts(methodId, amountStr, ref, !!selectedOrder?.payInFour);
 
   const handleSend = async () => {
     if (!selectedOrderId) {
@@ -201,7 +198,7 @@ function SendPaymentEmailContent() {
                 onChange={handleMethodChange}
                 className="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-white"
               >
-                {REPLY.paymentMethods.map((m) => (
+                {REPLY.paymentMethods.filter((m) => !m.legacy || m.id === methodId).map((m) => (
                   <option key={m.id} value={m.id}>
                     {m.label}
                   </option>
@@ -218,11 +215,13 @@ function SendPaymentEmailContent() {
                 rows={4}
                 value={paymentDetailText}
                 onChange={(e) => setPaymentDetailText(e.target.value)}
-                placeholder="Bank: &#10;BSB: &#10;Account: "
+                placeholder={methodId === 'card' ? 'https://… (secure payment link from your card payment account)' : 'Bank: \nBSB: \nAccount: '}
                 className="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white font-mono text-xs focus:outline-none focus:ring-1 focus:ring-amber-500"
               />
               <span className="text-[11px] text-slate-500 mt-1 block">
-                Works for any bank, PayID, BTC/USDT wallet, or SEPA rail with zero code changes.
+                {methodId === 'card'
+                  ? `Create a payment link for ${amountStr} in your card payment account and paste it here. Customers see it as a pay button.`
+                  : 'Works for any bank, PayID, BTC/USDT wallet, or SEPA rail with zero code changes.'}
               </span>
             </div>
 

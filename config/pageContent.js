@@ -39,7 +39,7 @@ export const PAGE_CONTENT = {
       {
         heading: 'How do ordering, payment and delivery work?',
         paragraphs: [
-          'Add items to your cart, enter your delivery details and choose a payment method. We then email payment details with your order reference. You can pay by bank transfer, PayID, Pay in 4 on products from $400, or cryptocurrency, and crypto orders get 10% off the subtotal. Orders over $500 ship free within Australia.',
+          'Add items to your cart, enter your delivery details and choose a payment method. We then email payment details with your order reference. You can pay by bank transfer, PayID or cryptocurrency, or by card on orders from $1,999. Pay in full, or use Pay in 4 on products from $400. Crypto orders paid in full get 10% off the subtotal. Orders over $500 ship free within Australia.',
           'Orders placed before 2:00 PM AEST on business days are normally dispatched the same day from Melbourne. See [Delivery & Shipping](/shipping/) for times by region and [Returns & Warranty](/returns/) for the 30-day policy on eligible unopened items.',
         ],
       },
@@ -354,7 +354,7 @@ export const PAGE_CONTENT = {
       {
         heading: 'Can you finance camera equipment or buy now and pay later?',
         paragraphs: [
-          'Yes. Pay in 4 lets you finance camera equipment and other products priced from $400 AUD over four fortnightly payments with no interest. It works like a buy now, pay later camera purchase, but you make each payment by bank transfer or PayID. It is for Australian residents aged 18 or over, subject to our eligibility checks.',
+          'Yes. Pay in 4 lets you finance camera equipment and other products priced from $400 AUD over four fortnightly payments with no interest. It works like a buy now, pay later camera purchase, but you make each payment yourself by bank transfer, PayID or crypto, or by card on orders from $1,999. It is for Australian residents aged 18 or over, subject to our eligibility checks.',
           'Select it in your cart or at checkout, where all four amounts are shown before you order. Read [how financing works](/financing/) for the steps.',
         ],
       },
@@ -470,7 +470,7 @@ export const PAGE_CONTENT = {
       {
         heading: 'How can you finance camera equipment with Pay in 4?',
         paragraphs: [
-          'Add a product priced from $400 AUD to your cart, choose Pay in 4 and place the order. The price is split into four equal payments: one now and one every two weeks. We email the payment details, and you pay by bank transfer or PayID. We prepare the order once the first payment arrives.',
+          'Add a product priced from $400 AUD to your cart, choose Pay in 4 and a payment method, and place the order. The price is split into four equal payments: one now and one every two weeks. We email the payment details, and you pay by bank transfer, PayID or crypto, or by card on orders from $1,999. We prepare the order once the first payment arrives.',
           'For example, a $2,000 camera becomes four payments of $500, and the total stays $2,000. Use the calculator above to finance camera equipment at any other price.',
         ],
       },
@@ -484,7 +484,7 @@ export const PAGE_CONTENT = {
       {
         heading: 'Who can use Pay in 4?',
         paragraphs: [
-          'Pay in 4 is for Australian residents aged 18 or over, with delivery inside Australia, and approval is subject to our eligibility checks. It is not offered with the cryptocurrency discount, because each order uses one payment method. Overseas customers can still pay by bank transfer or cryptocurrency.',
+          'Pay in 4 is for Australian residents aged 18 or over, with delivery inside Australia, and approval is subject to our eligibility checks. You can pay the instalments in crypto, but the 10% crypto discount is only for orders paid in full. Overseas customers can still pay in full by bank transfer or cryptocurrency, or by card on orders from $1,999.',
           'It works the same whether you buy a Canon camera, buy a drone or shop our [Yamaha](/brands/yamaha/) range as you would at a Yamaha shop. Sony AU shoppers can see eligible models on the [Sony](/brands/sony/) page.',
         ],
       },
@@ -498,7 +498,7 @@ export const PAGE_CONTENT = {
     ],
     faq: [
       { q: 'Does it cost more to finance camera equipment this way?', a: 'No. The four payments add up to the order total, with no interest added.' },
-      { q: 'Are the payments taken from my card automatically?', a: 'No. You make each payment by bank transfer or PayID, using your order reference.' },
+      { q: 'Are the payments taken from my card automatically?', a: 'No. You make each payment yourself by the method you chose. If you pay by card, which is available on orders from $1,999, we send a secure payment link for each payment, and we never store your card number.' },
       { q: 'Is freight included?', a: 'Australian orders of $500 or more ship free. Below that, a flat $15 is added to the first payment.' },
       { q: 'Can I use Pay in 4 on a product under $400?', a: 'No. Products under $400 AUD are a one-time purchase, but they can go in the same order as an eligible product.' },
     ],

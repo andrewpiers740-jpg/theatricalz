@@ -110,8 +110,8 @@ Founded in ${BRAND.foundingYear} in Melbourne, Australia, ${name} is an authoriz
 ## Order Rules & Policies
 - Free Shipping: Orders over $${SHOP.freeShippingThreshold} AUD receive complimentary StarTrack Express freight with transit insurance.
 - Shipping Fee: Standard $${SHOP.shippingFee} AUD / Express $${SHOP.expressShippingFee} AUD.
-- Crypto Discount: 10% instant discount when paying with BTC, USDT, ETH, BNB, or SOL.
-- Payment Methods: Cryptocurrency (BTC, USDT, ETH, BNB, SOL), PayID, Australian Bank Transfer (OSKO) and Pay in 4 interest-free on products from $400 AUD.
+- Crypto Discount: 10% instant discount when paying in full with BTC, USDT, ETH, BNB, or SOL.
+- Payment Methods: Cryptocurrency (BTC, USDT, ETH, BNB, SOL), PayID, Australian Bank Transfer (OSKO) and, on orders from $1,999 AUD, credit or debit card by secure payment link.
 - Financing: Pay in 4 interest-free installments on products from $400 AUD (products under $400 AUD are a one-time purchase).
 - Stock Guarantee: 100% Genuine Australian Stock with local manufacturer warranties.
 

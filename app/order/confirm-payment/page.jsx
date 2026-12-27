@@ -122,7 +122,7 @@ function ConfirmPaymentContent() {
           Confirm Payment for {id}
         </h1>
         <p className="text-xs text-slate-400">
-          Upload your bank transfer receipt, PayID confirmation, or blockchain transaction hash.
+          Upload your bank transfer receipt, PayID confirmation, card receipt, or blockchain transaction hash.
         </p>
       </div>
 
@@ -143,7 +143,7 @@ function ConfirmPaymentContent() {
               type="text"
               value={txHash}
               onChange={(e) => setTxHash(e.target.value)}
-              placeholder="e.g. bank transfer ID, PayID ref, or crypto transaction hash"
+              placeholder="e.g. bank transfer ID, PayID ref, card receipt number, or crypto transaction hash"
               className="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-white font-mono placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-amber-500"
             />
           </div>

@@ -8,6 +8,7 @@ import CopyField from '@/components/CopyField';
 import PayInFourSchedule from '@/components/PayInFourSchedule';
 import { SITE, CONTACT } from '@/config/site';
 import { waPaymentConfirmationLink } from '@/lib/whatsapp';
+import { isPaymentLink } from '@/lib/order';
 
 function PaymentDetailsContent() {
   const searchParams = useSearchParams();
@@ -62,7 +63,7 @@ function PaymentDetailsContent() {
           Payment Instructions: {ref}
         </h1>
         <p className="text-xs text-slate-400">
-          Use the one-click copy buttons below to initiate your payment with exact details.
+          {orderData?.paymentMethod === 'card' ? 'Pay by card on our payment provider’s secure page.' : 'Use the one-click copy buttons below to initiate your payment with exact details.'}
         </p>
       </div>
 
@@ -80,7 +81,7 @@ function PaymentDetailsContent() {
           <div className="text-left sm:text-right">
             <span className="text-xs text-slate-400 font-semibold uppercase">Payment Rail</span>
             <div className="text-sm font-bold text-white">
-              {orderData?.methodLabel || orderData?.paymentMethod || 'PayID / Bank / Crypto'}
+              {orderData?.methodLabel || orderData?.paymentMethod || 'To be confirmed'}
             </div>
           </div>
         </div>
@@ -97,12 +98,25 @@ function PaymentDetailsContent() {
         {/* Click-to-Copy Fields */}
         <div className="space-y-3">
           <div className="text-xs font-bold uppercase tracking-wider text-slate-400">
-            Payment Fields (Tap to Copy):
+            {orderData?.paymentMethod === 'card' ? 'Card Payment:' : 'Payment Fields (Tap to Copy):'}
           </div>
 
           {orderData?.fields && orderData.fields.length > 0 ? (
             orderData.fields.map((f, idx) => (
-              <CopyField key={idx} label={f.label} value={f.value} />
+              isPaymentLink(f.value) ? (
+                <a
+                  key={idx}
+                  href={f.value}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full py-3.5 px-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl text-sm transition flex items-center justify-center gap-2 shadow-lg"
+                >
+                  <Lock className="w-4 h-4" />
+                  <span>Pay Securely by Card</span>
+                </a>
+              ) : (
+                <CopyField key={idx} label={f.label} value={f.value} />
+              )
             ))
           ) : (
             <div className="p-4 bg-slate-950 rounded-xl text-xs text-slate-400 text-center">

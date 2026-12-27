@@ -1,7 +1,7 @@
 // utils/emailTemplates.js - Light shell branded HTML email templates for Theatricalz
 import { SITE, REPLY, CONTACT } from '@/config/site';
-import { money, paymentTermsHtml, findMethod } from '@/lib/order';
-import { PAY_IN_FOUR, PAY_IN_FOUR_DUE, amountDueNow } from '@/lib/payInFour';
+import { money, paymentTermsHtml, methodLabelFor, isPaymentLink } from '@/lib/order';
+import { PAY_IN_FOUR_DUE, amountDueNow } from '@/lib/payInFour';
 
 export function escapeHtml(str) {
   if (!str) return '';
@@ -26,12 +26,12 @@ export function field(labelStr, valueHtml, marginBottom = 16) {
   `;
 }
 
-// Pay in 4 orders show the friendly name; every other method keeps its id.
-const methodText = (order) => (order.paymentMethod === PAY_IN_FOUR ? findMethod(PAY_IN_FOUR).label : order.paymentMethod);
+// How the customer pays, including the plan: "PayID" or "Pay in 4 by PayID".
+const methodText = (order) => methodLabelFor(order.paymentMethod, !!order.payInFour);
 
 // "Due now: $x / In 2 weeks: $y ..." for Pay in 4 orders, otherwise nothing.
 const payInFourField = (order, marginBottom = 12) =>
-  order.paymentMethod === PAY_IN_FOUR && order.payInFour
+  order.payInFour
     ? field('Pay in 4 Schedule', order.payInFour.payments.map((p, i) => `${PAY_IN_FOUR_DUE[i]}: <strong>${money(p)}</strong>`).join('<br>'), marginBottom)
     : '';
 
@@ -228,7 +228,7 @@ export function orderConfirmationEmail(order, customer, appUrl = '') {
         <tr>
           <td>
             ${field('Order Reference', `<strong style="font-size: 18px; color: #0f172a;">${escapeHtml(order.ref || order.id)}</strong>`, 12)}
-            ${field('Payment Method', escapeHtml(methodText(order) || 'PayID / Bank Transfer / Crypto'), 12)}
+            ${field('Payment Method', escapeHtml(methodText(order) || 'To be confirmed'), 12)}
             ${payInFourField(order)}
             ${freightField(order)}
             ${field('Total Order Amount', `<strong style="font-size: 18px; color: #0f172a;">${money(order.total)} AUD (inc. GST)</strong>`, 0)}
@@ -288,14 +288,14 @@ export function paymentDetailsEmail(opts) {
   const confirmPageUrl = `${baseUrl}/order/confirm-payment/?id=${encodeURIComponent(ref)}${tokenQuery}`;
 
   const fieldsHtml = fields
-    .map((f) => `
+    .map((f) => (isPaymentLink(f.value) ? button(f.value, 'Pay Securely by Card') : `
       <div style="background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 12px 16px; margin-bottom: 8px;">
         <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: #64748b; letter-spacing: 0.05em;">${escapeHtml(f.label)}</div>
         <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 15px; color: #0f172a; font-weight: 600; margin-top: 4px; word-break: break-all;">
           ${escapeHtml(f.value)}
         </div>
       </div>
-    `)
+    `))
     .join('');
 
   const body = `

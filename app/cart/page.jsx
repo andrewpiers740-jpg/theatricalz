@@ -28,7 +28,7 @@ import { DEFAULT_COUNTRY } from '@/config/countries';
 import PaymentMethodPicker from '@/components/PaymentMethodPicker';
 import Honeypot from '@/components/Honeypot';
 import { freightFor } from '@/lib/freight';
-import { PAY_IN_FOUR, payInFourPlan } from '@/lib/payInFour';
+import { PAY_IN_FOUR, PAY_IN_FULL, payInFourPlan } from '@/lib/payInFour';
 import { getToken, getNetwork } from '@/config/wallets';
 
 export default function CartPage() {
@@ -38,7 +38,7 @@ export default function CartPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [cryptoOpen, setCryptoOpen] = useState(false);
-  const [pay, setPay] = useState({ type: 'bank-transfer', token: '', network: '' });
+  const [pay, setPay] = useState({ plan: PAY_IN_FULL, type: 'bank-transfer', token: '', network: '' });
   const [honeypot, setHoneypot] = useState('');
   const [startedAt] = useState(() => Date.now());
   const [cryptoChannel, setCryptoChannel] = useState('email');
@@ -60,12 +60,14 @@ export default function CartPage() {
   const paymentMethod = isCrypto ? `crypto-${pay.token}` : pay.type;
   const cryptoToken = isCrypto ? getToken(pay.token) : null;
   const cryptoNetwork = isCrypto && pay.token ? getNetwork(pay.token, pay.network) : null;
-  const discountRate = isCrypto ? SHOP.cryptoDiscount : 0;
-  const discountAmount = isCrypto ? (subtotal * discountRate) / 100 : 0;
   const freight = freightFor(subtotal, formData.country); // null overseas: confirmed before payment
-  const finalTotal = subtotal - discountAmount + (freight || 0);
-  const isPayInFour = pay.type === PAY_IN_FOUR;
   const payInFour = payInFourPlan(cartItems, freight || 0);
+  const isPayInFour = pay.plan === PAY_IN_FOUR && !!payInFour;
+  // The crypto discount is for orders paid in full.
+  const hasCryptoDiscount = isCrypto && !isPayInFour;
+  const discountAmount = hasCryptoDiscount ? (subtotal * SHOP.cryptoDiscount) / 100 : 0;
+  const finalTotal = subtotal - discountAmount + (freight || 0);
+  const dueNow = isPayInFour ? payInFour.payments[0] : finalTotal;
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -120,7 +122,8 @@ export default function CartPage() {
       total: finalTotal,
       totalFormatted: money(finalTotal),
       paymentMethod,
-      ...(isPayInFour && payInFour ? { payInFour } : {}),
+      paymentPlan: isPayInFour ? PAY_IN_FOUR : PAY_IN_FULL,
+      ...(isPayInFour ? { payInFour } : {}),
       ...(opts.crypto && cryptoNetwork ? { cryptoNetwork: cryptoNetwork.label } : {}),
       channel,
       status: 'pending',
@@ -204,7 +207,7 @@ customer: customerPayload,
           Your Equipment Cart & Checkout
         </h1>
         <p className="text-xs sm:text-sm text-slate-400 mt-1">
-          Review your gear, choose how to pay, and enter your delivery details. Pay in 4 interest-free on products from $400, or save 10% with cryptocurrency.
+          Review your gear, enter your delivery details, then choose to pay in full or in 4. Pay by bank transfer, PayID or crypto, or by card on orders from $1,999, and save 10% when you pay in full with crypto.
         </p>
       </div>
 
@@ -377,7 +380,7 @@ customer: customerPayload,
                   <span>Subtotal (AUD inc. GST)</span>
                   <span className="text-white font-mono">{money(subtotal)}</span>
                 </div>
-                {isCrypto && (
+                {hasCryptoDiscount && (
                   <div className="flex justify-between text-amber-400 font-semibold">
                     <span>10% Crypto Discount</span>
                     <span className="font-mono">-{money(discountAmount)}</span>
@@ -393,7 +396,7 @@ customer: customerPayload,
                   <span>Total Payable:</span>
                   <span className="text-amber-400 font-mono text-xl">{money(finalTotal)} AUD</span>
                 </div>
-                {isPayInFour && payInFour ? (
+                {isPayInFour ? (
                   <div className="flex justify-between font-semibold text-amber-400">
                     <span>First payment (Pay in 4)</span>
                     <span className="font-mono">{money(payInFour.payments[0])}</span>
@@ -409,7 +412,7 @@ customer: customerPayload,
                   onClick={() => startCheckout('email')}
                   className="w-full py-3.5 px-4 bg-amber-500 hover:bg-amber-400 active:scale-[0.99] text-slate-950 font-bold rounded-xl transition duration-150 flex items-center justify-center gap-2 text-sm shadow-lg shadow-amber-500/20 disabled:opacity-50"
                 >
-                  <span>{loading ? 'Processing Order...' : isPayInFour && payInFour ? 'Place Order with Pay in 4' : `Place Order — ${money(finalTotal)} AUD`}</span>
+                  <span>{loading ? 'Processing Order...' : isPayInFour ? `Place Order — ${money(dueNow)} now` : `Place Order — ${money(finalTotal)} AUD`}</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
 
@@ -431,8 +434,9 @@ customer: customerPayload,
         open={cryptoOpen && !!cryptoToken && !!cryptoNetwork}
         token={cryptoToken}
         network={cryptoNetwork}
-        totalLabel={money(finalTotal)}
-        amountAud={finalTotal}
+        totalLabel={money(dueNow)}
+        amountAud={dueNow}
+        dueNote={isPayInFour ? 'first of 4 payments' : 'after 10% crypto discount'}
         orderRef={cryptoRef}
         loading={loading}
         error={error}

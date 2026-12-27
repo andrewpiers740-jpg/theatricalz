@@ -40,6 +40,7 @@ export const SHOP = {
   expressShippingFee: 25,
   cryptoDiscount: 10, // 10% discount for crypto payments
   payInFourMin: 400, // Pay in 4 is offered only on products priced from this amount (AUD inc. GST); cheaper items are one-time purchases
+  cardMin: 1999, // card payment is shown only when the products in the order add up to this amount or more (AUD inc. GST)
   paymentMethods: [
     'crypto-BTC',
     'crypto-USDT',
@@ -49,7 +50,7 @@ export const SHOP = {
     'crypto-SOL',
     'payid',
     'bank-transfer',
-    'pay-in-4',
+    'card', // paid through a secure link we email; remove this line to stop offering card payments
   ],
 };
 
@@ -133,7 +134,14 @@ export const REPLY = {
       closing: 'Use your order reference {ref} as the transfer description for instant matching.',
     },
     {
-      id: 'pay-in-4',
+      id: 'card',
+      label: 'Credit / Debit Card',
+      opening: 'Please pay {amount} by card for order {ref} using the secure payment link below.',
+      closing: 'Your card details are entered on the payment provider’s own secure page. Never send card numbers by email or chat.',
+    },
+    {
+      id: 'pay-in-4', // orders placed before the customer chose a method as well as Pay in 4
+      legacy: true,
       label: 'Pay in 4 (interest-free)',
       opening: 'Thank you for choosing Pay in 4. Your first payment for order {ref} is {amount}. The other three payments follow every two weeks, with no interest.',
       closing: 'Please use your order reference {ref} as the payment reference for every payment. We prepare your order for dispatch once the first payment is received.',
@@ -360,15 +368,15 @@ export const FAQ = [
   },
   {
     question: 'How do I pay after I place an order?',
-    answer: 'We email you payment details and your order reference once your order is in. You can pay by bank transfer (OSKO), PayID, Pay in 4 on products from $400, or cryptocurrency (BTC, USDT, ETH, BNB or SOL). Please quote your order reference (for example TH-XXXXXX) so we can match your payment quickly.',
+    answer: 'We email you payment details and your order reference once your order is in. You can pay by bank transfer (OSKO), PayID, cryptocurrency (BTC, USDT, ETH, BNB or SOL) or, on orders from $1,999, credit or debit card through a secure payment link. You can also choose to pay in full or, on products from $400, with Pay in 4. Please quote your order reference (for example TH-XXXXXX) so we can match your payment quickly.',
   },
   {
     question: 'How does the 10% cryptocurrency discount work?',
-    answer: 'Choose Crypto (BTC, USDT, ETH, BNB or SOL) as your payment method at checkout and 10% is deducted from your order subtotal. We then send you the wallet details and instructions to complete your payment.',
+    answer: 'Choose Crypto (BTC, USDT, ETH, BNB or SOL) as your payment method at checkout and 10% is deducted from your order subtotal when you pay in full. We then send you the wallet details and instructions to complete your payment.',
   },
   {
     question: 'Can I pay in instalments?',
-    answer: 'Yes. Choose Pay in 4 in your cart or at checkout. Products priced from $400 AUD are split into 4 equal fortnightly payments with 0% interest. Products under $400 AUD are a one-time purchase, paid with the first payment. Pay in 4 is for Australian residents aged 18 or over, subject to our eligibility checks.',
+    answer: 'Yes. Choose Pay in 4 in your cart or at checkout, then choose how to pay: bank transfer, PayID, crypto or, on orders from $1,999, card. Products priced from $400 AUD are split into 4 equal fortnightly payments with 0% interest. Products under $400 AUD are a one-time purchase, paid with the first payment. Pay in 4 is for Australian residents aged 18 or over, subject to our eligibility checks.',
   },
   {
     question: 'What does "Price on request" mean?',

@@ -135,7 +135,7 @@ export default function TrackingPage() {
                 <CheckCircle2 className="w-4 h-4" />
                 <span>2. Payment Allocated</span>
               </div>
-              <p className="text-[11px] text-slate-400">{result.paymentMethod || 'PayID / Bank / Crypto'}</p>
+              <p className="text-[11px] text-slate-400">{result.paymentMethod || 'To be confirmed'}</p>
             </div>
 
             <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-1">

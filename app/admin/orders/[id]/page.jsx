@@ -7,7 +7,7 @@ import { useRouter } from 'next/navigation';
 import { ShoppingBag, ChevronRight, Send, ArrowLeft, ExternalLink, Check, Trash2 } from 'lucide-react';
 import { useAdminPasscode } from '@/components/admin/AdminPasscodeContext';
 import StatusBadge from '@/components/admin/StatusBadge';
-import { money } from '@/lib/order';
+import { money, methodLabelFor } from '@/lib/order';
 
 export default function AdminOrderDetailPage({ params }) {
   const resolvedParams = use(params);
@@ -194,6 +194,7 @@ export default function AdminOrderDetailPage({ params }) {
             <div className="text-base font-bold text-white pt-1">
               Total: <span className="text-amber-400 font-mono text-xl">{money(order.total)} AUD</span>
             </div>
+            <div>Payment: <strong className="text-white">{methodLabelFor(order.paymentMethod, !!order.payInFour) || 'Not specified'}</strong></div>
             {order.payInFour ? (
               <div className="pt-2 text-left sm:max-w-md sm:ml-auto">
                 <div className="font-bold text-amber-400 pb-1">Pay in 4 schedule</div>

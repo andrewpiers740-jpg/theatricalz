@@ -28,7 +28,7 @@
       "crypto-SOL",
       "payid",
       "bank-transfer",
-      "pay-in-4"
+      "card"
     ],
     "currency": "AUD",
     "minimum_order_aud": 0,

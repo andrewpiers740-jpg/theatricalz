@@ -144,7 +144,7 @@ export const CATEGORY_CONTENT = {
       { q: 'What is included in audio visual equipment?', a: 'Audio visual equipment covers anything that captures, moves, switches or presents sound and pictures. That includes cameras, converters, switchers, amplifiers, speakers, projectors, signage players and the cables between them.' },
       { q: 'Do I need a separate PA system power amplifier?', a: 'Only if your speakers are passive. Active speakers have amplification built in, so they connect straight to a mixer. Passive speakers need an external amplifier matched to their impedance and power rating.' },
       { q: 'Can Theatricalz help me plan an audio visual equipment order?', a: 'Yes. Send our Melbourne team your room size, sources and screens through the [contact page](/contact/), and we can help you choose compatible products before you order.' },
-      { q: 'Is the price shown in Australian dollars with GST?', a: 'Yes. All prices are in AUD and include 10% GST. Orders over $500 ship free within Australia, and you can pay by PayID, bank transfer or cryptocurrency.' },
+      { q: 'Is the price shown in Australian dollars with GST?', a: 'Yes. All prices are in AUD and include 10% GST. Orders over $500 ship free within Australia, and you can pay by PayID, bank transfer or cryptocurrency, or by card on orders from $1,999.' },
     ],
   },
 

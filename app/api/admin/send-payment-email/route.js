@@ -4,7 +4,7 @@ import { getOrder, markOrderSent, saveOrder } from '@/lib/orderStore';
 import { newAccessToken } from '@/lib/orderToken';
 import { sendMail } from '@/lib/mailer';
 import { paymentDetailsEmail } from '@/utils/emailTemplates';
-import { parsePaymentDetail, money, paymentMethodParts, findMethod } from '@/lib/order';
+import { parsePaymentDetail, money, paymentMethodParts, methodLabelFor, isPaymentLink } from '@/lib/order';
 import { amountDueNow } from '@/lib/payInFour';
 import { SITE } from '@/config/site';
 
@@ -36,13 +36,15 @@ export async function POST(request) {
     }
 
     const parsedFields = parsePaymentDetail(paymentDetailText || '');
+    if ((methodId || order.paymentMethod) === 'card' && !parsedFields.some((f) => isPaymentLink(f.value))) {
+      return Response.json({ error: 'Paste the secure card payment link (it starts with https://) before sending.' }, { status: 400 });
+    }
     const amountStr = money(amountDueNow(order));
-    const method = findMethod(methodId || order.paymentMethod);
-    const defaultParts = paymentMethodParts(methodId || order.paymentMethod, amountStr, order.ref || order.id);
+    const defaultParts = paymentMethodParts(methodId || order.paymentMethod, amountStr, order.ref || order.id, !!order.payInFour);
 
     const opening = customOpening || defaultParts.opening;
     const closing = customClosing || defaultParts.closing;
-    const methodLabel = method?.label || methodId || order.paymentMethod || 'Direct Payment';
+    const methodLabel = methodLabelFor(methodId || order.paymentMethod, !!order.payInFour) || 'Direct Payment';
 
     const appUrl = process.env.APP_URL || `https://${SITE.domain}`;
 

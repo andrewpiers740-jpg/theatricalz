@@ -2174,6 +2174,229 @@ Notes:
 | drone licence | Informational | 720 | 23 |
 | casa rules drones | Navigational/Transactional | 260 | 30 |
 
+## Brand page secondary keywords, batch 1 (Semrush Australia, 2026-12-27, approved 2026-12-27)
+The 20 brands with the most products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Yamaha | yamaha acoustic guitar | yamaha guitars |
+| Behringer | behringer amplifier | behringer mixer |
+| SmallRig | smallrig rig | smallrig australia |
+| RODE | rode mic rode | rode microphone |
+| Denis Wick | denis wick mute trombone | denis wick mouthpieces |
+| Zildjian | avedis zildjian cymbals | zildjian cymbals |
+| DJI | dji camera | dji australia |
+| AJA | aja audio embedder | aja converter |
+| Korg | synth korg | korg synth |
+| Remo | remo drum | remo drum heads |
+
+### `/brands/yamaha/` Yamaha (primary: yamaha guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| yamaha acoustic guitar | T | 1,600 | 17 |
+| yamaha digital piano | T | 1,300 | 14 |
+| yamaha electronic drum kit | T | 590 | 8 |
+| yamaha bass guitar | C | 590 | 11 |
+| yamaha pacifica | T | 1,900 | 17 |
+| yamaha speakers | C | 1,300 | 17 |
+| yamaha keyboard | IC | 1,900 | 25 |
+
+### `/brands/behringer/` Behringer (primary: behringer mixer)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| behringer x air xr18 mixer | C | 720 | 21 |
+| behringer sound mixer | C | 210 | 8 |
+| behringer audio interface | C | 260 | 22 |
+| behringer guitar pedals | C | 210 | 9 |
+| behringer synthesizer | C | 170 | 13 |
+| behringer microphone | C | 170 | 17 |
+| behringer speakers | C | 260 | 12 |
+
+### `/brands/roland/` Roland (primary: roland keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| roland electric drum kit | T | 480 | 16 |
+| roland digital pianos | C | 320 | 24 |
+| roland go keys | T | 390 | 24 |
+| roland drum kit | C | 590 | 7 |
+| roland keyboard synth | T | 210 | 28 |
+| roland v drums | IT | 590 | 17 |
+
+### `/brands/smallrig/` SmallRig (primary: smallrig australia)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| smallrig magic arm | C | 260 | 17 |
+| smallrig v mount battery | C | 140 | 8 |
+| smallrig tripod | C | 320 | 21 |
+| smallrig camera cage | IT | 70 | 17 |
+| smallrig top handle | C | 70 | 15 |
+| smallrig clamp | IT | 70 | 11 |
+
+### `/brands/rode/` RODE (primary: rode microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| rode lav mic | C | 260 | 24 |
+| rode wireless micro | C | 880 | 32 |
+| rode videomic pro | T | 390 | 30 |
+| rode nt-usb mini | C | 480 | 25 |
+| rode podmic usb | IC | 480 | 28 |
+| rode mic arm | IT | 210 | 28 |
+| rode nt1 | IT | 1,900 | 23 |
+
+### `/brands/sennheiser/` Sennheiser (primary: sennheiser wireless microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sennheiser microphone | C | 480 | 17 |
+| sennheiser headphones | C | 5,400 | 28 |
+| sennheiser hd 25 | IC | 590 | 9 |
+| sennheiser radio mic | C | 320 | 32 |
+| sennheiser 416 microphone | T | 320 | 22 |
+| sennheiser ie 100 pro | T | 320 | 17 |
+
+### `/brands/denis-wick/` Denis Wick (primary: denis wick mouthpieces)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| denis wick cornet mouthpiece | (none) | 20 | n/a |
+| denis wick trumpet mouthpiece | (none) | 20 | n/a |
+| denis wick trombone mouthpiece | (none) | 20 | n/a |
+| denis wick mutes | (none) | 20 | n/a |
+| denis wick cup mute | (none) | 20 | n/a |
+
+### `/brands/sabian/` Sabian (primary: sabian cymbals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sabian crash cymbals | (none) | 20 | n/a |
+| sabian ride cymbal | (none) | 20 | n/a |
+| sabian hi hat cymbals | (none) | 20 | n/a |
+| sabian aax crash cymbal | (none) | 20 | n/a |
+| sabian hhx ride cymbal | (none) | 20 | n/a |
+
+### `/brands/blackmagic-design/` Blackmagic Design (primary: blackmagic design cinema camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| blackmagic pocket cinema camera 4k | IC | 480 | 27 |
+| blackmagic pocket cinema camera 6k | NC | 170 | 31 |
+| blackmagic cinema camera 6k | C | 210 | 24 |
+| blackmagic film camera | IT | 140 | 31 |
+| blackmagic atem | IT | 110 | 19 |
+| blackmagic hyperdeck | NT | 70 | 24 |
+
+### `/brands/boss/` Boss (primary: boss pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| boss guitar pedals | C | 390 | 18 |
+| boss distortion pedal | IC | 210 | 16 |
+| boss super overdrive pedal | C | 590 | 28 |
+| boss guitar loop pedal | C | 320 | 13 |
+| boss gx1 | IC | 590 | 22 |
+| boss multi effects pedal | IT | 260 | 11 |
+| boss katana amp | C | 260 | 16 |
+
+### `/brands/zildjian/` Zildjian (primary: zildjian cymbals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| zildjian a custom | C | 90 | 8 |
+| zildjian hi hats | C | 70 | 6 |
+| zildjian cymbal pack | T | 170 | 17 |
+| zildjian k cymbal pack | IT | 50 | 8 |
+| zildjian ride cymbals | (none) | 30 | n/a |
+| zildjian hi hat cymbals | C | 70 | 9 |
+
+### `/brands/sony/` Sony (primary: sony camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sony a7 iv | T | 2,900 | 19 |
+| sony mirrorless camera | IT | 1,300 | 31 |
+| sony zv-e1 | IC | 1,600 | 23 |
+| sony digital camera | T | 3,600 | 32 |
+| sony fx3 | IT | 6,600 | 29 |
+
+### `/brands/ibanez/` Ibanez (primary: ibanez guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ibanez acoustic guitar | C | 390 | 21 |
+| ibanez electric guitar | T | 720 | 17 |
+| ibanez rg | IC | 720 | 15 |
+| ibanez gio | C | 3,600 | 17 |
+| ibanez bass guitar | T | 260 | 21 |
+| ibanez electric bass | T | 320 | 27 |
+| ibanez tube screamer | IC | 390 | 16 |
+
+### `/brands/electro-harmonix/` Electro Harmonix (primary: electro harmonix pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| electro-harmonix big muff pi fuzz pedal | (none) | 50 | n/a |
+| ehx soul food | IC | 70 | 18 |
+| electro harmonix freeze pedal | (none) | 30 | n/a |
+| electro harmonix small clone | (none) | 40 | n/a |
+| electro harmonix pitch fork pedal | (none) | 50 | n/a |
+| electro harmonix micro synthesizer | (none) | 30 | n/a |
+
+### `/brands/dji/` DJI (primary: dji australia)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dji mini 5 pro drone | T | 1,600 | 28 |
+| dji mini 5 pro fly more combo | T | 2,400 | 31 |
+| dji avata 360 | T | 2,400 | 29 |
+| dji osmo pocket 3 | (none) | 33,100 | 14 |
+| dji osmo action 5 pro | T | 2,400 | 17 |
+| dji gimbal | C | 1,900 | 30 |
+| dji mic 3 | IT | 2,900 | 30 |
+
+### `/brands/tama/` Tama (primary: tama drums)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tama drum kit | C | 210 | 17 |
+| tama imperialstar drums | (none) | 70 | n/a |
+| tama superstar | T | 140 | 16 |
+| tama club jam | C | 140 | 8 |
+| tama snare drums | C | 90 | 13 |
+| tama starclassic | C | 210 | 12 |
+
+### `/brands/aja/` AJA (primary: aja converter)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| aja ha5 | (none) | 20 | n/a |
+| aja fiber converter | (none) | 20 | n/a |
+| aja embedder | (none) | 20 | n/a |
+| aja capture device | (none) | 20 | n/a |
+| aja fs2 | (none) | 20 | n/a |
+| aja dante av | (none) | 20 | n/a |
+
+### `/brands/korg/` Korg (primary: korg synth)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| korg microkorg synth | IC | 320 | 28 |
+| korg ms-20 | (none) | 40 | n/a |
+| korg wavestate | IC | 110 | 30 |
+| korg volca | C | 260 | 29 |
+| korg kronos | T | 260 | 26 |
+| korg piano | T | 170 | 18 |
+| korg keyboard | C | 320 | 31 |
+
+### `/brands/manfrotto/` Manfrotto (primary: manfrotto tripod)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| manfrotto befree tripod | T | 140 | 17 |
+| manfrotto 055 | C | 140 | 18 |
+| manfrotto super clamp | IT | 110 | 7 |
+| manfrotto magic arm | IT | 110 | 18 |
+| manfrotto autopole | C | 210 | 10 |
+| manfrotto monopod | T | 170 | 13 |
+| manfrotto camera backpack | IT | 110 | 10 |
+
+### `/brands/remo/` Remo (primary: remo drum heads)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| remo ambassador | IC | 70 | 6 |
+| remo emperor | (none) | 30 | n/a |
+| remo heads | T | 140 | 10 |
+| remo ambassador coated | IC | 50 | 7 |
+| remo drum skins | T | 110 | 12 |
+| remo drum head | (none) | 50 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -2200,26 +2423,26 @@ Notes:
 ## Brand pages (saved 2026-12-16 from docs/keywords/brand-map-proposal.md)
 | Page | Primary focus keyphrase | Intent | Volume | KD |
 |---|---|---|---|---|
-| Brand: Yamaha | yamaha acoustic guitar | T | 1600 | 17 |
-| Brand: Behringer | behringer amplifier | IT | 110 | 16 |
+| Brand: Yamaha | yamaha guitars | NT | 1600 | 18 |
+| Brand: Behringer | behringer mixer | C | 480 | 15 |
 | Brand: Roland | roland keyboard | T | 590 | 31 |
-| Brand: SmallRig | smallrig rig | IT | 210 | 16 |
-| Brand: RODE | rode mic rode | T | 3600 | 13 |
+| Brand: SmallRig | smallrig australia | C | 480 | 19 |
+| Brand: RODE | rode microphone | NT | 1900 | 22 |
 | Brand: Sennheiser | sennheiser wireless microphone | IT | 480 | 16 |
-| Brand: Denis Wick | denis wick mute trombone | (none) | 30 | n/a |
+| Brand: Denis Wick | denis wick mouthpieces | (none) | 20 | n/a |
 | Brand: Sabian | sabian cymbals | NC | 140 | 9 |
 | Brand: Blackmagic Design | blackmagic design cinema camera | NT | 140 | 32 |
 | Brand: Boss | boss pedals | NT | 880 | 24 |
-| Brand: Zildjian | avedis zildjian cymbals | IT | 390 | 27 |
+| Brand: Zildjian | zildjian cymbals | IT | 390 | 23 |
 | Brand: Ibanez | ibanez guitars | IT | 2400 | 22 |
 | Brand: Sony | sony camera | T | 6600 | 29 |
 | Brand: Electro Harmonix | electro harmonix pedals | NT | 50 | n/a |
-| Brand: DJI | dji camera | IT | 4400 | 31 |
+| Brand: DJI | dji australia | C | 2900 | 20 |
 | Brand: Tama | tama drums | IT | 390 | 29 |
-| Brand: AJA | aja audio embedder | (none) | 20 | n/a |
-| Brand: Korg | synth korg | IT | 210 | 30 |
+| Brand: AJA | aja converter | (none) | 20 | n/a |
+| Brand: Korg | korg synth | IT | 170 | 21 |
 | Brand: Manfrotto | manfrotto tripod | IT | 1300 | 19 |
-| Brand: Remo | remo drum | IT | 110 | 18 |
+| Brand: Remo | remo drum heads | NC | 140 | 12 |
 | Brand: Paiste | paiste cymbal pack | C | 70 | 18 |
 | Brand: Pearl Drums | drum pearl drums | T | 390 | 28 |
 | Brand: Audio Technica | audio technica microphone | T | 390 | 30 |

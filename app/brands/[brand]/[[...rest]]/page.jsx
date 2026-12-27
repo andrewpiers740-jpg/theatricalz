@@ -4,6 +4,8 @@ import { ChevronRight, ChevronLeft } from 'lucide-react';
 import { SITE, CATEGORIES } from '@/config/site';
 import ProductCard from '@/components/ProductCard';
 import JsonLd from '@/components/JsonLd';
+import PageGuide from '@/components/PageGuide';
+import { BRAND_CONTENT } from '@/config/brandContent';
 import { cardProduct } from '@/lib/cardProduct';
 import { fitTitle, fitDescription } from '@/lib/seoText';
 import { getBrands, getBrandBySlug, getBrandProducts, BRAND_PAGE_SIZE, brandPageHref } from '@/lib/brands';
@@ -34,10 +36,11 @@ export async function generateMetadata({ params }) {
   const brand = getBrandBySlug(slug);
   const page = pageNumber(rest);
   if (!brand || page === null) return { title: 'Brand Not Found' };
-  const title = fitTitle(`${brand.name}${page > 1 ? ` — Page ${page}` : ''} — Buy in Australia`);
+  const content = page === 1 ? BRAND_CONTENT[brand.slug] : null;
+  const title = content?.title || fitTitle(`${brand.name}${page > 1 ? ` — Page ${page}` : ''} — Buy in Australia`);
   return {
     title,
-    description: fitDescription(
+    description: content?.description || fitDescription(
       `Shop ${brand.count} ${brand.name} products at Theatricalz: genuine Australian stock with local warranty, shipped from Melbourne.`,
       'Prices in AUD inc. GST.'
     ),
@@ -54,6 +57,7 @@ export default async function BrandPage({ params }) {
   const products = getBrandProducts(brand);
   const pages = Math.max(1, Math.ceil(products.length / BRAND_PAGE_SIZE));
   if (page > pages) notFound();
+  const content = page === 1 ? BRAND_CONTENT[brand.slug] : null; // the guide is shown on page 1 only
   const shown = products.slice((page - 1) * BRAND_PAGE_SIZE, page * BRAND_PAGE_SIZE);
   const url = `https://${SITE.domain}${brandPageHref(brand.slug, page)}`;
 
@@ -96,9 +100,10 @@ export default async function BrandPage({ params }) {
         <div className="pb-6 border-b border-slate-800 space-y-3">
           <div className="text-xs font-bold uppercase tracking-wider text-amber-400">Shop by brand</div>
           <h1 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">
-            {brand.name}
+            {content?.h1 || brand.name}
             {page > 1 ? <span className="text-slate-500"> — Page {page}</span> : null}
           </h1>
+          {content && <p className="max-w-3xl text-sm text-slate-300 leading-relaxed">{content.intro}</p>}
           <p className="text-xs sm:text-sm text-slate-400">
             {products.length} {brand.name} product{products.length === 1 ? '' : 's'}
             {pages > 1 ? `, showing ${(page - 1) * BRAND_PAGE_SIZE + 1}–${(page - 1) * BRAND_PAGE_SIZE + shown.length}` : ''}. Genuine Australian stock, prices in AUD including 10% GST.
@@ -150,6 +155,8 @@ export default async function BrandPage({ params }) {
             )}
           </nav>
         )}
+
+        {content && <PageGuide content={content} />}
       </div>
     </>
   );

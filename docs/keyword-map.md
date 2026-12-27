@@ -3136,6 +3136,269 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | magnatone super fifteen | (none) | 20 | n/a |
 | magnatone slash | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 5 (Semrush Australia, 2026-12-27, approved 2026-12-27)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Stagg | stagg guitars | stagg sh cymbals |
+| Titan | titan audio visual | audio leads |
+| Apple | apple earpods headphones | apple macbook air |
+| Fujifilm | fujifilm x100 camera | fujifilm camera |
+| Guild | guild guitar | guild guitars |
+| Suhr | suhr guitars | suhr amps |
+| Celestron | celestron binoculars | celestron telescopes |
+| K&M | (none) | k&m mic stand |
+| Gator | gator reverse camera | gator case |
+| Maton | mini maton guitar | maton guitars |
+
+### `/brands/stagg/` Stagg (primary: stagg sh cymbals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| stagg cymbal pack | (none) | 20 | n/a |
+| stagg ride cymbal | (none) | 20 | n/a |
+| stagg crash cymbal | (none) | 20 | n/a |
+| stagg hi hat cymbals | (none) | 20 | n/a |
+| stagg drum throne | (none) | 20 | n/a |
+| stagg sh hi hats | (none) | 20 | n/a |
+
+### `/brands/titan/` Titan (primary: audio leads)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| 3.5mm audio cable | IC | 1,000 | 25 |
+| xlr to xlr microphone cable | IT | 210 | 6 |
+| rca to 3.5 mm audio cable | IC | 140 | 17 |
+| audio jack to audio jack cable | C | 140 | 14 |
+| audio aux cable | C | 90 | 14 |
+| unbalanced audio cable | IC | 170 | 17 |
+
+### `/brands/apple/` Apple (primary: apple macbook air)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| macbook air 15 inch | IC | 2,400 | 20 |
+| apple macbook air 13-inch | T | 880 | 18 |
+| mac laptop | C | 2,900 | 13 |
+| macbooks | C | 2,900 | 28 |
+| macbook pro price | T | 720 | 30 |
+
+### `/brands/fujifilm/` Fujifilm (primary: fujifilm camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fujifilm x100vi | (none) | 27,100 | 31 |
+| fujifilm x-t5 | C | 1,600 | 19 |
+| fujifilm x-e5 | C | 1,600 | 24 |
+| fujifilm x-s20 | IC | 1,300 | 29 |
+| fujifilm lenses | C | 590 | 18 |
+| fujifilm gfx | C | 390 | 28 |
+| fujifilm x-h2s | IC | 480 | 29 |
+| fujifilm x-t50 | (none) | 1,300 | 21 |
+| fujifilm x mount lenses | IC | 260 | 15 |
+
+### `/brands/guild/` Guild (primary: guild guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| guild acoustic guitars | C | 90 | 9 |
+| guild guitars australia | C | 90 | 14 |
+| guild starfire bass | IT | 50 | 9 |
+| guild travel guitar | (none) | 20 | n/a |
+| guild usa guitars | (none) | 20 | n/a |
+
+### `/brands/kawai/` Kawai (primary: kawai piano)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| kawai digital piano | IC | 590 | 29 |
+| kawai upright piano | T | 260 | 8 |
+| kawai grand piano | C | 210 | 7 |
+| kawai ca901 | N | 260 | 23 |
+| kawai k300 | T | 260 | 16 |
+| kawai cx202 | IT | 210 | 17 |
+| es120 kawai | N | 90 | 15 |
+| kawai k500 | N | 110 | 12 |
+| kawai vpc1 | (none) | 40 | n/a |
+| kawai baby grand piano | IT | 70 | 7 |
+
+### `/brands/peavey/` Peavey (primary: peavey amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| peavey 6505 | C | 260 | 6 |
+| peavey bass amp | IC | 90 | 12 |
+| peavey guitars | T | 110 | 15 |
+| peavey classic 20 mini head | IT | 70 | 12 |
+| peavey bass head | IT | 90 | 9 |
+| peavey invective | (none) | 70 | n/a |
+| peavey classic 50 | (none) | 70 | 13 |
+| peavey raptor plus | (none) | 40 | n/a |
+
+### `/brands/suhr/` Suhr (primary: suhr amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| suhr riot | (none) | 20 | n/a |
+| suhr guitar pedals | (none) | 20 | n/a |
+| suhr hombre | (none) | 40 | n/a |
+| suhr reactive load box | (none) | 20 | n/a |
+| suhr koko boost | (none) | 20 | n/a |
+| suhr badger 18 | (none) | 20 | n/a |
+| suhr bella | (none) | 20 | n/a |
+| suhr discovery analog delay | (none) | 20 | n/a |
+| suhr eclipse | (none) | 20 | n/a |
+
+### `/brands/celestron/` Celestron (primary: celestron telescopes)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| celestron binoculars | T | 260 | 16 |
+| celestron nexstar 4se | IC | 260 | 21 |
+| celestron origin | IC | 140 | 24 |
+| celestron 8se telescope | IC | 170 | 16 |
+| celestron telescopes australia | NT | 140 | 17 |
+| celestron skymaster binoculars | IC | 90 | 19 |
+| celestron starsense explorer telescopes | T | 70 | 15 |
+| celestron evolution 8 telescope | IT | 70 | 16 |
+
+### `/brands/cordoba/` Cordoba (primary: cordoba guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cordoba classical guitar | C | 110 | 7 |
+| cordoba nylon string guitar | C | 110 | 11 |
+| cordoba c5 classical guitar | IC | 70 | 8 |
+| cordoba c9 | IT | 50 | 12 |
+| cordoba c10 | (none) | 40 | n/a |
+| cordoba c1m | (none) | 20 | n/a |
+| cordoba c5 ce | (none) | 40 | n/a |
+| cordoba fusion 12 | (none) | 40 | n/a |
+| cordoba stage guitar | (none) | 30 | n/a |
+
+### `/brands/k-and-m/` K&M (primary: k&m mic stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| k&m microphone stand | NC | 110 | 10 |
+| k&m mic stands | C | 70 | 10 |
+| k&m keyboard stand | (none) | 20 | n/a |
+| k&m flugelhorn stand | (none) | 20 | n/a |
+| k&m overhead mic stand | (none) | 20 | n/a |
+| k&m 21435 speaker stand | (none) | 20 | n/a |
+| konig and meyer microphone stand | (none) | 20 | n/a |
+
+### `/brands/moment/` Moment (primary: moment lens)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| moment lenses | NC | 170 | 21 |
+| moment iphone lens | C | 90 | 25 |
+| moment lens for iphone | IC | 70 | 26 |
+| moment lens t series | (none) | 20 | n/a |
+| moment camera case | (none) | 20 | n/a |
+| moment mobile filmmaker cage | (none) | 20 | n/a |
+| moment supercage | (none) | 20 | n/a |
+| moment camera filters | (none) | 20 | n/a |
+
+### `/brands/msi/` MSI (primary: msi monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| msi monitors | T | 1,300 | 28 |
+| msi gaming monitor | T | 480 | 21 |
+| msi curved monitor | C | 480 | 22 |
+| msi 27 inch monitor | C | 320 | 24 |
+| msi 34 inch curved monitor | C | 320 | 26 |
+| msi portable monitor | C | 260 | 32 |
+| msi 4k monitor | C | 140 | 29 |
+| msi pro mp341cq | NC | 260 | 30 |
+| msi mag 255xf | T | 110 | 15 |
+
+### `/brands/aoc/` AOC (primary: aoc monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| aoc monitors | N | 1,000 | 30 |
+| aoc gaming monitor | C | 390 | 14 |
+| aoc curved monitor | C | 170 | 17 |
+| aoc 27 inch monitor | C | 260 | 21 |
+| aoc 24 inch monitor | IC | 140 | 17 |
+| aoc oled monitor | T | 140 | 16 |
+| aoc 4k monitor | C | 110 | 12 |
+| aoc q27g40xmn | IT | 1,000 | 30 |
+| aoc portable monitor | C | 170 | 24 |
+| aoc u27g4 | IC | 110 | 13 |
+
+### `/brands/benq/` BenQ (primary: benq monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| benq monitors | IT | 720 | 22 |
+| benq gaming monitor | IT | 210 | 23 |
+| benq 27 inch monitor | IT | 260 | 28 |
+| benq 4k monitor | IT | 110 | 22 |
+| benq zowie | N | 260 | 28 |
+| benq mac monitor | IT | 90 | 32 |
+| benq piano light | IT | 170 | 19 |
+| benq pd3225u | T | 260 | 31 |
+| benq ma320u | IT | 480 | 24 |
+| benq mobiuz | T | 70 | 17 |
+
+### `/brands/gator/` Gator (primary: gator case)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| gator gig bag | (none) | 110 | n/a |
+| gator guitar cases | C | 90 | 12 |
+| gator cases australia | C | 50 | 6 |
+| gator acoustic guitar case | (none) | 20 | n/a |
+| gator case classical guitar | (none) | 20 | n/a |
+| gator case pedal board | (none) | 20 | n/a |
+| gator bags and cases | (none) | 20 | n/a |
+
+### `/brands/kupo/` Kupo (primary: kupo c stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| kupo master c stand | (none) | 20 | n/a |
+| kupo grip head | (none) | 20 | n/a |
+| kupo apple box | (none) | 20 | n/a |
+| kupo flag kit | (none) | 20 | n/a |
+| kupo boom arm | (none) | 20 | n/a |
+| kupo butterfly frame | (none) | 20 | n/a |
+| kupo convi clamp | (none) | 20 | n/a |
+| kupo roller stand | (none) | 20 | n/a |
+| kupo junior boom arm | (none) | 20 | n/a |
+
+### `/brands/line-6/` Line 6 (primary: line 6 helix pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| line 6 helix | C | 1,000 | 17 |
+| line 6 hx stomp | C | 590 | 16 |
+| line 6 hx stomp xl | IC | 110 | 17 |
+| line 6 helix floorboard | C | 170 | 9 |
+| line 6 amp | IC | 170 | 11 |
+| line 6 pod | NC | 170 | 27 |
+| line 6 dl4 | C | 140 | 18 |
+| line 6 helix stadium floor | (none) | 40 | n/a |
+| line 6 catalyst 100 | (none) | 20 | n/a |
+| line 6 helix stadium backpack | (none) | 40 | n/a |
+
+### `/brands/maton/` Maton (primary: maton guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| maton acoustic guitar | IC | 720 | 19 |
+| mini maton | IT | 590 | 17 |
+| maton messiah | C | 320 | 10 |
+| maton srs70c | C | 260 | 16 |
+| maton troubadour | IT | 140 | 12 |
+| maton 12 string | IT | 110 | 6 |
+| maton guitars australia | NT | 170 | 26 |
+| maton ebg808 nashville | IT | 90 | 14 |
+| maton guitar case | (none) | 40 | n/a |
+| maton s70 | IC | 90 | 9 |
+
+### `/brands/neumann/` Neumann (primary: neumann microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| neumann tlm 103 | IC | 590 | 12 |
+| neumann u87 | IC | 590 | 21 |
+| neumann mic tlm 102 | C | 260 | 9 |
+| neumann microphones | T | 170 | 22 |
+| neumann kms 105 microphone | T | 90 | 10 |
+| neumann monitors | T | 90 | 11 |
+| neumann headphones | (none) | 40 | n/a |
+| neumann audio interface | (none) | 40 | n/a |
+| neumann km 184 mic | C | 110 | 10 |
+| neumann kh 150 | (none) | 40 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -3242,24 +3505,25 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Gard Bags | gard bags | (none) | 20 | n/a |
 | Brand: Ampeg | ampeg bass amp | C | 260 | 23 |
 | Brand: Magnatone | magnatone amps | C | 90 | 10 |
-| Brand: Stagg | stagg guitars | IC | 90 | 14 |
-| Brand: Titan | titan audio visual | I | 1300 | 27 |
-| Brand: Apple | apple earpods headphones | IT | 5400 | 24 |
-| Brand: Fujifilm | fujifilm x100 camera | T | 1900 | 28 |
-| Brand: Guild | guild guitar | NC | 140 | 12 |
+| Brand: Stagg | stagg sh cymbals | (none) | 20 | n/a |
+| Brand: Titan | audio leads | C | 90 | 8 |
+| Brand: Apple | apple macbook air | C | 9900 | 32 |
+| Brand: Fujifilm | fujifilm camera | C | 3600 | 32 |
+| Brand: Guild | guild guitars | N | 320 | 29 |
 | Brand: Kawai | kawai piano | IT | 1000 | 16 |
+| Brand: K&M | k&m mic stand | C | 140 | 10 |
 | Brand: Moment | moment lens | N | 210 | 23 |
 | Brand: Peavey | peavey amp | T | 210 | 19 |
-| Brand: Suhr | suhr guitars | NT | 590 | 21 |
+| Brand: Suhr | suhr amps | (none) | 20 | n/a |
 | Brand: AOC | aoc monitor | T | 2900 | 22 |
-| Brand: Celestron | celestron binoculars | T | 260 | 16 |
+| Brand: Celestron | celestron telescopes | C | 390 | 28 |
 | Brand: Cordoba | cordoba guitars | C | 260 | 17 |
 | Brand: MSI | msi monitor | IT | 2400 | 29 |
 | Brand: BenQ | benq monitor | IT | 1600 | 23 |
-| Brand: Gator | gator reverse camera | IT | 590 | 6 |
+| Brand: Gator | gator case | T | 110 | 7 |
 | Brand: Kupo | kupo c stand | C | 50 | 3 |
 | Brand: Line 6 | line 6 helix pedal | NC | 1000 | 14 |
-| Brand: Maton | mini maton guitar | IT | 590 | 12 |
+| Brand: Maton | maton guitars | NC | 2400 | 29 |
 | Brand: Neumann | neumann microphone | T | 260 | 20 |
 | Brand: Engl | amp engl | NC | 70 | 13 |
 | Brand: Laney | laney amps | NT | 260 | 22 |

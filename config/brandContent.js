@@ -2321,4 +2321,589 @@ export const BRAND_CONTENT = {
       { q: 'Do you sell Magnatone amps in Australia with a warranty?', a: 'Yes. We supply Magnatone amps Australia-wide with an official local warranty. [Contact us](/contact/) if you want help choosing.' },
     ],
   },
+
+  stagg: {
+    title: 'Stagg SH Cymbals, Stands & Drum Gear',
+    description: 'Shop Stagg SH cymbals, Sensa and Genghis models, silent practice sets, stands, pedals and sticks. Genuine Australian stock with prices in AUD inc. GST.',
+    h1: 'Stagg SH Cymbals, Drum Hardware & Sticks',
+    intro: 'Fill out a kit with Stagg SH cymbals, a practice set for quiet nights, or the stands, pedals and thrones that hold it all together.',
+    sections: [
+      {
+        heading: 'Are Stagg SH cymbals right for your kit?',
+        paragraphs: [
+          'Choose cymbals by how loud you play and where. Thin models respond quickly and fade fast, so they suit small rooms and recording. Medium models last longer and stand up better in a band. Buy the hi-hats and ride first, because you play them most, then add a crash and effects cymbals later.',
+          'The [SH 14in hi-hats](/shop/drums-percussion/stagg-sh-series-14in-medium-hi-hat/) and [SH 20in ride](/shop/drums-percussion/stagg-sh-series-20in-medium-ride/) make a solid base. A larger Stagg ride cymbal, such as the [22in SH](/shop/drums-percussion/stagg-sh-series-22in-medium-ride/), gives a wider sound. If you want a Stagg crash cymbal with a quick response, look at the [SH 19in thin crash](/shop/drums-percussion/stagg-sh-series-19in-thin-crash/). The [18in China](/shop/drums-percussion/stagg-sh-series-18in-china-cymbal/) adds a trashy accent.',
+        ],
+      },
+      {
+        heading: 'Is a Stagg cymbal pack better value than singles?',
+        paragraphs: [
+          'A pack is the simplest way to start, because the sizes are chosen to work together and you order once. Single cymbals make more sense when you already own part of a set, or want one particular sound. Compare the pack price with the total for the same pieces before you decide.',
+          'The [copper steel pack](/shop/drums-percussion/stagg-copper-steel-cymbal-pack/) suits a first kit, and the [B8 bronze pack](/shop/drums-percussion/stagg-b8-bronze-cymbal-pack/) is a step up. The [SH regular pack](/shop/drums-percussion/stagg-sh-series-regular-cymbal-pack-w-bag/) comes with a bag. Practising in a flat? The [silent practice set](/shop/drums-percussion/stagg-silent-practice-cymbal-set/) is made for low-volume playing.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Stagg SH cymbals come with stands?', a: 'No. Order stands separately, such as the double-braced [boom stand](/shop/drums-percussion/stagg-lbd-52-double-braced-boom-cymbal-stand/) or [straight stand](/shop/drums-percussion/stagg-lyd-52-double-braced-straight-cymbal-stand/).' },
+      { q: 'Which Stagg hi hat cymbals are available?', a: 'There are 14in pairs in the SH, [Sensa](/shop/drums-percussion/stagg-14in-sensa-exo-medium-hihats/) and [Genghis](/shop/drums-percussion/stagg-genghis-14in-medium-hi-hats/) ranges. Stagg SH hi hats cost the least of the three.' },
+      { q: 'Is there a Stagg drum throne?', a: 'Yes. The [DT-52R](/shop/drums-percussion/stagg-dt-52r-double-braced-drum-throne/) is a double-braced throne that matches the 52 series stands.' },
+      { q: 'Does Stagg make in-ear monitors?', a: 'Yes. The [SPM-235](/shop/dj-live-sound/stagg-spm-235-in-ear-monitors/) and four-driver [SPM-435](/shop/dj-live-sound/stagg-spm-435-tr-4-driver-sound-isolating-earphones-transparent/) block outside sound, which is useful on stage.' },
+    ],
+  },
+
+  titan: {
+    title: 'Titan Audio Leads: XLR, Jack, RCA & 3.5mm',
+    description: 'Shop Titan audio leads for microphones, guitars, mixers and cameras, from 0.5m to 30m. XLR, jack, RCA and 3.5mm. Genuine stock, AUD inc. GST.',
+    h1: 'Titan Audio Leads & Adaptor Cables',
+    intro: 'Connect microphones, instruments, mixers and players with Titan audio leads, sold in short patch lengths and long stage runs.',
+    sections: [
+      {
+        heading: 'Which audio leads do you need?',
+        paragraphs: [
+          'Look at the socket on each piece of gear, then match the plugs. Next, check whether both ends are balanced. Balanced leads use XLR or TRS plugs and reject noise over long runs. Unbalanced leads use TS or RCA plugs and are best kept short. Measure the route and add a little slack.',
+          'For a microphone, choose an XLR to XLR microphone cable such as the [3m Titan lead](/shop/cables-connectors/titan-mic-cable-xlr-male-to-female-3m/) or the [10m version](/shop/cables-connectors/titan-mic-cable-xlr-male-to-female-10m/). For a mixer to powered speakers, a [TRS to XLR male lead](/shop/cables-connectors/titan-balanced-1-4-stereo-jack-to-xlr-male-cable-3m/) is a common choice. Guitars need a TS lead, which is an unbalanced audio cable, so start with the [3m instrument lead](/shop/cables-connectors/titan-1-4-ts-male-to-male-guitar-instrument-cable-3m/).',
+        ],
+      },
+      {
+        heading: 'How do you connect a phone or laptop to a mixer?',
+        paragraphs: [
+          'Most headphone outputs use a small 3.5mm stereo socket, while mixers have separate left and right inputs. You need a Y lead that splits the stereo signal into two plugs. Pick RCA, 6.35mm jack or XLR ends to suit the mixer. Turn the player volume down before you plug in.',
+          'An RCA to 3.5 mm audio cable, like the [2m Y lead](/shop/cables-connectors/titan-stereo-3-5mm-male-to-2-rca-male-y-cable-2m/), suits home stereos and DJ mixers. The [dual jack version](/shop/cables-connectors/titan-stereo-mini-male-to-2-mono-1-4-male-y-cable-2m/) suits mixing desks. To join two small sockets, use a coiled [3.5mm audio cable](/shop/cables-connectors/titan-3-pole-trs-3-5mm-male-to-3-pole-trs-3-5mm-male-coiled-stereo-audio-cable/), also called an audio aux cable.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are long audio leads a problem?', a: 'Balanced leads work well over long distances, and the Titan XLR range reaches [30m](/shop/cables-connectors/titan-mic-cable-xlr-male-to-female-30m/). Keep guitar and RCA leads as short as you can.' },
+      { q: 'What is the difference between TRS and TRRS?', a: 'TRS has three contacts for stereo sound. TRRS has four, so it can also carry a microphone. Phones with a headphone socket usually use TRRS.' },
+      { q: 'Which lead connects a camera microphone to a phone?', a: 'Use a TRS to TRRS lead such as the [Titan SC7 style cable](/shop/cables-connectors/titan-sc7-for-rode-trs-to-trrs-microphone-cable-3-5mm-male-to-male-right-angle-patch-cable/).' },
+      { q: 'Can I use a jack to jack lead for speakers?', a: 'Only for powered speakers. An audio jack to audio jack cable made for signals is not built for the current between an amplifier and a passive speaker.' },
+    ],
+  },
+
+  apple: {
+    title: 'Apple MacBook Air, Pro & Studio Display',
+    description: 'Compare Apple MacBook Air, MacBook Pro and MacBook Neo laptops, plus the 27in Studio Display. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'Apple MacBook Air, MacBook Pro & Displays',
+    intro: 'Choose an Apple MacBook Air for light travel, a MacBook Pro for heavy edits, or a 5K Studio Display to work on at your desk.',
+    sections: [
+      {
+        heading: 'Is an Apple MacBook Air enough for editing?',
+        paragraphs: [
+          'For photos, short videos and everyday work, yes. The Air is light and silent because it has no fan. Long exports can slow down once it warms up, so people who edit all day should look at the Pro. Memory cannot be added later, so choose the amount you will need in a few years.',
+          'The [Apple MacBook Air 13-inch](/shop/computers/apple-macbook-air-13in-with-m5-chip-10c-cpu-8c-gpu-16gb-512gb-ssd-midnight/) is the easiest to carry. A [MacBook Air 15 inch](/shop/computers/apple-macbook-air-15in-with-m5-chip-10c-cpu-10c-gpu-16gb-512gb-ssd-midnight/) gives you more room for a timeline with the same M5 chip. The [MacBook Neo](/shop/computers/apple-macbook-neo-13in-with-a18-pro-6c-cpu-5c-gpu-8gb-256gb-ssd-indigo/) costs less and suits study, email and web work.',
+        ],
+      },
+      {
+        heading: 'When should you pay more for a MacBook Pro?',
+        paragraphs: [
+          'Pay more when time matters. A Pro has a fan, so it holds its speed through long renders, and it offers more memory and graphics power. It is the better choice for multi-camera 4K, large raw photo batches, 3D and colour work. If your current laptop rarely makes you wait, the Air is enough.',
+          'Start with the [14in M5](/shop/computers/apple-macbook-pro-14in-with-m5-10c-cpu-10c-gpu-16gb-1tb-ssd-space-black/). The [14in M5 Pro](/shop/computers/apple-macbook-pro-14in-with-m5-pro-15c-cpu-16c-gpu-24gb-1tb-ssd-space-black/) adds processor and graphics cores, and the [16in M5 Max](/shop/computers/apple-macbook-pro-16in-with-m5-max-18c-cpu-32c-gpu-36gb-2tb-ssd-space-black/) is for the heaviest projects. At a desk, pair any of these MacBooks with the [Studio Display](/shop/computers/apple-27in-5k-studio-display-standard-glass-tilt-adjustable-stand/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How much storage should an Apple MacBook Air have?', a: 'We suggest 512GB for general use and 1TB if you keep photos or video on it. You can also add an external drive for footage.' },
+      { q: 'What sets the MacBook Pro price?', a: 'Screen size, chip, memory and storage. Compare those four things in the product name before you compare prices.' },
+      { q: 'Which Mac laptop is best for a student?', a: 'The Neo covers essays and browsing. For film, music or design courses, the 13in Air with 16GB is a safer choice.' },
+      { q: 'Can I pay for a laptop in instalments?', a: 'Yes. Pay in 4 is interest-free and subject to eligibility checks. See [financing](/financing/).' },
+    ],
+  },
+
+  fujifilm: {
+    title: 'Fujifilm Camera & Lens Range: X & GFX',
+    description: 'Find a Fujifilm camera for travel, video or studio work, from the X100VI and X-T5 to GFX medium format, plus XF and GF lenses. AUD inc. GST.',
+    h1: 'Fujifilm Cameras & Lenses',
+    intro: 'Pick a Fujifilm camera from the compact X Series or the medium format GFX system, then add the lens that suits what you shoot.',
+    sections: [
+      {
+        heading: 'Which Fujifilm camera should you buy?',
+        paragraphs: [
+          'Start with size and how you like to work. A fixed lens camera is simple and easy to carry. An interchangeable lens body can grow with you. If you shoot a lot of video, look for good stabilisation and a comfortable grip. For large prints and studio work, a medium format sensor records more detail.',
+          'The [Fujifilm X100VI](/shop/photography/fujifilm-x100vi-mirrorless-camera/) has a fixed lens and suits street and travel. The [Fujifilm X-E5](/shop/photography/fujifilm-x-e5-mirrorless-camera/) has a similar shape but takes other lenses. Choose the [Fujifilm X-T5](/shop/photography/fujifilm-x-t5-mirrorless-camera-black/) for still photos with classic dials, or the smaller [Fujifilm X-T50](/shop/photography/fujifilm-x-t50-mirrorless-camera-body-only/). The [Fujifilm X-S20](/shop/photography/fujifilm-x-s20-body-only-black/) is a light choice for video, and the [Fujifilm X-H2S](/shop/photography/fujifilm-x-h2s/) is built for speed.',
+        ],
+      },
+      {
+        heading: 'Which Fujifilm lenses fit your body?',
+        paragraphs: [
+          'The letters tell you. XF and XC lenses fit X Series cameras, and GF lenses fit GFX cameras. They are different mounts, so you cannot swap them between the two systems. Start with one zoom that covers most days, then add a fast prime for low light or a long lens for sport and wildlife.',
+          'Among Fujifilm X mount lenses, the [XF 16-80mm](/shop/photography/fujifilm-xf-16-80mm-f-4-r-ois-wr-lens/) is a flexible first zoom and the [XF 33mm f/1.4](/shop/photography/fujifilm-xf-33mm-f-1-4-r-lm-wr-lens/) gives a natural view. On a Fujifilm GFX body such as the [GFX 100S II](/shop/photography/fujifilm-gfx-100s-ii-medium-format-mirrorless-camera/), the [GF 80mm f/1.7](/shop/photography/fujifilm-gf-80mm-f-1-7-r-wr-lens/) is a good length for portraits.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Fujifilm camera is best for a beginner?', a: 'The [X-M5](/shop/photography/fujifilm-x-m5-mirrorless-camera-with-xc-15-45mm-f-3-5-5-6-lens-silver/) with the 15-45mm lens is compact and ready to use from the box.' },
+      { q: 'Does body only include a lens?', a: 'No. You get the camera without a lens. Choose a kit if you do not own an X mount lens yet.' },
+      { q: 'Can you change the lens on the X100VI?', a: 'No. The lens is fixed. Look at the X-E5 if you want a similar style with lens choice.' },
+      { q: 'Does Fujifilm make a cinema camera?', a: 'Yes. The [GFX ETERNA 55](/shop/video/fujifilm-gfx-eterna-55-cinema-camera/) is a dedicated large-format cinema camera.' },
+    ],
+  },
+
+  guild: {
+    title: 'Guild Guitars: Acoustic, Bass & USA Made',
+    description: 'Shop Guild guitars, from travel and dreadnought acoustics to 12-string, baritone, Starfire bass and USA models. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Guild Guitars: Acoustics, Electrics & Basses',
+    intro: 'Compare Guild guitars by body shape and price, from a small travel model and everyday dreadnoughts to jumbos made in the USA.',
+    sections: [
+      {
+        heading: 'Which Guild guitars suit your playing?',
+        paragraphs: [
+          'Body shape changes both sound and comfort. A dreadnought is loud and full, which suits strumming and singing. An orchestra body is slimmer at the waist and more even, so it suits fingerpicking. A jumbo is the biggest and has strong bass. Smaller parlour and travel models are the easiest to hold.',
+          'In Guild model names, D means dreadnought, OM means orchestra and F means jumbo. Compare the [D-340](/shop/guitars-basses/guild-d-340-acoustic-guitar-natural/) with the [OM-340](/shop/guitars-basses/guild-om-340-acoustic-guitar-natural/), which cost the same. The [F-250E](/shop/guitars-basses/guild-f-250e-deluxe-jumbo-acoustic-guitar-antique-burst/) is a jumbo with a pickup. For trips, the mahogany [Guild travel guitar](/shop/guitars-basses/guild-travel-mh-mini-acoustic-guitar-w-bag-mahogany/) comes with a bag.',
+        ],
+      },
+      {
+        heading: 'Are USA-made Guild acoustic guitars worth the extra?',
+        paragraphs: [
+          'That depends on how much you play. The USA models cost several times more than the entry range, so they make sense for performers, recording players and people buying one guitar to keep. If you are still learning, a lower-priced model and regular setups will help you more than a bigger budget.',
+          'Guild USA guitars in our range start with the [D-20](/shop/guitars-basses/guild-usa-d-20-acoustic-guitar-mahogany/) in mahogany. The [F-40](/shop/guitars-basses/guild-usa-f-40-traditional-jumbo-acoustic-guitar-natural/) is a jumbo, and the [D-55E](/shop/guitars-basses/guild-usa-d-55e-acoustic-guitar-w-lr-baggs-pickup-natural/) adds an LR Baggs pickup for stage use. All are large purchases, so [ask us](/contact/) if you want to compare them first.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Guild guitars come in left-handed versions?', a: 'Yes. The [D-150L](/shop/guitars-basses/guild-d-150l-acoustic-guitar-natural-left-handed/) and [M-120L](/shop/guitars-basses/guild-m-120l-acoustic-guitar-left-handed-natural/) are left-handed.' },
+      { q: 'What does E or CE mean in the name?', a: 'E means the guitar has a pickup, so you can plug it in. C means a cutaway, which makes the high frets easier to reach.' },
+      { q: 'Is there a Guild Starfire bass?', a: 'Yes. The [Starfire Deluxe Bass](/shop/guitars-basses/guild-starfire-deluxe-bass-sweet-tea/) is available in two colours.' },
+      { q: 'Can I order Guild guitars Australia-wide?', a: 'Yes. We deliver across the country, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  kawai: {
+    title: 'Kawai Piano Range: Digital, Upright & Grand',
+    description: 'Find a Kawai piano for home, school or stage, from the ES120 digital to K Series uprights, GL grands and Shigeru Kawai. Genuine stock, AUD inc. GST.',
+    h1: 'Kawai Pianos: Digital, Upright & Grand',
+    intro: 'Choose a Kawai piano by space, budget and how you practise, with portable digitals, cabinet models, acoustic uprights and full-size grands.',
+    sections: [
+      {
+        heading: 'Which Kawai piano is right for your home?',
+        paragraphs: [
+          'Think about noise first. A digital piano has a volume control and a headphone socket, so you can play at any hour, and it never needs tuning. An acoustic piano has real strings and hammers, which many players prefer, but it is heavier, louder and needs a technician. Then measure your space and doorways.',
+          'The portable [ES120](/shop/keys-synths/kawai-es120b-digital-piano-black/) is the simplest start, and the ES120 Kawai [kit](/shop/keys-synths/kawai-es120sb-kit-digital-piano-set-inc-stand-pedal-black/) adds a stand and pedal. The [Kawai CX202](/shop/keys-synths/kawai-cx202-digital-piano-w-matching-bench-ebony-satin-cx202es/) is a cabinet model with a matching bench. For serious practice, the [Kawai CA901](/shop/keys-synths/kawai-ca901-mb-concert-artist-digital-piano-w-matching-bench-modern-black/) sits at the top of our Concert Artist range.',
+        ],
+      },
+      {
+        heading: 'Should you choose an upright or a grand?',
+        paragraphs: [
+          'An upright stands against a wall and costs less, so it suits most homes and teaching rooms. A grand needs far more floor space, and its lid spreads sound into the room. Longer strings give a fuller bass, which is why height matters in an upright and length matters in a grand.',
+          'The 122cm [Kawai K300](/shop/keys-synths/kawai-k300-jep-122cm-upright-piano-ebony-polish-k-300jep/) is a well-sized Kawai upright piano, and the [Kawai K500](/shop/keys-synths/kawai-k500-jep-130cm-upright-piano-ebony-polish-k-500jep/) is 130cm tall. The [GL10](/shop/keys-synths/kawai-gl10-153cm-grand-piano-polished-ebony-gl-10ep/) is a 153cm Kawai baby grand piano. A larger Kawai grand piano, such as the [GX3](/shop/keys-synths/kawai-gx3-188cm-grand-piano-polished-ebony/), suits bigger rooms.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Kawai piano need tuning?', a: 'Acoustic models do. Many technicians suggest once or twice a year. A Kawai digital piano does not need tuning.' },
+      { q: 'How is a grand piano delivered?', a: 'It needs planning. [Contact us](/contact/) before you order with your address, floor level and any stairs, so we can confirm access and cost.' },
+      { q: 'What is the Kawai VPC1?', a: 'The [VPC1](/shop/keys-synths/kawai-vpc1-virtual-piano-88-note-usb-midi-controller-keyboard/) is an 88-note controller for piano software. It has no sounds of its own, so you need a computer.' },
+      { q: 'What is Shigeru Kawai?', a: 'It is Kawai’s premium line of grand pianos, starting here with the [SK2L](/shop/keys-synths/kawai-shigeru-kawai-sk2l-grand-piano-ebony-polish/).' },
+    ],
+  },
+
+  peavey: {
+    title: 'Peavey Amp Range: Guitar, Bass & Keys',
+    description: 'Find a Peavey amp for guitar, bass, keys or pedal steel, from the Bandit and Classic to the 6505, plus Raptor guitars. Genuine stock, AUD inc. GST.',
+    h1: 'Peavey Amps, Cabinets & Guitars',
+    intro: 'Match a Peavey amp to your sound, whether you want warm tweed cleans, tight high gain or a simple combo for bass practice.',
+    sections: [
+      {
+        heading: 'Which Peavey amp should you choose?',
+        paragraphs: [
+          'Decide where you will play before you look at power. A small combo is plenty for a bedroom. A 1x12 combo covers most rehearsals and small gigs. Valve amps cost more and need new valves in time, but many players like how they respond. Solid-state amps need less care and weigh less for their power.',
+          'The [Peavey Bandit 1x12](/shop/amps-effects/peavey-bandit-1x12in-guitar-amp-combo/) is a practical solid-state combo. For vintage cleans, compare the [Classic 30](/shop/amps-effects/peavey-classic-30-1x12-guitar-amp-combo-tweed/) with the louder [Peavey Classic 50](/shop/amps-effects/peavey-classic-50-2x12in-guitar-amp-combo/). For metal, look at the [Peavey 6505 II](/shop/amps-effects/peavey-6505-ii-tube-head-guitar-amplifier/) or the [Peavey Invective 120](/shop/amps-effects/peavey-invective-120-guitar-amp-head/).',
+        ],
+      },
+      {
+        heading: 'Do you need a head or a combo?',
+        paragraphs: [
+          'A combo has the amp and speaker in one box, so it is quick to set up. A head is only the amplifier and must be connected to a speaker cabinet. Heads let you change cabinets and split the weight. Always match the impedance, shown in ohms, and use a proper speaker lead between the two.',
+          'The [Classic 20 MH](/shop/amps-effects/peavey-classic-20-mh-guitar-amp-head-tweed/) is a small tweed head, and the [6505 MH](/shop/amps-effects/peavey-6505mh-mini-20w-guitar-amp-head/) gives a similar size with more gain. Both pair well with a [1x12 cabinet](/shop/amps-effects/peavey-112-6-1x12in-greenback-guitar-cab/). If you searched for the Peavey Classic 20 mini head, the MH is the one you want.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Peavey amp for bass?', a: 'Yes. The [MAX 100](/shop/amps-effects/peavey-max-100-1x10in-bass-combo/) is a compact Peavey bass amp, and the [MAX 300](/shop/amps-effects/peavey-max-300-2x10in-bass-amp-combo/) is a 2x10 combo for bands.' },
+      { q: 'Which Peavey bass head is available?', a: 'The [F-1200B](/shop/amps-effects/peavey-super-festival-series-f-1200b-bass-amp-head/) from the Super Festival series, with a matching [6x10 cabinet](/shop/amps-effects/peavey-super-festival-series-6x10in-bass-cab/).' },
+      { q: 'Do you sell Peavey guitars?', a: 'Yes. The [Peavey Raptor Plus](/shop/guitars-basses/peavey-raptor-plus-sss-electric-guitar-sunburst/) is a starter electric with three single-coil pickups.' },
+      { q: 'Can I play Peavey Bandit 112 tones without the amp?', a: 'The [Bandit Supreme preamp pedal](/shop/amps-effects/peavey-bandit-supreme-teal-stripe-preamp-pedal/) is based on that amp family and fits on a pedalboard.' },
+    ],
+  },
+
+  suhr: {
+    title: 'Suhr Amps, Riot Pedals & Reactive Load',
+    description: 'Shop Suhr amps, speaker cabinets, Riot and Shiba pedals and the Reactive Load. Genuine Australian stock with local warranty and prices in AUD inc. GST.',
+    h1: 'Suhr Amps, Cabinets & Pedals',
+    intro: 'Explore Suhr amps from 15 to 100 watts, matching speaker cabinets, drive and delay pedals, and load boxes for quiet recording.',
+    sections: [
+      {
+        heading: 'Which Suhr amps suit home, studio or stage?',
+        paragraphs: [
+          'Lower power is easier to live with. A 15 to 20 watt valve head can still be loud, but it reaches its best tone at a level you can manage in a studio or small venue. Fifty to 100 watts stays cleaner on a big stage. Think about your loudest regular gig, not your biggest one.',
+          'The [Suhr Badger 18](/shop/amps-effects/suhr-badger-18w-guitar-amp-head-series-2/) and [Suhr Hombre](/shop/amps-effects/suhr-hombre-20w-tube-amp-head/) heads suit smaller rooms, and the Hombre also comes as a [1x12 combo](/shop/amps-effects/suhr-hombre-1x12in-20w-tube-amp-combo/). The [Suhr Bella](/shop/amps-effects/suhr-bella-22-44w-guitar-amp-head-black-tolex/) switches between 22 and 44 watts. For big stages, compare the [PT-100](/shop/amps-effects/suhr-pt-100-pete-thorn-100w-guitar-amplifier-head-pt100/) and [SL68](/shop/amps-effects/suhr-sl68-mk2-100w-handwired-guitar-amp-head/).',
+        ],
+      },
+      {
+        heading: 'Which Suhr guitar pedals should you start with?',
+        paragraphs: [
+          'Start with the sound you are missing. Overdrive adds light breakup and works well into a clean amp. Distortion is thicker and suits rock and heavy rhythm. A boost lifts solos without changing your tone much. Buy one drive first, learn its controls, and then decide whether you need a second.',
+          'The [Suhr Riot](/shop/amps-effects/suhr-riot-distortion/) is the distortion, with a [mini version](/shop/amps-effects/suhr-riot-mini-distortion-pedal/) for tight boards. The [Shiba Drive](/shop/amps-effects/suhr-shiba-drive-reloaded-overdrive-pedal/) is the overdrive, and the [Suhr Koko Boost](/shop/amps-effects/suhr-koko-boost-reloaded-pedal/) lifts leads. The [Suhr Eclipse](/shop/amps-effects/suhr-eclipse-dual-overdrive-distortion-pedal/) puts two channels in one box, and the [Suhr Discovery analog delay](/shop/amps-effects/suhr-discovery-analog-delay-pedal/) adds repeats.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can you record Suhr amps silently?', a: 'Yes, with a load box. The [Suhr Reactive Load box](/shop/amps-effects/suhr-reactive-load-load-box-di-for-guitar-amplifiers/) takes the place of the speaker and sends a signal to your interface.' },
+      { q: 'Can I run a valve amp without a speaker?', a: 'Not safely. A valve amp needs a speaker or a suitable load connected, or it can be damaged.' },
+      { q: 'What does the Reactive Load IR add?', a: 'The [IR version](/shop/amps-effects/suhr-reactive-load-ir-amp-load-box-w-impulse-responses/) has speaker cabinet simulations built in, so you can go straight to a mixer.' },
+      { q: 'Do you stock Suhr guitars?', a: 'Not in this range at the moment. [Contact us](/contact/) if you are looking for a certain model.' },
+    ],
+  },
+
+  celestron: {
+    title: 'Celestron Telescopes & Binoculars',
+    description: 'Compare Celestron telescopes and binoculars, from StarSense Explorer and NexStar SE to CPC and Origin. Genuine Australian stock, prices in AUD inc. GST.',
+    h1: 'Celestron Telescopes & Binoculars',
+    intro: 'See the Moon, planets and deep sky with Celestron telescopes, or pick binoculars for birds, travel and wide views of the stars.',
+    sections: [
+      {
+        heading: 'Which Celestron telescopes are best for beginners?',
+        paragraphs: [
+          'Choose one that helps you find things, because an empty patch of sky is why many people give up. Phone-guided models show you where to push the tube. Computerised models move by themselves. After that, look at aperture, the width of the main lens or mirror. More aperture shows fainter objects but adds size and weight.',
+          'Celestron StarSense Explorer telescopes use your phone to guide you, and the [130mm tabletop](/shop/outdoor-optics/celestron-starsense-explorer-130mm-tabletop-dobsonian-telescope/) is a compact start. The [Celestron NexStar 4SE](/shop/outdoor-optics/celestron-nexstar-4se-telescope/) finds objects for you once it is aligned. The [Celestron 8SE telescope](/shop/outdoor-optics/celestron-nexstar-8se-telescope/) gathers more light, and the [Celestron Evolution 8 telescope](/shop/outdoor-optics/celestron-nexstar-evolution-8-telescope/) is the next step up.',
+        ],
+      },
+      {
+        heading: 'What do the numbers on Celestron binoculars mean?',
+        paragraphs: [
+          'The first number is magnification and the second is the front lens width in millimetres. An 8x42 pair makes things look eight times closer. Lower magnification is steadier in the hand and shows a wider area. Bigger lenses gather more light at dusk, but they weigh more and tire your arms.',
+          'For birds and hiking, the [TrailSeeker ED 8x42](/shop/outdoor-optics/celestron-trailseeker-ed-8x42mm-roof-binoculars/) is easy to hold. Celestron SkyMaster binoculars are made for the night sky, such as the [20x80](/shop/outdoor-optics/celestron-skymaster-20x80mm-porro-binoculars/). The [25x100](/shop/outdoor-optics/celestron-skymaster-25x100mm-porro-binoculars/) is large enough that you should plan on a tripod.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is it safe to look at the Sun with Celestron telescopes?', a: 'Never without a certified solar filter fitted over the front. Looking at the Sun through a telescope or binoculars can blind you instantly.' },
+      { q: 'What is the Celestron Origin?', a: 'The [Origin Mark II](/shop/outdoor-optics/celestron-origin-mark-ii-intelligent-home-observatory/) is an all-in-one system for photographing the night sky. You view the images on a screen instead of through an eyepiece.' },
+      { q: 'Can I take photos through a telescope?', a: 'Yes. The Moon is easy with a phone holder. Long exposures of faint objects need a tracking mount such as the [CGEM II](/shop/outdoor-optics/celestron-cgem-ii-eq-mount-and-tripod/).' },
+      { q: 'Do you deliver Celestron telescopes Australia-wide?', a: 'Yes. Orders over $500 AUD ship free within the country. See [shipping](/shipping/).' },
+    ],
+  },
+
+  cordoba: {
+    title: 'Cordoba Guitars: Classical & Nylon String',
+    description: 'Shop Cordoba guitars in full and small sizes, from the C1M student classical to flamenco, Fusion and Stage models. Genuine stock, AUD inc. GST.',
+    h1: 'Cordoba Guitars: Classical, Flamenco & Stage',
+    intro: 'Find your nylon-string sound with Cordoba guitars, from small student classicals to flamenco models and slim electrics for the stage.',
+    sections: [
+      {
+        heading: 'Which Cordoba guitars suit a new player?',
+        paragraphs: [
+          'Size matters more than price for a beginner. A child needs a guitar they can reach around, so quarter, half and three-quarter sizes exist for a reason. Teenagers and adults usually take a full size. Nylon strings are softer on the fingers than steel, which makes the first few months easier.',
+          'The [Cordoba C1M](/shop/guitars-basses/cordoba-c1m-classical-guitar-matte-finish/) is the full-size starter, and it also comes in [3/4](/shop/guitars-basses/cordoba-c1m-3-4-size-classical-guitar-matte-finish/), [1/2](/shop/guitars-basses/cordoba-c1m-1-2-size-classical-guitar-matte-finish/) and [1/4](/shop/guitars-basses/cordoba-c1m-1-4-size-classical-guitar-matte-finish/) sizes. The Cordoba C5 classical guitar is a good next step, with a [cedar top](/shop/guitars-basses/cordoba-c5-cd-classical-guitar-cedar-top/) for warmth or a [spruce top](/shop/guitars-basses/cordoba-c5-sp-classical-guitar-spruce-top/) for a brighter sound.',
+        ],
+      },
+      {
+        heading: 'What changes on the more expensive models?',
+        paragraphs: [
+          'You get better timber, more solid wood and more handwork. A solid top vibrates more freely than a laminated one, and its sound tends to open up with playing. Some models also change the neck. Crossover guitars have a narrower neck, which feels familiar if you come from steel-string or electric.',
+          'The [Cordoba C9](/shop/guitars-basses/cordoba-c9-cd-all-solid-classical-guitar-cedar-mahogany/) is all solid. The [Cordoba C10](/shop/guitars-basses/cordoba-c10-crossover-classical-guitar-w-polyfoam-case/) crossover comes with a case. To plug in, compare the [Cordoba C5-CE](/shop/guitars-basses/cordoba-c5-ce-classical-guitar-w-cutaway-pickup/), the [Cordoba Fusion 12](/shop/guitars-basses/cordoba-fusion-12-rose-ii-classical-guitar-w-bag/) and the thin-bodied [Cordoba Stage guitar](/shop/guitars-basses/cordoba-stage-thinline-electric-classical-w-bag-traditional-cedar/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I put steel strings on Cordoba guitars?', a: 'No. A Cordoba nylon string guitar is not braced for steel strings, and the extra tension can damage it.' },
+      { q: 'Is there a left-handed Cordoba classical guitar?', a: 'Yes. The [C5 left-handed](/shop/guitars-basses/cordoba-c5-cd-left-handed-classical-guitar/) is one, and there is a version with a pickup.' },
+      { q: 'How is a flamenco guitar different?', a: 'It is usually lighter, with lower strings and a quick, percussive sound. The [F7](/shop/guitars-basses/cordoba-f7-flamenco-guitar-w-bag/) is the entry model here.' },
+      { q: 'Do these guitars come with a case?', a: 'Some include a bag or case. Look for “w/Bag” or “w/Case” in the product name.' },
+    ],
+  },
+
+  'k-and-m': {
+    title: 'K&M Mic Stand, Speaker & Instrument Stands',
+    description: 'Choose a K&M mic stand, speaker stand, music stand or holder for brass and woodwind. Genuine Australian stock with prices in AUD inc. GST.',
+    h1: 'K&M Mic Stands, Speaker & Instrument Stands',
+    intro: 'Support microphones, monitors and instruments safely, whether you need one K&M mic stand for vocals or holders for a whole horn section.',
+    sections: [
+      {
+        heading: 'Which K&M mic stand do you need?',
+        paragraphs: [
+          'Match the stand to the source. A straight stand with a round base takes up little floor space, so it suits singers on small stages. A tripod with a boom arm reaches over guitars, keyboards and drums. A low stand sits in front of kick drums and guitar amps. Heavy microphones need a heavier base.',
+          'The [260 straight stand](/shop/streaming-podcasting/k-and-m-260-straight-microphone-stand-black/) suits vocals, and the [26085](/shop/streaming-podcasting/k-and-m-26085-one-hand-adjustable-microphone-stand-with-cast-iron-base-1m-to-1-7/) adjusts with one hand. For a boom, look at the [252](/shop/streaming-podcasting/k-and-m-252-microphone-stand-with-boom-arm-black/) or the heavy-duty [210/2](/shop/music-audio/k-and-m-210-2-heavy-duty-microphone-boom-stand-black/). The low [259/1](/shop/streaming-podcasting/k-and-m-259-1-extra-low-microphone-stand-with-boom-arm-black/) is for amps and drums, and the [21021](/shop/streaming-podcasting/k-and-m-overhead-boom-mic-stand-black-km-21021/) is a tall K&M overhead mic stand.',
+        ],
+      },
+      {
+        heading: 'Which K&M stand fits your instrument?',
+        paragraphs: [
+          'Instrument stands are shaped for one family, so check the name before you order. The pegs and cradles are sized for the bell or body, and a loose fit can let the instrument fall. Folding models are better if you travel. Wider bases are steadier on busy stages and in school band rooms.',
+          'Brass players can choose a [trumpet stand](/shop/brass-woodwind/k-and-m-five-legged-trumpet-stand-km-15213/), [trombone stand](/shop/brass-woodwind/k-and-m-trombone-stand-km-14985/) or [K&M flugelhorn stand](/shop/brass-woodwind/k-and-m-flugelhorn-stand-km15240/). There is also an [alto and tenor sax stand](/shop/brass-woodwind/k-and-m-alto-tenor-sax-stand-km-14300/), a [clarinet stand](/shop/brass-woodwind/k-and-m-clarinet-stand-km-15228/) and a [flute stand](/shop/brass-woodwind/k-and-m-flute-stand-km-15232/). For sheet music, the [Baseline music stand](/shop/brass-woodwind/k-and-m-baseline-music-stand-black-km-100-1-black/) comes in several colours.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a K&M mic stand include a microphone clip?', a: 'Do not count on it. Most microphones come with their own clip or shock mount, so check yours, along with the thread size, before you order.' },
+      { q: 'What does K&M stand for?', a: 'König & Meyer, a German maker. You may see the same product listed as a K&M microphone stand or a Konig and Meyer microphone stand.' },
+      { q: 'Is there a K&M keyboard stand?', a: 'Yes. The [18990](/shop/keys-synths/k-and-m-keyboard-stand-black-km-18990/) is a black K&M keyboard stand, and the [14065 bench](/shop/keys-synths/k-and-m-keyboard-bench-black-km-14065/) goes with it.' },
+      { q: 'Which stand holds a PA speaker?', a: 'The [K&M 21435 speaker stand](/shop/music-audio/k-and-m-21435-adjustable-speaker-stand-black/) is adjustable. Check your speaker’s weight and pole socket first.' },
+      { q: 'Are K&M mic stands suitable for schools?', a: 'Yes. Choose models with few loose parts and a wide base. [Ask us](/contact/) for help with a larger order.' },
+    ],
+  },
+
+  moment: {
+    title: 'Moment Lens, Case & Filter Range for Phones',
+    description: 'Shop every Moment lens we stock, plus cases, phone cages, MagSafe mounts and variable ND filters. Genuine Australian stock, prices in AUD inc. GST.',
+    h1: 'Moment Lenses, Cases & Filters',
+    intro: 'Add a Moment lens to your phone for wider, closer or more cinematic shots, then steady it with a cage, tripod mount or filter.',
+    sections: [
+      {
+        heading: 'Which Moment lens should you buy first?',
+        paragraphs: [
+          'Think about the shot you cannot get now. A wide lens fits more into the frame in small rooms and landscapes. A tele lens brings faces and details closer. A macro lens focuses on tiny subjects from very near. An anamorphic lens gives video a wide cinema shape with streaky flares.',
+          'The [Wide 16mm](/shop/mobile/moment-t-series-lens-ii-wide-16mm-mobile-lens-ii/) is a useful all-rounder, and the [Tele 58mm](/shop/mobile/moment-t-series-lens-ii-tele-58mm-mobile-lens-ii/) suits portraits. For close-ups, pick the [Macro 10x](/shop/mobile/moment-t-series-macro-10x-lens-ii/) or the [75mm Macro](/shop/mobile/moment-t-series-75mm-macro-mobile-lens-ii/), which lets you stand further back. The [1.55x Anamorphic](/shop/mobile/moment-t-series-1-55x-anamorphic-lens/) is for filmmakers.',
+        ],
+      },
+      {
+        heading: 'How do Moment lenses attach to a phone?',
+        paragraphs: [
+          'The lens twists into a mount, and that mount is part of a compatible case, cage or universal clip. There are two families, called T-Series and M-Series, and their mounts are different. Choose one family and keep to it. Then check that the case is made for your exact phone model.',
+          'A Moment lens T Series setup can start with a [Moment camera case](/shop/mobile/moment-camera-case-with-magsafe-iphone-17-pro-tan/) for your iPhone. If there is no case for your phone, try the [universal lens mount](/shop/mobile/moment-t-series-universal-lens-mount/). The [Moment Mobile Filmmaker Cage](/shop/mobile/moment-mobile-filmmaker-cage-with-magsafe/) adds places for a light and microphone, and the [Moment SuperCage](/shop/mobile/moment-supercage-mobile-cage-with-integrated-usb-c-hub/) has a USB-C hub built in.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Moment lens for iPhone work with any case?', a: 'No. It needs a case or mount with the matching Moment fitting. A normal case will not hold it.' },
+      { q: 'Can I use an M-Series Moment lens on a T-Series mount?', a: 'No. The two mounts are different, so match the letter on the lens to the letter on the mount.' },
+      { q: 'Which Moment camera filters fit normal cameras?', a: 'The variable ND filters come in 67mm to 82mm threads for camera lenses, such as the [77mm 2-5 stop](/shop/mobile/moment-77mm-variable-nd-filter-2-5-stop/).' },
+      { q: 'Do I need a filter to film outdoors?', a: 'It helps. An ND filter cuts bright light so movement looks smoother. The [iPhone 17 Pro VND](/shop/mobile/moment-vnd-2-7-stop-quick-lock-filter-iphone-17-pro/) clips on quickly.' },
+      { q: 'Will a Moment iPhone lens fit an older phone?', a: 'Only if a matching case or mount exists. [Contact us](/contact/) with your phone model and we will check.' },
+    ],
+  },
+
+  msi: {
+    title: 'MSI Monitor Range: Gaming, Office & OLED',
+    description: 'Find an MSI monitor for gaming, office or travel, from 24in FHD to 49in curved QD-OLED. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'MSI Monitors for Gaming & Work',
+    intro: 'Pick an MSI monitor by size, sharpness and speed, with simple office screens, fast gaming panels and curved ultrawides.',
+    sections: [
+      {
+        heading: 'Which MSI monitor is right for you?',
+        paragraphs: [
+          'Begin with the main job. For documents and calls, a 24 or 27 inch office screen is enough. For games, refresh rate matters, as more hertz looks smoother if your computer can keep up. For photo and video work, choose higher resolution. Check that your graphics card supports the screen before you buy.',
+          'In MSI names, PRO models are for work, and MAG and MPG models are for gaming. The [PRO MP273Q](/shop/computers/msi-pro-mp273q-e7-27in-wqhd-hdr-ips-monitor/) is a sharp MSI 27 inch monitor for a desk. The [PRO MP273U](/shop/computers/msi-pro-mp273u-27in-uhd-60hz-ips-monitor/) is an MSI 4K monitor for finer text. For esports, the [MSI MAG 255XF](/shop/computers/msi-mag-255xf-24-5in-fhd-300hz-0-5ms-ips-gaming-monitor/) runs at 300Hz.',
+        ],
+      },
+      {
+        heading: 'Is a curved or OLED screen worth it?',
+        paragraphs: [
+          'A curve brings the edges of a wide screen closer to your eyes, so it helps most at 32 inches and above. OLED gives true blacks and very fast response, which looks great in games and films. It costs more, and still images left on for long periods can mark the panel over time.',
+          'For office work, the [MSI PRO MP341CQ](/shop/computers/msi-pro-mp341cq-34in-100hz-uwqhd-va-curved-business-monitor-black/) is an MSI 34 inch curved monitor with room for two documents. Gamers can compare the [MAG 321CQF](/shop/computers/msi-mag-321cqf-e18-31-5in-qhd-180hz-curved-gaming-monitor/) with the [MPG 321URX QD-OLED](/shop/computers/msi-mpg-321urx-qd-oled-32in-240hz-uhd-qd-oled-gaming-monitor/). The [49in MPG 491CQP](/shop/computers/msi-mpg-491cqp-qd-oled-49in-144hz-dqhd-curved-qd-oled-gaming-monitor/) is the widest here.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there an MSI portable monitor?', a: 'Yes. The [PRO MP165](/shop/computers/msi-pro-mp165-e6-15-6in-fhd-ips-portable-monitor/) is a 15.6 inch screen that fits in a laptop bag.' },
+      { q: 'Does an MSI curved monitor suit office work?', a: 'Yes. A wide curve can replace two screens. For design work with straight lines, many people prefer a flat panel.' },
+      { q: 'What refresh rate should an MSI gaming monitor have?', a: 'For most games, 144Hz to 180Hz is smooth. Go higher only for competitive play and a strong graphics card.' },
+      { q: 'Are MSI monitors covered by a local warranty?', a: 'Yes. We supply genuine Australian stock with an official local warranty. See [returns](/returns/) for more.' },
+    ],
+  },
+
+  aoc: {
+    title: 'AOC Monitor Range: Gaming, 4K & Curved',
+    description: 'Compare every AOC monitor we stock, from 22in office screens to OLED, Mini LED and 49in AGON gaming. Genuine Australian stock, AUD inc. GST.',
+    h1: 'AOC Monitors for Gaming & Office',
+    intro: 'Find an AOC monitor that fits your desk and budget, whether you want a plain second screen or a very fast gaming display.',
+    sections: [
+      {
+        heading: 'Which AOC monitor should you choose?',
+        paragraphs: [
+          'Choose the size first, then the resolution to match. Full HD looks fine at 24 inches but can seem soft at 27. QHD is a good middle point for a 27 inch screen. 4K is the sharpest and suits photo work and small text. Faster refresh rates matter for games and very little for email.',
+          'The [24B3HA3](/shop/computers/aoc-24b3ha3-23-8in-fhd-120hz-1ms-ips-monitor/) is a simple AOC 24 inch monitor for work or study. The [Q27B36X](/shop/computers/aoc-q27b36x-27in-2k-144hz-1ms-ips-monitor/) is an AOC 27 inch monitor with QHD detail. If you want an AOC 4K monitor for the office, look at the [U27B35](/shop/computers/aoc-u27b35-27in-4k-uhd-60hz-4ms-ips-business-monitor/).',
+        ],
+      },
+      {
+        heading: 'What makes a good AOC gaming monitor?',
+        paragraphs: [
+          'Look for a high refresh rate, a quick response time and adaptive sync, which stops the picture tearing. Then be honest about your computer. A mid-range graphics card runs QHD games well at 144Hz to 180Hz. Running 4K at high speed needs a much stronger card. Panel type changes contrast and viewing angles too.',
+          'The [Q27G40E](/shop/computers/aoc-q27g40e-27in-qhd-180hz-0-5ms-ips-gaming-monitor/) is a value QHD choice. The [AOC Q27G40XMN](/shop/computers/aoc-q27g40xmn-27in-2k-mini-led-qhd-180hz-1ms-fast-va-gaming-monitor/) uses a Mini LED backlight for brighter highlights. The [Q27G4ZD](/shop/computers/aoc-q27g4zd-26-5in-2k-oled-280hz-0-03ms-gaming-monitor/) is an AOC OLED monitor, and the [AOC U27G4](/shop/computers/aoc-u27g4-27in-uhd-160h-0-5ms-fhd-320hz-0-3ms-dual-refresh-rate-gaming-monitor/) switches between 4K and faster Full HD.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there an AOC portable monitor?', a: 'Yes. The [16T20](/shop/computers/aoc-16t20-15-6in-fhd-60hz-20ms-ips-monitor/) is a 15.6 inch second screen for a laptop.' },
+      { q: 'Which AOC curved monitor is best for multitasking?', a: 'A 34 inch ultrawide such as the [CU34B3E](/shop/computers/aoc-cu34b3e-34in-3k-wqhd-120hz-1ms-adaptive-sync-curved-va-monitor/) fits two windows side by side.' },
+      { q: 'Can I use an AOC monitor with a Mac?', a: 'Yes, if the ports match. Check the inputs on the screen, as you may need a USB-C adaptor.' },
+      { q: 'Are AOC monitors good for photo editing?', a: 'An IPS model with QHD or 4K resolution is a sensible start. Calibrate the screen if colour accuracy matters.' },
+    ],
+  },
+
+  benq: {
+    title: 'BenQ Monitor Range: Design, Mac & Gaming',
+    description: 'Choose a BenQ monitor for design, photo, Mac or esports, plus 65in to 86in touch displays. Genuine Australian stock, local warranty, AUD inc. GST.',
+    h1: 'BenQ Monitors for Design, Mac & Gaming',
+    intro: 'Choose a BenQ monitor made for your work, with separate ranges for designers, photographers, Mac users and competitive players.',
+    sections: [
+      {
+        heading: 'Which BenQ monitor suits creative work?',
+        paragraphs: [
+          'BenQ splits its creative screens by job. PD models are for design, with modes for graphics and video. SW models are for photographers who print and need to match colour closely. MA models are made to sit beside a MacBook with a similar look. Pick the group first, then the size and resolution.',
+          'For design, the [PD2706U](/shop/computers/benq-pd2706u-designvue-27in-4k-monitor/) is a BenQ 27 inch monitor with 4K detail, and the [BenQ PD3225U](/shop/computers/benq-pd3225u-31-5in-4k-ips-designer-monitor/) gives you a larger canvas. Photographers can compare the [SW242Q](/shop/computers/benq-sw242q-24in-2k-qhd-60hz-5ms-ips-adobergb-photography-monitor-with-usb-c/) and [SW272U](/shop/computers/benq-sw272u-27in-4k-ips-professional-photovue-monitor/). If you want a BenQ Mac monitor, the [BenQ MA320U](/shop/computers/benq-ma320u-32in-4k-uhd-60hz-5ms-led-mac-monitor-with-type-c-90w/) charges a laptop at up to 90W over USB-C.',
+        ],
+      },
+      {
+        heading: 'Should gamers pick ZOWIE or MOBIUZ?',
+        paragraphs: [
+          'They aim at different players. ZOWIE screens are for competitive shooters, so they put speed and clear motion ahead of colour. MOBIUZ screens suit people who play many types of games and want a richer picture. If you also edit photos or watch films on the same screen, MOBIUZ is the better fit.',
+          'In the BenQ ZOWIE range, the [XL2546X](/shop/computers/benq-zowie-xl2546x-24-1in-fhd-280hz-dyac2-fast-tn-gaming-monitor-for-esports/) runs at 280Hz and the [XL2586X](/shop/computers/benq-zowie-xl2586x-24-1in-fhd-600hz-dyac-fast-tn-gaming-monitor-for-esports/) at 600Hz. In BenQ MOBIUZ, the [EX271Q](/shop/computers/benq-mobiuz-ex271q-27in-2k-180hz-1ms-ips-gaming-monitor/) is a balanced QHD model, and the [EX321UX](/shop/computers/benq-mobiuz-ex321ux-32in-4k-mini-led-144hz-1ms-ips-gaming-monitor/) is a BenQ 4K monitor with Mini LED.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do I need to calibrate a BenQ monitor?', a: 'Many creative models are checked at the factory. If you print or grade for clients, calibrate every month or so, because all screens drift.' },
+      { q: 'Which BenQ gaming monitor is the lowest price?', a: 'The [EX251](/shop/computers/benq-mobiuz-ex251-24-5in-fhd-220hz-1ms-ips-gaming-monitor/) is the starting point, with a 220Hz Full HD panel.' },
+      { q: 'What is the BenQ piano light?', a: 'The [PianoLight](/shop/keys-synths/benq-pianolight/) is a lamp designed to light the keys and sheet music evenly.' },
+      { q: 'Do BenQ monitors come in classroom sizes?', a: 'Yes. [Board Pro touch displays](/shop/computers/benq-rm6504-rm04-65in-4k-uhd-450-nits-android-board-pro/) run from 65 to 86 inches. [Contact us](/contact/) about delivery and mounting.' },
+    ],
+  },
+
+  gator: {
+    title: 'Gator Case Range: Guitar, DJ & Pedalboard',
+    description: 'Find a Gator case for guitars, DJ controllers or pedalboards, plus studio racks, desks and monitor stands. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Gator Cases, Pedalboards & Studio Furniture',
+    intro: 'Protect your gear with a Gator case or padded bag, then set up your pedals, racks and studio desk around it.',
+    sections: [
+      {
+        heading: 'Which Gator case protects a guitar best?',
+        paragraphs: [
+          'It depends on how the guitar travels. A gig bag is light and fine for lessons and car trips where you carry it yourself. A moulded or wood case protects against knocks in a van. For flights, choose a stronger case with locking latches. Always match the case to the body shape, not only the brand.',
+          'For short trips, a [Gator gig bag](/shop/guitars-basses/gator-gbe-mini-acou-economy-guitar-gig-bag/) covers mini acoustics. The [GC-DREAD](/shop/guitars-basses/gator-gc-dread-deluxe-molded-acoustic-guitar-case/) is a moulded Gator acoustic guitar case for dreadnoughts. For nylon strings, there is a Gator case classical guitar players can choose in [wood](/shop/guitars-basses/gator-gw-classic-deluxe-wood-classical-guitar-case/) or [moulded plastic](/shop/guitars-basses/gator-gc-classic-deluxe-moulded-classical-guitar-case/). The [ATA dreadnought case](/shop/guitars-basses/gator-gtsa-gtrdread-ata-dreadnaught-guitar-case-w-tsa-latches/) has TSA latches.',
+        ],
+      },
+      {
+        heading: 'Which size do you need for DJ gear or pedals?',
+        paragraphs: [
+          'Measure the widest, deepest and tallest points, including knobs and plugs, and compare them with the inside size of the case. Names such as small, medium and large differ between makers. A snug fit is good, because gear that slides around gets damaged. Leave room for cables and a power supply if you carry them.',
+          'DJ controller cases run from [small](/shop/dj-live-sound/gator-g-ctrl-dj-sm-control-series-dj-case-for-small-dj-controllers/) to [extra large](/shop/dj-live-sound/gator-g-ctrl-dj-xl-control-series-dj-case-for-x-large-dj-controllers/). If you searched for a Gator case pedal board set, the [Vertex Travel Lite](/shop/amps-effects/gator-vertex-travel-lite-17in-x-10in-pedalboard-with-gig-bag/) and [Vertex Tour Elite](/shop/amps-effects/gator-vertex-tour-elite-31in-x-13in-pedalboard-and-riser-with-gig-bag/) both come with a gig bag. Helix owners can use the [wheeled road case](/shop/cases-bags/gator-gtourhelixfloor-road-case-w-wheels/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I check in a guitar with a Gator case?', a: 'Choose a flight-style case, loosen the strings slightly and pad the headstock. Ask your airline about size limits first.' },
+      { q: 'Do Gator guitar cases fit small guitars?', a: 'Some do. There is a case for the [Taylor GS Mini](/shop/guitars-basses/gator-gc-gsmini-guitar-case-to-suit-taylor-gs-mini/) and one for [3/4 size acoustics](/shop/guitars-basses/gator-gwe-acou-3-4-3-4-size-acoustic-guitar-case/).' },
+      { q: 'Does Gator make studio furniture?', a: 'Yes. As well as Gator bags and cases, there are [studio desks](/shop/music-audio/gator-elite-series-furniture-studio-desk-brown/), [racks](/shop/music-audio/gator-frameworks-12u-studio-rack-black/) and [monitor stands](/shop/music-audio/gator-desktop-studio-monitor-stand-pair-gfwspkstmndsk/).' },
+      { q: 'Where can I buy Gator cases in Australia?', a: 'You can order Gator cases Australia-wide here. See [shipping](/shipping/) for costs and delivery areas.' },
+    ],
+  },
+
+  kupo: {
+    title: 'Kupo C Stand, Grip & Lighting Support',
+    description: 'Shop the Kupo C stand range, grip heads, flags, apple boxes, boom arms and heavy-duty stands. Genuine Australian stock, prices in AUD inc. GST.',
+    h1: 'Kupo C Stands, Grip Heads & Flags',
+    intro: 'Rig lights and flags safely with a Kupo C stand, then add the heads, clamps, boxes and carts that keep a set moving.',
+    sections: [
+      {
+        heading: 'Which Kupo C stand should you buy?',
+        paragraphs: [
+          'There are two choices: height and base. A 40 inch stand is the standard on most sets because it goes high enough for key lights and flags. A 30 inch stand fits in tighter rooms and low angles. A sliding leg helps on stairs and uneven ground, while a quick-release base packs flatter in a van.',
+          'The [CL-40MK kit](/shop/lighting-studio/kupo-cl-40mk-40in-master-c-stand-with-sliding-leg-kit-and-2-5in-grip-head-3-13m/) is a Kupo Master C stand with a sliding leg, and it includes a grip head. The [40 inch quick-release model](/shop/lighting-studio/kupo-40-inch-master-c-stand-with-quick-release-base-black/) is easier to pack. For lower setups, choose the [30 inch kit](/shop/lighting-studio/kupo-cl-30mk-30in-silver-c-stand-kit-with-sliding-leg-and-quick-release-includin/).',
+        ],
+      },
+      {
+        heading: 'What else do you need to rig safely?',
+        paragraphs: [
+          'Put the tallest leg under the load and hang a sandbag on it. Tighten the grip head so that the weight pulls it tighter, not looser. Keep arms above eye level or mark the ends with tape. Outdoors, wind turns a flag into a sail, so use heavier stands and more people.',
+          'Add a spare [Kupo grip head](/shop/lighting-studio/kupo-kcp-200b-2-1-2in-grip-head-with-big-handle-black-powder-coated-finish/), or use a [Kupo Convi clamp](/shop/lighting-studio/kupo-kcp-710b-convi-clamp-with-adjustable-handle-black-finish/) to fix gear to a pipe. A [Kupo flag kit](/shop/lighting-studio/kupo-kt-1824k-18in-x-24in-open-end-flag-kit/) shapes light, and a [Kupo butterfly frame](/shop/lighting-studio/kupo-kh-12-3-6-x-3-6m-butterfly-frame/) holds larger fabric. For heavier fixtures, look at the [Combo HD stand](/shop/lighting-studio/kupo-226m-340cm-master-combo-hd-stand-silver/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Kupo C stand come with an arm?', a: 'Kits do, and stand-only models do not. Read the product name, as kits mention the grip head.' },
+      { q: 'What is a Kupo apple box used for?', a: 'It raises people, props and stands. The [4-in-1 nesting set](/shop/lighting-studio/kupo-4-in-1-nesting-apple-box-set/) gives you four heights that store inside each other.' },
+      { q: 'Which Kupo boom arm holds a light overhead?', a: 'The [junior boom arm](/shop/lighting-studio/kupo-kcp-648-junior-boom-arm/) is the stronger choice. The [handheld boom](/shop/lighting-studio/kupo-aluminum-baby-handheld-boom-arm-3-8-to-10-black/) is for small lights. A Kupo junior boom arm needs a heavy stand and a counterweight.' },
+      { q: 'Can I roll a stand around the studio?', a: 'Yes. The [Kupo roller stand](/shop/lighting-studio/kupo-320m-baby-roller-stand-2-7m/) has wheels. Lower the load before you move it and lock the wheels afterwards.' },
+    ],
+  },
+
+  'line-6': {
+    title: 'Line 6 Helix Pedal, POD, HX & Amp Range',
+    description: 'Pick a Line 6 Helix pedal, HX Stomp, POD Go or Catalyst amp, plus Powercab speakers and bags. Genuine Australian stock, prices in AUD inc. GST.',
+    h1: 'Line 6 Helix Pedals, HX, POD & Catalyst',
+    intro: 'Build your whole guitar sound around a Line 6 Helix pedal, or add a small HX or POD unit to the amp and pedals you already own.',
+    sections: [
+      {
+        heading: 'Which Line 6 Helix pedal should you choose?',
+        paragraphs: [
+          'Count the footswitches you need and decide what the unit will replace. If it will be your whole rig, choose a full floor unit with plenty of switches and connections. If it will sit beside your favourite pedals, a compact model is easier to fit. Smaller units run fewer sounds at the same time.',
+          'The [Line 6 Helix floorboard](/shop/amps-effects/line-6-helix-floorboard-effects-unit/) is the full-size choice, and the [Helix LT](/shop/amps-effects/line-6-helix-lt-streamlined-hx-guitar-effects-processor/) is a simpler version for less. The [Line 6 HX Stomp](/shop/amps-effects/line-6-hx-stomp-multi-effects-processor/) fits on a pedalboard, while the [Line 6 HX Stomp XL](/shop/amps-effects/line-6-hx-stomp-xl-multi-effects-processor/) adds more switches. The newer [Line 6 Helix Stadium Floor](/shop/amps-effects/line-6-helix-stadium-floor-effects-unit/) sits above them.',
+        ],
+      },
+      {
+        heading: 'Is a POD or a Line 6 amp better for home practice?',
+        paragraphs: [
+          'A modelling amp is the simplest option, because you plug in and play. A POD is smaller and works well with headphones, but you need headphones, powered speakers or an amp to hear it. Both let you try many amp sounds at low volume. Choose the POD if you travel or record often.',
+          'The [Line 6 POD Express](/shop/amps-effects/line-6-pod-express-guitar-multi-effects-pedal/) is the smallest, and the [POD Go](/shop/amps-effects/line-6-pod-go-multi-effects-amp-modeller/) is a full floor unit. For a Line 6 amp, begin with the [Spider V 20](/shop/amps-effects/line-6-spider-v-20-mkii-1x8in-guitar-amp/) at home. The [Catalyst CX 100](/shop/amps-effects/line-6-catalyst-cx-100-guitar-amp/) is louder and suits rehearsals.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can a Line 6 Helix pedal replace my amp?', a: 'Yes, if you send it to a PA, an interface or a powered cabinet such as the [Powercab 112](/shop/amps-effects/line-6-powercab-112-1x12-active-speaker-system/).' },
+      { q: 'Does the Line 6 DL4 come in a new version?', a: 'Yes. The [DL4 MkII](/shop/amps-effects/line-6-dl4-mkii-delay-modeler-pedal/) is the current delay and looper pedal.' },
+      { q: 'Which bag fits my unit?', a: 'Match the name. There is a [Helix backpack](/shop/amps-effects/line-6-helix-backpack-bag-for-helix-floorboard/), a [Line 6 Helix Stadium backpack](/shop/amps-effects/line-6-helix-stadium-backpack/) and a [POD Go bag](/shop/amps-effects/line-6-pod-go-carry-bag/).' },
+      { q: 'Is there a cover for the Line 6 Catalyst 100?', a: 'Yes. The [Catalyst 100 cover](/shop/amps-effects/line-6-catalyst-100-amp-cover/) is made for that amp. Check with us if yours is the newer CX model.' },
+      { q: 'Does the Line 6 Helix work for bass?', a: 'Yes. It includes bass sounds. The [POD Express Bass](/shop/amps-effects/line-6-pod-express-bass-multi-effects-pedal/) is a smaller option.' },
+    ],
+  },
+
+  maton: {
+    title: 'Maton Guitars: Mini, 808, Messiah & More',
+    description: 'Shop Maton guitars made in Melbourne, including the Mini, SRS Road Series, Troubadour, 808 and Messiah. Genuine stock, local warranty, AUD inc. GST.',
+    h1: 'Maton Guitars: Acoustic & Acoustic Electric',
+    intro: 'Compare Maton guitars built in Melbourne, from the small Mini to stage-ready 808 models and the top-level Messiah.',
+    sections: [
+      {
+        heading: 'Which Maton guitars should you compare first?',
+        paragraphs: [
+          'Start with body size, because it changes how the guitar feels as well as how it sounds. The Mini is small and easy to travel with. The 808 shape is compact and balanced, so it suits fingerpicking and singing. Dreadnoughts are bigger and louder for strumming. If you perform, choose one with a pickup.',
+          'The [EM-6](/shop/guitars-basses/maton-em-6-mini-acoustic-electric-guitar-w-case-natural-satin/) is the classic Mini Maton with a pickup. The [Maton SRS70C](/shop/guitars-basses/maton-srs70c-road-series-acoustic-electric-guitar-w-case-natural-satin/) is a dreadnought with a cutaway for gigs, and the [SRS808](/shop/guitars-basses/maton-srs808-road-series-acoustic-electric-guitar-w-case-natural-satin/) is the smaller body in the same series. For an unplugged Maton acoustic guitar, see the [Maton S70](/shop/guitars-basses/maton-s70-acoustic-guitar-w-case-natural/).',
+        ],
+      },
+      {
+        heading: 'What do you get as the price goes up?',
+        paragraphs: [
+          'Higher models use more select timbers, more detail and often a gloss finish. The change in sound is real but gradual, so play what you can before spending more. A working musician may prefer a satin Road Series guitar for the stage. A player buying one guitar for life may want to look higher.',
+          'The [Maton Troubadour](/shop/guitars-basses/maton-troubadour-traditional-acoustic-guitar/) is made in three body shapes. The [Maton EBG808 Nashville](/shop/guitars-basses/maton-ebg808-nashville-acoustic-electric-guitar-vintage-amber-satin/) and the [Tommy Emmanuel model](/shop/guitars-basses/maton-ebg808te-tommy-emmanuel-acoustic-electric-guitar-w-case-natural-satin/) both have pickups for stage use. At the top, the [Maton Messiah](/shop/guitars-basses/maton-em100c-messiah-acoustic-electric-guitar-w-case-natural-gloss/) comes in dreadnought and 808 shapes.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Maton guitars made in Australia?', a: 'Yes. Maton builds guitars in Melbourne and has done so since 1946.' },
+      { q: 'Is there a Maton 12 string?', a: 'Yes. The [EM-12 Mini](/shop/guitars-basses/maton-em-12-mini-maton-12-string-acoustic-guitar/) is the small one, and the [SRS70C-12](/shop/guitars-basses/maton-srs70c-12-road-series-acoustic-electric-guitar-w-case-natural-satin/) is full size.' },
+      { q: 'Do they come with a Maton guitar case?', a: 'Most do. Look for “w/Case” in the name. A [Mini case](/shop/guitars-basses/maton-mini-guitar-case/) is also sold separately.' },
+      { q: 'Can left-handed players buy Maton guitars?', a: 'Yes. The [SRS60C](/shop/guitars-basses/maton-srs60c-lh-road-series-acoustic-electric-guitar-w-case-natural-satin-left-h/) and [EBW808](/shop/guitars-basses/maton-ebw808-lh-acoustic-electric-guitar-w-case-blackwood-left-handed/) have left-handed versions.' },
+      { q: 'Do you deliver Maton guitars Australia-wide?', a: 'Yes. Orders over $500 AUD ship free within the country. See [shipping](/shipping/).' },
+    ],
+  },
+
+  neumann: {
+    title: 'Neumann Microphone, Monitor & Headphones',
+    description: 'Find a Neumann microphone for studio or stage, from the TLM 102 and TLM 103 to the U87 Ai, plus KH monitors and headphones. AUD inc. GST.',
+    h1: 'Neumann Microphones, Monitors & Headphones',
+    intro: 'Record voices and instruments with a Neumann microphone, then hear every detail through matching KH monitors or NDH headphones.',
+    sections: [
+      {
+        heading: 'Which Neumann microphone should you choose?',
+        paragraphs: [
+          'Think about what you record most and how good your room is. A large-diaphragm model flatters voices and is the usual first choice. A small-diaphragm model captures acoustic guitars, cymbals and pianos with more precise detail. Studio condensers also pick up your room, so treat echoes before you spend more on the microphone.',
+          'The [Neumann mic TLM 102](/shop/music-audio/neumann-tlm102-studio-condenser-mic-nickel/) is the starting point for vocals. The [Neumann TLM 103](/shop/music-audio/neumann-tlm103-studio-condenser-mic-nickel/) is a step up for voice-over and singing. The [Neumann U87 Ai](/shop/music-audio/neumann-u87ai-nickel-condenser-microphone-studio-set-includes-suspension-mount/) adds three pickup patterns, so it can handle more jobs. For acoustic instruments, look at the [Neumann KM 184 mic](/shop/music-audio/neumann-km184-small-diaphragm-condenser-microphone/).',
+        ],
+      },
+      {
+        heading: 'Can you use Neumann microphones on stage?',
+        paragraphs: [
+          'Yes, if you choose a stage model. The KMS series is made to be held by hand and to reject other sounds around the singer. Studio models such as the TLM and U series are not suited to loud stages, because they pick up drums and monitors and are more easily damaged.',
+          'The [KMS 104](/shop/music-audio/neumann-kms104bk-stage-condenser-microphone-black/) has a cardioid pattern, which is forgiving if you move around. The [Neumann KMS 105 microphone](/shop/music-audio/neumann-kms105bk-stage-condenser-microphone-black/) has a tighter supercardioid pattern, which helps when stage monitors are loud. Both need 48V phantom power from the mixer.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Neumann microphone need phantom power?', a: 'Most do. TLM, KM, KMS and U87 Ai models use 48V from your interface or mixer. Valve models have their own power supply.' },
+      { q: 'Which Neumann monitors suit a small room?', a: 'The [KH 80 DSP](/shop/music-audio/neumann-kh80-dsp-4in-active-studio-monitors-single/) is compact. The [Neumann KH 150](/shop/music-audio/neumann-kh150-6-5in-2-way-dsp-powered-nearfield-monitor-white-single/) is larger. Both are sold singly, so order two for stereo.' },
+      { q: 'Are Neumann headphones open or closed?', a: 'Both exist. The [NDH 20](/shop/music-audio/neumann-ndh20-black-edition-closed-back-studio-headphones/) is closed for recording, and the [NDH 30](/shop/music-audio/neumann-ndh30-studio-headphones/) is open for mixing.' },
+      { q: 'Is there a Neumann audio interface?', a: 'Yes. The [MT 48](/shop/music-audio/neumann-mt48-audio-interface/) connects microphones and monitors to your computer.' },
+      { q: 'What is the difference between a mono set and a studio set?', a: 'The set decides which mount or box you get, not the sound. Read the product name, and [ask us](/contact/) if it is unclear.' },
+    ],
+  },
 };

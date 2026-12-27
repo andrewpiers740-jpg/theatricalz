@@ -27,6 +27,7 @@ import AddressFields from '@/components/AddressFields';
 import { DEFAULT_COUNTRY } from '@/config/countries';
 import PaymentMethodPicker from '@/components/PaymentMethodPicker';
 import Honeypot from '@/components/Honeypot';
+import { freightFor } from '@/lib/freight';
 import { PAY_IN_FOUR, payInFourPlan } from '@/lib/payInFour';
 import { getToken, getNetwork } from '@/config/wallets';
 
@@ -72,9 +73,10 @@ export default function CartDrawer() {
   const cryptoNetwork = isCrypto && pay.token ? getNetwork(pay.token, pay.network) : null;
   const discountRate = isCrypto ? SHOP.cryptoDiscount : 0;
   const discountAmount = isCrypto ? (subtotal * discountRate) / 100 : 0;
-  const finalTotal = subtotal - discountAmount;
+  const freight = freightFor(subtotal, formData.country); // null overseas: confirmed before payment
+  const finalTotal = subtotal - discountAmount + (freight || 0);
   const isPayInFour = pay.type === PAY_IN_FOUR;
-  const payInFour = payInFourPlan(cartItems);
+  const payInFour = payInFourPlan(cartItems, freight || 0);
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -125,6 +127,7 @@ export default function CartDrawer() {
       items: cartItems,
       subtotal,
       discountAmount,
+      freight,
       total: finalTotal,
       totalFormatted: money(finalTotal),
       paymentMethod,
@@ -505,7 +508,7 @@ customer: customerPayload,
                 <div className="flex justify-between">
                   <span>StarTrack Express Freight</span>
                   <span className="text-white font-mono">
-                    {freeShippingMet ? <span className="text-emerald-400 font-bold">FREE</span> : `$${SHOP.shippingFee}.00 AUD`}
+                    {freight === null ? 'Confirmed before you pay' : freight ? `${money(freight)} AUD` : <span className="text-emerald-400 font-bold">FREE</span>}
                   </span>
                 </div>
                 <div className="flex justify-between text-amber-400">
@@ -514,12 +517,12 @@ customer: customerPayload,
                     Crypto Payment (10% Discount)
                   </span>
                   <span className="font-mono font-semibold">
-                    Pay {money(subtotal * 0.9)}
+                    Pay {money(subtotal * 0.9 + (freight || 0))}
                   </span>
                 </div>
                 <div className="pt-2 border-t border-slate-800 flex justify-between text-base font-bold text-white">
                   <span>Total Payable</span>
-                  <span className="text-amber-400 font-mono text-lg">{money(subtotal)} AUD</span>
+                  <span className="text-amber-400 font-mono text-lg">{money(subtotal + (freight || 0))} AUD</span>
                 </div>
               </div>
 

@@ -4,6 +4,7 @@ import { useEffect } from 'react';
 import { CRYPTO_TOKENS, WALLETS, getNetworks } from '@/config/wallets';
 import { SHOP } from '@/config/site';
 import { money } from '@/lib/order';
+import { freightFor } from '@/lib/freight';
 import { PAY_IN_FOUR, payInFourPlan } from '@/lib/payInFour';
 import PayInFourSchedule from '@/components/PayInFourSchedule';
 
@@ -19,7 +20,7 @@ export default function PaymentMethodPicker({ pay, onChange, onReady, selectClas
     if (!isAU && pay.type === 'payid') onChange({ type: 'bank-transfer', token: '', network: '' });
   }, [isAU, pay.type]); // eslint-disable-line react-hooks/exhaustive-deps
   // Pay in 4 needs an Australian address and at least one product from $400.
-  const plan = isAU ? payInFourPlan(items) : null;
+  const plan = isAU ? payInFourPlan(items, freightFor(items.reduce((s, i) => s + i.price * i.quantity, 0), country)) : null;
   const isPayInFour = pay.type === PAY_IN_FOUR && !!plan;
   useEffect(() => {
     if (!plan && pay.type === PAY_IN_FOUR) onChange({ type: 'bank-transfer', token: '', network: '' });

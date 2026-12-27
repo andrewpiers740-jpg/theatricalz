@@ -186,6 +186,11 @@ export default function AdminOrderDetailPage({ params }) {
             {order.discountAmount > 0 && (
               <div className="text-amber-400">Discount: <strong className="font-mono">-{money(order.discountAmount)}</strong></div>
             )}
+            {order.freight === null ? (
+              <div className="text-amber-400">Freight: overseas, confirm cost with customer (not in total)</div>
+            ) : order.freight > 0 ? (
+              <div>Freight: <strong className="text-white font-mono">{money(order.freight)}</strong></div>
+            ) : null}
             <div className="text-base font-bold text-white pt-1">
               Total: <span className="text-amber-400 font-mono text-xl">{money(order.total)} AUD</span>
             </div>

@@ -35,6 +35,13 @@ const payInFourField = (order, marginBottom = 12) =>
     ? field('Pay in 4 Schedule', order.payInFour.payments.map((p, i) => `${PAY_IN_FOUR_DUE[i]}: <strong>${money(p)}</strong>`).join('<br>'), marginBottom)
     : '';
 
+// Orders placed before freight was recorded have no freight value, so they show nothing.
+const freightField = (order, marginBottom = 12) => {
+  if (order.freight === undefined) return '';
+  const text = order.freight === null ? 'International: cost confirmed before payment' : order.freight ? `${money(order.freight)} (included in total)` : 'Free';
+  return field('Freight', text, marginBottom);
+};
+
 export const divider = `<div style="height: 1px; background-color: #e2e8f0; margin: 24px 0;"></div>`;
 
 export function callout(innerHtml) {
@@ -149,6 +156,7 @@ export function orderNotificationAdminEmail(order, customer, appUrl = '') {
           ${field('Order Reference', `<strong style="font-size: 18px; color: #0f172a;">${escapeHtml(order.ref || order.id)}</strong>`, 12)}
           ${field('Selected Payment Rail', escapeHtml(methodText(order) || 'Not specified'), 12)}
           ${payInFourField(order)}
+          ${freightField(order)}
           ${field('Total Payable (AUD inc. GST)', `<strong style="color: #0f172a; font-size: 16px;">${money(order.total)}</strong>`, 0)}
         </td>
       </tr>
@@ -222,6 +230,7 @@ export function orderConfirmationEmail(order, customer, appUrl = '') {
             ${field('Order Reference', `<strong style="font-size: 18px; color: #0f172a;">${escapeHtml(order.ref || order.id)}</strong>`, 12)}
             ${field('Payment Method', escapeHtml(methodText(order) || 'PayID / Bank Transfer / Crypto'), 12)}
             ${payInFourField(order)}
+            ${freightField(order)}
             ${field('Total Order Amount', `<strong style="font-size: 18px; color: #0f172a;">${money(order.total)} AUD (inc. GST)</strong>`, 0)}
           </td>
         </tr>

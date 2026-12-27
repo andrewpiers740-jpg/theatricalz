@@ -42,7 +42,7 @@ export default function ShippingPage() {
         <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-2">
           <Truck className="w-6 h-6 text-amber-400" />
           <h2 className="text-sm font-bold text-white">Free Express Over $500</h2>
-          <p className="text-xs text-slate-400">Orders of $500 AUD or more delivered within Australia receive complimentary StarTrack Express freight.</p>
+          <p className="text-xs text-slate-400">Orders of $500 AUD or more delivered within Australia receive complimentary StarTrack Express freight. Smaller Australian orders pay a flat ${SHOP.shippingFee}.</p>
         </div>
 
         <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-2">

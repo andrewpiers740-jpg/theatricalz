@@ -348,11 +348,11 @@ export const FAQ = [
   },
   {
     question: 'Are your prices in Australian dollars and do they include GST?',
-    answer: 'Yes. All prices are quoted in AUD and include 10% Australian GST. The price you see on the product page is the price you pay for the item, before any shipping that applies to orders under $500.',
+    answer: 'Yes. All prices are quoted in AUD and include 10% Australian GST. The price you see on the product page is the price you pay for the item, before delivery. Australian orders under $500 pay a flat $15 for delivery.',
   },
   {
     question: 'How much does delivery cost and how long does it take?',
-    answer: 'Orders over $500 AUD delivered within Australia ship free by StarTrack Express with transit insurance. Melbourne, Sydney and Brisbane metro addresses typically receive orders within 1–2 business days, and regional or interstate deliveries generally arrive in 2–4 business days. Our shipping policy has the full details.',
+    answer: 'Orders of $500 AUD or more delivered within Australia ship free by StarTrack Express with transit insurance. Smaller Australian orders pay a flat $15. Melbourne, Sydney and Brisbane metro addresses typically receive orders within 1–2 business days, and regional or interstate deliveries generally arrive in 2–4 business days. Our shipping policy has the full details.',
   },
   {
     question: 'Do you ship to New Zealand and overseas?',

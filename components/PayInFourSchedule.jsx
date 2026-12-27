@@ -3,6 +3,10 @@ import { PAY_IN_FOUR_DUE } from '@/lib/payInFour';
 
 // The four payments and when each is due.
 export default function PayInFourSchedule({ plan }) {
+  const extras = [
+    plan.upfront > 0 ? `${money(plan.upfront)} for products under $400 (paid in full)` : '',
+    plan.freight > 0 ? `${money(plan.freight)} freight` : '',
+  ].filter(Boolean);
   return (
     <div className="space-y-1.5">
       <ul className="grid grid-cols-2 sm:grid-cols-4 gap-1.5">
@@ -13,9 +17,9 @@ export default function PayInFourSchedule({ plan }) {
           </li>
         ))}
       </ul>
-      {plan.upfront > 0 ? (
+      {extras.length ? (
         <p className="text-[11px] text-slate-400">
-          The first payment includes {money(plan.upfront)} for products under $400, which are paid in full.
+          The first payment includes {extras.join(' and ')}.
         </p>
       ) : null}
     </div>

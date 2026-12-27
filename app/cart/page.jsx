@@ -27,6 +27,7 @@ import AddressFields from '@/components/AddressFields';
 import { DEFAULT_COUNTRY } from '@/config/countries';
 import PaymentMethodPicker from '@/components/PaymentMethodPicker';
 import Honeypot from '@/components/Honeypot';
+import { freightFor } from '@/lib/freight';
 import { PAY_IN_FOUR, payInFourPlan } from '@/lib/payInFour';
 import { getToken, getNetwork } from '@/config/wallets';
 
@@ -55,16 +56,16 @@ export default function CartPage() {
     notes: '',
   });
 
-  const freeShippingMet = subtotal >= SHOP.freeShippingThreshold;
   const isCrypto = pay.type === 'crypto';
   const paymentMethod = isCrypto ? `crypto-${pay.token}` : pay.type;
   const cryptoToken = isCrypto ? getToken(pay.token) : null;
   const cryptoNetwork = isCrypto && pay.token ? getNetwork(pay.token, pay.network) : null;
   const discountRate = isCrypto ? SHOP.cryptoDiscount : 0;
   const discountAmount = isCrypto ? (subtotal * discountRate) / 100 : 0;
-  const finalTotal = subtotal - discountAmount;
+  const freight = freightFor(subtotal, formData.country); // null overseas: confirmed before payment
+  const finalTotal = subtotal - discountAmount + (freight || 0);
   const isPayInFour = pay.type === PAY_IN_FOUR;
-  const payInFour = payInFourPlan(cartItems);
+  const payInFour = payInFourPlan(cartItems, freight || 0);
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -115,6 +116,7 @@ export default function CartPage() {
       items: cartItems,
       subtotal,
       discountAmount,
+      freight,
       total: finalTotal,
       totalFormatted: money(finalTotal),
       paymentMethod,
@@ -382,9 +384,9 @@ customer: customerPayload,
                   </div>
                 )}
                 <div className="flex justify-between">
-                  <span>StarTrack Express Freight</span>
+                  <span>{freight === null ? 'International Freight' : 'StarTrack Express Freight'}</span>
                   <span className="text-emerald-400 font-bold">
-                    {freeShippingMet ? 'FREE' : `$${SHOP.shippingFee}.00 AUD`}
+                    {freight === null ? 'Confirmed before you pay' : freight ? `${money(freight)} AUD` : 'FREE'}
                   </span>
                 </div>
                 <div className="pt-2 border-t border-slate-800 flex justify-between text-base font-bold text-white">

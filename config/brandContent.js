@@ -5810,4 +5810,724 @@ export const BRAND_CONTENT = {
       { q: 'Which stand and speakers fit?', a: 'There is a [Nord keyboard stand](/shop/keys-synths/nord-keyboard-stand-ex-keyboard-not-included/) and a pair of [piano monitors](/shop/keys-synths/nord-piano-monitors-speaker-system-pair/). Tell us your model, and we will check the fit.' },
     ],
   },
+
+  palmer: {
+    title: 'Palmer Pedalbay Boards, Power & Monicon',
+    description: 'Compare Palmer Pedalbay boards from 40cm to 80cm, plus power supplies, Monicon controllers and amp attenuators. AUD inc. GST, Australian stock.',
+    h1: 'Palmer Pedalbay Boards and Studio Gear',
+    intro: 'The Palmer Pedalbay range covers light guitar pedal boards that come with a soft case. Palmer also makes power supplies, monitor controllers and speaker tools.',
+    sections: [
+      {
+        heading: 'Which Palmer Pedalbay size do you need?',
+        paragraphs: [
+          'Lay your pedals on the floor in the order you play them, then measure the full width. Add a little room for cables and plugs between them. The number in each name is roughly the width in centimetres, so a 60 board is about 60cm wide. Leave space for one more pedal.',
+          'The [Palmer Pedalbay 40](/shop/amps-effects/palmer-pedalbay-40-lightweight-variable-pedalboard-with-protective-softcase-45-c/) suits a small set of pedals. The [Palmer Pedalbay 60](/shop/amps-effects/palmer-pedalbay-60-lightweight-variable-pedalboard-w-protective-softcase-60-cm/) is a good middle size, and the [Palmer Pedalbay 80](/shop/amps-effects/palmer-pedalbay-80-lightweight-variable-pedalboard-w-protective-softcase-80-cm/) holds a larger rig.',
+        ],
+      },
+      {
+        heading: 'How do you power the pedals?',
+        paragraphs: [
+          'Check the voltage, the current and the plug polarity printed on every pedal before you connect it. Add up the current for all of them and choose a supply that gives more than that total. The wrong voltage or polarity can damage a pedal, so never guess. Your pedal manuals list the right numbers.',
+          'Palmer pedalboard power supplies include the [PWT 06](/shop/amps-effects/palmer-pwt-06-iec-universal-pedalboard-power-supply-with-usb/) and the larger [PWT 12](/shop/amps-effects/palmer-pwt-12-iec-universal-pedalboard-power-supply-with-usb/). You can also buy a [60cm board with a power bar](/shop/amps-effects/palmer-pedalbay-60-pb-pedalboard-w-wtpb60-powerbar/) as a set.',
+        ],
+      },
+      {
+        heading: 'What does a monitor controller do?',
+        paragraphs: [
+          'It sits between your audio interface and your speakers and gives you one volume knob within reach. A passive controller needs no power and does one simple job. An active controller needs power and usually adds more inputs, speaker outputs or headphone sockets. Pick the one that matches the number of speakers you use.',
+          'The Palmer Monicon comes in [small](/shop/music-audio/palmer-monicon-s-g2-passive-monitor-controller-small/), [medium](/shop/music-audio/palmer-monicon-m-g2-passive-monitor-controller-medium/), [large](/shop/music-audio/palmer-monicon-l-g2-active-passive-monitor-controller-large/) and [XL](/shop/music-audio/palmer-monicon-xl-active-studio-monitor-controller/) versions.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Palmer Pedalbay come with a case?', a: 'The standard boards are listed with a protective soft case. Check the product page if you are buying a set with a power bar.' },
+      { q: 'Which guitar amp attenuator matches my amp?', a: 'Match the ohms. Use the [8 ohm PDI-06](/shop/amps-effects/palmer-pdi-06-l-08-power-attenuator-8-ohms/) with an 8 ohm output and the [16 ohm PDI-06](/shop/amps-effects/palmer-pdi-06-l16-power-attenuator-16-ohms/) with a 16 ohm output.' },
+      { q: 'Can I compare many speakers in a showroom?', a: 'Yes. The [Grand Audition MKII](/shop/music-audio/palmer-grand-audition-mkii-24-channel-loudspeaker-switching-system/) is a 24-channel system for switching between loudspeakers.' },
+      { q: 'Do you deliver across Australia?', a: 'Yes. Orders over $500 AUD ship free. See [shipping](/shipping/) for costs and delivery times.' },
+    ],
+  },
+
+  samsung: {
+    title: 'Samsung QET Displays, Monitors & SSDs',
+    description: 'Shop Samsung QET 4K business displays in 50, 55 and 75 inch, plus desktop monitors and portable SSDs. Prices in AUD inc. GST, Australian stock.',
+    h1: 'Samsung QET Displays, Monitors and Drives',
+    intro: 'The Samsung QET series is a line of 4K screens made for business use. We also stock Samsung desktop monitors and fast portable drives for video files.',
+    sections: [
+      {
+        heading: 'Which Samsung QET size suits your room?',
+        paragraphs: [
+          'Start with how far away people will stand or sit. A 50 inch screen works for a small meeting room or a shop counter. A 55 inch screen suits a medium room. A 75 inch screen is easier to read from the back of a large room. Measure the wall and the doorway before you order.',
+          'Compare the [Samsung QET 50](/shop/computers/samsung-qet-50in-led-uhd-pro-display/), the [Samsung QET 55](/shop/computers/samsung-qet-55in-led-uhd-pro-display/) and the [Samsung QET 75](/shop/computers/samsung-qet-75in-led-uhd-pro-display/). All three are listed as UHD, which is another name for 4K.',
+        ],
+      },
+      {
+        heading: 'Is a commercial display different from a home TV?',
+        paragraphs: [
+          'Yes, in the job it is built for. A commercial display is made to show menus, notices or slides for much of the day, and it can usually be managed for business use. A home TV is designed for watching shows. Check the daily running hours and the mounting pattern before you choose.',
+          'If you want a digital signage display, tell us what will play the content and how many hours it will run. We can check that the screen suits the job before you buy.',
+        ],
+      },
+      {
+        heading: 'Which Samsung monitor or drive is right for your desk?',
+        paragraphs: [
+          'For office work, a 24 inch monitor with Full HD is clear and saves space. Larger curved monitors wrap the picture around you a little, which some people find comfortable. For video files, choose a portable drive by size first, then by speed. Your computer’s USB port also limits how fast it runs.',
+          'See the [24 inch S40GC](/shop/computers/samsung-viewfinity-s40gc-24in-fhd-75hz-ips-business-monitor/), the curved [27 inch S39GD](/shop/computers/samsung-s39gd-27in-curve-fhd-100hz-va-led-monitor/) and the [37 inch 4K S80UD](/shop/computers/samsung-viewfinity-s80ud-37in-uhd-60hz-5ms-va-monitor/). For drives, compare the [T7 Shield 1TB](/shop/computers/samsung-t7-shield-black-portable-ssd-1tb/) with the [T9 2TB](/shop/computers/samsung-2tb-t9-portable-ssd-black/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Samsung QET range 4K?', a: 'Yes. Each QET screen we list is UHD, which means 3840 x 2160 pixels.' },
+      { q: 'Can I edit video from a Samsung portable SSD?', a: 'Yes, many editors do. Use a fast USB port and the right cable, and always keep a second copy of your files.' },
+      { q: 'What is the Samsung 990 PRO?', a: 'The [990 PRO 2TB](/shop/computers/samsung-990-pro-2tb-pcie-4-0-m-2-2280-nvme-ssd-mz-v9p2t0bw/) is a drive that fits inside a computer with an M.2 slot. It is not a plug-in USB drive.' },
+      { q: 'How are large screens delivered?', a: 'We send them by road with tracking. Read our [shipping](/shipping/) page, or [contact us](/contact/) about access at your building.' },
+    ],
+  },
+
+  shimoda: {
+    title: 'Shimoda Camera Bag Range & Core Units',
+    description: 'Find the right Shimoda camera bag: Action X packs, Urban Explore, rollers and core units to fit your camera. AUD inc. GST, Australian stock.',
+    h1: 'Shimoda Camera Bag Range',
+    intro: 'A Shimoda camera bag is built in two parts: an outer pack for travel and a padded insert, called a core unit, that holds your camera and lenses.',
+    sections: [
+      {
+        heading: 'Which Shimoda camera bag should you choose?',
+        paragraphs: [
+          'Think about how long you will be out and what you carry. A 25 or 30 litre pack suits a day trip with a small kit. A 40 or 50 litre pack leaves room for clothes and food. A 70 litre pack is for long trips or big lenses. Smaller packs are easier to take on a plane.',
+          'The [Shimoda Action X30 V2](/shop/cases-bags/shimoda-action-x30-v2-starter-kit-yellow/) and [Shimoda Action X50 V2](/shop/cases-bags/shimoda-action-x50-v2-starter-kit-yellow/) come as starter kits. For large loads, see the [Shimoda X70 HD](/shop/cases-bags/shimoda-action-x70-hd-starter-kit-army-green/). In the city, the [Shimoda Urban Explore 25](/shop/cases-bags/shimoda-urban-explore-backpack-boa-25l/) is a slimmer choice.',
+        ],
+      },
+      {
+        heading: 'What are Shimoda core units?',
+        paragraphs: [
+          'Shimoda core units are padded boxes with dividers that slide into the pack and hold your gear. You can take one out and leave it at home when you want a normal travel bag. Mirrorless units are shallower, DSLR units are deeper, and DV units are made for video cameras and larger bodies.',
+          'Compare the [medium mirrorless unit](/shop/cases-bags/shimoda-mirrorless-core-unit-v2-medium/), the [large DSLR unit](/shop/cases-bags/shimoda-dslr-core-unit-v3-large/) and the [extra large DV unit](/shop/cases-bags/shimoda-dv-core-unit-v2-extra-large/). Check that the size fits your pack before you order.',
+        ],
+      },
+      {
+        heading: 'Do you need a starter kit or the pack alone?',
+        paragraphs: [
+          'Choose a starter kit if this is your first Shimoda backpack, because it includes a core unit as well as the pack. Choose the pack alone if you already own a core unit that fits. Buying the parts separately also lets you pick a deeper or larger insert for your camera.',
+          'The [Action X30 V2 backpack](/shop/cases-bags/shimoda-action-x30-v2-backpack-yellow/) is sold on its own. There is also a [women’s X40 V2 starter kit](/shop/cases-bags/shimoda-action-x40-v2-women-s-starter-kit-teal/) with a different strap shape.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I take a Shimoda camera bag on a plane?', a: 'Often, but it depends on the airline and the pack size. Check the cabin size and weight limits for your ticket before you pack.' },
+      { q: 'Is there a Shimoda roller?', a: 'Yes. The [DV Roller](/shop/cases-bags/shimoda-dv-roller-black/) has wheels, so you can pull a heavy video kit instead of carrying it.' },
+      { q: 'Will my camera fit in a core unit?', a: 'Measure your camera with its longest lens attached, then compare that with the inside size of the unit. We can check it for you.' },
+      { q: 'Can I return a bag that does not fit?', a: 'Eligible items can come back within 30 days. Read our [returns](/returns/) page for the conditions.' },
+    ],
+  },
+
+  ufip: {
+    title: 'UFIP Cymbals: Bionic, Class & Supernova',
+    description: 'Shop UFIP cymbals in Australia: Bionic, Class, Natural and Supernova crashes, rides, hi-hats and packs. Prices in AUD inc. GST, Australian stock.',
+    h1: 'UFIP Cymbals from Italy',
+    intro: 'UFIP cymbals are made in Italy, in the town of Pistoia. We stock crashes, rides, hi-hats, splashes and a full pack across several series.',
+    sections: [
+      {
+        heading: 'Which UFIP cymbals suit your playing?',
+        paragraphs: [
+          'Match the weight to how hard you play. Light cymbals open up quickly and suit softer rooms, studio work and jazz. Medium cymbals cover most styles. Heavy cymbals are louder and have a clearer stick sound, so they suit rock and big stages. Pick your hi-hats and ride first, as you play them most.',
+          'The UFIP Class Series has lighter choices such as the [17 inch light crash](/shop/drums-percussion/ufip-17in-class-series-crash-light/). The UFIP Bionic Series includes a [20 inch heavy ride](/shop/drums-percussion/ufip-20in-bionic-series-heavy-ride/) for louder music.',
+        ],
+      },
+      {
+        heading: 'What size should you buy?',
+        paragraphs: [
+          'Larger cymbals are lower in pitch, louder and ring for longer. Smaller ones are higher and quicker to fade. A common first set is 14 inch hi-hats, a 16 or 18 inch crash and a 20 inch ride. Add a splash or a china later when you want an extra effect.',
+          'Start with the [14 inch Class hi-hats](/shop/drums-percussion/ufip-14in-class-series-light-hi-hats/), then add a UFIP crash such as the [18 inch Bionic](/shop/drums-percussion/ufip-18in-bionic-series-crash/). For a UFIP ride with a wider sound, look at the [22 inch medium ride](/shop/drums-percussion/ufip-22in-bionic-series-medium-ride/).',
+        ],
+      },
+      {
+        heading: 'Is a pack better value than single cymbals?',
+        paragraphs: [
+          'A pack is an easy choice if you are starting from nothing, because the sizes are already chosen to work together. Single cymbals make more sense when you like most of your set and want to replace one part. Compare the total cost of the sizes you would really use.',
+          'The [Supernova set](/shop/drums-percussion/ufip-supernova-series-cymbal-pack-14-16-18-20/) is a UFIP cymbal pack with 14, 16, 18 and 20 inch sizes. The UFIP Supernova line also has a [14 inch china](/shop/drums-percussion/ufip-14in-supernova-series-china/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Where are UFIP cymbals made?', a: 'They are made in Pistoia, Italy, a town with a long history of cymbal and bell making.' },
+      { q: 'Do UFIP hi hats come as a pair?', a: 'Yes. Hi-hats are listed as a pair, with a top and a bottom cymbal. Sizes run from 10 to 16 inches.' },
+      { q: 'What is in the UFIP Natural Series?', a: 'We list the [16 inch light hi-hats](/shop/drums-percussion/ufip-16in-natural-series-light-hi-hats/), a large pair for a lower, broader sound.' },
+      { q: 'How do I stop a cymbal from cracking?', a: 'Use felts and a sleeve on the stand, leave the wing nut a little loose, and strike with a glancing blow instead of hitting straight into the edge.' },
+    ],
+  },
+
+  audient: {
+    title: 'Audient Interface Range: EVO, iD & ORIA',
+    description: 'Pick the right Audient interface: EVO 4, EVO 8, iD14, iD44, iD48 and ORIA, plus preamps and controllers. AUD inc. GST, Australian stock.',
+    h1: 'Audient Interface and Preamp Range',
+    intro: 'An Audient interface connects microphones, instruments and speakers to your computer. The EVO models are simple to set up, and the iD models give you more control.',
+    sections: [
+      {
+        heading: 'Which Audient interface do you need?',
+        paragraphs: [
+          'Count how many things you will record at the same time. One singer with a guitar needs two inputs. A podcast with four people needs four. A full drum kit needs eight or more. Buy for the most you expect to record at once, because you cannot add microphone inputs to every model later.',
+          'The [Audient EVO4](/shop/music-audio/audient-evo4-2ch-audio-interface-w-smart-gain/) has two channels and suits one person. The [Audient EVO 8 audio interface](/shop/music-audio/audient-evo-8-audio-interface-w-smart-gain/) is the next step up. The [Audient iD14 audio interface](/shop/music-audio/audient-id14-10in-6out-audio-interface/) can grow with extra digital inputs.',
+        ],
+      },
+      {
+        heading: 'What does Smartgain do on the EVO models?',
+        paragraphs: [
+          'Smartgain sets the recording level for you. You press the button, then sing or play for a few seconds, and the interface picks a level that should not distort. It is helpful if you are new to recording or work alone. You can still turn the level up or down by hand afterwards.',
+          'If you need a microphone as well, the [EVO Start Recording Bundle](/shop/music-audio/audient-evo4-srb-start-recording-bundle-interface-w-mic-headphones/) adds a mic and headphones to the EVO 4.',
+        ],
+      },
+      {
+        heading: 'How can you add more microphone inputs?',
+        paragraphs: [
+          'Many larger interfaces have an optical socket called ADAT. A separate eight-channel preamp can plug into it and add eight more microphone inputs, which is enough for a drum kit. Check that your interface has an ADAT input, and check how many channels it accepts at your chosen sample rate.',
+          'The [Audient EVO SP8](/shop/music-audio/audient-evo-sp8-8-channel-smart-preamp-ad-da/) and [Audient ASP800](/shop/music-audio/audient-asp800-8-channel-mic-preamp/) both add eight channels. For a larger desk setup, compare the [iD44](/shop/music-audio/audient-id44-20in-24out-audio-interface/) and the [Audient iD 48](/shop/music-audio/audient-id48-24in-32out-audio-interface/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is an Audient interface good for beginners?', a: 'Yes. The EVO 4 and EVO 8 have few buttons and can set the recording level for you.' },
+      { q: 'What is the Audient ORIA for?', a: 'The [ORIA](/shop/music-audio/audient-oria-audio-interface-monitor-controller/) is an interface and monitor controller for surround and immersive mixing. The smaller [ORIA MINI](/shop/music-audio/audient-oria-mini-inline-dsp-room-calibration-system/) corrects the sound of your speakers in your room.' },
+      { q: 'Is the Audient NERO an audio interface?', a: 'No. The [NERO](/shop/music-audio/audient-nero-desktop-monitor-controller/) controls volume and speaker selection. You still need an interface to record.' },
+      { q: 'Do condenser microphones work with these?', a: 'Yes. The microphone inputs supply 48V phantom power, which most condenser microphones need.' },
+    ],
+  },
+
+  lp: {
+    title: 'LP Latin Percussion Instruments Australia',
+    description: 'Shop LP Latin Percussion instruments: cabasas, claves, chimes, triangles, guiros and the Vibra-Slap. Prices in AUD inc. GST, Australian stock.',
+    h1: 'LP Latin Percussion Instruments',
+    intro: 'LP Latin Percussion instruments are the small sounds that bring a song to life. We stock hand percussion, chimes and a table to hold it all.',
+    sections: [
+      {
+        heading: 'Which LP Latin Percussion instruments should you start with?',
+        paragraphs: [
+          'Start with three sounds that do different jobs. Claves give a sharp click that keeps time. A cabasa gives a soft scraping sound for steady patterns. A triangle gives a bright ring for accents. These three are small, easy to learn, and useful in school bands, churches and home recordings.',
+          'Try the [Traditional Clave](/shop/drums-percussion/lp-latin-percussion-lp-traditional-clave-maple-lp262/) in maple, the [mini Afuche Cabasa](/shop/drums-percussion/lp-latin-percussion-lp-afuche-cabasa-mini-black-lp234-bk/) and the [5 inch triangle](/shop/drums-percussion/lp-latin-percussion-lp-5in-triangle-lp311b/).',
+        ],
+      },
+      {
+        heading: 'How do you play a cabasa and a guiro?',
+        paragraphs: [
+          'For a cabasa, rest the beads in one palm and twist the handle with your other hand. Short twists make short sounds. For a guiro, hold it in one hand and scrape along the ridges with a stick. Long scrapes and short taps together make the pattern most people know.',
+          'The [standard cabasa](/shop/drums-percussion/lp-latin-percussion-lp-afuche-cabasa-standard-lp234a/) is a larger Latin Percussion cabasa with a fuller sound. The [Super Guiro](/shop/drums-percussion/lp-latin-percussion-lp-super-guiro-lp243/) is the Latin Percussion guiro we list.',
+        ],
+      },
+      {
+        heading: 'Which chimes suit your setup?',
+        paragraphs: [
+          'Bar chimes are thin metal bars hung in a row, and you sweep a finger or stick along them. More bars give a longer sweep. A single row is lighter and cheaper. A double row sounds thicker and lasts longer. Either one needs a stand or a clamp, so check your hardware first.',
+          'Compare two sets of Latin Percussion chimes: the [Aspire 24-bar set](/shop/drums-percussion/lp-latin-percussion-lp-aspire-24-bar-chimes-lpa280/) and the [72-bar double row](/shop/drums-percussion/lp-latin-percussion-lp-72-bar-chimes-double-row-lp513/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is a Latin Percussion Vibra Slap?', a: 'It is a bent metal rod with a wooden ball and a box of loose pins. Hit the ball and it rattles. See the [standard](/shop/drums-percussion/lp-latin-percussion-lp-vibra-slap-standard-lp208/) and the [Deluxe II](/shop/drums-percussion/lp-latin-percussion-lp-vibra-slap-ii-deluxe-lp209/).' },
+      { q: 'Are Latin Percussion claves all wood?', a: 'No. We list wooden pairs and the fibreglass [King Klave](/shop/drums-percussion/lp-latin-percussion-lp-king-klave-lp597/). Each material has its own tone.' },
+      { q: 'Is there a Latin Percussion table for small instruments?', a: 'Yes. The [LP760A table](/shop/drums-percussion/lp-latin-percussion-lp-percussion-table-26-75x20-75-in-lp760a/) keeps small items within reach on stage.' },
+      { q: 'Are LP Latin Percussion instruments good for schools?', a: 'Yes. Many of them need little practice to use. Small parts can be a choking risk, so supervise young children.' },
+    ],
+  },
+
+  mackie: {
+    title: 'Mackie Speakers: Thump, SRM, SRT & ShowBox',
+    description: 'Compare Mackie speakers for bands, DJs and events: Thump, SRM V-Class, SRT, battery Thump GO and ShowBox. AUD inc. GST, Australian stock.',
+    h1: 'Mackie Speakers and Mixers',
+    intro: 'Mackie speakers are powered, so the amplifier is already inside the box. Choose by the size of your crowd, the kind of sound and whether you have mains power.',
+    sections: [
+      {
+        heading: 'Which Mackie speakers suit your event?',
+        paragraphs: [
+          'For speech and acoustic music in a small room, a 10 or 12 inch speaker is easy to carry and clear enough. For DJs and bands, a 15 inch speaker gives deeper bass. For dance music, add a subwoofer as well. Two speakers on stands will cover a room more evenly than one.',
+          'The Mackie Thump speakers are the lower-cost line. See the [Mackie Thump 212](/shop/audio-visual/mackie-thump212-1400w-12-powered-pa-loudspeaker-system/) and the [Mackie Thump 215](/shop/audio-visual/mackie-thump215-1400w-15-powered-pa-loudspeaker-system/). The [SRM212 V-Class](/shop/audio-visual/mackie-srm212-v-class-12-2000w-high-performance-powered-loudspeaker/) is a step up.',
+        ],
+      },
+      {
+        heading: 'Which models run on a battery?',
+        paragraphs: [
+          'Battery speakers suit markets, buskers, outdoor weddings and school ovals, where there is no power point nearby. Run time depends on how loud you play, so charge fully and test at your real volume first. Many also run from the mains, which is the safer choice for a long event.',
+          'The [Mackie Thump GO](/shop/audio-visual/mackie-thump-go-8-portable-battery-powered-loudspeaker/) is a small 8 inch speaker, and the [Thump Sub GO](/shop/audio-visual/mackie-thumpsub-go-8-400w-portable-battery-powered-subwoofer/) is a matching Mackie subwoofer. The [Mackie ShowBox](/shop/audio-visual/mackie-showbox-all-in-one-battery-powered-400w-8-live-performance-rig-with-breakaway-mix-control/) has a mixer that lifts off for solo players.',
+        ],
+      },
+      {
+        heading: 'Do you need a separate mixer?',
+        paragraphs: [
+          'Not always. Many powered speakers have two inputs, which is enough for a microphone and a phone or guitar. You need a mixer when you have more sources, or want to control each one from one place. For podcasts and streaming, a digital mixer that connects to a computer is easier.',
+          'Our Mackie mixers for creators are the [Mackie DLZ Creator](/shop/music-audio/mackie-dlz-creator-adaptive-digital-mixer-with-mix-agent-technology/) and the smaller [DLZ Creator XS](/shop/music-audio/mackie-dlz-creator-xs-adaptive-digital-streaming-mixer/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Mackie speakers sold as a pair?', a: 'They are listed one at a time unless the product name says otherwise. Order two for stereo or wider cover.' },
+      { q: 'What is the difference between the Thump212 and Thump212XT?', a: 'The [XT version](/shop/audio-visual/mackie-thump212xt-1400w-12-powered-pa-loudspeaker-system-with-dsp-and-bluetooth/) adds sound processing and Bluetooth control.' },
+      { q: 'Is there a slim column system?', a: 'Yes. The [SRM-Flex](/shop/audio-visual/mackie-srm-flex-portable-1300w-column-pa-system/) is a portable column PA that packs down for transport.' },
+      { q: 'Can I pay over time?', a: 'Yes, on eligible orders. See our [financing](/financing/) page for the options and terms.' },
+    ],
+  },
+
+  'parallel-audio': {
+    title: 'Parallel Audio Portable PA Systems',
+    description: 'Compare Parallel Audio Helix portable PA systems with up to four wireless receivers for schools, gyms and events. AUD inc. GST, Australian stock.',
+    h1: 'Parallel Audio Helix PA Systems',
+    intro: 'Parallel Audio makes the Helix line of portable PA systems. Each one is a speaker, amplifier and mixer in a single box that you can move between rooms.',
+    sections: [
+      {
+        heading: 'Which Parallel Audio Helix system do you need?',
+        paragraphs: [
+          'Choose by the size of the group. The HX-765 is the compact model for classrooms and small meetings. The HX-158X II is the middle choice. The HX-2510 has a 10 inch speaker and suits halls, assemblies and outdoor groups. If you are between two sizes, the larger one will not have to work as hard.',
+          'Compare the base models: [HX-765](/shop/audio-visual/parallel-audio-hx-765-00pc-portable-pa-system/), [HX-158X II](/shop/audio-visual/parallel-audio-hx-158x-ii-0000b-portable-pa-system/) and [HX-2510](/shop/audio-visual/parallel-audio-hx-2510-00000b-10-portable-pa-system/). All are built as a portable PA for one person to set up.',
+        ],
+      },
+      {
+        heading: 'What do the letters in each model code mean?',
+        paragraphs: [
+          'Each letter U stands for one UHF wireless receiver already fitted. A code with one U can work with one wireless microphone, and a code with two can work with two at once. A zero means that slot is empty. Count how many people need to speak at the same time.',
+          'A wireless PA system with one receiver is the [HX-765 U0PC](/shop/audio-visual/parallel-audio-hx-765-u0pc-portable-pa-system/). For two, see the [HX-158X II UU00B](/shop/audio-visual/parallel-audio-hx-158x-ii-uu00b-portable-pa-system/). For four, see the [HX-2510 UUUU0B](/shop/audio-visual/parallel-audio-hx-2510-uuuu0b-10-two-way-portable-pa-system/).',
+        ],
+      },
+      {
+        heading: 'What makes a good PA system for schools?',
+        paragraphs: [
+          'Look for simple controls, a built-in battery or mains option that suits your yard, and enough receivers for every speaker. Teachers often need one microphone for class and two for assembly. Also think about who will carry it, where it will be charged and stored, and how many people will use it.',
+          'You can add a [passive extension speaker](/shop/audio-visual/parallel-audio-hx-2510-sp-passive-extension-speaker/) to an HX-2510 to reach the back of a hall. Not sure which portable PA system is right? [Contact us](/contact/) with your room size.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Parallel Audio systems include a microphone?', a: 'The code tells you which receivers are fitted, not which microphones are in the box. Please check with us before you order.' },
+      { q: 'Can I add a wireless receiver later?', a: 'Yes, on compatible Helix systems. The [PA-RX8D module](/shop/audio-visual/parallel-audio-pa-rx8d-irda-uhf-receiver-module/) is the UHF receiver we list for this.' },
+      { q: 'Do you sell portable PA systems with wireless microphone support?', a: 'Yes. Any model with a U in its code has a receiver for a matching wireless microphone.' },
+      { q: 'Is every PA system for sale here available to schools?', a: 'Yes. Send us your list and delivery address through our [contact](/contact/) page, and we will reply with a quote.' },
+    ],
+  },
+
+  'polar-pro': {
+    title: 'PolarPro Filters, Cases & iPhone Kits',
+    description: 'Shop PolarPro LiteChaser iPhone cases, variable ND and mist filters, Helix MagLock and the Recon matte box. AUD inc. GST, Australian stock.',
+    h1: 'PolarPro Filters and iPhone Kits',
+    intro: 'PolarPro makes filters and camera accessories for phones, drones and cinema cameras. Most of our range is the LiteChaser system for iPhone video.',
+    sections: [
+      {
+        heading: 'Which PolarPro kit fits your iPhone?',
+        paragraphs: [
+          'Match the kit to your exact phone model, because the case and the filter mount are shaped around its cameras. A Pro and a Pro Max are different sizes, so parts do not swap between them. Check the name in your phone’s settings, then look for the same name in the product title.',
+          'For a newer phone, see the PolarPro iPhone 17 kits for the [17 Pro](/shop/mobile/polarpro-litechaser-filmmaker-kit-for-iphone-17-pro/) and the [17 Pro Max](/shop/mobile/polarpro-litechaser-filmmaker-kit-for-iphone-17-pro-max/). The [ProCase for iPhone 16 Pro](/shop/mobile/polarpro-litechaser-procase-for-iphone-16-pro/) is a PolarPro iPhone case that accepts LiteChaser parts.',
+        ],
+      },
+      {
+        heading: 'Why use an ND filter on a phone or camera?',
+        paragraphs: [
+          'An ND filter is like sunglasses for the lens. It cuts the light, so you can use a slower shutter speed in bright sun. That gives movement a natural blur instead of a choppy look. A variable filter turns to get darker or lighter, so one filter covers several stops.',
+          'The [3-5 stop filter for iPhone 15](/shop/mobile/polarpro-vnd-3-5-filter-for-iphone-15-series-litechaser-pro-15-cases/) is a PolarPro VND filter for most sunny days. A PolarPro mist filter also softens bright lights, as in the [Pro Mist VND 6-7](/shop/mobile/polarpro-litechaser-pro-mist-vnd-6-7-filter-for-iphone-13-and-14-pro-pro-max/).',
+        ],
+      },
+      {
+        heading: 'What does PolarPro offer for larger cameras?',
+        paragraphs: [
+          'There are two main choices. Helix MagLock filters join with magnets, so they go on and off a lens quickly. The Recon is a matte box, which blocks stray light and holds a filter in front of the lens. A matte box suits a full camera rig, while a round filter packs smaller.',
+          'See the [PolarPro Helix ND8 with polariser](/shop/video/polarpro-helix-maglock-burkard-series-nd8-nd-circular-polarizer-filter/) and the [PolarPro Recon Directors Kit](/shop/photography/polarpro-recon-vnd-mattebox-directors-kit/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does PolarPro LiteChaser work with any phone case?', a: 'No. The filters attach to matching PolarPro LiteChaser cases or cages. Check the phone models in the product name.' },
+      { q: 'Is there a drone filter kit?', a: 'Yes. The [Mavic 3 Directors Kit](/shop/video/polarpro-mavic-3-directors-kit/) is made for the DJI Mavic 3. Check that it matches your version of the drone.' },
+      { q: 'Can I add an SSD to my iPhone 16 rig?', a: 'Yes. The [LiteChaser SSD mount](/shop/mobile/polarpro-litechaser-ssd-mount-for-iphone-16/) holds a small drive on the rig.' },
+      { q: 'What if I order the wrong phone size?', a: 'Tell us quickly. Eligible unused items can come back within 30 days under our [returns](/returns/) policy.' },
+    ],
+  },
+
+  promark: {
+    title: 'Promark Drumsticks: 5A, 5B, 7A & Rods',
+    description: 'Shop Promark drumsticks in 7A, 5A, 5B and 2B, with FireGrain, Rebound and Forward models plus rods and grip wrap. AUD inc. GST, Aussie stock.',
+    h1: 'Promark Drumsticks and Rods',
+    intro: 'Promark drumsticks come in all the common sizes, with wood or nylon tips. We also stock rods for quiet playing and wrap for a better grip.',
+    sections: [
+      {
+        heading: 'Which size of Promark drumsticks should you buy?',
+        paragraphs: [
+          'The number and letter tell you how thick the stick is. A 7A is thin and light, which suits jazz, quiet rooms and small hands. A 5A is the middle size and a safe first choice. A 5B is thicker and louder. A 2B is thicker again and suits heavy playing or practice.',
+          'New players can start with the [5A wood tip](/shop/drums-percussion/promark-5a-wood-tip-drumsticks/). For lighter playing, try the [Promark 7A](/shop/drums-percussion/promark-7a-wood-tip-natural-drumsticks/). The [Promark 747](/shop/drums-percussion/promark-747-natural-wood-tip-drumsticks/) is another classic model.',
+        ],
+      },
+      {
+        heading: 'What is the difference between Rebound, Forward and Classic?',
+        paragraphs: [
+          'It is where the weight sits. Promark Rebound sticks carry the balance nearer your hand, so they feel quick and bounce back easily. Forward sticks carry more weight toward the tip, so each hit feels stronger. Classic sticks keep the traditional shape. The size name still tells you the thickness in each case.',
+          'Compare the [Rebound 5A](/shop/drums-percussion/promark-rebound-5a-firegrain-drumsticks/) with the [Promark Forward 5A](/shop/drums-percussion/promark-forward-5a-firegrain-drumsticks/). For a traditional feel, there is the [Promark Classic 5B](/shop/drums-percussion/promark-classic-5b-firegrain-drumsticks/).',
+        ],
+      },
+      {
+        heading: 'Is FireGrain worth it?',
+        paragraphs: [
+          'It can be, if you break sticks often. Promark FireGrain sticks are treated with heat, which hardens the outside of the wood and gives it a dark, burnt look. The aim is a longer life without extra weight. If you play softly or are just starting, plain sticks will do the job.',
+          'Heavy players can look at the [Classic 2B FireGrain](/shop/drums-percussion/promark-classic-2b-firegrain-drumsticks/). Whichever you pick, check your Promark drum sticks for cracks and splinters before a show, and carry a spare pair.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Promark drumsticks come as a pair?', a: 'Yes. Each listing is for one pair unless the product name says otherwise.' },
+      { q: 'Should I choose a wood or nylon tip?', a: 'Wood sounds warmer on cymbals. Nylon sounds brighter and does not chip. The [5B nylon tip](/shop/drums-percussion/promark-5b-nylon-tip-drumsticks/) is a good example.' },
+      { q: 'What are rods used for?', a: 'Rods are bundles of thin sticks. They are quieter than drumsticks, so they suit small rooms. See the [Hot Rods](/shop/drums-percussion/promark-hot-rods/) and [Cool Rods](/shop/drums-percussion/promark-cool-rods/).' },
+      { q: 'How do I stop sticks from slipping?', a: 'Wrap the handle with [Stick Rapp](/shop/drums-percussion/promark-stick-rapp-black-srbla/), a grip tape that also comes in white and blue.' },
+    ],
+  },
+
+  'decimator-design': {
+    title: 'Decimator Design Converters & Multiviewers',
+    description: 'Compare Decimator Design HDMI and SDI converters and multiviewers, from the MD-HX to 16-channel models. AUD inc. GST, Australian stock.',
+    h1: 'Decimator Design Converters',
+    intro: 'Decimator Design makes small video boxes that convert between HDMI and SDI or show many cameras on one screen. They are common in live events and studios.',
+    sections: [
+      {
+        heading: 'Which Decimator Design converter do you need?',
+        paragraphs: [
+          'Write down what comes out of your source and what your screen or switcher accepts. If only the plug is different, a cross converter is enough. If the picture size or frame rate is different too, you need a model with scaling. For 4K at high frame rates, look for 12G in the name.',
+          'The [Decimator Design MD-HX](/shop/audio-visual/decimator-md-hx-miniature-hdmi-sdi-cross-converter-with-scaling-frame-rate-conversion/) converts both ways and also scales, which makes it a popular all-rounder. The [MD-CROSS V2](/shop/audio-visual/decimator-md-cross-v2-miniature-hdmi-sdi-cross-converter/) is another option, and the [12G-CROSS](/shop/audio-visual/decimator-12g-cross-4k-hdmi-sdi-cross-converter/) handles 4K.',
+        ],
+      },
+      {
+        heading: 'What does an SDI multiviewer do?',
+        paragraphs: [
+          'An SDI multiviewer takes several camera feeds and shows them all on one screen. The director can see every shot at once without a wall of monitors. Count your cameras, then add a spare input or two for graphics or playback. Also check whether the output is HDMI, SDI or both.',
+          'For four cameras, see the [DMON-QUAD](/shop/audio-visual/decimator-dmon-quad-4-channel-3g-sdi-multiviewer/). For six, there is the [DMON-6S](/shop/audio-visual/decimator-dmon-6s-6-channel-multi-viewer-with-hdmi-sdi-outputs/). A larger video multiviewer is the [DMON-16S](/shop/audio-visual/decimator-dmon-16s-16-channel-multi-viewer-with-sdi-hdmi-outputs/).',
+        ],
+      },
+      {
+        heading: 'When should you use SDI instead of HDMI?',
+        paragraphs: [
+          'Use SDI for long cable runs and live events. The plugs lock in place, and the signal travels much further over coax than HDMI does over a normal cable. HDMI is fine for short runs between a camera, a laptop and a screen. Many crews use both and place a converter where they meet.',
+          'An SDI to HDMI converter such as the [Decimator 2](/shop/audio-visual/decimator-2-3g-hd-sd-sdi-to-hdmi-converter-with-built-in-ntsc-pal-downscaler-analog-audio-outputs/) feeds a normal screen from a broadcast camera.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Decimator Design an Australian company?', a: 'Yes. It is an Australian company that designs video equipment for broadcast and live events.' },
+      { q: 'Which model works as an HDMI to SDI converter?', a: 'The MD-HX, MD-CROSS V2 and 12G-CROSS all convert HDMI to SDI, and they also convert in the other direction.' },
+      { q: 'Is there an HDMI multiviewer?', a: 'Our multiviewers are built around SDI inputs, and several have an HDMI output. If your cameras only have HDMI, ask us before you order.' },
+      { q: 'Can I buy a spare power supply?', a: 'Yes. The [12V supply with a locking plug](/shop/audio-visual/decimator-power-supply-12-vdc-with-locking-coax-connector-for-select-decimator-devices/) fits select Decimator devices. Check your model first.' },
+    ],
+  },
+
+  dxp: {
+    title: 'DXP Drums: Snares, Thrones & Stands',
+    description: 'Shop DXP drums and hardware: steel, brass, aluminium and maple snares, drum thrones and a boom stand. Prices in AUD inc. GST, Australian stock.',
+    h1: 'DXP Drums and Hardware',
+    intro: 'DXP drums and hardware are priced for students and working players. Our range covers snare drums, drum thrones and a cymbal boom stand.',
+    sections: [
+      {
+        heading: 'Which DXP drums do we stock?',
+        paragraphs: [
+          'We stock DXP snare drums, not full kits. They come in 13 and 14 inch sizes with steel, aluminium, brass or maple shells. A new snare is one of the simplest ways to change the sound of a kit you already own. Pick the shell first, then the depth, then the look.',
+          'A simple starting point is the [14 x 5 inch aluminium snare](/shop/drums-percussion/dxp-dxp1450a-14x5in-snare-drum-beaded-aluminium-shell/). For wood, see the [14 x 6.5 inch maple snare](/shop/drums-percussion/dxp-dxp150mn-14x6-5in-snare-drum-natural-maple/). Each snare drum for sale here is listed with its size in the name.',
+        ],
+      },
+      {
+        heading: 'How does the shell change the sound?',
+        paragraphs: [
+          'Steel is bright and loud. Aluminium is bright too, but a little drier. Brass is fuller and richer, and it usually costs more. Maple is warm and softer at the edges. Depth matters as well: a shallow piccolo snare sounds sharp and quick, while a deep snare has more body.',
+          'Hear the idea by comparing the [brass 14 x 6.5 inch](/shop/drums-percussion/dxp-dxp1465b-14x6-5in-snare-drum-beaded-brass-shell/) with the [steel 13 inch piccolo](/shop/drums-percussion/dxp-dxp1335s-13x3-5in-piccolo-snare-drum-smooth-steel-shell/), which is much shallower.',
+        ],
+      },
+      {
+        heading: 'How do you choose a drum throne?',
+        paragraphs: [
+          'Sit with your feet flat on the pedals and your thighs sloping down slightly. If a stool cannot reach that height, it is the wrong one. A wider or saddle-shaped seat spreads your weight for long sessions. A backrest helps if your lower back gets tired. Always test that it feels steady.',
+          'The [heavy-duty DXP drum stool](/shop/drums-percussion/dxp-da1241-drum-stool-heavy-duty-32cm-diameter/) is the simple round choice. The [saddle-seat DXP drum throne](/shop/drums-percussion/dxp-da1275-professional-insaddle-seatin-drum-throne/) and the [hydraulic throne](/shop/drums-percussion/dxp-da1272-professional-hydraulic-drum-throne/) cost more but suit longer playing.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you sell full kits of DXP drums?', a: 'Not at the moment. Our DXP range is snares, drum stools and a stand. [Contact us](/contact/) if you are looking for a kit.' },
+      { q: 'Is there a drum throne with backrest?', a: 'Yes. The [DA1280 Pro](/shop/drums-percussion/dxp-da1280-pro-drum-throne-w-backrest/) has a back support.' },
+      { q: 'Do you have DXP cymbal stands?', a: 'Yes. The [650 Series boom stand](/shop/drums-percussion/dxp-650-series-cymbal-boom-stand/) has an arm that lets you place a cymbal over the drums.' },
+      { q: 'Will a 14 inch snare fit my stand?', a: 'Most snare stands hold a 14 inch drum. A 13 inch drum fits many of them too, but check the smallest size your stand can close to.' },
+    ],
+  },
+
+  dynaudio: {
+    title: 'Dynaudio Speakers for Studios: LYD & BM',
+    description: 'Compare Dynaudio speakers for the studio: LYD 5, 7, 8 and 48, BM monitors and the 9S subwoofer. Prices in AUD inc. GST, Australian stock.',
+    h1: 'Dynaudio Speakers for the Studio',
+    intro: 'Dynaudio speakers are designed in Denmark. We stock the studio models, which are active monitors for mixing and editing, plus a studio subwoofer.',
+    sections: [
+      {
+        heading: 'Which Dynaudio speakers suit your room?',
+        paragraphs: [
+          'Match the woofer to the room and to your distance from the speakers. A 5 inch model suits a small desk where you sit about a metre away. A 7 inch model suits a medium room. An 8 inch model goes lower and louder. A big speaker in a tiny room can make the bass hard to judge.',
+          'The [LYD5 Dynaudio monitor](/shop/music-audio/dynaudio-lyd5-5in-studio-monitor-black-single/) is the small choice. Step up to the [LYD 7](/shop/music-audio/dynaudio-lyd7-7in-studio-monitor-black-single/) or the [LYD 8](/shop/music-audio/dynaudio-lyd8-8in-studio-monitor-black-single/) when you have more space.',
+        ],
+      },
+      {
+        heading: 'What is different about the LYD 48?',
+        paragraphs: [
+          'It is a three-way speaker. An 8 inch woofer handles the bass, a second driver handles the middle, and a tweeter handles the top. Splitting the sound three ways can make voices and guitars easier to judge. The speaker is made in left and right versions, so you need one of each for a pair.',
+          'Order the [left LYD 48](/shop/music-audio/dynaudio-lyd48-3-way-8in-studio-monitor-black-left/) and the [right LYD 48](/shop/music-audio/dynaudio-lyd48-3-way-8in-studio-monitor-black-right/) together. A white finish is also listed.',
+        ],
+      },
+      {
+        heading: 'Should you add a subwoofer?',
+        paragraphs: [
+          'Add one if you make music with deep bass or work on film sound, and your main speakers cannot reach low enough. In a small untreated room, a sub can cause more trouble than it solves. Try placing your speakers well and treating the corners first. Then add a sub at a low level.',
+          'The [Dynaudio 9S subwoofer](/shop/music-audio/dynaudio-9s-9-5in-300w-studio-subwoofer/) has a 9.5 inch driver and is listed at 300W. It is made to work with smaller active monitors.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Dynaudio speakers sold singly or in pairs?', a: 'Our listings are for single speakers. Order two for stereo, and check left and right on the LYD 48 and BM15A.' },
+      { q: 'Do I need an amplifier?', a: 'No. The studio monitors we list are active, so the amplifier is built in. You need an audio interface or a monitor controller.' },
+      { q: 'Which BM models do you list?', a: 'We list the [Dynaudio BM5A MKIII](/shop/music-audio/dynaudio-bm5a-mkiii-7in-2-way-active-monitor-single/), the [Dynaudio BM6A](/shop/music-audio/dynaudio-bm6a-2-way-active-nearfield-monitor-single/) and the larger [Dynaudio BM15A](/shop/music-audio/dynaudio-bm15a-2-way-active-nearfield-monitor-left-single/).' },
+      { q: 'Can I buy Dynaudio speakers and pay later?', a: 'Payment options are on our [financing](/financing/) page. Terms apply to each option.' },
+    ],
+  },
+
+  lilliput: {
+    title: 'Lilliput Monitor Range: 5 to 21.5 Inch',
+    description: 'Find the right Lilliput monitor for your camera or studio: A5, A7S, H7S, FS7, A11, OLED A13 and PVM210S. AUD inc. GST, Australian stock.',
+    h1: 'Lilliput Monitor Range',
+    intro: 'A Lilliput monitor gives you a bigger, clearer view than the screen on your camera. Sizes run from a 5 inch on-camera model to a 21.5 inch studio display.',
+    sections: [
+      {
+        heading: 'Which Lilliput monitor should you choose?',
+        paragraphs: [
+          'Choose the size by where it will sit. A 5 inch screen is light enough for a gimbal or a small camera. A 7 inch screen is the usual choice on a tripod or shoulder rig. A 10 inch or larger screen suits a director or client who stands back from the camera.',
+          'The [Lilliput A5](/shop/video/lilliput-a5-5in-4k-hdmi-full-hd-on-camera-monitor/) is the smallest. The [Lilliput A7S](/shop/video/lilliput-a7s/) is a 7 inch field monitor with a protective rubber housing. The [Lilliput A11](/shop/video/lilliput-a11-10-1in-4k-hdmi-3g-sdi-vga-field-monitor/) gives you 10.1 inches to share.',
+        ],
+      },
+      {
+        heading: 'Do you need HDMI or SDI?',
+        paragraphs: [
+          'Look at the video output on your camera. Mirrorless cameras almost always use HDMI. Cinema and broadcast cameras often use SDI, which has a plug that locks in place. If you own both kinds, or hire different cameras, buy a screen with both inputs so that you do not need a converter.',
+          'The [Lilliput FS7](/shop/video/lilliput-fs7-7in-4k-hdmi-3g-sdi-monitor/) accepts both HDMI and SDI. The A5 and A7S are HDMI camera monitors, so they suit mirrorless users.',
+        ],
+      },
+      {
+        heading: 'What helps when you film in sunlight?',
+        paragraphs: [
+          'Brightness matters most. A normal screen is hard to read in direct sun, so look for a model described as ultra-bright. A sun hood helps as well. Bright screens use more power, so pack extra batteries. Turn the brightness down indoors, or your picture will look lighter than it really is.',
+          'The [Lilliput H7S](/shop/video/lilliput-h7s-7in-4k-hdmi-3g-sdi-ultra-bright-on-camera-monitor/) is the ultra-bright 7 inch choice. Indoors, the [A13 OLED](/shop/computers/lilliput-a13-13-3in-oled-4k-broadcast-monitor/) gives deep blacks for checking dark scenes.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is every Lilliput monitor a 4K screen?', a: 'No. Many accept a 4K signal but show it on a Full HD panel. Check the screen resolution as well as the input.' },
+      { q: 'Which model suits a studio?', a: 'The [Lilliput PVM210S](/shop/video/lilliput-pvm210s-21-5in-3g-sdi-hdmi-professional-production-monitor/) is a 21.5 inch production display with SDI and HDMI.' },
+      { q: 'What do the SFP modules do?', a: 'They let compatible devices send or receive SDI over fibre. We list a [12G receiver](/shop/audio-visual/lilliput-12-gb-s-video-sfp-optical-receiver/) and 3G modules. Check that your monitor supports them.' },
+      { q: 'Does the monitor come with a battery?', a: 'Do not assume so. Read the box contents on the product page, or [ask us](/contact/) which battery plate it uses.' },
+    ],
+  },
+
+  'native-instruments': {
+    title: 'Native Instruments Keyboard & DJ Range',
+    description: 'Choose a Native Instruments keyboard, Maschine or Traktor DJ controller. Kontrol sizes from 25 to 88 keys. AUD inc. GST, Australian stock.',
+    h1: 'Native Instruments Keyboard and DJ Gear',
+    intro: 'A Native Instruments keyboard controls music software on your computer. We also stock Maschine for making beats and Traktor for DJs.',
+    sections: [
+      {
+        heading: 'Which Native Instruments keyboard should you buy?',
+        paragraphs: [
+          'Pick the number of keys first. Small keyboards with 25 or 32 keys suit beats, bass lines and travel. A 49 or 61 key model lets you play with both hands. Choose 88 weighted keys if you play piano. Then decide between the simpler A-Series and the more advanced S-Series.',
+          'The [Native Instruments Komplete Kontrol M32](/shop/keys-synths/native-instruments-komplete-kontrol-m32-controller-keyboard/) is the smallest. The [Kontrol A49](/shop/keys-synths/native-instruments-kontrol-a49-keyboard-controller/) is a simple mid-size model. The [Native Instruments Kontrol S61](/shop/keys-synths/native-instruments-kontrol-s61-mkiii-controller-keyboard/) MK3 is the advanced 61 key choice.',
+        ],
+      },
+      {
+        heading: 'Is Maschine right for making beats?',
+        paragraphs: [
+          'Yes, if you like to build songs by tapping pads. You play drums and samples on the pads, record short patterns, then join them into a song. Most models need a computer. One model works alone, which is useful for stage or travel. Think about whether you want a screen-free way to work.',
+          'The [Maschine Mikro](/shop/keys-synths/native-instruments-maschine-mikro-pad-controller-mk3/) is the compact version. The [Native Instruments Maschine MK3](/shop/keys-synths/native-instruments-maschine-mk3-production-and-performance-system/) is larger, with screens on the unit. The [Maschine+](/shop/keys-synths/native-instruments-maschine-plus-standalone-production-system/) runs without a computer.',
+        ],
+      },
+      {
+        heading: 'Which Traktor controller suits a DJ?',
+        paragraphs: [
+          'Choose an all-in-one unit if you are starting out, because it has decks, a mixer and a sound card in one box. Choose a small add-on controller if you already have decks and want more buttons for effects and loops. All of them are made to work with Traktor software.',
+          'The [Traktor Kontrol S3](/shop/dj-live-sound/native-instruments-traktor-kontrol-s3-dj-controller-w-traktor-pro-3/) is a full Traktor DJ controller. The [X1 MK3](/shop/dj-live-sound/native-instruments-traktor-x1-mk3-dj-controller/) and [Z1 MK2](/shop/dj-live-sound/native-instruments-traktor-z1-mk2-mixer/) are the smaller add-ons.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Native Instruments keyboard make sound by itself?', a: 'No. It sends notes to software on your computer, and the software makes the sound.' },
+      { q: 'Is there a Native Instruments 88 key model?', a: 'Yes. The [Kontrol S88 MKIII](/shop/keys-synths/native-instruments-kontrol-s88-mkiii-controller-keyboard-w-weighted-action/) has 88 weighted keys for piano players.' },
+      { q: 'Is Kontakt 8 a boxed product?', a: 'No. [Kontakt 8](/shop/music-audio/native-instruments-kontakt-8-full-version-download-code/) is supplied as a download code. Check your computer meets the requirements before you buy.' },
+      { q: 'What is Native Instruments Maschine software for?', a: 'It arranges your patterns, sounds and effects into a finished song. The hardware controls it.' },
+    ],
+  },
+
+  'one-control': {
+    title: 'One Control BJF Pedals: Drive, Fuzz & Delay',
+    description: 'Shop One Control BJF guitar pedals: overdrive, fuzz, booster, chorus, tremolo, delay and reverb in a mini case. AUD inc. GST, Aussie stock.',
+    h1: 'One Control BJF Guitar Pedals',
+    intro: 'One Control BJF pedals are small guitar effects based on designs by Björn Juhl, the Swedish builder behind the BJFE name. Most are the size of a mini pedal.',
+    sections: [
+      {
+        heading: 'Which One Control BJF overdrive should you try?',
+        paragraphs: [
+          'Start with the sound you already like. A light overdrive warms up a clean amp and keeps your picking clear. A stronger one adds sustain for solos. If your amp already distorts, use the pedal to push it a little harder. Keep the drive low at first and raise the volume.',
+          'We list several overdrive pedals. The [Cranberry](/shop/amps-effects/one-control-bjf-cranberry-overdrive-pedal/), [Lingonberry](/shop/amps-effects/one-control-bjf-lingonberry-overdrive-pedal/) and [Marigold Orange](/shop/amps-effects/one-control-bjf-series-marigold-orange-overdrive-pedal/) are mini models. The [Golden Acorn](/shop/amps-effects/one-control-bjf-golden-acorn-overdrive-special-pedal/) is another overdrive guitar pedal in the same line.',
+        ],
+      },
+      {
+        heading: 'What is the difference between a booster, an overdrive and a fuzz?',
+        paragraphs: [
+          'A booster makes your signal louder and changes the tone very little. An overdrive adds a smooth, warm break-up, like an amp turned up. A fuzz is thicker and rougher, and it can sound almost like a synth. Many players use a booster last, to lift a solo above the band.',
+          'For a boost effect pedal, see the [Raspberry Booster](/shop/amps-effects/one-control-bjf-raspberry-booster-pedal/) or the [Granith Grey](/shop/amps-effects/one-control-granith-grey-booster/). For fuzz pedals, compare the [Baltic Blue](/shop/amps-effects/one-control-bjf-baltic-blue-fuzz-pedal/) with the [Rocket Grey](/shop/amps-effects/one-control-bjfe-rocket-grey-fuzz-pedal/).',
+        ],
+      },
+      {
+        heading: 'In what order should you place the pedals?',
+        paragraphs: [
+          'A common order is fuzz first, then overdrive, then chorus or tremolo, then delay, with reverb at the end. This keeps the echoes clean instead of distorting them. It is only a starting point. Swap two pedals and listen, because some of the best sounds come from breaking the usual order.',
+          'To finish your board, add the [Sea Turquoise delay](/shop/amps-effects/one-control-bjf-sea-turquoise-delay-pedal/) and the [Prussian Blue reverb](/shop/amps-effects/one-control-bjf-prussian-blue-reverb-pedal/). We list no single delay and reverb pedal from this brand, so you would use the two together.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What does One Control BJF mean?', a: 'BJF refers to Björn Juhl, who designed the circuits. The name BJFE is used for his own line of pedals.' },
+      { q: 'What power supply do they need?', a: 'Read the voltage, current and polarity on the pedal or in its manual, and match your supply to it. The wrong supply can damage a pedal.' },
+      { q: 'Which fuzz guitar pedal works with bass?', a: 'Try one with your own bass if you can. Some fuzz circuits cut the low notes. [Ask us](/contact/) and we will check the details for you.' },
+      { q: 'Is there a chorus or tremolo?', a: 'Yes. The [Dimension Blue Monger](/shop/amps-effects/one-control-bjf-dimension-blue-monger-chorus-flanger-pedal/) does chorus and flanger, and the [Tiger Lily](/shop/amps-effects/one-control-bjf-tiger-lily-tremolo-pedal/) is a tremolo.' },
+    ],
+  },
+
+  'se-electronics': {
+    title: 'sE Electronics Microphones & Filters',
+    description: 'Shop sE Electronics microphones: X1S, sE7, sE8, NEOM USB, tube models and matched pairs for home or studio. AUD inc. GST, Australian stock.',
+    h1: 'sE Electronics Microphones',
+    intro: 'sE Electronics makes studio microphones for voices and instruments. The range runs from a simple USB model to tube microphones for professional rooms.',
+    sections: [
+      {
+        heading: 'Which sE Electronics microphone is best for vocals?',
+        paragraphs: [
+          'For most home studios, a large condenser microphone is the natural choice, because it picks up the detail in a voice. You need an audio interface with 48V phantom power to run one. If you have no interface and only want to speak or sing into a computer, choose a USB microphone.',
+          'The [X1A](/shop/music-audio/se-electronics-x1a-condenser-microphone/) is the lower-cost condenser. The [sE Electronics X1S](/shop/music-audio/se-electronics-x1s-condenser-microphone-vocal-pack/) comes as a vocal pack. The [sE Electronics NEOM](/shop/music-audio/se-electronics-neom-usb-microphone/) plugs straight in by USB.',
+        ],
+      },
+      {
+        heading: 'Which model should you use for instruments?',
+        paragraphs: [
+          'Small condenser microphones suit acoustic guitar, cymbals, strings and choirs, because they capture quick, detailed sounds. Use one for a single guitar and two for a stereo picture. A matched pair has been chosen to sound alike, so the left and right sides stay balanced. A boundary microphone sits flat inside a kick drum or piano.',
+          'See the [sE Electronics sE7](/shop/music-audio/se-electronics-se-7-small-diaphragm-condenser-microphone-single/), which also comes as a [pair](/shop/music-audio/se-electronics-se-7-pair-small-diaphragm-condenser-mics/), and the [sE Electronics sE8](/shop/music-audio/se-electronics-se8-condensor-microphone/). The [BL8](/shop/music-audio/se-electronics-bl8-boundary-microphone/) is the boundary model.',
+        ],
+      },
+      {
+        heading: 'Why would you pay more for a tube microphone?',
+        paragraphs: [
+          'A tube microphone uses a small valve in its circuit, which many engineers like for a warm, rich vocal. It also needs its own power supply and more care. It is a choice of taste, not a rule. If your room echoes, spend money on treating the room before you buy one.',
+          'The [Z5600A II](/shop/music-audio/se-electronics-z5600a-ii-multi-pattern-tube-condenser-microphone/) has several pickup patterns. The [Gemini II](/shop/music-audio/se-electronics-gemini-ii-dual-tube-studio-condenser-microphone/) uses two tubes. The [RNT](/shop/music-audio/se-electronics-rnt-tube-valve-condenser-microphone/) was made with Rupert Neve Designs.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do sE Electronics microphones need phantom power?', a: 'The standard condensers need 48V from your interface. Tube models use their own power supply, and the NEOM is powered by USB.' },
+      { q: 'Is there an sE Electronics Reflexion Filter?', a: 'Yes. The [guitaRF](/shop/music-audio/se-electronics-guitarf-reflexion-filter-mic-stand/) is a filter and stand made for recording guitar amps.' },
+      { q: 'What is the sE Electronics RN17?', a: 'The [RN17](/shop/music-audio/se-electronics-rupert-neve-rn17-small-diaphragm-instrument-microphone-single/) is a small instrument microphone made with Rupert Neve Designs.' },
+      { q: 'What else do I need to start recording?', a: 'A stand, an XLR cable, a pop filter and an audio interface. The [X1S studio bundle](/shop/music-audio/se-electronics-x1s-condenser-microphone-studio-bundle/) covers several of these, so check what is in the box.' },
+    ],
+  },
+
+  tamron: {
+    title: 'Tamron Lenses for Sony, Nikon Z & Canon RF',
+    description: 'Compare Tamron lenses for Sony E, Nikon Z and Canon RF: travel zooms, fast f/2.8 zooms and telephotos. Prices in AUD inc. GST, Australian stock.',
+    h1: 'Tamron Lenses for Mirrorless Cameras',
+    intro: 'Tamron lenses give mirrorless users strong zoom choices at a fair price. Check your camera mount first, then your sensor size, then the zoom range.',
+    sections: [
+      {
+        heading: 'Which Tamron lenses fit your camera?',
+        paragraphs: [
+          'The mount must match exactly. A lens for Sony E will not fit Nikon Z or Canon RF. Next, check the sensor. Lenses marked Di III are made for full-frame mirrorless cameras. Lenses marked Di III-A are made for the smaller APS-C sensor, and will crop the picture on a full-frame body.',
+          'Most of our stock is Tamron Sony E mount. There is also a choice of Tamron for Nikon Z, such as the [16-30mm f/2.8 G2](/shop/photography/tamron-16-30mm-f-2-8-di-iii-vxd-g2-lens-nikon-z/). For Tamron for Canon RF, see the [11-20mm f/2.8](/shop/photography/tamron-11-20mm-f-2-8-diiii-a-rxd-lens-for-canon-rf/), which is an APS-C lens.',
+        ],
+      },
+      {
+        heading: 'Which zoom is best for everyday use?',
+        paragraphs: [
+          'For low light, choose a zoom that stays at f/2.8, because it lets in more light and blurs the background. For travel, choose a longer range so you change lenses less often. The trade is simple: fast zooms are better in dark rooms, and long zooms are better when you cannot get closer.',
+          'The [Tamron 28-75mm f/2.8 G2](/shop/photography/tamron-28-75mm-f-2-8-di-iii-vxd-g2-lens-sony-e/) is a classic wedding and event lens. The [Tamron 28-200](/shop/photography/tamron-28-200mm-f-2-8-5-6-di-iii-rxd-lens-for-sony-e/) is a one-lens travel choice. On APS-C, the [Tamron 17-70mm](/shop/photography/tamron-17-70mm-f-2-8-di-iii-a-vc-rxd-lens-for-sony-e/) covers most days.',
+        ],
+      },
+      {
+        heading: 'Which lens should you use for wildlife and sport?',
+        paragraphs: [
+          'Go for reach first. A 300mm lens is a fair start for sport from the sideline. For birds, 400mm is more useful. Long lenses magnify every shake, so built-in stabilisation helps when you shoot by hand. Weight matters too, because you may carry the lens all day.',
+          'The [Tamron 50-400](/shop/photography/tamron-50-400mm-f-4-5-6-3-di-iii-vc-vxd-lens-for-sony-e/) has stabilisation and a very wide range. The [Tamron 70-300](/shop/photography/tamron-70-300mm-f-4-5-6-3-di-iii-rxd-lens-for-nikon-z/) for Nikon Z is the lower-cost choice.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Tamron lenses support autofocus?', a: 'Yes. The models we list have autofocus motors, shown as RXD or VXD in the name. VXD is Tamron’s faster motor.' },
+      { q: 'What does VC mean?', a: 'VC stands for Vibration Compensation, which is Tamron’s name for image stabilisation.' },
+      { q: 'Is the Tamron 35-150 good for portraits?', a: 'Yes. The [35-150mm f/2-2.8](/shop/photography/tamron-35-150mm-f-2-2-8-di-iii-vxd-lens-sony-e/) covers the most common portrait lengths and opens to f/2 at the wide end. It is a heavy lens.' },
+      { q: 'Do these lenses have an Australian warranty?', a: 'Yes. We sell genuine Australian stock with the local maker’s warranty. [Contact us](/contact/) with any questions.' },
+    ],
+  },
+
+  toca: {
+    title: 'Toca Hand Percussion, Chimes & Timbales',
+    description: 'Shop Toca hand percussion: bar chimes, tone bars, castanets, rainsticks, didgeridoos, a cajon and timbales. AUD inc. GST, Australian stock.',
+    h1: 'Toca Hand Percussion',
+    intro: 'Toca hand percussion covers simple sounds that anyone can play, along with timbales for the stage. It suits classrooms, bands and music therapy.',
+    sections: [
+      {
+        heading: 'Which Toca hand percussion should you start with?',
+        paragraphs: [
+          'For a class or a group, choose instruments that sound good with no practice. A rainstick, tone bars and a set of chimes all do this. For a band, choose one that adds rhythm, such as a cajon. Think about noise as well, because some instruments are loud in a small room.',
+          'The [24 inch rainstick](/shop/drums-percussion/toca-bamboo-painted-24in-rainstick/) and the [3-note tone bars](/shop/drums-percussion/toca-3-note-tone-bars-w-mallet/) are low-cost, small hand percussion instruments. The [bongo flip cajon](/shop/drums-percussion/toca-14in-bongo-flip-cajon-brown-sunburst-satin/) suits players who want a drum they can hold.',
+        ],
+      },
+      {
+        heading: 'What can you use chimes for?',
+        paragraphs: [
+          'Chimes make a shimmering sweep that marks a change in a song or a story. Teachers also use them to get attention gently. More bars give a longer sweep, and two rows sound thicker than one. A damper lets you stop the sound quickly, which helps on stage and in recordings.',
+          'Start with the [26-bar dream chimes](/shop/drums-percussion/toca-hollow-26-bar-dream-chimes/). The [32-bar set](/shop/drums-percussion/toca-32-bar-chimes-w-damper/) has a damper, and the [70-bar set](/shop/drums-percussion/toca-double-row-70-bar-chimes/) has a double row.',
+        ],
+      },
+      {
+        heading: 'Are Toca timbales right for your band?',
+        paragraphs: [
+          'Timbales are two shallow metal drums on a stand, played with thin sticks. They are loud and bright, and they lead the fills in salsa and other Latin styles. The two numbers in the name are the drum sizes in inches. Smaller drums are higher in pitch and easier to move.',
+          'The [Player Series 13 and 14 inch set](/shop/drums-percussion/toca-tpt1314-player-series-timbales-w-stand/) is the lower-cost choice. The [Pro Line 14 and 15 inch set](/shop/drums-percussion/toca-tpt1415-pro-line-timbales-w-stand-black-copper/) is larger. Both come with a stand.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Toca hand percussion suitable for children?', a: 'Many pieces are easy for children to use with an adult nearby. Small parts and mallets can be a risk for very young children.' },
+      { q: 'What are the Toca Duro didgeridoos made from?', a: 'They are listed as synthetic, not wood, so they are light and hard to crack. They are not traditional instruments made by Aboriginal artists. See the [48 inch model](/shop/brass-woodwind/toca-duro-48in-didgeridoo-small/).' },
+      { q: 'Do you sell a hand percussion set?', a: 'We do not list one from Toca. You can build your own from single hand held percussion instruments, such as chimes, a rainstick and the [castanet machine](/shop/drums-percussion/toca-castanet-machine/).' },
+      { q: 'Which is the easiest Latin percussion instrument here?', a: 'The castanet machine is simple, because you tap it instead of learning finger patterns. Other hand percussion instruments, such as the cajon, take a little more time.' },
+    ],
+  },
+
+  eizo: {
+    title: 'EIZO Monitor Range: ColorEdge & FlexScan',
+    description: 'Choose an EIZO monitor for photo, video or office work: ColorEdge CS and CG, FlexScan and the EX5 sensor. AUD inc. GST, Australian stock.',
+    h1: 'EIZO Monitor Range for Colour Work',
+    intro: 'An EIZO monitor is built to show colour you can trust. Photographers, video editors and print studios use them when the final result must match the screen.',
+    sections: [
+      {
+        heading: 'Which EIZO monitor should you buy?',
+        paragraphs: [
+          'Start with the work you do. For photos and print, the CS models give accurate colour at a lower price. For paid video and film work, the CG models add tools for HDR and calibrate themselves. For office work, a FlexScan model is enough. Then choose the size and resolution that suit your desk.',
+          'The [CS2400S](/shop/computers/eizo-coloredge-cs2400s-24-inch-led-monitor/) is the 24 inch starting point. The [EIZO CS2731](/shop/computers/eizo-coloredge-cs2731-27-inch-ips-monitor/) is a 27 inch model, and the [EIZO CS2740](/shop/computers/eizo-coloredge-cs2740-4k-27-inch-led-monitor/) is 27 inches in 4K.',
+        ],
+      },
+      {
+        heading: 'What is the difference between ColorEdge CS and CG?',
+        paragraphs: [
+          'Both are colour-accurate, and both can be calibrated. The main difference is the sensor. CG monitors have one built in, so they can check and correct themselves on a schedule. CS monitors need a separate sensor that you place on the screen. CG models also offer more tools for video and HDR work.',
+          'In the EIZO ColorEdge CG line, compare the [EIZO CG2700S](/shop/computers/eizo-coloredge-cg2700s-27-inch-hdr-monitor/), the 4K [EIZO CG2700X](/shop/computers/eizo-coloredge-cg2700x-27-inch-4k-hdr-monitor/) and the 30 inch [CG3100X](/shop/computers/eizo-coloredge-cg3100x-4k-30-inch-hdr-monitor/).',
+        ],
+      },
+      {
+        heading: 'How often should you calibrate a monitor?',
+        paragraphs: [
+          'Every one to three months is a common habit for colour work. Screens drift slowly, so you may not notice the change by eye. Let the monitor warm up for about half an hour first, and keep the room light steady. Calibrate again before an important print job or a final grade.',
+          'The [EX5 sensor](/shop/computers/eizo-ex5-calibration-sensor-monitor-calibrator/) is a monitor calibrator made by EIZO. It suits CS monitors, which have no sensor inside.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is an EIZO monitor worth it for photography?', a: 'It is if you print or deliver paid work. If you only share photos online, a good standard monitor may be enough.' },
+      { q: 'Which model suits office work?', a: 'The [FlexScan EV2795](/shop/computers/eizo-flexscan-ev2795-27-inch-led-monitor/) is a 27 inch screen made for business use.' },
+      { q: 'Do you sell EIZO monitors with a local warranty?', a: 'Yes. We sell genuine Australian stock with the local maker’s warranty.' },
+      { q: 'Where can I buy an EIZO monitor in Australia?', a: 'You can order any EIZO monitor Australia-wide from us. Orders over $500 AUD ship free, and our [shipping](/shipping/) page has the details.' },
+    ],
+  },
 };

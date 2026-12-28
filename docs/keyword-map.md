@@ -4623,6 +4623,242 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | nord wave 2 performance synthesizer | (none) | 30 | n/a |
 | nord drum 3p modeling percussion synthesizer | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 11 (Semrush Australia, approved 2026-12-28)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Palmer | dj palmer | palmer pedalbay |
+| Samsung | samsung projector | samsung qet |
+| LP | gibson lp guitar | lp latin percussion instruments |
+| Polar Pro | nd filter polar pro | polarpro |
+| Promark | promark drum | promark drumsticks |
+| DXP | dxp drum kit | dxp drums |
+| Native Instruments | native instruments guitar session | native instruments keyboard |
+| One Control | (none) | one control bjf |
+| SE Electronics | se electronics 4400a microphone | se electronics |
+| Toca | toca | toca hand percussion |
+
+### `/brands/palmer/` Palmer (primary: palmer pedalbay)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| palmer pedalbay 40 | (none) | 20 | n/a |
+| palmer pedalbay 60 | (none) | 20 | n/a |
+| palmer pedalbay 80 | (none) | 20 | n/a |
+| palmer monicon | (none) | 20 | n/a |
+| guitar amp attenuator | IC | 110 | 18 |
+| pedalboard power supplies | (none) | 30 | n/a |
+| guitar pedal boards | C | 320 | 10 |
+
+### `/brands/samsung/` Samsung (primary: samsung qet)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| samsung qet 50 | (none) | 20 | n/a |
+| samsung qet 55 | (none) | 20 | n/a |
+| samsung qet 75 | (none) | 20 | n/a |
+| digital signage display | IC | 1,000 | 16 |
+| commercial display | IC | 170 | 9 |
+| 24 inch monitor | IC | 2,400 | 27 |
+| curved monitors | C | 880 | 19 |
+
+### `/brands/shimoda/` Shimoda (primary: shimoda camera bag)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| shimoda backpack | N | 50 | 15 |
+| shimoda urban explore 25 | (none) | 40 | n/a |
+| shimoda action x30 v2 | (none) | 30 | n/a |
+| shimoda action x50 v2 | (none) | 30 | n/a |
+| shimoda core units | (none) | 20 | n/a |
+| shimoda x70 hd | (none) | 20 | n/a |
+| shimoda roller | (none) | 20 | n/a |
+
+### `/brands/ufip/` UFIP (primary: ufip cymbals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ufip bionic series | (none) | 20 | n/a |
+| ufip class series | (none) | 20 | n/a |
+| ufip natural series | (none) | 20 | n/a |
+| ufip supernova | (none) | 20 | n/a |
+| ufip crash | (none) | 20 | n/a |
+| ufip ride | (none) | 20 | n/a |
+| ufip hi hats | (none) | 20 | n/a |
+| ufip cymbal pack | (none) | 20 | n/a |
+
+### `/brands/audient/` Audient (primary: audient interface)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| audient evo4 | (none) | 40 | n/a |
+| audient evo 8 audio interface | (none) | 20 | n/a |
+| audient id14 audio interface | (none) | 20 | n/a |
+| audient id 48 | IT | 110 | 18 |
+| audient oria | N | 70 | 19 |
+| audient nero | (none) | 30 | n/a |
+| audient asp800 | IT | 90 | 15 |
+| audient evo sp8 | (none) | 30 | n/a |
+
+### `/brands/lp/` LP (primary: lp latin percussion instruments)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| latin percussion cabasa | (none) | 20 | n/a |
+| latin percussion vibra slap | (none) | 40 | n/a |
+| latin percussion chimes | (none) | 20 | n/a |
+| latin percussion guiro | (none) | 20 | n/a |
+| latin percussion claves | (none) | 20 | n/a |
+| latin percussion table | (none) | 20 | n/a |
+
+### `/brands/mackie/` Mackie (primary: mackie speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mackie thump speakers | NT | 110 | 17 |
+| mackie thump go | IC | 170 | 15 |
+| mackie thump 215 | (none) | 20 | n/a |
+| mackie thump 212 | (none) | 20 | n/a |
+| mackie showbox | IC | 140 | 16 |
+| mackie subwoofer | (none) | 30 | n/a |
+| mackie dlz creator | (none) | 30 | n/a |
+| mackie mixers | (none) | 40 | n/a |
+
+### `/brands/parallel-audio/` Parallel Audio (primary: parallel audio)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| portable pa | C | 170 | 12 |
+| portable pa system | C | 1,000 | 12 |
+| wireless pa system | IC | 140 | 9 |
+| pa system for schools | IC | 70 | 1 |
+| pa system for sale | T | 110 | 11 |
+| portable pa systems with wireless microphone | C | 140 | 10 |
+
+### `/brands/polar-pro/` Polar Pro (primary: polarpro)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| polarpro litechaser | (none) | 20 | n/a |
+| polarpro iphone 17 | (none) | 30 | n/a |
+| polarpro iphone case | (none) | 20 | n/a |
+| polarpro helix | (none) | 20 | n/a |
+| polarpro recon | (none) | 20 | n/a |
+| polarpro vnd filter | (none) | 20 | n/a |
+| polarpro mist filter | (none) | 20 | n/a |
+
+### `/brands/promark/` Promark (primary: promark drumsticks)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| promark rebound | (none) | 20 | n/a |
+| promark forward 5a | (none) | 20 | n/a |
+| promark firegrain | (none) | 20 | n/a |
+| promark 7a | (none) | 20 | n/a |
+| promark 747 | (none) | 20 | n/a |
+| promark classic 5b | (none) | 20 | n/a |
+| promark drum sticks | (none) | 30 | n/a |
+
+### `/brands/decimator-design/` Decimator Design (primary: decimator design)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| decimator design md-hx | (none) | 20 | n/a |
+| sdi multiviewer | (none) | 20 | n/a |
+| hdmi multiviewer | IC | 90 | 9 |
+| sdi to hdmi converter | C | 90 | 9 |
+| hdmi to sdi converter | IC | 90 | 8 |
+| video multiviewer | (none) | 50 | n/a |
+
+### `/brands/dxp/` DXP (primary: dxp drums)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dxp drum throne | (none) | 20 | n/a |
+| dxp drum stool | (none) | 20 | n/a |
+| drum throne with backrest | C | 70 | 6 |
+| snare drum for sale | T | 110 | 7 |
+| drum stools | C | 90 | 8 |
+| cymbal stands | C | 70 | 9 |
+
+### `/brands/dynaudio/` Dynaudio (primary: dynaudio speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lyd5 dynaudio | (none) | 40 | n/a |
+| dynaudio bm6a | (none) | 30 | n/a |
+| dynaudio bm5a mkiii | (none) | 20 | n/a |
+| dynaudio bm15a | (none) | 20 | n/a |
+| dynaudio 9s subwoofer | (none) | 20 | n/a |
+| buy dynaudio speakers | (none) | 20 | n/a |
+
+### `/brands/lilliput/` Lilliput (primary: lilliput monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lilliput a7s | (none) | 20 | n/a |
+| lilliput a5 | (none) | 20 | n/a |
+| lilliput h7s | (none) | 20 | n/a |
+| lilliput fs7 | (none) | 20 | n/a |
+| lilliput a11 | (none) | 20 | n/a |
+| lilliput pvm210s | (none) | 20 | n/a |
+| camera monitors | C | 90 | 12 |
+| field monitor | IC | 50 | 14 |
+
+### `/brands/native-instruments/` Native Instruments (primary: native instruments keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| native instruments maschine | C | 210 | 27 |
+| native instruments maschine mk3 | IC | 70 | 23 |
+| maschine mikro | IC | 90 | 21 |
+| native instruments komplete kontrol | (none) | 30 | n/a |
+| native instruments kontrol s61 | (none) | 20 | n/a |
+| native instruments 88 key | (none) | 20 | n/a |
+| traktor dj controller | IT | 50 | 18 |
+
+### `/brands/one-control/` One Control (primary: one control bjf)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| overdrive guitar pedal | C | 140 | 18 |
+| overdrive pedals | C | 110 | 15 |
+| fuzz pedals | C | 260 | 21 |
+| fuzz guitar pedal | C | 50 | 8 |
+| boost effect pedal | T | 110 | 8 |
+| delay and reverb pedal | C | 110 | 10 |
+
+### `/brands/se-electronics/` SE Electronics (primary: se electronics)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| se electronics se8 | (none) | 50 | n/a |
+| se electronics se7 | (none) | 20 | n/a |
+| se electronics x1s | (none) | 20 | n/a |
+| se electronics neom | (none) | 20 | n/a |
+| se electronics rn17 | (none) | 20 | n/a |
+| se electronics reflexion filter | (none) | 20 | n/a |
+
+### `/brands/tamron/` Tamron (primary: tamron lenses)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tamron 28-75mm f/2.8 | C | 720 | 20 |
+| tamron 35-150 | IT | 480 | 20 |
+| tamron 17-70mm | IC | 320 | 19 |
+| tamron 28-200 | C | 320 | 18 |
+| tamron 50-400 | C | 140 | 18 |
+| tamron 70-300 | C | 260 | 18 |
+| tamron for nikon z | NT | 70 | 17 |
+| tamron for canon rf | IT | 70 | 24 |
+| tamron sony e mount | IT | 70 | 20 |
+
+### `/brands/toca/` Toca (primary: toca hand percussion)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hand percussion instruments | (none) | 40 | n/a |
+| hand held percussion instruments | IC | 70 | 9 |
+| small hand percussion instruments | (none) | 20 | n/a |
+| hand percussion set | (none) | 20 | n/a |
+| latin percussion instrument | (none) | 30 | n/a |
+
+### `/brands/eizo/` EIZO (primary: eizo monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| eizo monitors | IC | 170 | 25 |
+| eizo coloredge | IC | 70 | 15 |
+| eizo cs2740 | (none) | 50 | n/a |
+| eizo cg2700s | (none) | 30 | n/a |
+| eizo cg2700x | (none) | 30 | n/a |
+| eizo cs2731 | (none) | 20 | n/a |
+| monitor calibrator | C | 70 | 17 |
+| eizo monitor australia | (none) | 30 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -4849,24 +5085,24 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Kiloview | kiloview encoder | (none) | 20 | n/a |
 | Brand: Lowepro | lowepro camera bags | NT | 590 | 31 |
 | Brand: Nord | nord keyboard | NC | 320 | 22 |
-| Brand: Palmer | dj palmer | I | 390 | 16 |
-| Brand: Samsung | samsung projector | IT | 2900 | 28 |
+| Brand: Palmer | palmer pedalbay | (none) | 20 | n/a |
+| Brand: Samsung | samsung qet | (none) | 20 | n/a |
 | Brand: Shimoda | shimoda camera bag | C | 140 | 18 |
 | Brand: UFIP | ufip cymbals | (none) | 40 | n/a |
 | Brand: Audient | audient interface | NC | 70 | 7 |
-| Brand: LP | gibson lp guitar | T | 480 | 18 |
+| Brand: LP | lp latin percussion instruments | IT | 70 | 22 |
 | Brand: Mackie | mackie speakers | T | 170 | 17 |
 | Brand: Parallel Audio | parallel audio | (none) | 20 | n/a |
-| Brand: Polar Pro | nd filter polar pro | C | 50 | 17 |
-| Brand: Promark | promark drum | C | 110 | 19 |
+| Brand: Polar Pro | polarpro | IC | 320 | 28 |
+| Brand: Promark | promark drumsticks | C | 110 | 19 |
 | Brand: Decimator Design | decimator design | (none) | 20 | n/a |
-| Brand: DXP | dxp drum kit | C | 320 | 6 |
+| Brand: DXP | dxp drums | IC | 90 | 6 |
 | Brand: Dynaudio | dynaudio speakers | T | 170 | 27 |
 | Brand: Lilliput | lilliput monitor | C | 90 | 15 |
-| Brand: Native Instruments | native instruments guitar session | (none) | 30 | n/a |
-| Brand: SE Electronics | se electronics 4400a microphone | (none) | 20 | n/a |
+| Brand: Native Instruments | native instruments keyboard | (none) | 30 | n/a |
+| Brand: SE Electronics | se electronics | N | 140 | 19 |
 | Brand: Tamron | tamron lenses | NT | 480 | 19 |
-| Brand: Toca | toca | IT | 1900 | 62 |
+| Brand: Toca | toca hand percussion | (none) | 20 | n/a |
 | Brand: EIZO | eizo monitor | IC | 320 | 20 |
 | Brand: Furch Guitars | furch guitars | NC | 320 | 18 |
 | Brand: Hosa Technology | hosa technology cables | (none) | 20 | n/a |
@@ -4973,6 +5209,7 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Gretsch Guitars | gretsch guitars bass | IC | 50 | 16 |
 | Brand: Mogami | mogami cable | C | 140 | 12 |
 | Brand: Neotech | neotech bass strap | (none) | 20 | n/a |
+| Brand: One Control | one control bjf | (none) | 20 | n/a |
 | Brand: Pentax | pentax camera | IT | 590 | 28 |
 | Brand: Phottix | flash phottix | (none) | 20 | n/a |
 | Brand: UDG | udg dj booth | (none) | 40 | n/a |

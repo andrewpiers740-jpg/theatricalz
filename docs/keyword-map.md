@@ -8165,8 +8165,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: symply-sas-1ru-half-height-archiving-drive-lto-9 | symply sas 1ru half height lto 9 archiving drive | Name | n/a | n/a |
 | Product: symply-sas-xth-half-height-archiving-drive-lto-9 | symply sas xth half height lto 9 archiving drive | Name | n/a | n/a |
 | Product: symply-xth-half-height-archiving-drive-upgrade-lto-9 | symply xth half height lto 9 archiving drive upgrade | Name | n/a | n/a |
-| Product: tentacle-sync-e-mk2-timecode-generator-with-bluetooth-dual-set | tentacle sync e mkii timecode generator | Informational/Transactional (US) | 70 | 20 |
-| Product: tentacle-sync-e-mk2-timecode-generator-with-bluetooth-single-unit | tentacle sync e mkii timecode generator with bluetooth single unit | Name | n/a | n/a |
 | Product: tether-tools-rock-solid-vesa-go-monitor-mount-for-tripods | tether tools rock solid vesa go monitor mount | Fallback (US) | 10 | n/a |
 | Product: tether-tools-rock-solid-vesa-studio-monitor-mount | tether tools rock solid vesa studio monitor mount | Name | n/a | n/a |
 | Product: tilta-boulder-camera-cart-gray | tilta boulder camera cart | Informational (US) | 210 | 15 |
@@ -14527,7 +14525,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: tannoy-gold-8-8in-nearfield-studio-monitor-single | tannoy gold 8 8 nearfield studio monitor single | Name | n/a | n/a |
 | Product: tascam-ca-xlr2d-c-xlr-microphone-adapter-kit-for-canon-cameras | tascam ca xlr2d c xlr microphone adapter kit for canon cameras | Name | n/a | n/a |
 | Product: tascam-cd-400u-cd-sd-usb-player-with-bluetooth-and-am-fm-tuner | tascam cd 400u cd sd usb player with bluetooth and am fm tuner | Name | n/a | n/a |
-| Product: tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder | tascam dr-05xp 2-channel 32-bit float portable audio recorder | Fallback | 10 | n/a |
 | Product: tascam-dr-05xp-2ch-portable-32-bit-handheld-recorder-w-usb-c | tascam dr 05xp 2ch portable 32 bit handheld recorder w usb c | Name | n/a | n/a |
 | Product: tascam-dr-07x-portable-handheld-recorder | tascam dr 07x portable handheld recorder | Name | n/a | n/a |
 | Product: tascam-dr-07xp-2ch-portable-32-bit-handheld-recorder-w-usb-c-adjustable-mics | tascam dr 07xp 2ch portable 32 bit handheld recorder w usb c adjustable mics | Name | n/a | n/a |
@@ -14538,7 +14535,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: tascam-model-12-digital-mixer-multitrack-recorder | tascam model 12 digital mixer multitrack recorder | Name | n/a | n/a |
 | Product: tascam-model-24-digital-mixer-multitrack-recorder | tascam model 24 digital mixer multitrack recorder | Name | n/a | n/a |
 | Product: tascam-portacapture-x6-multitrack-recorder | tascam portacapture x6 multitrack recorder | Fallback | 10 | n/a |
-| Product: tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder | tascam portacapture x8 6 input 8 track handheld adaptive multitrack recorder | Name | n/a | n/a |
 | Product: tascam-portacapture-x8-multi-track-handheld-recorder | tascam portacapture x8 multi-track recorder | Fallback | 10 | n/a |
 | Product: tascam-studio-bridge-multitrack-recorder-usb-audio-interface | tascam studio bridge multitrack recorder usb audio interface | Name | n/a | n/a |
 | Product: tc-electronic-clarity-m-stereo-stereo-audio-meter-w-7in-high-res-display-and-usb | tc electronic clarity m stereo stereo audio meter w 7 high res display and usb | Name | n/a | n/a |

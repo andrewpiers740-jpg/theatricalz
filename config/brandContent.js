@@ -5444,7 +5444,7 @@ export const BRAND_CONTENT = {
         heading: 'How does Tentacle Sync work?',
         paragraphs: [
           'You put one small box on each camera and one on your audio recorder. Each box is a timecode generator, and you set them all to the same time with a phone app. The box sends that time to the camera, either to a timecode input or onto an audio track. Your editing software uses it to match clips.',
-          'The [Sync E Mk2 single unit](/shop/audio-visual/tentacle-sync-e-mk2-timecode-generator-with-bluetooth-single-unit/) is one box. The [dual set](/shop/audio-visual/tentacle-sync-e-mk2-timecode-generator-with-bluetooth-dual-set/) suits one camera and one recorder. Add one Tentacle Sync E Mk2 for each extra camera on your shoot.',
+          'The [Sync E Mk2 single unit](/shop/video/tentacle-sync-sync-e-mk2-timecode-generator-with-bluetooth-5-0-single-unit/) is one box. The [dual set](/shop/video/tentacle-sync-sync-e-mk2-timecode-generator-with-bluetooth-5-0-dual-set/) suits one camera and one recorder. Add one Tentacle Sync E Mk2 for each extra camera on your shoot.',
         ],
       },
       {

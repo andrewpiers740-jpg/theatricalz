@@ -5772,52 +5772,6 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     ]
   },
   {
-    "slug": "tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder",
-    "name": "Tascam Portacapture X8 6-Input / 8-Track Handheld Adaptive Multitrack Recorder",
-    "brand": "Tascam",
-    "category": "music-audio",
-    "subcategory": "Recorders & Mixers",
-    "price": 758,
-    "sku": "tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder",
-    "stockShort": "In stock",
-    "shortDescription": "Portable audio recorder from Tascam. Record several sources at once on supported models.",
-    "description": "The Tascam Portacapture X8 6-Input / 8-Track Handheld Adaptive Multitrack Recorder is a portable audio recorder from Tascam. Record several sources at once on supported models. Portable and battery powered.",
-    "metaTitle": "Tascam Portacapture X8 6-Input / 8-Track Handheld Adaptive…",
-    "metaDescription": "Portable audio recorder from Tascam. Record several sources at once on supported models. The Tascam Portacapture X8 6-Input / 8-Track Handheld Adaptive…",
-    "content": [
-      {
-        "h2": "Tascam Portacapture X8 6-Input / 8-Track Handheld Adaptive Multitrack Recorder Overview",
-        "body": "The Tascam Portacapture X8 6-Input / 8-Track Handheld Adaptive Multitrack Recorder is a portable audio recorder from Tascam. Record several sources at once on supported models. Portable and battery powered."
-      },
-      {
-        "h2": "Key Features",
-        "sub": [
-          {
-            "h3": "Multitrack Recording",
-            "body": "Record several sources at once on supported models."
-          },
-          {
-            "h3": "Field Ready",
-            "body": "Portable and battery powered."
-          },
-          {
-            "h3": "High-Resolution Audio",
-            "body": "Professional-quality files for post-production."
-          }
-        ]
-      },
-      {
-        "h2": "Ideal Applications",
-        "body": "For film sound, podcasts, music and field recording."
-      }
-    ],
-    "images": [
-      "/images/products/music-audio/tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder.webp",
-      "/images/products/music-audio/tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder-2.webp",
-      "/images/products/music-audio/tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder-3.webp"
-    ]
-  },
-  {
     "slug": "tascam-portacapture-x6-multitrack-recorder",
     "name": "TASCAM Portacapture X6 Multitrack Recorder",
     "brand": "Tascam",
@@ -5906,52 +5860,6 @@ export const MUSIC_AUDIO_CATALOGUE_PRODUCTS = [
     "images": [
       "/images/products/music-audio/roland-r-07-portable-audio-recorder-red.webp",
       "/images/products/music-audio/roland-r-07-portable-audio-recorder-red-2.webp"
-    ]
-  },
-  {
-    "slug": "tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder",
-    "name": "Tascam DR-05XP 2-Channel 32-Bit Float Portable Audio Recorder",
-    "brand": "Tascam",
-    "category": "music-audio",
-    "subcategory": "Recorders & Mixers",
-    "price": 227,
-    "sku": "tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder",
-    "stockShort": "In stock",
-    "shortDescription": "Portable audio recorder from Tascam. Record several sources at once on supported models.",
-    "description": "The TASCAM DR-05XP 2-Channel 32-Bit Float Portable Audio Recorder is a portable audio recorder from Tascam. Record several sources at once on supported models. Portable and battery powered.",
-    "metaTitle": "Tascam DR-05XP 2-Channel 32-Bit Float Portable Audio…",
-    "metaDescription": "Portable audio recorder from Tascam. Record several sources at once on supported models. The TASCAM DR-05XP 2-Channel 32-Bit Float Portable Audio Recorder…",
-    "content": [
-      {
-        "h2": "Tascam DR-05XP 2-Channel 32-Bit Float Portable Audio Recorder Overview",
-        "body": "The TASCAM DR-05XP 2-Channel 32-Bit Float Portable Audio Recorder is a portable audio recorder from Tascam. Record several sources at once on supported models. Portable and battery powered."
-      },
-      {
-        "h2": "Key Features",
-        "sub": [
-          {
-            "h3": "Multitrack Recording",
-            "body": "Record several sources at once on supported models."
-          },
-          {
-            "h3": "Field Ready",
-            "body": "Portable and battery powered."
-          },
-          {
-            "h3": "High-Resolution Audio",
-            "body": "Professional-quality files for post-production."
-          }
-        ]
-      },
-      {
-        "h2": "Ideal Applications",
-        "body": "For film sound, podcasts, music and field recording."
-      }
-    ],
-    "images": [
-      "/images/products/music-audio/tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder.webp",
-      "/images/products/music-audio/tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder-2.webp",
-      "/images/products/music-audio/tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder-3.webp"
     ]
   },
   {

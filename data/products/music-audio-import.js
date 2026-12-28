@@ -37454,7 +37454,7 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "brand": "Tascam",
   "category": "music-audio",
   "subcategory": "Recorders & Mixers",
-  "price": 217,
+  "price": 227,
   "sku": "tascam-dr-05xp-2ch-portable-32-bit-handheld-recorder-w-usb-c",
   "stockShort": "In stock",
   "imported": true,
@@ -37490,7 +37490,9 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
    }
   ],
   "images": [
-   "/images/products/music-audio/tascam-dr-05xp-2ch-portable-32-bit-handheld-recorder-w-usb-c.webp"
+   "/images/products/music-audio/tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder.webp",
+   "/images/products/music-audio/tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder-2.webp",
+   "/images/products/music-audio/tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder-3.webp"
   ]
  },
  {
@@ -37985,7 +37987,9 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
    }
   ],
   "images": [
-   "/images/products/music-audio/tascam-portacapture-x8-multi-track-handheld-recorder.webp"
+   "/images/products/music-audio/tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder.webp",
+   "/images/products/music-audio/tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder-2.webp",
+   "/images/products/music-audio/tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder-3.webp"
   ]
  },
  {

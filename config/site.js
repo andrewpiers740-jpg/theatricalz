@@ -426,6 +426,10 @@ export const REDIRECTS = [
   { from: '/shop/music-audio/genelec-8330a-sam-series-5-inch-100w-active-studio-monitor-single/', to: '/shop/music-audio/genelec-8330a-sam-5in-active-studio-monitor-single/' },
   { from: '/shop/music-audio/genelec-8340a-sam-series-6-5-inch-300w-active-studio-monitor-single/', to: '/shop/music-audio/genelec-8340a-sam-6-5in-active-studio-monitor-single/' },
   { from: '/shop/music-audio/genelec-8350a-sam-series-8-inch-350w-active-studio-monitor-single/', to: '/shop/music-audio/genelec-8350a-sam-8in-active-studio-monitor-single/' },
+  { from: '/shop/audio-visual/tentacle-sync-e-mk2-timecode-generator-with-bluetooth-single-unit/', to: '/shop/video/tentacle-sync-sync-e-mk2-timecode-generator-with-bluetooth-5-0-single-unit/' },
+  { from: '/shop/audio-visual/tentacle-sync-e-mk2-timecode-generator-with-bluetooth-dual-set/', to: '/shop/video/tentacle-sync-sync-e-mk2-timecode-generator-with-bluetooth-5-0-dual-set/' },
+  { from: '/shop/music-audio/tascam-portacapture-x8-6-input-8-track-handheld-adaptive-multitrack-recorder/', to: '/shop/music-audio/tascam-portacapture-x8-multi-track-handheld-recorder/' },
+  { from: '/shop/music-audio/tascam-dr-05xp-2-channel-32-bit-float-portable-audio-recorder/', to: '/shop/music-audio/tascam-dr-05xp-2ch-portable-32-bit-handheld-recorder-w-usb-c/' },
   // Products moved to the right category
   { from: '/shop/amps-effects/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/' },
   { from: '/shop/amps-effects/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/' },

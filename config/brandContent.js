@@ -5230,4 +5230,584 @@ export const BRAND_CONTENT = {
       { q: 'Can I look at the sun with them?', a: 'No. Never point any binoculars, scope or rangefinder at the sun. It can damage your eyes for life in a moment.' },
     ],
   },
+
+  owon: {
+    title: 'OWON Oscilloscope Range: Bench & Handheld',
+    description: 'Compare every OWON oscilloscope we stock: handheld, bench, touchscreen and USB models from 25MHz to 200MHz. AUD inc. GST, Australian stock.',
+    h1: 'OWON Oscilloscope Range',
+    intro: 'An OWON oscilloscope lets you see an electrical signal on a screen. Choose between a bench, handheld or USB model first, then check the speed.',
+    sections: [
+      {
+        heading: 'Which OWON oscilloscope should you choose?',
+        paragraphs: [
+          'Think about where you will use it. A bench model has a large screen and suits a workshop or classroom. A handheld model runs on a battery, so it suits repairs in the field. A USB model has no screen of its own and uses your computer instead, which saves space and money.',
+          'For the bench, see the [SDS deep-memory model](/shop/audio-visual/owon-deep-memory-digital-storage-oscilloscope/). For field work, the [HDS2102S](/shop/audio-visual/owon-hds2102s-handheld-oscilloscope/) is an OWON handheld oscilloscope with a multimeter built in. The [VDS 25MHz model](/shop/audio-visual/owon-vds-series-pc-usb-oscilloscope-25-mhz-2-channels-multi-channel/) is a low-cost OWON USB oscilloscope.',
+        ],
+      },
+      {
+        heading: 'How much bandwidth do you need?',
+        paragraphs: [
+          'A common guide is to choose a bandwidth about five times higher than the fastest signal you want to measure. For audio and simple hobby projects, 25MHz is plenty. For most digital circuits, 100MHz is a good choice. Choose 200MHz for faster signals. You should also check the sample rate and the number of channels.',
+          'An OWON digital storage oscilloscope with a touchscreen comes in [70MHz](/shop/audio-visual/owon-tds-series-touchscreen-digital-storage-oscilloscope-70-mhz-1-gs-s/) and [200MHz](/shop/audio-visual/owon-tds-series-touchscreen-digital-storage-oscilloscope-200-mhz-2-gs-s/) versions. For finer detail, look at the 12-bit [XDS3102A](/shop/audio-visual/owon-xds3102a-n-in-1-12-bit-digital-storage-oscilloscope/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a four-channel OWON PC oscilloscope?', a: 'Yes. The [VDS3104](/shop/audio-visual/owon-100-mhz-1-gs-s-pc-usb-oscilloscope-4-channels-multi-channel/) shows four signals at once on your computer.' },
+      { q: 'What is the OWON HDS320S?', a: 'The [HDS320S](/shop/audio-visual/owon-hds320s-digital-oscilloscope/) is a handheld digital oscilloscope with a multimeter, so you carry one tool instead of two.' },
+      { q: 'Can I measure mains power with an OWON oscilloscope?', a: 'Only with the right probe, the right safety rating and proper training. Mains voltage can kill. If you are not sure, ask a licensed electrician.' },
+      { q: 'Do you ship OWON Australia-wide?', a: 'Yes. We send orders across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/) for delivery times and costs.' },
+    ],
+  },
+
+  valencia: {
+    title: 'Valencia Guitars: Classical Sizes 1/4 to 4/4',
+    description: 'Shop Valencia guitars for children and adults in 1/4, 1/2, 3/4 and full size, with left-handed and hybrid options. AUD inc. GST.',
+    h1: 'Valencia Guitars for Students',
+    intro: 'Valencia guitars are low-cost classical guitars with soft nylon strings. Get the size right first, because it matters most for a new player.',
+    sections: [
+      {
+        heading: 'Which size of Valencia guitars suits your child?',
+        paragraphs: [
+          'Go by height and arm length as well as age. As a rough guide, a 1/4 size suits ages four to six, a 1/2 size suits six to eight, and a 3/4 size suits eight to eleven. Older children and adults use full size, which is written as 4/4. If you are between sizes, choose the smaller one.',
+          'The [1/4 size](/shop/guitars-basses/valencia-vc101-1-4-size-classical-guitar/) and [1/2 size](/shop/guitars-basses/valencia-vc102-1-2-size-classical-guitar/) are for young beginners. The [VC103](/shop/guitars-basses/valencia-vc103-3-4-size-classical-guitar/) is a 3/4 classical guitar. The [VC204](/shop/guitars-basses/valencia-vc204-4-4-classical-nylon-string-guitar/) is a full-size classical nylon string guitar for teenagers and adults.',
+        ],
+      },
+      {
+        heading: 'What do the different series offer?',
+        paragraphs: [
+          'The 100 series costs the least and is made for first lessons. The 200 series adds more sizes, colours and left-handed models. Hybrid models have a slimmer neck, which helps small hands reach the strings. The 300 and 400 series are the next steps up. For school, a plain 100 or 200 series model is usually enough.',
+          'For a slimmer neck, see the [VC204H hybrid](/shop/guitars-basses/valencia-vc204h-hybrid-4-4-classical-guitar-natural/). For a better full-size model, compare the [VC304](/shop/guitars-basses/valencia-vc304-4-4-classical-guitar-natural/) with the [VC404](/shop/guitars-basses/valencia-vc404-4-4-classical-guitar-natural/). Each one is a Valencia nylon guitar, so do not fit steel strings, because they can damage the neck.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Valencia guitars come in left-handed?', a: 'Yes. Left-handed models include the [3/4 size](/shop/guitars-basses/valencia-vc103l-3-4-size-classical-guitar-left-handed/) and the [full size](/shop/guitars-basses/valencia-vc204l-4-4-classical-guitar-natural-left-handed/).' },
+      { q: 'Can I plug in a Valencia classical guitar?', a: 'The [VC304CE](/shop/guitars-basses/valencia-vc304ce-classical-guitar-w-cutaway-and-pickup-natural/) has a pickup and a cutaway. The other models are acoustic only.' },
+      { q: 'Is a Valencia acoustic guitar good for pop songs?', a: 'Yes, for learning chords. Nylon strings are gentle on the fingers but sound softer than steel, so loud strumming is less bright.' },
+      { q: 'How often should I tune it?', a: 'Every time you play. New nylon strings stretch for the first week or two, so they go flat quickly at first.' },
+    ],
+  },
+
+  avmatrix: {
+    title: 'AV Matrix Switcher & SDI Converter Range',
+    description: 'Find an AV Matrix switcher for live events and streaming, plus SDI and HDMI converters, splitters and encoders. AUD inc. GST, local stock.',
+    h1: 'AV Matrix Switcher, Converter & Encoder Range',
+    intro: 'An AV Matrix switcher lets one person change between cameras live. Add converters and splitters to connect the rest of your gear.',
+    sections: [
+      {
+        heading: 'Which AV Matrix switcher suits your event?',
+        paragraphs: [
+          'Count your cameras and computers, then look at the plugs they use. Six inputs are enough for most churches, schools and small shows. If you travel, choose a portable model with a screen built in, because you will not need a separate monitor. If you stream, choose one with USB, so your computer sees it like a webcam.',
+          'The [VS0601](/shop/audio-visual/av-matrix-vs0601-mini-6-channel-sdi-hdmi-multi-format-av-switcher/) is a small six-channel model. The [VS0601U](/shop/audio-visual/av-matrix-vs0601u-mini-6-channel-sdi-hdmi-multi-format-streaming-switcher/) adds streaming. The [PVS0615U](/shop/audio-visual/av-matrix-pvs0615u-portable-6-channel-switcher-with-usb-streaming-15-6-display/) is a portable AVMATRIX switcher with a 15.6-inch display.',
+        ],
+      },
+      {
+        heading: 'When do you need a converter or a splitter?',
+        paragraphs: [
+          'Use a converter when two devices have different plugs, such as an HDMI laptop and an SDI switcher. SDI cable locks in place and can run much further than HDMI, so it is better for long distances. Use a splitter, also called a distribution amplifier, when one picture must go to several screens at the same time.',
+          'The [AVMATRIX SC2030](/shop/audio-visual/av-matrix-sc2030-3g-sdi-hdmi-scaling-cross-converter/) works in both directions, so it is also an HDMI to SDI converter. The [AVMATRIX SD2080](/shop/audio-visual/avmatrix-sd2080-2-x-8-sdi-hdmi-splitter-converter/) feeds up to eight outputs. For 4K signals, see the [SC1221](/shop/audio-visual/avmatrix-sc1221-12g-hdmi2-0-12g-sdi-4k-converter/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can an AV Matrix switcher stream by itself?', a: 'Some connect to a computer by USB, and the computer sends the stream. To stream without one, use an encoder like the [SE1217](/shop/audio-visual/av-matrix-se1217-h-265-264-hdmi-streaming-encoder/).' },
+      { q: 'What is a matrix switcher?', a: 'It sends any input to any output. The [MSS0811](/shop/audio-visual/av-matrix-mss0811-8x8-sdi-matrix-switcher/) has eight inputs and eight outputs, which helps when several rooms share cameras.' },
+      { q: 'Is there an AVMATRIX HDMI to SDI converter for 4K?', a: 'Yes. The SC1221 takes HDMI 2.0 and gives you 12G-SDI. Use good 12G cable with it.' },
+      { q: 'Do you sell AVMATRIX cameras?', a: 'Yes. The [Eagle T10](/shop/audio-visual/avmatrix-eagle-t10-10x-zoom-tof-autofocus-live-stream-camera/) is a live stream camera with a 10x zoom.' },
+    ],
+  },
+
+  birddog: {
+    title: 'BirdDog Camera, Controller & NDI Range',
+    description: 'Compare every BirdDog camera for streaming and events, from the X1 to 4K Ultra models, plus controllers and NDI players. AUD inc. GST.',
+    h1: 'BirdDog Camera & NDI Range',
+    intro: 'Each BirdDog camera can turn, tilt and zoom by remote control. Choose by room size and resolution, then add a controller.',
+    sections: [
+      {
+        heading: 'Which BirdDog camera should you choose?',
+        paragraphs: [
+          'Start with the distance from the camera to the person speaking. A 12x zoom suits small and medium rooms. A 20x or 30x zoom suits a hall, a church or a theatre. Next, decide if you need 4K. HD is enough for most live streams, while 4K helps on large screens and gives you more room to crop.',
+          'The [BirdDog X1](/shop/streaming-podcasting/birddog-x1-ptz-camera-with-20x-zoom/) with a 20x zoom is a good first BirdDog PTZ camera, and it also comes with a [30x zoom](/shop/streaming-podcasting/birddog-x1-ptz-camera-with-30x-optical-zoom/). The [BirdDog X1 Ultra](/shop/streaming-podcasting/birddog-x1-ultra-ptz-camera-with-12x-zoom/) has a 12x zoom for closer work.',
+        ],
+      },
+      {
+        heading: 'When are the higher models worth it?',
+        paragraphs: [
+          'Pay more when the camera has to work without a full-time operator, or when picture quality is critical. AI tracking follows a presenter around the stage, which helps small teams. Larger models have better sensors and lenses for dim rooms. For outdoor use, choose a model made for weather, because a normal indoor camera will not last.',
+          'The [BirdDog X4 Ultra](/shop/streaming-podcasting/birddog-x4-ultra-4k-ptz-camera-with-ai-tracking/) has 4K and AI tracking. The [BirdDog X5 Ultra](/shop/streaming-podcasting/birddog-x5-ultra-ptz-camera-with-20x-optical-zoom/) is a step above. The [BirdDog O4](/shop/streaming-podcasting/birddog-o4-outdoor-ptz-camera-with-30x-optical-zoom-grey/) is the outdoor model with a 30x zoom.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do I control a BirdDog camera?', a: 'You can use a web page on your network, or a [BirdDog PTZ controller](/shop/streaming-podcasting/birddog-kbd-ptz-controller-with-integrated-screen/) with a joystick and a screen.' },
+      { q: 'What does the BirdDog Play 4K NDI player do?', a: 'The [Play](/shop/audio-visual/birddog-play-4k-ndi-player/) shows an NDI video stream on a normal TV or projector, so you do not need a computer at the screen.' },
+      { q: 'Can I buy a camera and controller together?', a: 'Yes. There is a [kit with three X1 cameras](/shop/streaming-podcasting/birddog-kbd-ptz-controller-kit-with-3-x-x1-30x-ptz-cameras/) and one controller.' },
+      { q: 'Do you ship BirdDog Australia-wide?', a: 'Yes. We ship across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  eventide: {
+    title: 'Eventide Effects Pedals & Power Supplies',
+    description: 'Shop Eventide effects pedals for reverb, delay, pitch and modulation, from Blackhole to the H9 and H90. Genuine stock, AUD inc. GST.',
+    h1: 'Eventide Effects Pedals',
+    intro: 'Eventide effects pedals are known for big, spacious sounds. Choose a single-effect pedal for one job, or a multi-effects pedal for many.',
+    sections: [
+      {
+        heading: 'Which Eventide effects pedals should you start with?',
+        paragraphs: [
+          'If you know the sound you want, buy a pedal that does that one thing well. It is quicker to learn and costs less. If you play many styles or have a small board, a multi-effects pedal gives you more for the space. Think about how many sounds you use in one set before you decide.',
+          'The [Eventide Blackhole reverb pedal](/shop/amps-effects/eventide-blackhole-otherworldly-reverb-pedal/) makes huge, slow reverbs. The [MicroPitch Delay](/shop/amps-effects/eventide-micropitch-delay-pitch-shifter-delay-pedal/) thickens a guitar. The [Rose](/shop/amps-effects/eventide-rose-modulated-delay-pedal/) is a delay with movement, and the [TriceraChorus](/shop/amps-effects/eventide-tricerachorus-tri-chorus-modulation-pedal/) is a rich chorus.',
+        ],
+      },
+      {
+        heading: 'How do the Factor, Space and H9 pedals differ?',
+        paragraphs: [
+          'The Factor pedals are larger, and each one covers a family of effects, such as delay or pitch. Space does the same for reverb. The H9 is smaller and holds many types of effect in one box, with an app to edit them. The H90 goes further, because it can run two effects at the same time.',
+          'Compare the [Eventide TimeFactor](/shop/amps-effects/eventide-timefactor-delay-pedal/) for delay with the [Eventide Space](/shop/amps-effects/eventide-space-reverb-pedal/) for reverb. The [Eventide H9 Gen 2](/shop/amps-effects/eventide-h9-gen2-next-generation-harmonizer-multi-effects/) and the [Eventide H9 Max Dark](/shop/amps-effects/eventide-h9-max-dark-multi-fx-pedal/) are compact. The [H90](/shop/amps-effects/eventide-h90-multi-fx-inspiration-engine-pedal/) is the top pedal.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do I power Eventide effects pedals?', a: 'Digital pedals need more current than a simple overdrive. The [PowerMini](/shop/amps-effects/eventide-powermini-pedalboard-power-supply/) and [PowerMax](/shop/amps-effects/eventide-powermax-v2-pedalboard-power-supply/) are made for this. Always match the voltage and current.' },
+      { q: 'Can I use them with keyboards and synths?', a: 'Yes. Many players use reverb and delay on synths. Check that the pedal has a line level setting, and start with the volume low.' },
+      { q: 'Do they work in stereo?', a: 'Many do, including the Factor pedals, Space and H9. You need two amps or two interface inputs to hear it.' },
+      { q: 'Is there an Eventide pedal for heavy sounds?', a: 'Yes. The [Knife Drop](/shop/amps-effects/eventide-knife-drop-sub-octave-fuzz-analog-synth-pedal/) mixes fuzz with a low octave and a synth filter.' },
+    ],
+  },
+
+  'revv-amplification': {
+    title: 'Revv Amplification: Heads, Cabs & Pedals',
+    description: 'Shop Revv Amplification valve heads, combos, cabinets and drive pedals, including the G2, G3 and G4. Genuine stock, AUD inc. GST.',
+    h1: 'Revv Amplification Amps & Pedals',
+    intro: 'Revv Amplification makes guitar amps and pedals for players who like clear, tight gain. Start with a pedal, or go straight to an amp.',
+    sections: [
+      {
+        heading: 'Which Revv Amplification pedal should you choose?',
+        paragraphs: [
+          'The colours come from the channels on the larger Revv amps. Green is a mild overdrive for blues and rock. Purple has more gain and stays tight for modern rhythm playing. Red is thicker and heavier. If you already have a drive sound that you like, a boost can push it for solos and costs less.',
+          'The [G2 green](/shop/amps-effects/revv-amplification-g2-v2-green-channel-overdrive-pedal/) is the mild one. The [G3 purple](/shop/amps-effects/revv-amplification-g3-v2-purple-channel-overdrive-pedal/) is tight and modern. The [G4 red](/shop/amps-effects/revv-amplification-g4-v2-red-channel-distortion-pedal/) is a distortion pedal for heavy styles. The [Tilt Boost](/shop/amps-effects/revv-tilt-boost-shaun-tubbs-signature-boost-drive-pedal/) lifts a solo.',
+        ],
+      },
+      {
+        heading: 'Which Revv amp suits you?',
+        paragraphs: [
+          'For clean sounds and pedals, look at the D series. For high gain, look at the G series. Power matters too. A head of about 20 watts is loud enough for home, recording and small shows. A head of 40 or 50 watts stays cleaner at high volume, so it suits bigger stages and loud drummers.',
+          'The [D20 MK2](/shop/amps-effects/revv-amplification-d20-mk2-amp-head/) is a clean 20-watt guitar amp head. The [G25](/shop/amps-effects/revv-amplification-g25-guitar-amp-head/) is made for gain, and the [G50](/shop/amps-effects/revv-amplification-g50-guitar-amp-head/) has more power. The [D25 combo](/shop/amps-effects/revv-amplification-joey-landreth-edition-d25-1x12-combo-gold/) has a speaker built in.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do I need a cabinet with a Revv Amplification head?', a: 'Yes. A guitar valve amp head must be connected to a speaker or a suitable load before you switch it on. Without one, you can damage the amp.' },
+      { q: 'Which guitar speaker cabinet matches the D20?', a: 'The [1x12 D20 cabinet](/shop/amps-effects/revv-amplification-1x12-d20-mk2-cabinet/) is made to match. For a bigger sound, there is a [2x12 vertical cab](/shop/amps-effects/revv-amplification-2x12-vertical-guitar-cab-rv30-90/).' },
+      { q: 'Is the Dirt Dog an overdrive pedal?', a: 'Yes. The [Dirt Dog](/shop/amps-effects/revv-amplification-dirt-dog-joey-landreth-signature-overdrive-pedal/) is the Joey Landreth signature model, made for warm, low-gain sounds and slide guitar.' },
+      { q: 'Do you ship Revv Amplification gear Australia-wide?', a: 'Yes. Orders over $500 AUD ship free. Heads and cabinets are heavy, so check the delivery details on our [shipping](/shipping/) page.' },
+    ],
+  },
+
+  sachtler: {
+    title: 'Sachtler Tripod Systems & Fluid Heads',
+    description: 'Choose a Sachtler tripod or fluid head for your camera, from the Ace M to aktiv, FSB and Video 18 systems. Genuine stock, AUD inc. GST.',
+    h1: 'Sachtler Tripod Systems & Fluid Heads',
+    intro: 'A Sachtler tripod keeps moving shots smooth. Weigh your camera with everything on it first, then choose the head and the legs.',
+    sections: [
+      {
+        heading: 'Which Sachtler tripod suits your camera?',
+        paragraphs: [
+          'Weigh the full camera setup, with the lens, battery, monitor and plate. The head must hold that weight with a little to spare, and it must also be able to balance it. A head that is too strong for a light camera feels stiff. Small cameras suit an Ace head, and larger cinema or broadcast cameras need more.',
+          'The [Ace M system](/shop/video/sachtler-75-2-mark-ii-aluminum-tripod-system-with-ace-m-head-and-mid-level-sprea/) is the lowest-priced full kit here. The [Ace XL with flowtech legs](/shop/video/sachtler-flowtech-75-ace-xl/) is quicker to set up. The [Video 18 with flowtech](/shop/video/sachtler-video-18-ft-ms-flowtech-100-tripod-system/) is for heavier cameras.',
+        ],
+      },
+      {
+        heading: 'What makes flowtech and aktiv different?',
+        paragraphs: [
+          'Flowtech legs have their locks at the top, so you can set all three leg sections without bending down. Aktiv heads can be levelled from above with a lever, and they lift off the legs quickly for low shots. Together they save time on fast jobs, such as news, weddings and events. For a studio, normal legs are fine.',
+          'The [Sachtler aktiv8 with flowtech 75](/shop/video/sachtler-system-aktiv8-flowtech75-gs/) has a ground spreader, and the [aktiv6 system](/shop/video/sachtler-system-aktiv6-flowtech75-ms/) has a mid-level spreader. The [Sachtler aktiv10 with flowtech 100](/shop/video/sachtler-aktiv10-flowtech-100-ms-tripod-system/) is for bigger setups with a 100mm bowl.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I buy the head without the legs?', a: 'Yes. The [Sachtler Ace M](/shop/video/sachtler-ace-m-mk-ii/), [Sachtler FSB 6 Mk II](/shop/video/sachtler-fsb-6-mk-ii/) and [Sachtler FSB 8](/shop/video/sachtler-fsb-8-mk-ii/) are sold as heads. Check that your legs have a 75mm bowl.' },
+      { q: 'What do GS and MS mean on a Sachtler tripod?', a: 'GS means a ground spreader, which is steady on flat floors. MS means a mid-level spreader, which is better on grass, steps and rough ground.' },
+      { q: 'Is a Sachtler Flowtech 75 good for travel?', a: 'Yes. The legs are carbon fibre and fold flat. Use a padded bag, and take the head off if you check it in on a flight.' },
+      { q: 'Do you ship Sachtler Australia-wide?', a: 'Yes. We ship across Australia, and orders over $500 AUD ship free. [Contact us](/contact/) if you need help with payload.' },
+    ],
+  },
+
+  'tentacle-sync': {
+    title: 'Tentacle Sync: Timecode Boxes & Cables',
+    description: 'Shop Tentacle Sync timecode boxes, the Track E recorder, Timebar slate and camera cables for faster edits. Genuine stock, AUD inc. GST.',
+    h1: 'Tentacle Sync Timecode Gear',
+    intro: 'Tentacle Sync boxes give every camera and recorder the same clock. In the edit, your clips line up in seconds, so you save hours of work.',
+    sections: [
+      {
+        heading: 'How does Tentacle Sync work?',
+        paragraphs: [
+          'You put one small box on each camera and one on your audio recorder. Each box is a timecode generator, and you set them all to the same time with a phone app. The box sends that time to the camera, either to a timecode input or onto an audio track. Your editing software uses it to match clips.',
+          'The [Sync E Mk2 single unit](/shop/audio-visual/tentacle-sync-e-mk2-timecode-generator-with-bluetooth-single-unit/) is one box. The [dual set](/shop/audio-visual/tentacle-sync-e-mk2-timecode-generator-with-bluetooth-dual-set/) suits one camera and one recorder. Add one Tentacle Sync E Mk2 for each extra camera on your shoot.',
+        ],
+      },
+      {
+        heading: 'Which cable do you need for your camera?',
+        paragraphs: [
+          'Look at the inputs on your camera first. Many small cameras have only a microphone socket, so the time goes onto an audio track. Cinema cameras often have a real timecode input, which can be BNC, 5-pin LEMO or a multi port. Buy the correct cable for each camera, and take a spare to the shoot.',
+          'Tentacle Sync cables include a [3.5mm cable](/shop/cables-connectors/tentacle-sync-tentacle-to-dslr-3-5mm-mini-jack-cable-right-angle-30cm/) for small cameras, a [BNC cable](/shop/cables-connectors/tentacle-sync-tentacle-to-bnc-cable-straight-40cm/), and one for the [Sony FX3 and FX30](/shop/music-audio/tentacle-sync-3-5mm-trs-to-multi-interface-timecode-cable-for-sony-fx3-fx30-20cm/). A [Y cable](/shop/cables-connectors/tentacle-sync-3-5mm-mini-jack-microphone-y-cable-30cm/) lets you keep a microphone connected too.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is the Tentacle Sync Track E?', a: 'The [Track E](/shop/music-audio/tentacle-sync-track-e-basic-box-pocket-audio-recorder-with-timecode-support-reco/) is a pocket audio recorder with timecode. You can hide it on a speaker and record their voice directly.' },
+      { q: 'Do I still need a clapperboard?', a: 'It is a good backup. The [Tentacle Sync Timebar](/shop/video/tentacle-sync-timebar-timecode-slate/) is a slate that shows the running timecode, so you can check sync by eye.' },
+      { q: 'Is it a wireless timecode generator?', a: 'You set the boxes together by Bluetooth. After that, each one keeps its own time, so they do not need to stay connected.' },
+      { q: 'Which editing programs read Tentacle Sync audio timecode?', a: 'Some editors can read it directly, and others need a helper program first. Test one short clip with your own software before a paid job.' },
+    ],
+  },
+
+  daddario: {
+    title: 'Daddario Strings for Acoustic & Classical',
+    description: 'Choose Daddario strings for acoustic, 12-string, classical and acoustic bass guitar, in single sets, 3-packs and 10-packs. AUD inc. GST.',
+    h1: 'Daddario Strings for Acoustic & Classical Guitar',
+    intro: 'Daddario strings, also written D’Addario, are an easy way to make a guitar sound new again. Match the type to your guitar first, then pick a thickness.',
+    sections: [
+      {
+        heading: 'Which Daddario strings do you need?',
+        paragraphs: [
+          'Look at your guitar before you buy. A steel-string acoustic needs steel strings, which are usually bronze in colour. A classical guitar needs nylon strings, and steel can damage it. A 12-string guitar needs its own set. If you are not sure, look at the three thinnest strings, because clear ones mean your guitar uses nylon.',
+          'For acoustic guitar steel strings, the [EJ16 light set](/shop/guitars-basses/daddario-d-addario-light-acoustic-steel-string-set-12-53-ej16/) is a popular size. For a classical guitar, see the [EJ27N student set](/shop/guitars-basses/daddario-d-addario-classic-nylon-string-set-ej27n/). The [EJ38](/shop/guitars-basses/daddario-d-addario-light-acoustic-steel-12-string-set-10-47-ej38/) is a set of 12 string acoustic guitar strings.',
+        ],
+      },
+      {
+        heading: 'What thickness should you choose?',
+        paragraphs: [
+          'Thin strings are easier to press and bend, so they suit beginners and sore fingers. Thick strings are louder and fuller, but they are harder to play. On acoustic guitar strings, sets that start at 10 are extra light, 11 is custom light, 12 is light and 13 is medium. Change one step at a time, then check the tuning.',
+          'Compare the [extra light EJ15](/shop/guitars-basses/daddario-d-addario-extra-light-acoustic-steel-string-set-10-47-ej15/), the [custom light EJ26](/shop/guitars-basses/daddario-d-addario-custom-light-acoustic-steel-string-set-11-52-ej26/) and the [medium EJ17](/shop/guitars-basses/daddario-d-addario-medium-acoustic-steel-string-set-13-56-ej17/). Nylon sets use the word tension instead, such as normal or hard.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which classical guitar strings are best for most players?', a: 'Normal tension suits most people. The [EJ45](/shop/guitars-basses/daddario-d-addario-normal-pro-arte-classic-nylon-string-set-ej45/) is a common choice for nylon strings. Choose hard tension if you play loudly.' },
+      { q: 'How often should I change Daddario strings?', a: 'Every two to three months is a fair guide if you play often. Change them sooner if they look dull, feel rough or will not stay in tune.' },
+      { q: 'Is it cheaper to buy Daddario guitar strings in packs?', a: 'It can be. There is a [three-pack of EJ16](/shop/guitars-basses/daddario-d-addario-ej16-3d-acoustic-guitar-strings-12-53-3-pack/) and a [ten-pack](/shop/guitars-basses/daddario-d-addario-regular-light-acoustic-steel-string-set-10-pack-ej16-10p/) for teachers and regular players.' },
+      { q: 'Do you have acoustic bass strings?', a: 'Yes. The [EPBB170](/shop/guitars-basses/daddario-d-addario-acoustic-bass-string-set-long-scale-45-100-epbb170/) is a long-scale set for acoustic bass guitar.' },
+    ],
+  },
+
+  'deity-microphones': {
+    title: 'Deity Microphones, Wireless & Timecode',
+    description: 'Compare Deity microphones for film and video: shotguns, THEOS wireless, pocket wireless, recorders and timecode. AUD inc. GST.',
+    h1: 'Deity Microphones & Timecode Gear',
+    intro: 'Deity microphones are made for people who record sound for video. Start with how you work: on camera, on a boom or with a clip-on microphone.',
+    sections: [
+      {
+        heading: 'Which Deity microphones should you choose first?',
+        paragraphs: [
+          'If you film alone, start with a small microphone on the camera or a clip-on wireless kit. If someone can hold a boom pole, use a shotgun, because it sounds more natural from above the frame. For voice-over at a desk, use a USB microphone. Always wear headphones while you record, so you hear problems early.',
+          'The [V-Mic D4 Mini](/shop/mobile/deity-v-mic-d4-mini-for-camera-or-phone-with-aux/) fits a camera or phone. The [S-Mic 3](/shop/music-audio/deity-microphones-s-mic-3-weather-resistant-shotgun-microphone/) is a Deity shotgun microphone for a boom, and the [S-Mic 3S](/shop/music-audio/deity-microphones-s-mic-3s-weather-resistant-short-shotgun-microphone/) is shorter. The [VO-7U](/shop/streaming-podcasting/deity-vo-7u-usb-microphone-tripod-kit-black/) is for a desk.',
+        ],
+      },
+      {
+        heading: 'Do you need 2.4GHz or UHF wireless?',
+        paragraphs: [
+          'A 2.4GHz kit is small, low in cost and easy to use. It works well for interviews and online video at short range. It shares the air with Wi-Fi, so it can struggle in crowded places. UHF is stronger for long distances and busy events, but you must use frequencies that are allowed in Australia.',
+          'The [Deity pocket wireless microphone](/shop/music-audio/deity-pocket-wireless-2-4ghz-white/) is the simple 2.4GHz choice. The [THEOS UHF kit](/shop/music-audio/deity-theos-uhf-digital-wireless-kit/) is a Deity Theos wireless microphone system for professional work. For two people, there is a [two-person kit](/shop/music-audio/deity-microphones-theos-digital-2-person-camera-mount-wireless-omni-lavalier-mic/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What does the Deity TC-1 timecode generator do?', a: 'The [TC-1](/shop/video/deity-microphones-tc-1-wireless-bluetooth-timecode-generator-box/) gives cameras and recorders the same clock, so clips line up in the edit. There is a [three-pack](/shop/video/deity-microphones-tc-1-wireless-bluetooth-timecode-generator-box-3-pack-kit/) too.' },
+      { q: 'Is there a Deity timecode slate?', a: 'Yes. The [TC-SL1](/shop/video/deity-microphones-tc-sl1-wireless-bluetooth-timecode-smart-slate/) shows the running time and can sync by Bluetooth.' },
+      { q: 'What is the Deity PR4?', a: 'The [PR-4](/shop/music-audio/deity-microphones-pr-4-portable-4-input-6-track-32-bit-float-field-recorder/) is a small field recorder with four inputs. Its 32-bit float files help you save sound that was recorded too loud.' },
+      { q: 'Do you ship Deity microphones Australia-wide?', a: 'Yes. We ship across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  digitech: {
+    title: 'Digitech Guitar Pedals: Whammy, Drop & DOD',
+    description: 'Shop Digitech guitar pedals including Whammy, Drop, Trio, JamMan and FreqOut, plus DOD drive pedals. Genuine stock, AUD inc. GST.',
+    h1: 'Digitech Guitar Pedals & DOD Effects',
+    intro: 'Digitech guitar pedals are best known for changing pitch. The range also covers loopers, drives and unusual effects under the DOD name.',
+    sections: [
+      {
+        heading: 'Which Digitech guitar pedals should you look at first?',
+        paragraphs: [
+          'Start with the problem you want to solve. If you want big pitch bends with your foot, look at a Whammy. If you want to play in a lower tuning without changing guitars, look at the Drop. If you practise alone, a looper or band creator is more useful than another drive pedal. Check your board space too.',
+          'The [Whammy 5th gen](/shop/amps-effects/digitech-whammy-pitch-shift-pedal-5th-gen/) is the classic Digitech Whammy guitar pedal. The [Drop](/shop/amps-effects/digitech-drop-pitch-shift-pedal-black/) lowers your tuning. The [JamMan Solo HD](/shop/amps-effects/digitech-jamman-solo-hd-looper-pedal/) is a Digitech JamMan looper for practice and solo shows.',
+        ],
+      },
+      {
+        heading: 'How do the Whammy models differ?',
+        paragraphs: [
+          'The standard Whammy bends notes up or down as you move the treadle. The DT adds buttons to raise or lower your tuning. The Ricochet does a similar job in a small box with a footswitch, so it saves space, but you lose the treadle. Bass players should choose the bass version, which is made for low notes.',
+          'Compare the [Whammy DT](/shop/amps-effects/digitech-whammy-dt-pitch-shift-pedal/), the [Ricochet](/shop/amps-effects/digitech-whammy-ricochet-pitch-shift-pedal/) and the [Digitech Bass Whammy pedal](/shop/amps-effects/digitech-bass-whammy-pitch-shift-pedal/). There is also a [MonoNeon signature model](/shop/amps-effects/digitech-mononeon-signature-whammy-pedal/). A full Whammy is wide, so measure your board first.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What does the Digitech Trio band creator do?', a: 'The [Trio+](/shop/amps-effects/digitech-trio-band-creator-looper-pedal/) listens to your chords and creates bass and drum parts to match. It is a fun way to practise at home.' },
+      { q: 'Can a pedal make my guitar sound like a 12-string?', a: 'Yes. The [Mosaic](/shop/amps-effects/digitech-mosaic-polyphonic-12-string-effect-pedal/) is a Digitech Mosaic 12 string effect pedal. It adds the higher octave notes to each chord.' },
+      { q: 'Which DOD overdrive pedal should I try?', a: 'The [250X](/shop/amps-effects/digitech-dod-250x-overdrive-preamp-pedal/) is simple and classic. The [Badder Monkey](/shop/amps-effects/digitech-dod-badder-monkey-overdrive-pedal/) is smoother. The DOD [Gonkulator ring modulator pedal](/shop/amps-effects/digitech-dod-gonkulator-ring-modulator-pedal/) is for strange sounds.' },
+      { q: 'How do I power Digitech guitar pedals?', a: 'Read the label on each pedal. Digital models need more current than a small drive pedal, so a weak power supply can cause noise or stop them from working.' },
+    ],
+  },
+
+  manhasset: {
+    title: 'Manhasset Music Stand Range & Carts',
+    description: 'Choose a Manhasset music stand for home, school or orchestra: Symphony in many colours, tall, Fourscore and carts. AUD inc. GST.',
+    h1: 'Manhasset Music Stand Range',
+    intro: 'A Manhasset music stand is made to stay where you put it. Choose the standard Symphony for most players, or a special model for a special job.',
+    sections: [
+      {
+        heading: 'Which Manhasset music stand should you buy?',
+        paragraphs: [
+          'The Symphony suits most players at home, at school and on stage. It moves up and down with one hand, and there are no knobs to tighten. Choose the tall version if you stand to play and you are above average height. Choose a wider desk if your music covers more than two pages at once.',
+          'The [Symphony M4806](/shop/brass-woodwind/manhasset-music-stand-symphony-m4806/) is a standard Manhasset Symphony music stand. The [tall model](/shop/brass-woodwind/manhasset-music-stand-tall-symphony/) goes higher for standing players. The [M5001 with two shelves](/shop/brass-woodwind/manhasset-m5001-orchestral-music-stand-double-shelf/) gives you a place for pencils, reeds and mutes below the music.',
+        ],
+      },
+      {
+        heading: 'What do schools and orchestras need?',
+        paragraphs: [
+          'Count the players, then add a few extra stands for guests and repairs. Buy one model, so that every stand looks the same and stores the same way. A storage cart saves time before and after rehearsals, and it stops stands from being bent in a pile. Measure your doorways and lift before you choose the larger cart.',
+          'There is a cart for [13 stands](/shop/brass-woodwind/manhasset-storage-cart-holds-13-manhasset-stands/) and one for [25 stands](/shop/brass-woodwind/manhasset-storage-cart-holds-25-manhasset-stands/). For a conductor or a composer with wide scores, the [Manhasset Fourscore music stand](/shop/brass-woodwind/manhasset-four-score-music-stand/) has a much wider desk than a normal model.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Manhasset music stand fold up?', a: 'No. These are solid stands for home, school and stage. If you carry a stand to lessons every week, a folding stand is lighter.' },
+      { q: 'What colours do Manhasset music stands come in?', a: 'Symphony colours here include [red](/shop/brass-woodwind/manhasset-symphony-music-stand-red-gloss/), [blue](/shop/brass-woodwind/manhasset-symphony-music-stand-blue-gloss/), [white](/shop/brass-woodwind/manhasset-symphony-music-stand-white-gloss/), [hot pink](/shop/brass-woodwind/manhasset-symphony-music-stand-hot-pink/) and [gold](/shop/brass-woodwind/manhasset-symphony-music-stand-gold/). Children often like to choose their own.' },
+      { q: 'Is the Manhasset 48 the same as the Symphony?', a: 'Yes. Model 48 is the maker’s number for the Symphony stand, and the extra digits usually show the colour.' },
+      { q: 'Can I use one as a Manhasset conductor stand?', a: 'Yes. A Symphony works for small groups. For large scores, choose the Fourscore, because it holds more pages side by side.' },
+    ],
+  },
+
+  takamine: {
+    title: 'Takamine Guitars: G Series to Thermal Top',
+    description: 'Compare Takamine guitars from the G Series to Legacy, Pro and Thermal Top, with 12-string and mini models. Genuine stock, AUD inc. GST.',
+    h1: 'Takamine Guitars',
+    intro: 'Takamine guitars are popular with players who perform, because many have a pickup built in. Choose a body shape first, then a series.',
+    sections: [
+      {
+        heading: 'Which Takamine guitars should you compare first?',
+        paragraphs: [
+          'Start with the G Series, because it covers most budgets. A dreadnought is the large, classic shape, and it is loud and full for strumming. The NEX shape is a little smaller with a narrow waist, so it is comfortable to sit with and clear for fingerpicking. If you will play on stage, choose an acoustic-electric model.',
+          'The [G20 dreadnought](/shop/guitars-basses/takamine-g20-series-dreadnought-acoustic-guitar-natural-satin-finish/) is the lowest-priced Takamine acoustic guitar here. The [G11 NEX](/shop/guitars-basses/takamine-g11-series-nex-acoustic-electric-guitar-natural-satin-finish/) has a pickup. The [Takamini](/shop/guitars-basses/takamine-g-mini-series-acoustic-electric-intakaminiin-guitar-natural-satin-finis/) is small enough for travel and younger players.',
+        ],
+      },
+      {
+        heading: 'What changes in the higher series?',
+        paragraphs: [
+          'As you go up, you get better wood, a nicer finish and better electronics. In the Takamine G Series, a higher number usually means a higher model, so a G70 sits above a G50. The Legacy, Pro and Thermal Top models are for serious players. Thermal Top guitars have a heat-treated top, which gives a more played-in sound.',
+          'Compare the [G50](/shop/guitars-basses/takamine-g50-series-dreadnought-acoustic-electric-guitar-natural-gloss-finish/) with the [G90](/shop/guitars-basses/takamine-g90-series-dreadnought-acoustic-electric-guitar-natural-gloss-finish-w/). For more, look at the [Pro Series 4](/shop/guitars-basses/takamine-pro-series-4-dreadnought-natural/) or the [Thermal Top NEX](/shop/guitars-basses/takamine-thermal-top-series-nex-acoustic-electric-guitar-transparent-black-burst/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Takamine 12 string acoustic guitar?', a: 'Yes. The [G70 jumbo](/shop/guitars-basses/takamine-g70-series-12-string-jumbo-acoustic-electric-guitar-brown-sunburst/) and the [Thermal Top dreadnought](/shop/guitars-basses/takamine-thermal-top-series-12-string-dreadnought-acoustic-electric-guitar-natur/) both have 12 strings and a pickup.' },
+      { q: 'Do I need an amp for a Takamine acoustic electric guitar?', a: 'Not at home. It plays like any acoustic. On stage, plug it into an acoustic amp or straight into the sound system.' },
+      { q: 'Are Takamine guitars good for beginners?', a: 'Yes. The G20 and G11 are sensible first guitars. Ask for a light string set if steel strings hurt your fingers.' },
+      { q: 'Can I order Takamine guitars Australia-wide?', a: 'Yes. We ship across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  tascam: {
+    title: 'Tascam Recorder & Mixer Range',
+    description: 'Find a Tascam recorder for music, film or interviews, from the DR-05XP to Portacapture X8, plus Model mixers. AUD inc. GST, genuine stock.',
+    h1: 'Tascam Recorder & Mixer Range',
+    intro: 'A Tascam recorder can capture a band, an interview or a film scene. Choose by the number of microphones you need to record at once.',
+    sections: [
+      {
+        heading: 'Which Tascam recorder should you choose?',
+        paragraphs: [
+          'For notes, lessons and rehearsals, a small model with two built-in microphones is enough. For your own microphones, choose one with XLR inputs. For film, choose a field recorder that can take timecode and sit under a camera. Models with 32-bit float are more forgiving, because you can lower a sound that was too loud later.',
+          'The [Tascam DR-05XP](/shop/music-audio/tascam-dr-05xp-2ch-portable-32-bit-handheld-recorder-w-usb-c/) is the lowest-priced model here. The [Tascam DR-07XP](/shop/music-audio/tascam-dr-07xp-2ch-portable-32-bit-handheld-recorder-w-usb-c-adjustable-mics/) has microphones that you can turn. The [Tascam DR-40XP](/shop/music-audio/tascam-dr-40xp-4ch-32-bit-float-portable-recorder/) records four channels.',
+        ],
+      },
+      {
+        heading: 'Do you need a handheld, a field recorder or a mixer?',
+        paragraphs: [
+          'A handheld fits in a bag and is quick to use. A field recorder has stronger inputs and is made for film crews. A mixer with a recorder inside is best for bands, because you can set the live sound and record each channel at the same time. Count your inputs, then add two more for later.',
+          'For handheld work with more inputs, see the [Tascam Portacapture X6](/shop/music-audio/tascam-portacapture-x6-multitrack-recorder/) and the [Tascam Portacapture X8](/shop/music-audio/tascam-portacapture-x8-multi-track-handheld-recorder/). The [FR-AV2](/shop/music-audio/tascam-fr-av2-compact-32-bit-float-field-recorder/) is a Tascam field recorder. The [Tascam Model 24](/shop/music-audio/tascam-model-24-digital-mixer-multitrack-recorder/) suits a full band.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can a Tascam recorder work as a USB microphone?', a: 'Many can. Models with USB-C can connect to a computer as an audio interface. Check the listing for your model before you buy.' },
+      { q: 'Which Tascam mixer is best for a small band?', a: 'The [Model 12](/shop/music-audio/tascam-model-12-digital-mixer-multitrack-recorder/) is a compact choice. For more channels, look at the [Model 16](/shop/dj-live-sound/tascam-model-16-hybrid-mixer-multi-track-recorder/).' },
+      { q: 'What is the Tascam Studio Bridge?', a: 'The [Studio Bridge](/shop/music-audio/tascam-studio-bridge-multitrack-recorder-usb-audio-interface/) is a multitrack recorder and USB interface. It lets you record a studio desk without a computer in the room.' },
+      { q: 'Is there one for weddings and interviews?', a: 'Yes. The [DR-10L Pro](/shop/music-audio/tascam-dr-10l-pro-field-recorder-and-lavalier-microphone/) is a tiny recorder with a clip-on microphone, so there is no wireless signal to drop out.' },
+    ],
+  },
+
+  'tether-tools': {
+    title: 'Tether Tools: Camera Cables & Mounts',
+    description: 'Shop Tether Tools USB-C and HDMI cables, active extensions and monitor mounts for shooting to a computer. Genuine stock, AUD inc. GST.',
+    h1: 'Tether Tools Cables & Mounts',
+    intro: 'Tether Tools makes long, tough cables that connect a camera to a computer. You see each photo on a big screen a moment after you take it.',
+    sections: [
+      {
+        heading: 'Which Tether Tools cable fits your camera?',
+        paragraphs: [
+          'Look at the USB socket on your camera first. Most new cameras use USB-C. Many older ones use Micro-B 3.0 or Mini-B. Then look at the computer end, which is usually USB-C now. Choose a tether cable about one or two metres longer than you think you need, so it can lie flat on the floor.',
+          'For new cameras, see the 4.6m [USB-C to USB-C cable](/shop/cables-connectors/tether-tools-tetherpro-usb-type-c-male-to-usb-type-c-male-cable-4-6m-orange/) in orange. For older ones, there is a [USB-C to Micro-B](/shop/cables-connectors/tether-tools-tetherpro-usb-type-c-male-to-micro-usb-3-0-type-b-male-cable-4-6m-orange/) or a [USB-C to Mini-B](/shop/cables-connectors/tether-tools-tetherpro-usb-c-to-mini-usb-2-0-type-b-8-pin-cable-4-6m-orange/).',
+        ],
+      },
+      {
+        heading: 'What helps when the connection keeps dropping?',
+        paragraphs: [
+          'Try a shorter cable first, and plug it straight into the computer instead of a hub. Turn off sleep mode on both the camera and the computer. Long runs lose power, so use an active cable or a powered booster if you need more distance. Protect the camera socket too, because a hard pull can break it.',
+          'The [TetherBoost Pro](/shop/cables-connectors/tether-tools-tetherboost-pro-usb-c-core-controller-extension-cable-black/) adds power for long runs. The active 5m [USB extension cable](/shop/cables-connectors/tether-tools-tetherpro-usb-3-0-type-a-to-usb-female-active-extension-cable-5m-orange/) makes an older cable longer. For large studios, there is a [9.4m USB-C cable](/shop/cables-connectors/tether-tools-tetherpro-usb-c-straight-to-right-angled-cable-9-4m-high-visibility-orange/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Why are many Tether Tools cables orange?', a: 'The bright colour is easy to see, so people are less likely to trip. Choose black if the cable may show in a reflection or in your shot.' },
+      { q: 'Do you sell HDMI cables for camera monitors?', a: 'Yes. There is an [HDMI to micro HDMI cable](/shop/cables-connectors/tether-tools-tetherpro-hdmi-micro-to-hdmi-2-0-1m-black/), a [mini HDMI cable](/shop/cables-connectors/tether-tools-tetherpro-hdmi-mini-to-hdmi-2-0-1m-black/) and a full-size [HDMI 2.0 cable](/shop/cables-connectors/tether-tools-tetherpro-hdmi-2-0-to-hdmi-2-0-3m-black/) that is 3m long.' },
+      { q: 'Which software do I need?', a: 'Popular choices include Capture One and Lightroom Classic. Many camera makers also offer a free program. Check that your camera model is supported.' },
+      { q: 'Can I put a monitor on a tripod?', a: 'Yes. The [VESA monitor mount](/shop/audio-visual/tether-tools-rock-solid-vesa-go-monitor-mount-for-tripods/) holds a screen on a tripod. Add weight to the legs, so it does not tip over.' },
+    ],
+  },
+
+  alphatheta: {
+    title: 'AlphaTheta DJ Controllers, Players & Mixers',
+    description: 'Shop AlphaTheta DJ gear: DDJ controllers, XDJ all-in-one systems, CDJ players, mixers and headphones. Genuine stock, AUD inc. GST.',
+    h1: 'AlphaTheta DJ Gear',
+    intro: 'AlphaTheta is the company behind Pioneer DJ, and new gear now carries its own name. Decide if you want to use a laptop, then choose your setup.',
+    sections: [
+      {
+        heading: 'Which AlphaTheta controller should a beginner buy?',
+        paragraphs: [
+          'Start with a two-channel controller, because two decks are enough to learn mixing. It connects to a laptop or phone, so the cost stays low. Move to four channels when you want to layer more tracks, loops or vocals. Check which DJ software is included or supported, and make sure that your music service works with it.',
+          'The [DDJ-FLX2](/shop/dj-live-sound/alphatheta-ddj-flx2-compact-dj-controller/) is the compact AlphaTheta DDJ-FLX2 DJ controller for first-time DJs. The [AlphaTheta DDJ-GRV6](/shop/dj-live-sound/alphatheta-ddj-grv6-4-channel-dj-controller/) has four channels. Both need software on another device, so test your laptop before a party.',
+        ],
+      },
+      {
+        heading: 'When should you go without a laptop?',
+        paragraphs: [
+          'A standalone system plays music from a USB drive, so there is less to go wrong on stage. It also feels closer to the gear in clubs. The cost is higher, and it takes up more space. If you play paid events, it is worth thinking about. If you only play at home, a controller is better value.',
+          'The [AlphaTheta XDJ-AN](/shop/dj-live-sound/alphatheta-xdj-an-standalone-dj-controller/) is the smaller standalone model. The [AlphaTheta Omnis Duo](/shop/dj-live-sound/alphatheta-omnis-duo-portable-all-in-one-dj-system/) is portable, for parties away from home. The [AlphaTheta XDJ-AZ DJ system](/shop/dj-live-sound/alphatheta-xdj-az-all-in-one-dj-system/) is the large all-in-one unit.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is the difference between a CDJ and an XDJ?', a: 'A CDJ is one player, so you need two of them and a mixer. The [AlphaTheta CDJ-3000X](/shop/dj-live-sound/alphatheta-cdj-3000x-flagship-professional-dj-player/) is the club model. An XDJ all-in-one has the decks and mixer together.' },
+      { q: 'Which mixer suits smooth, long blends?', a: 'The [AlphaTheta Euphonia rotary mixer](/shop/dj-live-sound/alphatheta-euphonia-professional-rotary-mixer/) uses knobs instead of faders, which many house and disco DJs like.' },
+      { q: 'Do the AlphaTheta HDJ F10 wireless DJ headphones include a transmitter?', a: 'This [HDJ-F10 set](/shop/dj-live-sound/alphatheta-hdj-f10-dj-headphones-w-hp-tx01-transmitter/) comes with the HP-TX01 transmitter, so there is no cable between you and the mixer.' },
+      { q: 'Does AlphaTheta make gear for producing music?', a: 'Yes. The [SLAB](/shop/keys-synths/alphatheta-slab-music-production-controller/) is a production controller, and the [CHORDCAT](/shop/keys-synths/alphatheta-chordcat-8-track-groovebox/) is a small groovebox with eight tracks.' },
+    ],
+  },
+
+  ams: {
+    title: 'AMS Music Stand, Throne & Percussion',
+    description: 'Find an AMS music stand, junior drum throne, amp stand, glockenspiel or small percussion for school and home. AUD inc. GST, local stock.',
+    h1: 'AMS Music Stand, Percussion & Accessory Range',
+    intro: 'You can choose an AMS music stand to carry or one to leave in place. The range also has low-cost thrones, amp stands and percussion.',
+    sections: [
+      {
+        heading: 'Which AMS music stand should you choose?',
+        paragraphs: [
+          'If you travel to lessons, choose a folding music stand with a bag, because it is light and fits in a car. If the stand stays at home or in a classroom, choose a heavy-duty one with a solid desk. It holds thick books and is harder to knock over. Always tighten each joint before you load it.',
+          'The [Xtreme MS75](/shop/brass-woodwind/ams-xtreme-ms75-music-stand-w-bag/) folds and comes with a bag. The [Xtreme MST5](/shop/brass-woodwind/ams-xtreme-heavy-duty-music-stand-mst5/) is a heavy duty music stand for home, school or a small stage. For a tablet, check that the desk has a lip that is deep enough to hold it safely.',
+        ],
+      },
+      {
+        heading: 'What percussion suits a school or a young player?',
+        paragraphs: [
+          'A glockenspiel teaches notes and simple tunes, and the sound is clear enough for a class to follow. Small items like bells and a vibraslap are easy to play, so every child can join in. Buy the right mallets as well, since hard ones sound bright and can mark softer bars. Store small parts in a labelled box.',
+          'The [Mitello 32-note glockenspiel](/shop/drums-percussion/ams-mitello-ed562-32-note-glockenspiel/) also comes as a [kit](/shop/drums-percussion/ams-mitello-ed561-32-note-glockenspiel-kit/). For small sounds, there is an 11-inch [vibraslap](/shop/drums-percussion/ams-powerbeat-11in-vibraslap/), a set of [sleigh bells](/shop/drums-percussion/ams-hand-sleigh-bells-plastic-handle/) and a [10-inch gong](/shop/drums-percussion/ams-10-inch-gong-with-stand-and-beater/) with a stand and beater.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which drum throne or drum stool fits a child?', a: 'The [DA1210](/shop/drums-percussion/ams-dxp-da1210-junior-drum-throne/) and the [DA1216](/shop/drums-percussion/ams-powerbeat-da1216-junior-size-drum-throne/) are junior sizes. Set the seat so the child’s knees sit a little below the hips.' },
+      { q: 'Why use a guitar amp stand?', a: 'It lifts and tilts the speaker toward you, so you hear yourself better at a lower volume. See the [low amp stand](/shop/amps-effects/ams-am209-low-amp-stand-black/) or the [heavy-duty one](/shop/amps-effects/ams-am203-heavy-duty-amp-stand/).' },
+      { q: 'Do you have a desktop microphone stand?', a: 'Yes. The [Xtreme MA341](/shop/music-audio/ams-xtreme-ma341-desktop-microphone-stand/) is a small desk mic stand for podcasts, calls and simple recording.' },
+      { q: 'Can I buy an AMS music stand for a whole class?', a: 'Yes. [Contact us](/contact/) with the number you need, and we will check stock and delivery for your school.' },
+    ],
+  },
+
+  kiloview: {
+    title: 'Kiloview Encoder, Decoder & NDI Range',
+    description: 'Choose a Kiloview encoder, decoder or NDI converter to send HDMI and SDI video over a network. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Kiloview Encoder, Decoder & NDI Converter Range',
+    intro: 'A Kiloview encoder turns camera video into a network stream. A decoder at the other end turns it back into a picture on a screen.',
+    sections: [
+      {
+        heading: 'Which Kiloview encoder do you need?',
+        paragraphs: [
+          'First, decide where the video is going. To send a stream over the internet to a website or another site, choose an H.264 or H.265 encoder. To move video around one building with very little delay, choose an NDI converter. Then match the plug on your camera, which will be HDMI or SDI.',
+          'The [Kiloview E3](/shop/audio-visual/kiloview-e3-hdmi-sdi-dual-channel-video-encoder/) takes HDMI and SDI, and it is made for streaming. For a local network, the [Kiloview N6](/shop/audio-visual/kiloview-n6-hdmi-to-ndi-ndi-hx-bidirectional-converter/) is a Kiloview NDI encoder for HDMI, and the [Kiloview N5](/shop/audio-visual/kiloview-n5-3g-sdi-to-ndi-ndi-hx-2-3-bidirectional-converter/) does the same for SDI.',
+        ],
+      },
+      {
+        heading: 'What do you need at the other end?',
+        paragraphs: [
+          'If the video goes to a computer, software such as OBS or vMix can often read the stream. If it goes to a TV, a projector or a switcher, you need a decoder. Bi-directional converters can do either job, one at a time. Use wired network cable, because Wi-Fi can drop frames when it is busy.',
+          'The [Kiloview D260](/shop/audio-visual/kiloview-d260-hd-ip-to-sdi-hdmi-video-decoder/) is an HD Kiloview decoder with SDI and HDMI outputs. The [Kiloview D350](/shop/audio-visual/kiloview-d350-4k-h-265-h-264-ip-video-decoder/) works in 4K. For 12G-SDI cameras, the [Kiloview N50](/shop/audio-visual/kiloview-n50-12g-sdi-usb-to-ndi-bidirectional-converter/) converts to NDI in either direction.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can a Kiloview encoder send video to two places?', a: 'Usually, yes. Many models can send more than one stream, such as a live site and a recording. Your upload speed must be able to handle both.' },
+      { q: 'What is the Kiloview Cube X1?', a: 'The [Cube X1](/shop/audio-visual/kiloview-cube-x1-ndi-core-switcher/) manages and routes many NDI sources on one network. It helps larger sites, such as campuses and venues.' },
+      { q: 'Can I mount several units in a rack?', a: 'Yes. There is a [1RU rackmount](/shop/audio-visual/kiloview-rackmount-for-n3-n30-n4-n40-n5-and-n6-1-ru/) for N-series converters, and a [four-slot chassis](/shop/audio-visual/kiloview-ru01-1u-4ch-redundant-power-rackmount-device/) with backup power for cards.' },
+      { q: 'Do I need a special network switch?', a: 'Use a gigabit switch as a minimum. For many cameras or 4K, ask your network person to check the total speed first.' },
+    ],
+  },
+
+  lowepro: {
+    title: 'Lowepro Camera Bags, Slings & Backpacks',
+    description: 'Shop Lowepro camera bags: ProTactic and Flipside backpacks, slings, shoulder bags and hiking packs. Genuine stock, AUD inc. GST.',
+    h1: 'Lowepro Camera Bags & Backpacks',
+    intro: 'Lowepro camera bags cover short walks, city trips and long hikes. List the gear you really carry, then choose the style that suits your day.',
+    sections: [
+      {
+        heading: 'Which Lowepro camera bags suit your gear?',
+        paragraphs: [
+          'Lay your gear on a table and measure the longest lens with its hood. One camera and two lenses fit in a sling or a shoulder bag. A camera, three lenses, a flash and a laptop need a backpack. Leave a little space, but not too much, because a heavy bag often stays at home.',
+          'The [Lowepro Tahoe CS 20](/shop/cases-bags/lowepro-tahoe-cs-20-camera-pouch-black/) is a pouch for a small camera. The [Lowepro Adventura SH 160 III](/shop/cases-bags/lowepro-adventura-sh-160-iii-shoulder-bag-black/) is a shoulder bag. The [Flipside 300](/shop/cases-bags/lowepro-flipside-300-aw-iii-black/) is a Lowepro photo backpack for a small kit, and the [Flipside 400](/shop/cases-bags/lowepro-flipside-400-aw-iii-backpack-black/) holds more.',
+        ],
+      },
+      {
+        heading: 'Should you choose a sling or a backpack?',
+        paragraphs: [
+          'A sling swings to the front, so you can change lenses without taking it off. It is great in a city, but all the weight sits on one shoulder. A backpack spreads the load across both shoulders, so it is better for long days. For travel, look for a pack with room for a jacket and a laptop.',
+          'The [ProTactic Lite sling](/shop/cases-bags/lowepro-protactic-lite-slx-110-aw-iii-sling-bag-black-4l/) is a small four-litre bag. The [ProTactic BP 450](/shop/cases-bags/lowepro-protactic-bp-450-aw-iii-backpack-black-28l/) is a tough Lowepro backpack for full kits. For hiking, the [PhotoSport Pro 70L](/shop/cases-bags/lowepro-photosport-pro-iii-70l-backpack-s-m/) carries camping gear too.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What does AW mean on Lowepro camera bags?', a: 'It means All Weather. These bags come with a cover that you pull over the bag in rain. Dry the cover before you pack it away.' },
+      { q: 'Is the Lowepro Slingshot SL 250 AW III black model good for travel?', a: 'Yes. The [Slingshot](/shop/cases-bags/lowepro-slingshot-sl-250-aw-iii-black/) gives you fast access in busy places. Keep the zip against your body in crowds.' },
+      { q: 'Which Lowepro backpack has wheels?', a: 'The [Pro Trekker RLX 450](/shop/cases-bags/lowepro-pro-trekker-rlx-450-aw-ii-backpack-black/) rolls and can also be worn on your back. Check your airline’s cabin size and weight limits first.' },
+      { q: 'Do you ship Lowepro Australia-wide?', a: 'Yes. We ship across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  nord: {
+    title: 'Nord Keyboard, Stage Piano & Synth Range',
+    description: 'Compare every Nord keyboard we stock: Stage 4, Electro 7, Piano 6, Grand 2, Wave 2, Lead A1 and Organ 3. Genuine stock, AUD inc. GST.',
+    h1: 'Nord Keyboard, Piano & Synth Range',
+    intro: 'A Nord keyboard is easy to spot by its red case, and quick to use on stage. Choose by the sounds you need most, then by the feel of the keys.',
+    sections: [
+      {
+        heading: 'Which Nord keyboard should you choose?',
+        paragraphs: [
+          'Think about your main sound. If you play mostly piano, choose the Piano or the Grand. If you play organ and electric piano in a band, choose the Electro. If you need piano, organ and synth parts at the same time, choose the Stage. Each family has a different price, so do not pay for sounds you will not use.',
+          'The [Nord Electro 7 61](/shop/keys-synths/nord-electro-7-61-semi-weighted-waterfall-keyboard/) is light and suits organ players. The [Nord Piano 6 with 88 keys](/shop/keys-synths/nord-piano-6-88-grand-weighted-action-piano-88-note/) is for pianists. The [Nord Stage 4 88](/shop/keys-synths/nord-stage-4-88-keyboard-w-weighted-keys/) has piano, organ and synth sections together.',
+        ],
+      },
+      {
+        heading: 'Do you need weighted or semi-weighted keys?',
+        paragraphs: [
+          'Weighted keys feel like a real piano, so they suit piano parts and practice. They are also heavier to carry. Semi-weighted waterfall keys are quick and smooth, which helps with organ slides and synth lines. If you play both styles, try a 73-note weighted model, because it is a fair middle point between feel and weight.',
+          'The [Nord Electro 7 HP](/shop/keys-synths/nord-electro-7-73-hp-hammer-action-keyboard/) has 73 hammer-action keys. The [compact Nord Stage 4 keyboard](/shop/keys-synths/nord-stage-4-compact-keyboard-w-semi-weighted-keys/) is semi-weighted. The [Nord Grand 2](/shop/keys-synths/nord-grand-2-88-note-weighted-keyboard/) has 88 weighted keys for players who want the most piano-like feel.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Nord keyboard is best for synth sounds?', a: 'The Nord Wave 2 performance synthesizer. The [Wave 2](/shop/keys-synths/nord-wave-2-fm-and-va-61-key-performance-synthesizer/) has 61 keys. The [Lead A1](/shop/keys-synths/nord-lead-a1-49-key-analog-modelling-synthesizer/) is smaller and costs less.' },
+      { q: 'Is there a real organ-style model?', a: 'Yes. The [Nord Organ 3](/shop/keys-synths/nord-organ-3-dual-61-key-waterfall-rotary-sim-usb-midi/) has two 61-note keyboards and a rotary speaker effect.' },
+      { q: 'What is the Nord Drum 3P modeling percussion synthesizer?', a: 'The [Drum 3P](/shop/keys-synths/nord-drum-3p-drum-synthesiser/) has six pads that you play with sticks. It creates its own drum sounds.' },
+      { q: 'Which stand and speakers fit?', a: 'There is a [Nord keyboard stand](/shop/keys-synths/nord-keyboard-stand-ex-keyboard-not-included/) and a pair of [piano monitors](/shop/keys-synths/nord-piano-monitors-speaker-system-pair/). Tell us your model, and we will check the fit.' },
+    ],
+  },
 };

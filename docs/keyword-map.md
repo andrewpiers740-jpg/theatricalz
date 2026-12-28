@@ -4393,6 +4393,236 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | vortex rangefinder | C | 210 | 12 |
 | vortex optics australia | C | 110 | 16 |
 
+## Brand page secondary keywords, batch 10 (Semrush Australia, approved 2026-12-28)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| OWON | owon scope | owon oscilloscope |
+| Valencia | valencia guitar | valencia guitars |
+| AVMATRIX | avmatrix capture card | av matrix switcher |
+| Eventide | eventide h9 pedal | eventide effects pedals |
+| Tentacle Sync | tentacle sync studio | tentacle sync |
+| Digitech | digitech audio | digitech guitar pedals |
+| Takamine | takamine acoustic guitar | takamine guitars |
+| AlphaTheta | alphatheta controller | alphatheta |
+| AMS | ams | ams music stand |
+| Kiloview | kiloview ndi recorder | kiloview encoder |
+| Nord | nord stage | nord keyboard |
+
+### `/brands/owon/` OWON (primary: owon oscilloscope)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| owon handheld oscilloscope | (none) | 20 | n/a |
+| owon digital storage oscilloscope | (none) | 20 | n/a |
+| owon pc oscilloscope | (none) | 20 | n/a |
+| owon usb oscilloscope | (none) | 20 | n/a |
+| owon hds320s | (none) | 20 | n/a |
+| owon australia | (none) | 20 | n/a |
+
+### `/brands/valencia/` Valencia (primary: valencia guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| valencia classical guitar | C | 140 | 6 |
+| valencia nylon guitar | C | 110 | 5 |
+| valencia acoustic guitar | C | 170 | 6 |
+| 3/4 classical guitar | C | 50 | 7 |
+| classical nylon string guitar | C | 70 | 11 |
+
+### `/brands/avmatrix/` AVMATRIX (primary: av matrix switcher)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| avmatrix switcher | (none) | 20 | n/a |
+| avmatrix sc2030 | (none) | 20 | n/a |
+| avmatrix sd2080 | (none) | 20 | n/a |
+| avmatrix hdmi to sdi converter | (none) | 20 | n/a |
+| hdmi to sdi converter | IC | 90 | 8 |
+
+### `/brands/birddog/` BirdDog (primary: birddog camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| birddog ptz camera | (none) | 20 | n/a |
+| birddog x1 | (none) | 20 | n/a |
+| birddog x1 ultra | (none) | 20 | n/a |
+| birddog x4 ultra | (none) | 20 | n/a |
+| birddog x5 ultra | (none) | 20 | n/a |
+| birddog ptz controller | (none) | 20 | n/a |
+| birddog play 4k ndi player | (none) | 20 | n/a |
+| birddog o4 | (none) | 20 | n/a |
+| birddog australia | (none) | 20 | n/a |
+
+### `/brands/eventide/` Eventide (primary: eventide effects pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| eventide h9 | IC | 260 | 17 |
+| eventide h9 max dark | (none) | 20 | n/a |
+| eventide blackhole reverb pedal | (none) | 20 | n/a |
+| eventide space | C | 50 | 16 |
+| eventide timefactor | (none) | 30 | n/a |
+| eventide h9 gen 2 | (none) | 70 | n/a |
+
+### `/brands/revv-amplification/` Revv Amplification (primary: revv amplification)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| guitar amp head | C | 170 | 9 |
+| overdrive pedal | C | 880 | 16 |
+| distortion pedal | C | 1,000 | 12 |
+| guitar speaker cabinet | C | 70 | 8 |
+| guitar valve amp head | (none) | 20 | n/a |
+
+### `/brands/sachtler/` Sachtler (primary: sachtler tripod)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sachtler flowtech 75 | C | 70 | 7 |
+| sachtler flowtech | (none) | 30 | n/a |
+| sachtler ace m | (none) | 20 | n/a |
+| sachtler aktiv8 | (none) | 20 | n/a |
+| sachtler aktiv10 | (none) | 20 | n/a |
+| sachtler fsb 6 mk ii | (none) | 20 | n/a |
+| sachtler fsb 8 | (none) | 20 | n/a |
+| sachtler australia | (none) | 20 | n/a |
+
+### `/brands/tentacle-sync/` Tentacle Sync (primary: tentacle sync)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tentacle sync e | (none) | 20 | n/a |
+| tentacle sync e mk2 | (none) | 20 | n/a |
+| tentacle sync track e | (none) | 20 | n/a |
+| tentacle sync timebar | (none) | 20 | n/a |
+| tentacle sync cables | (none) | 20 | n/a |
+| timecode generator | (none) | 40 | n/a |
+| wireless timecode generator | (none) | 50 | n/a |
+
+### `/brands/daddario/` Daddario (primary: daddario strings)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| daddario guitar strings | (none) | 30 | n/a |
+| acoustic guitar strings | C | 1,900 | 12 |
+| 12 string acoustic guitar strings | C | 210 | 9 |
+| nylon strings | IC | 390 | 8 |
+| acoustic guitar steel strings | IC | 260 | 13 |
+
+### `/brands/deity-microphones/` Deity Microphones (primary: deity microphones)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| deity theos wireless microphone system | (none) | 20 | n/a |
+| deity pocket wireless microphone | (none) | 20 | n/a |
+| deity shotgun microphone | (none) | 20 | n/a |
+| deity pr4 | (none) | 70 | n/a |
+| deity tc 1 timecode generator | (none) | 20 | n/a |
+| deity timecode slate | (none) | 20 | n/a |
+| deity microphones australia | (none) | 20 | n/a |
+
+### `/brands/digitech/` Digitech (primary: digitech guitar pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| digitech whammy guitar pedal | IC | 210 | 12 |
+| digitech bass whammy pedal | (none) | 40 | n/a |
+| digitech trio band creator | (none) | 30 | n/a |
+| digitech jamman | (none) | 40 | n/a |
+| digitech mosaic 12 string effect pedal | (none) | 30 | n/a |
+| dod overdrive pedal | (none) | 20 | n/a |
+| dod gonkulator ring modulator pedal | (none) | 20 | n/a |
+
+### `/brands/manhasset/` Manhasset (primary: manhasset music stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| manhasset symphony music stand | (none) | 40 | n/a |
+| manhasset 48 | (none) | 20 | n/a |
+| manhasset fourscore music stand | (none) | 20 | n/a |
+| manhasset music stands | C | 50 | 14 |
+| manhasset conductor stand | (none) | 20 | n/a |
+
+### `/brands/takamine/` Takamine (primary: takamine guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| takamine g series | IC | 210 | 19 |
+| takamine acoustic guitar | IT | 170 | 16 |
+| takamine acoustic electric guitar | (none) | 20 | n/a |
+| takamine 12 string acoustic guitar | (none) | 20 | n/a |
+| takamine guitars australia | C | 110 | 7 |
+
+### `/brands/tascam/` Tascam (primary: tascam recorder)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tascam portacapture x8 | IT | 70 | 22 |
+| tascam portacapture x6 | IT | 50 | 21 |
+| tascam dr-05xp | (none) | 30 | n/a |
+| tascam dr-07xp | (none) | 30 | n/a |
+| tascam dr-40xp | (none) | 40 | n/a |
+| tascam field recorder | (none) | 40 | n/a |
+| tascam mixer | IT | 70 | 17 |
+| tascam model 24 | IC | 170 | 24 |
+| tascam studio bridge | (none) | 40 | n/a |
+
+### `/brands/tether-tools/` Tether Tools (primary: tether tools)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tether cable | IT | 170 | 6 |
+| usb-c to usb c cable | C | 90 | 21 |
+| usb extension cable | IC | 2,900 | 26 |
+| hdmi to micro hdmi | C | 260 | 13 |
+| hdmi 2.0 | IC | 590 | 24 |
+| vesa monitor mount | C | 320 | 10 |
+
+### `/brands/alphatheta/` AlphaTheta (primary: alphatheta)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| alphatheta ddj-flx2 dj controller | (none) | 40 | n/a |
+| alphatheta ddj grv6 | (none) | 30 | n/a |
+| alphatheta xdj az dj system | (none) | 50 | n/a |
+| alphatheta xdj-an | (none) | 30 | n/a |
+| alphatheta omnis duo | (none) | 30 | n/a |
+| alphatheta cdj-3000x | (none) | 40 | n/a |
+| alphatheta euphonia rotary mixer | (none) | 30 | n/a |
+| alphatheta hdj f10 wireless dj headphones | (none) | 20 | n/a |
+
+### `/brands/ams/` AMS (primary: ams music stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| drum throne | IC | 480 | 10 |
+| drum stool | C | 590 | 8 |
+| folding music stand | C | 210 | 14 |
+| desktop microphone stand | IT | 140 | 5 |
+| desk mic stand | IC | 320 | 12 |
+
+### `/brands/kiloview/` Kiloview (primary: kiloview encoder)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| kiloview ndi encoder | (none) | 20 | n/a |
+| kiloview e3 | (none) | 20 | n/a |
+| kiloview n6 | (none) | 20 | n/a |
+| kiloview n5 | (none) | 20 | n/a |
+| kiloview n50 | (none) | 20 | n/a |
+| kiloview decoder | (none) | 20 | n/a |
+| kiloview d260 | (none) | 20 | n/a |
+| kiloview d350 | (none) | 20 | n/a |
+| kiloview cube x1 | (none) | 20 | n/a |
+
+### `/brands/lowepro/` Lowepro (primary: lowepro camera bags)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lowepro backpack | IT | 140 | 32 |
+| lowepro photo backpack | IT | 140 | 22 |
+| lowepro slingshot sl 250 aw iii black | (none) | 30 | n/a |
+| lowepro adventura | (none) | 20 | n/a |
+| lowepro tahoe cs 20 | (none) | 30 | n/a |
+| lowepro australia | (none) | 40 | n/a |
+
+### `/brands/nord/` Nord (primary: nord keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| nord stage | IT | 260 | 29 |
+| nord stage 4 keyboard | (none) | 50 | n/a |
+| nord electro 7 | N | 170 | 19 |
+| nord electro 7 hp | (none) | 40 | n/a |
+| nord piano 6 | N | 140 | 21 |
+| nord grand 2 | IT | 90 | 14 |
+| nord wave 2 performance synthesizer | (none) | 30 | n/a |
+| nord drum 3p modeling percussion synthesizer | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -4599,26 +4829,26 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Lewitt Audio | lewitt audio | (none) | 20 | n/a |
 | Brand: LG | lg monitor | C | 2400 | 19 |
 | Brand: Vortex | vortex optics | (none) | 1300 | 26 |
-| Brand: OWON | owon scope | (none) | 20 | n/a |
-| Brand: Valencia | valencia guitar | IT | 1000 | 11 |
-| Brand: AVMATRIX | avmatrix capture card | (none) | 20 | n/a |
+| Brand: OWON | owon oscilloscope | (none) | 20 | n/a |
+| Brand: Valencia | valencia guitars | C | 170 | 6 |
+| Brand: AVMATRIX | av matrix switcher | (none) | 50 | 18 |
 | Brand: BirdDog | birddog camera | (none) | 50 | n/a |
-| Brand: Eventide | eventide h9 pedal | C | 210 | 8 |
+| Brand: Eventide | eventide effects pedals | (none) | 30 | n/a |
 | Brand: Revv Amplification | revv amplification | (none) | 20 | n/a |
 | Brand: Sachtler | sachtler tripod | C | 90 | 18 |
-| Brand: Tentacle Sync | tentacle sync studio | (none) | 30 | n/a |
+| Brand: Tentacle Sync | tentacle sync | N | 90 | 21 |
 | Brand: Daddario | daddario strings | IT | 390 | 11 |
 | Brand: Deity Microphones | deity microphones | (none) | 20 | n/a |
-| Brand: Digitech | digitech audio | IT | 210 | 19 |
+| Brand: Digitech | digitech guitar pedals | (none) | 30 | n/a |
 | Brand: Manhasset | manhasset music stand | C | 320 | 9 |
-| Brand: Takamine | takamine acoustic guitar | IT | 170 | 16 |
+| Brand: Takamine | takamine guitars | N | 880 | 23 |
 | Brand: Tascam | tascam recorder | IT | 170 | 32 |
 | Brand: Tether Tools | tether tools | IT | 110 | 9 |
-| Brand: AlphaTheta | alphatheta controller | (none) | 20 | n/a |
-| Brand: AMS | ams | I | 12100 | 39 |
-| Brand: Kiloview | kiloview ndi recorder | (none) | 20 | n/a |
+| Brand: AlphaTheta | alphatheta | N | 590 | 32 |
+| Brand: AMS | ams music stand | (none) | 20 | n/a |
+| Brand: Kiloview | kiloview encoder | (none) | 20 | n/a |
 | Brand: Lowepro | lowepro camera bags | NT | 590 | 31 |
-| Brand: Nord | nord stage | IT | 260 | 29 |
+| Brand: Nord | nord keyboard | NC | 320 | 22 |
 | Brand: Palmer | dj palmer | I | 390 | 16 |
 | Brand: Samsung | samsung projector | IT | 2900 | 28 |
 | Brand: Shimoda | shimoda camera bag | C | 140 | 18 |

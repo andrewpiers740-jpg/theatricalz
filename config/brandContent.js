@@ -4650,4 +4650,584 @@ export const BRAND_CONTENT = {
       { q: 'Do I need to calibrate an ASUS monitor?', a: 'ProArt screens are set at the factory, but colours move with time. For paid work, check your screen with a calibration tool every month or two.' },
     ],
   },
+
+  crafter: {
+    title: 'Crafter Guitars: Mino, Grand Mino & More',
+    description: 'Shop Crafter guitars in small Mino, mid-size Grand Mino and full-size models, most with a pickup. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Crafter Guitars & Acoustic-Electrics',
+    intro: 'Crafter guitars come in three main sizes: Mino, Grand Mino and full size. Choose the size first, then the wood you like.',
+    sections: [
+      {
+        heading: 'Which Crafter guitars should you look at first?',
+        paragraphs: [
+          'Choose by how you play and where you keep the guitar. A small body is easy to hold on the couch and to carry on a trip. A mid-size body gives more sound but is still comfortable. A full-size body is louder and has more bass, so it suits strumming and singing. Try each size before you decide.',
+          'The [Crafter Mino](/shop/guitars-basses/crafter-mino-mahogany-mini-acoustic-electric-guitar-w-gigbag-spruce-mahogany/) is the small one, and it comes with a gig bag. The [Crafter Grand Mino](/shop/guitars-basses/crafter-grand-mino-mahogany-mid-body-acoustic-electric-guitar-spruce-mahogany/) is the middle size. The [HD-250](/shop/guitars-basses/crafter-hd-250-dreadnought-acoustic-guitar/) is a full-size Crafter acoustic guitar and the lowest-priced model here.',
+        ],
+      },
+      {
+        heading: 'How do the different woods sound?',
+        paragraphs: [
+          'The wood on the back and sides changes the tone a little. Mahogany is warm and even. Rosewood has deeper lows and brighter highs. Walnut sits between them. Koa and macassar are often chosen for their looks as well as their sound. Body size makes a bigger difference than wood, so choose the size first.',
+          'Compare the [Crafter Mino Koa](/shop/guitars-basses/crafter-mino-koa-mini-acoustic-electric-guitar-w-gigbag-spruce-acacia-koa/) with the [Crafter Mino Macassar](/shop/guitars-basses/crafter-mino-macassar-mini-acoustic-electric-guitar-w-gigbag-spruce-macassar-ebo/), or see the Grand Mino in [walnut](/shop/guitars-basses/crafter-grand-mino-walnut-mid-body-acoustic-electric-guitar-spruce-walnut/) and [rosewood](/shop/guitars-basses/crafter-grand-mino-mid-body-acoustic-electric-guitar-spruce-rosewood/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I plug Crafter guitars into an amp?', a: 'Most of them, yes. Models listed as acoustic-electric have a pickup. The HD-250 is acoustic only, so you would need a microphone on stage.' },
+      { q: 'Is the Mino a good Crafter travel guitar?', a: 'Yes. It has a small body and comes with a gig bag. Ask your airline about cabin size limits before you book a flight.' },
+      { q: 'Which models come with a hard case?', a: 'The [STG G-20ce](/shop/guitars-basses/crafter-stg-g-20ce-acoustic-electric-guitar-w-mammoth-case-solid-engelmann-spruc/) and the [SR G-1000ce](/shop/guitars-basses/crafter-sr-g-1000ce-acoustic-electric-guitar-w-case-spruce-rosewood/) both include a case.' },
+      { q: 'Do you deliver Crafter guitars Australia-wide?', a: 'Yes. We ship across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  idx: {
+    title: 'IDX Battery Range: V-Mount & B-Mount',
+    description: 'Compare every IDX battery for camera and lighting, from 95Wh CUE to 193Wh DUO and B-Mount packs, plus chargers and plates. AUD inc. GST.',
+    h1: 'IDX Battery Packs, Chargers & Plates',
+    intro: 'Pick an IDX battery by the power your camera draws and how long you need to film. Then add a charger that keeps up with your day.',
+    sections: [
+      {
+        heading: 'Which IDX battery size do you need?',
+        paragraphs: [
+          'Add up the watts used by your camera, monitor and other gear. Then divide the battery size in watt-hours by that number to get a rough run time in hours. A 98Wh pack on a 30-watt rig lasts about three hours. Allow a little less in cold weather, and carry a spare on long days.',
+          'The [CUE-J98](/shop/outdoor-optics/idx-cue-j98-95wh-li-ion-v-mount-battery-with-1x-d-tap/) is the lowest-priced IDX V-Mount battery. The [DUO-C150P](/shop/outdoor-optics/idx-duo-c150p-145wh-high-load-li-ion-v-mount-battery-w-2x-d-tap-and-usb-pd/) adds USB power. The [IDX DUO-C198P](/shop/outdoor-optics/idx-duo-c198p-193wh-high-load-li-ion-v-mount-battery/) is a bigger V-Mount battery for longer shoots.',
+        ],
+      },
+      {
+        heading: 'Should you choose a small or full-size battery?',
+        paragraphs: [
+          'A small battery is best on a gimbal or a handheld rig, where every gram counts. A full-size battery usually costs less for the power you get, and it helps balance a shoulder camera. Check the maximum load as well as the size, because some lights need more power than a small pack can give.',
+          'For a mini V-Mount battery, see the [imicro-98P](/shop/video/idx-system-technology-imicro-98p-97wh-high-load-lithium-ion-mini-v-mount-battery/) or the [imicro-150P](/shop/video/idx-system-technology-imicro-150p-145wh-high-load-lithium-ion-mini-v-mount-batte/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I take an IDX battery on a plane?', a: 'Batteries up to 100Wh are normally allowed in the cabin. From 100Wh to 160Wh you usually need airline approval, and larger ones are not allowed. Always ask your airline first.' },
+      { q: 'Which IDX battery charger should I buy?', a: 'The [VL-2X](/shop/video/idx-system-technology-vl-2x-2-channel-v-mount-charger-and-power-supply/) charges two packs. For a busy crew, a four-bay V-Mount battery charger like the [VL-4Se](/shop/video/idx-system-technology-vl-4se-endura-4-channel-lithium-ion-battery-charger-v-moun/) saves time.' },
+      { q: 'Do I need a V-Mount battery plate?', a: 'Yes, if your camera has no V-Mount. The [P-V2 plate](/shop/video/idx-p-v2-endura-v-mount-plate-w-2-pin-d-tap-dc-out-and-digi-view/) holds the battery and gives you power outputs.' },
+      { q: 'Which cameras use B-Mount?', a: 'Some newer cinema cameras and lights that need higher voltage. See the [CINEPOWER 160B](/shop/video/idx-cinepower-hv-160b-28-7v-153wh-b-mount-battery/), and check your camera manual first.' },
+    ],
+  },
+
+  'm-audio': {
+    title: 'M-Audio Interface, Keyboard & Monitors',
+    description: 'Find an M-Audio interface, MIDI keyboard or studio monitor for home recording, from M-Track Solo to AIR 192|14. Genuine stock, AUD inc. GST.',
+    h1: 'M-Audio Interfaces, Keyboards & Monitors',
+    intro: 'An M-Audio interface, a keyboard and a pair of speakers can make a complete home studio. Start with the part you will use every day.',
+    sections: [
+      {
+        heading: 'Which M-Audio interface should you buy?',
+        paragraphs: [
+          'Count the microphones and instruments you will record at the same time. One microphone input is enough for a singer or a podcaster. Two inputs let you record a voice and a guitar together. If you record a band or use hardware synths, choose a model with more inputs, so you do not need to upgrade in a year.',
+          'The [M-Audio M-Track Solo](/shop/music-audio/m-audio-m-track-solo-usb-audio-interface/) is the lowest-priced choice. The [M-Audio M-Track Duo](/shop/music-audio/m-audio-m-track-duo-usb-audio-interface/) has two microphone inputs. The [M-Audio AIR 192-4](/shop/music-audio/m-audio-air-192-4-usb-audio-interface/) is a step up, and the [AIR 192-14](/shop/music-audio/m-audio-air-192-14-usb-audio-interface/) has the most connections.',
+        ],
+      },
+      {
+        heading: 'Which M-Audio keyboard suits your music?',
+        paragraphs: [
+          'For simple note entry, choose a plain keyboard with full-size keys. For beats and live control, choose one with pads and knobs. If you play piano, look for 88 weighted keys, because they feel closer to a real piano. Check your desk width before you buy, since 61 keys is already close to a metre wide.',
+          'The [M-Audio Keystation 49 MK3](/shop/keys-synths/m-audio-keystation-49-mk3-usb-controller-keyboard/) is a simple M-Audio MIDI keyboard. The [Oxygen Pro 49](/shop/keys-synths/m-audio-oxygen-pro-49-49-note-usb-controller-keyboard/) adds pads and faders. The [M-Audio Hammer 88](/shop/keys-synths/m-audio-hammer-88-usb-midi-keyboard-controller/) has weighted keys.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does an M-Audio interface work with Mac and Windows?', a: 'Yes, in most cases. Check the listing for your model, and download the latest driver from M-Audio if you use Windows.' },
+      { q: 'Are the M-Audio BX5 monitors sold in pairs?', a: 'The [BX5 D3](/shop/music-audio/m-audio-bx5-d3-5in-studio-monitor-single/) is sold as one speaker, so order two for stereo. The [BX4 D3](/shop/music-audio/m-audio-bx4-d3-4-5in-multimedia-reference-monitors-pair/) is a pair.' },
+      { q: 'Is there a kit with everything for vocals?', a: 'Yes. The [AIR 192-4 Vocal Studio Pro](/shop/music-audio/m-audio-air-192-4-usb-vocal-studio-pro-package/) is a package made for recording voice.' },
+      { q: 'Which model is best for streaming games?', a: 'The [M-Game Solo](/shop/music-audio/m-audio-m-game-solo-usb-streaming-interface-mixer/) is a mixer and interface made for streamers.' },
+    ],
+  },
+
+  magewell: {
+    title: 'Magewell Capture Card & NDI Converters',
+    description: 'Choose a Magewell capture card for HDMI or SDI, or a Pro Convert box for NDI video over your network. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Magewell Capture Card & NDI Converter Range',
+    intro: 'A Magewell capture card brings a camera into your computer by USB. Pro Convert boxes send video over your network instead.',
+    sections: [
+      {
+        heading: 'Which Magewell capture card do you need?',
+        paragraphs: [
+          'Look at the output on your camera first. Most small cameras use HDMI, while broadcast cameras use SDI. Then look at the resolution you will really stream or record. HD is enough for most live streams and meetings. Choose 4K only if your camera, computer and software can all handle it from start to finish.',
+          'For Magewell HDMI to USB, see the [USB Capture HDMI Gen 2](/shop/streaming-podcasting/magewell-usb-capture-hdmi-gen-2/). For Magewell SDI capture, see the [USB Capture SDI Gen 2](/shop/streaming-podcasting/magewell-usb-capture-sdi-gen-2/). The [USB Capture HDMI 4K Plus](/shop/streaming-podcasting/magewell-usb-capture-hdmi-4k-plus/) is a Magewell 4K capture card that sits outside the computer.',
+        ],
+      },
+      {
+        heading: 'When is NDI better than a USB cable?',
+        paragraphs: [
+          'NDI sends video over your normal network, so one camera can reach many computers. That helps in a church, a school or an office with several rooms. USB is simpler and costs less if the camera is close to the computer. For NDI you need a good wired network, because Wi-Fi can drop frames at busy times.',
+          'Magewell Pro Convert boxes work in both directions. A Magewell NDI encoder like the [HDMI Plus](/shop/audio-visual/magewell-pro-convert-hdmi-plus/) puts a camera on the network. For Magewell NDI to HDMI, use the [NDI to HDMI converter](/shop/audio-visual/magewell-pro-convert-for-ndi-to-hdmi/) at the screen.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Magewell capture card need a driver?', a: 'The USB Capture range uses the standard drivers already in Windows, Mac and Linux, so it works like a webcam in most video programs.' },
+      { q: 'Can one device capture HDMI and USB together?', a: 'Yes. The [USB Fusion](/shop/streaming-podcasting/magewell-usb-fusion-hdmi-and-usb-video-capture-device/) takes both and lets you combine them in one picture.' },
+      { q: 'Which Magewell converter streams without a computer?', a: 'The [Ultra Encode HDMI](/shop/streaming-podcasting/magewell-ultra-encode-hdmi-universal-encoder/) can send a live stream straight from a camera to the internet.' },
+      { q: 'Can I mount them in a rack?', a: 'Yes. There is a [1RU rack shelf](/shop/audio-visual/magewell-1ru-rackmount-shelf-for-19-rack-120mm/) for a tidy install.' },
+    ],
+  },
+
+  'mano-percussion': {
+    title: 'Mano Percussion Drum & Handpan Range',
+    description: 'Shop the Mano Percussion drum range: steel tongue drums from 4.5 to 14 inch, handpans, a darbuka, guiro and glockenspiel. AUD inc. GST.',
+    h1: 'Mano Percussion Drum & Handpan Range',
+    intro: 'A Mano Percussion drum is easy to start on, because most are tuned so the notes sound good together. Choose by size and budget.',
+    sections: [
+      {
+        heading: 'Which Mano Percussion drum suits a beginner?',
+        paragraphs: [
+          'A steel tongue drum is the easiest place to start. You tap the metal tongues with mallets or fingers, and there are no wrong notes to worry about. Small ones have a high, bright sound and suit children. Larger ones sound deeper and ring for longer, which suits relaxing music. Pick a size you can hold in your lap.',
+          'The [4.5-inch drum](/shop/drums-percussion/mano-percussion-mpc34bl-4-5in-tongue-drum-blue/) is small and low in price. The [8-inch](/shop/drums-percussion/mano-percussion-mpc38bk-8in-tongue-drum-black/) is a good middle size. The [14-inch](/shop/drums-percussion/mano-percussion-mpc54bk-14in-tongue-drum-black/) has the deepest sound of the tongue drums.',
+        ],
+      },
+      {
+        heading: 'How is a handpan different from a tongue drum?',
+        paragraphs: [
+          'A handpan is larger and is played with your fingers and palms. The sound is softer and has more layers. Some people call it a percussion hang drum. It costs more, and it takes longer to learn a clean touch. A tongue drum is tougher, smaller and cheaper, so it is the safer first choice for most homes.',
+          'Handpans include the [9-note gold](/shop/drums-percussion/mano-percussion-mpc69g-9-note-handpan-gold/), the [10-note purple](/shop/drums-percussion/mano-percussion-mpc55p-10-note-22in-handpan-purple/) and the [mandala blue](/shop/drums-percussion/mano-percussion-mpc70mbl-10-note-handpan-mandala-blue/). Each one is a melodic percussion hand drum, so check the scale before you buy a second one to play together.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I play a Mano Percussion drum outside?', a: 'Yes, on a dry day. Wipe it after you play and keep it away from salt air and rain, because the steel can rust.' },
+      { q: 'Do you sell darbuka drums?', a: 'Yes. The [Mano darbuka](/shop/drums-percussion/mano-percussion-darbuka-w-bag/) comes with a bag.' },
+      { q: 'Which hand percussion instruments suit a classroom?', a: 'The [glockenspiel](/shop/drums-percussion/mano-ax25s-glockenspiel-w-nickel-plated-bars/) teaches notes, and the [fish guiro](/shop/drums-percussion/mano-percussion-16in-fish-guiro/) is good for rhythm.' },
+      { q: 'Do you ship Mano Percussion Australia-wide?', a: 'Yes. Small items ship well by post. See [shipping](/shipping/) for costs and delivery times to your area.' },
+    ],
+  },
+
+  'pearl-flutes': {
+    title: 'Pearl Flutes: Student to Professional',
+    description: 'Compare Pearl flutes for students, improving players and professionals, plus alto and bass flutes and piccolos. Genuine stock, AUD inc. GST.',
+    h1: 'Pearl Flutes & Piccolos',
+    intro: 'Pearl flutes cover every stage, from a first school flute to handmade models. Begin with your level, then look at the key options.',
+    sections: [
+      {
+        heading: 'Which Pearl flutes are best for students?',
+        paragraphs: [
+          'For a beginner, choose closed holes and a silver-plated body. It is easier to get a clear sound, and it costs less to repair. A child with short arms may need a curved head joint for the first few years. For a student who already plays well, a better head joint is the upgrade that makes the most difference.',
+          'The [P500](/shop/brass-woodwind/pearl-p500-student-flute-silver-plate/) is the lowest-priced model here. The [Pearl Flute 505](/shop/brass-woodwind/pearl-student-flute-p505e1r-p505-e1r/) is a popular step, and it also comes with a [curved head joint](/shop/brass-woodwind/pearl-student-flute-p505eus-with-curved-head-joint-package-p-505eus/). The [Pearl 525 flute](/shop/brass-woodwind/pearl-student-flute-pf525ef-forza-pf-525e-f/) has the Forza head joint.',
+        ],
+      },
+      {
+        heading: 'When should you move to a better flute?',
+        paragraphs: [
+          'Move up when your teacher says the flute is holding you back, often around the middle grades. Open holes help with some modern playing, but they are harder at first. A solid silver head joint gives a richer sound. Always play a few flutes side by side, because the right one depends on how you blow.',
+          'The [Pearl 665 flute](/shop/brass-woodwind/pearl-intermediate-flute-pf-665e-quantz-closed-holes-pf-665e/) is an intermediate choice, also sold with [open holes](/shop/brass-woodwind/pearl-intermediate-flute-pf-665re-quantz-open-holes/). The [Pearl Dolce flute](/shop/brass-woodwind/pearl-dolce-handmade-series-695rbef-flute-w-forza-headjoint/) is handmade. The [Pearl 795 flute](/shop/brass-woodwind/pearl-professional-flute-p795rbef-elegante-p795-rbef/) is from the Elegante series.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you have a Pearl alto flute?', a: 'Yes, with a [straight](/shop/brass-woodwind/pearl-201s-alto-flute-w-straight-headjoint-pfa201s/) or a [curved](/shop/brass-woodwind/pearl-201u-alto-flute-w-curved-head-pfa201u/) head joint. The curved one is easier to reach.' },
+      { q: 'Is there a Pearl bass flute?', a: 'Yes. The [PFB-305](/shop/brass-woodwind/pearl-bass-flute-with-curved-head-silver-plated-pfb305/) has a curved head and a silver-plated finish.' },
+      { q: 'What do the letters in Pearl flutes model names mean?', a: 'As a guide, E means a split E key, R means open holes and B means a low B foot. Check the listing or ask us before you order.' },
+      { q: 'Can I order Pearl flutes Australia-wide?', a: 'Yes. We ship across Australia. Have a teacher or repairer check any new flute within the first few weeks.' },
+    ],
+  },
+
+  rockn: {
+    title: 'Rockn BNC Connector Cables for SDI Video',
+    description: 'Buy Rockn BNC connector cables for 3G and 12G SDI video, from 30cm to 100m, plus a clapboard and boom pole holder. AUD inc. GST.',
+    h1: 'Rockn BNC Connector Cables & Set Accessories',
+    intro: 'Rockn makes BNC connector cables for cameras, monitors and switchers. Choose the speed your video needs, then the shortest length that works.',
+    sections: [
+      {
+        heading: 'Which Rockn BNC connector cables do you need?',
+        paragraphs: [
+          'Match the cable to your video signal. 3G-SDI carries full HD at up to 60 frames per second, which covers most live events. 12G-SDI carries 4K at the same frame rates through one cable. A 12G cable also works for HD, so it is the safer choice if you plan to move to 4K later.',
+          'For HD, start with the [3G 1m](/shop/cables-connectors/rockn-3g-sdi-bnc-to-bnc-video-cable-1m/) or the [3G 5m](/shop/cables-connectors/rockn-3g-sdi-bnc-to-bnc-video-cable-5m/). For 4K, see the [12G 1m](/shop/cables-connectors/rockn-12g-sdi-bnc-to-bnc-video-cable-1m/) or the [12G 10m](/shop/cables-connectors/rockn-12g-sdi-bnc-to-bnc-video-cable-10m/). The slim [30cm BNC video cable](/shop/cables-connectors/rockn-ultra-slim-3g-sdi-bnc-cable-30cm/) is neat on a camera rig.',
+        ],
+      },
+      {
+        heading: 'How long can an SDI cable run?',
+        paragraphs: [
+          'It depends on the signal and the cable. HD can travel a long way on good cable, while 4K over 12G-SDI drops off much sooner. If you see sparkles or a black screen, the run may be too long. Test the full length with your own camera and monitor before the day of the shoot, and carry a spare.',
+          'Long video cables include the [3G 50m](/shop/cables-connectors/rockn-3g-sdi-bnc-to-bnc-video-cable-50m/) and [3G 100m](/shop/cables-connectors/rockn-3g-sdi-bnc-to-bnc-video-cable-100m/). For 4K, there is a [12G 30m](/shop/cables-connectors/rockn-12g-sdi-bnc-to-bnc-video-cable-30m/) and a [12G 50m](/shop/cables-connectors/rockn-12g-sdi-bnc-to-bnc-video-cable-50m/). Check that your gear supports the distance.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use BNC connector cables for antennas?', a: 'These are 75-ohm SDI cables for video. Most wireless microphone antennas need 50-ohm cable, so do not mix them.' },
+      { q: 'How do I look after a coaxial cable BNC connector?', a: 'Twist to lock and unlock it, and never pull on the cable. Coil each video cable loosely, because tight bends can damage the core.' },
+      { q: 'What can I mount on a camera with hot shoe?', a: 'The [hot shoe adapter](/shop/cables-connectors/rockn-hot-shoe-to-1-4in-20-male-post-adapter/) gives you a 1/4-inch thread for a small light, microphone or monitor.' },
+      { q: 'Do you have other Rockn gear for a film set?', a: 'Yes. There is a [colour clapboard](/shop/video/rockn-colour-clapboard-slate-with-pen/) with a pen and a [boom pole holder](/shop/video/rockn-boompole-holder-cradle-mount-support/).' },
+    ],
+  },
+
+  'worlds-best-cables': {
+    title: 'Worlds Best Cables: Balanced XLR Leads',
+    description: 'Shop Worlds Best Cables balanced XLR leads with Canare L-4E6S or Pro Quad cable and Amphenol plugs, from 15cm to 30.5m. AUD inc. GST.',
+    h1: 'Worlds Best Cables Balanced XLR Leads',
+    intro: 'Worlds Best Cables makes balanced XLR leads in many lengths. Choose the length first, then the type of cable inside.',
+    sections: [
+      {
+        heading: 'Which Worlds Best Cables XLR lead should you choose?',
+        paragraphs: [
+          'Measure the path the cable will take, not the straight line, and add a little slack. Very short leads are for racks, patch bays and camera rigs. Three metres suits a desk or a home studio. Six metres or more suits a stage. A lead that is far too long gets tangled and is more likely to be stepped on.',
+          'For a rack, see the [Pro Quad 30cm](/shop/cables-connectors/worlds-best-cables-pro-quad-balanced-xlr-cable-with-amphenol-xlr-connectors-30cm/). For a desk, there is the [Canare 3m](/shop/cables-connectors/worlds-best-cables-canare-l-4e6s-balanced-xlr-cable-with-amphenol-xlr-connectors-3m/). For a stage, look at the [Pro Quad 9.1m](/shop/cables-connectors/worlds-best-cables-pro-quad-balanced-xlr-cable-with-amphenol-xlr-connectors-9-1m/).',
+        ],
+      },
+      {
+        heading: 'What is the difference between Canare and Pro Quad?',
+        paragraphs: [
+          'Both use four wires inside instead of two. This design, called star quad, helps to reject hum from power cables and lights. Canare L-4E6S is a well-known Japanese cable used in studios and broadcast. Pro Quad is the other choice in the same range. In normal use, both do the same job, so choose by length and price.',
+          'A Canare XLR cable comes in lengths like [1.2m](/shop/cables-connectors/worlds-best-cables-canare-l-4e6s-balanced-xlr-cable-with-amphenol-xlr-connector-1-2m/) and [6.1m](/shop/cables-connectors/worlds-best-cables-canare-l-4e6s-balanced-xlr-cable-with-amphenol-xlr-connectors-6-1m/). The longest Canare cable here is [15.2m](/shop/cables-connectors/worlds-best-cables-canare-l-4e6s-balanced-xlr-cable-with-amphenol-xlr-connectors-15-2m/). Pro Quad goes up to [30.5m](/shop/cables-connectors/worlds-best-cables-pro-quad-balanced-xlr-cable-with-amphenol-xlr-connectorss-30-5m/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can Worlds Best Cables leads carry phantom power?', a: 'Yes. A balanced XLR cable carries 48V phantom power to a condenser microphone. Turn the power off before you plug or unplug it.' },
+      { q: 'Can I use them for studio monitors?', a: 'Yes, if your interface and your speakers both have XLR sockets. Buy two leads of the same length for a tidy setup.' },
+      { q: 'Are these leads right for DMX lights?', a: 'No. DMX needs 110-ohm cable. A microphone lead may work over a short distance, but it can cause flicker.' },
+      { q: 'Do you ship Canare cable Australia-wide?', a: 'Yes. We ship across Australia, and you can mix several lengths in one order. See [shipping](/shipping/).' },
+    ],
+  },
+
+  yanagisawa: {
+    title: 'Yanagisawa Saxophone Range: Alto to Baritone',
+    description: 'Compare the Yanagisawa saxophone range in alto, tenor, soprano and baritone, in brass, bronze and silver. Genuine stock, AUD inc. GST.',
+    h1: 'Yanagisawa Saxophones',
+    intro: 'A Yanagisawa saxophone is a long-term choice for serious players. Start with the voice you play, then compare the series and the metal.',
+    sections: [
+      {
+        heading: 'Which Yanagisawa saxophone series should you choose?',
+        paragraphs: [
+          'The number in the name tells you the series. WO1 and WO2 are the standard professional models. WO10 and WO20 are the Elite models, with a heavier build and extra details. An odd-looking name with a 3 in front means some parts are solid silver. Start with a WO1, then ask if the others give you something you can hear.',
+          'The [Yanagisawa AWO1](/shop/brass-woodwind/yanagisawa-awo1-professional-alto-sax-a-wo1/) is the starting point for alto. The [Yanagisawa AWO10](/shop/brass-woodwind/yanagisawa-awo10-professional-alto-sax-a-wo10/) is the Elite version. For a Yanagisawa tenor sax, compare the [TWO1](/shop/brass-woodwind/yanagisawa-two1-professional-tenor-sax-t-wo1/) with the [TWO10](/shop/brass-woodwind/yanagisawa-two10-professional-tenor-saxophone-t-w010/).',
+        ],
+      },
+      {
+        heading: 'How do brass, bronze and silver compare?',
+        paragraphs: [
+          'Brass is bright and quick to respond, so it suits most styles. Bronze has more copper, and many players hear a warmer, darker sound. Silver feels heavier and can sound broad and rich. Your mouthpiece and reed change the sound more than the metal does, so test every horn with the setup you use now.',
+          'In bronze, there is the [AWO2](/shop/brass-woodwind/yanagisawa-awo2-bronze-professional-alto-sax-a-wo2/) Yanagisawa alto saxophone and the [TWO2](/shop/brass-woodwind/yanagisawa-two2-bronze-professional-tenor-sax-t-wo2/). In silver, see the [AWO37](/shop/brass-woodwind/yanagisawa-awo37-solid-silver-alto-sax-a-wo37/) and the [TWO37](/shop/brass-woodwind/yanagisawa-two37-professional-tenor-sax/) Yanagisawa tenor saxophone.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Yanagisawa saxophone good for a beginner?', a: 'It will play very well, but most beginners start on a student model. A Yanagisawa makes sense when you play often and plan to keep it for years.' },
+      { q: 'Do you have a Yanagisawa soprano saxophone?', a: 'Yes. The [SWO1](/shop/brass-woodwind/yanagisawa-swo1-professional-soprano-sax-swo1/) is straight, and the [SCWO10](/shop/brass-woodwind/yanagisawa-scwo10-professional-soprano-sax-scwo10/) is curved.' },
+      { q: 'Which Yanagisawa baritone saxophone can I order?', a: 'The [BWO1](/shop/brass-woodwind/yanagisawa-bwo1-professional-baritone-sax-bwo1/) is brass and the [BWO2](/shop/brass-woodwind/yanagisawa-bwo2-bronze-baritone-sax/) is bronze.' },
+      { q: 'How often does it need a service?', a: 'Have it checked about once a year, or sooner if low notes become hard to play. Wipe it dry after each session.' },
+    ],
+  },
+
+  bushnell: {
+    title: 'Bushnell Australia: Binoculars & Trail Cams',
+    description: 'Shop Bushnell Australia stock: binoculars, trail cameras, spotting scopes and night vision for wildlife and travel. AUD inc. GST.',
+    h1: 'Bushnell Australia: Optics & Trail Cameras',
+    intro: 'Find Bushnell Australia stock for bird watching, property checks and long-distance viewing. Choose by what you want to see and from how far.',
+    sections: [
+      {
+        heading: 'Which Bushnell Australia product suits you?',
+        paragraphs: [
+          'For walks and travel, choose light binoculars that are easy to hold still. For birds in low light, a wider front lens helps. For animals far away, use a spotting scope on a tripod. To see what visits your property while you are not there, choose a trail camera. Think about weight, because heavy gear is often left at home.',
+          'The [Bushnell 10x25 H2O](/shop/outdoor-optics/bushnell-h2o-10x25-waterproof-binoculars/) pair is small and waterproof. The [Prime 8x42](/shop/outdoor-optics/bushnell-prime-8x42-black-roof-prism-binoculars/) is a good all-round pair. The [Forge 8x42](/shop/outdoor-optics/bushnell-forge-8x42-terrain-roof-prism-binoculars/) is a higher-level choice of Bushnell binoculars.',
+        ],
+      },
+      {
+        heading: 'How do you choose a trail camera?',
+        paragraphs: [
+          'First decide how you want to get your photos. A normal trail camera saves them to a card that you collect. A cellular model sends them to your phone, but it needs mobile coverage and a data plan. Next, look at the flash. A no-glow flash is harder for people and animals to notice at night.',
+          'The [Prime L20](/shop/radio-security/bushnell-prime-l20-low-glow-20mp-trail-camera/) is a simple Bushnell trail camera. The [Core DS-4K](/shop/radio-security/bushnell-core-ds-4k-no-glow-trail-camera/) has a no-glow flash. The [CelluCORE Live](/shop/radio-security/bushnell-cellucore-live-cellular-trail-camera/) is a cellular model, so confirm that it works on your Australian network before you buy.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Bushnell spotting scope should I start with?', a: 'The [Bushnell Prime spotting scope](/shop/outdoor-optics/bushnell-prime-16-48x50-straight-spotting-scope/) is compact. The [Bushnell Forge spotting scope](/shop/outdoor-optics/bushnell-forge-20-60x80-angled-spotting-scope/) has a bigger lens for low light.' },
+      { q: 'What is the Bushnell Equinox Z2 used for?', a: 'The [Equinox Z2](/shop/outdoor-optics/bushnell-equinox-z2-6x50-night-vision/) is a digital night vision viewer for watching animals after dark.' },
+      { q: 'Are the Bushnell Match Pro ED binoculars easy to hold?', a: 'The [15x56 pair](/shop/outdoor-optics/bushnell-match-pro-ed-15x56-binoculars/) is strong and heavy, so use a tripod for long viewing.' },
+      { q: 'Does Bushnell Australia stock include a warranty?', a: 'Yes. We sell genuine Australian stock with the maker’s local warranty. Keep your order email as proof of purchase.' },
+    ],
+  },
+
+  'elgato-systems': {
+    title: 'Elgato Streaming Kit: Decks, Mics & Cams',
+    description: 'Build your Elgato streaming kit with Stream Deck, Wave microphones, Facecam, capture cards and prompters. Genuine stock, AUD inc. GST.',
+    h1: 'Elgato Streaming Kit & Creator Gear',
+    intro: 'You can build an Elgato streaming kit one piece at a time. Start with sound, then add a camera, controls and lighting for your background.',
+    sections: [
+      {
+        heading: 'What should your first Elgato streaming kit include?',
+        paragraphs: [
+          'Start with a good microphone, because people leave a stream with bad sound sooner than one with a plain picture. Next, get a webcam or use a camera you already own with a capture card. After that, add a Stream Deck so you can change scenes with one press. A prompter or green screen can come later.',
+          'The [Elgato Wave 3 condenser microphone](/shop/streaming-podcasting/elgato-wave-3-premium-usb-condenser-microphone/) plugs in by USB. The [Facecam 4K](/shop/streaming-podcasting/elgato-facecam-4k-studio-webcam/) is a webcam for sharp video. The [Stream Deck Neo](/shop/streaming-podcasting/elgato-stream-deck-neo/) is a simple first controller.',
+        ],
+      },
+      {
+        heading: 'Which Stream Deck is right for you?',
+        paragraphs: [
+          'Count the actions you use in a normal session, such as scenes, mute, music and chat. Six to eight keys are enough for calls and simple streams. Fifteen keys suit most regular streamers. Thirty-two keys are for people who run many apps or shows. Folders let you store more actions, so you do not need a key for everything.',
+          'The [Mini](/shop/streaming-podcasting/elgato-stream-deck-mini/) has six keys. The [Stream Deck +](/shop/streaming-podcasting/elgato-stream-deck-plus/) adds dials, and the [XL](/shop/streaming-podcasting/elgato-stream-deck-xl-customisable-control-platform/) is the large desktop model. To build into a desk, look at the Elgato Stream Deck [15 keys module](/shop/streaming-podcasting/elgato-stream-deck-module-15-keys/) or the Elgato Stream Deck [32 keys module](/shop/streaming-podcasting/elgato-stream-deck-module-32-keys/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Elgato USB capture card should I buy?', a: 'For a camera, use the [Cam Link 4K](/shop/streaming-podcasting/elgato-cam-link-4k/). For a game console, use the [Game Capture 4K X](/shop/streaming-podcasting/elgato-game-capture-4k-x/). The [4K Pro](/shop/streaming-podcasting/elgato-game-capture-4k-pro/) fits inside a desktop computer.' },
+      { q: 'Is the Elgato Wave Mic Arm LP better than a tall arm?', a: 'The [LP](/shop/streaming-podcasting/elgato-wave-mic-arm-lp/) sits low, so it stays out of your camera view. The [Pro arm](/shop/streaming-podcasting/elgato-wave-mic-arm-pro-black/) suits heavier microphones.' },
+      { q: 'Do I need Elgato chroma key gear in my streaming kit?', a: 'Only if you want to replace your background. The [Green Screen XL](/shop/streaming-podcasting/elgato-green-screen-xl/) gives you a wide, even colour behind you.' },
+      { q: 'Can I add a prompter to an Elgato streaming kit?', a: 'Yes. The [Prompter](/shop/streaming-podcasting/elgato-prompter-with-built-in-screen/) shows your script or chat in front of the lens, so you keep eye contact.' },
+    ],
+  },
+
+  ludwig: {
+    title: 'Ludwig Drum Kit, Snare & Hardware Range',
+    description: 'Choose a Ludwig drum kit or snare, from Breakbeats and Classic Maple to Black Beauty and Supraphonic. Genuine stock, AUD inc. GST.',
+    h1: 'Ludwig Drum Kits, Snares & Hardware',
+    intro: 'Pick a Ludwig drum kit for the size of your shows, or add one of the well-known metal snares to a kit you already own.',
+    sections: [
+      {
+        heading: 'Which Ludwig drum kit should you choose?',
+        paragraphs: [
+          'Think about where you play. A compact kit is easy to carry and fits on a small stage. A kit with a 20-inch bass drum suits jazz, soul and light rock. A 22-inch bass drum is the common choice for rock and studio work. A shell pack does not include cymbals or stands, so plan for those too.',
+          'The [Ludwig Breakbeats](/shop/drums-percussion/ludwig-breakbeats-4pc-shell-pack-silver-sparkle/) is the compact choice. For Ludwig Classic Maple drums, see the [Downbeat with a 20-inch bass drum](/shop/drums-percussion/ludwig-classic-maple-downbeat-20in-3pc-shell-pack-white-abalone/) or the [Mod with a 22-inch bass drum](/shop/drums-percussion/ludwig-classic-maple-mod-22in-4pc-shell-pack-red-sparkle/).',
+        ],
+      },
+      {
+        heading: 'Which Ludwig snare is best for you?',
+        paragraphs: [
+          'Metal snares are bright, clear and easy to hear in a band. An aluminium shell is dry and works in almost any style. A brass shell is fuller and warmer. For size, five inches deep is quick and crisp, six and a half is the all-round choice, and eight gives a big, low sound for ballads and heavy rock.',
+          'The [Ludwig Supraphonic snare](/shop/drums-percussion/ludwig-supraphonic-14in-x-5in-snare-drum-lm400/) is the studio classic. The [Ludwig Black Beauty snare drum](/shop/drums-percussion/ludwig-black-beauty-14in-x-6-5in-snare-drum-lb417/) has a black brass shell. The [Ludwig Black Beauty 14x8](/shop/drums-percussion/ludwig-black-beauty-14x8in-snare-drum-smooth-shell-lb408/) is the deep one, and the [Supralite](/shop/drums-percussion/ludwig-supralite-steel-14x5-5in-snare-drum-w-p88i-throw-off/) costs the least.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Ludwig drum kit come with cymbals?', a: 'No. The kits here are shell packs, which means drums only. You need stands, pedals, cymbals and a throne as well.' },
+      { q: 'Which Ludwig bass drum pedal do you sell?', a: 'The [Atlas Standard](/shop/drums-percussion/ludwig-atlas-standard-bass-drum-pedal/) pedal. There is a matching [snare stand](/shop/drums-percussion/ludwig-atlas-standard-snare-stand/) and [boom stand](/shop/drums-percussion/ludwig-atlas-standard-boom-cymbal-stand/).' },
+      { q: 'What do tube lugs change on a snare?', a: 'Mostly the look. They give the [Black Beauty](/shop/drums-percussion/ludwig-black-beauty-14in-x-6-5in-snare-drum-tube-lugs-lb417t/) a vintage style, with a small change in feel.' },
+      { q: 'Can I order Ludwig drums Australia-wide?', a: 'Yes. We ship Ludwig drums Australia-wide. Large boxes can take longer, so see [shipping](/shipping/) first.' },
+    ],
+  },
+
+  'synergy-amps': {
+    title: 'Synergy Amps: Modules, Heads & Cabs',
+    description: 'Shop Synergy Amps heads, SYN preamps and valve modules based on Friedman, Diezel, Bogner, ENGL and Fryette. AUD inc. GST.',
+    h1: 'Synergy Amps, Preamps & Modules',
+    intro: 'Synergy Amps let you change the sound of one rig by swapping a small valve module. Choose the base unit first, then your modules.',
+    sections: [
+      {
+        heading: 'How do Synergy Amps work?',
+        paragraphs: [
+          'You buy a base unit, then slide in a preamp module. Each module has its own valves and two channels, and it copies the feel of a known amp. When you want a new sound, you swap the module and keep the rest of your gear. Modules are sold separately, so add at least one to your first order.',
+          'The [Synergy Amps SYN-20IR](/shop/amps-effects/synergy-amps-syn-20ir-all-tube-20w-amp-head-for-synergy-modules/) is a 20-watt valve head. The [SYN-50](/shop/amps-effects/synergy-syn-50-amplifier-head-modules-not-included/) is the bigger Synergy amp head for louder stages. Both need a module to make a full sound.',
+        ],
+      },
+      {
+        heading: 'Which base unit suits your setup?',
+        paragraphs: [
+          'If you do not own an amp, choose a head and a cabinet. If you already have an amp you like, a tabletop preamp can feed its effects return. If you use a rack, choose the rack unit, which holds two modules at once. Think about how many sounds you need in one set before you decide.',
+          'The [Synergy Amps SYN-1](/shop/amps-effects/synergy-syn-1-table-top-pre-amp-modules-not-included/) sits on a desk or pedalboard and takes one module. The [Synergy Amps SYN-2](/shop/amps-effects/synergy-syn-2-rackmount-pre-amp-modules-not-included/) holds two, so it suits a Synergy rack amp setup. Cabinets come as [1x12](/shop/amps-effects/synergy-1x12in-extension-cabinet/) or [2x12](/shop/amps-effects/synergy-2x12in-extension-cabinet/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Synergy amp modules suit heavy music?', a: 'Look at the [Diezel VH4](/shop/amps-effects/synergy-diezel-vh4-2ch-tube-pre-amp-module/), the [Peavey 6505](/shop/amps-effects/synergy-peavey-6505-2ch-tube-preamp-module/) or the [Bogner Uberschall](/shop/amps-effects/synergy-bogner-uberschall-2ch-tube-pre-amp-module/).' },
+      { q: 'Which module is best for clean and light drive?', a: 'The [B-MAN](/shop/amps-effects/synergy-bman-2ch-tube-pre-amp-module/) and the [Morgan AC](/shop/amps-effects/synergy-morgan-ac-2ch-tube-pre-amp-module/) start cleaner. The [Friedman BE-BB](/shop/amps-effects/synergy-friedman-be-bb-2ch-tube-pre-amp-module/) covers classic rock.' },
+      { q: 'Can I switch channels with my feet?', a: 'Yes. The [SYN-R5](/shop/amps-effects/synergy-syn-r5-5-button-midi-footswitch/) is a five-button MIDI footswitch made for the range, so your hands stay on the guitar.' },
+      { q: 'Can I order Synergy Amps Australia-wide?', a: 'Yes. We ship heads, cabinets and modules across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  'western-digital': {
+    title: 'WD External Hard Drive, SSD & NAS Range',
+    description: 'Choose a WD external hard drive for backups and media, from 1TB Elements to 24TB My Book, plus SSDs and Red Pro drives. AUD inc. GST.',
+    h1: 'WD External Hard Drive & SSD Range',
+    intro: 'The right WD external hard drive depends on how much you store and whether you carry it. Compare portable, desktop, SSD and NAS drives here.',
+    sections: [
+      {
+        heading: 'Which WD external hard drive should you buy?',
+        paragraphs: [
+          'If you carry your files, choose a portable drive that takes power from the USB cable. If the drive stays on a desk, a larger desktop model gives you more space for each dollar, but it needs its own power plug. Work out how much you have today, then buy at least double, because photos and video grow quickly.',
+          'A [WD Elements hard drive](/shop/computers/western-digital-wd-elements-se-2tb-portable-hard-drive-black/) is the simple portable choice. The [WD My Passport Ultra hard drive](/shop/computers/western-digital-wd-my-passport-ultra-4tb-usb-c-portable-hard-drive-silver/) uses USB-C. For a desk, see the [My Book 22TB](/shop/computers/western-digital-wd-my-book-22tb-usb-3-2-external-desktop-hard-drive-black/).',
+        ],
+      },
+      {
+        heading: 'Should you choose a hard drive or an SSD?',
+        paragraphs: [
+          'A hard drive is best for storing a lot at a low price. An SSD has no moving parts, so it is faster and handles bumps better. Edit from an SSD, then move finished jobs to a hard drive. Do not keep your only copy on one drive of any type, because every drive can fail in the end.',
+          'The [My Passport 2TB SSD](/shop/computers/western-digital-wd-my-passport-2tb-usb-c-portable-ssd-gray/) is a Western Digital external SSD for travel. The [WD_BLACK P50](/shop/computers/western-digital-wd-black-p50-1tb-ssd-game-drive/) is made for games. The [WD Red NAS drive](/shop/computers/western-digital-wd-wd221kfgx-22tb-red-pro-3-5in-7200rpm-sata3-nas-hard-drive/) is a 22TB Red Pro for network storage.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will a Western Digital external hard drive work on Mac and Windows?', a: 'Yes, but you may need to format it first. exFAT works on both. Formatting deletes everything on the drive, so do it before you copy any files.' },
+      { q: 'How many photos fit on a Western Digital Passport 4TB?', a: 'At about 30MB for each RAW photo, the [4TB drive](/shop/computers/western-digital-wd-my-passport-4tb-usb-3-0-portable-hard-drive-black/) holds around 130,000 files. The Western Digital [My Passport 5TB](/shop/computers/western-digital-wd-my-passport-5tb-usb-3-0-portable-hard-drive-red/) holds more.' },
+      { q: 'What does My Book Duo do?', a: 'It has two drives inside. The [16TB model](/shop/computers/western-digital-wd-my-book-duo-16tb-external-desktop-hard-drive/) can copy your files to both, which halves the space but protects you if one fails.' },
+      { q: 'Is one WD external hard drive enough for backup?', a: 'No. Keep two copies on different drives, and store one of them in another place.' },
+    ],
+  },
+
+  'artesia-pro': {
+    title: 'Artesia Pro Piano, Keyboard & Drum Range',
+    description: 'Compare every Artesia Pro piano, from portable 61-note models to weighted 88-note pianos, plus drum kits and stands. AUD inc. GST.',
+    h1: 'Artesia Pro Pianos, Keyboards & Drum Kits',
+    intro: 'An Artesia Pro piano is a lower-cost way to learn at home. Choose the number of keys first, then decide if you need weighted keys.',
+    sections: [
+      {
+        heading: 'Which Artesia Pro piano should you start with?',
+        paragraphs: [
+          'For a young child or a small room, 61 keys are enough for the first year or two. For normal piano lessons, 88 keys are better, because you will not run out of notes. Weighted keys feel closer to a real piano and help build finger strength. If the piano must be packed away after use, choose a portable model.',
+          'The [A-61](/shop/keys-synths/artesia-pro-a-61-bk-61-note-portable-digital-piano-black/) is small and easy to move. The [Artesia Pro Performer](/shop/keys-synths/artesia-pro-performer-bk-portable-digital-piano-black/) is a portable digital piano. The [Vivace Pro](/shop/keys-synths/artesia-vivace-pro-88-note-digital-piano-w-weighted-keys/) has 88 weighted keys for regular lessons.',
+        ],
+      },
+      {
+        heading: 'Do you need a portable or a home piano?',
+        paragraphs: [
+          'A portable piano can go on a stand, a desk or in the car. A home piano has its own cabinet and pedals, so it stays in one place and feels steadier. It also looks more like furniture. If you share a flat or move often, go portable. If it has a permanent spot, choose a cabinet model.',
+          'For a home piano, see the [Harmony](/shop/keys-synths/artesia-pro-harmony-bk-digital-piano-matte-black/) or the [DP-3 with a bench](/shop/keys-synths/artesia-pro-dp-3-rw-digital-piano-w-bench-rosewood/). If you want rhythms to play along with, look at the [PE-88 arranger](/shop/keys-synths/artesia-pro-pe-88-bk-portable-arranger-piano/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Artesia Pro MA88 a full-size piano?', a: 'No. The [MA88](/shop/keys-synths/artesia-pro-ma88-touch-sensitive-61-note-keyboard/) is listed as a 61-note keyboard with touch-sensitive keys, even though its name says 88. It is the lowest-priced Artesia Pro keyboard here.' },
+      { q: 'Which stand and bench go with an Artesia Pro piano?', a: 'Match the stand to your model. The [ST-1](/shop/keys-synths/artesia-pro-st-1-furniture-style-piano-stand-black/) is a furniture-style stand, and the [B12 bench](/shop/keys-synths/artesia-pro-b12bk-piano-bench-black/) comes in several colours.' },
+      { q: 'Is the Artesia Pro A30 or the Artesia Pro A50 better for a beginner?', a: 'Both are Legacy electronic drum kits. The [A30](/shop/drums-percussion/artesia-pro-legacy-a30-electronic-drum-kit/) costs less, and the [A50](/shop/drums-percussion/artesia-pro-legacy-a50-electronic-drum-kit/) is the next model up.' },
+      { q: 'Can I practise with headphones?', a: 'Yes. Digital pianos and electronic drums have a headphone socket. Check the plug size on your headphones, as you may need an adapter.' },
+    ],
+  },
+
+  'cole-clark': {
+    title: 'Cole Clark Guitars: Angel, Fat Lady & Studio',
+    description: 'Shop Cole Clark guitars in Fat Lady, Angel, Studio and Thinline shapes, in blackwood, bunya and Queensland maple. AUD inc. GST.',
+    h1: 'Cole Clark Guitars',
+    intro: 'Cole Clark guitars are known for Australian timbers and a natural plugged-in sound. Choose the body shape first, then the series.',
+    sections: [
+      {
+        heading: 'Which Cole Clark guitars suit your playing?',
+        paragraphs: [
+          'The Fat Lady is a dreadnought, so it is full and loud. It suits strumming and singing. The Angel is a grand auditorium shape with a smaller waist, so it is comfortable to sit with and clear for fingerpicking. A parlour guitar is smaller again. If you play on stage, choose a model with a pickup already fitted.',
+          'The [Cole Clark Fat Lady 2](/shop/guitars-basses/cole-clark-ccfl2ec-bb-dreadnaught-acoustic-electric-guitar-w-case-bunya-blackwoo/) and the [Cole Clark Angel 2](/shop/guitars-basses/cole-clark-ccan2ec-bb-acoustic-electric-guitar-w-case-bunya-blackwood/) both pair bunya with blackwood and include a case. The [Studio Parlour](/shop/guitars-basses/cole-clark-sp1e-bm-studio-parlour-24-75in-scale-acoustic-bunya-qld-maple/) is the small one.',
+        ],
+      },
+      {
+        heading: 'How do the Studio, 2 and 3 series compare?',
+        paragraphs: [
+          'The Studio models cost the least and are a good first step. The 2 series is where most working players look, and these models come with a case. The 3 series costs more, with finer timber and extra detail. Play a Studio and a 2 series side by side if you can, then buy your favourite.',
+          'The [Studio dreadnought in mahogany](/shop/guitars-basses/cole-clark-ccsfl1-mmah-studio-dreadnought-acoustic-guitar-mahogany/) is a simple Cole Clark acoustic guitar without a pickup. The [Cole Clark AN2EC in blackwood](/shop/guitars-basses/cole-clark-ccan2ec-blbl-acoustic-electric-guitar-w-case-blackwood/) is a 2 series model. The [Cole Clark Fat Lady 3](/shop/guitars-basses/cole-clark-ccfl3ec-blbl-acoustic-electric-guitar-w-case-blackwood/) is the higher grade.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Cole Clark dreadnought costs the least?', a: 'The Studio dreadnought in mahogany. For one with a pickup, see the [blackwood Studio](/shop/guitars-basses/cole-clark-ccsfl1ec-blbl-studio-dreadnought-acoustic-electric-guitar-blackwood/).' },
+      { q: 'Do Cole Clark guitars come in left-handed?', a: 'Yes. There is a [left-handed Studio GA](/shop/guitars-basses/cole-clark-ccsan1ec-lh-blbl-studio-ga-acoustic-electric-guitar-blackwood-left-ha/) in blackwood.' },
+      { q: 'Is there a 12-string model?', a: 'Yes. The [CCFL2E-12](/shop/guitars-basses/cole-clark-ccfl2e-12-blbl-12-string-acoustic-electric-w-case-blackwood/) is a 12-string with a pickup and a case, for a fuller, ringing sound.' },
+      { q: 'Can I order Cole Clark guitars Australia-wide?', a: 'Yes. We ship across Australia. Keep any wooden guitar at a steady humidity, and never leave it in a hot car.' },
+    ],
+  },
+
+  genelec: {
+    title: 'Genelec Speakers: Studio Monitors & Subs',
+    description: 'Compare Genelec speakers for studio and home, from the 8010A to SAM monitors and The Ones, plus matching subwoofers. AUD inc. GST.',
+    h1: 'Genelec Speakers, Monitors & Subwoofers',
+    intro: 'Genelec speakers are active, so the amplifier is built in. Choose by room size and listening distance, then decide if you want room correction.',
+    sections: [
+      {
+        heading: 'Which Genelec speakers fit your room?',
+        paragraphs: [
+          'Measure how far you sit from the speakers. Under one metre, a three or four-inch model is enough. From one to one and a half metres, a five-inch model gives more bass and volume. For bigger rooms, go to six and a half inches or more. A large speaker in a tiny room often sounds worse, not better.',
+          'The [Genelec 8010A](/shop/music-audio/genelec-8010a-3in-active-studio-monitor-single/) is the smallest. The [Genelec 8020D](/shop/music-audio/genelec-8020d-4in-active-studio-monitor-single/) suits a desk, and the [Genelec 8030C](/shop/music-audio/genelec-8030c-5in-active-studio-monitor-single/) is a common home studio size. Each one is sold as a single speaker, so order two for stereo.',
+        ],
+      },
+      {
+        heading: 'What do the SAM models add?',
+        paragraphs: [
+          'SAM models can measure your room and adjust themselves. You use a kit with a microphone, and the software sets the level, timing and tone for your seat. This helps in rooms that are not perfect. It does not replace basic room treatment, so still use some panels and keep the speakers away from corners.',
+          'The [Genelec 8320A](/shop/music-audio/genelec-8320a-sam-4in-active-studio-monitor-single/) is the smallest SAM model. The [Genelec 8331A](/shop/music-audio/genelec-8331a-sam-3-way-active-monitor-single/) and [Genelec 8341A](/shop/music-audio/genelec-8341a-sam-3-way-active-monitor-single/) are three-way designs. You also need the [GLM kit](/shop/music-audio/genelec-glm3-software-reference-mic-kit/) to measure the room.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Genelec speakers sold in pairs?', a: 'No. The Genelec studio monitors here are listed as single speakers. Add two to your cart for a stereo pair.' },
+      { q: 'Which Genelec subwoofer matches small monitors?', a: 'The [Genelec 7040A](/shop/music-audio/genelec-7040a-smart-active-6-5in-subwoofer/) is made for small systems. The [7350A](/shop/music-audio/genelec-7350a-sam-8in-studio-subwoofer/) works with SAM monitors.' },
+      { q: 'Do I need a separate amplifier?', a: 'No. Every model has its own amplifier. You only need a balanced cable from your interface to each speaker, and a power point.' },
+      { q: 'Can I use Genelec speakers for hi-fi or TV?', a: 'Yes. You need a source with a volume control, such as an interface or preamp. The [9320A controller](/shop/keys-synths/genelec-9320a-sam-reference-controller/) can manage SAM systems.' },
+    ],
+  },
+
+  'lewitt-audio': {
+    title: 'Lewitt Audio Microphones & Interfaces',
+    description: 'Shop Lewitt Audio condenser, tube, drum and vocal microphones, plus CONNECT USB-C interfaces for home studios. AUD inc. GST.',
+    h1: 'Lewitt Audio Microphones & Interfaces',
+    intro: 'Lewitt Audio makes microphones for vocals, instruments and drums, and simple interfaces to record them. Start with what you record most.',
+    sections: [
+      {
+        heading: 'Which Lewitt Audio microphone should you choose?',
+        paragraphs: [
+          'For vocals and voice at home, start with one condenser microphone and a pop filter. If you record many different things, choose a model with several pickup patterns, so it can work close, from both sides or for a whole room. If you want a warmer sound and have the budget, look at a tube model.',
+          'The [Lewitt Audio LCT 240 PRO](/shop/music-audio/lewitt-lct-240-pro-cardioid-condenser-mic-black/) is the lowest-priced one, and there is a [set with a shock mount and filter](/shop/music-audio/lewitt-audio-lct-240-pro-vocal-set-inc-shockmount-filter/). The [LCT 440 PURE](/shop/music-audio/lewitt-lct-440-pure-large-diaphragm-condenser-mic/) is a large diaphragm condenser microphone. The [LCT 441 FLEX](/shop/music-audio/lewitt-lct-441-flex-multi-pattern-condenser-mic/) adds more patterns.',
+        ],
+      },
+      {
+        heading: 'What do you need to record drums?',
+        paragraphs: [
+          'You can get a good drum sound with four microphones: one for the kick, one for the snare and two above the kit. A full pack adds one for each tom, so you have more control later. You also need an interface or mixer with enough inputs. Count the microphones first, then check that your interface can take them all.',
+          'The [Beatkit](/shop/music-audio/lewitt-beatkit-4pc-drum-microphone-pack/) has four microphones, and the [Beatkit Pro](/shop/music-audio/lewitt-beatkit-pro-7pc-drum-microphone-pack/) has seven. The [DTP 640 REX](/shop/music-audio/lewitt-dtp-640-rex-dual-condenser-dynamic-kick-mic/) is a kick drum microphone. For cymbals, see the [LCT 140 AIR pair](/shop/music-audio/lewitt-lct140-air-small-diaphragm-condenser-microphones-matched-pair/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Lewitt Audio interface is right for me?', a: 'The [Lewitt CONNECT 2 audio interface](/shop/music-audio/lewitt-audio-connect2-audio-interface/) suits one person at a desk. The [Lewitt CONNECT 6 audio interface](/shop/music-audio/lewitt-audio-connect-6-dual-usb-c-audio-interface/) suits two people or two computers.' },
+      { q: 'Do these microphones need phantom power?', a: 'Most condenser models need 48V, which nearly every interface has. Tube models use their own power supply.' },
+      { q: 'Is there one for live singing?', a: 'Yes. The [MTP W950](/shop/music-audio/lewitt-mtp-w950-handheld-condenser-microphone/) is a handheld condenser for the stage.' },
+      { q: 'What is special about the Lewitt RAY?', a: 'The [RAY](/shop/music-audio/lewitt-ray-intelligent-condenser-microphone/) senses how far away you are and adjusts the level, which helps if you move while you speak.' },
+    ],
+  },
+
+  lg: {
+    title: 'LG Monitor Range: 4K, Curved & Gaming',
+    description: 'Find an LG monitor for work, editing or games: UltraFine 4K, UltraGear, curved ultrawide and business screens. Genuine stock, AUD inc. GST.',
+    h1: 'LG Monitors & Laptops',
+    intro: 'Choose an LG monitor by what you do most: detailed editing, fast games or long days with documents. Then pick the size for your desk.',
+    sections: [
+      {
+        heading: 'Which LG monitor should you choose for work?',
+        paragraphs: [
+          'For documents and email, a 24-inch Full HD screen is enough, and it keeps the cost low. For photos, video and big spreadsheets, a 27 or 32-inch screen with more detail is easier on your eyes. If you use a laptop, look for USB-C, because one cable can carry the picture and charge the laptop at the same time.',
+          'The [24BA650](/shop/computers/lg-24ba650-b-24in-fhd-100hz-ips-business-monitor-with-type-c-65w/) is an LG computer monitor with USB-C. The [27QN600](/shop/computers/lg-27qn600-b-27in-wqhd-ips-monitor/) is an LG 27 inch monitor with a sharper picture. The [LG UltraFine 32UR500K](/shop/computers/lg-ultrafine-32ur500k-b-32in-4k-uhd-60hz-4ms-va-monitor/) is a low-cost LG 4K monitor.',
+        ],
+      },
+      {
+        heading: 'Is a curved or gaming screen worth it?',
+        paragraphs: [
+          'A curve helps on very wide screens, because the edges stay at a similar distance from your eyes. On a normal 24 or 27-inch screen, it makes little difference. For games, a higher refresh rate gives smoother movement, but your graphics card must keep up. OLED gives the deepest blacks, and it suits dark rooms best.',
+          'The [34WR50QK](/shop/computers/lg-34wr50qk-b-34in-ultra-wide-qhd-100hz-curved-monitor/) is an LG curved monitor for work. For an LG UltraGear gaming monitor, see the [31.5-inch QHD](/shop/computers/lg-ultragear-31-5in-qhd-1ms-180hz-ips-gaming-monitor/). The [LG UltraGear OLED](/shop/computers/lg-ultragear-27gs93qe-b-27in-oled-qhd-240hz-0-003ms-gaming-monitor/) runs at 240Hz.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which LG 32 inch monitor is best for video editing?', a: 'Choose a 4K IPS model for steady colour, such as the [32SR83U](/shop/computers/lg-myview-32sr83u-w-31-5in-4k-ips-smart-monitor-with-webos/). Check the colour with a calibration tool for paid work.' },
+      { q: 'Can an LG monitor work without a computer?', a: 'The MyView smart models can. The [32SQ730S](/shop/computers/lg-myview-32sq730s-w-31-5in-4k-uhd-smart-monitor-with-webos-and-65w-usb-c-dockin/) runs webOS apps by itself.' },
+      { q: 'How big is the largest LG UltraWide here?', a: 'For office work, the [38WR85QC](/shop/computers/lg-38wr85qc-w-38in-qhd-144hz-ultra-wide-curved-monitor-with-usb-c/) is 38 inches wide across the diagonal. Measure your desk depth first.' },
+      { q: 'Do you sell LG laptops?', a: 'Yes. The [LG gram](/shop/computers/lg-gram-15-6in-fhd-laptop-with-u7-155h-16gb-512gb-ssd/) is a 15.6-inch laptop for work and travel.' },
+    ],
+  },
+
+  vortex: {
+    title: 'Vortex Optics: Binoculars & Scopes',
+    description: 'Shop Vortex Optics binoculars, spotting scopes and laser rangefinders, from Crossfire and Viper to Razor. Genuine stock, AUD inc. GST.',
+    h1: 'Vortex Optics Binoculars, Scopes & Rangefinders',
+    intro: 'Vortex Optics makes viewing gear for wildlife, travel and sport. Choose the type of optic first, then the series that fits your budget.',
+    sections: [
+      {
+        heading: 'Which Vortex Optics binoculars should you choose?',
+        paragraphs: [
+          'An 8x42 pair is the easiest to hold still, and it gives a wide, bright view. A 10x42 pair shows more detail, but small hand movements are easier to see. For long distances, 12x or more needs a tripod or a rest. A 32mm lens is lighter to carry, while 50mm lets in more light at dawn and dusk.',
+          'The [Vortex Viper HD 8x42 binoculars](/shop/outdoor-optics/vortex-viper-hd-8x42-binoculars-42mm-8x-roof-prism/) are a safe first choice. The [Vortex Viper HD 10x42](/shop/outdoor-optics/vortex-viper-hd-10x42-binoculars-42mm-10x-roof-prism/) brings you closer. The [Vortex Razor HD 10x50](/shop/outdoor-optics/vortex-razor-hd-10x50-binoculars-50mm-10x-roof-prism/) suits low light.',
+        ],
+      },
+      {
+        heading: 'When do you need a spotting scope?',
+        paragraphs: [
+          'Use a spotting scope when binoculars are not strong enough, such as for shorebirds, distant animals or targets at a range. You need a steady tripod too. An angled eyepiece is easier for groups of different heights. A straight one is quicker to point. A bigger front lens is brighter, but it is also heavier to carry.',
+          'The [Crossfire 12-36x50](/shop/outdoor-optics/vortex-crossfire-12-36x50-angled-spotting-scope/) is a small Vortex Optics spotting scope with an angled view. The [Diamondback 16-48x65](/shop/outdoor-optics/vortex-16-48x65-diamondback-straight-spotting-scope/) is a middle choice. The [Vortex Razor spotting scope](/shop/outdoor-optics/vortex-razor-27-60x85-straight-spotting-scope/) with the 85mm lens is the top model here.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Vortex rangefinder is made for golf?', a: 'The [Anarch](/shop/outdoor-optics/vortex-anarch-ois-golf-laser-rangefinder/) is the golf model. The [Viper HD 3000](/shop/outdoor-optics/vortex-7x25-viper-hd-3000-laser-rangefinder/) is made for general outdoor use.' },
+      { q: 'Can binoculars measure distance too?', a: 'Yes. The [Ranger HD 3000](/shop/outdoor-optics/vortex-ranger-hd-3000-10x42-laser-rangefinding-binocular/) joins 10x42 binoculars and a laser rangefinder in one unit.' },
+      { q: 'Do you ship Vortex Optics Australia-wide?', a: 'Yes. We ship across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+      { q: 'Can I look at the sun with them?', a: 'No. Never point any binoculars, scope or rangefinder at the sun. It can damage your eyes for life in a moment.' },
+    ],
+  },
 };

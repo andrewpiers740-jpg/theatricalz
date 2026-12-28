@@ -4149,6 +4149,250 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | asus proart display | IT | 140 | 28 |
 | asus pc monitor | T | 260 | 27 |
 
+## Brand page secondary keywords, batch 9 (Semrush Australia, approved 2026-12-28)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Crafter | crafters studio | crafter guitars |
+| IDX | blackstar idx amp | idx battery |
+| M-Audio | audio interface m-audio | m audio interface |
+| Magewell | capture card magewell | magewell capture card |
+| Mano Percussion | mano percussion bongo drums | mano percussion drum |
+| Rockn | (none) | bnc connector cables |
+| WORLDS BEST CABLES | worlds best cables speaker cable | worlds best cables |
+| Yanagisawa | yanagisawa alto saxophone | yanagisawa saxophone |
+| Bushnell | bushnell binoculars 10x42 | bushnell australia |
+| Elgato Systems | elgato systems | elgato streaming kit |
+| Ludwig | ludwig drums drum | ludwig drum kit |
+| Western Digital | western digital | wd external hard drive |
+| Artesia Pro | artesia pro keyboard | artesia pro piano |
+| Lewitt Audio | lewitt audio interface | lewitt audio |
+| LG | computer monitors lg | lg monitor |
+| Vortex | vortex binoculars | vortex optics |
+
+### `/brands/crafter/` Crafter (primary: crafter guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| crafter acoustic guitar | (none) | 30 | n/a |
+| crafter mino | (none) | 20 | n/a |
+| crafter grand mino | (none) | 20 | n/a |
+| crafter travel guitar | (none) | 20 | n/a |
+| crafter mino koa | (none) | 20 | n/a |
+| crafter mino macassar | (none) | 20 | n/a |
+| crafter guitars australia | (none) | 30 | n/a |
+
+### `/brands/idx/` IDX (primary: idx battery)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| v mount battery | IC | 390 | 13 |
+| idx v mount battery | (none) | 20 | n/a |
+| idx duo c198p | (none) | 20 | n/a |
+| idx battery charger | (none) | 20 | n/a |
+| v mount battery charger | (none) | 20 | n/a |
+| v mount battery plate | (none) | 30 | n/a |
+| mini v mount battery | (none) | 20 | n/a |
+
+### `/brands/m-audio/` M-Audio (primary: m audio interface)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| m-audio m track solo | (none) | 30 | n/a |
+| m-audio m track duo | (none) | 30 | n/a |
+| m audio air 192 4 | (none) | 20 | n/a |
+| m audio midi keyboard | (none) | 40 | n/a |
+| m-audio keystation 49 mk3 | (none) | 40 | n/a |
+| m audio hammer 88 | C | 70 | 23 |
+| m audio bx5 | IT | 90 | 17 |
+| m audio keyboard | (none) | 30 | n/a |
+
+### `/brands/magewell/` Magewell (primary: magewell capture card)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| magewell hdmi to usb | (none) | 20 | n/a |
+| magewell sdi capture | (none) | 20 | n/a |
+| magewell 4k capture card | (none) | 20 | n/a |
+| magewell pro convert | (none) | 20 | n/a |
+| magewell ndi to hdmi | (none) | 20 | n/a |
+| magewell ndi encoder | (none) | 20 | n/a |
+| magewell converter | (none) | 20 | n/a |
+
+### `/brands/mano-percussion/` Mano Percussion (primary: mano percussion drum)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| percussion hang drum | IT | 480 | 21 |
+| percussion hand drum | (none) | 40 | n/a |
+| hand percussion instruments | (none) | 40 | n/a |
+| darbuka drums | IT | 70 | 24 |
+| mano percussion australia | (none) | 20 | n/a |
+
+### `/brands/pearl-flutes/` Pearl Flutes (primary: pearl flutes)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pearl flute 505 | (none) | 40 | n/a |
+| pearl 525 flute | (none) | 20 | n/a |
+| pearl 665 flute | (none) | 20 | n/a |
+| pearl 795 flute | (none) | 20 | n/a |
+| pearl alto flute | (none) | 20 | n/a |
+| pearl bass flute | (none) | 20 | n/a |
+| pearl dolce flute | (none) | 20 | n/a |
+| pearl flutes australia | (none) | 20 | n/a |
+
+### `/brands/rockn/` Rockn (primary: bnc connector cables)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bnc video cable | (none) | 20 | n/a |
+| coaxial cable bnc connector | (none) | 70 | n/a |
+| video cables | IC | 140 | 10 |
+| video cable | C | 140 | 12 |
+| camera with hot shoe | IC | 110 | 13 |
+
+### `/brands/worlds-best-cables/` WORLDS BEST CABLES (primary: worlds best cables)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| worlds best cables xlr | (none) | 20 | n/a |
+| balanced xlr cable | IC | 50 | 9 |
+| canare xlr cable | (none) | 20 | n/a |
+| canare l-4e6s | (none) | 30 | n/a |
+| canare cable | T | 50 | 22 |
+| canare cable australia | (none) | 20 | n/a |
+
+### `/brands/yanagisawa/` Yanagisawa (primary: yanagisawa saxophone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| yanagisawa alto saxophone | (none) | 50 | n/a |
+| yanagisawa tenor saxophone | (none) | 20 | n/a |
+| yanagisawa soprano saxophone | (none) | 20 | n/a |
+| yanagisawa baritone saxophone | (none) | 20 | n/a |
+| yanagisawa awo1 | (none) | 20 | n/a |
+| yanagisawa awo10 | (none) | 20 | n/a |
+| yanagisawa tenor sax | (none) | 20 | n/a |
+
+### `/brands/bushnell/` Bushnell (primary: bushnell australia)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bushnell trail camera | T | 50 | 13 |
+| bushnell spotting scope | (none) | 40 | n/a |
+| bushnell binoculars | C | 590 | 11 |
+| bushnell equinox z2 | (none) | 30 | n/a |
+| bushnell match pro ed | (none) | 30 | n/a |
+| bushnell forge spotting scope | (none) | 20 | n/a |
+| bushnell prime spotting scope | (none) | 20 | n/a |
+| bushnell 10x25 h2o | (none) | 20 | n/a |
+
+### `/brands/elgato-systems/` Elgato Systems (primary: elgato streaming kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| elgato stream deck 15 keys | (none) | 20 | n/a |
+| elgato stream deck 32 keys | (none) | 20 | n/a |
+| elgato usb capture card | (none) | 20 | n/a |
+| elgato wave 3 condenser microphone | (none) | 40 | n/a |
+| elgato wave mic arm lp | T | 170 | 24 |
+| elgato chroma key | (none) | 20 | n/a |
+
+### `/brands/ludwig/` Ludwig (primary: ludwig drum kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ludwig snare | C | 110 | 10 |
+| ludwig black beauty snare drum | C | 70 | 8 |
+| ludwig supraphonic snare | (none) | 40 | n/a |
+| ludwig breakbeats | IC | 110 | 8 |
+| ludwig classic maple drums | (none) | 30 | n/a |
+| ludwig bass drum pedal | (none) | 20 | n/a |
+| ludwig black beauty 14x8 | (none) | 20 | n/a |
+| ludwig drums australia | (none) | 40 | n/a |
+
+### `/brands/synergy-amps/` Synergy Amps (primary: synergy amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| synergy amps syn 20ir | (none) | 30 | n/a |
+| synergy amps syn 1 | (none) | 20 | n/a |
+| synergy amps syn 2 | (none) | 20 | n/a |
+| synergy amp modules | (none) | 20 | n/a |
+| synergy rack amp | (none) | 20 | n/a |
+| synergy amp head | (none) | 20 | n/a |
+| synergy amps australia | (none) | 40 | n/a |
+
+### `/brands/western-digital/` Western Digital (primary: wd external hard drive)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| western digital external hard drive | C | 720 | 28 |
+| western digital my passport 5tb | C | 140 | 29 |
+| wd my passport ultra hard drive | IC | 110 | 24 |
+| wd elements hard drive | IC | 90 | 29 |
+| western digital passport 4tb | C | 170 | 17 |
+| wd red nas drive | IC | 50 | 25 |
+| western digital external ssd | C | 140 | 17 |
+
+### `/brands/artesia-pro/` Artesia Pro (primary: artesia pro piano)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| artesia pro performer | (none) | 20 | n/a |
+| artesia pro ma88 | (none) | 20 | n/a |
+| artesia pro keyboard | (none) | 20 | n/a |
+| artesia pro a30 | (none) | 20 | n/a |
+| artesia pro a50 | (none) | 20 | n/a |
+
+### `/brands/cole-clark/` Cole Clark (primary: cole clark guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cole clark acoustic guitar | C | 170 | 7 |
+| cole clark fat lady 2 | IT | 170 | 11 |
+| cole clark angel 2 | IC | 110 | 17 |
+| cole clark an2ec | (none) | 50 | n/a |
+| cole clark fat lady 3 | (none) | 40 | n/a |
+| cole clark dreadnought | (none) | 40 | n/a |
+| cole clark guitars australia | N | 50 | 16 |
+
+### `/brands/genelec/` Genelec (primary: genelec speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| genelec 8010a | IT | 170 | 19 |
+| genelec 8020d | IT | 110 | 17 |
+| genelec 8030c | T | 210 | 17 |
+| genelec 8341a | IT | 140 | 8 |
+| genelec 8331a | (none) | 50 | n/a |
+| genelec studio monitors | C | 90 | 17 |
+| genelec subwoofer | IT | 70 | 20 |
+| genelec 7040a | (none) | 30 | n/a |
+| genelec 8320a | (none) | 30 | n/a |
+
+### `/brands/lewitt-audio/` Lewitt Audio (primary: lewitt audio)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lewitt audio interface | (none) | 20 | n/a |
+| lewitt audio lct 240 pro | (none) | 20 | n/a |
+| lewitt connect 2 audio interface | (none) | 20 | n/a |
+| lewitt connect 6 audio interface | (none) | 20 | n/a |
+| large diaphragm condenser microphone | IC | 260 | 11 |
+| kick drum microphone | C | 110 | 8 |
+
+### `/brands/lg/` LG (primary: lg monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lg 4k monitor | T | 480 | 29 |
+| lg curved monitor | IN | 590 | 29 |
+| lg 27 inch monitor | IC | 480 | 23 |
+| lg 32 inch monitor | IT | 320 | 30 |
+| lg ultrawide | NT | 320 | 30 |
+| lg ultragear gaming monitor | IT | 260 | 29 |
+| lg ultrafine | NT | 590 | 28 |
+| lg ultragear oled | NT | 170 | 32 |
+| lg computer monitor | NC | 140 | 25 |
+
+### `/brands/vortex/` Vortex (primary: vortex optics)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vortex optics binoculars | C | 590 | 9 |
+| vortex viper hd 10x42 | IC | 110 | 15 |
+| vortex viper hd 8x42 binoculars | C | 70 | 6 |
+| vortex razor hd | C | 70 | 9 |
+| vortex optics spotting scope | C | 140 | 11 |
+| vortex razor spotting scope | (none) | 30 | n/a |
+| vortex rangefinder | C | 210 | 12 |
+| vortex optics australia | C | 110 | 16 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -4335,25 +4579,26 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Solid State Logic | solid state logic audio interface | C | 90 | 19 |
 | Brand: Tone King | tone king imperial amp | (none) | 20 | n/a |
 | Brand: Asus | asus monitor | C | 1900 | 29 |
-| Brand: Crafter | crafters studio | N | 210 | 26 |
-| Brand: IDX | blackstar idx amp | (none) | 20 | n/a |
-| Brand: M-Audio | audio interface m-audio | (none) | 20 | n/a |
-| Brand: Magewell | capture card magewell | (none) | 20 | n/a |
-| Brand: Mano Percussion | mano percussion bongo drums | (none) | 20 | n/a |
+| Brand: Crafter | crafter guitars | N | 170 | 16 |
+| Brand: IDX | idx battery | (none) | 20 | n/a |
+| Brand: M-Audio | m audio interface | IT | 140 | 26 |
+| Brand: Magewell | magewell capture card | (none) | 20 | n/a |
+| Brand: Mano Percussion | mano percussion drum | (none) | 20 | n/a |
 | Brand: Pearl Flutes | pearl flutes | IT | 70 | 17 |
-| Brand: WORLDS BEST CABLES | worlds best cables speaker cable | (none) | 20 | n/a |
-| Brand: Yanagisawa | yanagisawa alto saxophone | (none) | 50 | n/a |
-| Brand: Bushnell | bushnell binoculars 10x42 | T | 70 | 8 |
-| Brand: Elgato Systems | elgato systems | (none) | 20 | n/a |
-| Brand: Ludwig | ludwig drums drum | IT | 320 | 9 |
+| Brand: Rockn | bnc connector cables | IC | 260 | 15 |
+| Brand: WORLDS BEST CABLES | worlds best cables | (none) | 30 | n/a |
+| Brand: Yanagisawa | yanagisawa saxophone | (none) | 20 | n/a |
+| Brand: Bushnell | bushnell australia | C | 90 | 6 |
+| Brand: Elgato Systems | elgato streaming kit | (none) | 20 | n/a |
+| Brand: Ludwig | ludwig drum kit | C | 140 | 17 |
 | Brand: Synergy Amps | synergy amps | N | 170 | 28 |
-| Brand: Western Digital | western digital | IT | 2400 | 36 |
-| Brand: Artesia Pro | artesia pro keyboard | (none) | 20 | n/a |
+| Brand: Western Digital | wd external hard drive | C | 480 | 22 |
+| Brand: Artesia Pro | artesia pro piano | (none) | 20 | n/a |
 | Brand: Cole Clark | cole clark guitars | C | 1900 | 16 |
 | Brand: Genelec | genelec speakers | IT | 390 | 20 |
-| Brand: Lewitt Audio | lewitt audio interface | (none) | 20 | n/a |
-| Brand: LG | computer monitors lg | T | 1900 | 28 |
-| Brand: Vortex | vortex binoculars | C | 720 | 8 |
+| Brand: Lewitt Audio | lewitt audio | (none) | 20 | n/a |
+| Brand: LG | lg monitor | C | 2400 | 19 |
+| Brand: Vortex | vortex optics | (none) | 1300 | 26 |
 | Brand: OWON | owon scope | (none) | 20 | n/a |
 | Brand: Valencia | valencia guitar | IT | 1000 | 11 |
 | Brand: AVMATRIX | avmatrix capture card | (none) | 20 | n/a |

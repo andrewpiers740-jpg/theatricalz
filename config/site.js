@@ -421,6 +421,11 @@ export const REDIRECTS = [
   { from: '/shop/video/atomos-7in-shogun-hdr-classic-cinema-monitor-recorder-switcher-2/', to: '/shop/video/atomos-7in-shogun-hdr-classic-cinema-monitor-recorder-switcher/' },
   { from: '/shop/photography/peak-design-camera-cube-x-large-v2-black/', to: '/shop/cases-bags/peak-design-camera-cube-v2-x-large/' },
   { from: '/shop/computers/lexar-256gb-professional-2000x-uhs-ii-v-90-sdxc-memory-card/', to: '/shop/computers/lexar-256gb-professional-2000x-uhs-ii-sdxc-memory-card/' },
+  { from: '/shop/music-audio/genelec-8030c-5-inch-100w-active-studio-monitor-single/', to: '/shop/music-audio/genelec-8030c-5in-active-studio-monitor-single/' },
+  { from: '/shop/music-audio/genelec-8320a-sam-series-4-inch-100w-active-studio-monitor-single/', to: '/shop/music-audio/genelec-8320a-sam-4in-active-studio-monitor-single/' },
+  { from: '/shop/music-audio/genelec-8330a-sam-series-5-inch-100w-active-studio-monitor-single/', to: '/shop/music-audio/genelec-8330a-sam-5in-active-studio-monitor-single/' },
+  { from: '/shop/music-audio/genelec-8340a-sam-series-6-5-inch-300w-active-studio-monitor-single/', to: '/shop/music-audio/genelec-8340a-sam-6-5in-active-studio-monitor-single/' },
+  { from: '/shop/music-audio/genelec-8350a-sam-series-8-inch-350w-active-studio-monitor-single/', to: '/shop/music-audio/genelec-8350a-sam-8in-active-studio-monitor-single/' },
   // Products moved to the right category
   { from: '/shop/amps-effects/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/' },
   { from: '/shop/amps-effects/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/' },

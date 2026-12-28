@@ -13623,18 +13623,13 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: genelec-7360a-sam-10in-studio-subwoofer | genelec 7360a sam 10 studio subwoofer | Name | n/a | n/a |
 | Product: genelec-8010a-3in-active-studio-monitor-single | genelec 8010a 3 active studio monitor single | Name | n/a | n/a |
 | Product: genelec-8020d-4in-active-studio-monitor-single | genelec 8020d 4 active studio monitor single | Name | n/a | n/a |
-| Product: genelec-8030c-5-inch-100w-active-studio-monitor-single | genelec 8030c 5 inch 100w active studio monitor single | Name | n/a | n/a |
 | Product: genelec-8030c-5in-active-studio-monitor-single | genelec 8030c 5 active studio monitor single | Name | n/a | n/a |
 | Product: genelec-8320a-sam-4in-active-studio-monitor-single | genelec 8320a sam 4 active studio monitor single | Name | n/a | n/a |
-| Product: genelec-8320a-sam-series-4-inch-100w-active-studio-monitor-single | genelec 8320a sam series 4 inch 100w active studio monitor single | Name | n/a | n/a |
 | Product: genelec-8330a-sam-5in-active-studio-monitor-single | genelec 8330a sam 5 active studio monitor single | Name | n/a | n/a |
-| Product: genelec-8330a-sam-series-5-inch-100w-active-studio-monitor-single | genelec 8330a sam series 5 inch 100w active studio monitor single | Name | n/a | n/a |
 | Product: genelec-8331a-sam-3-way-active-monitor-single | genelec 8331a sam 3 way active monitor single | Name | n/a | n/a |
 | Product: genelec-8340a-sam-6-5in-active-studio-monitor-single | genelec 8340a sam 6 5 active studio monitor single | Name | n/a | n/a |
-| Product: genelec-8340a-sam-series-6-5-inch-300w-active-studio-monitor-single | genelec 8340a sam series 6 5 inch 300w active studio monitor single | Name | n/a | n/a |
 | Product: genelec-8341a-sam-3-way-active-monitor-single | genelec 8341a sam 3 way active monitor single | Name | n/a | n/a |
 | Product: genelec-8350a-sam-8in-active-studio-monitor-single | genelec 8350a sam 8 active studio monitor single | Name | n/a | n/a |
-| Product: genelec-8350a-sam-series-8-inch-350w-active-studio-monitor-single | genelec 8350a sam series 8 inch 350w active studio monitor single | Name | n/a | n/a |
 | Product: genelec-glm3-software-reference-mic-kit | genelec glm3 software reference mic kit | Name | n/a | n/a |
 | Product: gravity-gsp3102tm-adjustable-monitor-stand-w-table-clamp-single | gravity gsp3102tm adjustable monitor stand w table clamp single | Name | n/a | n/a |
 | Product: gravity-sp3102-table-top-adjustable-studio-monitor-stand-single | gravity sp3102 table top adjustable studio monitor stand single | Name | n/a | n/a |

@@ -4070,4 +4070,584 @@ export const BRAND_CONTENT = {
       { q: 'Can I add a second cabinet?', a: 'Yes, if the total ohms stay at or above the head’s minimum. Two 8 ohm cabinets equal 4 ohms.' },
     ],
   },
+
+  'jo-ral': {
+    title: 'Jo-Ral Mutes for Trumpet, Trombone & Horn',
+    description: 'Shop Jo-Ral mutes for trumpet, trombone, bass trombone and French horn: straight, cup, bubble, bucket and practice. AUD inc. GST.',
+    h1: 'Jo-Ral Mutes for Brass Players',
+    intro: 'Jo-Ral mutes cover the sounds most brass parts ask for. Find your instrument first, then the type of mute written on the page.',
+    sections: [
+      {
+        heading: 'Which Jo-Ral mutes should you buy first?',
+        paragraphs: [
+          'Start with a straight mute, because it is the one most often asked for in band and orchestra music. Add a cup mute next for a softer, rounder sound. If you play in a big band, a bubble mute and a bucket mute come after that. Buy the size made for your instrument.',
+          'A [Jo-Ral straight mute](/shop/brass-woodwind/jo-ral-trumpet-straight-mute-aluminium-jrtpt1a/) in aluminium is the usual first trumpet straight mute. The [Jo-Ral cup mute](/shop/brass-woodwind/jo-ral-tri-trumpet-aluminium-cup-mute-jrtpt3a/) is a good second. For a first trombone mute, look at the [aluminium tenor straight](/shop/brass-woodwind/jo-ral-tenor-trombone-straight-mute-all-aluminium-jrtrb1a/).',
+        ],
+      },
+      {
+        heading: 'How does the metal change the sound?',
+        paragraphs: [
+          'All-aluminium mutes sound bright and clear, so they carry well across a band. A copper bottom makes the tone a little darker and warmer. A brass bottom sits between the two. The difference is small next to the type of mute, so choose the type first and the metal second.',
+          'Compare the [copper bottom](/shop/brass-woodwind/jo-ral-trumpet-straight-mute-copper-bottom-jrtpt1c/) and [brass bottom](/shop/brass-woodwind/jo-ral-brass-bottom-trumpet-straight-mute-tpt-1b/) trumpet models. Jo-Ral trombone mutes offer the same choice, such as the [copper bottom tenor](/shop/brass-woodwind/jo-ral-tenor-trombone-straight-mute-copper-bottom-jrtrb1c/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Jo-Ral mutes suit bass trombone?', a: 'Choose the ones made for the larger bell. There is a [straight](/shop/brass-woodwind/jo-ral-bass-trombone-mute-aluminium-straight-jrtrb4a/), a [cup](/shop/brass-woodwind/jo-ral-bass-trombone-cup-mute-jrtrbb7/) and a [bucket](/shop/brass-woodwind/jo-ral-bass-trombone-bucket-mute-jrtrb9/).' },
+      { q: 'What does a Jo-Ral bubble mute do?', a: 'It gives a thin, buzzy sound, and you can move your hand over the end for a “wah” effect. The [trumpet bubble mute](/shop/brass-woodwind/jo-ral-trumpet-bubble-mute-jrtpt2a/) is popular in jazz.' },
+      { q: 'Is a Jo-Ral bucket mute very quiet?', a: 'It softens the edge of the sound more than the volume. For home practice, use the [practice mute](/shop/brass-woodwind/jo-ral-practice-trumpet-mute-jrtpt1p/) instead.' },
+      { q: 'Do Jo-Ral trumpet mutes fit a piccolo trumpet?', a: 'Not well. The bell is smaller, so use the [piccolo straight mute](/shop/brass-woodwind/jo-ral-piccolo-trumpet-straight-mute-aluminum-copper-jrtpt5c/). Check that any mute sits firmly in the bell before a concert.' },
+    ],
+  },
+
+  saramonic: {
+    title: 'Saramonic Wireless Microphone & Intercom Kits',
+    description: 'Choose a Saramonic wireless microphone for interviews and video, or a WiTalk headset intercom for your crew. Genuine stock, AUD inc. GST.',
+    h1: 'Saramonic Wireless Microphones & Intercoms',
+    intro: 'Pick a Saramonic wireless microphone for clear speech on video, or WiTalk headsets so your crew can talk hands-free.',
+    sections: [
+      {
+        heading: 'Which Saramonic wireless microphone do you need?',
+        paragraphs: [
+          'Count the people who will speak, then check what you record on. Two transmitters suit most interviews and wedding vows. Four suit a panel. A clip-on kit that works at 2.4 GHz is simple to set up, while a UHF kit can be a better choice in rooms full of Wi-Fi.',
+          'The [Saramonic Ultra](/shop/music-audio/saramonic-ultra-2-person-digital-wireless-omnidirectional-lavalier-microphone-sy/) covers two people. The [Saramonic Blink 500 T4](/shop/music-audio/saramonic-blink-500-t4-4-person-wireless-microphone-system-2-4-ghz/) covers four. For a UHF Saramonic camera mic, see the [UwMic9S kit](/shop/mobile/saramonic-uwmic9s-kit1-camera-mount-wireless-omni-lavalier-microphone-system-514/).',
+        ],
+      },
+      {
+        heading: 'How do Saramonic comms headsets work?',
+        paragraphs: [
+          'One headset is the master and the others connect to it, so there is no belt pack to wear. Everyone can talk at the same time, as on a phone call. That suits camera crews, stage teams and drone crews. Count your crew first, then add one spare headset if your budget allows.',
+          'Saramonic headsets come in sets, from the [three-person WiTalk9](/shop/radio-security/saramonic-witalk9-3s-3-person-full-duplex-wireless-intercom-system-with-single-e/) to the [nine-person WiTalk9X](/shop/radio-security/saramonic-witalk9x-9s-9-person-1-9-ghz-wireless-single-ear-headset-intercom-syst/). In loud places, choose a [dual-ear set](/shop/radio-security/saramonic-witalk9x-3d-three-person-modular-1-9-ghz-wireless-dual-ear-headset-int/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will a Saramonic wireless microphone work with my phone?', a: 'Many do, with the right cable or receiver. Check the plug on your phone and the outputs in the listing before you order a Saramonic wireless mic.' },
+      { q: 'Is there a Saramonic microphone for a computer?', a: 'Yes. The [SR-MV2000](/shop/streaming-podcasting/saramonic-sr-mv2000-large-diaphragm-cardioid-usb-microphone-for-computers-and-us/) plugs in by USB and suits podcasts and calls.' },
+      { q: 'Can I add headsets to a WiTalk set later?', a: 'The WiTalk9X range is sold in parts, so you can add a [remote headset](/shop/radio-security/saramonic-witalk9x-srh-single-ear-remote-headset/). Check the limit for your master headset first.' },
+      { q: 'Can I wear one under a helmet?', a: 'Look at the [helmet-style headset](/shop/radio-security/saramonic-witalk9x-hrh-helmet-style-dual-ear-remote-headset/), and check that it fits your helmet safely. Do not change the helmet itself, and ask your safety officer if you are on a work site.' },
+    ],
+  },
+
+  westcott: {
+    title: 'FJ Westcott Strobes, Softboxes & LEDs',
+    description: 'Shop FJ Westcott strobes, speedlights and triggers, Rapid Box softboxes, LED lights and backdrops for studio and location. AUD inc. GST.',
+    h1: 'FJ Westcott Lighting & Studio Gear',
+    intro: 'FJ Westcott makes portable flash, soft light and backdrops. Start with the light, then choose the softbox that shapes it.',
+    sections: [
+      {
+        heading: 'Which FJ Westcott light should you choose?',
+        paragraphs: [
+          'Choose by power and by how you travel. A speedlight sits on the camera and suits events. A 100Ws light is still small but gives more power for portraits. A 400Ws strobe can light groups and compete with the sun. If you film video as well, choose an LED light instead of flash.',
+          'The [FJ80 II](/shop/photography/westcott-fj80-ii-s-touchscreen-speedlight-for-sony-cameras-80ws/) is a speedlight for Sony. The [FJ100](/shop/photography/westcott-fj100-m-100ws-multi-brand-touchscreen-speedlight/) works with several camera brands. For studio work, see the [two-light FJ400 SE kit](/shop/photography/westcott-fj400-se-2-light-studio-strobe-kit-with-fj-x3-m-multi-brand-wireless-tr/). For video, there is the [L120-B LED](/shop/lighting-studio/westcott-l120-b-bi-color-led-monolight/).',
+        ],
+      },
+      {
+        heading: 'What size softbox works best for portraits?',
+        paragraphs: [
+          'For one person, about 90 cm is a useful size. It gives soft light on the face and still fits in a small room. Go bigger for full-length shots or two people. Use a narrow strip box for edge light behind the subject. Place the box close, because a closer light looks softer.',
+          'The [Westcott Rapid Box Octa M](/shop/lighting-studio/westcott-rapid-box-switch-octa-m-softbox-36in/) is the 36-inch size. A [Westcott beauty dish](/shop/lighting-studio/westcott-beauty-dish-switch-by-manny-ortiz-white-interior-36/) gives a crisper look. The [1 x 2 strip](/shop/lighting-studio/westcott-rapid-box-switch-strip-softbox-1-x-2/) is good for edges.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which trigger do I need for FJ Westcott flash?', a: 'Match it to your camera. The [FJ-X3 S](/shop/photography/westcott-fj-x3-s-wireless-flash-trigger-for-sony-cameras/) is for Sony, and the FJ-X3 M in the kits works with several brands.' },
+      { q: 'What is a Westcott Scrim Jim Cine kit for?', a: 'It is a frame with fabric that softens, bounces or blocks light. The [1.8 x 1.8 m kit](/shop/lighting-studio/westcott-scrim-jim-cine-kit-1-8-x-1-8m/) is useful outdoors.' },
+      { q: 'Are Westcott X-Drop backdrops easy to carry?', a: 'Yes. They fold down and use a light stand frame. See the [green screen kit](/shop/lighting-studio/westcott-x-drop-kit-1-5-x-2-1m-green-screen/).' },
+      { q: 'Will other softboxes fit?', a: 'Check the mount first. The [ClickBox Octa](/shop/lighting-studio/westcott-clickbox-octa-softbox-42in-bowens-mount/) uses the common Bowens mount, so it fits many lights from other makers.' },
+    ],
+  },
+
+  dixon: {
+    title: 'Dixon Drums: Kits, Snares & Bass Drums',
+    description: 'Shop Dixon drums, from Spark starter kits with cymbals to compact Little Roomer kits and Artisan snares. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Dixon Drums, Kits & Snares',
+    intro: 'Dixon drums range from complete starter kits to snares made from Australian timber. Begin with your space and your level.',
+    sections: [
+      {
+        heading: 'Which Dixon drums suit a beginner?',
+        paragraphs: [
+          'Look for a kit that includes hardware and cymbals, so you can play on the first day. A 22-inch bass drum is the normal size for rock and pop. An 18-inch bass drum takes less space and suits younger players or small rooms. You will still need sticks, so check what is included.',
+          'The [Dixon Spark drum kit](/shop/drums-percussion/dixon-spark-5pc-22in-drum-kit-w-hardware-and-cymbals-misty-black-sparkle/) has five pieces and a 22-inch bass drum. The [four-piece Spark](/shop/drums-percussion/dixon-spark-4pc-18in-drum-kit-w-hardware-and-cymbals-ocean-blue-sparkle/) has the 18-inch size. Both come with hardware and cymbals.',
+        ],
+      },
+      {
+        heading: 'Is a Dixon Little Roomer drum kit right for you?',
+        paragraphs: [
+          'It is a good match if you carry your drums often or play in small venues. The drums are shallow, so they take less room on stage and in the car. They also have a shorter, tighter sound. If you need deep, loud drums for big stages, choose a kit with full-size shells.',
+          'See the Dixon Little Roomer in [satin natural](/shop/drums-percussion/dixon-little-roomer-series-5-pce-drum-kit-satin-natural-finish/) or [olive green](/shop/drums-percussion/dixon-little-roomer-series-5-pce-drum-kit-olive-green-finish/). You can also buy the [Dixon Little Roomer bass drum](/shop/drums-percussion/dixon-little-roomer-series-20-x-7in-bass-drum-black-coal-satin-finish/) by itself.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which Dixon Artisan snare uses Australian timber?', a: 'There are rose gum models, such as the [14 x 5.5 in satin](/shop/drums-percussion/dixon-artisan-series-australian-14-x-5-5in-rose-gum-snare-drum-satin-natural/). The Cornerstone series has a [red gum snare](/shop/drums-percussion/dixon-cornerstone-american-red-gum-14-x-6-5in-snare-drum-gloss-natural/).' },
+      { q: 'Is there a lower-cost Dixon Classic snare drum?', a: 'Yes. The [steel 14 x 5.5](/shop/drums-percussion/dixon-classic-series-14x5-5-steel-snare-drum-chrome/) and the [black wood 14 x 5](/shop/drums-percussion/dixon-classic-series-14-x-5in-wood-snare-drum-black/) are both good second snares.' },
+      { q: 'Do you sell Dixon drums for marching?', a: 'Yes. There are marching bass drums in [18 inch](/shop/drums-percussion/dixon-marching-18-x-14-bass-drum-black/) and [24 inch](/shop/drums-percussion/dixon-marching-24-x-14in-bass-drum-black/).' },
+      { q: 'How deep is the bass drum on the Dixon drums Little Roomer kits?', a: 'The separate Little Roomer bass drum is 20 inches wide and 7 inches deep. Measure your car and stage space, then compare it with a normal kit.' },
+    ],
+  },
+
+  gibraltar: {
+    title: 'Gibraltar Hardware: Pedals, Thrones & Stands',
+    description: 'Shop Gibraltar hardware for drummers: bass drum pedals, double pedals, thrones, snare stands and cymbal stands. AUD inc. GST.',
+    h1: 'Gibraltar Hardware for Drummers',
+    intro: 'Gibraltar hardware holds your kit together, from the throne you sit on to the pedal under your foot. Buy for how often you move it.',
+    sections: [
+      {
+        heading: 'Which Gibraltar hardware should you buy first?',
+        paragraphs: [
+          'Put your money into the throne and the pedal first, because you feel them in every song. A steady seat helps your back and your timing. A smooth pedal helps your foot. After that, replace any stand that slips or wobbles. Single-braced stands are lighter, and double-braced stands are steadier.',
+          'A [Gibraltar drum throne](/shop/drums-percussion/gibraltar-9608-drum-throne/) such as the 9608 is a solid choice, and there is a [motorcycle-style seat](/shop/drums-percussion/gibraltar-gi6608-motorcycle-drum-throne/) too. A light [Gibraltar cymbal boom stand](/shop/drums-percussion/gibraltar-pro-lite-single-braced-boom-cymbal-stand-gigsb509/) is easier to carry than a [double-braced one](/shop/drums-percussion/gibraltar-gi6709-pro-double-braced-boom-cymbal-stand/).',
+        ],
+      },
+      {
+        heading: 'Should you choose chain drive or direct drive?',
+        paragraphs: [
+          'Chain drive feels familiar and has a little give, so most drummers start there. A double chain is steadier than a single chain. Direct drive uses a solid link, so the beater follows your foot very closely. That suits fast playing, but it can take time to get used to. Try both if you can.',
+          'In the Tour Class range, each Gibraltar bass drum pedal comes in [double chain](/shop/drums-percussion/gibraltar-tour-class-single-bass-drum-pedal-double-chain-gigtc6s/) or [direct drive](/shop/drums-percussion/gibraltar-tour-class-single-bass-drum-pedal-direct-drive-gigtc6dd/). For a Gibraltar double kick pedal, start with the [Road Class](/shop/drums-percussion/gibraltar-road-class-double-bass-drum-pedal-single-chain-gigrc5db/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Gibraltar hardware suitable for touring?', a: 'The heavier double-braced stands and the [G-Class double pedal](/shop/drums-percussion/gibraltar-gi9711gdb-g-class-double-bass-drum-pedal/) suit regular shows. For small gigs, lighter stands save your back.' },
+      { q: 'Can I add a Gibraltar drum throne backrest?', a: 'Yes. The [universal back rest](/shop/drums-percussion/gibraltar-gubr-universal-back-rest-for-drum-thrones/) is made to fit drum thrones. Check the post size of your throne first.' },
+      { q: 'Will a Gibraltar double bass drum pedal fit any kit?', a: 'It fits most bass drums with a normal wooden or metal hoop. Check that you have room beside the hi-hat stand for the second pedal.' },
+      { q: 'Is there Gibraltar drum hardware for cajon and bongos?', a: 'Yes. There is a [cajon pedal](/shop/drums-percussion/gibraltar-g3gcp-strap-drive-cajon-pedal/) and a [bongo stand](/shop/drums-percussion/gibraltar-gi7716-bongo-stand/).' },
+    ],
+  },
+
+  'ik-multimedia': {
+    title: 'IK Multimedia iLoud Monitors & iRig',
+    description: 'Compare IK Multimedia iLoud studio monitors, from Micro to Precision, plus iRig interfaces for phone, tablet and computer. AUD inc. GST.',
+    h1: 'IK Multimedia iLoud Monitors & iRig Interfaces',
+    intro: 'The IK Multimedia iLoud range is for listening and mixing in small rooms. The iRig range connects guitars and microphones to your device.',
+    sections: [
+      {
+        heading: 'Which IK Multimedia iLoud monitors fit your room?',
+        paragraphs: [
+          'Choose by desk space first. The smallest pair suits a bedroom desk or a travel bag. The middle sizes suit a home studio where you mix often. The largest models need more space and a longer listening distance. Buying a speaker that is too big for the room usually makes the bass harder to judge.',
+          'The [iLoud Micro Monitor](/shop/music-audio/ik-iloud-micro-monitors-black-ultra-compact-studio-monitors-pair/) pair is the smallest, and the [Micro Pro](/shop/music-audio/ik-multimedia-iloud-micro-monitor-pro-pair/) is the next step. The [IK Multimedia iLoud MTM MkII](/shop/music-audio/ik-multimedia-iloud-mtm-mkii-pair/) suits a bigger desk. The [Precision 6](/shop/music-audio/ik-iloud-precision-6-mkii-handcrafted-6-5in-digitally-controlled-studio-monitor/) is for a treated studio.',
+        ],
+      },
+      {
+        heading: 'Which iRig works with your phone or computer?',
+        paragraphs: [
+          'Check the plug on your device and what you want to record. Some models are for guitar and bass only, while others also take a microphone. Newer devices use USB-C, and older iPhones use Lightning. Also check whether the box includes the cable you need, because this changes from model to model.',
+          'The [IK Multimedia iRig USB audio interface](/shop/music-audio/ik-multimedia-irig-usb-guitar-interface-for-mac-pc-usb-c/) is a simple USB-C choice for guitar. The [iRig HD 2 audio interface](/shop/music-audio/ik-multimedia-irig-hd2/) also has an output for an amp. For a microphone as well, use the [iRig Pro I/O](/shop/music-audio/ik-multimedia-irig-pro-i-o-mobile-interface/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do I need an iLoud Sub with small monitors?', a: 'Not at first. An [iLoud Sub](/shop/music-audio/ik-iloud-sub-compact-studio-subwoofer/) helps if you mix bass-heavy music and your room can handle it. Learn your main speakers before you add one.' },
+      { q: 'Are IK Multimedia iLoud speakers sold in pairs?', a: 'The iLoud Micro Monitors and MTM listings are pairs. The Precision listings may be single speakers, so read the title before you order.' },
+      { q: 'What does ARC do?', a: 'It measures your room and corrects the sound. [ARC Studio](/shop/music-audio/ik-arc-studio-standalone-professional-acoustic-correction-solution/) is a separate box that works with other monitors as well.' },
+      { q: 'Which iRig is best for streaming?', a: 'The [iRig Stream](/shop/music-audio/ik-multimedia-irig-stream-audio-interface/) takes stereo sound from a mixer or keyboard into your phone or computer.' },
+    ],
+  },
+
+  'jackson-audio': {
+    title: 'Jackson Audio Pedals: Drive, Fuzz & Boost',
+    description: 'Shop Jackson Audio pedals: Bloom, Broken Arrow, Prism, Asabi, Modular Fuzz and signature overdrives. Genuine Australian stock, AUD inc. GST.',
+    h1: 'Jackson Audio Pedals & Power',
+    intro: 'Jackson Audio pedals often do two or three jobs in one box. Start with the sound you are missing, then check your board space.',
+    sections: [
+      {
+        heading: 'Which Jackson Audio pedals should you start with?',
+        paragraphs: [
+          'If your clean sound feels thin, begin with a preamp or boost. If your notes feel uneven, begin with a compressor. If you want more gain for solos, choose an overdrive. Many of these pedals can stay on all the time, so pick the one that improves the sound you use most.',
+          'The [Jackson Audio Prism](/shop/amps-effects/jackson-audio-prism-black-preamp-pedal/) is a preamp that can also boost. The [Jackson Audio Bloom](/shop/amps-effects/jackson-audio-bloom-v2-black-comp-eq-boost-pedal/) joins compression, EQ and boost. A simpler Jackson Audio compressor is the [Blossom](/shop/amps-effects/jackson-audio-blossom-compressor-pedal/).',
+        ],
+      },
+      {
+        heading: 'How do the signature overdrives compare?',
+        paragraphs: [
+          'Each one was made with a different player, so they start from different sounds. Some stay clear and touch-sensitive at low gain. Others stack two drive circuits so you can switch between rhythm and lead. Listen to clips of the artist, then choose the pedal closest to the gain you really use.',
+          'The [Jackson Audio Asabi](/shop/amps-effects/jackson-audio-asabi-mateus-asato-signature-overdrive-distortion-pedal/) is the Mateus Asato model. The [Jackson Audio Optimist](/shop/amps-effects/jackson-audio-the-optimist-cory-wong-signature-dual-overdrive-pedal/) is a dual drive made with Cory Wong. The [Jackson Audio Belle Starr](/shop/amps-effects/jackson-audio-belle-starr-drew-shirley-signature-overdrive-pedal/) is the Drew Shirley model, and the [Golden Boy](/shop/amps-effects/jackson-audio-golden-boy-joey-landreth-signature-overdrive-pedal/) is by Joey Landreth.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How does the Jackson Audio Modular Fuzz work?', a: 'You fit small modules into the [main pedal](/shop/amps-effects/jackson-audio-modular-fuzz-pedal/) to change the fuzz circuit. One example is the [Goat Head module](/shop/keys-synths/jackson-audio-goat-head-module-for-modular-fuzz/).' },
+      { q: 'Is the Jackson Audio Broken Arrow for low or high gain?', a: 'It covers light to medium overdrive with plenty of tone control. See the [Broken Arrow](/shop/amps-effects/jackson-audio-broken-arrow-black-overdrive-pedal/).' },
+      { q: 'How should I power Jackson Audio pedals?', a: 'Use an isolated supply and check the current each pedal needs. The [Node](/shop/amps-effects/jackson-audio-node-high-current-pedal-power-supply/) is a high-current supply from the same maker.' },
+      { q: 'Do you have a smaller overdrive?', a: 'Yes. The [Golden Boy Mini](/shop/amps-effects/jackson-audio-golden-boy-mini-gld-joey-landreth-signature-overdrive-pedal-gold/) takes less space on the board.' },
+    ],
+  },
+
+  'ld-systems': {
+    title: 'LD Systems Speakers & Column PA',
+    description: 'Compare LD Systems speakers: MAUI column PA, battery-powered ANNY, stage monitors and in-ear systems. Genuine stock, AUD inc. GST.',
+    h1: 'LD Systems Speakers & PA Systems',
+    intro: 'LD Systems speakers cover solo gigs, speeches and small bands. Start with the size of your audience and whether you have mains power.',
+    sections: [
+      {
+        heading: 'Which LD Systems speakers suit your event?',
+        paragraphs: [
+          'For speeches and background music, a small column or battery speaker is enough. For a duo or a small band, choose a column with a separate bass unit. For dancing, you need more bass and more power. Think about the room and the crowd, and allow some spare volume so the system is not working too hard.',
+          'The [MAUI 5](/shop/dj-live-sound/ld-systems-maui-5-800w-column-pa-system-with-mixer-black/) is a compact column with a mixer. The [MAUI 11 G3](/shop/audio-visual/ld-systems-maui-11-g3-portable-700w-powered-column-pa-system-black/) is a step up. The [LD Systems MAUI 28 G3](/shop/audio-visual/ld-systems-maui-28-g3-portable-1000w-powered-column-pa-system-black/) is the larger choice for bands.',
+        ],
+      },
+      {
+        heading: 'Column or battery speaker: which is easier to use?',
+        paragraphs: [
+          'A battery speaker is easier when there is no power point, such as a park, a market or a school oval. It is one box with the mixer built in. A column spreads sound evenly across a room and looks neat on stage. Some columns also have a battery, which gives you both.',
+          'The [LD Systems ANNY 8](/shop/dj-live-sound/ld-systems-anny8-8in-portable-battery-powered-bluetooth-pa-system-black/) is the small one. The [LD Systems ANNY 10](/shop/dj-live-sound/ld-systems-anny10-10in-portable-battery-powered-bluetooth-pa-system-w-mixer/) is louder. For an LD Systems column with a battery, see the [MAUI 5 GO](/shop/audio-visual/ld-systems-maui-5-go-100-ultraportable-battery-powered-column-pa-system-3200mah-black/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are LD Systems speakers active or passive?', a: 'Both are listed. LD Systems active speakers, like the [ICOA 12 powered](/shop/audio-visual/ld-systems-icoa-12-powered-coaxial-pa-loudspeaker-with-bluetooth/), have an amplifier inside. The [passive ICOA 12](/shop/audio-visual/ld-systems-icoa12-12-passive-coaxial-pa-loudspeaker/) needs a separate one.' },
+      { q: 'Can I add a wireless microphone to an ANNY?', a: 'Yes. There is a [receiver module](/shop/audio-visual/ld-systems-anny-r-wireless-receiver-module-for-anny-pa-system-b6-655-to-679-mhz/) and a [handheld microphone](/shop/audio-visual/ld-systems-anny-md-wireless-handheld-microphone-for-anny-pa-system-b6-655-to-679-mhz/). Match the frequency band.' },
+      { q: 'Which stage monitor should I choose?', a: 'The [10-inch Stinger](/shop/audio-visual/ld-systems-stinger-mon101ag3-10-powered-coaxial-stage-monitor/) suits small stages. The [12-inch](/shop/audio-visual/ld-systems-stinger-mon12ag3-12-powered-coaxial-stage-monitor/) is better for drums and bass.' },
+      { q: 'Do you have in-ear monitoring?', a: 'Yes. The [U506 system](/shop/dj-live-sound/ld-systems-u506-in-ear-monitoring-system-with-earphones-655-679-mhz/) includes earphones. Wireless rules can change, so check that the frequency is allowed where you will use it.' },
+    ],
+  },
+
+  leatherman: {
+    title: 'Leatherman Australia: Multi Tools & Knives',
+    description: 'Shop Leatherman Australia stock: Wave Plus, Surge, Skeletool, Signal, FREE and Raptor, with sheaths and accessories. AUD inc. GST.',
+    h1: 'Leatherman Australia: Multi Tools & Knives',
+    intro: 'Find Leatherman Australia stock for work, camping and film sets. Choose by the jobs you do most, then by the weight you will carry.',
+    sections: [
+      {
+        heading: 'Which Leatherman Australia model should you buy?',
+        paragraphs: [
+          'For most people, a full-size tool with pliers, a blade, scissors and screwdrivers is the best start. If you only need pliers, a blade and a bit driver, a lighter tool is nicer to carry. For heavy work, choose a bigger tool with stronger pliers. List the three tools you use most before you compare.',
+          'The [Leatherman Wave Plus](/shop/outdoor-optics/leatherman-wave-plus-multi-tool-420hc-s-s-blades-with-nylon-button-sheath-silver/) is the all-round choice. The [Leatherman Skeletool](/shop/outdoor-optics/leatherman-skeletool-lightweight-multi-tool-with-clip-420hc-s-s-combo-blade-silv/) is lighter. The [Leatherman Surge](/shop/outdoor-optics/leatherman-surge-heavy-duty-multi-tool-420hc-s-s-blades-w-button-nylon-sheath-si/) is for heavier jobs.',
+        ],
+      },
+      {
+        heading: 'What suits work, camping or a tight budget?',
+        paragraphs: [
+          'For work, look for strong pliers and wire cutters. For camping, a saw and a fire starter are useful. On a tight budget, choose a tool with fewer parts from the same maker rather than an unknown brand. A sheath or pocket clip matters too, because a tool left at home does not help.',
+          'For work, see the [Leatherman Super Tool 300](/shop/outdoor-optics/leatherman-supertool-300-heavy-duty-multi-tool-420hc-s-s-blades-with-nylon-butto/) or the slimmer [Leatherman Rebar](/shop/outdoor-optics/leatherman-rebar-lightweight-multi-tool-420hc-blades-with-sienna-sheath-burnt-si/). The [Leatherman Signal](/shop/outdoor-optics/leatherman-signal-camping-multi-tool-with-firestarter-whistle-with-nylon-sheath/) is made for camping. The [Leatherman Sidekick](/shop/outdoor-optics/leatherman-sidekick-lightweight-multi-tool-198gm-420hc-s-s-blades-w-nylon-sheath/) costs less.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does Leatherman Australia stock come with a warranty?', a: 'Yes. We sell genuine Australian stock with the maker’s local warranty. Keep your order email as proof of purchase.' },
+      { q: 'Can I carry a Leatherman multitool in public?', a: 'The rules differ between states, and you may need a lawful reason to carry a blade. Check your state police website. Pack it in checked baggage when you fly.' },
+      { q: 'Is there a small one for the pocket?', a: 'Yes. The [Leatherman FREE T4](/shop/outdoor-optics/leatherman-free-t4-compact-pocket-multi-tool-420hc-s-s-blade-12-tools-with-pocke/) has a blade and small tools, but no pliers.' },
+      { q: 'What is the Leatherman MUT for?', a: 'The [MUT](/shop/outdoor-optics/leatherman-mut-military-utility-tool-heavy-duty-black-oxide-multi-tool-with-moll/) is a heavy-duty tool made for military users. For first aid work, see the [Raptor Response](/shop/outdoor-optics/leatherman-raptor-response-4-built-in-ems-tools-with-clip/).' },
+    ],
+  },
+
+  akai: {
+    title: 'AKAI Professional MPC, MPK & Controllers',
+    description: 'Shop AKAI Professional MPK Mini keyboards, MPC samplers, pad controllers and APC units for Ableton. Genuine Australian stock, AUD inc. GST.',
+    h1: 'AKAI Professional MPC, MPK & Pad Controllers',
+    intro: 'AKAI Professional makes keyboards and pads for producers. First decide if you want to work with a computer or without one.',
+    sections: [
+      {
+        heading: 'Which AKAI Professional gear should you start with?',
+        paragraphs: [
+          'If you already make music on a computer, a small keyboard with pads is the simplest start. It connects by USB and controls your software. If you want to make beats away from a screen, choose a standalone MPC. It costs more, but it records, sequences and plays sounds by itself.',
+          'The [AKAI MPK Mini](/shop/keys-synths/akai-professional-mpk-mini-4-controller-keyboard-black/) is the usual first AKAI MIDI keyboard. For pads only, the [LPD8](/shop/keys-synths/akai-lpd8-mk2-midi-pad-controller/) is a small AKAI MIDI controller, and the [MPD218](/shop/keys-synths/akai-mpd218-midi-pad-controller/) has larger pads.',
+        ],
+      },
+      {
+        heading: 'Which AKAI MPC is right for you?',
+        paragraphs: [
+          'Think about where you will use it. A small model suits quick ideas and travel. A model with a battery and speakers works anywhere. A desktop model has more room for your hands and more connections for studio gear. If you play melodies, choose one with keys, so you do not need a separate keyboard.',
+          'The [AKAI MPC Sample](/shop/keys-synths/akai-mpc-sample/) is the lowest-priced AKAI sampler here. The [MPC One G2](/shop/keys-synths/akai-mpc-one-g2/) is a compact desktop unit. The [AKAI MPC Live III](/shop/keys-synths/akai-professional-mpc-live-iii-mpc-live-3/) is made to move around, and the [AKAI MPC XL](/shop/keys-synths/akai-professional-mpc-xl-flagship-standalone-sample-drum-machine/) is the largest.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which AKAI Professional controller works best with Ableton Live?', a: 'The APC range is made for it. The [APC Mini](/shop/keys-synths/akai-apc-mini-mk2-ableton-live-controller/) launches clips, and the [APC40](/shop/keys-synths/akai-apc40-mkii-ableton-controller/) adds faders and knobs.' },
+      { q: 'Is there an MPC with a keyboard?', a: 'Yes. Choose the [MPC Key 37](/shop/keys-synths/akai-mpc-key-37-g2/) for a small space or the [MPC Key 61](/shop/keys-synths/akai-professional-mpc-key-61-standalone-mpc-synth-keyboard/) for playing with two hands.' },
+      { q: 'Can I use an MPK Mini without a computer?', a: 'Most need one. The [MPK Mini Play](/shop/keys-synths/akai-mpk-mini-play-3-controller-keyboard-w-built-in-speaker/) has its own sounds and a small speaker.' },
+      { q: 'What is the AKAI Force?', a: 'The [Force](/shop/keys-synths/akai-force-standalone-music-production-dj-performance-system/) is a standalone unit built around launching clips, for live sets without a laptop.' },
+    ],
+  },
+
+  alesis: {
+    title: 'Alesis Electronic Drums, Pads & Amps',
+    description: 'Compare Alesis electronic drums, from Turbo and Nitro kits to Strata Prime, plus sample pads, drum amps and digital pianos. AUD inc. GST.',
+    h1: 'Alesis Electronic Drums, Pads & Pianos',
+    intro: 'Alesis electronic drums let you practise at home with headphones. Start with your space, your level and how real you want the kit to feel.',
+    sections: [
+      {
+        heading: 'Which Alesis electronic drums suit you?',
+        paragraphs: [
+          'For a first kit or a child, a small and low-cost kit is enough to learn on. For regular practice, look for mesh heads, because they feel closer to real drums and are quieter than rubber. For serious players, bigger pads and a better sound module make a clear difference. Measure your space before you choose.',
+          'The [Alesis Turbo Max](/shop/drums-percussion/alesis-turbomax-7pc-electronic-drum-kit-w-bluetooth/) is the lowest-priced kit here. The [Alesis Nitro Max drum kit](/shop/drums-percussion/alesis-nitromax-compact-electronic-drum-kit-w-mesh-heads/) has mesh heads. The [Alesis Nitro Pro](/shop/drums-percussion/alesis-nitropro-electronic-drum-kit/) has bigger pads.',
+        ],
+      },
+      {
+        heading: 'When is it worth paying for a Strata kit?',
+        paragraphs: [
+          'It is worth it if you play most days, record your drums or perform with them. You get larger pads, more detailed sounds and a touchscreen. If you only play a few times a month, a mid-price Alesis electronic drum kit will do the job, and you can spend the rest on a good throne and headphones.',
+          'The [Alesis Strata Club](/shop/drums-percussion/alesis-strataclub-7pc-electronic-drum-kit-w-touch-screen-module/) is the entry to the range. The [Strata Core](/shop/drums-percussion/alesis-stratacore-premium-9pc-electronic-drum-kit-w-7in-touchscreen/) adds more pieces, and the [Alesis Strata Prime](/shop/drums-percussion/alesis-strata-prime-premium-electronic-drum-kit/) is the top model.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Alesis electronic drums quiet enough for a flat?', a: 'They are much quieter than acoustic drums, but the kick pedal can still be felt through the floor. A thick mat under the Alesis drum set helps.' },
+      { q: 'Do I need a drum amp?', a: 'Only if you want to play out loud. The [NitroAmp](/shop/dj-live-sound/alesis-nitroamp-70w-compact-mountable-drum-monitor/) suits practice, and the [Alesis Strike Amp 12](/shop/dj-live-sound/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/) suits playing with a band.' },
+      { q: 'What can I use the Alesis Sample Pad 4 for?', a: 'It adds extra sounds beside an acoustic kit. The [SamplePad 4](/shop/drums-percussion/alesis-samplepad-4-4-pad-percussion-and-sample-triggering-instrument/) has four pads, and the [SamplePad Pro](/shop/drums-percussion/alesis-samplepad-pro-8-pad-percussion-and-sample-triggering-instrument/) has eight.' },
+      { q: 'Do you sell Alesis pianos too?', a: 'Yes. The [Prestige](/shop/keys-synths/alesis-prestige-88-note-digital-piano/) is an 88-note digital piano for home use.' },
+    ],
+  },
+
+  'allen-and-heath': {
+    title: 'Allen and Heath Mixer Range: ZED, CQ & Qu',
+    description: 'Find the right Allen and Heath mixer: analogue ZED desks, USB ZEDi models, CQ digital mixers and the Qu-5. Genuine stock, AUD inc. GST.',
+    h1: 'Allen and Heath Mixers: ZED, CQ & Qu',
+    intro: 'Pick an Allen and Heath mixer by counting your microphones and instruments. Then decide if you want simple knobs or digital control.',
+    sections: [
+      {
+        heading: 'Which Allen and Heath mixer do you need?',
+        paragraphs: [
+          'Count every microphone and instrument, then add a few spare channels. For a solo act or a podcast, a small analogue mixer is easy to learn. For a full band, a digital mixer saves your settings and includes effects, so you carry less gear. For a school or church, think about who will run it each week.',
+          'The [Allen and Heath ZED 10](/shop/dj-live-sound/allen-and-heath-zed10-compact-mixer/) is a compact analogue choice, and the [Allen and Heath ZEDi 10FX](/shop/dj-live-sound/allen-and-heath-zedi10fx-compact-usb-mixer-w-effects-zedi-10fx/) adds effects and USB recording. A bigger Allen and Heath mixing desk is the [ZED-24](/shop/dj-live-sound/allen-and-heath-zed24-mixer/).',
+        ],
+      },
+      {
+        heading: 'How do the CQ and Qu digital mixers compare?',
+        paragraphs: [
+          'The CQ range is small and made for bands who mix themselves, with a touchscreen or a tablet instead of faders. The Qu range has real faders, which most sound engineers prefer when things change quickly. Choose CQ for a small, light setup. Choose Qu if someone will stand at the desk and mix.',
+          'The [Allen and Heath CQ12T](/shop/dj-live-sound/allen-and-heath-cq12t-12ch-digital-mixer-w-bt-touchscreen/) and [Allen and Heath CQ18T](/shop/dj-live-sound/allen-and-heath-cq18t-18ch-digital-mixer-w-bt-touchscreen/) have touchscreens. The [Allen and Heath CQ20B](/shop/dj-live-sound/allen-and-heath-cq20b-20ch-digital-rack-mixer-w-wifi-bt/) is controlled from a tablet or computer. The [Allen and Heath Qu5](/shop/dj-live-sound/allen-and-heath-qu5-32ch-96khz-mixer-17-faders-16-12-local-i-o-6fx-rackmountable/) is a full digital console with faders.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can an Allen and Heath mixer record to a computer?', a: 'ZEDi, CQ and Qu models can record by USB. Check how many tracks each model sends, because small mixers may send only a few.' },
+      { q: 'What is the Allen and Heath ME-1 for?', a: 'It is a [personal mixer](/shop/dj-live-sound/allen-and-heath-me-1-personal-mixer-me1/) that lets each player set their own monitor sound. Check that it works with your main desk.' },
+      { q: 'Is there an Allen and Heath digital console for a small stage?', a: 'Yes. The CQ models are small enough for a rack or a table, and they include effects.' },
+      { q: 'Which model suits radio or streaming?', a: 'The [XB2-14](/shop/dj-live-sound/allen-and-heath-xb2-14-compact-broadcast-mixer/) is a compact broadcast mixer made for studio presenters.' },
+    ],
+  },
+
+  fulltone: {
+    title: 'Fulltone Effects Pedals: OCD, Fuzz & Wah',
+    description: 'Shop Fulltone effects pedals: OCD and Full-Drive overdrives, germanium fuzz, Clyde wah, tremolo and univibe. Genuine stock, AUD inc. GST.',
+    h1: 'Fulltone Effects Pedals',
+    intro: 'Fulltone effects pedals are known for overdrive and vintage-style fuzz. Decide how much gain you need, then choose from there.',
+    sections: [
+      {
+        heading: 'Which Fulltone effects pedals should you try first?',
+        paragraphs: [
+          'Start with an overdrive, because it is the pedal most players use in every song. If you want one simple sound that pushes your amp, choose a single overdrive. If you want a second level for solos, choose a dual overdrive with a boost switch. Add fuzz or modulation after that.',
+          'The [Fulltone OCD V2 pedal](/shop/amps-effects/fulltone-ocd-v2-limited-edition-overdrive-distortion-pedal-gold/) is the well-known one. The [Fulltone Fulldrive 3](/shop/amps-effects/fulltone-fd3-full-drive-3-overdrive-boost-pedal/) adds a separate boost. The [Fulltone PlimSoul overdrive pedal](/shop/amps-effects/fulltone-cs-plimsoul-mkii-custom-shop-overdrive-distortion-pedal/) mixes soft and hard distortion.',
+        ],
+      },
+      {
+        heading: 'Which fuzz is right for your guitar?',
+        paragraphs: [
+          'Germanium fuzz sounds warm and cleans up well when you turn down your guitar. Silicon fuzz is brighter and stays more even when the room gets hot. An octave fuzz adds a higher note for a wild lead sound. Place an old-style fuzz first on your board, straight after the guitar.',
+          'The [Fulltone 69 MkII](/shop/amps-effects/fulltone-69-mkii-germanium-fuzz-face-pedal/) is a germanium model, and the [70-BC](/shop/amps-effects/fulltone-70bc-modded-fuzz-face-pedal/) is its brighter partner. The [Fulltone OF-2 Octafuzz](/shop/amps-effects/fulltone-of2-octafuzz-pedal/) adds the octave.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you stock Fulltone effects pedals for wah?', a: 'Yes. The [Fulltone Clyde Deluxe](/shop/amps-effects/fulltone-cdw-clyde-deluxe-wah-pedal/) has several voices, and the [WahFull](/shop/amps-effects/fulltone-custom-shop-wahfull-fixed-wah-pedal/) holds the wah in one position.' },
+      { q: 'What does the Fulltone MDV do?', a: 'The [MDV MkII](/shop/amps-effects/fulltone-cs-mdv-mkii-custom-shop-modded-mini-univibe-pedal/) gives a slow, swirling univibe sound, like a rotating speaker.' },
+      { q: 'Is a Fulltone 2B boost worth having with an overdrive?', a: 'It is useful for solos. Put the [2B](/shop/amps-effects/fulltone-2b-clean-boost-pedal/) after your overdrive to get louder without much more gain. Put it before the overdrive if you want more grit.' },
+      { q: 'What power supply do they need?', a: 'It changes between pedals, and some vintage-style fuzz pedals are fussy about polarity. Check the label on the pedal before you plug it in, and use an isolated supply to keep noise down.' },
+    ],
+  },
+
+  neutrik: {
+    title: 'Neutrik Connectors: XLR, speakON & BNC',
+    description: 'Shop Neutrik connectors: XLR, speakON, etherCON, BNC and jack plugs, plus adapters, covers and rack panels. Genuine stock, AUD inc. GST.',
+    h1: 'Neutrik Connectors & Adapters',
+    intro: 'Neutrik connectors are used on stages and in studios to build and repair cables. Match the type, the gender and the cable size.',
+    sections: [
+      {
+        heading: 'Which Neutrik connectors do you need?',
+        paragraphs: [
+          'Look at the gear at both ends of the cable. Microphones use three-pin XLR. Most PA speakers use speakON. Guitars and keyboards use a quarter-inch jack. Video and wireless aerials often use BNC. Network audio uses RJ45 in a strong metal shell. Then check that your cable is the right thickness for the connector.',
+          'For microphones, use the [male NC3MXX](/shop/cables-connectors/neutrik-nc3mxx-male-3-pin-xlr-connector/) and the [female NC3FXX](/shop/cables-connectors/neutrik-nc3fxx-female-3-pin-xlr-connector/). The two-pole [Neutrik speakON connector](/shop/cables-connectors/neutrik-nl2fxx-w-s-two-pole-speakon-connector-brown/) is for speaker cable, and the [NP2X-B](/shop/cables-connectors/neutrik-np2x-b-professional-1-4-phone-plug/) is a jack plug.',
+        ],
+      },
+      {
+        heading: 'Should you pay more for gold contacts?',
+        paragraphs: [
+          'Gold does not tarnish, so it is a good choice for cables that stay plugged in for months or live in damp places. Silver contacts work very well for cables that are plugged in and out often. Both sound the same when they are clean, so choose by use rather than by price.',
+          'Neutrik XLR connectors come both ways. The gold versions are the [NC3MXX-B](/shop/cables-connectors/neutrik-nc3mxx-b-3-pole-male-cable-connector-gold-contacts/) and the [NC3FXX-B](/shop/cables-connectors/neutrik-nc3fxx-b-connector-gold-contacts/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Neutrik connectors hard to solder?', a: 'A Neutrik 3 pin XLR is a good first project. Slide the boot on before you solder, heat the cup rather than the solder, and test the cable before you use it.' },
+      { q: 'Can I order bulk Neutrik connectors for a venue or school?', a: 'Yes. Send us your list through the [contact page](/contact/) and we will check stock and give you a quote.' },
+      { q: 'Which adapter joins two XLR cables the wrong way round?', a: 'Use the [male to male](/shop/cables-connectors/neutrik-na3mm-xlr-male-to-xlr-male-adapter/) or [female to female](/shop/cables-connectors/neutrik-na3ff-xlr-female-to-xlr-female-adapter/) Neutrik XLR adapter.' },
+      { q: 'How can I make a network cable longer?', a: 'Join two etherCON cables with the [feed-through coupler](/shop/cables-connectors/neutrik-ne8ff-ethercon-rj45-feed-through-coupler-for-cable-extensions/). Neutrik cables made for touring should have locking shells at both ends.' },
+    ],
+  },
+
+  'noble-and-cooley': {
+    title: 'Noble and Cooley Drums: Snares & Kits',
+    description: 'Explore Noble and Cooley drums: solid shell maple, walnut, tulip and beech snares, Alloy Classic and full drum kits. AUD inc. GST.',
+    h1: 'Noble and Cooley Drums & Snares',
+    intro: 'Noble and Cooley drums are best known for solid shell snares. Choose the wood for the tone, then the depth for the feel.',
+    sections: [
+      {
+        heading: 'What makes Noble and Cooley drums different?',
+        paragraphs: [
+          'Many of the snares use a shell made from one solid piece of wood that is bent into a circle. Most other drums use thin layers glued together. A solid shell tends to ring clearly and react to light playing. It also costs more to make, which is why these drums sit at the higher end.',
+          'The [14 x 6 Classic Maple](/shop/drums-percussion/noble-and-cooley-14x6-classic-maple-snare-natural-gloss-gold-hw/) is a good place to start. If you prefer metal, the [Noble and Cooley Alloy Classic](/shop/drums-percussion/noble-and-cooley-14x6in-alloy-classic-snare-brass-hw-flanged-black-hoops/) has a cast alloy shell.',
+        ],
+      },
+      {
+        heading: 'Which wood and depth should you choose?',
+        paragraphs: [
+          'Maple is balanced and works for most music. Walnut is darker and drier. Beech is strong in the middle, and ash is lively. For depth, five inches is quick and crisp, six is the safe all-round size, and seven gives a fatter sound. A piccolo is thinner and cuts through a loud band.',
+          'Compare the [walnut](/shop/drums-percussion/noble-and-cooley-14x6in-classic-walnut-snare-black-fade/), [beech](/shop/drums-percussion/noble-and-cooley-14x7-classic-beech-snare-natural-matte-brass-hw-brass-flanged-h/) and [ash](/shop/drums-percussion/noble-and-cooley-14x7in-classic-ash-snare-black-w-silver-vein/) models. The [Noble and Cooley piccolo snare](/shop/drums-percussion/noble-and-cooley-14x3-7-8-classic-maple-piccolo-snare-natural-gloss-brass-hw-bra/) is just under four inches deep.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a lower-priced Noble and Cooley snare drum?', a: 'Yes. The [CD Maple 14 x 5](/shop/drums-percussion/noble-and-cooley-cd-14x5-maple-snare-trans-blue-gloss-chrome-hw/) costs the least here, and it is still a Noble and Cooley maple snare.' },
+      { q: 'Which Noble and Cooley drum kit should I look at?', a: 'The [Union four-piece](/shop/drums-percussion/noble-and-cooley-4pc-union-drum-kit-dark-honey-maple-satin-brass-hw-black-hoops/) is the smaller choice. The [Noble and Cooley Horizon](/shop/drums-percussion/noble-and-cooley-horizon-5pc-drum-kit-blackwash-matte/) is a five-piece kit.' },
+      { q: 'Do Noble and Cooley drums come with cymbals and stands?', a: 'Kits at this level normally include the drums only. Ask us before you order if you need a full list of parts.' },
+      { q: 'How do I look after a solid shell snare?', a: 'Keep it in a padded case, away from heat and damp. Tune it evenly, and do not leave it in a hot car.' },
+    ],
+  },
+
+  novation: {
+    title: 'Novation Keyboard, Launchpad & Synths',
+    description: 'Choose a Novation keyboard for Ableton or FL Studio, from Launchkey Mini to 88 keys, plus Launchpad, Circuit and synths. AUD inc. GST.',
+    h1: 'Novation Keyboards, Launchpad & Synths',
+    intro: 'The right Novation keyboard depends on your music software and how many keys you need. Pads, grooveboxes and synths are here too.',
+    sections: [
+      {
+        heading: 'Which Novation keyboard should you buy?',
+        paragraphs: [
+          'Match it to your software first. Launchkey is a strong match for Ableton Live and works with other programs. FLkey is made for FL Studio. Then choose the size. Twenty-five keys fit beside a laptop, 49 keys let you play with two hands, and 61 or more suit piano players.',
+          'The [Novation Launchkey Mini MK4](/shop/keys-synths/novation-launchkey-mini-25-mk4-keyboard-controller/) is the smallest. The [Novation Launchkey 37](/shop/keys-synths/novation-launchkey-37-mk4-keyboard-controller/) is a good middle size, and there are [Novation Launchkey 49](/shop/keys-synths/novation-launchkey-49-mk4-keyboard-controller-white/) and [Novation Launchkey 61](/shop/keys-synths/novation-launchkey-61-mk4-keyboard-controller-white/) models. For FL Studio, see the [Novation FLkey 37](/shop/keys-synths/novation-flkey-2-37-keyboard-controller/).',
+        ],
+      },
+      {
+        heading: 'Do you need pads, faders or a synth instead?',
+        paragraphs: [
+          'Pads are best for launching loops and playing drums. Knobs and faders are best for mixing. A groovebox makes music without a computer. A synth gives you its own sound and more to shape by hand. If you already have a keyboard you like, one of these may help you more than a second set of keys.',
+          'The [Novation Launchpad Mini](/shop/keys-synths/novation-launchpad-mini-compact-64-pad-grid-controller-for-ableton-mk3/) has 64 pads. The [Novation Launch Control XL](/shop/keys-synths/novation-launch-control-xl-3-control-surface/) is for mixing. The [Novation Circuit Tracks](/shop/keys-synths/novation-circuit-tracks-groovebox-synth/) is a groovebox, and the [Bass Station II](/shop/keys-synths/novation-bass-station-ii-analogue-mono-synth/) is an analogue synth.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Novation keyboard make sound by itself?', a: 'Launchkey, FLkey, Impulse and SL models do not. They control sounds on a computer. The [MiniNova](/shop/keys-synths/novation-mininova-37-key-synthesizer/) and [Summit](/shop/keys-synths/novation-summit-two-part-16-voice-61-key-polyphonic-synthesiser/) are synths with their own sounds.' },
+      { q: 'Can I use a Launchkey with hardware synths?', a: 'The larger models have a MIDI output. For more hardware control, look at the [SL MkIII](/shop/keys-synths/novation-sl-mkiii-49-note-keyboard-controller/).' },
+      { q: 'Will it work with an iPad?', a: 'Many Novation controllers do, but you may need a USB adapter. Check the model and your iPad port first.' },
+      { q: 'Is there an 88-key model?', a: 'Yes. The [Launchkey 88](/shop/keys-synths/novation-launchkey-mk4-88-midi-controller-keyboard/) gives you the full piano range.' },
+    ],
+  },
+
+  'roc-n-soc': {
+    title: 'Roc-N-Soc Drum Thrones & Backrests',
+    description: 'Shop Roc-N-Soc drum thrones with round or saddle-shaped seats, Manual Spindle or Nitro Rider bases, and backrest kits. AUD inc. GST.',
+    h1: 'Roc-N-Soc Drum Thrones & Backrests',
+    intro: 'Roc-N-Soc makes drum thrones for long practice and long shows. Choose the seat shape first, then the base, then the colour.',
+    sections: [
+      {
+        heading: 'Which Roc-N-Soc drum throne should you choose?',
+        paragraphs: [
+          'Start with the seat. The original seat is shaped like a saddle, with room at the front for your legs to move. The round seat is simple, and you can sit on it from any side. Then choose the base. A screw post stays at one height, while a gas lift moves up and down quickly.',
+          'A Roc-N-Soc manual spindle model has the screw post, such as the [original black](/shop/drums-percussion/roc-n-soc-drum-throne-manual-spindle-w-original-black-seat-msok/) or the one with a [Roc-N-Soc round seat](/shop/drums-percussion/roc-n-soc-drum-throne-manual-spindle-w-round-black-seat-msrk/). The Roc-N-Soc Nitro drum throne uses the gas lift, such as the [Nitro Rider in black](/shop/drums-percussion/roc-n-soc-drum-throne-nitro-rider-w-original-black-seat-nrok/).',
+        ],
+      },
+      {
+        heading: 'How high should your drum throne be?',
+        paragraphs: [
+          'Sit with your feet flat on the pedals. Your hips should be a little higher than your knees, and your back should feel straight and relaxed. If your thighs point up, raise the seat. If you have to reach for the pedals, lower it. Set the height first, then move the drums to suit you.',
+          'Shorter players can look at the [short base model](/shop/drums-percussion/roc-n-soc-drum-throne-manual-spindle-w-round-black-top-short-base-mssrk/). A comfortable drum throne is one you forget about while you play, so give yourself a week to adjust to a new height.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I get a Roc-N-Soc drum throne with back support?', a: 'Yes. Add a [Roc-N-Soc backrest](/shop/drums-percussion/roc-n-soc-drum-throne-backrest-kit-black/) kit. It also comes in [red](/shop/drums-percussion/roc-n-soc-drum-throne-backrest-kit-red/) and [blue](/shop/drums-percussion/roc-n-soc-drum-throne-backrest-kit-blue/).' },
+      { q: 'Are gas lift drum thrones strong enough for heavy players?', a: 'Check the weight limit for the model before you buy, or [ask us](/contact/) and we will confirm it with the supplier.' },
+      { q: 'Can I order a Roc-N-Soc drum throne Australia-wide?', a: 'Yes. We ship across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+      { q: 'Which colours can I choose?', a: 'Black, blue, red, green and tan are listed for most seats, and the Nitro Rider also comes in [grey](/shop/drums-percussion/roc-n-soc-nitro-rider-throne-w-original-grey-seat-rns-nr-o-g/).' },
+    ],
+  },
+
+  'solid-state-logic': {
+    title: 'Solid State Logic Audio Interface & Mixers',
+    description: 'Compare every Solid State Logic audio interface, from SSL 1 to SSL 18, with mixers, 500 series modules and channel strips. AUD inc. GST.',
+    h1: 'Solid State Logic Audio Interfaces & Mixers',
+    intro: 'Choose a Solid State Logic audio interface by the number of microphones you record at once, then look at mixers and outboard gear.',
+    sections: [
+      {
+        heading: 'Which Solid State Logic audio interface do you need?',
+        paragraphs: [
+          'Count how many microphones you will record at the same time. One is enough for vocals or guitar. Two lets you record both together, or a stereo pair. For drums or a full band, you need eight inputs or more. Also check the headphone outputs if you record other people.',
+          'The [SSL 1](/shop/music-audio/solid-state-logic-ssl-ssl-1-audio-interface/) is the smallest. The [Solid State Logic 2 MkII](/shop/music-audio/solid-state-logic-ssl-ssl-2-mkii-audio-interface/) is the usual home studio choice. The [Solid State Logic 12](/shop/music-audio/solid-state-logic-ssl-ssl-12-usb-audio-interface/) has four microphone inputs, and the [Solid State Logic 18](/shop/music-audio/solid-state-logic-ssl-ssl-18-audio-interface/) has eight.',
+        ],
+      },
+      {
+        heading: 'Do you need a mixer or outboard gear?',
+        paragraphs: [
+          'You do not need either to make a good recording. A mixer helps if you use many synths or like to work with your hands. Outboard gear adds analogue colour and lets you shape the sound on the way in. Buy a good microphone and treat your room first, because both make a bigger difference.',
+          'The [SiX](/shop/music-audio/solid-state-logic-ssl-six-ultimate-desktop-mixer/) is a small Solid State Logic mixer for the desk. The [BiG SiX](/shop/music-audio/solid-state-logic-ssl-big-six-advanced-digital-mixing-console/) is a larger Solid State Logic mixing console with USB. For a Solid State Logic channel strip, see the [Revival 4000](/shop/music-audio/solid-state-logic-ssl-revival-4000-channel-strip/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I add inputs to a Solid State Logic audio interface?', a: 'The SSL 12 and SSL 18 have an ADAT input, so you can add a preamp with a digital output later. Check the channel count at your sample rate.' },
+      { q: 'Is there a Solid State Logic bus compressor for a rack?', a: 'Yes. The [Bus+](/shop/music-audio/solid-state-logic-ssl-bus-2-ch-bus-compressor-and-dynamic-equaliser/) is a rack unit. The [G-Comp](/shop/music-audio/solid-state-logic-ssl-gcomp-v3-500-series-stereo-bus-compressor-module/) fits a 500 series frame.' },
+      { q: 'What do Solid State Logic 500 series modules need?', a: 'They need a powered 500 series rack. You can then add a preamp like the [VHD](/shop/music-audio/solid-state-logic-ssl-vhd-500-series-microphone-preamp/) or the [E-Dyn](/shop/music-audio/solid-state-logic-ssl-e-dyn-v2-500-series-dynamics-module/).' },
+      { q: 'Which SSL suits online meetings?', a: 'The [Connex](/shop/music-audio/solid-state-logic-ssl-connex-usb-quad-capsule-array-microphone/) is a USB microphone made for calls and group meetings.' },
+    ],
+  },
+
+  'tone-king': {
+    title: 'Tone King Imperial Amp, Gremlin & Falcon',
+    description: 'Compare the Tone King Imperial amp with the Royalist, Falcon Grande and Gremlin, plus cabinets and Ironman attenuators. AUD inc. GST.',
+    h1: 'Tone King Imperial Amps, Cabs & Attenuators',
+    intro: 'The Tone King Imperial amp is the one most players ask about. The Royalist, Falcon Grande and Gremlin cover other sounds and room sizes.',
+    sections: [
+      {
+        heading: 'Is a Tone King Imperial amp the right choice?',
+        paragraphs: [
+          'It suits players who want a clear, warm clean channel and a second channel that breaks up in a vintage way. It has enough power for most stages, with built-in control to bring the volume down. If you play only at home, a five-watt amp is cheaper. If you want British-style crunch, look at the Royalist.',
+          'The Tone King Imperial combo comes in [black](/shop/amps-effects/tone-king-imperial-mkii-1x12in-guitar-amp-combo-black/), [cream](/shop/amps-effects/tone-king-imperial-mkii-1x12in-guitar-amp-combo-cream/) and [turquoise](/shop/amps-effects/tone-king-imperial-mkii-1x12in-guitar-amp-combo-turquoise/). The [Tone King Imperial head](/shop/amps-effects/tone-king-imperial-mkii-guitar-amp-head-black/) lets you choose your own cabinet. All of these are the Mk2, also searched as the Tone King Imperial Mk2.',
+        ],
+      },
+      {
+        heading: 'How do the other Tone King amps compare?',
+        paragraphs: [
+          'The Gremlin is a five-watt amp for home and recording. The Falcon Grande sits in the middle, with more volume and simple controls. The Royalist is the 40-watt choice for players who like classic British sounds. Think about the loudest place you play, then choose the smallest amp that can handle it.',
+          'See the [Tone King Gremlin combo](/shop/amps-effects/tone-king-gremlin-1x12in-guitar-amp-combo-black/), the [Tone King Gremlin head](/shop/amps-effects/tone-king-gremlin-5w-guitar-amp-head-black/), the [Tone King Falcon Grande](/shop/amps-effects/tone-king-falcon-grande-1x12in-guitar-amp-combo-black/) and the [Tone King Royalist](/shop/amps-effects/tone-king-royalist-mkiii-1x12in-guitar-amp-combo/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I play a Tone King Imperial amp quietly at home?', a: 'Yes. Use the built-in attenuation to lower the volume after the amp has done its work, so you keep more of the tone.' },
+      { q: 'What does the Ironman II do?', a: 'It goes between an amp and its speaker to lower the volume. Choose the [full-size](/shop/amps-effects/tone-king-ironman-ii-amp-power-attenuator/) or the [Mini](/shop/amps-effects/tone-king-ironman-ii-mini-power-attenuator/), and match the ohms and watts to your amp.' },
+      { q: 'Which Tone King Imperial cabinet matches my amp?', a: 'The 1x12 extension cabs come in [black](/shop/amps-effects/tone-king-imperial-1x12in-extension-cab-black/), [cream](/shop/amps-effects/tone-king-imperial-1x12in-extension-cab-cream/), [red](/shop/amps-effects/tone-king-imperial-1x12in-extension-cab-red/) and turquoise.' },
+      { q: 'Can I run a valve amp without a speaker?', a: 'No. Always connect a speaker or a suitable load box first, or you can damage the amp.' },
+    ],
+  },
+
+  asus: {
+    title: 'ASUS Monitor & Laptop Range',
+    description: 'Find an ASUS monitor for photo, video, gaming or office work, from ProArt to ROG, plus ProArt and ExpertBook laptops. AUD inc. GST.',
+    h1: 'ASUS Monitors & Laptops',
+    intro: 'Choose an ASUS monitor by the work you do: ProArt for photo and video, ROG and TUF for games, and Eye Care for everyday use.',
+    sections: [
+      {
+        heading: 'Which ASUS monitor is best for editing?',
+        paragraphs: [
+          'For photo and video, colour accuracy matters more than speed. A 27-inch 4K screen is a good size for most desks and shows fine detail. Go to 32 inches if you grade video or keep many panels open. If your clients need HDR, check the brightness and contrast as well as the resolution.',
+          'The [ProArt PA279CRV](/shop/computers/asus-proart-pa279crv-27in-4k-uhd-professional-ips-monitor/) is a good-value 4K ASUS 27 inch monitor. The [PA27JCV](/shop/computers/asus-proart-pa27jcv-27in-5k-60hz-5ms-ips-monitor/) is 5K. For HDR work, look at the 32-inch [ASUS ProArt Display PA32UCDM](/shop/computers/asus-proart-pa32ucdm-31-5in-4k-uhd-240hz-calman-ready-qd-oled-monitor-w-96w-usb/).',
+        ],
+      },
+      {
+        heading: 'Which ASUS monitor suits gaming or office work?',
+        paragraphs: [
+          'For games, look at the refresh rate. 120Hz already feels smooth, and 300Hz or more is for fast competitive games with a strong graphics card. For office work, comfort is more important, so choose a size you can read easily and a stand you can adjust. You do not need a gaming screen for email.',
+          'The [ASUS ROG Strix XG27ACDNG](/shop/computers/asus-rog-strix-xg27acdng-26-5in-360hz-qhd-oled-gaming-monitor/) is an OLED screen. The [ASUS TUF Gaming VG27AQM5A](/shop/computers/asus-tuf-gaming-vg27aqm5a-27in-qhd-300hz-0-03ms-ips-gaming-monitor/) costs less. For daily use, the [VY279HGR](/shop/computers/asus-eye-care-vy279hgr-27in-fhd-120hz-ips-gaming-monitor/) is a low-cost ASUS PC monitor.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there an ASUS portable monitor for travel?', a: 'Yes. The [ProArt PA148CTV](/shop/computers/asus-proart-pa148ctv-14in-fhd-portable-usb-c-ips-touch-monitor/) is a 14-inch touch screen that connects by USB-C.' },
+      { q: 'Which ASUS laptop is best for video editing?', a: 'The [ASUS ProArt P16](/shop/computers/asus-proart-p16-16in-120hz-4k-copilot-laptop-rai-9-hx-370-64gb-2tb-rtx5080-w11p/) is the strongest one here. The [ASUS Vivobook Pro 15](/shop/computers/asus-vivobook-pro-15-6in-oled-r7-5800h-8gb-512gb-ssd-rtx3050-4gb-laptop/) suits lighter edits.' },
+      { q: 'What is the ASUS ExpertBook range for?', a: 'It is for business use. The [ExpertBook P5](/shop/computers/asus-expertbook-p5-14in-wqxga-laptop-with-u7-258v-32gb-1tb-ssd-w11p/) is a 14-inch model with 32GB of memory.' },
+      { q: 'Do I need to calibrate an ASUS monitor?', a: 'ProArt screens are set at the factory, but colours move with time. For paid work, check your screen with a calibration tool every month or two.' },
+    ],
+  },
 };

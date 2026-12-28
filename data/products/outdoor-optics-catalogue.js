@@ -7232,21 +7232,21 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 236,
     "sku": "leatherman-free-k4x-multi-tool-knife-420hc-combo-s-s-blade-9-tools-silver",
     "stockShort": "In stock",
-    "shortDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one.",
-    "description": "The Leatherman FREE K4X Multi-Tool Knife 420HC Combo S/S Blade 9 Tools - Silver is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last.",
+    "shortDescription": "Multi-tool knife from Leatherman. Combo blade, scissors, screwdrivers and pry tool. No pliers.",
+    "description": "The Leatherman FREE K4X Multi-Tool Knife 420HC Combo S/S Blade 9 Tools - Silver is a multi-tool knife from Leatherman. Combo blade, scissors, screwdrivers and pry tool. This model has no pliers.",
     "metaTitle": "Leatherman FREE K4X Multi-Tool Knife 420HC Combo S/S Blade…",
-    "metaDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one. The Leatherman FREE K4X Multi-Tool Knife 420HC Combo S/S Blade 9 Tools - Silver is a…",
+    "metaDescription": "Multi-tool knife from Leatherman. Combo blade, scissors, screwdrivers and pry tool. No pliers. Genuine Australian stock, AUD inc. GST, with fast delivery.",
     "content": [
       {
         "h2": "Leatherman FREE K4X Multi-Tool Knife 420HC Combo S/S Blade 9 Tools - Silver Overview",
-        "body": "The Leatherman FREE K4X Multi-Tool Knife 420HC Combo S/S Blade 9 Tools - Silver is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last."
+        "body": "The Leatherman FREE K4X Multi-Tool Knife 420HC Combo S/S Blade 9 Tools - Silver is a multi-tool knife from Leatherman. Combo blade, scissors, screwdrivers and pry tool. This model has no pliers."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multiple Tools",
-            "body": "Pliers, blades and drivers in one."
+            "h3": "Everyday Tools",
+            "body": "Combo blade, scissors, screwdrivers and pry tool. This model has no pliers."
           },
           {
             "h3": "Durable Steel",
@@ -7368,21 +7368,21 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 211,
     "sku": "leatherman-free-k2x-multi-tool-knife-420hc-combo-s-s-blade-8-tools-silver",
     "stockShort": "In stock",
-    "shortDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one.",
-    "description": "The Leatherman FREE K2X Multi-Tool Knife 420HC Combo S/S Blade 8 Tools - Silver is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last.",
+    "shortDescription": "Multi-tool knife from Leatherman. Combo blade, screwdrivers and pry tool. No pliers.",
+    "description": "The Leatherman FREE K2X Multi-Tool Knife 420HC Combo S/S Blade 8 Tools - Silver is a multi-tool knife from Leatherman. Combo blade, screwdrivers and pry tool. This model has no pliers.",
     "metaTitle": "Leatherman FREE K2X Multi-Tool Knife 420HC Combo S/S Blade…",
-    "metaDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one. The Leatherman FREE K2X Multi-Tool Knife 420HC Combo S/S Blade 8 Tools - Silver is a…",
+    "metaDescription": "Multi-tool knife from Leatherman. Combo blade, screwdrivers and pry tool. No pliers. Genuine Australian stock, AUD inc. GST, with fast delivery.",
     "content": [
       {
         "h2": "Leatherman FREE K2X Multi-Tool Knife 420HC Combo S/S Blade 8 Tools - Silver Overview",
-        "body": "The Leatherman FREE K2X Multi-Tool Knife 420HC Combo S/S Blade 8 Tools - Silver is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last."
+        "body": "The Leatherman FREE K2X Multi-Tool Knife 420HC Combo S/S Blade 8 Tools - Silver is a multi-tool knife from Leatherman. Combo blade, screwdrivers and pry tool. This model has no pliers."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multiple Tools",
-            "body": "Pliers, blades and drivers in one."
+            "h3": "Everyday Tools",
+            "body": "Combo blade, screwdrivers and pry tool. This model has no pliers."
           },
           {
             "h3": "Durable Steel",
@@ -7412,21 +7412,21 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 210,
     "sku": "leatherman-free-k2-multi-tool-knife-420hc-s-s-blade-8-tools",
     "stockShort": "In stock",
-    "shortDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one.",
-    "description": "The Leatherman FREE K2 Multi-Tool Knife 420HC S/S Blade 8 Tools is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last.",
+    "shortDescription": "Multi-tool knife from Leatherman. Blade, screwdrivers and pry tool. No pliers.",
+    "description": "The Leatherman FREE K2 Multi-Tool Knife 420HC S/S Blade 8 Tools is a multi-tool knife from Leatherman. Blade, screwdrivers and pry tool. This model has no pliers.",
     "metaTitle": "Leatherman FREE K2 Multi-Tool Knife 420HC S/S Blade 8 Tools",
-    "metaDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one. The Leatherman FREE K2 Multi-Tool Knife 420HC S/S Blade 8 Tools is a multi-tool from…",
+    "metaDescription": "Multi-tool knife from Leatherman. Blade, screwdrivers and pry tool. No pliers. Genuine Australian stock, AUD inc. GST, with fast delivery.",
     "content": [
       {
         "h2": "Leatherman FREE K2 Multi-Tool Knife 420HC S/S Blade 8 Tools Overview",
-        "body": "The Leatherman FREE K2 Multi-Tool Knife 420HC S/S Blade 8 Tools is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last."
+        "body": "The Leatherman FREE K2 Multi-Tool Knife 420HC S/S Blade 8 Tools is a multi-tool knife from Leatherman. Blade, screwdrivers and pry tool. This model has no pliers."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multiple Tools",
-            "body": "Pliers, blades and drivers in one."
+            "h3": "Everyday Tools",
+            "body": "Blade, screwdrivers and pry tool. This model has no pliers."
           },
           {
             "h3": "Durable Steel",
@@ -7592,21 +7592,21 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 167,
     "sku": "leatherman-free-t4-compact-pocket-multi-tool-420hc-s-s-blade-12-tools-with-pocket-clip",
     "stockShort": "In stock",
-    "shortDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one.",
-    "description": "The Leatherman FREE T4 Compact Pocket Multi-Tool 420HC S/S Blade 12 Tools with Pocket Clip is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last.",
+    "shortDescription": "Compact pocket tool from Leatherman. Blade, scissors, screwdrivers and pry tool. No pliers.",
+    "description": "The Leatherman FREE T4 Compact Pocket Multi-Tool 420HC S/S Blade 12 Tools with Pocket Clip is a compact pocket tool from Leatherman. Blade, scissors, screwdrivers and pry tool. This model has no pliers.",
     "metaTitle": "Leatherman FREE T4 Compact Pocket Multi-Tool 420HC S/S…",
-    "metaDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one. The Leatherman FREE T4 Compact Pocket Multi-Tool 420HC S/S Blade 12 Tools with Pocket Clip is…",
+    "metaDescription": "Compact pocket tool from Leatherman. Blade, scissors, screwdrivers and pry tool. No pliers. Genuine Australian stock, AUD inc. GST, with fast delivery.",
     "content": [
       {
         "h2": "Leatherman FREE T4 Compact Pocket Multi-Tool 420HC S/S Blade 12 Tools with Pocket Clip Overview",
-        "body": "The Leatherman FREE T4 Compact Pocket Multi-Tool 420HC S/S Blade 12 Tools with Pocket Clip is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last."
+        "body": "The Leatherman FREE T4 Compact Pocket Multi-Tool 420HC S/S Blade 12 Tools with Pocket Clip is a compact pocket tool from Leatherman. Blade, scissors, screwdrivers and pry tool. This model has no pliers."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multiple Tools",
-            "body": "Pliers, blades and drivers in one."
+            "h3": "Everyday Tools",
+            "body": "Blade, scissors, screwdrivers and pry tool. This model has no pliers."
           },
           {
             "h3": "Durable Steel",
@@ -7682,21 +7682,21 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 112,
     "sku": "leatherman-free-t2-compact-pocket-multi-tool-420hc-s-s-blade-8-tools-silver",
     "stockShort": "In stock",
-    "shortDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one.",
-    "description": "The Leatherman FREE T2 Compact Pocket Multi-Tool 420HC S/S Blade 8 Tools - Silver is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last.",
+    "shortDescription": "Compact pocket tool from Leatherman. Blade, screwdrivers and pry tool. No pliers.",
+    "description": "The Leatherman FREE T2 Compact Pocket Multi-Tool 420HC S/S Blade 8 Tools - Silver is a compact pocket tool from Leatherman. Blade, screwdrivers and pry tool. This model has no pliers.",
     "metaTitle": "Leatherman FREE T2 Compact Pocket Multi-Tool 420HC S/S…",
-    "metaDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one. The Leatherman FREE T2 Compact Pocket Multi-Tool 420HC S/S Blade 8 Tools - Silver is a…",
+    "metaDescription": "Compact pocket tool from Leatherman. Blade, screwdrivers and pry tool. No pliers. Genuine Australian stock, AUD inc. GST, with fast delivery.",
     "content": [
       {
         "h2": "Leatherman FREE T2 Compact Pocket Multi-Tool 420HC S/S Blade 8 Tools - Silver Overview",
-        "body": "The Leatherman FREE T2 Compact Pocket Multi-Tool 420HC S/S Blade 8 Tools - Silver is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last."
+        "body": "The Leatherman FREE T2 Compact Pocket Multi-Tool 420HC S/S Blade 8 Tools - Silver is a compact pocket tool from Leatherman. Blade, screwdrivers and pry tool. This model has no pliers."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multiple Tools",
-            "body": "Pliers, blades and drivers in one."
+            "h3": "Everyday Tools",
+            "body": "Blade, screwdrivers and pry tool. This model has no pliers."
           },
           {
             "h3": "Durable Steel",
@@ -7726,21 +7726,21 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 52,
     "sku": "leatherman-accessory-removable-bit-driver-fuse-blast-rebar-juice-supertool-300",
     "stockShort": "In stock",
-    "shortDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one.",
-    "description": "The Leatherman Accessory Removable Bit Driver- Fuse Blast Rebar Juice Supertool 300 is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last.",
+    "shortDescription": "Bit driver accessory from Leatherman for Fuse, Blast, Rebar, Juice and Super Tool 300. Multi-tool not included.",
+    "description": "The Leatherman Accessory Removable Bit Driver- Fuse Blast Rebar Juice Supertool 300 is an accessory from Leatherman. An add-on driver for the Leatherman tools in the product name. The multi-tool is sold separately.",
     "metaTitle": "Leatherman Accessory Removable Bit Driver- Fuse Blast…",
-    "metaDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one. The Leatherman Accessory Removable Bit Driver- Fuse Blast Rebar Juice Supertool 300 is a…",
+    "metaDescription": "Bit driver accessory from Leatherman for Fuse, Blast, Rebar, Juice and Super Tool 300. Multi-tool not included. Genuine Australian stock, AUD inc. GST.",
     "content": [
       {
         "h2": "Leatherman Accessory Removable Bit Driver- Fuse Blast Rebar Juice Supertool 300 Overview",
-        "body": "The Leatherman Accessory Removable Bit Driver- Fuse Blast Rebar Juice Supertool 300 is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last."
+        "body": "The Leatherman Accessory Removable Bit Driver- Fuse Blast Rebar Juice Supertool 300 is an accessory from Leatherman. An add-on driver for the Leatherman tools in the product name. The multi-tool is sold separately."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multiple Tools",
-            "body": "Pliers, blades and drivers in one."
+            "h3": "Bit Driver Accessory",
+            "body": "An add-on driver for the Leatherman tools in the product name. The multi-tool is sold separately."
           },
           {
             "h3": "Durable Steel",
@@ -7770,21 +7770,21 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 40,
     "sku": "leatherman-accessory-nylon-molle-sheath-xl-mut-300-oht-raptor-response-side-pockets",
     "stockShort": "In stock",
-    "shortDescription": "Multi-tool and accessory from Leatherman. Tools for rescue and outdoor use.",
-    "description": "The Leatherman Accessory Nylon MOLLE Sheath XL (MUT 300 OHT Raptor Response) Side Pockets is a multi-tool and accessory from Leatherman. Tools for rescue and outdoor use. Made to last.",
+    "shortDescription": "Nylon MOLLE sheath from Leatherman for MUT, Super Tool 300, OHT and Raptor Response. Sheath only, tool not included.",
+    "description": "The Leatherman Accessory Nylon MOLLE Sheath XL (MUT 300 OHT Raptor Response) Side Pockets is a sheath from Leatherman. Holds the Leatherman tools in the product name. The tool is sold separately.",
     "metaTitle": "Leatherman Accessory Nylon MOLLE Sheath XL (MUT 300 OHT…",
-    "metaDescription": "Multi-tool and accessory from Leatherman. Tools for rescue and outdoor use. The Leatherman Accessory Nylon MOLLE Sheath XL (MUT 300 OHT Raptor Response)…",
+    "metaDescription": "Nylon MOLLE sheath from Leatherman for MUT, Super Tool 300, OHT and Raptor Response. Sheath only, tool not included. Genuine Australian stock, AUD inc. GST.",
     "content": [
       {
         "h2": "Leatherman Accessory Nylon MOLLE Sheath XL (MUT 300 OHT Raptor Response) Side Pockets Overview",
-        "body": "The Leatherman Accessory Nylon MOLLE Sheath XL (MUT 300 OHT Raptor Response) Side Pockets is a multi-tool and accessory from Leatherman. Tools for rescue and outdoor use. Made to last."
+        "body": "The Leatherman Accessory Nylon MOLLE Sheath XL (MUT 300 OHT Raptor Response) Side Pockets is a sheath from Leatherman. Holds the Leatherman tools in the product name. The tool is sold separately."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Emergency Ready",
-            "body": "Tools for rescue and outdoor use."
+            "h3": "Sheath Only",
+            "body": "Holds the Leatherman tools in the product name. The tool is sold separately."
           },
           {
             "h3": "Durable Build",
@@ -7792,13 +7792,13 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
           },
           {
             "h3": "Easy Carry",
-            "body": "Clip or sheath carry."
+            "body": "Fits MOLLE webbing and has side pockets."
           }
         ]
       },
       {
         "h2": "Ideal Applications",
-        "body": "For first responders and outdoor users."
+        "body": "For carrying a compatible Leatherman tool on MOLLE webbing."
       }
     ],
     "images": [
@@ -7860,21 +7860,21 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "price": 103,
     "sku": "leatherman-skeletool-kbx-folding-pocket-knife-with-clip-420hc-s-s-combo-blade-silver",
     "stockShort": "In stock",
-    "shortDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one.",
-    "description": "The Leatherman Skeletool KBx Folding Pocket Knife with Clip 420HC S/S Combo Blade - Silver is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last.",
+    "shortDescription": "Folding pocket knife from Leatherman. Combo blade, pocket clip and bottle opener. No pliers.",
+    "description": "The Leatherman Skeletool KBx Folding Pocket Knife with Clip 420HC S/S Combo Blade - Silver is a folding pocket knife from Leatherman. Combo blade, pocket clip and bottle opener. This model has no pliers.",
     "metaTitle": "Leatherman Skeletool KBx Folding Pocket Knife with Clip…",
-    "metaDescription": "Multi-tool from Leatherman. Pliers, blades and drivers in one. The Leatherman Skeletool KBx Folding Pocket Knife with Clip 420HC S/S Combo Blade - Silver is…",
+    "metaDescription": "Folding pocket knife from Leatherman. Combo blade, pocket clip and bottle opener. No pliers. Genuine Australian stock, AUD inc. GST, with fast delivery.",
     "content": [
       {
         "h2": "Leatherman Skeletool KBx Folding Pocket Knife with Clip 420HC S/S Combo Blade - Silver Overview",
-        "body": "The Leatherman Skeletool KBx Folding Pocket Knife with Clip 420HC S/S Combo Blade - Silver is a multi-tool from Leatherman. Pliers, blades and drivers in one. Built to last."
+        "body": "The Leatherman Skeletool KBx Folding Pocket Knife with Clip 420HC S/S Combo Blade - Silver is a folding pocket knife from Leatherman. Combo blade, pocket clip and bottle opener. This model has no pliers."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
-            "h3": "Multiple Tools",
-            "body": "Pliers, blades and drivers in one."
+            "h3": "Everyday Tools",
+            "body": "Combo blade, pocket clip and bottle opener. This model has no pliers."
           },
           {
             "h3": "Durable Steel",

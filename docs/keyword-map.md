@@ -3891,6 +3891,264 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | rockboard pedalboard | N | 140 | 7 |
 | warwick rockboard tres 3.1 | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 8 (Semrush Australia, approved 2026-12-28)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Jo-Ral | (none) | jo ral mutes |
+| Saramonic | saramonic mic | saramonic wireless microphone |
+| Westcott | flash westcott | fj westcott |
+| Dixon | tom dixon lighting | dixon drums |
+| Gibraltar | gibraltar cable car | gibraltar hardware |
+| IK Multimedia | ik multimedia tonex pedal | ik multimedia iloud |
+| Jackson Audio | jackson audio amp mode | jackson audio pedals |
+| Leatherman | leatherman multitool | leatherman australia |
+| AKAI | akai controller midi | akai professional |
+| Alesis | alesis drum | alesis electronic drums |
+| Allen and Heath | allen and heath mixer digital | allen and heath mixer |
+| Neutrik | neutrik xlr cable | neutrik connectors |
+| Noble and Cooley | noble and cooley drum kit | noble and cooley drums |
+| Novation | novation keyboard 49 | novation keyboard |
+| Roc-N-Soc | roc-n-soc drum throne | roc n soc |
+| Solid State Logic | solid state logic interface | solid state logic audio interface |
+| Tone King | (none) | tone king imperial amp |
+| Asus | asus laptop charger | asus monitor |
+
+### `/brands/jo-ral/` Jo-Ral (primary: jo ral mutes)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| jo ral trumpet mutes | (none) | 20 | n/a |
+| jo ral trombone mutes | (none) | 20 | n/a |
+| jo ral bubble mute | (none) | 20 | n/a |
+| jo ral bucket mute | (none) | 20 | n/a |
+| jo ral cup mute | (none) | 20 | n/a |
+| jo ral straight mute | (none) | 20 | n/a |
+| trombone mute | IC | 70 | 7 |
+| trumpet straight mute | IC | 70 | 7 |
+
+### `/brands/saramonic/` Saramonic (primary: saramonic wireless microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| saramonic microphone | C | 70 | 17 |
+| saramonic wireless mic | C | 170 | 28 |
+| saramonic blink 500 | (none) | 40 | n/a |
+| saramonic headsets | (none) | 30 | n/a |
+| saramonic comms | (none) | 30 | n/a |
+| saramonic camera mic | (none) | 30 | n/a |
+
+### `/brands/westcott/` Westcott (primary: fj westcott)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| westcott rapid box | (none) | 20 | n/a |
+| westcott beauty dish | (none) | 20 | n/a |
+| westcott scrim jim cine kit | (none) | 20 | n/a |
+| westcott x drop backdrops | (none) | 20 | n/a |
+| westcott rapid box octa | (none) | 20 | n/a |
+
+### `/brands/dixon/` Dixon (primary: dixon drums)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dixon spark drum kit | (none) | 20 | n/a |
+| dixon artisan snare | (none) | 20 | n/a |
+| dixon drums little roomer | (none) | 20 | n/a |
+| dixon little roomer drum kit | (none) | 20 | n/a |
+| dixon little roomer bass drum | (none) | 20 | n/a |
+| dixon classic snare drum | (none) | 20 | n/a |
+
+### `/brands/gibraltar/` Gibraltar (primary: gibraltar hardware)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| gibraltar drum throne | (none) | 30 | n/a |
+| gibraltar double kick pedal | (none) | 30 | n/a |
+| gibraltar cymbal boom stand | (none) | 40 | n/a |
+| gibraltar drum hardware | (none) | 20 | n/a |
+| gibraltar bass drum pedal | (none) | 20 | n/a |
+| gibraltar double bass drum pedal | (none) | 20 | n/a |
+| gibraltar drum throne backrest | (none) | 20 | n/a |
+
+### `/brands/ik-multimedia/` IK Multimedia (primary: ik multimedia iloud)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| iloud micro monitor | C | 210 | 14 |
+| iloud micro monitors | C | 170 | 13 |
+| iloud mtm | IC | 110 | 16 |
+| iloud sub | C | 110 | 11 |
+| ik multimedia irig usb audio interface | (none) | 30 | n/a |
+| irig hd 2 audio interface | (none) | 30 | n/a |
+| ik multimedia iloud mtm mkii | (none) | 30 | n/a |
+
+### `/brands/jackson-audio/` Jackson Audio (primary: jackson audio pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| jackson audio bloom | (none) | 20 | n/a |
+| jackson audio modular fuzz | (none) | 20 | n/a |
+| jackson audio broken arrow | (none) | 20 | n/a |
+| jackson audio optimist | (none) | 20 | n/a |
+| jackson audio prism | (none) | 20 | n/a |
+| jackson audio asabi | (none) | 20 | n/a |
+| jackson audio belle starr | (none) | 20 | n/a |
+| jackson audio compressor | (none) | 20 | n/a |
+
+### `/brands/ld-systems/` LD Systems (primary: ld systems speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ld systems maui | (none) | 30 | n/a |
+| ld systems maui 28 g3 | (none) | 50 | n/a |
+| ld systems anny | (none) | 20 | n/a |
+| ld systems anny 10 | (none) | 20 | n/a |
+| ld systems anny 8 | (none) | 20 | n/a |
+| ld systems active speakers | (none) | 20 | n/a |
+| ld systems column | (none) | 20 | n/a |
+
+### `/brands/leatherman/` Leatherman (primary: leatherman australia)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| leatherman wave plus | IT | 1,000 | 17 |
+| leatherman surge | IT | 1,300 | 24 |
+| leatherman skeletool | IC | 1,000 | 9 |
+| leatherman signal | IT | 880 | 28 |
+| leatherman rebar | IT | 480 | 24 |
+| leatherman sidekick | IT | 590 | 26 |
+| leatherman super tool 300 | IT | 260 | 8 |
+| leatherman mut | IT | 260 | 8 |
+| leatherman free t4 | T | 110 | 17 |
+| leatherman multitool | T | 390 | 22 |
+
+### `/brands/akai/` AKAI (primary: akai professional)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| akai mpk mini | IC | 1,300 | 16 |
+| akai mpc | IC | 720 | 26 |
+| akai mpc sample | IC | 720 | 20 |
+| akai mpc live | IC | 110 | 24 |
+| akai mpc xl | IC | 70 | 27 |
+| akai midi keyboard | (none) | 140 | 18 |
+| akai midi controller | IT | 90 | 25 |
+| akai sampler | IC | 170 | 17 |
+
+### `/brands/alesis/` Alesis (primary: alesis electronic drums)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| alesis nitro pro | IC | 480 | 11 |
+| alesis strata prime | IC | 480 | 12 |
+| alesis nitro max drum kit | IT | 260 | 15 |
+| alesis strata club | IT | 110 | 11 |
+| alesis turbo max | C | 70 | 10 |
+| alesis electronic drum kit | (none) | 170 | 12 |
+| alesis drum set | C | 210 | 25 |
+| alesis strike amp 12 | IC | 50 | 15 |
+| alesis sample pad 4 | (none) | 50 | n/a |
+
+### `/brands/allen-and-heath/` Allen and Heath (primary: allen and heath mixer)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| allen and heath cq18t | C | 170 | 21 |
+| allen and heath cq20b | (none) | 50 | n/a |
+| allen and heath cq12t | (none) | 30 | n/a |
+| allen and heath qu5 | NT | 50 | 24 |
+| allen and heath me 1 | N | 70 | 19 |
+| allen and heath zed 10 | (none) | 50 | n/a |
+| allen and heath zedi 10fx | (none) | 70 | n/a |
+| allen and heath mixing desk | NT | 90 | 15 |
+| allen and heath digital console | NT | 110 | 22 |
+
+### `/brands/fulltone/` Fulltone (primary: fulltone effects pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fulltone ocd v2 pedal | (none) | 30 | n/a |
+| fulltone mdv | (none) | 50 | n/a |
+| fulltone of 2 octafuzz | (none) | 30 | n/a |
+| fulltone clyde deluxe | (none) | 20 | n/a |
+| fulltone 69 mkii | (none) | 20 | n/a |
+| fulltone 2b boost | (none) | 20 | n/a |
+| fulltone fulldrive 3 | (none) | 20 | n/a |
+| fulltone plimsoul overdrive pedal | (none) | 20 | n/a |
+
+### `/brands/neutrik/` Neutrik (primary: neutrik connectors)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| neutrik xlr connectors | IT | 90 | 6 |
+| neutrik xlr | IT | 170 | 15 |
+| neutrik speakon | IT | 70 | 19 |
+| neutrik speakon connector | IT | 50 | 9 |
+| neutrik 3 pin xlr | (none) | 20 | n/a |
+| bulk neutrik connectors | (none) | 20 | n/a |
+| neutrik cables | (none) | 30 | n/a |
+
+### `/brands/noble-and-cooley/` Noble and Cooley (primary: noble and cooley drums)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| noble and cooley drum kit | (none) | 30 | n/a |
+| noble and cooley snare drum | (none) | 20 | n/a |
+| noble and cooley piccolo snare | (none) | 20 | n/a |
+| noble and cooley maple snare | (none) | 20 | n/a |
+| noble and cooley alloy classic | (none) | 20 | n/a |
+| noble and cooley horizon | (none) | 20 | n/a |
+
+### `/brands/novation/` Novation (primary: novation keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| novation launchkey | IN | 480 | 27 |
+| novation launchkey 49 | IT | 320 | 20 |
+| novation launchkey 61 | (none) | 170 | 28 |
+| novation launchkey 37 | (none) | 40 | n/a |
+| novation launchkey mini mk4 | IT | 70 | 22 |
+| novation launchpad | IT | 390 | 26 |
+| novation circuit | IC | 170 | 28 |
+| novation launch control | C | 170 | 13 |
+| novation flkey | (none) | 20 | n/a |
+
+### `/brands/roc-n-soc/` Roc-N-Soc (primary: roc n soc)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| roc n soc nitro drum throne | (none) | 50 | n/a |
+| roc n soc drum throne with back | (none) | 40 | n/a |
+| roc n soc drum throne australia | (none) | 20 | n/a |
+| roc n soc manual spindle | (none) | 20 | n/a |
+| roc n soc round seat | (none) | 20 | n/a |
+| drum thrones | IC | 260 | 9 |
+| comfortable drum throne | (none) | 20 | n/a |
+| roc n soc backrest | (none) | 20 | n/a |
+
+### `/brands/solid-state-logic/` Solid State Logic (primary: solid state logic audio interface)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| solid state logic 18 | C | 170 | 12 |
+| solid state logic 12 | IC | 110 | 24 |
+| solid state logic 2 | IT | 70 | 18 |
+| solid state logic mixer | NC | 90 | 18 |
+| solid state logic mixing console | T | 70 | 16 |
+| solid state logic bus compressor | (none) | 30 | n/a |
+| solid state logic channel strip | (none) | 30 | n/a |
+| solid state logic 500 series | (none) | 20 | n/a |
+
+### `/brands/tone-king/` Tone King (primary: tone king imperial amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tone king royalist | IT | 70 | 10 |
+| tone king imperial mk2 | (none) | 40 | n/a |
+| tone king gremlin combo | (none) | 20 | n/a |
+| tone king gremlin head | (none) | 20 | n/a |
+| tone king falcon grande | (none) | 20 | n/a |
+| tone king imperial combo | (none) | 20 | n/a |
+| tone king imperial head | (none) | 20 | n/a |
+| tone king imperial cabinet | (none) | 20 | n/a |
+
+### `/brands/asus/` Asus (primary: asus monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| asus portable monitor | T | 480 | 32 |
+| asus 27 inch monitor | T | 260 | 20 |
+| asus rog strix | IN | 1,000 | 30 |
+| asus tuf gaming | NC | 720 | 25 |
+| asus expertbook | N | 1,000 | 25 |
+| asus vivobook | (none) | 4,400 | 27 |
+| asus proart display | IT | 140 | 28 |
+| asus pc monitor | T | 260 | 27 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -4057,24 +4315,26 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: ADAM | adam audio | N | 480 | 21 |
 | Brand: Hercules | hercules music stand | NT | 140 | 7 |
 | Brand: Warwick | warwick bass | C | 480 | 15 |
-| Brand: Saramonic | saramonic mic | IT | 70 | 15 |
-| Brand: Westcott | flash westcott | (none) | 20 | n/a |
-| Brand: Dixon | tom dixon lighting | C | 390 | 10 |
-| Brand: Gibraltar | gibraltar cable car | IT | 70 | 31 |
-| Brand: IK Multimedia | ik multimedia tonex pedal | I | 90 | 32 |
-| Brand: Jackson Audio | jackson audio amp mode | (none) | 20 | n/a |
+| Brand: Saramonic | saramonic wireless microphone | C | 110 | 21 |
+| Brand: Jo-Ral | jo ral mutes | (none) | 20 | n/a |
+| Brand: Westcott | fj westcott | C | 110 | 26 |
+| Brand: Dixon | dixon drums | N | 90 | 14 |
+| Brand: Gibraltar | gibraltar hardware | (none) | 40 | n/a |
+| Brand: IK Multimedia | ik multimedia iloud | IT | 50 | 7 |
+| Brand: Jackson Audio | jackson audio pedals | (none) | 20 | n/a |
 | Brand: LD Systems | ld systems speakers | IT | 110 | 11 |
-| Brand: Leatherman | leatherman multitool | T | 390 | 22 |
-| Brand: AKAI | akai controller midi | IT | 90 | 17 |
-| Brand: Alesis | alesis drum | IT | 210 | 21 |
-| Brand: Allen and Heath | allen and heath mixer digital | IT | 110 | 25 |
+| Brand: Leatherman | leatherman australia | IN | 1900 | 18 |
+| Brand: AKAI | akai professional | N | 140 | 21 |
+| Brand: Alesis | alesis electronic drums | IC | 260 | 17 |
+| Brand: Allen and Heath | allen and heath mixer | NC | 320 | 19 |
 | Brand: Fulltone | fulltone effects pedals | NC | 50 | 17 |
-| Brand: Neutrik | neutrik xlr cable | C | 70 | 12 |
-| Brand: Noble and Cooley | noble and cooley drum kit | (none) | 30 | n/a |
-| Brand: Novation | novation keyboard 49 | IT | 320 | 24 |
-| Brand: Roc-N-Soc | roc-n-soc drum throne | (none) | 20 | n/a |
-| Brand: Solid State Logic | solid state logic interface | IT | 50 | 13 |
-| Brand: Asus | asus laptop charger | IT | 880 | 29 |
+| Brand: Neutrik | neutrik connectors | NC | 110 | 18 |
+| Brand: Noble and Cooley | noble and cooley drums | (none) | 30 | n/a |
+| Brand: Novation | novation keyboard | IT | 90 | 25 |
+| Brand: Roc-N-Soc | roc n soc | C | 70 | 9 |
+| Brand: Solid State Logic | solid state logic audio interface | C | 90 | 19 |
+| Brand: Tone King | tone king imperial amp | (none) | 20 | n/a |
+| Brand: Asus | asus monitor | C | 1900 | 29 |
 | Brand: Crafter | crafters studio | N | 210 | 26 |
 | Brand: IDX | blackstar idx amp | (none) | 20 | n/a |
 | Brand: M-Audio | audio interface m-audio | (none) | 20 | n/a |

@@ -44745,7 +44745,7 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
  {
   "slug": "gravity-stands-universal-laptop-stand-with-adjustable-holding-pins-and-steel-bas",
   "name": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Black",
-  "brand": "Gravity",
+  "brand": "Gravity Stands",
   "category": "music-audio",
   "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 360,
@@ -44754,8 +44754,8 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "imported": true,
   "shortDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound.",
   "description": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Black is a studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. Built for regular use.",
-  "metaTitle": "Gravity Stands Universal Laptop Stand with Adjustable…",
-  "metaDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. The Gravity Stands Universal Laptop Stand with Adjustable…",
+  "metaTitle": "Gravity Stands Universal Laptop Stand, Black",
+  "metaDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. This is the black model, LTST 02 B, with a flat steel base.",
   "content": [
    {
     "h2": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Black Overview",
@@ -46274,8 +46274,8 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
  },
  {
   "slug": "gravity-stands-universal-laptop-stand-with-adjustable-holding-pins-and-steel-bas-2",
-  "name": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base",
-  "brand": "Gravity",
+  "name": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base White",
+  "brand": "Gravity Stands",
   "category": "music-audio",
   "subcategory": "Stands, Mounts & Acoustic Treatment",
   "price": 379,
@@ -46283,13 +46283,13 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound.",
-  "description": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base is a studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. Built for regular use.",
-  "metaTitle": "Gravity Stands Universal Laptop Stand with Adjustable…",
-  "metaDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. The Gravity Stands Universal Laptop Stand with Adjustable…",
+  "description": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base White is a studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. Built for regular use.",
+  "metaTitle": "Gravity Stands Universal Laptop Stand, White",
+  "metaDescription": "Studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. This is the white model, LTST 02 W, with a flat steel base.",
   "content": [
    {
-    "h2": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base Overview",
-    "body": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base is a studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. Built for regular use."
+    "h2": "Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base White Overview",
+    "body": "The Gravity Stands Universal Laptop Stand with Adjustable Holding Pins and Steel Base White is a studio accessory from Gravity. Positions mics and speakers or treats the room for better sound. Built for regular use."
    },
    {
     "h2": "Key Features",

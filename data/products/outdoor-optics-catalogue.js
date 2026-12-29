@@ -368,50 +368,6 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     ]
   },
   {
-    "slug": "fujinon-techno-stabi-16x40-image-stabilized-binoculars",
-    "name": "Fujinon Techno-Stabi 16x40 Image-Stabilized Binoculars",
-    "brand": "Fujinon",
-    "category": "outdoor-optics",
-    "subcategory": "Binoculars",
-    "price": 2109,
-    "sku": "fujinon-techno-stabi-ts-l1640-stabilized-binoculars-with-electronic-stabilization",
-    "stockShort": "In stock",
-    "shortDescription": "Pair of binoculars from Fujinon. See wildlife and scenery up close.",
-    "description": "The Fujinon Techno-Stabi 16x40 Image-Stabilized Binoculars is a pair of binoculars from Fujinon. See wildlife and scenery up close. Clear, bright images.",
-    "metaTitle": "Fujinon Techno-Stabi 16x40 Image-Stabilized Binoculars",
-    "metaDescription": "Pair of binoculars from Fujinon. See wildlife and scenery up close. The Fujinon Techno-Stabi 16x40 Image-Stabilized Binoculars is a pair of binoculars from…",
-    "content": [
-      {
-        "h2": "Fujinon Techno-Stabi 16x40 Image-Stabilized Binoculars Overview",
-        "body": "The Fujinon Techno-Stabi 16x40 Image-Stabilized Binoculars is a pair of binoculars from Fujinon. See wildlife and scenery up close. Clear, bright images."
-      },
-      {
-        "h2": "Key Features",
-        "sub": [
-          {
-            "h3": "Magnified View",
-            "body": "See wildlife and scenery up close."
-          },
-          {
-            "h3": "Quality Optics",
-            "body": "Clear, bright images."
-          },
-          {
-            "h3": "Rugged Build",
-            "body": "Designed for outdoor use."
-          }
-        ]
-      },
-      {
-        "h2": "Ideal Applications",
-        "body": "For birdwatching, hiking, sport and travel."
-      }
-    ],
-    "images": [
-      "/images/products/outdoor-optics/fujinon-techno-stabi-16x40-image-stabilized-binoculars.webp"
-    ]
-  },
-  {
     "slug": "vortex-razor-uhd-8x32-binoculars-32mm-8x-roof-prism",
     "name": "Vortex Razor UHD 8x32 Binoculars - 32mm | 8x | Roof Prism",
     "brand": "Vortex",
@@ -911,7 +867,8 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
       }
     ],
     "images": [
-      "/images/products/outdoor-optics/fujinon-ts-l1640-techno-stabi-16x40-binoculars.webp"
+      "/images/products/outdoor-optics/fujinon-ts-l1640-techno-stabi-16x40-binoculars.webp",
+      "/images/products/outdoor-optics/fujinon-techno-stabi-16x40-image-stabilized-binoculars.webp"
     ]
   },
   {
@@ -966,7 +923,7 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "brand": "Fujinon",
     "category": "outdoor-optics",
     "subcategory": "Binoculars",
-    "price": 1431,
+    "price": 1044,
     "sku": "fujinon-10x42-hyper-clarity-binoculars",
     "stockShort": "In stock",
     "shortDescription": "Pair of binoculars from Fujinon. See wildlife and scenery up close.",
@@ -1001,6 +958,9 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
       }
     ],
     "images": [
+      "/images/products/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular.webp",
+      "/images/products/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular-2.webp",
+      "/images/products/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular-3.webp",
       "/images/products/outdoor-optics/fujinon-hyper-clarity-10x42-binoculars.webp",
       "/images/products/outdoor-optics/fujinon-hyper-clarity-10x42-binoculars-2.webp",
       "/images/products/outdoor-optics/fujinon-hyper-clarity-10x42-binoculars-3.webp"
@@ -1322,52 +1282,6 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     ],
     "images": [
       "/images/products/outdoor-optics/fujinon-7x50-fmtr-sx2-binoculars.webp"
-    ]
-  },
-  {
-    "slug": "fujinon-hyper-clarity-hc-10x42-binocular",
-    "name": "Fujinon HYPER-CLARITY HC 10x42 Binocular",
-    "brand": "Fujinon",
-    "category": "outdoor-optics",
-    "subcategory": "Binoculars",
-    "price": 1044,
-    "sku": "fujinon-hyper-clarity-hc-10x42",
-    "stockShort": "In stock",
-    "shortDescription": "Pair of binoculars from Fujinon. See wildlife and scenery up close.",
-    "description": "The Fujinon HYPER-CLARITY HC 10x42 Binocular is a pair of binoculars from Fujinon. See wildlife and scenery up close. Clear, bright images.",
-    "metaTitle": "Fujinon HYPER-CLARITY HC 10x42 Binocular",
-    "metaDescription": "Pair of binoculars from Fujinon. See wildlife and scenery up close. The Fujinon HYPER-CLARITY HC 10x42 Binocular is a pair of binoculars from Fujinon. See…",
-    "content": [
-      {
-        "h2": "Fujinon HYPER-CLARITY HC 10x42 Binocular Overview",
-        "body": "The Fujinon HYPER-CLARITY HC 10x42 Binocular is a pair of binoculars from Fujinon. See wildlife and scenery up close. Clear, bright images."
-      },
-      {
-        "h2": "Key Features",
-        "sub": [
-          {
-            "h3": "Magnified View",
-            "body": "See wildlife and scenery up close."
-          },
-          {
-            "h3": "Quality Optics",
-            "body": "Clear, bright images."
-          },
-          {
-            "h3": "Rugged Build",
-            "body": "Designed for outdoor use."
-          }
-        ]
-      },
-      {
-        "h2": "Ideal Applications",
-        "body": "For birdwatching, hiking, sport and travel."
-      }
-    ],
-    "images": [
-      "/images/products/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular.webp",
-      "/images/products/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular-2.webp",
-      "/images/products/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular-3.webp"
     ]
   },
   {

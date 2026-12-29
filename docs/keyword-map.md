@@ -5919,7 +5919,6 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: CPK | cpk deluxe stand | (none) | 20 | n/a |
 | Brand: DANELECTRO | danelectro guitars | T | 260 | 25 |
 | Brand: DRUMnBASE | drumnbase | (none) | 10 | n/a |
-| Brand: Gravity | anti gravity drone | IC | 480 | 26 |
 | Brand: Gretsch Guitars | gretsch guitars bass | IC | 50 | 16 |
 | Brand: Mogami | mogami cable | C | 140 | 12 |
 | Brand: Neotech | neotech bass strap | (none) | 20 | n/a |
@@ -6397,8 +6396,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: fujinon-7x50-fmtr-sx2-binoculars | fujinon 7x50 binoculars | Fallback | 20 | n/a |
 | Product: fujinon-7x50-fmtrc-sx2-binoculars-with-compass | fujinon 7x50 binoculars with compass | Fallback | 20 | n/a |
 | Product: fujinon-hyper-clarity-10x42-binoculars | fujinon hyper clarity 10x42 binoculars | Name | n/a | n/a |
-| Product: fujinon-hyper-clarity-hc-10x42-binocular | fujinon hyper clarity hc 10x42 | Fallback | 20 | n/a |
-| Product: fujinon-techno-stabi-16x40-image-stabilized-binoculars | fujinon 16x40 techno stabi image stabilized binoculars | Fallback | 20 | n/a |
 | Product: fujinon-ts-l1640-techno-stabi-16x40-binoculars | fujinon techno-stabi ts-l1640 | Fallback (US) | 10 | n/a |
 | Product: fujinon-ts-x1440-techno-stabiscope-binoculars | fujinon ts x1440 techno stabiscope binoculars | Name | n/a | n/a |
 | Product: hahnel-154wh-14-4v-v-mount-battery | hahnel 154wh 14 4v v mount battery | Name | n/a | n/a |
@@ -14800,7 +14797,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: gravity-sp3102-table-top-adjustable-studio-monitor-stand-single | gravity sp3102 table top adjustable studio monitor stand single | Name | n/a | n/a |
 | Product: gravity-sp3202-height-adjustable-studio-monitor-speaker-stand-single | gravity sp3202 height adjustable studio monitor speaker stand single | Name | n/a | n/a |
 | Product: gravity-stands-universal-laptop-stand-with-adjustable-holding-pins-and-steel-bas | gravity stands universal laptop stand with adjustable holding pins and steel base black | Name | n/a | n/a |
-| Product: gravity-stands-universal-laptop-stand-with-adjustable-holding-pins-and-steel-bas-2 | gravity stands universal laptop stand with adjustable holding pins and steel base | Name | n/a | n/a |
+| Product: gravity-stands-universal-laptop-stand-with-adjustable-holding-pins-and-steel-bas-2 | gravity stands universal laptop stand with adjustable holding pins and steel base white | Name | n/a | n/a |
 | Product: hercules-dg107b-universal-podcast-mic-cam-arm-stand | hercules dg107b universal podcast mic cam arm stand | Name | n/a | n/a |
 | Product: hollyland-lark-150-solo-1-person-wireless-microphone-system-black | hollyland lark 150 solo 1 person wireless microphone system black | Name | n/a | n/a |
 | Product: hollyland-lark-a1-mini-duo-2-person-wireless-microphone-system-with-lightning-co | hollyland lark a1 mini duo 2 person wireless microphone system with lightning connector for ios devices | Name | n/a | n/a |

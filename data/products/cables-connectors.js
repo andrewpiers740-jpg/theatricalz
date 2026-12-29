@@ -3261,7 +3261,7 @@ export const CABLES_CONNECTORS_PRODUCTS = [
   {
     "slug": "gravity-speaker-pole-cable-clips-35mm",
     "name": "Gravity Speaker Pole Cable Clips (35mm)",
-    "brand": "Gravity",
+    "brand": "Gravity Stands",
     "category": "cables-connectors",
     "subcategory": "Adapters & Connectors",
     "price": 8.08,

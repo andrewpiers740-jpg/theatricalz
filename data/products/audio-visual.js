@@ -11534,7 +11534,7 @@ export const AUDIO_VISUAL_PRODUCTS = [
   {
     "slug": "gravity-multi-functional-trolley-medium",
     "name": "Gravity Multi-Functional Equipment Trolley (Medium)",
-    "brand": "Gravity",
+    "brand": "Gravity Stands",
     "category": "audio-visual",
     "subcategory": "Carts, Stands & Mounts",
     "price": 284,
@@ -11578,7 +11578,7 @@ export const AUDIO_VISUAL_PRODUCTS = [
   {
     "slug": "gravity-multifunctional-trolley-large",
     "name": "Gravity Multi-Functional Equipment Trolley (Large)",
-    "brand": "Gravity",
+    "brand": "Gravity Stands",
     "category": "audio-visual",
     "subcategory": "Carts, Stands & Mounts",
     "price": 540,

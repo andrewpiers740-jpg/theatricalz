@@ -2974,7 +2974,7 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
  {
   "slug": "gravity-stands-transport-bag-for-six-microphone-stands-black",
   "name": "Gravity Stands Transport Bag for Six Microphone Stands (Black)",
-  "brand": "Gravity",
+  "brand": "Gravity Stands",
   "category": "cases-bags",
   "subcategory": "Shoulder & Sling Bags",
   "price": 284,

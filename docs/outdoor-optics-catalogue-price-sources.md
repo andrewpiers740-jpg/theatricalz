@@ -13,7 +13,7 @@ Conversion: 1 USD = 1.443 AUD, 1 GBP = 1.907 AUD. US prices are pre-tax; UK pric
 | Pentax 8.5x21 U-Series Papilio II Binocular | Binoculars | George's AU: AUD 219 ≈ A$219.00; Procam US: USD 149 ≈ A$236.51 | — | $227.75 | $216 |
 | Bushnell H2O 10x25 Waterproof Binoculars | Binoculars | George's AU: AUD 114.65 ≈ A$114.65; digiDirect AU: AUD 111.2 ≈ A$111.20 | — | $112.93 | $107 |
 | Vortex Razor UHD 10x32 Binoculars - 32mm / 10x / Roof Prism | Binoculars | JB Hi-Fi AU: AUD 2289 ≈ A$2289.00 | — | $2289.00 | $2174 (single listing) |
-| Fujinon Techno-Stabi 16x40 Image-Stabilized Binoculars | Binoculars | Procam US: USD 1399 ≈ A$2220.63 | — | $2220.63 | $2109 (single listing) |
+| Fujinon Techno-Stabi 16x40 Image-Stabilized Binoculars | Binoculars | Procam US: USD 1399 ≈ A$2220.63 | — | $2220.63 | merged 2026-12-29 into the TS-L1640 listing at $1566 |
 | Vortex Razor UHD 8x32 Binoculars - 32mm / 8x / Roof Prism | Binoculars | JB Hi-Fi AU: AUD 2219 ≈ A$2219.00 | — | $2219.00 | $2108 (single listing) |
 | Vortex Kaibab HD 18x56 Binoculars - 56mm / 18x / Roof Prism | Binoculars | JB Hi-Fi AU: AUD 2149 ≈ A$2149.00 | — | $2149.00 | $2041 (single listing) |
 | Zeiss Conquest HDX 10x56 Binoculars | Binoculars | digiDirect AU: AUD 1983.2 ≈ A$1983.20 | — | $1983.20 | $1884 (single listing) |
@@ -26,7 +26,7 @@ Conversion: 1 USD = 1.443 AUD, 1 GBP = 1.907 AUD. US prices are pre-tax; UK pric
 | FUJINON TS-X1440 TECHNO-STABISCOPE BINOCULARS | Binoculars | Bintel AU: AUD 1699 ≈ A$1699.00 | — | $1699.00 | $1614 (single listing) |
 | FUJINON TS-L1640 TECHNO-STABI 16x40 BINOCULARS | Binoculars | Bintel AU: AUD 1649 ≈ A$1649.00 | — | $1649.00 | $1566 (single listing) |
 | Vortex 7x25 Razor HD 4000 GB Ballistic Laser Rangefinder | Binoculars | George's AU: AUD 1549 ≈ A$1549.00 | — | $1549.00 | $1471 (single listing) |
-| Fujinon Hyper Clarity 10x42 Binoculars | Binoculars | Procam US: USD 949 ≈ A$1506.35 | — | $1506.35 | $1431 (single listing) |
+| Fujinon Hyper Clarity 10x42 Binoculars | Binoculars | Procam US: USD 949 ≈ A$1506.35 | — | $1506.35 | $1044 (merged 2026-12-29 with the HC 10x42 listing; Australian source price used) |
 | ZEISS Victory Pocket 10x25 T* Binoculars | Binoculars | George's AU: AUD 1454 ≈ A$1454.00 | — | $1454.00 | $1381 (single listing) |
 | FUJINON 7X50 FMTRC-SX2 BINOCULARS WITH COMPASS | Binoculars | Bintel AU: AUD 1429 ≈ A$1429.00 | — | $1429.00 | $1357 (single listing) |
 | Bushnell *R7 binoculars - 15x56 | Binoculars | Bushnell US store: USD 899.95 ≈ A$1428.49 | — | $1428.49 | $1357 (single listing) |
@@ -34,7 +34,7 @@ Conversion: 1 USD = 1.443 AUD, 1 GBP = 1.907 AUD. US prices are pre-tax; UK pric
 | Zeiss Victory Pocket 8x25 T* Binoculars - 25mm / 8x / Roof Prism | Binoculars | JB Hi-Fi AU: AUD 1327.4 ≈ A$1327.40 | — | $1327.40 | $1261 (single listing) |
 | Celestron SkyMaster 25x100mm Porro Binoculars | Binoculars | Celestron US store: USD 760 ≈ A$1206.35 | — | $1206.35 | $1146 (single listing) |
 | FUJINON 7X50 FMTR-SX2 BINOCULARS | Binoculars | Bintel AU: AUD 1199 ≈ A$1199.00 | — | $1199.00 | $1139 (single listing) |
-| Fujinon HYPER-CLARITY HC 10x42 Binocular | Binoculars | Bintel AU: AUD 1099 ≈ A$1099.00 | — | $1099.00 | $1044 (single listing) |
+| Fujinon HYPER-CLARITY HC 10x42 Binocular | Binoculars | Bintel AU: AUD 1099 ≈ A$1099.00 | — | $1099.00 | merged 2026-12-29 into the Hyper Clarity 10x42 listing at $1044 |
 | Pentax ZD 10x43 WP Binoculars - 43mm / 10x / Roof Prism | Binoculars | JB Hi-Fi AU: AUD 1021.5 ≈ A$1021.50 | — | $1021.50 | $970 (single listing) |
 | Celestron TrailSeeker ED 10x50mm Roof Binoculars | Binoculars | Celestron US store: USD 643 ≈ A$1020.63 | — | $1020.63 | $969 (single listing) |
 | Vortex Viper HD 10x42 Binoculars - 42mm / 10x / Roof Prism | Binoculars | JB Hi-Fi AU: AUD 989 ≈ A$989.00 | — | $989.00 | $939 (single listing) |

@@ -8197,7 +8197,7 @@ export const BRAND_CONTENT = {
         heading: 'Which Fujinon binoculars should you choose?',
         paragraphs: [
           'Read the two numbers first. In 10x42, the 10 is how much closer things look, and the 42 is the width of the front lens in millimetres. More zoom shows more detail but also more shake. A wider front lens is brighter at dusk but heavier. For birds and walking, 10x42 is a popular middle choice.',
-          'The [Hyper Clarity 10x42 binoculars](/shop/outdoor-optics/fujinon-hyper-clarity-10x42-binoculars/) suit birds, sport and travel. The [HC 10x42](/shop/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular/) listing is a lower-cost option.',
+          'The [Hyper Clarity 10x42 binoculars](/shop/outdoor-optics/fujinon-hyper-clarity-10x42-binoculars/) suit birds, sport and travel. They use extra-low dispersion glass, which helps to keep colours true.',
         ],
       },
       {
@@ -8613,7 +8613,7 @@ export const BRAND_CONTENT = {
     ],
     faq: [
       { q: 'Are Gravity speaker stands sold as a pair?', a: 'The studio monitor stands here are sold one at a time, so order two for a stereo pair.' },
-      { q: 'Is there a Gravity laptop stand?', a: 'Yes. The [LTST 01](/shop/music-audio/gravity-gltst01-laptop-stand-w-adjustable-hold/) adjusts to hold a laptop on stage or in the studio.' },
+      { q: 'Is there a Gravity laptop stand?', a: 'Yes. The [LTST 01](/shop/music-audio/gravity-gltst01-laptop-stand-w-adjustable-hold/) adjusts to hold a laptop on stage or in the studio. Another model with a flat steel base comes in [black](/shop/music-audio/gravity-stands-universal-laptop-stand-with-adjustable-holding-pins-and-steel-bas/) or [white](/shop/music-audio/gravity-stands-universal-laptop-stand-with-adjustable-holding-pins-and-steel-bas-2/).' },
       { q: 'Will a studio monitor stand desk clamp damage the surface?', a: 'Use the pads, and do the clamp up firmly but not too tight. Check that your desk is thick enough for the clamp.' },
       { q: 'Why do Gravity Stands wobble on some floors?', a: 'The floor may be uneven. Turn the adjustable foot until every leg touches the ground, then tighten all the locks.' },
     ],

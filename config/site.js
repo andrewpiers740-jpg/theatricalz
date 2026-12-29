@@ -446,6 +446,9 @@ export const REDIRECTS = [
   { from: '/shop/music-audio/fender-quantum-lt4-4x2-24-bit-192-khz-usb-c-audio-interface/', to: '/shop/music-audio/fender-quantum-lt-4-4x2-usb-c-audio-interface/' },
   { from: '/shop/video/instaone-insta360-x5/', to: '/shop/video/insta360-x5/' },
   { from: '/brands/instaone/', to: '/brands/insta360/' },
+  { from: '/shop/outdoor-optics/fujinon-techno-stabi-16x40-image-stabilized-binoculars/', to: '/shop/outdoor-optics/fujinon-ts-l1640-techno-stabi-16x40-binoculars/' },
+  { from: '/shop/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular/', to: '/shop/outdoor-optics/fujinon-hyper-clarity-10x42-binoculars/' },
+  { from: '/brands/gravity/', to: '/brands/gravity-stands/' },
   // Products moved to the right category
   { from: '/shop/amps-effects/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/' },
   { from: '/shop/amps-effects/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/' },

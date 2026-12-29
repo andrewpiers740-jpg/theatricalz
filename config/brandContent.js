@@ -7970,4 +7970,724 @@ export const BRAND_CONTENT = {
       { q: 'Does Tech 21 guitar gear come from the phone case brand?', a: 'No. The makers of Tech 21 SansAmp pedals and the phone case brand are separate companies.' },
     ],
   },
+
+  wenger: {
+    title: 'Wenger Music Stand, Podium & Cart Range',
+    description: 'Choose a Wenger music stand for school, band or orchestra, plus conductor stands, podiums, carts and a riser. AUD inc. GST, Australian stock.',
+    h1: 'Wenger Music Stand and Podium Range',
+    intro: 'A Wenger music stand is made for rooms where gear gets used every day. We stock player stands, conductor stands, podiums, carts and a folding riser.',
+    sections: [
+      {
+        heading: 'Which Wenger music stand should you choose?',
+        paragraphs: [
+          'Think about who will use it. For a school music room, choose a tough stand that is simple to raise and lower. For concerts, choose one that looks neat on stage and holds a full folder without tipping. If you need twenty or more, buy one model, because matching stands are easier to stack and repair.',
+          'The [Classic 50](/shop/brass-woodwind/wenger-classic-50-sheet-music-stand-w039e500/) is the lower-cost choice. The [Bravo](/shop/brass-woodwind/wenger-bravo-sheet-music-stand-black-on-black-w1020351/) is the heavy-duty model for concerts and rehearsals.',
+        ],
+      },
+      {
+        heading: 'What does a conductor need?',
+        paragraphs: [
+          'A conductor needs a wide desk, because a full score is much bigger than a player’s part. The stand should also change height quickly and stay still when pages are turned. A podium lifts the conductor so that the back row can see. Choose one with a rail if the platform is high or the person steps back a lot.',
+          'The best music stand for conductor use depends on the room. For a conductor music stand, compare the [Preface](/shop/brass-woodwind/wenger-preface-conductor-stand/) with the [Flex](/shop/brass-woodwind/wenger-flex-conductors-stand-poly-w236b002/). The [folding podium](/shop/brass-woodwind/wenger-black-folding-podium/) is easy to move, and the [upper podium with rail](/shop/brass-woodwind/wenger-conductor-s-podium-upper-podium-with-rail/) adds a safety rail.',
+        ],
+      },
+      {
+        heading: 'How do you move and store many stands?',
+        paragraphs: [
+          'Use a cart. It keeps the stands upright, protects the desks and lets one person move the whole set to the hall. Measure your doorways and the storage room first, because a loaded cart is longer than you expect. Teach students to lift stands by the base and not by the desk, so they last longer.',
+          'There is a [small sheet music stand cart](/shop/brass-woodwind/wenger-small-sheet-music-stand-cart-w039d201/) and a [large cart](/shop/brass-woodwind/wenger-large-sheet-music-stand-cart-w039c203/). For choirs, see the [Tourmaster three-step riser](/shop/brass-woodwind/wenger-tourmaster-3-step-riser-6x18-feet/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Wenger the same as the watch and bag brand?', a: 'No. This Wenger makes equipment for music rooms and stages. It is a separate company from the one that sells watches and luggage.' },
+      { q: 'Do you have music stands for sale in bulk?', a: 'Yes. If your school wants to buy music stand sets, [send us](/contact/) the model and number, and we will reply with a quote.' },
+      { q: 'Is the Wenger music stand heavy to carry?', a: 'It is heavier than a folding wire stand, and that is why it stays steady. For outdoor gigs, a light folding stand may suit you better.' },
+      { q: 'Does the riser come with rails?', a: 'Back and side rails are not included with the Tourmaster. Ask us about rails before a performance, because safety rules may require them.' },
+    ],
+  },
+
+  'wooden-camera': {
+    title: 'Wooden Camera Rigs, Cages & Cables',
+    description: 'Shop Wooden Camera gear for film sets: A-Box audio adapters, a unified baseplate, monitor cage, mounts and short cables. AUD inc. GST, local stock.',
+    h1: 'Wooden Camera Accessories for Film Sets',
+    intro: 'Wooden Camera makes metal parts for cinema cameras, not cameras made of wood. We stock audio boxes, a baseplate, a monitor cage and short camera cables.',
+    sections: [
+      {
+        heading: 'Which Wooden Camera parts fit your camera?',
+        paragraphs: [
+          'Start with the camera name in the product title. These parts are cut to match certain bodies, so a part for one model may not fit the next one, even if they look alike. Check the exact version too, such as Mini or Mini LF. If you are not sure, send us a photo of your rig before you order.',
+          'The [unified Wooden Camera baseplate](/shop/video/wooden-camera-unified-baseplate-fx9-fs7/) is made for the Sony FX9 and FS7 and some Canon cameras. Other Wooden Camera accessories here are for ARRI, RED and Blackmagic bodies.',
+        ],
+      },
+      {
+        heading: 'What does an A-Box do?',
+        paragraphs: [
+          'Small cinema cameras often have tiny audio sockets, or sockets in awkward places. An A-Box gives you full-size XLR sockets for normal microphone leads. It bolts to the rig, so a pulled cable tugs on the box and not on the camera. You still need to set your sound levels in the camera menu.',
+          'Choose the Wooden Camera A-Box for the [ALEXA Mini](/shop/cables-connectors/wooden-camera-a-box-audio-distribution-adapter-box-for-arri-alexa-mini/), the [ALEXA Mini LF](/shop/cables-connectors/wooden-camera-a-box-alexa-mini-lf/) or the [RED WEAPON and RAVEN](/shop/cables-connectors/wooden-camera-a-box-adapter-for-red-weapon-and-raven-camera/).',
+        ],
+      },
+      {
+        heading: 'How do you set up monitors for a director?',
+        paragraphs: [
+          'Put the monitors in a cage with handles, so the director can hold them or set them on a stand. Two screens side by side help when you shoot with two cameras. A quick-release mount saves time when you move between setups. Keep the video cable locked and leave some slack, so nobody trips over a tight line.',
+          'The [dual Wooden Camera cage](/shop/audio-visual/wooden-camera-dual-director-s-monitor-cage-v3/) holds two screens. The [Ultra QR](/shop/audio-visual/wooden-camera-ultra-quick-release-articulating-monitor-mount-baby-pin-c-stand/) is a Wooden Camera monitor mount for a baby pin or C-stand.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you stock short BNC cables?', a: 'Yes. The coiled cables come in [25 to 56cm](/shop/cables-connectors/wooden-camera-coiled-bnc-to-bnc-cable-25-to-56cm/) and [20 to 36 inch](/shop/cables-connectors/wooden-camera-coiled-bnc-to-bnc-cable-20-to-36-0-5m-0-9m/) lengths, and they carry SDI video.' },
+      { q: 'Is there an audio cable for the Pocket Cinema Camera?', a: 'Yes. The [mini XLR cable](/shop/cables-connectors/wooden-camera-3-pin-mini-xlr-male-to-3-pin-xlr-female-audio-cable-for-bmpcc-6k-4k-20/) fits the BMPCC 4K and 6K.' },
+      { q: 'Where can I buy Wooden Camera Australia-wide?', a: 'We ship these parts to every state and territory. Orders over $500 AUD ship free. See [shipping](/shipping/) for smaller orders.' },
+      { q: 'Can I return a part that does not fit?', a: 'Read our [returns](/returns/) page first. It lists the time limit and the condition we need the part to be in.' },
+    ],
+  },
+
+  calibrite: {
+    title: 'Calibrite ColorChecker & Display Tools',
+    description: 'Compare each Calibrite ColorChecker chart for photo and video, plus Display 123, Pro HL and Plus HL screen tools. AUD inc. GST, Australian stock.',
+    h1: 'Calibrite ColorChecker Charts and Display Tools',
+    intro: 'A Calibrite ColorChecker is a card of known colours that you photograph or film. It gives you a true reference, so you can fix colour quickly when you edit.',
+    sections: [
+      {
+        heading: 'Which Calibrite ColorChecker should you buy?',
+        paragraphs: [
+          'Match the chart to your work. For video, choose one with grey and skin tone patches that suit video tools. For travel, choose a folding case that protects the patches. For tiny products and macro shots, choose a chart that is small enough to fit in the frame. For studio artwork, a chart with more patches gives a finer result.',
+          'For video, see the [ColorChecker Video](/shop/computers/calibrite-colorchecker-video/) or the pocket-size [Passport Video 2](/shop/computers/calibrite-colorchecker-passport-video-2/). The [Classic Nano](/shop/computers/calibrite-colorchecker-classic-nano/) is only 24 x 40mm, and the [Digital SG](/shop/computers/calibrite-colorchecker-digital-sg/) is for detailed studio work.',
+        ],
+      },
+      {
+        heading: 'Do you need to calibrate your screen too?',
+        paragraphs: [
+          'Yes, if you edit photos or video. A chart fixes the file, but you still judge it by eye on a screen. If the screen is too blue or too bright, your prints and exports will look wrong. Calibrate once a month or so, and let the screen warm up for half an hour before you start.',
+          'The [Display 123](/shop/computers/calibrite-display-123/) is a simple monitor calibration tool for beginners. For more control, the [Calibrite Display Pro HL](/shop/computers/calibrite-display-pro-hl/) is a colorimeter for monitor calibration that reads up to 3,000 nits. The [Calibrite Display Plus HL](/shop/computers/calibrite-display-plus-hl/) is the top model.',
+        ],
+      },
+      {
+        heading: 'How do you use a chart on a shoot?',
+        paragraphs: [
+          'Place the chart where your subject will be, in the same light, and fill a good part of the frame with it. Take one photo or film a few seconds. Do this again each time the light changes. Then use that shot in your editing software to set the colour for the rest of the scene.',
+          'For quick exposure and white balance, the [3-Step Grayscale](/shop/computers/calibrite-colorchecker-3-step-grayscale/) is the simplest card. If you also print, the [ColorChecker Studio](/shop/computers/calibrite-colorchecker-studio/) covers screen, camera and printer.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Calibrite the same as X-Rite?', a: 'The ColorChecker range was sold under the X-Rite name before Calibrite took it over for photo and video users.' },
+      { q: 'Does a Calibrite ColorChecker wear out?', a: 'Yes, slowly. Light and fingerprints change the patches over time. Keep the chart closed, hold it by the edges and replace it if it looks faded.' },
+      { q: 'Will a monitor calibrator work with a laptop?', a: 'It works with most laptop screens. Check that the software supports your version of Windows or macOS before you buy.' },
+      { q: 'Is the Calibrite Passport good for photos as well?', a: 'Yes. The video model has patches that help with both stills and video. [Ask us](/contact/) if you are unsure which version suits you.' },
+    ],
+  },
+
+  cinetreak: {
+    title: 'CineTreak HDMI to USB Capture Card & PTZ',
+    description: 'Find a CineTreak HDMI to USB capture card, SDI capture box, PTZ camera or video switcher for live streams. AUD inc. GST, Australian stock.',
+    h1: 'CineTreak HDMI to USB Capture Card and Camera Range',
+    intro: 'A CineTreak HDMI to USB capture card lets your computer see a camera as if it were a webcam. We also stock PTZ cameras and switchers for live events.',
+    sections: [
+      {
+        heading: 'Which HDMI to USB capture card do you need?',
+        paragraphs: [
+          'Look at the socket on your camera. Most mirrorless cameras and laptops use HDMI. Many broadcast cameras use SDI, which locks in place and runs over longer cables. Then count your cameras. One camera needs a simple box, while a show with three or four cameras needs a unit with more inputs. Use a fast USB port on your computer.',
+          'For one camera, see the [HDMI to USB video capture card](/shop/streaming-podcasting/cinetreak-hdmi-to-usb-3-0-video-capture-device/) or the SDI [video capture device](/shop/streaming-podcasting/cinetreak-sdi-to-usb-3-0-video-capture-device/). The [CineTreak CT-4](/shop/streaming-podcasting/cinetreak-ct-4-4k-4-channel-hdmi-to-usb-capture-device/) takes four HDMI sources.',
+        ],
+      },
+      {
+        heading: 'When is a PTZ camera a better choice?',
+        paragraphs: [
+          'A PTZ camera can turn, tilt and zoom by remote control. It suits churches, classrooms and meetings, where nobody can stand behind a camera. One person can run several from a desk. Mount it at eye level or a little higher, and check the zoom range against the distance to the stage before you buy.',
+          'The [CT-P20H](/shop/streaming-podcasting/cinetreak-ct-p20h-usb-hdmi-ip-live-stream-4k-ptz-camera-with-20x-optical-zoom/) and [CT-PT20](/shop/streaming-podcasting/cinetreak-ct-pt20-ptz-camera-with-20x-optical-zoom/) have a 20x zoom. The [CT-PT25K](/shop/streaming-podcasting/cinetreak-ct-pt25k-4k-hdmi-3g-sdi-usb-ptz-camera-with-25x-optical-zoom/) has a 25x zoom and films in 4K.',
+        ],
+      },
+      {
+        heading: 'Do you need a video switcher?',
+        paragraphs: [
+          'You need one if you want to cut between cameras live without loading up your computer. A switcher has real buttons, so you can work quickly and safely. If you have one camera and a slide show, streaming software can do the job. Always test the full setup the day before the event, with the same cables.',
+          'The [CineTreak Touch-S](/shop/audio-visual/cinetreak-touch-s-4-channel-hdmi-sdi-uhd-4k-video-switcher-with-10in-touchscreen/) has a 10 inch touchscreen. The [Stream Master](/shop/audio-visual/cinetreak-stream-master-sdi-video-switcher/) is made for SDI cameras.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a USB HDMI capture card need a driver?', a: 'These use a common USB video format, so most computers see them as a webcam. Pick the device in your streaming app.' },
+      { q: 'Can one USB 3.0 video capture card take both SDI and HDMI?', a: 'Yes. The [dual model](/shop/streaming-podcasting/cinetreak-sdi-hdmi-to-usb-3-1-video-capture-device/) captures one SDI and one HDMI source.' },
+      { q: 'Can I send a USB camera to a TV?', a: 'Yes. The [CT-B1](/shop/audio-visual/cinetreak-ct-b1-4k-usb-uvc-to-hdmi-converter/) works the other way round and turns a USB camera signal into HDMI.' },
+      { q: 'Why is there no picture from my HDMI to USB capture card?', a: 'First check that the camera is sending a clean HDMI signal. Then try a USB 3 port and a shorter cable. Copy-protected video will not show.' },
+    ],
+  },
+
+  'db-technologies': {
+    title: 'dB Technologies Speakers & Stage Monitors',
+    description: 'Compare dB Technologies active speakers: B-Hype, Opera, LVX and Ingenia, plus DVA line array and a VIO stage monitor. AUD inc. GST, local stock.',
+    h1: 'dB Technologies Active Speakers',
+    intro: 'dB Technologies is an Italian maker of active speakers for live sound. The amplifier is built in, so you need only power and a signal from your mixer.',
+    sections: [
+      {
+        heading: 'Which dB Technologies speaker suits your event?',
+        paragraphs: [
+          'Start with the size of the crowd. For speeches and small parties, a light 10 inch speaker is easy to carry and set up. For bands and DJs, a 12 inch model gives you more low end. For long rooms, choose a speaker that throws sound forward, so the back row can hear without hurting the front row.',
+          'The [dB Technologies B-Hype 10](/shop/audio-visual/db-technologies-b-hype-10-active-speaker/) is the smallest price here. The [dB Technologies Opera 12](/shop/audio-visual/db-technologies-opera-12-active-speaker/) is the next step for bands and DJs.',
+        ],
+      },
+      {
+        heading: 'What is the difference between LVX and Ingenia?',
+        paragraphs: [
+          'LVX speakers are normal two-way boxes in three sizes, so you choose by how loud and deep you need to go. Ingenia speakers are tall and slim, with small woofers in a column shape. They let you adjust how the sound spreads up and down. That helps in halls with hard walls or a balcony.',
+          'In dB Technologies LVX, compare the [LVX 8](/shop/audio-visual/db-technologies-lvx-8-2-way-active-speaker/), [LVX 10](/shop/audio-visual/db-technologies-lvx-10-2-way-active-speakers/) and [LVX 12](/shop/audio-visual/db-technologies-lvx-12-2-way-active-speaker/). In Ingenia, see the [IG2T](/shop/audio-visual/db-technologies-ig2t-ingenia-2-way-active-speakers-2-x-8/), [dB Technologies IG3T](/shop/audio-visual/db-technologies-ingenia-ig3t-2-way-active-speakers/) and [dB Technologies IG4T](/shop/audio-visual/db-technologies-ingenia-ig4t-2-way-active-speakers/).',
+        ],
+      },
+      {
+        heading: 'When do you need a line array?',
+        paragraphs: [
+          'A line array is for large rooms and outdoor shows, where a pair of speakers cannot reach everyone evenly. You use several matching boxes, hung or stacked in a column. It needs rigging, planning and trained people. For most parties, schools and small venues, good speakers on stands are simpler, safer and cheaper.',
+          'The [dB Technologies DVA K5](/shop/audio-visual/db-technologies-dva-k5-3-way-active-line-array-module-speaker/) is one line array module, so you will need several. For performers, the [dB Technologies VIO W12T](/shop/audio-visual/db-technologies-vio-w12t-2-way-active-coaxial-stage-monitor-12/) is a floor monitor.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are dB Technologies prices for one speaker or a pair?', a: 'Check the product page before you order. Most active speakers are sold one at a time, and you need two for stereo.' },
+      { q: 'Do I need an amplifier?', a: 'No. These are active speakers with the amplifier inside. Do not connect them to the speaker output of another amplifier.' },
+      { q: 'Can I use them outdoors?', a: 'Yes, in dry weather. Keep them out of rain, use a stable stand and make sure the power leads are safe for outdoor use.' },
+      { q: 'Can I spread the cost?', a: 'Yes, on eligible orders. See our [financing](/financing/) page for the options and terms.' },
+    ],
+  },
+
+  ecoflow: {
+    title: 'EcoFlow Australia: Batteries & Fridges',
+    description: 'Shop EcoFlow Australia stock: extra batteries for River 3, Delta and Wave 3, Glacier portable fridges and a power station. AUD inc. GST, warranty.',
+    h1: 'EcoFlow Australia: Batteries, Fridges and Power',
+    intro: 'Our EcoFlow Australia range is mostly extra batteries and portable fridges. They suit camping, long film shoots and backup power at home.',
+    sections: [
+      {
+        heading: 'Which EcoFlow Australia product do you need?',
+        paragraphs: [
+          'Start with what you own now. If you have an EcoFlow power station that runs flat too soon, an extra battery is cheaper than a second unit. If you are starting fresh, add up the watts of the gear you will run and the hours you need. If cold food is the goal, look at a fridge first.',
+          'Among EcoFlow power stations, we list the [River600 PRO](/shop/outdoor-optics/ecoflow-river600-pro-power-station/). For cooling, the EcoFlow Glacier Classic comes in [35 litres](/shop/outdoor-optics/ecoflow-glacier-classic-fridge-35l/) and [45 litres](/shop/outdoor-optics/ecoflow-glacier-classic-fridge-45l/).',
+        ],
+      },
+      {
+        heading: 'Which extra battery fits your power station?',
+        paragraphs: [
+          'Each EcoFlow battery pack works only with the models it is made for. The plug and the software must both match. Read the label on your power station, then find the same name in the product title. Do not buy by size alone. An extra battery also adds weight, so think about how you will carry it.',
+          'The [EB300](/shop/outdoor-optics/ecoflow-eb300-extra-lithium-battery-pack-for-river-3-plus-and-river-3-max-with-2/) fits the River 3 Plus. There are also packs for the [Delta 3](/shop/outdoor-optics/ecoflow-extra-lithium-battery-pack-for-delta-3-power-station-with-1024wh-85ah-12/), [Delta Pro 3](/shop/outdoor-optics/ecoflow-delta-pro-3-extra-battery-with-4096wh-341ah-12v-power-capacity/) and the [Delta 2 Max](/shop/outdoor-optics/ecoflow-delta-2-max-smart-extra-battery/).',
+        ],
+      },
+      {
+        heading: 'Is an EcoFlow fridge good for camping?',
+        paragraphs: [
+          'It suits trips where you have no power, because it can run from its own battery. The two zones let you keep food cold on one side and frozen on the other. Cool the fridge at home first and pack it with cold food. Park it in the shade, and open the lid as little as you can.',
+          'The EcoFlow fridge can take a [plug-in battery](/shop/outdoor-optics/ecoflow-plug-in-battery-for-glacier-with-24ah-12v-with-usb-c-input-output-port/). Check that the battery suits your exact fridge model before you order.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I take EcoFlow batteries on a plane?', a: 'No. These packs are well over the size that airlines allow for passengers. Drive with them, or use small camera batteries for a flight.' },
+      { q: 'What is the EcoFlow Wave 3 battery for?', a: 'The [Wave 3 battery](/shop/outdoor-optics/ecoflow-wave-3-battery/) runs the Wave 3 portable air conditioner when you have no mains power.' },
+      { q: 'Do you have an EcoFlow Delta 2 extra battery?', a: 'We list the EcoFlow extra battery for the Delta 2 Max. It is a different model from the standard Delta 2, so check your label first.' },
+      { q: 'Is EcoFlow Australia stock covered by warranty?', a: 'Yes. It is genuine Australian stock with the local maker’s warranty. See [returns](/returns/) for help with a fault.' },
+    ],
+  },
+
+  fujinon: {
+    title: 'Fujinon Binoculars & Cine Lens Range',
+    description: 'Compare Fujinon binoculars for boats, birds and travel, from 7x50 marine to image stabilised, plus cine zooms. AUD inc. GST, Australian stock.',
+    h1: 'Fujinon Binoculars and Cine Lenses',
+    intro: 'Fujinon binoculars are made by the optics arm of Fujifilm. We stock marine, stabilised and general-use models, along with zoom lenses for cinema cameras.',
+    sections: [
+      {
+        heading: 'Which Fujinon binoculars should you choose?',
+        paragraphs: [
+          'Read the two numbers first. In 10x42, the 10 is how much closer things look, and the 42 is the width of the front lens in millimetres. More zoom shows more detail but also more shake. A wider front lens is brighter at dusk but heavier. For birds and walking, 10x42 is a popular middle choice.',
+          'The [Hyper Clarity 10x42 binoculars](/shop/outdoor-optics/fujinon-hyper-clarity-10x42-binoculars/) suit birds, sport and travel. The [HC 10x42](/shop/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular/) listing is a lower-cost option.',
+        ],
+      },
+      {
+        heading: 'What makes marine binoculars different?',
+        paragraphs: [
+          'Marine binoculars are usually 7x50. The lower zoom is easier to hold still on a moving boat, and the big front lenses are bright at dawn and dusk. They are sealed against water and built to take knocks. They are heavy, so use the neck strap. A model with a compass helps you find and report a direction.',
+          'Choose the [7x50 FMTR-SX2](/shop/outdoor-optics/fujinon-7x50-fmtr-sx2-binoculars/), or the [FMTRC-SX2](/shop/outdoor-optics/fujinon-7x50-fmtrc-sx2-binoculars-with-compass/) if you want the compass.',
+        ],
+      },
+      {
+        heading: 'Are image stabilised binoculars worth the money?',
+        paragraphs: [
+          'They are if you want high zoom without a tripod. Small motors inside cancel the shake of your hands, so you can read a boat name or watch a distant bird. They need batteries and cost more than plain models. If your hands shake, or you watch from a boat or a grandstand, you will notice the difference straight away.',
+          'Fujinon Techno-Stabi binoculars come as the [14x40 TS-X1440](/shop/outdoor-optics/fujinon-ts-x1440-techno-stabiscope-binoculars/) and the stronger [16x40 TS-L1640](/shop/outdoor-optics/fujinon-ts-l1640-techno-stabi-16x40-binoculars/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I look at the sun with Fujinon binoculars?', a: 'Never. It can blind you in a moment. Take care near sunset too, and do not leave binoculars where a child could use them that way.' },
+      { q: 'Do you sell Fujinon cine lenses?', a: 'Yes. The [MK18-55mm](/shop/video/fujinon-mk18-55mm-t2-9/) is for Sony E-mount cameras. The [Fujinon Cabrio 14-35mm](/shop/video/fujinon-zk14-35mm-t2-9-cabrio-lens-pl-mount/) and [Premista 28-100mm](/shop/video/fujinon-premista-28-100mm-t2-9-large-format-cine-lens-in-pl-mount/) have PL mounts.' },
+      { q: 'Can I use them with glasses?', a: 'Most people can. Fold or twist the eyecups down so your glasses sit close, then set the focus for your own eyes.' },
+      { q: 'Do Fujinon binoculars Australia-wide ship free?', a: 'Yes. Every pair we list costs more than $500 AUD, so delivery is free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  headrush: {
+    title: 'HeadRush Pedalboard, Core & FRFR Range',
+    description: 'Compare the HeadRush Pedalboard with Prime, Core, Gigboard and Flex Prime, plus FRFR speakers and a looper. AUD inc. GST, Australian stock.',
+    h1: 'HeadRush Pedalboard and Speaker Range',
+    intro: 'A HeadRush pedalboard puts amps, cabinets and effects in one floor unit with a touchscreen. We stock the full-size and compact units, and speakers to match.',
+    sections: [
+      {
+        heading: 'Which HeadRush pedalboard should you choose?',
+        paragraphs: [
+          'Count the footswitches you need on stage. If you change sounds many times in a song, a large unit gives you more to step on. If you play at home or travel by train, a compact unit is enough. If you also sing, look for a model that can process a voice, so you carry one less box.',
+          'The [Pedalboard](/shop/amps-effects/headrush-pedalboard-guitar-effects-processor/) and the [Prime](/shop/amps-effects/headrush-prime-guitar-fx-amp-modeller-vocal-processor/) are the large units. The [HeadRush Core](/shop/amps-effects/headrush-core-multi-effects-amp-modeller/) and [Gigboard](/shop/amps-effects/headrush-gigboard-guitar-effects-processor/) are smaller. The [HeadRush Flex Prime](/shop/amps-effects/headrush-flex-prime-compact-multifx-w-touchscreen/) is the most compact.',
+        ],
+      },
+      {
+        heading: 'Why use an FRFR speaker?',
+        paragraphs: [
+          'FRFR means full range, flat response. It adds very little sound of its own, so you hear the amp and cabinet you picked on the screen. A normal guitar amp adds its own colour on top, which can sound muddy. An FRFR speaker also works for vocals and backing tracks, so it can do two jobs at a gig.',
+          'In HeadRush FRFR speakers, compare the [FRFR-108 MKII](/shop/amps-effects/headrush-frfr-108-mkii-8in-speaker/) with the [FRFR-112 MKII](/shop/amps-effects/headrush-frfr-112-mkii-12in-speaker/), a HeadRush 12 inch speaker with more low end.',
+        ],
+      },
+      {
+        heading: 'How do you get a good sound quickly?',
+        paragraphs: [
+          'Start with one amp, one cabinet and a little reverb. Set the volume near the level you will play at, because tone changes as it gets louder. Add other effects one at a time. Save three sounds first: clean, rhythm and lead. Update the unit at home, never on the day of a show.',
+          'HeadRush guitar effects can also go straight to headphones or a PA. For quiet practice, the [HeadRush FRFR-GO](/shop/amps-effects/headrush-frfrgo-portable-30w-rechargeable-full-range-speaker/) is a small speaker that runs on a battery.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use a HeadRush pedalboard with my guitar amp?', a: 'Yes. Plug it in to the effects return if your amp has one, and turn off the cabinet sound in the menu.' },
+      { q: 'Do you sell a looper?', a: 'Yes. The [Sheeran Looper +](/shop/amps-effects/headrush-sheeran-looper-plus-by-headrush/) records two tracks, so you can build a song on your own.' },
+      { q: 'Do HeadRush effects work for bass?', a: 'Yes. You can use many of the sounds with a bass. Choose a larger HeadRush FRFR cabinet, because low notes need more air.' },
+      { q: 'Can you help me choose between two units?', a: 'Yes. [Tell us](/contact/) what you play and where, and we will suggest one.' },
+    ],
+  },
+
+  'monster-oil': {
+    title: 'Monster Oil Trumpet Valve Oil & Grease',
+    description: 'Pick a Monster Oil trumpet valve oil by feel: Original, Smoother, Faster or plant-based, plus rotor oils and slide grease. AUD inc. GST, local stock.',
+    h1: 'Monster Oil Trumpet Valve Oil and Rotor Oil',
+    intro: 'Monster Oil trumpet valve oil is made by brass players for brass players. The range also covers rotors, linkages and tuning slides.',
+    sections: [
+      {
+        heading: 'Which trumpet valve oil should you choose?',
+        paragraphs: [
+          'Choose by the age and fit of your valves. New valves are tight, so they need a thin oil. Older valves have more space around them, so a thicker oil fills the gap and stops air leaking. If you have no idea, begin with the standard one. Oil will not fix a dented valve, so see a repairer.',
+          'Begin with the [Original](/shop/brass-woodwind/monster-oil-original-valve-oil/). The [Faster](/shop/brass-woodwind/monster-oil-faster-valve-oil/) Monster valve oil is for new, tight valves, and the [Smoother](/shop/brass-woodwind/monster-oil-smoother-valve-oil/) is another option to try.',
+        ],
+      },
+      {
+        heading: 'What do French horns and other rotor horns need?',
+        paragraphs: [
+          'Rotor valves turn instead of moving up and down, so they use different oils in different places. A thin oil goes on the rotor itself. A thicker oil goes on the bearings and the moving links. Use one small drop at each point. Too much oil collects dirt and can drip on to your clothes.',
+          'For valve oil French horn players can use, look at the [light rotor oil](/shop/brass-woodwind/monster-oil-light-rotor-oil/) and the [heavy rotor oil](/shop/brass-woodwind/monster-oil-heavy-rotor-oil/). The [bearing and linkage oil](/shop/brass-woodwind/monster-oil-bearing-linkage-oil/) is for the outside parts.',
+        ],
+      },
+      {
+        heading: 'How often should you oil your valves?',
+        paragraphs: [
+          'Oil them each day you play, before you start. Unscrew one valve at a time, lift it halfway, add a few drops and turn it back until it clicks. Wipe off old oil every week or two. Give the whole horn a wash in lukewarm water about once a month. This keeps the valves quick and the horn healthy.',
+          'Tuning slides need grease, not oil. The [slide grease](/shop/brass-woodwind/monster-oil-tuning-slide-grease/) is thick, so the slides stay where you put them. Note that a trombone hand slide needs its own product. Grease there makes each trombone slide position slow to reach.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a plant-based trumpet valve oil?', a: 'Yes. The [Eco Pro light oil](/shop/brass-woodwind/monster-oil-eco-pro-plant-based-light-viscosity-valve-oil-single-bottle/) is made from plants, and there is an [Eco Pro rotor oil](/shop/brass-woodwind/monster-oil-eco-pro-plant-based-heavy-rotor-oil-single-bottle/) as well.' },
+      { q: 'Can I use it as euphonium valve oil?', a: 'Yes. The maker lists the valve oils for trumpet, tuba, French horn, trombone and euphonium.' },
+      { q: 'Can I mix two different oils?', a: 'It is better not to. Wipe the valve and the inside of the casing clean first, then change to the new oil.' },
+      { q: 'What does delivery cost on one bottle?', a: 'Small orders have a delivery charge. See [shipping](/shipping/), and think about ordering a few bottles at once.' },
+    ],
+  },
+
+  stylophone: {
+    title: 'Stylophone Australia: Synths & Theremin',
+    description: 'Shop Stylophone Australia stock: the S-1, Bowie edition, Beat drum machine, Gen X-2, Theremin and CPM modules. AUD inc. GST, local warranty.',
+    h1: 'Stylophone Australia: Pocket Synths and More',
+    intro: 'Our Stylophone Australia range covers the original pocket synth and the newer models. You play most of them by touching a metal strip with a small pen.',
+    sections: [
+      {
+        heading: 'Which model in our Stylophone Australia range is best to start with?',
+        paragraphs: [
+          'The original is the best first buy. It is small, cheap and makes a sound within seconds, so it suits children and adults. If you like beats more than tunes, choose the drum machine. If you already own music gear and want to connect it, choose a model with input and output sockets for other synths.',
+          'The [S-1](/shop/keys-synths/stylophone-s-1-the-original-pocket-synthesizer/) is the classic pocket synthesizer. The [Beat](/shop/keys-synths/stylophone-beat-pocket-sized-drum-machine/) makes drums and bass lines. The [Stylophone Gen X-2](/shop/keys-synths/stylophone-gen-x-2-portable-analog-synthesizer/) connects to other gear.',
+        ],
+      },
+      {
+        heading: 'What is the Stylophone Theremin?',
+        paragraphs: [
+          'A theremin is played by moving your hand near an aerial, without touching it. It makes the wobbly sound you hear in old space films. This one is small and also responds to touch, so it is easier for beginners than a full-size model. Play it away from other people and metal objects, as they can change the note.',
+          'See the [Stylophone Theremin](/shop/keys-synths/stylophone-theremin-portable-touch-sensitive-synthesizer/). If you want keys and tape-style looks, there is the [Stylosette](/shop/keys-synths/stylophone-stylosette-touch-keyboard-x-cassette/).',
+        ],
+      },
+      {
+        heading: 'Who are the CPM models for?',
+        paragraphs: [
+          'They are for people who already enjoy synths. They cost more and have many knobs, but no pen or tune strip like the original. One makes long, slow drones and the other shapes the sound of whatever you plug in to it. They work well in a small studio with other modules, pedals or a drum machine.',
+          'In the Stylophone CPM line, the [Stylophone DS-2](/shop/keys-synths/stylophone-cpm-ds-2-analogue-drone-synthesizer/) is the drone synth and the [DF-8](/shop/amps-effects/stylophone-cpm-df-8-analog-dynamic-multi-filter/) is the filter.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Bowie Stylophone?', a: 'Yes. The [Bowie edition](/shop/keys-synths/stylophone-bowie-the-original-pocket-synthesizer-limited-edition/) is a white version of the original, made for fans and collectors.' },
+      { q: 'Can I buy one with a Stylophone case?', a: 'Yes. The [S-1 with case](/shop/keys-synths/stylophone-s-1-the-original-pocket-synthesizer-including-carry-case/) and the [Beat with case](/shop/keys-synths/stylophone-beat-pocket-sized-drum-machine-including-carry-case/) each come with a carry case.' },
+      { q: 'Does Stylophone Australia stock include batteries?', a: 'Check the product page, and buy a spare set for a gift. Keep small batteries away from young children.' },
+      { q: 'Is the Stylophone Beat Australia stock ready to ship?', a: 'It is listed as in stock, and we ship to every state and territory. See [shipping](/shipping/) for small order costs.' },
+    ],
+  },
+
+  tiffen: {
+    title: 'Tiffen Filters: Black Pro-Mist & ND',
+    description: 'Compare Tiffen filters for photo and film: Black Pro-Mist, Glimmerglass, fixed ND and variable ND, round or 4 x 5.65. AUD inc. GST, local stock.',
+    h1: 'Tiffen Filters for Photo and Film',
+    intro: 'Tiffen filters go in front of your lens to soften the picture or cut the light. We stock round screw-in filters and 4 x 5.65 inch glass for a matte box.',
+    sections: [
+      {
+        heading: 'Which Tiffen filters do you need?',
+        paragraphs: [
+          'Decide what you want to change. If the light is too strong, choose an ND filter, which works like sunglasses for the lens. If the picture looks too sharp and digital, choose a diffusion filter, which softens it and makes lights glow. Then choose the shape. Round filters screw on to the lens, while square ones need a matte box.',
+          'For stills, the [Tiffen Black Pro-Mist 1/8 in 77mm](/shop/photography/tiffen-77mm-black-pro-mist-1-8-filter/) is a gentle start. For bright days, the [82mm variable ND](/shop/photography/tiffen-82mm-variable-neutral-density-filter/) covers a range of light levels.',
+        ],
+      },
+      {
+        heading: 'How strong should a Black Pro-Mist filter be?',
+        paragraphs: [
+          'Start weak. A 1/8 is so gentle that many people only notice nicer skin and a soft glow around lamps. A 1/2 is easy to see, and a 1 or 2 is a strong, dreamy look. You cannot remove the effect later, so test it first. Wide lenses show less of the effect than long lenses do.',
+          'For a matte box, the Tiffen Black Pro-Mist filter comes in [1/2](/shop/photography/tiffen-4-x-5-65in-black-pro-mist-1-2-filter/) and in full strength as [Black Pro-Mist 1](/shop/photography/tiffen-4-x-5-65in-black-pro-mist-1-filter/). The [Glimmerglass 1/8](/shop/photography/tiffen-4-x-5-65in-glimmerglass-1-8-filter/) is another way to soften a face.',
+        ],
+      },
+      {
+        heading: 'Should you buy a fixed or a variable ND?',
+        paragraphs: [
+          'A variable ND is quick, because you turn a ring until the light is right. It suits travel and solo video work. At the strongest settings it can show a dark cross in the corners. A fixed ND has one strength and gives a cleaner result. Film crews often use a set of fixed filters in a matte box.',
+          'An ND filter 77mm wide fits many zoom lenses, such as the [77mm ND 0.3](/shop/photography/tiffen-77mm-neutral-density-0-3-filter/). For film work, see the [Natural ND 0.3](/shop/photography/tiffen-4-x-5-65in-natural-nd-0-3-filter/) and the [Natural IRND 0.6](/shop/photography/tiffen-4-x-5-65in-water-white-natural-irnd-0-6-filter-2-stop/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do I find my filter size?', a: 'Look for the ø sign and a number on the front of the lens or inside the lens cap. A 77mm lens needs a 77mm filter.' },
+      { q: 'What does ND 0.3 mean?', a: 'It cuts one stop of light, which is half the light. ND 0.6 cuts two stops. Each extra 0.3 halves the light again.' },
+      { q: 'How do I clean Tiffen filters?', a: 'Blow off the dust first, then wipe gently with a clean lens cloth. Rubbing grit across the glass will scratch it.' },
+      { q: 'Can you help me match camera lenses and filters?', a: 'Yes. [Send us](/contact/) the lens name and thread size, and we will check which ND filter camera and lens can use together.' },
+    ],
+  },
+
+  'v-gear': {
+    title: 'V-Gear V Mount Battery & NP-F Range',
+    description: 'Choose a V-Gear V mount battery in 130Wh or 190Wh, with chargers, a battery plate and NP-F packs for Sony gear. AUD inc. GST, Australian stock.',
+    h1: 'V-Gear V Mount Battery and Charger Range',
+    intro: 'A V-Gear V mount battery can run a camera, a light or a monitor for hours. We also stock NP-F packs, chargers and a battery plate.',
+    sections: [
+      {
+        heading: 'Which V mount battery size do you need?',
+        paragraphs: [
+          'Add up the watts of everything the battery will run. Then divide the watt hours by that number. A 130Wh pack runs a 40 watt rig for roughly three hours. In real use you get a little less, so carry a spare. A bigger pack lasts longer, but it adds weight to a shoulder rig or gimbal.',
+          'Compare the [130Wh VG-130S](/shop/video/v-gear-vg-130s-v-mount-14-8v-130wh-li-ion-rechargeable-battery/) with the [190Wh VG-190S](/shop/video/v-gear-vg-190s-v-mount-14-8v-190wh-li-ion-rechargeable-battery/). Both have a D-Tap socket to power small extras.',
+        ],
+      },
+      {
+        heading: 'Which charger should you buy?',
+        paragraphs: [
+          'Match the charger to the number of batteries you use in a day. A small travel charger is light, but it fills one pack at a time. A two or four bay charger lets a crew charge overnight and start full. Charge on a hard surface, in a dry place, and never leave a damaged battery on charge.',
+          'For travel, see the [D-Tap charger](/shop/video/v-gear-vg-t1d-d-tap-travel-charger-for-li-ion-v-gear-v-mount-camera-batteries/). For a crew, compare the [dual charger](/shop/video/v-gear-vg-2ks-portable-li-ion-v-mount-dual-battery-charger/) with the [quad charger](/shop/video/v-gear-vg-4ks-portable-li-ion-v-mount-quad-battery-charger/).',
+        ],
+      },
+      {
+        heading: 'When is an NP-F battery the better choice?',
+        paragraphs: [
+          'NP-F packs are small and cheap, so they suit on-camera lights, monitors and wireless units. They do not have the power for a cinema camera or a large light. Choose a small pack for less weight or a large pack for longer life. Many crews carry both types and save the big batteries for the camera.',
+          'The [NP-F570](/shop/video/v-gear-np-f570-lithium-ion-battery-pack-7-2v-3500mah/) is the lightest. The [NP-F750](/shop/video/v-gear-np-f750-lithium-ion-battery-pack-7-2v-5200mah/) and [NP-F970](/shop/video/v-gear-np-f970-lithium-ion-battery-pack-7-2v-8800mah/) last longer. The [CHG970](/shop/video/v-gear-vg-chg970-single-channel-pro-smart-charger-for-sony-np-f-l-series-batteri/) charges them.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I fly with a V mount battery?', a: 'A 130Wh pack usually needs approval from the airline first. A 190Wh pack is over the 160Wh limit for passengers, so leave it at home. Carry approved batteries in the cabin, with the contacts covered.' },
+      { q: 'Is a V lock battery the same thing?', a: 'Yes. V lock is another name for V mount. Gold mount is different and does not fit.' },
+      { q: 'Will it work as a Sony V mount battery or Canon V mount battery?', a: 'It works with a camera that has a V mount plate and takes 14.8V. Smaller cameras need a [V mount battery plate](/shop/video/v-gear-vg-ks-v-mount-battery-plate/) and the right cable.' },
+      { q: 'Should I buy a cheap V mount battery online?', a: 'Be careful. A poor battery can swell or catch fire. Buy V mount batteries with a local warranty, and stop using any pack that gets very hot.' },
+    ],
+  },
+
+  waldorf: {
+    title: 'Waldorf Synthesizers: Blofeld to Iridium',
+    description: 'Compare Waldorf synthesizers: Blofeld desktop and keyboard, Protein, M, Iridium, Streichfett and STVC strings. AUD inc. GST, Australian stock.',
+    h1: 'Waldorf Synthesizers and String Machines',
+    intro: 'Waldorf synthesizers come from Germany and are loved for bright, moving wavetable sounds. The range runs from small desktop boxes to large keyboards.',
+    sections: [
+      {
+        heading: 'Which Waldorf synthesizers are best to start with?',
+        paragraphs: [
+          'If you already own a keyboard, choose a desktop box, because it costs less and takes up little space. You play it from the keyboard over MIDI. If you have nothing yet, choose a model with keys. If you know you want strings above all, choose a string machine. Each does one job well.',
+          'The [Protein](/shop/keys-synths/waldorf-protein-synthesizer/) is a small eight-voice wavetable synthesizer. The [Waldorf Blofeld desktop](/shop/keys-synths/waldorf-blofeld-desktop-synth-black/) can make a much wider range of sounds.',
+        ],
+      },
+      {
+        heading: 'What is wavetable sound?',
+        paragraphs: [
+          'A wavetable is a row of small wave shapes. The synth moves through them as you hold a note, so the sound changes from soft to sharp, or from glassy to rough. This is why it feels alive. You control the movement with a knob, an envelope or the way you press a key. It is great for pads.',
+          'The [M](/shop/keys-synths/waldorf-m-wavetable-desktop-synth/) brings back the sound of the classic Microwave. The Waldorf Iridium goes further, as an [engine without keys](/shop/keys-synths/waldorf-iridium-core-synth-engine/) or with [49 keys](/shop/keys-synths/waldorf-iridium-synthesizer-49-key-synth-keyboard/).',
+        ],
+      },
+      {
+        heading: 'Do you want strings instead?',
+        paragraphs: [
+          'String machines from the 1970s have a soft, wide sound that fills the space behind a song. Modern versions keep that sound and add a second layer for bells, choirs or pianos. They are simple, with a few knobs and no deep menus. For a warm background in a band, one may be all you need.',
+          'The [Streichfett](/shop/keys-synths/waldorf-streichfett-string-synth/) is the small desktop version. The [STVC](/shop/keys-synths/waldorf-stvc-string-synthesizer-w-vocoder/) has keys and a vocoder, which lets you play chords with your voice.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does the Blofeld synth come with keys?', a: 'Yes, as a separate model. The keyboard comes in [black](/shop/keys-synths/waldorf-blofeld-keyboard-synth-black/) and [white](/shop/keys-synths/waldorf-blofeld-keyboard-synth-white/).' },
+      { q: 'Is the Waldorf Blofeld black version different from the white one?', a: 'The desktop is the same inside, and only the colour changes. Choose whichever suits your studio.' },
+      { q: 'Do Waldorf synthesisers have speakers?', a: 'No. Connect headphones, studio speakers or an audio interface. Turn the volume down first, because some sounds are very loud.' },
+      { q: 'Can I pay for Waldorf synthesizers over time?', a: 'Yes, on eligible orders. Our [financing](/financing/) page explains the options and terms.' },
+    ],
+  },
+
+  admira: {
+    title: 'Admira Guitars: Classical & Flamenco',
+    description: 'Compare Admira guitars made in Spain, from a half-size student model to solid-top classical and flamenco guitars. AUD inc. GST, Australian stock.',
+    h1: 'Admira Guitars: Classical and Flamenco',
+    intro: 'Admira guitars are nylon string instruments from Spain. We stock student models, solid-top step-up guitars, a flamenco guitar and one with a pickup.',
+    sections: [
+      {
+        heading: 'Which Admira guitars suit a beginner?',
+        paragraphs: [
+          'Get the size right first. A young child may need a half-size guitar, while most teenagers and adults need a full size. Nylon strings are soft on the fingers, so they suit new players. A teacher can check the size in a minute. A guitar that fits is easier to hold, and that makes practice more fun.',
+          'The [Infante](/shop/guitars-basses/admira-infante-1-2-size-nylon-string-guitar-natural-gloss-19448/) is a half-size starter classical guitar. In full size, compare the [Paloma](/shop/guitars-basses/admira-paloma-classical-spanish-guitar-19470/) with the [Rosario](/shop/guitars-basses/admira-rosario-classical-spanish-guitar-19475/).',
+        ],
+      },
+      {
+        heading: 'When should you step up to a solid top?',
+        paragraphs: [
+          'Step up when you play most days and want a richer sound. A solid top is one real sheet of wood on each side of the join, so it moves more freely than a layered top. Its sound also opens up with age. It needs a little more care, so keep it in its case and away from heaters.',
+          'The [Admira Malaga](/shop/guitars-basses/admira-malaga-nylon-string-classical-guitar-natural-gloss-19500/) has a solid cedar top and is a natural next step. The [A10](/shop/guitars-basses/admira-a10-nylon-sting-classical-guitar-natural-gloss-19540/) and [A15](/shop/guitars-basses/admira-a15-nylon-string-classical-guitar-natural-gloss-19550/) come from the Handcrafted line.',
+        ],
+      },
+      {
+        heading: 'How is a flamenco guitar different?',
+        paragraphs: [
+          'A flamenco guitar is made for fast, sharp rhythm. The sound is brighter and dies away sooner, and the strings often sit lower. The top has a guard, because players tap it with their fingers. A classical guitar sounds rounder and holds notes for longer. Choose by the music you play, not by looks.',
+          'The [F4 Flamenco](/shop/guitars-basses/admira-f4-flamenco-nylon-string-classical-guitar-natural-gloss-19545/) has a solid spruce top. For the finest classical tone here, the [Admira A20](/shop/guitars-basses/admira-a20-nylon-string-classical-guitar-natural-gloss-19555/) uses all solid woods.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there an Admira guitar with a pickup?', a: 'Yes. The [Malaga-ECTF](/shop/guitars-basses/admira-malaga-ectf-thinline-classical-guitar-w-cutaway-fishman-pickup/) has a slim body, a cutaway and a Fishman pickup, so you can plug in.' },
+      { q: 'Can I put steel strings on Admira guitars?', a: 'No. Steel strings pull much harder and can bend the neck or lift the bridge. Use nylon strings only.' },
+      { q: 'Are Spanish guitars and classical guitars the same?', a: 'People often use both names for a nylon string classical guitar. The brand makes its student range in Spain.' },
+      { q: 'Do your classical guitars for sale come with a case?', a: 'Check the product page, because it differs by model. If you need one, [ask us](/contact/) which case fits.' },
+    ],
+  },
+
+  crdbag: {
+    title: 'CRDBAG Pouches, Bricks & Patches',
+    description: 'Shop CRDBAG storage for camera crews: Brick pouches, organiser pouches in three sizes, Fused Mini, buckles and patches. AUD inc. GST, local stock.',
+    h1: 'CRDBAG Pouches for Camera Crews',
+    intro: 'CRDBAG makes tough pouches that keep small camera gear in order. They suit camera assistants, sound crews and anyone who is tired of digging for a cable.',
+    sections: [
+      {
+        heading: 'Which CRDBAG pouch should you choose?',
+        paragraphs: [
+          'Think about what you lose most often. For cables and batteries, a see-through pouch saves time, because you can spot the right item without opening it. For tape, pens and tools, a tough nylon pouch is better. Measure the case or backpack it will go in, then choose the size that fills the space without bulging.',
+          'The nylon organiser pouch comes in [small](/shop/cases-bags/crdbag-organiser-pouch-small/), [medium](/shop/cases-bags/crdbag-organizer-pouch-medium/) and [large](/shop/cases-bags/crdbag-organiser-pouch-large/). The large camera pouch measures 33 x 20cm.',
+        ],
+      },
+      {
+        heading: 'What is a CRDBAG Brick?',
+        paragraphs: [
+          'It is a block-shaped pouch that is partly see-through. You can change the inside to suit what you carry, and it fits neatly in most hard cases. Using several of the same shape makes a case quick to pack and easy to check. Give each one a job, such as audio, power or lenses, and add a label.',
+          'Choose the [Full Brick](/shop/cases-bags/crdbag-full-brick-organiser-pouch/) for a full set of cables, or the [Half Brick](/shop/cases-bags/crdbag-half-brick-organiser-pouch/) for smaller parts. If you need a camera pouch for backpack use, the Half Brick takes up less room.',
+        ],
+      },
+      {
+        heading: 'How do you attach pouches to a bag?',
+        paragraphs: [
+          'Look for rows of flat webbing on your bag. This is called MOLLE, and many pouches and buckles clip to it. Hook-and-loop strips are another way. Give the pouch a good pull before you trust it with anything costly. Keep heavy items low and close to your body, so the bag does not swing.',
+          'The [Fused Mini](/shop/video/crdbag-fused-mini/) fixes to MOLLE or hook-and-loop and holds memory cards and small cables. The [Maglock buckles](/shop/video/crdbag-maglock-buckles-black-2-pack/) hold loads of up to 10kg.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What are the patches for?', a: 'They label your pouches. The [18-pack](/shop/video/crdbag-misc-01-embroidery-patches-18-pack/) has 12 words and 6 colours, and there is a [cable set](/shop/cables-connectors/crdbag-cable-patch-3-pack/) too.' },
+      { q: 'Is there a CRDBAG alternative?', a: 'Yes. We stock organisers from other brands as well. [Tell us](/contact/) your bag and budget, and we will suggest a camera accessory pouch.' },
+      { q: 'Are CRDBAG pouches waterproof?', a: 'Do not rely on them in heavy rain. Put them inside a waterproof case if you will be working near water.' },
+      { q: 'Can I return a pouch if it is the wrong size?', a: 'Check the size on the product page first, then see our [returns](/returns/) page for the rules.' },
+    ],
+  },
+
+  elinchrom: {
+    title: 'Elinchrom Flash Kits, Umbrellas & Grids',
+    description: 'Compare Elinchrom flash gear: the battery ONE, ELC 500 and D-Lite RX 4 kit, plus umbrellas, grids and a case. AUD inc. GST, Australian stock.',
+    h1: 'Elinchrom Flash and Light Shapers',
+    intro: 'Elinchrom is a Swiss maker of flash lighting. We stock a battery flash for location work, studio lights, and the umbrellas and grids that shape them.',
+    sections: [
+      {
+        heading: 'Which Elinchrom flash should you choose?',
+        paragraphs: [
+          'Decide where you shoot. For weddings and portraits outdoors, a battery flash is light and needs no power point. For a home studio, a mains kit with softboxes gives you two lights at once. For fast action and paid studio work, choose a stronger light that recycles quickly, so you never miss a frame while you wait.',
+          'The [Elinchrom ONE](/shop/photography/elinchrom-one-off-camera-flash-kit/) weighs 1.5kg and has its own battery. The [Elinchrom D-Lite RX 4 kit](/shop/lighting-studio/elinchrom-d-lite-rx-4-4-softbox-to-go-kit/) has two heads and softboxes. The [Elinchrom ELC 500](/shop/photography/elinchrom-elc-500-ttl-studio-monolight/) is the stronger studio light.',
+        ],
+      },
+      {
+        heading: 'Should you use an umbrella or a softbox?',
+        paragraphs: [
+          'An umbrella opens in seconds and spreads light widely, so it suits groups and small rooms. A softbox gives you more control and keeps light off the background. White cloth looks soft and gentle. Silver looks brighter and crisper. A deep shape brings the light to the centre, which looks lovely on faces.',
+          'For an Elinchrom umbrella, compare the [deep white 105cm](/shop/lighting-studio/elinchrom-deep-white-umbrella-105cm/) with the [deep silver 125cm](/shop/lighting-studio/elinchrom-deep-silver-umbrella-125cm/). Clamp the stand and add a sandbag, because an umbrella catches the wind.',
+        ],
+      },
+      {
+        heading: 'What does a grid do?',
+        paragraphs: [
+          'A grid is a honeycomb that fits over the light and narrows the beam. Use it to light hair, a face or one spot on the wall without spilling light everywhere. A small angle gives a tight circle, and a larger angle gives a wider one. Take a test shot before the model arrives.',
+          'The [Elinchrom grid kit](/shop/lighting-studio/elinchrom-21cm-grid-kit/) has 12, 20 and 30 degree grids. If your Elinchrom Deep Octa is worn, we list a [reflective cloth](/shop/lighting-studio/elinchrom-reflective-cloth-deep-octa-100cm/) for the 100cm size.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I buy two Elinchrom ONE lights together?', a: 'Yes. The [dual kit](/shop/photography/elinchrom-one-off-camera-flash-dual-kit/) has two, and the [ONE case](/shop/cases-bags/elinchrom-one-case/) keeps one safe on the road.' },
+      { q: 'Will it work with my camera?', a: 'You need a trigger made for your camera brand to get automatic exposure. Check which one is in the box, or [ask us](/contact/).' },
+      { q: 'Is Elinchrom studio flash safe to use at home?', a: 'Yes, with care. Let a bulb cool before you touch it, keep leads out of the way and never look into the flash.' },
+      { q: 'Can I fly with a battery flash?', a: 'Usually yes, as cabin baggage. Check the watt hours on the battery against your airline’s limits before you travel.' },
+    ],
+  },
+
+  ev: {
+    title: 'Electro-Voice Speakers: EVOLVE & EVERSE',
+    description: 'Compare Electro-Voice speakers for bands, DJs and events: EVOLVE 30M, 50, 70 and 90 columns and the battery EVERSE 8. AUD inc. GST, local stock.',
+    h1: 'Electro-Voice Speakers: Columns and Portable PA',
+    intro: 'Electro-Voice speakers, or EV for short, are a common sight at gigs and events. We stock the EVOLVE column systems and the battery-powered EVERSE 8.',
+    sections: [
+      {
+        heading: 'Which Electro-Voice speakers suit your gig?',
+        paragraphs: [
+          'Think about the crowd and the trip. For a busker, a class or a wedding ceremony, a small battery speaker is quick to carry and needs no power point. For a band or DJ in a hall, a column with a subwoofer gives fuller sound. For big rooms, choose a larger column, and get help to lift it.',
+          'The [EVERSE 8](/shop/dj-live-sound/ev-electrovoice-ev-everse8-8in-portable-powered-speaker-black/) runs on a battery and also comes in [white](/shop/dj-live-sound/ev-electrovoice-ev-everse8-8in-portable-powered-speaker-white/). The [EVOLVE 30M](/shop/dj-live-sound/ev-electrovoice-ev-evolve-30m-portable-column-speaker-system/) is the smallest column.',
+        ],
+      },
+      {
+        heading: 'Why choose a column speaker?',
+        paragraphs: [
+          'A column is slim, so it looks tidy and does not block the view. It spreads sound evenly from side to side, so people at the edges hear well. The subwoofer sits on the floor and works as the stand. Set-up takes a few minutes. For very loud outdoor shows, normal speakers and extra subs may suit you better.',
+          'EV column speakers go up in size and power. The [EVOLVE 70](/shop/dj-live-sound/ev-electrovoice-ev-evolve-70-portable-column-system-black/) and [EVOLVE 90](/shop/dj-live-sound/ev-electrovoice-ev-evolve-90-portable-column-system-black/) are the large systems for halls and bigger crowds.',
+        ],
+      },
+      {
+        heading: 'What does the M in the name mean?',
+        paragraphs: [
+          'Models with an M have a mixer inside. You can plug in microphones, a guitar and a phone, then change the levels and effects from an app. That is a big help for solo acts and duos. If you already own a good mixer, you can save money with the simpler model.',
+          'Compare the [EVOLVE 50](/shop/dj-live-sound/ev-electrovoice-ev-evolve-50-portable-column-speaker-system-w-pole-carry-bag/) with the [EVOLVE 50M](/shop/dj-live-sound/ev-electrovoice-ev-evolve-50m-portable-column-pa-system/). Each EV 50 column speaker works as a portable column PA system for a small band.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is one EV portable PA system enough?', a: 'One column is fine for a small room, a solo act or speeches. Use two for stereo music or a wide room.' },
+      { q: 'Do Electro-Voice speakers need a separate amplifier?', a: 'No. Every Electro Voice column speaker here has the amplifier inside. Plug in the power, connect your sound and turn the volume up slowly.' },
+      { q: 'Can I leave a column PA speaker system outside?', a: 'Not in the rain. Put it on firm, level ground, keep it dry and take it down in strong wind.' },
+      { q: 'Do you deliver Electro-Voice speakers for free?', a: 'Yes. Every model here costs more than $500 AUD, so delivery is free within Australia. See [shipping](/shipping/).' },
+    ],
+  },
+
+  'gravity-stands': {
+    title: 'Gravity Stands for Keys, Monitors & Laptops',
+    description: 'Shop Gravity Stands for keyboards, studio monitors and laptops, with X-frame, table and 4-tier options. AUD inc. GST, Australian stock.',
+    h1: 'Gravity Stands for Keyboards and Studio Monitors',
+    intro: 'Gravity Stands hold keyboards, speakers and laptops safely on stage and in the studio. The range is strong, simple to set up and quick to pack away.',
+    sections: [
+      {
+        heading: 'Which Gravity Stands suit your keyboard?',
+        paragraphs: [
+          'Weigh the keyboard first, then check the limit of the stand. An X-shaped stand is light, folds flat and suits most stage keyboards. A double X is steadier for longer or heavier models. A table-style stand gives your knees more room and wobbles the least, so it is the best choice for a heavy stage piano.',
+          'The [KSX1](/shop/keys-synths/gravity-ksx1-single-keyboard-stand-x-frame-w-varifoot/) holds up to 55kg, and the [KSX2](/shop/keys-synths/gravity-ksx2-double-braced-keyboard-stand-x-frame-w-varifoot/) holds up to 65kg. The [table-style Gravity keyboard stand](/shop/keys-synths/gravity-ksts01b-height-adjustable-keyboard-stand-table-w-varifoot/) is for heavier gear.',
+        ],
+      },
+      {
+        heading: 'How should you place studio monitors?',
+        paragraphs: [
+          'Put each speaker at the height of your ears and the same distance from your head as the other one. Keep them away from the wall if you can. A stand lifts the speaker off the desk, so the desk shakes less and the bass sounds clearer. Small changes matter, so move them a little and listen again.',
+          'On a desk, compare the [SP3102](/shop/music-audio/gravity-sp3102-table-top-adjustable-studio-monitor-stand-single/) with the [clamp model](/shop/music-audio/gravity-gsp3102tm-adjustable-monitor-stand-w-table-clamp-single/). The [SP3202](/shop/music-audio/gravity-sp3202-height-adjustable-studio-monitor-speaker-stand-single/) is a Gravity studio monitor stand for the floor.',
+        ],
+      },
+      {
+        heading: 'Can one stand hold several keyboards?',
+        paragraphs: [
+          'Yes. You can add a second tier to a normal stand, or buy a stand made for many levels. Put the heaviest keyboard at the bottom and tie the cables to the frame. Leave enough space between levels to reach the knobs. Check the limit for each level, not just the total for the stand.',
+          'The [KSX2T](/shop/keys-synths/gravity-ksx2t-tilting-tier-for-gravity-gksx-keyboard-stands/) adds a second level to KSX keyboard stands. The [4 tier keyboard stand](/shop/keys-synths/gravity-gksmks01b-4-tier-keyboard-stand/) suits a full synth setup.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Gravity speaker stands sold as a pair?', a: 'The studio monitor stands here are sold one at a time, so order two for a stereo pair.' },
+      { q: 'Is there a Gravity laptop stand?', a: 'Yes. The [LTST 01](/shop/music-audio/gravity-gltst01-laptop-stand-w-adjustable-hold/) adjusts to hold a laptop on stage or in the studio.' },
+      { q: 'Will a studio monitor stand desk clamp damage the surface?', a: 'Use the pads, and do the clamp up firmly but not too tight. Check that your desk is thick enough for the clamp.' },
+      { q: 'Why do Gravity Stands wobble on some floors?', a: 'The floor may be uneven. Turn the adjustable foot until every leg touches the ground, then tighten all the locks.' },
+    ],
+  },
+
+  hdfury: {
+    title: 'HDFury HDMI Fixers, eARC & Matrix Boxes',
+    description: 'Compare HDFury boxes for home theatre: Arcana 2 eARC, VRRooM, Diva, Vertex2, Integral 2, X4 and Dr. HDMI. AUD inc. GST, Australian stock.',
+    h1: 'HDFury HDMI Boxes for Home Theatre',
+    intro: 'HDFury makes small boxes that solve HDMI problems. They help when a TV, projector, soundbar and player do not agree on picture or sound.',
+    sections: [
+      {
+        heading: 'Which HDFury box do you need?',
+        paragraphs: [
+          'Write down the problem before you shop. If there is no picture or it drops out, a small EDID box may fix it. If the TV will not pass full sound to your amplifier, you need an eARC adapter. If you have many players and two screens, you need a matrix. Buy for the problem, not the feature list.',
+          'For picture faults, see the [Dr. HDMI 4K](/shop/audio-visual/hdfury-dr-hdmi-4k-18gbps-edid-manager/) or the [HDFury Dr HDMI 8K](/shop/audio-visual/hdfury-dr-hdmi-8k-2-1-edid-manager/). For sound, see the [HDFury Arcana 2](/shop/audio-visual/hdfury-8k-arcana-2-earc-adapter/).',
+        ],
+      },
+      {
+        heading: 'What is EDID and why does it matter?',
+        paragraphs: [
+          'EDID is a short note that a screen sends to a player. It says which picture sizes and sound types the screen can use. If the note is wrong or gets lost, you may see a black screen, the wrong colours or plain stereo. An EDID box sends a correct note each time, so the player knows what to do.',
+          'The [HDFury Integral 2](/shop/audio-visual/hdfury-integral-2-4k60-4-4-4-600mhz-18gbps-hdmi2-0b-smart-converter/) adds EDID and HDR control to a 4K system. The [HDFury Vertex2](/shop/audio-visual/hdfury-vertex2-4k-uhd-hdr-splitter-switcher-and-scaler/) can also split, switch and scale.',
+        ],
+      },
+      {
+        heading: 'Do you need a 40Gbps model?',
+        paragraphs: [
+          'You need one if you play games in 4K at 120 frames a second, or own a new console and a TV that supports it. For films and most streaming, an 18Gbps box is enough, because those play at lower frame rates. Every part in the chain must support the speed, and that includes each cable.',
+          'The [HDFury VRRooM](/shop/audio-visual/hdfury-8k-vrroom-40gbps/) is the 40Gbps switcher. For 18Gbps systems with two screens, the [HDFury Diva](/shop/audio-visual/hdfury-4k-diva-18gbps/) is a 4x2 matrix.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I connect a new player to an old projector?', a: 'Often, yes. The [X4](/shop/audio-visual/hdfury-x4-hdmi-to-rgb-yuv-dvi-hdmi-converter-with-scaler-firmware/) changes HDMI to older RGB, YUV or DVI signals.' },
+      { q: 'Is HDFury hard to set up?', a: 'Simple boxes use a switch or two. The larger ones have many settings, so allow an evening and change one thing at a time.' },
+      { q: 'What is the difference between Vertex and Vertex2?', a: 'The Vertex2 is the later model with better processing. Compare both pages before you pick, and match the version to your sound system.' },
+      { q: 'Do you give advice on HDFury Australia-wide?', a: 'Yes. [Send us](/contact/) a list of your TV, amplifier and players, and tell us what goes wrong.' },
+    ],
+  },
+
+  'hughes-and-kettner': {
+    title: 'Hughes and Kettner Guitar Amps & Red Box',
+    description: 'Shop Hughes and Kettner guitar amps: GrandMeister 40 Deluxe, Black Spirit 200 Floor and AmpMan, plus Red Box 5. AUD inc. GST, Australian stock.',
+    h1: 'Hughes and Kettner Guitar Amps',
+    intro: 'Hughes and Kettner is a German brand known for guitar amps with a blue glow. We stock a tube head, two floor amps, a small cabinet and useful extras.',
+    sections: [
+      {
+        heading: 'Which Hughes and Kettner amp suits you?',
+        paragraphs: [
+          'Decide how much you want to carry. A tube head and cabinet give you the classic feel, but they are heavy. A floor amp fits in a backpack and still drives a cabinet. If you change sounds many times in a set, choose one that stores presets. If you use only two sounds, a simple amp is enough.',
+          'The [GrandMeister 40 Deluxe](/shop/amps-effects/hughes-and-kettner-grandmeister-40-deluxe-guitar-amp-head/) is an all-tube head that saves your settings. The [Black Spirit 200 Floor](/shop/amps-effects/hughes-and-kettner-black-spirit-200-floor-effects-amplifier-unit/) puts an amp and effects in one floor unit.',
+        ],
+      },
+      {
+        heading: 'Can a pedal-size amp be loud enough?',
+        paragraphs: [
+          'Yes, for most practice rooms and small gigs. A 50 watt power amp in a pedal can drive a normal guitar cabinet. For larger stages, the sound engineer will put you through the PA anyway. Check the ohms on your cabinet before you plug in, because the wrong match can damage the amp.',
+          'The [AmpMan Modern](/shop/amps-effects/hughes-and-kettner-ampman-modern-50w-power-amp-floor-unit/) is a Hughes & Kettner guitar amp with two channels and 50 watts. The [1x10 TubeMeister cabinet](/shop/amps-effects/hughes-and-kettner-tubemeister-1x10in-speaker-cabinet/) is a small Hughes and Kettner cab that suits it.',
+        ],
+      },
+      {
+        heading: 'What does the Red Box do?',
+        paragraphs: [
+          'It lets you send your amp to a mixer without a microphone. The box copies the sound of a guitar cabinet, so the crowd hears a natural tone. The sound is also the same each night. It is handy for recording at home too. A tube amp still needs a cabinet or a load connected.',
+          'The [Red Box 5](/shop/amps-effects/hughes-and-kettner-red-box-5-guitar-cabinet-emulator/) has switches for cabinet size and for a modern or vintage sound, so you can match it to your music.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I run a tube head without a speaker?', a: 'Not unless the maker says you can. A tube amp needs a cabinet or a load, or it can be damaged. Check the instructions first.' },
+      { q: 'What is the Hughes & Kettner FS-1?', a: 'The [FS-1](/shop/amps-effects/hughes-and-kettner-fs-1-foot-switch/) is a single foot switch with a light. It turns one function on and off, such as a channel or boost.' },
+      { q: 'Do you have covers and bags for Hughes & Kettner amplifiers?', a: 'Yes, for the Hughes & Kettner Black Spirit 200. We list a [bag for the head](/shop/amps-effects/hughes-and-kettner-soft-bag-for-black-spirit-200-amp-head/), a [combo cover](/shop/amps-effects/hughes-and-kettner-softcover-for-black-spirit-200-combo/) and a [rack kit](/shop/amps-effects/hughes-and-kettner-rm-bs-rack-mount-kit/).' },
+      { q: 'Is the Hughes & Kettner AmpMan covered by warranty?', a: 'Yes. Hughes and Kettner gear from us is genuine Australian stock with a local warranty. See [returns](/returns/) for faults.' },
+    ],
+  },
 };

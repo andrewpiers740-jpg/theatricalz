@@ -5336,6 +5336,243 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | tech 21 blonde | (none) | 20 | n/a |
 | tech 21 guitar | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 14 (Semrush Australia, approved 2026-12-29)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Wenger | wenger laptop bag | wenger music stand |
+| Wooden Camera | vintage wooden camera tripod | wooden camera |
+| Calibrite | calibrite colorchecker studio | calibrite colorchecker |
+| CineTreak | cinetreak mixer | hdmi to usb capture card |
+| dB Technologies | db technologies 15 speakers | db technologies |
+| Ecoflow | ecoflow alternator charger | ecoflow australia |
+| Fujinon | fujinon lens | fujinon binoculars |
+| Headrush | headrush guitar pedal | headrush pedalboard |
+| Monster Oil | ducati monster oil filter | trumpet valve oil |
+| Stylophone | drum stylophone | stylophone australia |
+| Tiffen | tiffen polarizer filter | tiffen filters |
+| V-Gear | (none) | v mount battery |
+| Waldorf | waldorf blofeld synthesizer | waldorf synthesizers |
+| Admira | guitar admira | admira guitars |
+| Elinchrom | elinchrom bag | elinchrom |
+| EV | sigenergy ev charger | electro voice speakers |
+| Gravity Stands | gravity stands speaker | gravity stands |
+| HDFury | hdfury dr hdmi | hdfury |
+| Hughes & Kettner | hughes & kettner amps | hughes and kettner |
+
+### `/brands/wenger/` Wenger (primary: wenger music stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| music stands | C | 480 | 12 |
+| conductor music stand | (none) | 20 | n/a |
+| buy music stand | T | 110 | 12 |
+| music stands for sale | T | 110 | 10 |
+| music stand for conductor | (none) | 40 | n/a |
+
+### `/brands/wooden-camera/` Wooden Camera (primary: wooden camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| wooden camera accessories | (none) | 20 | n/a |
+| wooden camera cage | (none) | 20 | n/a |
+| wooden camera baseplate | (none) | 20 | n/a |
+| wooden camera a box | (none) | 20 | n/a |
+| wooden camera monitor mount | (none) | 20 | n/a |
+| wooden camera australia | (none) | 20 | n/a |
+
+### `/brands/calibrite/` Calibrite (primary: calibrite colorchecker)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| monitor calibration tool | C | 170 | 17 |
+| colorimeter for monitor calibration | C | 90 | 20 |
+| monitor calibrator | C | 70 | 17 |
+| calibrite display pro | (none) | 20 | n/a |
+| calibrite passport | (none) | 20 | n/a |
+| calibrite display plus | (none) | 20 | n/a |
+
+### `/brands/cinetreak/` CineTreak (primary: hdmi to usb capture card)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cinetreak | (none) | 20 | n/a |
+| cinetreak ct-4 | (none) | 20 | n/a |
+| cinetreak touch-s | (none) | 20 | n/a |
+| hdmi to usb video capture card | IC | 170 | 16 |
+| video capture device | C | 170 | 18 |
+| usb 3.0 video capture card | (none) | 140 | n/a |
+| usb hdmi capture card | IC | 140 | 20 |
+
+### `/brands/db-technologies/` dB Technologies (primary: db technologies)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| db technologies opera | (none) | 20 | n/a |
+| db technologies lvx | (none) | 20 | n/a |
+| db technologies vio | (none) | 20 | n/a |
+| db technologies b hype | (none) | 20 | n/a |
+| db technologies dva k5 | (none) | 20 | n/a |
+| db technologies ig3t | (none) | 20 | n/a |
+| db technologies ig4t | (none) | 20 | n/a |
+
+### `/brands/ecoflow/` Ecoflow (primary: ecoflow australia)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ecoflow fridge | NT | 170 | 24 |
+| ecoflow battery pack | IT | 90 | 32 |
+| ecoflow batteries | IT | 70 | 32 |
+| ecoflow wave 3 battery | (none) | 50 | n/a |
+| ecoflow extra battery | (none) | 40 | n/a |
+| ecoflow delta 2 extra battery | (none) | 40 | n/a |
+| ecoflow glacier classic | (none) | 30 | n/a |
+| ecoflow power stations | IT | 90 | 25 |
+
+### `/brands/fujinon/` Fujinon (primary: fujinon binoculars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fujinon techno stabi binoculars | (none) | 30 | n/a |
+| image stabilised binoculars | C | 70 | 6 |
+| marine binoculars | C | 110 | 10 |
+| 10x42 binoculars | C | 210 | 8 |
+| fujinon cine lenses | (none) | 20 | n/a |
+| fujinon cabrio | (none) | 20 | n/a |
+| fujinon binoculars australia | C | 90 | 11 |
+
+### `/brands/headrush/` Headrush (primary: headrush pedalboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| headrush effects | N | 110 | 11 |
+| headrush guitar effects | NC | 70 | 16 |
+| headrush frfr | IC | 140 | 17 |
+| headrush flex | (none) | 40 | n/a |
+| headrush 12 inch speaker | (none) | 40 | n/a |
+| headrush frfr-go | (none) | 40 | n/a |
+| headrush frfr cabinet | (none) | 30 | n/a |
+
+### `/brands/monster-oil/` Monster Oil (primary: trumpet valve oil)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| monster oil | (none) | 20 | n/a |
+| monster valve oil | (none) | 20 | n/a |
+| valve oil french horn | (none) | 30 | n/a |
+| euphonium valve oil | (none) | 20 | n/a |
+| trombone slide position | (none) | 40 | n/a |
+
+### `/brands/stylophone/` Stylophone (primary: stylophone australia)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| stylophone theremin | IT | 140 | 11 |
+| stylophone beat australia | (none) | 30 | n/a |
+| stylophone gen x-2 | (none) | 30 | n/a |
+| stylophone case | (none) | 20 | n/a |
+| bowie stylophone | (none) | 20 | n/a |
+| stylophone cpm | (none) | 20 | n/a |
+| stylophone ds-2 | (none) | 20 | n/a |
+| pocket synthesizer | C | 90 | 17 |
+
+### `/brands/tiffen/` Tiffen (primary: tiffen filters)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tiffen black pro mist filter | N | 70 | 15 |
+| tiffen black pro mist 1/8 | (none) | 40 | n/a |
+| black pro mist 1 | C | 70 | 12 |
+| nd filter 77mm | T | 50 | 8 |
+| nd filter camera | (none) | 70 | n/a |
+| camera lenses and filters | C | 110 | 17 |
+| black pro mist filter | IC | 90 | 15 |
+
+### `/brands/v-gear/` V-Gear (primary: v mount battery)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| v lock battery | C | 140 | 6 |
+| v mount batteries | C | 90 | 8 |
+| v mount battery plate | (none) | 30 | n/a |
+| canon v mount battery | (none) | 30 | n/a |
+| sony v mount battery | (none) | 20 | n/a |
+| cheap v mount battery | (none) | 20 | n/a |
+
+### `/brands/waldorf/` Waldorf (primary: waldorf synthesizers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| waldorf blofeld | IC | 140 | 18 |
+| blofeld synth | C | 110 | 22 |
+| waldorf iridium | IC | 110 | 13 |
+| waldorf blofeld desktop | (none) | 30 | n/a |
+| waldorf synthesisers | (none) | 50 | n/a |
+| wavetable synthesizer | T | 70 | 24 |
+| waldorf blofeld black | (none) | 20 | n/a |
+
+### `/brands/admira/` Admira (primary: admira guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| admira guitar | T | 50 | 9 |
+| spanish guitars | C | 50 | 27 |
+| nylon string classical guitar | C | 110 | 9 |
+| classical guitars for sale | T | 140 | 12 |
+| admira malaga | (none) | 20 | n/a |
+| admira a20 | (none) | 20 | n/a |
+| starter classical guitar | C | 210 | 12 |
+
+### `/brands/crdbag/` CRDBAG (primary: crdbag)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| crdbag brick | (none) | 20 | n/a |
+| large camera pouch | C | 90 | 15 |
+| camera accessory pouch | (none) | 20 | n/a |
+| camera pouch for backpack | C | 90 | 14 |
+| crdbag alternative | (none) | 20 | n/a |
+
+### `/brands/elinchrom/` Elinchrom (primary: elinchrom)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| elinchrom one | (none) | 20 | n/a |
+| elinchrom elc 500 | (none) | 20 | n/a |
+| elinchrom d lite rx 4 | (none) | 20 | n/a |
+| elinchrom umbrella | (none) | 20 | n/a |
+| elinchrom studio flash | (none) | 20 | n/a |
+| elinchrom grid | (none) | 20 | n/a |
+| elinchrom deep octa | (none) | 20 | n/a |
+
+### `/brands/ev/` EV (primary: electro voice speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ev column speakers | (none) | 20 | n/a |
+| ev portable pa system | (none) | 20 | n/a |
+| ev 50 column speaker | (none) | 20 | n/a |
+| portable column pa system | C | 140 | 9 |
+| column pa speaker system | (none) | 30 | n/a |
+| electro voice column speaker | (none) | 20 | n/a |
+
+### `/brands/gravity-stands/` Gravity Stands (primary: gravity stands)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| gravity speaker stands | C | 70 | 9 |
+| keyboard stands | C | 390 | 11 |
+| gravity laptop stand | (none) | 20 | n/a |
+| gravity keyboard stand | (none) | 20 | n/a |
+| studio monitor stand desk | (none) | 20 | n/a |
+| gravity studio monitor stand | (none) | 20 | n/a |
+| 4 tier keyboard stand | (none) | 20 | n/a |
+
+### `/brands/hdfury/` HDFury (primary: hdfury)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hdfury arcana | IT | 70 | 24 |
+| hdfury vrroom | (none) | 20 | n/a |
+| hdfury vertex2 | (none) | 20 | n/a |
+| hdfury diva | (none) | 20 | n/a |
+| hdfury dr hdmi 8k | (none) | 20 | n/a |
+| hdfury australia | (none) | 20 | n/a |
+| hdfury integral 2 | (none) | 20 | n/a |
+
+### `/brands/hughes-and-kettner/` Hughes & Kettner (primary: hughes and kettner)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hughes & kettner amplifiers | NC | 110 | 21 |
+| hughes & kettner guitar amp | (none) | 30 | n/a |
+| hughes and kettner cab | (none) | 20 | n/a |
+| hughes & kettner ampman | (none) | 20 | n/a |
+| hughes & kettner black spirit 200 | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -5621,25 +5858,25 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Maestro | acoustic guitar with pickup | C | 110 | 11 |
 | Brand: Numark | numark dj controller | C | 210 | 29 |
 | Brand: Tech 21 | tech 21 sansamp | C | 90 | 19 |
-| Brand: Wenger | wenger laptop bag | (none) | 30 | n/a |
-| Brand: Wooden Camera | vintage wooden camera tripod | (none) | 20 | n/a |
-| Brand: Calibrite | calibrite colorchecker studio | (none) | 20 | n/a |
-| Brand: CineTreak | cinetreak mixer | (none) | 20 | n/a |
-| Brand: dB Technologies | db technologies 15 speakers | (none) | 20 | n/a |
-| Brand: Ecoflow | ecoflow alternator charger | IT | 210 | 22 |
-| Brand: Fujinon | fujinon lens | C | 170 | 15 |
-| Brand: Headrush | headrush guitar pedal | IT | 50 | 21 |
-| Brand: Monster Oil | ducati monster oil filter | (none) | 20 | n/a |
-| Brand: Stylophone | drum stylophone | (none) | 20 | n/a |
-| Brand: Tiffen | tiffen polarizer filter | (none) | 40 | n/a |
-| Brand: Waldorf | waldorf blofeld synthesizer | IT | 110 | 17 |
-| Brand: Admira | guitar admira | T | 70 | 4 |
+| Brand: Wenger | wenger music stand | (none) | 30 | n/a |
+| Brand: Wooden Camera | wooden camera | N | 70 | 16 |
+| Brand: Calibrite | calibrite colorchecker | (none) | 30 | n/a |
+| Brand: CineTreak | hdmi to usb capture card | IC | 140 | 15 |
+| Brand: dB Technologies | db technologies | NT | 140 | 22 |
+| Brand: Ecoflow | ecoflow australia | C | 2900 | 30 |
+| Brand: Fujinon | fujinon binoculars | (none) | 140 | 21 |
+| Brand: Headrush | headrush pedalboard | C | 140 | 11 |
+| Brand: Monster Oil | trumpet valve oil | IC | 170 | 15 |
+| Brand: Stylophone | stylophone australia | (none) | 40 | n/a |
+| Brand: Tiffen | tiffen filters | (none) | 30 | n/a |
+| Brand: Waldorf | waldorf synthesizers | (none) | 30 | n/a |
+| Brand: Admira | admira guitars | C | 90 | 7 |
 | Brand: CRDBAG | crdbag | (none) | 20 | n/a |
-| Brand: Elinchrom | elinchrom bag | (none) | 20 | n/a |
-| Brand: EV | sigenergy ev charger | IT | 880 | 26 |
-| Brand: Gravity Stands | gravity stands speaker | (none) | 20 | n/a |
-| Brand: HDFury | hdfury dr hdmi | (none) | 20 | n/a |
-| Brand: Hughes & Kettner | hughes & kettner amps | NC | 140 | 23 |
+| Brand: Elinchrom | elinchrom | N | 140 | 20 |
+| Brand: EV | electro voice speakers | NC | 260 | 20 |
+| Brand: Gravity Stands | gravity stands | NC | 140 | 17 |
+| Brand: HDFury | hdfury | NT | 50 | 6 |
+| Brand: Hughes & Kettner | hughes and kettner | N | 170 | 17 |
 | Brand: Meris | meris | N | 320 | 27 |
 | Brand: Modal | modal | IN | 5400 | 50 |
 | Brand: OPUS Percussion | opus percussion tongue drum | (none) | 20 | n/a |
@@ -5686,6 +5923,7 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Gretsch Guitars | gretsch guitars bass | IC | 50 | 16 |
 | Brand: Mogami | mogami cable | C | 140 | 12 |
 | Brand: Neotech | neotech bass strap | (none) | 20 | n/a |
+| Brand: V-Gear | v mount battery | IC | 390 | 13 |
 | Brand: One Control | one control bjf | (none) | 20 | n/a |
 | Brand: Pentax | pentax camera | IT | 590 | 28 |
 | Brand: Phottix | flash phottix | (none) | 20 | n/a |

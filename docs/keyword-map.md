@@ -5092,6 +5092,250 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | c stand light stand | (none) | 20 | n/a |
 | boom arm light stand | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 13 (Semrush Australia, approved 2026-12-29)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Bourbon Street | bourbon street flash | bourbon street resonator |
+| Buffet | buffet | buffet clarinet |
+| Harmon | harmon kardon speakers | harmon trumpet mute |
+| Insta360 | insta360 x6 camera | insta360 camera |
+| JBL | jbl speakers | jbl pa speakers |
+| Lenkeng | lenkeng | hdmi extender over cat6 |
+| Midas | midas bass hill | midas mixer |
+| Music Nomad | guitar polish music nomad | music nomad |
+| TC Helicon | tc helicon voice pedal | tc helicon |
+| Way Huge | best way huge pedals | way huge pedals |
+| Fender Studio | fender studio amp | usb c audio interface |
+| Kramer | kramer guitars | kramer av |
+| Lauten Audio | lauten audio drum mics | lauten audio |
+| Lumens | lumens light | lumens ladibug document camera |
+| Maestro | keyboard maestro | acoustic guitar with pickup |
+| Numark | numark turntable | numark dj controller |
+| Tech 21 | tech 21 cases | tech 21 sansamp |
+
+### `/brands/bourbon-street/` Bourbon Street (primary: bourbon street resonator)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bourbon street resonator guitar | (none) | 20 | n/a |
+| acoustic guitar pickup | IC | 320 | 11 |
+| acoustic guitar case | C | 170 | 9 |
+| acoustic guitar amp | C | 210 | 14 |
+| acoustic guitar stand | IT | 210 | 7 |
+
+### `/brands/buffet/` Buffet (primary: buffet clarinet)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| buffet crampon clarinet | T | 90 | 7 |
+| buffet b12 clarinet | (none) | 40 | n/a |
+| e11 buffet crampon clarinet | (none) | 30 | n/a |
+| buffet prodige | (none) | 20 | n/a |
+| student clarinet | C | 110 | 24 |
+| eb clarinet | IC | 170 | 16 |
+| student oboe | IC | 90 | 6 |
+
+### `/brands/harmon/` Harmon (primary: harmon trumpet mute)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| trombone mute | IC | 70 | 7 |
+| trumpet straight mute | IC | 70 | 7 |
+| trumpet cup mute | (none) | 20 | n/a |
+| plunger trumpet mute | (none) | 20 | n/a |
+| pixie trumpet mute | (none) | 20 | n/a |
+| trumpet wah wah mute | (none) | 20 | n/a |
+| jazz trumpet mute | (none) | 20 | n/a |
+
+### `/brands/hprc/` HPRC (primary: hprc cases)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hprc 2400 | (none) | 20 | n/a |
+| hprc 2700w | (none) | 20 | n/a |
+| hprc 2730w | (none) | 20 | n/a |
+| hprc 2780w | (none) | 20 | n/a |
+| hprc 4600w | (none) | 20 | n/a |
+| hprc hard case | (none) | 20 | n/a |
+| hard case with foam | C | 110 | 18 |
+| hprc cases australia | (none) | 20 | n/a |
+
+### `/brands/insta360/` Insta360 (primary: insta360 camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| insta360 x5 action camera | IT | 880 | 28 |
+| insta360 x4 action camera | IT | 210 | 17 |
+| insta360 selfie stick | IT | 210 | 28 |
+| insta360 motorcycle mount | IT | 210 | 31 |
+| insta360 flow 2 pro gimbal | IT | 110 | 31 |
+| insta360 x4 battery | C | 70 | 17 |
+| insta360 accessories | IT | 210 | 25 |
+
+### `/brands/jbl/` JBL (primary: jbl pa speakers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| jbl eon one | T | 260 | 18 |
+| jbl eon 710 | (none) | 30 | n/a |
+| jbl powered pa speakers | (none) | 50 | n/a |
+| jbl column speakers | (none) | 30 | n/a |
+| jbl bandbox | IT | 720 | 20 |
+| jbl subwoofer | IC | 590 | 20 |
+| jbl eon speakers | (none) | 30 | n/a |
+
+### `/brands/kurzweil/` Kurzweil (primary: kurzweil keyboard)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| kurzweil piano | (none) | 20 | n/a |
+| kurzweil k2700 | (none) | 30 | n/a |
+| kurzweil m120 | (none) | 30 | n/a |
+| kurzweil m90 | (none) | 20 | n/a |
+| kurzweil 2088 | (none) | 20 | n/a |
+| kurzweil 2061 | (none) | 20 | n/a |
+
+### `/brands/lenkeng/` Lenkeng (primary: hdmi extender over cat6)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lenkeng | (none) | 20 | n/a |
+| hdmi matrix switcher | (none) | 170 | 14 |
+| hdmi over ip | C | 140 | 7 |
+| rca to hdmi converter | IC | 1,000 | 30 |
+| hdmi multiviewer | IC | 90 | 9 |
+| 4k hdmi extender | C | 50 | 8 |
+| hdmi over ethernet | IC | 480 | 7 |
+| hdmi extender splitter | (none) | 30 | n/a |
+
+### `/brands/midas/` Midas (primary: midas mixer)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| midas mixing console | NC | 70 | 19 |
+| midas m32c | (none) | 50 | n/a |
+| midas mr12 | (none) | 30 | n/a |
+| midas mr18 mixer | (none) | 20 | n/a |
+| midas m32r live | (none) | 20 | n/a |
+| midas dm16 | (none) | 20 | n/a |
+| midas dm12 | (none) | 20 | n/a |
+| midas dp48 | (none) | 30 | n/a |
+
+### `/brands/music-nomad/` Music Nomad (primary: music nomad)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| trumpet cleaning kit | C | 90 | 15 |
+| music nomad cleaner | (none) | 20 | n/a |
+| music nomad polish | (none) | 20 | n/a |
+| music nomad products | (none) | 20 | n/a |
+| music nomad all in one | (none) | 20 | n/a |
+| music nomad australia | (none) | 20 | n/a |
+
+### `/brands/nanuk/` Nanuk (primary: nanuk cases)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| nanuk 935 | IT | 210 | 15 |
+| nanuk 955 | (none) | 50 | n/a |
+| nanuk 950 | (none) | 30 | n/a |
+| nanuk 995 | (none) | 40 | n/a |
+| nanuk 915 | (none) | 30 | n/a |
+| nanuk camera case | (none) | 30 | n/a |
+| nanuk protective cases | (none) | 30 | n/a |
+| nanuk cases australia | IC | 70 | 4 |
+
+### `/brands/tc-helicon/` TC Helicon (primary: tc helicon)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tc helicon voice | IC | 90 | 8 |
+| tc helicon goxlr | (none) | 30 | n/a |
+| tc helicon e1 | (none) | 20 | n/a |
+| tc helicon r1 | (none) | 20 | n/a |
+| tc helicon v60 | (none) | 20 | n/a |
+| tc helicon v100 | (none) | 20 | n/a |
+| tc helicon mic | (none) | 20 | n/a |
+
+### `/brands/way-huge/` Way Huge (primary: way huge pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| way huge swollen pickle | (none) | 50 | n/a |
+| way huge aqua puss | (none) | 20 | n/a |
+| way huge supa puss | (none) | 20 | n/a |
+| way huge conspiracy theory | (none) | 20 | n/a |
+| way huge sto pedal | (none) | 20 | n/a |
+| way huge doom hammer | (none) | 20 | n/a |
+| way huge stone burner | (none) | 20 | n/a |
+| way huge attack vector | (none) | 20 | n/a |
+| way huge blue hippo | (none) | 20 | n/a |
+
+### `/brands/fender-studio/` Fender Studio (primary: usb c audio interface)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| usb audio interface | C | 1,000 | 17 |
+| portable audio interface | IC | 110 | 9 |
+| audio interface for guitar | C | 320 | 9 |
+| audio interface for mac | C | 110 | 17 |
+| midi controller keyboard | IC | 320 | 11 |
+| presonus audiobox | T | 110 | 20 |
+| presonus quantum | (none) | 30 | n/a |
+
+### `/brands/kramer/` Kramer (primary: kramer av)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| kramer australia | (none) | 30 | n/a |
+| hdbaset hdmi extender | (none) | 20 | n/a |
+| hdmi extender | IC | 1,300 | 11 |
+| hdmi over cat6 | C | 170 | 9 |
+| hdmi extender cable | C | 110 | 13 |
+
+### `/brands/lauten-audio/` Lauten Audio (primary: lauten audio)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lauten la 220 | N | 70 | 20 |
+| lauten audio atlantis | (none) | 40 | n/a |
+| lauten audio clarion | (none) | 20 | n/a |
+| lauten audio eden | (none) | 20 | n/a |
+| lauten audio snare mic | (none) | 20 | n/a |
+| lauten audio tom mic | (none) | 20 | n/a |
+| lauten audio kick mic | (none) | 20 | n/a |
+| large diaphragm condenser mic | C | 260 | 18 |
+
+### `/brands/lumens/` Lumens (primary: lumens ladibug document camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lumens ladibug | (none) | 20 | n/a |
+| usb camera | C | 390 | 25 |
+| video conferencing camera for teams | C | 170 | 17 |
+| classroom audio visual systems | (none) | 50 | n/a |
+| audio visual video conferencing equipment | (none) | 40 | n/a |
+
+### `/brands/maestro/` Maestro (primary: acoustic guitar with pickup)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dreadnought acoustic guitar | IC | 390 | 18 |
+| travel acoustic guitar | C | 210 | 25 |
+| electro acoustic guitars | IC | 70 | 9 |
+| acoustic guitar sizes | IC | 140 | 19 |
+| guitar gig bag | C | 90 | 6 |
+| acoustic electric guitar australia | C | 90 | 7 |
+
+### `/brands/numark/` Numark (primary: numark dj controller)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| numark party mix | IT | 260 | 19 |
+| numark mixtrack go | (none) | 70 | n/a |
+| numark party mix live | (none) | 40 | n/a |
+| numark pt01 | (none) | 30 | n/a |
+| numark m6 | (none) | 20 | n/a |
+| numark m4 | (none) | 20 | n/a |
+| numark dj decks | (none) | 50 | n/a |
+| numark party mix iii | (none) | 30 | n/a |
+
+### `/brands/tech-21/` Tech 21 (primary: tech 21 sansamp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sansamp | C | 210 | 17 |
+| pedal sansamp | C | 170 | 10 |
+| tech 21 pedals | (none) | 20 | n/a |
+| tech 21 rk5 | (none) | 20 | n/a |
+| tech 21 acoustic flyrig | (none) | 40 | n/a |
+| tech 21 blonde | (none) | 20 | n/a |
+| tech 21 guitar | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -5357,26 +5601,26 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Xvive | xvive wireless | N | 50 | 14 |
 | Brand: AER | aer amp | T | 90 | 7 |
 | Brand: Avenger | avenger light stand | (none) | 20 | n/a |
-| Brand: Bourbon Street | bourbon street flash | (none) | 20 | n/a |
-| Brand: Buffet | buffet | (none) | 18100 | 25 |
-| Brand: Harmon | harmon kardon speakers | C | 720 | 24 |
+| Brand: Bourbon Street | bourbon street resonator | (none) | 20 | n/a |
+| Brand: Buffet | buffet clarinet | C | 110 | 8 |
+| Brand: Harmon | harmon trumpet mute | (none) | 20 | n/a |
 | Brand: HPRC | hprc cases | (none) | 30 | n/a |
-| Brand: Insta360 | insta360 x6 camera | T | 210 | 29 |
-| Brand: JBL | jbl speakers | IT | 8100 | 29 |
+| Brand: Insta360 | insta360 camera | C | 1300 | 22 |
+| Brand: JBL | jbl pa speakers | T | 140 | 27 |
 | Brand: Kurzweil | kurzweil keyboard | (none) | 30 | n/a |
-| Brand: Lenkeng | lenkeng | (none) | 20 | n/a |
-| Brand: Midas | midas bass hill | IT | 320 | 21 |
-| Brand: Music Nomad | guitar polish music nomad | (none) | 20 | n/a |
+| Brand: Lenkeng | hdmi extender over cat6 | IC | 110 | 5 |
+| Brand: Midas | midas mixer | N | 90 | 13 |
+| Brand: Music Nomad | music nomad | NC | 140 | 17 |
 | Brand: Nanuk | nanuk cases | IT | 210 | 28 |
-| Brand: TC Helicon | tc helicon voice pedal | C | 70 | 9 |
-| Brand: Way Huge | best way huge pedals | (none) | 20 | n/a |
-| Brand: Fender Studio | fender studio amp | (none) | 20 | n/a |
-| Brand: Kramer | kramer guitars | C | 480 | 26 |
-| Brand: Lauten Audio | lauten audio drum mics | (none) | 20 | n/a |
-| Brand: Lumens | lumens light | T | 50 | 21 |
-| Brand: Maestro | keyboard maestro | N | 390 | 30 |
-| Brand: Numark | numark turntable | T | 90 | 21 |
-| Brand: Tech 21 | tech 21 cases | IT | 260 | 17 |
+| Brand: TC Helicon | tc helicon | N | 320 | 17 |
+| Brand: Way Huge | way huge pedals | (none) | 20 | n/a |
+| Brand: Fender Studio | usb c audio interface | IC | 720 | 7 |
+| Brand: Kramer | kramer av | (none) | 40 | n/a |
+| Brand: Lauten Audio | lauten audio | N | 50 | 25 |
+| Brand: Lumens | lumens ladibug document camera | (none) | 20 | n/a |
+| Brand: Maestro | acoustic guitar with pickup | C | 110 | 11 |
+| Brand: Numark | numark dj controller | C | 210 | 29 |
+| Brand: Tech 21 | tech 21 sansamp | C | 90 | 19 |
 | Brand: Wenger | wenger laptop bag | (none) | 30 | n/a |
 | Brand: Wooden Camera | vintage wooden camera tripod | (none) | 20 | n/a |
 | Brand: Calibrite | calibrite colorchecker studio | (none) | 20 | n/a |

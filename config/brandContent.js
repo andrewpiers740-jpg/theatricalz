@@ -7250,4 +7250,724 @@ export const BRAND_CONTENT = {
       { q: 'Can I hang a light from a drop ceiling?', a: 'The [C1000 scissor clamp](/shop/lighting-studio/avenger-c1000-drop-ceiling-scissor-clamp/) is made for that with small lights only. Check the load limit and add a safety cable.' },
     ],
   },
+
+  'bourbon-street': {
+    title: 'Bourbon Street Resonator Guitars & Cases',
+    description: 'Compare every Bourbon Street resonator we stock: single cone, tricone and parlour models in metal or wood. AUD inc. GST, Australian stock.',
+    h1: 'Bourbon Street Resonator Guitars',
+    intro: 'A Bourbon Street resonator uses metal cones inside the body to make a loud, ringing sound. It is a favourite for blues, slide and roots music.',
+    sections: [
+      {
+        heading: 'Which Bourbon Street resonator should you choose?',
+        paragraphs: [
+          'Start with the cones. A single cone model sounds punchy and direct, which suits blues and playing with a pick. A tricone has three smaller cones, and it sounds smoother and rings for longer. That suits slide and fingerstyle. If you can, listen to both types before you decide, because the difference is easy to hear.',
+          'For a single cone, see the [sunburst model](/shop/guitars-basses/bourbon-street-single-cone-resonator-w-case-sunburst-bsr-1c-w/). For three cones, see the [matte copper tricone](/shop/guitars-basses/bourbon-street-tricone-resonator-guitar-w-pickup-case-matte-copper-finish/) or the [chrome cutaway](/shop/guitars-basses/bourbon-street-tricone-cutaway-resonator-w-pickup-case-chrome-finish/).',
+        ],
+      },
+      {
+        heading: 'Is a metal or a wood body better?',
+        paragraphs: [
+          'Neither is better, but they feel and sound different. A bell brass body is bright, loud and heavy, and it has the shiny look many players love. A wood body is lighter on your shoulder and sounds warmer. If you stand up to play for a long time, the weight may matter more than you expect.',
+          'The [etched tricone](/shop/guitars-basses/bourbon-street-tri-cone-resonator-chrysanthemum-etched-pattern-bsr-3c-n-en/) has a bell brass body. The [12-fret sunburst](/shop/guitars-basses/bourbon-street-single-cone-12-fret-resonator-sunburst-bsr-1c12-w/) is a Bourbon Street resonator guitar with a maple body.',
+        ],
+      },
+      {
+        heading: 'Do you want a smaller size?',
+        paragraphs: [
+          'A parlour or three-quarter body is easier to hold and to carry. It suits smaller players and long sessions on the couch. You lose a little bass and volume, but a resonator is loud to begin with, so many players do not mind. Check the scale length too, because it changes how tight the strings feel.',
+          'Compare the [parlour model](/shop/guitars-basses/bourbon-street-parlour-resonator-guitar-w-pickup-case-chrome-finish/) with the [Louisiana single cone](/shop/guitars-basses/bourbon-street-bsr-lsa-ms-e-louisiana-single-cone-resonator-w-pickup-case/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Bourbon Street resonator have a pickup?', a: 'Many of them do. An acoustic guitar pickup lets you plug in to an acoustic guitar amp or a PA. Check the name and details on each product page.' },
+      { q: 'Is an acoustic guitar case included?', a: 'The models with “case” in the name include one. A metal body dents if it is dropped, so use the case each time you travel.' },
+      { q: 'Can I play normal chords on one?', a: 'Yes. These are round-neck style guitars you hold like any other. You can use a slide, a pick or your fingers.' },
+      { q: 'How should I store it at home?', a: 'Use its case or a padded acoustic guitar stand, away from heat. Wipe a metal body after playing, because sweat can mark the finish.' },
+    ],
+  },
+
+  buffet: {
+    title: 'Buffet Clarinet & Oboe Range by Level',
+    description: 'Choose a Buffet clarinet for school, intermediate or professional playing: B12, Prodige, E11, E13, RC and R13. AUD inc. GST, Australian stock.',
+    h1: 'Buffet Clarinet and Oboe Range',
+    intro: 'A Buffet clarinet is a common sight in school bands and orchestras. The full brand name is Buffet Crampon, and we stock clarinets and oboes for each level.',
+    sections: [
+      {
+        heading: 'Which Buffet clarinet suits your level?',
+        paragraphs: [
+          'For a beginner, choose a plastic body, because it is light, tough and does not crack in dry weather. When you move into higher grades, a wood body gives you a warmer sound. Professional models offer the finest tone and tuning, but they need careful warming up. Ask the teacher before you buy, as some schools prefer one model.',
+          'The [Buffet B12 clarinet](/shop/brass-woodwind/buffet-crampon-b12-b-flat-clarinet-w-gig-bag-bc2540n-5-0gb/) is the usual first choice. The [Buffet Prodige](/shop/brass-woodwind/buffet-prodige-student-clarinet-bc2541-2-0gb/) is another student clarinet at a slightly higher price.',
+        ],
+      },
+      {
+        heading: 'When should you move up to a wood model?',
+        paragraphs: [
+          'Move up when the player practises often, holds a steady tone and plans to keep going. Around the middle grades is common. A wood body responds to small changes in breath, so it rewards good habits. It also needs more care, such as swabbing it dry and playing it in slowly when it is new.',
+          'The [E11](/shop/brass-woodwind/buffet-crampon-b-flat-clarinet-e11-bc2501-2-0gb/) is the first step. The [E12F](/shop/brass-woodwind/buffet-e12f-intermediate-clarinet-silver-plated-keys-grenadilla-body-bc2512f-2-0/) and [E13](/shop/brass-woodwind/buffet-e13-b-flat-clarinet-w-case-bc1102c-2-0/) sit above it. For the top level, see the [R13](/shop/brass-woodwind/buffet-r13-bb-pro-african-blackwood-professional-clarinet-bc1131-2-0/) and [RC](/shop/brass-woodwind/buffet-rc-professional-b-flat-clarinet-bc1114-2-0/).',
+        ],
+      },
+      {
+        heading: 'Do you need a B flat, A or E flat clarinet?',
+        paragraphs: [
+          'Nearly everyone starts on a B flat clarinet, and it is the right one for school bands. An A clarinet is slightly longer and is used in orchestras. An E flat clarinet is small and high, and it adds a bright top line. Buy the A or E flat only when a group or teacher asks for it.',
+          'We list an [E11 in A](/shop/brass-woodwind/buffet-e11-a-clarinet-w-single-hard-case-bc2401-2-0/) and an [E11 Eb clarinet](/shop/brass-woodwind/buffet-e11-eb-student-clarinet-w-single-case-bc2301-2-0w/). An E11 Buffet Crampon clarinet in B flat costs less than either.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you stock a student oboe?', a: 'Yes. We list the Prodige oboe with a [simplified system](/shop/brass-woodwind/buffet-prodige-simplified-conservatoire-oboe-bc4030-2-0/) and with a [full conservatoire system](/shop/brass-woodwind/buffet-prodige-conservatoire-oboe-bc4062-2-0/).' },
+      { q: 'Does a Buffet clarinet come with a case?', a: 'Most listings name a case or a gig bag. Check the product page, because the same model can come with either one.' },
+      { q: 'What else does a beginner need?', a: 'Buy reeds, cork grease and a cleaning swab. Reeds chip easily, so keep a few spares in the case.' },
+      { q: 'Is a Buffet Crampon clarinet covered by warranty?', a: 'Yes. It is genuine Australian stock with the local maker’s warranty. See [returns](/returns/) for what to do if something is wrong.' },
+    ],
+  },
+
+  harmon: {
+    title: 'Harmon Trumpet Mute & Trombone Mute Range',
+    description: 'Find the right Harmon trumpet mute: wow-wow, straight, cup, pixie, plunger and Triple Play, plus trombone mutes. AUD inc. GST, Australian stock.',
+    h1: 'Harmon Trumpet Mute Range',
+    intro: 'A Harmon trumpet mute gives you the buzzy, distant sound heard on many jazz records. We stock the original wow-wow designs as well as straight, cup and plunger types.',
+    sections: [
+      {
+        heading: 'Which Harmon trumpet mute should you buy first?',
+        paragraphs: [
+          'Read your music and see what it asks for. School and concert band parts often call for a straight mute, so that is a safe first buy. Jazz and big band parts often ask for a wow-wow mute, a cup or a plunger. Buy the one you need now, then add others as your parts need them.',
+          'The [aluminium straight mute](/shop/brass-woodwind/harmon-the-original-harmon-trumpet-straight-mute-aluminium-htrpx1/) is a simple trumpet straight mute. The [original wow-wow mute](/shop/brass-woodwind/harmon-the-original-harmon-wow-wow-trumpet-mute-htrpb/) is the jazz trumpet mute most people picture.',
+        ],
+      },
+      {
+        heading: 'How does the wow-wow mute work?',
+        paragraphs: [
+          'It is a metal mute with a small tube, called the stem, in the middle. Cork seals it against the bell, so all the air goes through the mute. With the stem in, you open and close your hand over it to make a talking sound. With the stem out, the tone is thin, cool and quiet.',
+          'As a trumpet wah wah mute, compare the [Solo Master](/shop/brass-woodwind/harmon-the-original-harmon-trumpet-wow-wow-solo-master-mute-aluminium-htrpa/) with the [copper Swingmaster](/shop/brass-woodwind/harmon-the-original-harmon-trumpet-swingmaster-wow-mute-copper-htrpl/). The [Symphony model](/shop/brass-woodwind/harmon-the-original-harmon-trumpet-symphony-wow-wow-mute-aluminium-htrpca/) is another choice in aluminium.',
+        ],
+      },
+      {
+        heading: 'What do cup, pixie and plunger mutes do?',
+        paragraphs: [
+          'A cup mute sounds soft and round, which helps in ballads and quiet sections. A pixie is a slim straight mute that leaves room to use a plunger over the bell at the same time. A plunger is held in your hand and moved to shape the note. Each one changes the tuning a little, so listen carefully.',
+          'See the [adjustable trumpet cup mute](/shop/brass-woodwind/harmon-the-original-harmon-trumpet-adjustable-cup-mute-htrpj2/), the [pixie trumpet mute](/shop/brass-woodwind/harmon-the-original-harmon-trumpet-straight-pixie-mute-aluminium-htrpo/) and the [plunger trumpet mute](/shop/brass-woodwind/harmon-the-original-harmon-trumpet-inhatin-plunger-mute-htrph1/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Harmon trombone mute?', a: 'Yes. We list a [trombone wow-wow mute](/shop/brass-woodwind/harmon-the-original-harmon-trombone-wow-wow-mute-aluminium-htbne/) and a [trombone Triple Play](/shop/brass-woodwind/harmon-the-original-harmon-trombone-triple-play-mute-aluminium-htbnj3/).' },
+      { q: 'What is the Triple Play mute?', a: 'The [Triple Play](/shop/brass-woodwind/harmon-the-original-harmon-trumpet-triple-play-mute-htrpj1/) is made to cover more than one mute sound, so you carry less to a gig.' },
+      { q: 'How do I stop a Harmon trumpet mute falling out?', a: 'Breathe warm air into the bell, then push the mute in with a slight twist. Clean cork grips best, so keep oil away from it.' },
+      { q: 'Can I use one to practise quietly?', a: 'It lowers the volume, but it also makes the horn harder to blow. For daily quiet practice, a proper practice mute is a better choice.' },
+    ],
+  },
+
+  hprc: {
+    title: 'HPRC Cases for Cameras, Drones & Gimbals',
+    description: 'Compare HPRC cases with foam cut for the Sony FX3, Canon C300, DJI Ronin and Phantom, Atomos Sumo and more. AUD inc. GST, Australian stock.',
+    h1: 'HPRC Cases for Film and Drone Gear',
+    intro: 'HPRC cases are tough waterproof cases for cameras, drones and gimbals. Many of the ones we list have foam cut to hold one exact product.',
+    sections: [
+      {
+        heading: 'Which HPRC cases suit your gear?',
+        paragraphs: [
+          'Look for your exact model in the case name first. Foam cut for one camera or drone holds it firmly and has a place for each part. If your model is not listed, choose a case with foam you can shape yourself. Measure your gear with the lens and handle on, not just the body.',
+          'The [HPRC 2400 for Sony FX3](/shop/cases-bags/hprc-2400-case-for-sony-fx3-cinema-line/) is made for one camera. The [2400F](/shop/cases-bags/hprc-2400f-hard-case-with-foam-black-with-blue-handle/) is a small hard case with foam for general use.',
+        ],
+      },
+      {
+        heading: 'Do you need a case with wheels?',
+        paragraphs: [
+          'If the full case is too heavy to carry across a car park, buy wheels. A camera with lenses, batteries and a monitor soon weighs a lot. Model numbers that end in W are the wheeled ones. Small cases are easier to carry by hand and take up less room in the car.',
+          'The HPRC 2700W size is made for the [Canon C300 Mark III](/shop/cases-bags/hprc-2700w-wheeled-hard-case-for-canon-eos-c300-mark-iii/). The HPRC 2730W size holds the [Ronin 4D](/shop/cases-bags/hprc-2730w-wheeled-hard-case-for-dji-ronin-4d-6k-8k-combo/) or the [URSA Mini Pro Broadcast](/shop/cases-bags/hprc-2730w-hard-case-for-ursa-mini-pro-broadcast-black/).',
+        ],
+      },
+      {
+        heading: 'Can you use one case for a different product?',
+        paragraphs: [
+          'You can, but only if the foam suits it. Foam cut for a Phantom drone will not hold a camera well, and loose gear gets damaged. If you change gear often, choose plain foam or dividers. If you keep one kit for years, cut foam is quicker to pack and easier to check.',
+          'Drone owners can compare the [Phantom 4 Pro case](/shop/cases-bags/hprc-2700w-wheeled-hard-case-for-dji-phantom-4-pro-pro-orange/) with the [Phantom 4 RTK case](/shop/cases-bags/hprc-2700w-hard-case-for-dji-phantom-4rtk-black/). For a Matrice 100, there is an [HPRC 4600W](/shop/cases-bags/hprc-4600w-hard-case-for-dji-matrice-100-black/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there an HPRC hard case for a monitor?', a: 'Yes. The [Sumo 19 case](/shop/cases-bags/hprc-sm19-2730w-01-wheeled-hard-case-for-atomos-sumo-19/) holds an Atomos Sumo 19 inch monitor and its parts.' },
+      { q: 'Which case fits the DJI Ronin 2?', a: 'The [HPRC 2780W](/shop/cases-bags/hprc-2780w-hard-case-for-dji-ronin-2-black/) is listed for the Ronin 2. It has wheels because the gimbal is heavy.' },
+      { q: 'Can I take HPRC cases on a plane?', a: 'Small ones may fit as carry-on, but airline limits differ, so measure first. Carry spare lithium batteries in the cabin, never in checked bags.' },
+      { q: 'Do you ship HPRC cases Australia-wide?', a: 'Yes. Orders over $500 AUD ship free. See [shipping](/shipping/) for large case details.' },
+    ],
+  },
+
+  insta360: {
+    title: 'Insta360 Camera Range & Accessories',
+    description: 'Compare each Insta360 camera we stock, the X5 and X4, plus selfie sticks, batteries, a motorcycle mount and the Flow 2 Pro. AUD inc. GST.',
+    h1: 'Insta360 Camera and Accessory Range',
+    intro: 'An Insta360 camera films in every direction at once, so you can choose the angle later. We stock the X5 and X4 along with sticks, mounts and batteries.',
+    sections: [
+      {
+        heading: 'Which Insta360 camera should you choose?',
+        paragraphs: [
+          'The X5 is the newer of the two, and it has larger sensors, which help in the evening and indoors. The X4 still films in 8K and costs less than most X5 kits. If you film mostly in bright daylight, the X4 may be all you need. If you film at dusk, choose the X5.',
+          'See the [Insta360 X5 action camera](/shop/video/insta360-x5-360-8k-camera/) or the [X5 Essentials Bundle](/shop/video/insta360-x5-360-action-camera-essentials-bundle/). The [Insta360 X4 action camera](/shop/video/insta360-x4-360-degree-8k-camera/) is the older model.',
+        ],
+      },
+      {
+        heading: 'Why film in 360 degrees?',
+        paragraphs: [
+          'You press record once and film everything around you. Later you pick the view in the app, turn it, or follow a person. This is handy on a bike, on the snow or on a trip, when you cannot aim a camera. The files are large, though, and editing takes a little time to learn.',
+          'An [Insta360 selfie stick](/shop/mobile/insta360-114cm-invisible-selfie-stick/) vanishes from the finished 360 shot, so it looks as if the camera is floating. The [extended stick](/shop/mobile/insta360-extended-2-0-selfie-stick-for-x3-one-rs-x2-r-x-and-one-35cm-to-300cm/) reaches 3 metres. Keep it well away from power lines.',
+        ],
+      },
+      {
+        heading: 'Which accessories do you need first?',
+        paragraphs: [
+          'Start with a spare battery, because 8K filming uses a lot of power. Then add a stick, since it gives you the best angles. After that, buy a mount for the sport you do. A lens cloth and a soft pouch help too, as both lenses stick out and can scratch.',
+          'Match the battery to the camera. There is an [Insta360 X4 battery](/shop/video/insta360-rechargeable-2290mah-battery-for-x4-camera/) and a separate [X5 battery](/shop/video/insta360-rechargeable-battery-for-x5-camera-2400mah/). Other Insta360 accessories include a [microphone adapter for the X4](/shop/cables-connectors/insta360-microphone-adapter-for-x4/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there an Insta360 motorcycle mount?', a: 'Yes. The [mount bundle](/shop/video/insta360-motorcycle-mount-bundle-v2/) is made for bikes. Check it before each ride, and check your state’s rules before you fix anything to a helmet.' },
+      { q: 'What is the Insta360 Flow 2 Pro gimbal?', a: 'The [Flow 2 Pro](/shop/mobile/insta360-flow-2-pro-smartphone-gimbal-stabilizer-gray/) is a handheld stabiliser for a phone. It keeps your video steady and can follow you.' },
+      { q: 'Can I use an Insta360 camera under water?', a: 'The X4 and X5 are waterproof to a set depth. Check the rating on the product page, and close every cover firmly first.' },
+      { q: 'Do I need a fast memory card?', a: 'Yes. Use a microSD card on the Insta360 approved list, because a slow card can stop a recording.' },
+    ],
+  },
+
+  jbl: {
+    title: 'JBL PA Speakers, Subs & Practice Amps',
+    description: 'Compare JBL PA speakers for bands, DJs, schools and events: EON700, PRX900, EON ONE and PRX ONE columns, plus a sub. AUD inc. GST, local stock.',
+    h1: 'JBL PA Speakers and Amps',
+    intro: 'JBL PA speakers are used by bands, DJs, schools and event crews. Our range is the professional side of the brand, not the small Bluetooth speakers.',
+    sections: [
+      {
+        heading: 'Which JBL PA speakers suit your event?',
+        paragraphs: [
+          'Think about the number of people and the type of sound. For speeches and small groups, a 10 inch speaker is light and clear. For a band or DJ, a 12 or 15 inch speaker gives you more low end. Outdoors you need more power, because there are no walls to bounce the sound back.',
+          'In the EON700 line, the [JBL EON 710](/shop/audio-visual/jbl-eon710-two-way-10-1300w-powered-portable-pa-speaker-with-bluetooth-and-dsp/) is the smallest. The [EON712](/shop/audio-visual/jbl-eon712-two-way-12-1300w-powered-portable-pa-speaker-with-bluetooth-and-dsp/) and [EON715](/shop/audio-visual/jbl-eon715-two-way-15-1300w-powered-portable-pa-speaker-with-bluetooth-and-dsp/) are larger. For bigger shows, see the [PRX935](/shop/audio-visual/jbl-prx935-three-way-15-2000w-powered-pa-system-with-bluetooth-control/).',
+        ],
+      },
+      {
+        heading: 'Is a column system better than speakers on stands?',
+        paragraphs: [
+          'A column is quick to set up and looks neat, which suits weddings, cafes and solo acts. It spreads sound evenly from side to side. Normal speakers on stands usually play louder for the money and are easier to add to. If you carry everything alone, a column may save your back.',
+          'Among JBL column speakers, the [EON ONE MK2](/shop/audio-visual/jbl-eon-one-mk2-all-in-one-battery-powered-column-pa-with-built-in-mixer-and-dsp/) runs on a battery, so it works away from power. The [PRX ONE](/shop/audio-visual/jbl-prx-one-powered-column-pa-system/) is the larger professional model.',
+        ],
+      },
+      {
+        heading: 'When should you add a subwoofer?',
+        paragraphs: [
+          'Add one when people will dance, or when you use a kick drum, bass guitar or keyboard bass. A sub also takes the deep notes away from the main speakers, so voices sound clearer. For speeches and acoustic duos you can leave it at home. Place it on the floor, close to the main speakers.',
+          'The [JBL subwoofer](/shop/audio-visual/jbl-eon718s-1500w-18-powered-subwoofer-with-bluetooth-control-and-dsp/) we list is an 18 inch model that matches the JBL EON speakers.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is the JBL BandBox?', a: 'It is a practice amp that can also pull the vocals or guitar out of a song. We list the [Solo](/shop/amps-effects/jbl-bandbox-solo-18w-1-x-2-25in-practice-amplifier/) and the larger [Trio](/shop/amps-effects/jbl-bandbox-trio-135w-1-x-6-5in-practice-amplifier/).' },
+      { q: 'Are JBL powered PA speakers easy to set up?', a: 'Yes. The amplifier is inside, so you need only a power lead and an audio cable. Turn the speakers on last and off first.' },
+      { q: 'Is there a small JBL EON ONE?', a: 'Yes. The [EON ONE Compact](/shop/audio-visual/jbl-eon-one-compact-all-in-one-rechargeable-pa/) is a small battery model for buskers, classes and speeches.' },
+      { q: 'Can I use JBL PA speakers for music mixing?', a: 'They are made to be loud, not flat. For mixing, choose a studio model such as the [LSR308](/shop/music-audio/jbl-lsr308-8in-mkii-studio-monitor-single/).' },
+    ],
+  },
+
+  kurzweil: {
+    title: 'Kurzweil Keyboard & Digital Piano Range',
+    description: 'Compare the Kurzweil keyboard range: K2700 workstation, K2061 and K2088 synths, M90 and M120 home pianos and more. AUD inc. GST, local stock.',
+    h1: 'Kurzweil Keyboard and Piano Range',
+    intro: 'A Kurzweil keyboard is well known for its piano, string and layered sounds. The range covers stage workstations, portable pianos and home pianos with a cabinet.',
+    sections: [
+      {
+        heading: 'Which Kurzweil keyboard is right for you?',
+        paragraphs: [
+          'Decide where you will play it. For the stage and studio, a workstation gives you thousands of sounds and tools to build songs. For lessons at home, a digital piano is simpler and has speakers inside. For a small flat, a portable piano can go away in a cupboard. Try not to pay for features you will not use.',
+          'The [Kurzweil K2700](/shop/keys-synths/kurzweil-k2700-workstation-keyboard/) is the full workstation. For lighter stage use, compare the [K2061](/shop/keys-synths/kurzweil-k2061-61-note-synthesiser/) with 61 keys and the [K2088](/shop/keys-synths/kurzweil-k2088-88-note-synthesiser/) with 88.',
+        ],
+      },
+      {
+        heading: 'Which model suits piano lessons?',
+        paragraphs: [
+          'Choose 88 weighted keys, because they feel closest to a real piano and build finger strength. A stand that does not wobble and a pedal are the next things to get right. A cabinet piano stays in one place and looks tidy. A portable one costs less and is easy to move between rooms.',
+          'For the home, a Kurzweil piano with a cabinet is the easy choice. See the [Kurzweil M90](/shop/keys-synths/kurzweil-m90-sr-88-note-digital-piano-rosewood/) and the [Kurzweil M120](/shop/keys-synths/kurzweil-m120-sr-digital-piano-rosewood/). The [KA-P1](/shop/keys-synths/kurzweil-ka-p1-lb-portable-digital-piano/) is portable.',
+        ],
+      },
+      {
+        heading: 'What is an arranger keyboard?',
+        paragraphs: [
+          'An arranger plays a backing band for you. You hold a chord with your left hand, and drums, bass and other parts follow along. That makes it fun for home players and handy for solo performers. It usually has lighter keys, so it is not the best choice for piano exams.',
+          'The [KP150](/shop/keys-synths/kurzweil-kp150-portable-arranger-keyboard/) is the portable arranger we list, and it is also the lowest-cost keyboard in the range.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you have a Kurzweil baby grand?', a: 'Yes. The digital baby grand comes in [black](/shop/keys-synths/kurzweil-cup-g1w-digital-baby-grand-piano-black-polish/) and [white](/shop/keys-synths/kurzweil-cup-g1w-digital-baby-grand-piano-white-polish/). It never needs tuning.' },
+      { q: 'Is the Kurzweil 2061 or Kurzweil 2088 better for travel?', a: 'The 61-note model is shorter and easier to carry. Choose 88 notes if you play full piano parts.' },
+      { q: 'Which stands fit the KA-P1?', a: 'We list a [furniture style stand](/shop/keys-synths/kurzweil-st4-furniture-style-piano-stand-suit-ka-p1-series/) and the [STC1 stand](/shop/keys-synths/kurzweil-stc1-digital-piano-stand-suit-ka-p1-series/), both made for the KA-P1 series.' },
+      { q: 'Can I practise a Kurzweil keyboard in silence?', a: 'Yes. Plug in headphones and only you will hear it. Stage models without speakers need headphones or an amp to make any sound.' },
+    ],
+  },
+
+  lenkeng: {
+    title: 'Lenkeng HDMI Extender over Cat6 & Matrix',
+    description: 'Find a Lenkeng HDMI extender over Cat6 for homes, shops and AV racks, plus splitters, a matrix and a multiviewer. AUD inc. GST, local stock.',
+    h1: 'Lenkeng HDMI Extender over Cat6 Range',
+    intro: 'A Lenkeng HDMI extender over Cat6 sends a picture and sound much further than a normal HDMI lead can. We also stock splitters, converters and an 8x8 matrix.',
+    sections: [
+      {
+        heading: 'Which HDMI extender over Cat6 do you need?',
+        paragraphs: [
+          'Write down three things: the distance, the picture size and how many screens you have. Then match them to the limits on the product page. A long run may work at 1080p but not at 4K, so do not guess. A box at the screen end needs power too, unless the kit sends power along the cable.',
+          'The [compact HDMI 2.0 kit](/shop/audio-visual/lenkeng-hdmi-2-0-compact-extender-over-cat6-6e-with-poe-tx-rx/) is a small sender and receiver. The [LKV582](/shop/audio-visual/lenkeng-lkv582-4k-hdmi-extender/) is a 4K HDMI extender, and the [HDBaseT model](/shop/audio-visual/lenkeng-hdbaset-hdmi-extender-over-cat6/) is another option.',
+        ],
+      },
+      {
+        heading: 'How is HDMI over IP different?',
+        paragraphs: [
+          'A simple extender links one box to another with its own cable. HDMI over IP sends the picture through network switches, so one source can reach many screens in different rooms. It is more flexible, but the network has to be set up well. Large video streams can slow down an office network that is shared with computers.',
+          'For HDMI over Ethernet networks, see the [LKV683PoE](/shop/audio-visual/lenkeng-lkv683poe-4-0-hdmi-over-ip-extender-with-poe/). If you only need to feed eight screens from one player, the [1 to 8 HDMI extender splitter kit](/shop/cables-connectors/lenkeng-1-to-8-hdmi-extender-splitter-kit/) is simpler.',
+        ],
+      },
+      {
+        heading: 'Do you need a splitter, a switch or a matrix?',
+        paragraphs: [
+          'A splitter sends one source to several screens. A switch lets one screen choose between several sources. A matrix does both, so any screen can show any source. A multiviewer is different again, because it puts several pictures on one screen at the same time. Pick the simplest one that does the job.',
+          'We list a [two-way splitter](/shop/audio-visual/lenkeng-lv312v2-hdmi-splitter-with-hdr-and-edid/), an [8x8 HDMI matrix switcher](/shop/audio-visual/lenkeng-4k-60hz-8x8-matrix-switcher/) and a [four-input HDMI multiviewer](/shop/audio-visual/lenkeng-4x1-hdmi-quad-screen-multiviewer-switch/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can an HDMI extender over Cat6 carry a mouse and keyboard?', a: 'A KVM model can. The [4K KVM extender](/shop/cables-connectors/lenkeng-4k-hdmi-extender-with-kvm-support-over-single-cat6-6a-cable/) sends video and USB control along one cable.' },
+      { q: 'Do you have an RCA to HDMI converter?', a: 'Yes. The [converter](/shop/audio-visual/lenkeng-rca-to-hdmi-converter/) lets old players and consoles work on a new TV. It will not make the old picture sharper.' },
+      { q: 'Can I plug the extender into my router?', a: 'Not with a point-to-point kit. It needs its own direct cable. Only the IP models are made to run through a network.' },
+      { q: 'Can you help me plan a job?', a: 'Yes. [Tell us](/contact/) the distance, the picture size and the number of screens, and we will suggest parts.' },
+    ],
+  },
+
+  midas: {
+    title: 'Midas Mixer Range: M32, MR18 & DM Series',
+    description: 'Choose a Midas mixer for bands, churches and tours: DM12, DM16, MR12, MR18, M32C, M32R LIVE and M32 LIVE. AUD inc. GST, Australian stock.',
+    h1: 'Midas Mixer and Preamp Range',
+    intro: 'A Midas mixer is a popular choice for live sound because of its clean microphone preamps. We stock small analogue desks, rack mixers and full digital consoles.',
+    sections: [
+      {
+        heading: 'Which Midas mixer should you choose?',
+        paragraphs: [
+          'Count your inputs, then add a few spares. A duo may need four, while a full band with drums can need sixteen or more. Next, think about who will run it. A desk with a knob for each job is easy for volunteers to learn. A digital mixer can do more, but it takes some training.',
+          'For simple analogue mixing, see the [Midas DM12](/shop/dj-live-sound/midas-dm12-12-input-analogue-mixer-w-midas-preamps/) and the [Midas DM16](/shop/dj-live-sound/midas-dm16-16-input-analogue-mixer-w-midas-preamps/). For a digital Midas mixing console with faders, see the [Midas M32R LIVE](/shop/dj-live-sound/midas-m32r-live-digital-mixing-console/).',
+        ],
+      },
+      {
+        heading: 'Is a rack mixer without faders a good idea?',
+        paragraphs: [
+          'It is, if you are happy to mix from a tablet or laptop. You can walk around the room and hear what the crowd hears. The box is small and can sit on stage, which means fewer long cables. Bring a good WiFi router and a wired backup, because the signal can drop in a crowded venue.',
+          'The [Midas MR12](/shop/dj-live-sound/midas-mr12-12-input-digital-mixer/) suits duos and small bands. The [Midas MR18 mixer](/shop/dj-live-sound/midas-mr18-18-input-digital-mixer/) handles larger groups. The [Midas M32C](/shop/dj-live-sound/midas-m32c-digital-rack-mixer/) is the rack version of the M32.',
+        ],
+      },
+      {
+        heading: 'What do you need for a large show?',
+        paragraphs: [
+          'You need more channels, more outputs and a way to save your settings between acts. A full-size console gives each engineer more faders within reach, so changes are faster. Plan the stage box and cable runs early. It also helps to give the performers control of their own headphone mix.',
+          'The [M32 LIVE](/shop/dj-live-sound/midas-m32live-digital-mixer-console/) is the largest desk we list. The [Midas DP48](/shop/dj-live-sound/midas-dp48-dual-ch-personal-monitor-mixer/) lets players adjust their own mix.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can a Midas mixer record a show?', a: 'Many digital models can record several tracks by USB or to a card. Check the product page for the number of tracks.' },
+      { q: 'Do you stock Midas studio gear?', a: 'Yes. We list the [522 compressor](/shop/music-audio/midas-500-series-compressor-limiter-522-v2/) and [512 equaliser](/shop/music-audio/midas-500-series-parametric-equaliser-512-v2/) for 500 series racks.' },
+      { q: 'Do the 500 series units work alone?', a: 'No. They need a 500 series rack or case, which gives them power and connections.' },
+      { q: 'Can a church buy a Midas mixer on an invoice?', a: 'Please [contact us](/contact/) with your list and your ABN, and we will tell you the options for your order.' },
+    ],
+  },
+
+  'music-nomad': {
+    title: 'Music Nomad: Brass, Piano & Vinyl Care',
+    description: 'Shop Music Nomad care kits for trumpet, trombone, woodwind, piano and vinyl records, plus polish and cloths. AUD inc. GST, Australian stock.',
+    h1: 'Music Nomad Cleaning and Care Products',
+    intro: 'Music Nomad makes cleaners, polishes and brushes for musical instruments. Our range covers brass, woodwind, pianos and vinyl records.',
+    sections: [
+      {
+        heading: 'Which Music Nomad products do you need?',
+        paragraphs: [
+          'Choose by the instrument and its finish. A lacquered trumpet needs a different polish from a silver one. A wooden clarinet needs bore oil, while a plastic one does not. For a school player, a full kit is the easiest start, because it has the brushes and cloths in one pack.',
+          'The [trumpet cleaning kit](/shop/brass-woodwind/music-nomad-premium-trumpet-cleaning-and-care-kit-6-pce/) has six pieces, and the [trombone kit](/shop/brass-woodwind/music-nomad-premium-trombone-cleaning-and-care-kit-5-pce/) has five. Most other Music Nomad products here cost under $20.',
+        ],
+      },
+      {
+        heading: 'How do you clean a brass instrument safely?',
+        paragraphs: [
+          'Wipe it after each time you play, because sweat marks the finish. Every month or so, wash the inside with lukewarm water and a soft brush. Never use hot water, as it can damage lacquer. Dry each part well, then grease the slides and oil the valves. If a slide is stuck, take it to a technician.',
+          'Use the [lacquer polish](/shop/brass-woodwind/music-nomad-brass-and-woodwind-lacquer-polish-120ml/) on lacquer and the [silver polish](/shop/brass-woodwind/music-nomad-silver-and-silver-plating-polish-120ml/) on silver. Do not swap them. The [slide grease](/shop/brass-woodwind/music-nomad-tuning-slide-grease-lube-for-brass-instruments/) is for tuning slides.',
+        ],
+      },
+      {
+        heading: 'What should you use on a piano or keyboard?',
+        paragraphs: [
+          'Use a cleaner made for the surface. Household sprays can leave a film or harm the finish. Put the cleaner on the cloth and never straight onto the keys, so nothing runs down between them. Turn an electric keyboard off first. Test any product on a small hidden spot before you do the whole case.',
+          'The [Key One](/shop/keys-synths/music-nomad-all-purpose-key-one-cleaner/) is a Music Nomad cleaner for keys. The [Piano One](/shop/keys-synths/music-nomad-piano-one-all-in-1-cleaner-polish-and-wax-for-gloss-pianos/) is a Music Nomad all in one cleaner, polish and wax for gloss pianos.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use Music Nomad polish on a matte finish?', a: 'Check the label first. Polish can turn a matte surface shiny in patches, so use a dry cloth if you are not sure.' },
+      { q: 'Do you have a kit for vinyl records?', a: 'Yes. The [6-in-1 vinyl kit](/shop/dj-live-sound/music-nomad-6-in-1-vinyl-record-care-kit/) has what you need to clean records at home.' },
+      { q: 'What is bore oil for?', a: 'It helps stop a wooden clarinet or oboe from drying out. See the [bore oil](/shop/brass-woodwind/music-nomad-bore-oil-cleaner-and-conditioner-60ml/), and ask your teacher how often to use it.' },
+      { q: 'Do you ship Music Nomad Australia-wide?', a: 'Yes. Delivery costs for small orders are on our [shipping](/shipping/) page.' },
+    ],
+  },
+
+  nanuk: {
+    title: 'Nanuk Cases for Cameras, Drones & Cinema',
+    description: 'Compare Nanuk cases by size: 915 drone case, 918 to 975 Pro Photo Kits, 935 on wheels and a Sony BURANO case. AUD inc. GST, Australian stock.',
+    h1: 'Nanuk Cases for Cameras and Drones',
+    intro: 'Nanuk cases are hard, waterproof cases that keep gear safe from knocks, dust and rain. We stock camera kits, drone cases and one made for the Sony BURANO.',
+    sections: [
+      {
+        heading: 'Which Nanuk cases fit your camera gear?',
+        paragraphs: [
+          'Lay your gear on a table the way you would pack it, then measure the width, length and height. Leave a little space for padding around each item. A bigger number usually means a bigger case, but not always, so read the inside size. If you plan to buy another lens soon, go up one size.',
+          'The Pro Photo Kits have padded dividers and a lid organiser. Start with the [918](/shop/cases-bags/nanuk-918-camera-case-pro-photo-kit/) or [920](/shop/cases-bags/nanuk-920-camera-case-pro-photo-kit/). The [Nanuk 950](/shop/cases-bags/nanuk-950-camera-case-pro-photo-kit/) and [Nanuk 955](/shop/cases-bags/nanuk-955-camera-case-pro-photo-kit/) hold larger kits.',
+        ],
+      },
+      {
+        heading: 'Should you choose foam or dividers?',
+        paragraphs: [
+          'Dividers move, so they suit photographers who change their kit from job to job. Foam is cut to a shape, so it holds one set of gear more tightly. Drones and cinema cameras travel best in foam made for them. A Nanuk camera case with dividers is the easier choice for lenses and camera bodies.',
+          'For drones, the [Nanuk 915](/shop/cases-bags/nanuk-915-hard-shell-case-for-dji-mini-3-mini-4-pro-fly-more-combo-black/) is made for the DJI Mini 3 and Mini 4 Pro. For cinema, see the [960 for Sony BURANO](/shop/cases-bags/nanuk-960-sony-burano/).',
+        ],
+      },
+      {
+        heading: 'Can you take one on a plane?',
+        paragraphs: [
+          'Some sizes are made with carry-on travel in mind, but every airline sets its own size and weight limits. Measure the outside of the case, with the wheels and handle, and weigh it when full. Put spare lithium batteries in the cabin with you. For checked cases, use locks your airline and airport accept.',
+          'The [Nanuk 935](/shop/cases-bags/nanuk-935-wheeled-hard-case-w-foam-28-5l/) has wheels and is a popular travel size. For heavy kits, the [962](/shop/cases-bags/nanuk-962-pro-photo-kit/) and [975](/shop/cases-bags/nanuk-975-pro-photo-kit/) have more room.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Nanuk protective cases waterproof?', a: 'They have a seal and are listed as waterproof. Keep the seal clean, because sand or hair can let water in.' },
+      { q: 'What is the Nanuk 995 for?', a: 'The [995](/shop/cases-bags/nanuk-995-for-dji-ground-station-rtk/) we list is set up for a DJI ground station. It is one of the longest cases in the range.' },
+      { q: 'Do you stock Nanuk cases for firearms?', a: 'We list the [988 rifle case](/shop/cases-bags/nanuk-988-4-up-rifle-case/). Follow the storage and transport laws in your state or territory.' },
+      { q: 'Do you ship Nanuk cases Australia-wide?', a: 'Yes. We ship to every state and territory, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  'tc-helicon': {
+    title: 'TC Helicon Vocal Pedals, Amps & GoXLR',
+    description: 'Compare TC Helicon gear for singers and streamers: VoiceTone pedals, Harmony amps, GoXLR mixers and microphones. AUD inc. GST, Australian stock.',
+    h1: 'TC Helicon Gear for Singers and Streamers',
+    intro: 'TC Helicon makes tools for the voice. We stock vocal pedals, acoustic amps with vocal effects, and the GoXLR range for streaming.',
+    sections: [
+      {
+        heading: 'Which TC Helicon product should you choose?',
+        paragraphs: [
+          'Start with where you use your voice. On stage, a small pedal adds echo or reverb and gives you control of it. For solo acoustic gigs, an amp with vocal effects can replace several boxes. For streaming and podcasts, choose a desk unit that mixes your microphone, game and music. Each one solves a different problem.',
+          'Singers can start with a VoiceTone pedal. Guitar players who sing can look at a Harmony amp. Streamers can start with the [GoXLR Mini](/shop/music-audio/tc-helicon-goxlr-mini-all-in-one-audio-interface/).',
+        ],
+      },
+      {
+        heading: 'What do the VoiceTone pedals do?',
+        paragraphs: [
+          'Each pedal does one job, so it is easy to use in the dark on stage. Your microphone plugs into the pedal, and the pedal plugs into the mixer. An echo repeats your words, while a reverb makes a small room sound bigger. Use a little less than you think you need, because the room adds its own.',
+          'For echo and slapback, see the [TC Helicon E1](/shop/amps-effects/tc-helicon-voicetone-e1-echo-and-tap-delay-pedal/). For reverb, see the [TC Helicon R1](/shop/amps-effects/tc-helicon-voicetone-r1-vocal-tuned-reverb-pedal/). You can use both TC Helicon voice pedals together.',
+        ],
+      },
+      {
+        heading: 'Is the full GoXLR better than the Mini?',
+        paragraphs: [
+          'The full size unit has motorised faders, voice effects and buttons for sound clips. The Mini keeps the main controls for four sounds and takes less space on your desk. If you only want clean sound and quick volume changes, the smaller one is enough. Both are made for Windows computers, so check that before you buy.',
+          'The full [TC Helicon GoXLR](/shop/music-audio/tc-helicon-goxlr-compact-broadcast-mixer-w-midas-preamps/) also comes in [white](/shop/music-audio/tc-helicon-goxlr-white-compact-broadcast-mixer-w-midas-preamps/). The matching [TC Helicon mic](/shop/music-audio/tc-helicon-goxlr-mic-dynamic-broadcast-microphone-black/) is a dynamic type that picks up less room noise.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is the difference between the V60 and V100?', a: 'It is mainly power. The [TC Helicon V60](/shop/amps-effects/tc-helicon-harmony-v60-acoustic-amplifier-w-built-in-effects-looper-footswitch/) suits small rooms, and the [TC Helicon V100](/shop/amps-effects/tc-helicon-harmony-v100-acoustic-amplifier-w-built-in-effects-looper-footswitch/) is louder.' },
+      { q: 'Can I record guitar to my phone?', a: 'Yes. The [GO GUITAR PRO](/shop/music-audio/tc-helicon-go-guitar-pro-guitar-interface-for-mobile-devices/) connects a guitar to a phone, tablet or computer.' },
+      { q: 'Do TC Helicon vocal pedals work with any microphone?', a: 'They use an XLR microphone lead. Some microphones need phantom power, so check that the pedal supplies it.' },
+      { q: 'Can you help me connect one to my mixer?', a: 'Yes. [Send us](/contact/) your mixer and microphone models, and we will explain which leads you need.' },
+    ],
+  },
+
+  'way-huge': {
+    title: 'Way Huge Pedals: Fuzz, Drive & Delay',
+    description: 'Shop Way Huge pedals: Swollen Pickle and Doom Hammer fuzz, STO and Supa-Lead drives, Aqua-Puss delay and more. AUD inc. GST, Australian stock.',
+    h1: 'Way Huge Pedals for Guitar',
+    intro: 'Way Huge pedals have odd names and big sounds. The range is mostly fuzz, overdrive and analogue delay, and many come in the small “Smalls” size.',
+    sections: [
+      {
+        heading: 'Which Way Huge pedals should you try first?',
+        paragraphs: [
+          'Pick by the sound you are missing. If your amp is clean and you want grit, choose an overdrive. If you want a thick wall of sound, choose a fuzz. If your tone is good but feels dry, choose a delay or chorus. Buy one, learn it well, and then think about the next one.',
+          'For light grit, the [Way Huge STO pedal](/shop/amps-effects/way-huge-smalls-sto-overdrive-pedal/) is a safe start. The [Supa-Lead](/shop/amps-effects/way-huge-smalls-supa-lead-overdrive-pedal/) and the [Way Huge Conspiracy Theory](/shop/amps-effects/way-huge-smalls-conspiracy-theory-overdrive-pedal/) are two more overdrives.',
+        ],
+      },
+      {
+        heading: 'What is the difference between the fuzz models?',
+        paragraphs: [
+          'Some are smooth and wide, some are rough and broken up, and some add a note an octave lower. A fuzz with a scoop or mid control is easier to fit in with a band, because the middle of your tone is what people hear. Listen to a few clips, then compare them at the same volume.',
+          'The [Way Huge Swollen Pickle](/shop/amps-effects/way-huge-smalls-swollen-pickle-fuzz-pedal/) is the famous one, and there is a [full-size MkII](/shop/amps-effects/way-huge-swollen-pickle-mkii-jumbo-fuzz-pedal/). The [Way Huge Doom Hammer](/shop/amps-effects/way-huge-smalls-doom-hammer-fuzz/) is thick and heavy. The [Way Huge Stone Burner](/shop/amps-effects/way-huge-wm81-stone-burner-sub-atomic-fuzz-pedal/) reaches down low.',
+        ],
+      },
+      {
+        heading: 'Why choose an analogue delay?',
+        paragraphs: [
+          'An analogue delay gets darker with each repeat, so the echoes sit behind your playing and do not get in the way. A digital delay is clearer and usually has longer times and presets. If you want a warm slapback or gentle echo, analogue is a lovely choice. If you need exact, long repeats, go digital.',
+          'The [Way Huge Aqua-Puss](/shop/amps-effects/way-huge-smalls-aqua-puss-analog-delay-mkiii-pedal/) is simple and small. The [Way Huge Supa-Puss](/shop/amps-effects/way-huge-supa-puss-analog-delay-pedal/) gives up to 900 milliseconds and more control.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What does the Way Huge Attack Vector do?', a: 'The [Attack Vector](/shop/amps-effects/way-huge-smalls-attack-vector-phaser-envelope-filter-pedal/) joins a phaser and an envelope filter, so it can swirl or quack as you pick.' },
+      { q: 'Is there a chorus?', a: 'Yes. The [Way Huge Blue Hippo](/shop/amps-effects/way-huge-smalls-blue-hippo-analog-chorus-pedal/) is an analogue chorus with only speed and depth to set.' },
+      { q: 'Which power supply do Way Huge pedals use?', a: 'Many use 9V DC, but check the label on yours. The wrong voltage or plug can damage a pedal.' },
+      { q: 'Can I return a pedal if I do not like the sound?', a: 'Please read our [returns](/returns/) page before you order. It explains the time limit and the condition we need.' },
+    ],
+  },
+
+  'fender-studio': {
+    title: 'Fender Studio USB-C Audio Interface Range',
+    description: 'Choose a Fender Studio USB-C audio interface: AudioBox GO, Quantum LT and Quantum HD, plus Motion controllers. AUD inc. GST, Australian stock.',
+    h1: 'Fender Studio USB-C Audio Interface Range',
+    intro: 'A USB-C audio interface connects a microphone or guitar to your computer. Fender Studio is the new name for gear that was sold under the PreSonus brand.',
+    sections: [
+      {
+        heading: 'Which USB-C audio interface do you need?',
+        paragraphs: [
+          'Count the things you record at the same time. One singer with a guitar needs two inputs. A podcast with four people needs four microphone inputs. A drum kit or full band needs eight or more. Buy a little above what you need now, because adding inputs later often means buying a new box.',
+          'For one or two sources, see the [Quantum LT 2](/shop/music-audio/fender-quantum-lt2-2x2-24-bit-192-khz-usb-c-audio-interface/). For more, see the [Quantum LT 16](/shop/music-audio/fender-quantum-lt16-16x8-24-bit-192-khz-usb-c-audio-interface/). The [AudioBox GO](/shop/music-audio/fender-audiobox-go-ultra-compact-mobile-2x2-usb-c-audio-interface-black/) is a tiny portable audio interface.',
+        ],
+      },
+      {
+        heading: 'What do the Quantum HD models add?',
+        paragraphs: [
+          'They have more inputs and outputs, digital connections and controls for bigger studios. That matters if you record bands, use outside gear or run several headphone mixes. For home vocals and guitar, the LT models do the job for much less. Spend the money you save on a good microphone and some room treatment.',
+          'Compare the [Quantum HD 2](/shop/music-audio/fender-quantum-hd2-20x24-24-bit-192-khz-usb-c-audio-interface/) with the [Quantum HD 8](/shop/music-audio/fender-quantum-hd8-26x30-24-bit-192-khz-usb-c-audio-interface/). Both can work as an audio interface for guitar, vocals and more.',
+        ],
+      },
+      {
+        heading: 'Is a bundle good value for beginners?',
+        paragraphs: [
+          'It is if you own nothing yet. A bundle gives you the interface, headphones and a microphone that work together, so you can record on the first day. If you already have good headphones, buy the interface alone. Remember that you also need recording software, and check which version comes in the box.',
+          'The [Creator Bundle](/shop/music-audio/fender-quantum-lt2-creator-bundle-w-interface-heaphones-and-microphone/) has headphones and a microphone. The [Complete Bundle](/shop/music-audio/fender-quantum-lt2-complete-bundle-w-interface-h-ph-mic-and-eris35-speakers/) adds a pair of speakers.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is this the same as PreSonus Quantum?', a: 'Fender moved the PreSonus Quantum and PreSonus AudioBox lines to its own name in January 2026. Older boxes may still show the PreSonus logo.' },
+      { q: 'Will a USB-C audio interface work with a Mac?', a: 'These connect by USB-C, so they suit an audio interface for Mac or Windows. Check the system version listed by the maker first.' },
+      { q: 'Are the Motion units a MIDI controller keyboard?', a: 'No. The [Motion 16](/shop/keys-synths/fender-motion-16-controller/) and [Motion 32](/shop/keys-synths/fender-motion-32-controller/) use pads, not piano keys. They play sounds and beats in your software.' },
+      { q: 'Why does a USB audio interface need a driver?', a: 'Some do and some do not. A driver can lower the delay you hear while recording, so install the latest one from the maker’s own site.' },
+    ],
+  },
+
+  kramer: {
+    title: 'Kramer AV Cables & HDBaseT Extenders',
+    description: 'Shop Kramer AV gear: slim PICO HDMI cables, heavy-duty PRO cables up to 10.7m and an HDBaseT sender and receiver. AUD inc. GST, local stock.',
+    h1: 'Kramer AV Cables and Extenders',
+    intro: 'Kramer AV gear is used in meeting rooms, schools and event racks. We stock HDMI cables in many lengths, plus boxes that send HDMI over long distances.',
+    sections: [
+      {
+        heading: 'Which Kramer AV cable should you choose?',
+        paragraphs: [
+          'Measure the run first, then pick the type. A slim cable bends easily and suits tight racks, desks and small screens. A thicker cable suits longer runs and gear that is plugged in and out a lot. Choose the shortest one that reaches with a little slack, because a stretched cable puts strain on the socket.',
+          'The slim PICO cables come in [1ft](/shop/cables-connectors/kramer-c-hm-hm-pico-bk-1-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet/), [2ft](/shop/cables-connectors/kramer-c-hm-hm-pico-bk-2-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet/), [3ft](/shop/cables-connectors/kramer-c-hm-hm-pico-bk-3-ultra-slim-flexible-high-speed-hdmi-cable-with-ethernet/) and [10ft](/shop/cables-connectors/kramer-c-hm-hm-pico-bk-10-ultra-slim-flexible-high-speed-hdmi-cable-with-etherne/) lengths.',
+        ],
+      },
+      {
+        heading: 'When do the PRO cables make sense?',
+        paragraphs: [
+          'Use them for permanent rooms, stages and hire kits, where a loose plug would stop the show. They have a tougher build and plugs that grip the socket. They cost more than a basic lead, so you do not need them for a TV at home. Check that the length and picture format you need are both supported.',
+          'Choose from [3m](/shop/cables-connectors/kramer-c-hm-hm-pro10-premium-high-speed-hdmi-cable-with-ethernet-3m/), [4.6m](/shop/cables-connectors/kramer-c-hm-hm-pro15-premium-high-speed-hdmi-cable-with-ethernet-4-6m/), [7.6m](/shop/cables-connectors/kramer-c-hm-hm-pro25-premium-high-speed-hdmi-cable-with-ethernet-7-6m/) and [10.7m](/shop/cables-connectors/kramer-c-hm-hm-pro35-premium-high-speed-hdmi-cable-with-ethernet-10-7m/).',
+        ],
+      },
+      {
+        heading: 'How do you send HDMI further than a cable can?',
+        paragraphs: [
+          'Use an extender. One box at the source changes the signal so it can travel along network-style cable. A second box at the screen changes it back to HDMI. This is neater than a very long HDMI lead and easier to pull through a wall. You need both boxes, so do not order only one.',
+          'The [TP-580T](/shop/audio-visual/kramer-tp-580t-hdbaset-twisted-pair-transmitter/) sends and the [TP-580R](/shop/audio-visual/kramer-tp-580r-twisted-pair-receiver/) receives. Together they make an HDBaseT HDMI extender that runs HDMI over Cat6 or similar cable.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is this the same company as Kramer guitars?', a: 'No. Kramer AV makes audio-visual equipment. The guitar brand is a different company that shares the name.' },
+      { q: 'Is an HDMI extender the same as an HDMI extender cable?', a: 'No. An extender uses two powered boxes. An extender cable is just a longer lead, and it works only over short distances.' },
+      { q: 'Can I run the TP-580 pair through a network switch?', a: 'No. It needs a direct cable from one box to the other. It uses the same type of plug as a network, but not the same signal.' },
+      { q: 'Do you supply Kramer Australia-wide?', a: 'Yes. We ship to every state and territory. For a large room fit-out, [send us](/contact/) your list and we will quote it.' },
+    ],
+  },
+
+  'lauten-audio': {
+    title: 'Lauten Audio Studio & Drum Microphones',
+    description: 'Compare Lauten Audio microphones: Black LA-220, LA-120 and LA-320, Synergy drum mics, Clarion, Atlantis and Eden. AUD inc. GST, local stock.',
+    h1: 'Lauten Audio Microphones',
+    intro: 'Lauten Audio makes condenser microphones for studios. The Black models are for smaller budgets, the Synergy models suit drums and stages, and the Signature models sit at the top.',
+    sections: [
+      {
+        heading: 'Which Lauten Audio microphone should you choose?',
+        paragraphs: [
+          'Begin with what you record most. For a voice, choose a large microphone that you sing into from the side. For acoustic guitar or cymbals, a matched pair of small microphones is a good choice. For drums, use models made for each drum. Then set your budget, and leave some for a stand, a cable and a pop filter.',
+          'The [Lauten LA-220](/shop/music-audio/lauten-audio-black-la-220-v2-fet-condenser-microphone/) is a large diaphragm condenser mic at a fair price. The [LA-120 pair](/shop/music-audio/lauten-audio-black-la-120-v2-small-diaphragm-condenser-microphone-pair/) suits stereo recording.',
+        ],
+      },
+      {
+        heading: 'What is special about the drum microphones?',
+        paragraphs: [
+          'Many drum microphones are dynamic types. The Synergy models are condensers, which pick up more detail and a sharper attack. The hard part on a kit is keeping the cymbals out of the other microphones, so these are built to reject sound from around them. Place each one carefully and check that the drummer cannot hit it.',
+          'There is a [Lauten Audio snare mic](/shop/music-audio/lauten-audio-ls408-snare-mic/), a [Lauten Audio tom mic](/shop/music-audio/lauten-audio-ls508-tom-mic/) and a [Lauten Audio kick mic](/shop/music-audio/lauten-audio-ls-608-kick-mic/).',
+        ],
+      },
+      {
+        heading: 'Do you need a tube microphone?',
+        paragraphs: [
+          'No, but some singers love them. A tube can add a soft, rich colour to a voice. A FET microphone is usually cleaner, costs less and needs less care. If you record many kinds of music, start with a FET model. If you know the sound you want for one voice, a tube may be worth it.',
+          'The [LA-320](/shop/music-audio/lauten-audio-black-la-320-v2-tube-condenser-microphone/) is the lower-cost tube model. The [Lauten Audio Eden](/shop/music-audio/lauten-audio-signature-eden-lt-386-tube-condenser-microphone/) is the top tube model we list.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do these microphones need phantom power?', a: 'The FET condensers do, so your interface or mixer needs a 48V switch. Tube models use their own power supply.' },
+      { q: 'How do the Clarion and Atlantis differ?', a: 'Both are FET Signature models. The [Lauten Audio Clarion](/shop/music-audio/lauten-audio-signature-clarion-fc-357-classic-fet-condenser-microphone/) costs less, and the [Lauten Audio Atlantis](/shop/music-audio/lauten-audio-signature-atlantis-fc-387-fet-condenser-microphone/) has more voicing options.' },
+      { q: 'Which Lauten Audio model suits a noisy room?', a: 'Look at the [LS-208](/shop/music-audio/lauten-audio-synergy-ls-208-noise-rejecting-condenser-microphone/), which is listed as noise rejecting. No microphone can remove all room noise.' },
+      { q: 'Can I pay in stages?', a: 'Yes, on eligible orders. Read our [financing](/financing/) page for the options and terms.' },
+    ],
+  },
+
+  lumens: {
+    title: 'Lumens Ladibug Document Camera Range',
+    description: 'Choose a Lumens Ladibug document camera for class, court or online teaching, plus a video soundbar and NDI boxes. AUD inc. GST, local stock.',
+    h1: 'Lumens Ladibug Document Camera Range',
+    intro: 'A Lumens Ladibug document camera shows a page, a book or a small object on a big screen. It is a favourite in classrooms, training rooms and online lessons.',
+    sections: [
+      {
+        heading: 'Which Lumens Ladibug document camera should you choose?',
+        paragraphs: [
+          'Decide how it will connect. A USB model plugs into a computer and suits online lessons. A model with HDMI can go straight to a TV or projector, so you do not need a computer. Then think about size. A folding camera fits in a bag, while a desktop unit stays on the teacher’s desk and has its own lights.',
+          'The [DC136](/shop/audio-visual/lumens-dc136-4k-portable-usb-document-camera/) is a small 4K model with a bendy neck. The [DC172](/shop/audio-visual/lumens-dc172-4k-hdmi-document-camera/) has HDMI and USB. The [DC193](/shop/audio-visual/lumens-dc193-20x-zoom-document-camera/) zooms in on fine detail.',
+        ],
+      },
+      {
+        heading: 'Is a document camera better than a webcam?',
+        paragraphs: [
+          'For showing paper and objects, yes. It points down, focuses close and shows the page the right way round. A webcam points at your face and often blurs small text. Many teachers use both, one for the face and one for the desk. Good light helps more than a higher number of pixels.',
+          'The [DC-F20](/shop/audio-visual/lumens-dc-f20-hd-2k-usb-document-camera/) is the lowest-cost Lumens option here. The [PC193](/shop/audio-visual/lumens-ladibug-pc193-hd-document-camera-black/) is a Lumens Ladibug HD model.',
+        ],
+      },
+      {
+        heading: 'What suits a large room or a meeting space?',
+        paragraphs: [
+          'In a lecture room or court, a ceiling model keeps the desk clear and cannot be knocked. It needs an installer. For meetings, choose a unit that has a camera, microphones and speakers in one bar. That keeps the cables short and means there is less for people to set up before each call.',
+          'See the [CL511 ceiling camera](/shop/audio-visual/lumens-cl-511-4k-ceiling-mount-document-camera/) and the [PS753 desktop model](/shop/audio-visual/lumens-ps753-4k-desktop-document-camera/). For calls, the [MS-10](/shop/audio-visual/lumens-ms-10-video-soundbar-with-auto-framing-eptz-5x-beamforming-mic-array-and-speakers/) is a soundbar and camera in one.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can the MS-10 be a video conferencing camera for Teams?', a: 'It connects by USB like a webcam and speaker. Check with your IT team if your workplace needs certified audio visual video conferencing equipment.' },
+      { q: 'Does a Lumens Ladibug document camera need software?', a: 'With HDMI you can use it alone. With USB it works as a USB camera in most video apps, and the Ladibug software adds drawing and recording tools.' },
+      { q: 'What are the OIP boxes for?', a: 'They send video over a network. The [N40E](/shop/audio-visual/lumens-oip-n40e-video-to-ip-ndi-hx-hd-encoder/) sends and the [N60D](/shop/audio-visual/lumens-oip-n60d-av-over-ip-and-ndi-hx-4k-decoder/) receives, so classroom audio visual systems can share pictures between rooms.' },
+      { q: 'Can a school order several units?', a: 'Yes. [Contact us](/contact/) with the models and numbers you need, and we will reply with a quote.' },
+    ],
+  },
+
+  maestro: {
+    title: 'Maestro Acoustic Guitar with Pickup & Bag',
+    description: 'Compare Maestro models from Singapore. Choose an acoustic guitar with pickup, a dreadnought or a travel size, each with gig bag. AUD inc. GST.',
+    h1: 'Maestro Acoustic Guitar with Pickup or Without',
+    intro: 'Maestro is a guitar maker from Singapore. You can choose an acoustic guitar with pickup for the stage, or a plain one for home, and each comes with a gig bag.',
+    sections: [
+      {
+        heading: 'Do you need an acoustic guitar with pickup?',
+        paragraphs: [
+          'You need one if you play through a PA or an amp, or if you plan to. A pickup gives you a steady sound and lets you move around on stage. If you only play at home, a plain guitar costs less and sounds the same in the room. A technician can also fit a pickup later.',
+          'The [Raffles with armrest and LR Baggs pickup](/shop/guitars-basses/maestro-project-x-x1-ra-ele-raffles-acoustic-guitar-w-armrest-gigbag-lr-baggs-pi/) and the [dreadnought with pickup](/shop/guitars-basses/maestro-project-x-x1-sd-ele-dreadnought-acoustic-guitar-w-gigbag-lr-baggs-pickup/) are both ready to plug in.',
+        ],
+      },
+      {
+        heading: 'Which body shape should you choose?',
+        paragraphs: [
+          'Acoustic guitar sizes change both comfort and sound. A dreadnought is wide and strong, so it suits strumming and singing along. A small jumbo is round and rich. An OM shape is slimmer at the waist and suits fingerpicking. A travel size is the easiest to carry. Sit with each shape if you can before you decide.',
+          'The [X1-SD](/shop/guitars-basses/maestro-project-x-x1-sd-dreadnought-acoustic-guitar-w-gigbag/) is a dreadnought acoustic guitar. The [X1-RA Raffles](/shop/guitars-basses/maestro-project-x-x1-ra-raffles-acoustic-guitar-w-gigbag/) is a small jumbo. The [X1-VI Victoria](/shop/guitars-basses/maestro-project-x-x1-vi-victoria-acoustic-guitar-w-gigbag/) is the slimmer shape, and the [X1-TE](/shop/guitars-basses/maestro-project-x-x1-te-travel-acoustic-guitar-w-gigbag/) is a travel acoustic guitar.',
+        ],
+      },
+      {
+        heading: 'What do the Cardinal models add?',
+        paragraphs: [
+          'The Project X line is the lower-priced way into the brand. The Cardinal line costs more, uses different woods for the back and sides, and is sold as acoustic-electric. Mahogany tends to sound warm and even. Wenge is a dark, hard wood that tends to sound clear. The best way to choose is to listen to both.',
+          'Compare the [Raffles in mahogany](/shop/guitars-basses/maestro-cardinal-raffles-mh-acoustic-electric-guitar-w-gigbag/) with the [Raffles in wenge](/shop/guitars-basses/maestro-cardinal-raffles-we-acoustic-electric-guitar-w-gigbag/). The Victoria shape also comes in [mahogany](/shop/guitars-basses/maestro-cardinal-victoria-mh-acoustic-electric-guitar-w-gigbag/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a guitar gig bag included?', a: 'Yes, each Maestro guitar we list comes with one. A gig bag stops scratches, but use a hard case for flights.' },
+      { q: 'What is the armrest for?', a: 'It is a smooth edge where your arm sits on the body. It feels softer on your forearm in a long session.' },
+      { q: 'Do electro acoustic guitars need a battery?', a: 'Many do, to run the preamp. Unplug the lead when you stop playing, because leaving it in can drain the battery.' },
+      { q: 'Can I order an acoustic electric guitar Australia-wide?', a: 'Yes. Orders over $500 AUD ship free, so an acoustic guitar with pickup from this range has no delivery charge. See [shipping](/shipping/).' },
+    ],
+  },
+
+  numark: {
+    title: 'Numark DJ Controller, Mixer & Turntable Range',
+    description: 'Pick a Numark DJ controller for parties or practice: Mixtrack GO, Party Mix III and Party Mix Live, plus mixers. AUD inc. GST, local stock.',
+    h1: 'Numark DJ Controller and Mixer Range',
+    intro: 'A Numark DJ controller is a low-cost way to start mixing music. We stock small controllers, simple mixers, a portable turntable and headphones.',
+    sections: [
+      {
+        heading: 'Which Numark DJ controller is best for a beginner?',
+        paragraphs: [
+          'Choose one with two decks, a crossfader and pads, because those teach you the basics. If you want to play at home with friends, built-in lights are fun. If you do not own speakers, choose a model with them inside. Keep some money for headphones, as you need to hear the next song before the crowd does.',
+          'The [Numark Party Mix III](/shop/dj-live-sound/numark-party-mix-iii-dj-controller-w-built-in-light-show/) has a light show. The [Numark Party Mix Live](/shop/dj-live-sound/numark-party-mix-live-dj-controller-w-built-in-light-show-and-speakers/) adds speakers. The [Numark Mixtrack GO](/shop/dj-live-sound/numark-mixtrack-go-pocket-dj-controller/) is the pocket-size choice.',
+        ],
+      },
+      {
+        heading: 'Do you need a mixer as well?',
+        paragraphs: [
+          'Not with a controller, because the mixer is built in. You need a separate mixer if you use turntables or media players, or if you want to join microphones and music at an event. Count your sources, then choose a mixer with enough channels. A spare channel is helpful when a guest wants to plug in a phone.',
+          'The [Numark M4](/shop/dj-live-sound/numark-m4-3-channel-dj-mixer/) has three channels. The [Numark M6](/shop/dj-live-sound/numark-m6-usb-four-channel-usb-dj-mixer/) has four, and it connects to a computer by USB.',
+        ],
+      },
+      {
+        heading: 'Can you learn to scratch on Numark gear?',
+        paragraphs: [
+          'Yes. A small portable turntable is a good place to practise, because you can use it anywhere and it costs far less than two full decks. You also need a scratch record and a crossfader you can move quickly. Practise slowly with a simple beat. For club-level work, you will want full-size turntables later.',
+          'The [Numark PT01 Scratch](/shop/dj-live-sound/numark-pt01-scratch-portable-dj-turntable/) is made for this. If your needle is worn, see the [cartridge and stylus](/shop/dj-live-sound/numark-gt-entry-level-tt-cartridge-and-stylus-1/), and check that it fits your tonearm.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Numark DJ controller need a laptop?', a: 'Most work with software on a laptop, and some also work with a phone or tablet. Check the supported apps on the product page.' },
+      { q: 'Which headphones should I buy?', a: 'Start with the [HF125](/shop/dj-live-sound/numark-hf125-dj-headphones/). The [HF175](/shop/dj-live-sound/numark-hf175-dj-headphones/) is the step up. Keep the volume low to protect your hearing.' },
+      { q: 'Are Numark DJ decks good for a party?', a: 'Yes, for a house party. For a bigger room, connect the controller to powered speakers.' },
+      { q: 'Is the Numark Party Mix range sold in other colours?', a: 'Yes. The Party Mix III also comes in [cream](/shop/dj-live-sound/numark-party-mix-iii-dj-controller-w-built-in-light-show-cream/).' },
+    ],
+  },
+
+  'tech-21': {
+    title: 'Tech 21 SansAmp, Fly Rig & Wah Pedals',
+    description: 'Compare Tech 21 SansAmp pedals and Fly Rigs for electric and acoustic guitar, plus Killer Wail wahs and MIDI Mouse. AUD inc. GST, local stock.',
+    h1: 'Tech 21 SansAmp and Fly Rig Pedals',
+    intro: 'A Tech 21 SansAmp gives you the sound of a guitar amp without the amp. You can plug it straight into a PA or a recording interface.',
+    sections: [
+      {
+        heading: 'Which Tech 21 SansAmp should you choose?',
+        paragraphs: [
+          'If you want a whole pedal board in one small box, choose a Fly Rig. It joins an amp sound with effects such as delay and reverb. If you already have effects you like, choose a single pedal that gives you one type of amp sound. Acoustic players should pick the acoustic model, because the electric ones shape tone differently.',
+          'The [Fly Rig 5 v2](/shop/amps-effects/tech-21-sansamp-flyrig-5-v2-multi-effect-pedal/) is the all-round choice. The [Tech 21 RK5](/shop/amps-effects/tech-21-sansamp-ritchie-kotzen-rk5-guitar-pedal-preamp-v2/) is the Richie Kotzen version. The [Tech 21 acoustic FlyRig](/shop/amps-effects/tech-21-sansamp-acoustic-fly-rig-multi-effect-pedal/) is for acoustic guitar.',
+        ],
+      },
+      {
+        heading: 'What are the Character Plus pedals?',
+        paragraphs: [
+          'Each one copies the feel of a certain style of amp. One leans toward bright American sounds, while others lean toward British sounds from different years. They work in front of your own amp or straight into a mixer. Think of the records you like and choose the amp style you hear on them.',
+          'For American tones, see the [Tech 21 Blonde](/shop/amps-effects/tech-21-character-plus-series-screaming-blonde-pedal/). For British tones, see the [Mop Top Liverpool](/shop/amps-effects/tech-21-character-plus-series-mop-top-liverpool-pedal/) and the [Fuzzy Brit](/shop/amps-effects/tech-21-character-plus-series-fuzzy-brit-pedal/).',
+        ],
+      },
+      {
+        heading: 'Can you really play a gig without an amp?',
+        paragraphs: [
+          'Yes, many players do. You run the pedal to the PA and hear yourself through a floor monitor or in-ear system. It saves carrying a heavy amp, and the sound is the same each night. The feel is different, though, so rehearse this way first. Ask the sound engineer for a good monitor mix.',
+          'A pedal SansAmp also helps with quiet recording at home. The [Marty Friedman model](/shop/amps-effects/tech-21-marty-friedman-signature-sansamp/) is a signature SansAmp for lead players.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do other Tech 21 pedals use a light sensor?', a: 'Yes. The [Killer Wail wah](/shop/amps-effects/tech-21-killer-wail-wah-v2/) uses one in place of a normal wah control, so there is less to wear out and get scratchy.' },
+      { q: 'Is there a wah for bass?', a: 'Yes. The [Killer Wail Bass Wah](/shop/amps-effects/tech-21-killer-wail-bass-wah/) is voiced for bass, so you keep more of the low notes.' },
+      { q: 'What does the MIDI Mouse do?', a: 'The [MIDI Mouse](/shop/amps-effects/tech-21-midi-mouse-foot-controller-pedal/) changes presets on other gear with your foot. It can reach 128 patches.' },
+      { q: 'Does Tech 21 guitar gear come from the phone case brand?', a: 'No. The makers of Tech 21 SansAmp pedals and the phone case brand are separate companies.' },
+    ],
+  },
 };

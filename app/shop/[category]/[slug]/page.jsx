@@ -27,6 +27,7 @@ import ProductTabs from '@/components/ProductTabs';
 import SubcategoryListing from '@/components/SubcategoryListing';
 import { subSlug, findSubcategory } from '@/lib/subcategory';
 import { getDescription } from '@/lib/descriptions';
+import { getBrandByName, brandPageHref } from '@/lib/brands';
 import { fitTitle, fitDescription } from '@/lib/seoText';
 import { SUBCATEGORY_CONTENT } from '@/config/subcategoryContent';
 
@@ -121,6 +122,7 @@ export default async function ProductDetailPage({ params }) {
 
   const desc = await getDescription(product.category, product.slug);
   const faqSection = desc?.content.find((s) => s.faq);
+  const brand = getBrandByName(product.brand);
   const hasRating = product.rating != null;
   const reviews = hasRating ? getProductReviews(product.slug, 6) : [];
   const price = product.price;
@@ -282,7 +284,9 @@ export default async function ProductDetailPage({ params }) {
             <div>
               <div className="flex items-center justify-between text-xs mb-1.5">
                 <span className="font-mono font-bold text-amber-400 uppercase tracking-wider">
-                  {product.brand || 'Theatricalz'} · SKU: {product.sku || product.slug}
+                  {brand ? (
+                    <Link href={brandPageHref(brand.slug)} className="underline decoration-amber-400/40 underline-offset-4 hover:decoration-amber-400">{product.brand}</Link>
+                  ) : (product.brand || 'Theatricalz')} · SKU: {product.sku || product.slug}
                 </span>
                 <span className={`flex items-center gap-1.5 text-xs font-semibold text-emerald-400`}>
                   <span className={`w-2 h-2 rounded-full bg-emerald-400 animate-pulse`}></span>
@@ -294,6 +298,13 @@ export default async function ProductDetailPage({ params }) {
               <h1 className="text-xl sm:text-2xl lg:text-[1.65rem] font-extrabold text-white leading-snug tracking-tight">
                 {desc?.headline || product.name}
               </h1>
+
+              {brand && brand.count > 1 && (
+                <Link href={brandPageHref(brand.slug)} className="inline-flex items-center gap-1 mt-2 py-1 text-sm font-medium text-amber-400 hover:underline">
+                  See all {brand.count} {brand.name} products
+                  <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+              )}
 
               {/* Rating */}
               {hasRating && (

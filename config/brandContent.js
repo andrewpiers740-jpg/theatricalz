@@ -7397,15 +7397,15 @@ export const BRAND_CONTENT = {
 
   insta360: {
     title: 'Insta360 Camera Range & Accessories',
-    description: 'Compare each Insta360 camera we stock, the X5 and X4, plus selfie sticks, batteries, a motorcycle mount and the Flow 2 Pro. AUD inc. GST.',
+    description: 'Compare each Insta360 camera we stock, from the X3 to the X5, plus selfie sticks, batteries and the Flow 2 Pro. AUD inc. GST, local stock.',
     h1: 'Insta360 Camera and Accessory Range',
-    intro: 'An Insta360 camera films in every direction at once, so you can choose the angle later. We stock the X5 and X4 along with sticks, mounts and batteries.',
+    intro: 'An Insta360 camera films in every direction at once, so you can choose the angle later. We stock the X5, X4, X4 Air and X3 along with sticks, mounts and batteries.',
     sections: [
       {
         heading: 'Which Insta360 camera should you choose?',
         paragraphs: [
-          'The X5 is the newer of the two, and it has larger sensors, which help in the evening and indoors. The X4 still films in 8K and costs less than most X5 kits. If you film mostly in bright daylight, the X4 may be all you need. If you film at dusk, choose the X5.',
-          'See the [Insta360 X5 action camera](/shop/video/insta360-x5-360-8k-camera/) or the [X5 Essentials Bundle](/shop/video/insta360-x5-360-action-camera-essentials-bundle/). The [Insta360 X4 action camera](/shop/video/insta360-x4-360-degree-8k-camera/) is the older model.',
+          'The X5 is newer than the X4, and it has larger sensors, which help in the evening and indoors. The X4 still films in 8K and costs less. If you film mostly in bright daylight, the X4 may be all you need. If you film at dusk, choose the X5.',
+          'See the [Insta360 X5 action camera](/shop/video/insta360-x5/) or the [X5 Essentials Bundle](/shop/video/insta360-x5-360-action-camera-essentials-bundle/). The [Insta360 X4 action camera](/shop/video/insta360-x4-360-degree-8k-camera/) is the older 8K model. The [X4 Air](/shop/video/instaone-insta360-x4-air-360-camera/) is a smaller 8K camera, and the [X3 bundle](/shop/video/instaone-insta360-x3-standard-bundle/) costs the least.',
         ],
       },
       {

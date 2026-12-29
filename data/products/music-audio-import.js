@@ -6077,51 +6077,6 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "fender-quantum-lt4-4x2-24-bit-192-khz-usb-c-audio-interface",
-  "name": "Fender Quantum LT4 4x2 24 bit / 192 kHz USB-C Audio Interface",
-  "brand": "Fender Studio",
-  "category": "music-audio",
-  "subcategory": "Audio Interfaces",
-  "price": 227,
-  "sku": "fender-quantum-lt4-4x2-24-bit-192-khz-usb-c-audio-interface",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Audio interface from Fender Studio. Clean preamps for microphones and instruments.",
-  "description": "The Fender Quantum LT4 4x2 24 bit / 192 kHz USB-C Audio Interface is an audio interface from Fender Studio. Clean preamps for microphones and instruments. Connects to a computer for recording.",
-  "metaTitle": "Fender Quantum LT4 4x2 24 bit / 192 kHz USB-C Audio…",
-  "metaDescription": "Audio interface from Fender Studio. Clean preamps for microphones and instruments. The Fender Quantum LT4 4x2 24 bit / 192 kHz USB-C Audio Interface is an…",
-  "content": [
-   {
-    "h2": "Fender Quantum LT4 4x2 24 bit / 192 kHz USB-C Audio Interface Overview",
-    "body": "The Fender Quantum LT4 4x2 24 bit / 192 kHz USB-C Audio Interface is an audio interface from Fender Studio. Clean preamps for microphones and instruments. Connects to a computer for recording."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
-     },
-     {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
-     },
-     {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
-   }
-  ],
-  "images": [
-   "/images/products/music-audio/fender-quantum-lt4-4x2-24-bit-192-khz-usb-c-audio-interface.webp"
-  ]
- },
- {
   "slug": "fender-quantum-lt2-2x2-24-bit-192-khz-usb-c-audio-interface",
   "name": "Fender Quantum LT2 2x2 24 bit / 192 kHz USB-C Audio Interface",
   "brand": "Fender Studio",

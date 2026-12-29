@@ -5051,14 +5051,14 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "sku": "buffet-prodige-student-clarinet-bc2541-2",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. 0GB capacity.",
-  "description": "The Buffet Prodige Student Clarinet (BC2541-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing. Key details from the model name: 0GB capacity.",
+  "shortDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music.",
+  "description": "The Buffet Prodige Student Clarinet (BC2541-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing.",
   "metaTitle": "Buffet Prodige Student Clarinet (BC2541-2-0GB)",
-  "metaDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. 0GB capacity. The Buffet Prodige Student Clarinet (BC2541-2-0GB) is a…",
+  "metaDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. The Buffet Prodige Student Clarinet (BC2541-2-0GB) is a…",
   "content": [
    {
     "h2": "Buffet Prodige Student Clarinet Overview",
-    "body": "The Buffet Prodige Student Clarinet (BC2541-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing. Key details from the model name: 0GB capacity."
+    "body": "The Buffet Prodige Student Clarinet (BC2541-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing."
    },
    {
     "h2": "Key Features",
@@ -5186,14 +5186,14 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "sku": "buffet-crampon-b-flat-clarinet-e11-bc2501-2-0gb",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. 0GB capacity.",
-  "description": "The Buffet Crampon B Flat Clarinet - E11 (BC2501-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing. Key details from the model name: 0GB capacity.",
+  "shortDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music.",
+  "description": "The Buffet Crampon B Flat Clarinet - E11 (BC2501-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing.",
   "metaTitle": "Buffet Crampon B Flat Clarinet - E11 (BC2501-2-0GB)",
-  "metaDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. 0GB capacity. The Buffet Crampon B Flat Clarinet - E11 (BC2501-2-0GB)…",
+  "metaDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. The Buffet Crampon B Flat Clarinet - E11 (BC2501-2-0GB)…",
   "content": [
    {
     "h2": "Buffet Crampon B Flat Clarinet - E11 Overview",
-    "body": "The Buffet Crampon B Flat Clarinet - E11 (BC2501-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing. Key details from the model name: 0GB capacity."
+    "body": "The Buffet Crampon B Flat Clarinet - E11 (BC2501-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing."
    },
    {
     "h2": "Key Features",
@@ -5636,14 +5636,14 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "sku": "buffet-e12f-bflat-clarinet-b-and-w",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. 0GB capacity.",
-  "description": "The Buffet E12F Intermediate Clarinet - Silver-Plated Keys / Grenadilla Body (BC2512F-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing. Key details from the model name: 0GB capacity.",
+  "shortDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music.",
+  "description": "The Buffet E12F Intermediate Clarinet - Silver-Plated Keys / Grenadilla Body (BC2512F-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing.",
   "metaTitle": "Buffet E12F Intermediate Clarinet - Silver-Plated Keys /…",
-  "metaDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. 0GB capacity. The Buffet E12F Intermediate Clarinet - Silver-Plated…",
+  "metaDescription": "Woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. The Buffet E12F Intermediate Clarinet - Silver-Plated…",
   "content": [
    {
     "h2": "Buffet E12F Intermediate Clarinet - Silver-Plated Keys / Grenadilla Body Overview",
-    "body": "The Buffet E12F Intermediate Clarinet - Silver-Plated Keys / Grenadilla Body (BC2512F-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing. Key details from the model name: 0GB capacity."
+    "body": "The Buffet E12F Intermediate Clarinet - Silver-Plated Keys / Grenadilla Body (BC2512F-2-0GB) is a woodwind instrument from Buffet. The warm reed sound of concert and orchestral music. Designed for even, responsive playing."
    },
    {
     "h2": "Key Features",
@@ -5676,40 +5676,40 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "name": "Buffet Crampon B12 B Flat Clarinet w/Gig Bag (BC2540N-5-0GB)",
   "brand": "Buffet",
   "category": "brass-woodwind",
-  "subcategory": "Instrument Cases & Gig Bags",
+  "subcategory": "Clarinets, Oboes & Bassoons",
   "price": 888,
   "sku": "buffet-crampon-b12-b-flat-clarinet-w-gig-bag",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Instrument case from Buffet. Guards your instrument from knocks and weather. 0GB capacity, gig bag included.",
-  "description": "The Buffet Crampon B12 B Flat Clarinet w/Gig Bag (BC2540N-5-0GB) is an instrument case from Buffet. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: 0GB capacity, gig bag included.",
+  "shortDescription": "B flat student clarinet from Buffet Crampon with a light, tough ABS body. Gig bag included.",
+  "description": "The Buffet Crampon B12 B Flat Clarinet w/Gig Bag (BC2540N-5-0GB) is a student clarinet with a light, tough ABS body and nickel-plated keys. It comes with a gig bag.",
   "metaTitle": "Buffet Crampon B12 B Flat Clarinet w/Gig Bag (BC2540N-5-0GB)",
-  "metaDescription": "Instrument case from Buffet. Guards your instrument from knocks and weather. 0GB capacity, gig bag included. The Buffet Crampon B12 B Flat Clarinet w/Gig…",
+  "metaDescription": "Buffet Crampon B12 B flat student clarinet with a tough ABS body, nickel-plated keys and gig bag. AUD inc. GST, genuine Australian stock.",
   "content": [
    {
     "h2": "Buffet Crampon B12 B Flat Clarinet w/Gig Bag Overview",
-    "body": "The Buffet Crampon B12 B Flat Clarinet w/Gig Bag (BC2540N-5-0GB) is an instrument case from Buffet. Guards your instrument from knocks and weather. Handles and straps for getting to rehearsal. Key details from the model name: 0GB capacity, gig bag included."
+    "body": "The Buffet Crampon B12 B Flat Clarinet w/Gig Bag (BC2540N-5-0GB) is a student clarinet with a light, tough ABS body and nickel-plated keys. It comes with a gig bag."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "At a Glance",
-      "body": "0GB capacity, gig bag included."
+      "h3": "ABS Body",
+      "body": "Light to hold, and it copes with changes in humidity better than wood."
      },
      {
-      "h3": "Carry Comfort",
-      "body": "Handles and straps for getting to rehearsal."
+      "h3": "Nickel-Plated Keys",
+      "body": "Hard-wearing keywork for daily practice."
      },
      {
-      "h3": "Proper Fit",
-      "body": "Made for the instrument listed in the product name."
+      "h3": "Gig Bag Included",
+      "body": "A soft bag for carrying it to lessons and rehearsal."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For students, band members and touring musicians."
+    "body": "For beginners, school bands and players who want a spare clarinet for outdoor use."
    }
   ],
   "images": [
@@ -29756,14 +29756,14 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "sku": "bach-tenor-trombone-large-shank-mouthpiece-5gb",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Mouthpiece from Bach. Cup and rim design affect tone, range and endurance. 5GB capacity.",
-  "description": "The Bach Tenor Trombone Large Shank Mouthpiece 5GB is a mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name. Key details from the model name: 5GB capacity.",
+  "shortDescription": "Mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Size 5GB.",
+  "description": "The Bach Tenor Trombone Large Shank Mouthpiece 5GB is a mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name. Mouthpiece size: 5GB.",
   "metaTitle": "Bach Tenor Trombone Large Shank Mouthpiece 5GB",
-  "metaDescription": "Mouthpiece from Bach. Cup and rim design affect tone, range and endurance. 5GB capacity. The Bach Tenor Trombone Large Shank Mouthpiece 5GB is a mouthpiece…",
+  "metaDescription": "Mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Size 5GB. The Bach Tenor Trombone Large Shank Mouthpiece 5GB is a mouthpiece…",
   "content": [
    {
     "h2": "Bach Tenor Trombone Large Shank Mouthpiece 5GB Overview",
-    "body": "The Bach Tenor Trombone Large Shank Mouthpiece 5GB is a mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name. Key details from the model name: 5GB capacity."
+    "body": "The Bach Tenor Trombone Large Shank Mouthpiece 5GB is a mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name. Mouthpiece size: 5GB."
    },
    {
     "h2": "Key Features",

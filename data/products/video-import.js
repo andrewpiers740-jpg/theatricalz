@@ -4772,51 +4772,6 @@ export const VIDEO_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "instaone-insta360-x5",
-  "name": "Instaone Insta360 X5",
-  "brand": "Instaone",
-  "category": "video",
-  "subcategory": "Action & 360 Cameras",
-  "price": 660,
-  "sku": "insta360-x5",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Action camera from Instaone. Compact and tough for adventure filming.",
-  "description": "The Instaone Insta360 X5 is an action camera from Instaone. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model.",
-  "metaTitle": "Instaone Insta360 X5",
-  "metaDescription": "Action camera from Instaone. Compact and tough for adventure filming. The Instaone Insta360 X5 is an action camera from Instaone. Compact and tough for…",
-  "content": [
-   {
-    "h2": "Instaone Insta360 X5 Overview",
-    "body": "The Instaone Insta360 X5 is an action camera from Instaone. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Go Anywhere",
-      "body": "Compact and tough for adventure filming."
-     },
-     {
-      "h3": "Immersive Video",
-      "body": "Wide or 360-degree capture, depending on model."
-     },
-     {
-      "h3": "Easy Sharing",
-      "body": "App support for quick edits."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For creators, sport and travel."
-   }
-  ],
-  "images": [
-   "/images/products/video/instaone-insta360-x5.webp"
-  ]
- },
- {
   "slug": "gopro-max2",
   "name": "GoPro MAX2",
   "brand": "GoPro",
@@ -5133,22 +5088,22 @@ export const VIDEO_IMPORT_PRODUCTS = [
  },
  {
   "slug": "instaone-insta360-x4-air-360-camera",
-  "name": "Instaone Insta360 X4 Air 360 Camera",
-  "brand": "Instaone",
+  "name": "Insta360 X4 Air 360 Camera",
+  "brand": "Insta360",
   "category": "video",
   "subcategory": "Action & 360 Cameras",
   "price": 607,
   "sku": "insta360-x4-air-360-camera",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Action camera from Instaone. Compact and tough for adventure filming.",
-  "description": "The Instaone Insta360 X4 Air 360 Camera is an action camera from Instaone. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model.",
-  "metaTitle": "Instaone Insta360 X4 Air 360 Camera",
-  "metaDescription": "Action camera from Instaone. Compact and tough for adventure filming. The Instaone Insta360 X4 Air 360 Camera is an action camera from Instaone. Compact and…",
+  "shortDescription": "Action camera from Insta360. Compact and tough for adventure filming.",
+  "description": "The Insta360 X4 Air 360 Camera is an action camera from Insta360. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model.",
+  "metaTitle": "Insta360 X4 Air 360 Camera",
+  "metaDescription": "Action camera from Insta360. Compact and tough for adventure filming. The Insta360 X4 Air 360 Camera is an action camera from Insta360. Compact and…",
   "content": [
    {
-    "h2": "Instaone Insta360 X4 Air 360 Camera Overview",
-    "body": "The Instaone Insta360 X4 Air 360 Camera is an action camera from Instaone. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model."
+    "h2": "Insta360 X4 Air 360 Camera Overview",
+    "body": "The Insta360 X4 Air 360 Camera is an action camera from Insta360. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model."
    },
    {
     "h2": "Key Features",
@@ -5268,22 +5223,22 @@ export const VIDEO_IMPORT_PRODUCTS = [
  },
  {
   "slug": "instaone-insta360-x3-standard-bundle",
-  "name": "Instaone Insta360 X3 Standard Bundle",
-  "brand": "Instaone",
+  "name": "Insta360 X3 Standard Bundle",
+  "brand": "Insta360",
   "category": "video",
   "subcategory": "Action & 360 Cameras",
   "price": 502,
   "sku": "insta360-x3-standard-bundle",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Action camera from Instaone. Compact and tough for adventure filming.",
-  "description": "The Instaone Insta360 X3 Standard Bundle is an action camera from Instaone. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model.",
-  "metaTitle": "Instaone Insta360 X3 Standard Bundle",
-  "metaDescription": "Action camera from Instaone. Compact and tough for adventure filming. The Instaone Insta360 X3 Standard Bundle is an action camera from Instaone. Compact…",
+  "shortDescription": "Action camera from Insta360. Compact and tough for adventure filming.",
+  "description": "The Insta360 X3 Standard Bundle is an action camera from Insta360. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model.",
+  "metaTitle": "Insta360 X3 Standard Bundle",
+  "metaDescription": "Action camera from Insta360. Compact and tough for adventure filming. The Insta360 X3 Standard Bundle is an action camera from Insta360. Compact…",
   "content": [
    {
-    "h2": "Instaone Insta360 X3 Standard Bundle Overview",
-    "body": "The Instaone Insta360 X3 Standard Bundle is an action camera from Instaone. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model."
+    "h2": "Insta360 X3 Standard Bundle Overview",
+    "body": "The Insta360 X3 Standard Bundle is an action camera from Insta360. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model."
    },
    {
     "h2": "Key Features",
@@ -5628,22 +5583,22 @@ export const VIDEO_IMPORT_PRODUCTS = [
  },
  {
   "slug": "instaone-insta360-one-r-aerial-edition-for-dji-mavic-2-including-split-lens-360",
-  "name": "Instaone Insta360 ONE R Aerial Edition for DJI Mavic 2 (including split-lens 360 mod)",
-  "brand": "Instaone",
+  "name": "Insta360 ONE R Aerial Edition for DJI Mavic 2 (including split-lens 360 mod)",
+  "brand": "Insta360",
   "category": "video",
   "subcategory": "Action & 360 Cameras",
   "price": 805,
   "sku": "insta360-one-r-aerial-edition-for-dji-mavic-2-including-split-lens-360-mod",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Action camera from Instaone. Compact and tough for adventure filming.",
-  "description": "The Instaone Insta360 ONE R Aerial Edition for DJI Mavic 2 (including split-lens 360 mod) is an action camera from Instaone. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model.",
-  "metaTitle": "Instaone Insta360 ONE R Aerial Edition for DJI Mavic 2",
-  "metaDescription": "Action camera from Instaone. Compact and tough for adventure filming. The Instaone Insta360 ONE R Aerial Edition for DJI Mavic 2 (including split-lens 360…",
+  "shortDescription": "Action camera from Insta360. Compact and tough for adventure filming.",
+  "description": "The Insta360 ONE R Aerial Edition for DJI Mavic 2 (including split-lens 360 mod) is an action camera from Insta360. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model.",
+  "metaTitle": "Insta360 ONE R Aerial Edition for DJI Mavic 2",
+  "metaDescription": "Action camera from Insta360. Compact and tough for adventure filming. The Insta360 ONE R Aerial Edition for DJI Mavic 2 (including split-lens 360…",
   "content": [
    {
-    "h2": "Instaone Insta360 ONE R Aerial Edition for DJI Mavic 2 Overview",
-    "body": "The Instaone Insta360 ONE R Aerial Edition for DJI Mavic 2 (including split-lens 360 mod) is an action camera from Instaone. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model."
+    "h2": "Insta360 ONE R Aerial Edition for DJI Mavic 2 Overview",
+    "body": "The Insta360 ONE R Aerial Edition for DJI Mavic 2 (including split-lens 360 mod) is an action camera from Insta360. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model."
    },
    {
     "h2": "Key Features",
@@ -15974,51 +15929,6 @@ export const VIDEO_IMPORT_PRODUCTS = [
   ],
   "images": [
    "/images/products/video/smallrig-x-potato-jet-5305-tribex-se-hydraulic-aluminium-alloy-tripod-kit.webp"
-  ]
- },
- {
-  "slug": "insta360-x5-360-8k-camera",
-  "name": "Insta360 X5 360° 8K Camera",
-  "brand": "Insta360",
-  "category": "video",
-  "subcategory": "Action & 360 Cameras",
-  "price": 933,
-  "sku": "insta360-x5-360-8k-camera",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Action camera from Insta360. Compact and tough for adventure filming.",
-  "description": "The Insta360 X5 360° 8K Camera is an action camera from Insta360. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model.",
-  "metaTitle": "Insta360 X5 360° 8K Camera",
-  "metaDescription": "Action camera from Insta360. Compact and tough for adventure filming. The Insta360 X5 360° 8K Camera is an action camera from Insta360. Compact and tough…",
-  "content": [
-   {
-    "h2": "Insta360 X5 360° 8K Camera Overview",
-    "body": "The Insta360 X5 360° 8K Camera is an action camera from Insta360. Compact and tough for adventure filming. Wide or 360-degree capture, depending on model."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Go Anywhere",
-      "body": "Compact and tough for adventure filming."
-     },
-     {
-      "h3": "Immersive Video",
-      "body": "Wide or 360-degree capture, depending on model."
-     },
-     {
-      "h3": "Easy Sharing",
-      "body": "App support for quick edits."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For creators, sport and travel."
-   }
-  ],
-  "images": [
-   "/images/products/video/insta360-x5-360-8k-camera.webp"
   ]
  },
  {

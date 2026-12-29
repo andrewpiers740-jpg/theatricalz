@@ -442,6 +442,10 @@ export const REDIRECTS = [
   { from: '/shop/video/portkeys-pt6-monitor/', to: '/shop/video/portkeys-pt6-5-2in-4k-hdmi-touchscreen-monitor/' },
   { from: '/shop/lighting-studio/avenger-a2033l-c-stand-33-w-sliding-leg/', to: '/shop/lighting-studio/avenger-a2033l-sliding-leg-c-stand-3-25m-chrome-plated/' },
   { from: '/shop/audio-visual/symply-pro-lto-xth-half-height-desktop-tape-drive-lto-9/', to: '/shop/audio-visual/symply-pro-xth-half-height-archiving-drive-lto-9/' },
+  { from: '/shop/video/insta360-x5-360-8k-camera/', to: '/shop/video/insta360-x5/' },
+  { from: '/shop/music-audio/fender-quantum-lt4-4x2-24-bit-192-khz-usb-c-audio-interface/', to: '/shop/music-audio/fender-quantum-lt-4-4x2-usb-c-audio-interface/' },
+  { from: '/shop/video/instaone-insta360-x5/', to: '/shop/video/insta360-x5/' },
+  { from: '/brands/instaone/', to: '/brands/insta360/' },
   // Products moved to the right category
   { from: '/shop/amps-effects/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/' },
   { from: '/shop/amps-effects/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/' },

@@ -466,7 +466,7 @@ export const VIDEO_PRODUCTS = [
     "brand": "Insta360",
     "category": "video",
     "subcategory": "Action & 360 Cameras",
-    "price": 694,
+    "price": 883,
     "sku": "X5 360 Camera",
     "stockShort": "In stock",
     "shortDescription": "360-degree camera with dual 1/1.28\" sensors, 8K30 360 video, replaceable lenses and invisible selfie-stick reframing.",

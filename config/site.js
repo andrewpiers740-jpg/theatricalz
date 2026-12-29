@@ -449,6 +449,9 @@ export const REDIRECTS = [
   { from: '/shop/outdoor-optics/fujinon-techno-stabi-16x40-image-stabilized-binoculars/', to: '/shop/outdoor-optics/fujinon-ts-l1640-techno-stabi-16x40-binoculars/' },
   { from: '/shop/outdoor-optics/fujinon-hyper-clarity-hc-10x42-binocular/', to: '/shop/outdoor-optics/fujinon-hyper-clarity-10x42-binoculars/' },
   { from: '/brands/gravity/', to: '/brands/gravity-stands/' },
+  { from: '/brands/core/', to: '/brands/core-swx/' },
+  { from: '/shop/music-audio/apogee-duet-3-audio-interface-for-macos-pc/', to: '/shop/music-audio/apogee-duet-3/' },
+  { from: '/shop/cables-connectors/teradek-cinecoil-3g-hd-sd-sdi-cable-10/', to: '/shop/cables-connectors/teradek-cinecoil-3g-hd-sd-sdi-cable-25cm/' },
   // Products moved to the right category
   { from: '/shop/amps-effects/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/' },
   { from: '/shop/amps-effects/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/' },

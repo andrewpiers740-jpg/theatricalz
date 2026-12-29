@@ -8690,4 +8690,724 @@ export const BRAND_CONTENT = {
       { q: 'Is the Hughes & Kettner AmpMan covered by warranty?', a: 'Yes. Hughes and Kettner gear from us is genuine Australian stock with a local warranty. See [returns](/returns/) for faults.' },
     ],
   },
+
+  meris: {
+    title: 'Meris Pedals: Reverb, Delay & Synth',
+    description: 'Compare Meris pedals: MercuryX and Mercury7 reverb, LVX and Polymoon delay, Enzo synth, Hedra pitch and Ottobit. AUD inc. GST, Australian stock.',
+    h1: 'Meris Reverb, Delay and Synth Pedals',
+    intro: 'Meris makes creative effects pedals for guitar, keys and studio use. The range covers big reverbs, moving delays, synth sounds and lo-fi textures.',
+    sections: [
+      {
+        heading: 'Which Meris pedal should you try first?',
+        paragraphs: [
+          'Think about the sound you miss most. For wide, slow music, start with a reverb. For rhythm and movement, start with a delay. If you want your guitar to sound like a keyboard, choose a synth pedal. If you like old game sounds and broken tones, choose a lo-fi pedal. One good pedal is enough to begin with.',
+          'The [Meris Mercury 7](/shop/amps-effects/meris-mercury7-off-world-ambient-reverb-pedal/) is a reverb for large, dreamy spaces. The [Meris Polymoon](/shop/amps-effects/meris-polymoon-super-modulated-delay-pedal/) is a delay with plenty of movement.',
+        ],
+      },
+      {
+        heading: 'What do the X models add?',
+        paragraphs: [
+          'The X models are the larger, newer pedals. They have a screen and let you build a sound from separate blocks, so you can shape far more of it. They also store many sounds. The smaller pedals are simpler, cost less and take up less room on a board. If you dislike menus, the smaller ones may suit you better.',
+          'Compare the [Meris Mercury X](/shop/amps-effects/meris-mercuryx-modular-reverb-system-pedal/) for reverb, the [LVX](/shop/amps-effects/meris-lvx-modular-delay-system/) for delay and the [Meris Enzo X](/shop/amps-effects/meris-enzo-x-multi-voice-instrument-synthesizer-pedal/) for synth sounds. The [Ottobit X](/shop/amps-effects/meris-ottobit-x-modular-80s-texture-engine-black/) is for lo-fi textures.',
+        ],
+      },
+      {
+        heading: 'Where should these pedals go in your chain?',
+        paragraphs: [
+          'Put pitch and synth pedals near the start, because they track a clean note best. Put delay and reverb near the end, so the echoes stay clear. If your amp makes the distortion, try delay and reverb in the effects loop. Then swap the order and listen, because some of the best sounds come from breaking the rules.',
+          'The [Meris Hedra](/shop/amps-effects/meris-hedra-3-voice-rhythmic-pitch-shifter-pedal/) adds three pitch voices in time with your playing. The [Meris Enzo](/shop/amps-effects/meris-enzo-multi-voice-instrument-synthesizer-pedal/) follows a normal guitar pickup, so you need no special parts.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use Meris pedals with a synth?', a: 'Yes. Many keyboard players do. Start with the volume low, because a synth is often louder than a guitar.' },
+      { q: 'What power supply do I need?', a: 'Use an isolated 9V supply with enough current for each pedal. Check the figure on the pedal or in its manual before you plug in.' },
+      { q: 'What is the Ottobit Jr.?', a: 'The [Ottobit Jr.](/shop/amps-effects/meris-ottobit-jr-arcade-effect-pedal/) makes crushed, stuttering sounds inspired by old game consoles.' },
+      { q: 'Can I pay for a pedal over time?', a: 'Yes, on eligible orders. See our [financing](/financing/) page for the options and terms.' },
+    ],
+  },
+
+  modal: {
+    title: 'Modal Wavetable Synthesizer & Synth Range',
+    description: 'Find a Modal wavetable synthesizer or virtual analogue synth: ARGON8, COBALT8, CARBON8 and portable models. AUD inc. GST, Australian stock.',
+    h1: 'Modal Wavetable Synthesizer and Analogue-Style Range',
+    intro: 'Looking for a wavetable synthesizer with real knobs? Modal Electronics makes the ARGON8 range, along with warmer analogue-style synths and small portable ones.',
+    sections: [
+      {
+        heading: 'Which Modal wavetable synthesizer should you buy?',
+        paragraphs: [
+          'All ARGON8 models share the same sound, so choose by the keys. If you have a keyboard already, buy the desktop module. If you want one tidy instrument, choose 37 keys. If you play with two hands or perform piano parts, choose 61 keys. Try to leave room for your laptop and headphones as well.',
+          'The [ARGON8M](/shop/keys-synths/modal-argon8m-compact-desktop-synth-module/) is the desktop version. The [ARGON8](/shop/keys-synths/modal-argon8-37-key-8-voice-wavetable-synthesizer/) has 37 keys and the [ARGON8X](/shop/keys-synths/modal-argon8x-61-key-8-voice-wavetable-synthesizer/) has 61.',
+        ],
+      },
+      {
+        heading: 'How is the COBALT8 different?',
+        paragraphs: [
+          'The COBALT8 copies the way older analogue synths work. It sounds warm and round, so it suits bass, brass and soft pads. The ARGON8 sounds brighter and changes more as a note plays. Both can play eight notes at once. If your music leans on classic sounds, begin with the COBALT8 and add a stranger synth later.',
+          'If you love analogue synths, compare the [COBALT8](/shop/keys-synths/modal-cobalt8-8-voice-extended-virtual-analogue-synthesiser/), the [COBALT8M module](/shop/keys-synths/modal-cobalt-8m-virtual-analogue-synthesiser-module/) and the [COBALT8X](/shop/keys-synths/modal-cobalt-8x-61-key-virtual-analogue-synthesiser/) with 61 keys.',
+        ],
+      },
+      {
+        heading: 'Is there a small model for travel?',
+        paragraphs: [
+          'Yes. A small synth is easy to carry to a friend’s house or use on the couch. Check how it is powered before you plan a trip, because some need a USB power bank. Small keys take some practice if you are used to a piano. Pack headphones too, so you can play anywhere without bothering people.',
+          'The [COBALT5S](/shop/keys-synths/modal-cobalt5s-portable-synthesizer/) is the portable synth in the range. It is also the lowest-priced one we list, so it makes a good first portable synthesizer.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What does a wavetable synthesizer do?', a: 'It moves through a row of different wave shapes while a note plays. That makes the sound change over time instead of staying the same.' },
+      { q: 'Which Modal synthesizer keyboard is the most experimental?', a: 'The [CARBON8](/shop/keys-synths/modal-carbon-8-8-voice-advanced-experimental-synth-w-37-keys/). The maker says its sound engine is twice as complex as the older ones.' },
+      { q: 'Do these keyboard synthesizers have speakers?', a: 'No. Plan to use headphones, studio speakers or an audio interface. Turn the level down before you switch on.' },
+      { q: 'What is the Element One?', a: 'The [Element One](/shop/keys-synths/modal-element-one-8-voice-virtual-analog-synth/) is an eight-voice synth made for hands-on playing. [Ask us](/contact/) if you want help comparing it.' },
+    ],
+  },
+
+  'opus-percussion': {
+    title: 'OPUS Percussion Drums, Kalimbas & Gongs',
+    description: 'Shop OPUS Percussion tongue drums, a handpan, kalimbas, a darbuka, gong, chimes and a xylophone for home or school. AUD inc. GST, local stock.',
+    h1: 'OPUS Percussion Hand Drums and Kalimbas',
+    intro: 'OPUS Percussion makes friendly instruments that most people can enjoy on the first day. They suit homes, classrooms, music therapy and quiet play.',
+    sections: [
+      {
+        heading: 'Which OPUS Percussion instrument is easiest to learn?',
+        paragraphs: [
+          'Start with a tongue drum or a kalimba. Their notes are chosen to sound good together, so it is hard to play a wrong one. You need no lessons. A kalimba fits in your hands and is quiet. A tongue drum is louder and rings for longer, so it suits a group or a calm room.',
+          'The [10 inch OPUS Percussion tongue drum](/shop/drums-percussion/opus-percussion-10in-metal-11-note-tongue-drum-chestnut/) has 11 notes, and the [12 inch set](/shop/drums-percussion/opus-percussion-12in-metal-11-note-lotus-tongue-drum-w-mallets-and-carry-bag/) comes with mallets and a bag. Kalimbas come in [koa](/shop/drums-percussion/opus-percussion-17-key-box-kalimba-koa-natural-gloss/) and [curly maple](/shop/drums-percussion/opus-percussion-17-key-box-kalimba-curly-maple-sunburst/).',
+        ],
+      },
+      {
+        heading: 'How is a handpan different from a tongue drum?',
+        paragraphs: [
+          'A tongue drum has slots cut in the metal, and each strip is a note. A handpan has round dents hammered by hand, so it has a richer sound and costs much more. You play a handpan with your fingers only, never with hard sticks. Keep both dry, wipe off sweat, and store them away from heat.',
+          'The [20 inch handpan](/shop/drums-percussion/opus-percussion-20in-metal-9-note-handpan-drum-w-bag-d-minor-scale/) has nine notes in D minor and comes with a bag.',
+        ],
+      },
+      {
+        heading: 'What suits a school or a band?',
+        paragraphs: [
+          'For rhythm, a hand drum is loud, simple and easy to share. For tunes, a xylophone helps students see how notes step up and down. For special moments, a gong or a set of chimes adds drama with one gentle tap. Label the mallets and keep them with each instrument, because they are the first thing to go missing.',
+          'See the [darbuka](/shop/drums-percussion/opus-percussion-8in-aluminium-darbuka-15-5in-tall/) for rhythm and the [32-note xylophone](/shop/drums-percussion/opus-percussion-32-note-rosewood-bar-xylophone-with-mallets-stand-and-bag/) for tunes. For effects, there is a [12 inch gong](/shop/drums-percussion/opus-percussion-12in-gong-w-stand-and-mallet/) and a [20 bar chime set](/shop/drums-percussion/opus-percussion-20-bar-chime-set-on-wooden-frame-stand-w-mallet/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you stock an OPUS Percussion cajon?', a: 'We do not list one from this brand right now. [Ask us](/contact/), and we can suggest a cajon from another maker.' },
+      { q: 'Are darbuka drums hard to play?', a: 'The first two sounds, a low one in the middle and a sharp one on the edge, take minutes to learn. Fast finger rolls take months.' },
+      { q: 'Is a percussion hand drum too loud for a flat?', a: 'It can be. Play softly with your fingertips, or choose a kalimba, which is much quieter.' },
+      { q: 'Can I return an instrument if it is a gift?', a: 'Keep it unused and in its box, then follow the steps on our [returns](/returns/) page.' },
+    ],
+  },
+
+  polyend: {
+    title: 'Polyend Tracker, Drums, Synth & Pedals',
+    description: 'Compare Polyend gear: Tracker+ and Tracker Mini, Drums, Synth and the Step, Loop, Mess and Press pedals. AUD inc. GST, Australian stock.',
+    h1: 'Polyend Music Machines and Pedals',
+    intro: 'Polyend is a Polish maker of music machines that work without a computer. We stock its trackers, drum machine and synth, plus four pedals for guitar and studio.',
+    sections: [
+      {
+        heading: 'Which Polyend machine should you start with?',
+        paragraphs: [
+          'If you want to make whole songs in one box, start with a tracker. It handles samples, drums and tunes in a list that runs down the screen. If you mainly need beats, choose a drum machine. If you have beats already and want chords and leads, choose the synth. Watch a short video of each one before you decide.',
+          'The [Polyend Tracker+](/shop/keys-synths/polyend-tracker-standalone-audio-workstation/) is the desktop model. The smaller Polyend Mini is the [Tracker Mini](/shop/keys-synths/polyend-tracker-mini-portable-audio-workstation/), which you hold in two hands. The [Synth](/shop/keys-synths/polyend-synth-multi-engine-polyphonic-synthesizer/) plays three sound engines at once.',
+        ],
+      },
+      {
+        heading: 'What makes the Drums machine special?',
+        paragraphs: [
+          'It mixes real analogue drum voices with digital sounds and samples. That gives you deep, warm kicks and crisp, modern hats in the same pattern. You have a knob for most jobs, so you can change the beat while it plays. It costs far more than a simple drum box, so it is best for studios and live acts.',
+          'Polyend Drums comes in [black](/shop/keys-synths/polyend-drums-hybrid-analog-digital-drum-machine-black/) or [silver](/shop/keys-synths/polyend-drums-hybrid-analog-digital-drum-machine-silver/). Only the colour is different.',
+        ],
+      },
+      {
+        heading: 'Do the pedals work with a guitar?',
+        paragraphs: [
+          'Yes. They have the size and sockets of normal pedals, so they fit on a board. One gives you a drummer, one records loops, one chops and twists your sound in steps, and one evens out your volume. They also work with synths. Give each one its own power outlet to keep noise down.',
+          'For a pedal-size Polyend drum machine, see [Step](/shop/keys-synths/polyend-step-pedal-format-drum-machine/). The [Polyend Loop](/shop/amps-effects/polyend-loop-8-track-performance-looper/) has eight tracks, and [Mess](/shop/amps-effects/polyend-mess-multi-effect-step-sequencer/) is the wildest Polyend guitar pedal. The [Polyend compressor](/shop/amps-effects/polyend-press-analog-stereo-compressor/) is called Press.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do I need a computer to use Polyend gear?', a: 'No. Each machine works by itself. A computer is still handy for backing up songs and installing updates.' },
+      { q: 'What is a tracker?', a: 'It is a way to write music in a list. Each line is a step in time, and the notes scroll past as the song plays.' },
+      { q: 'Is a tracker hard for beginners?', a: 'It looks strange for a day or two. Learn how to place a note, copy a pattern and change a sample, and the rest will follow.' },
+      { q: 'Is delivery free on Polyend gear?', a: 'Yes. Everything listed here costs more than $500 AUD, so delivery in Australia is free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  radial: {
+    title: 'Radial DI Boxes, Load Boxes & Preamps',
+    description: 'Choose a Radial DI box, load box, reamper, acoustic preamp or keyboard mixer for stage and studio. AUD inc. GST, genuine Australian stock.',
+    h1: 'Radial DI Boxes and Stage Tools',
+    intro: 'A Radial DI box sends your instrument to the mixer with a clean, strong signal. Radial Engineering is a Canadian brand that many stage crews trust.',
+    sections: [
+      {
+        heading: 'Which Radial DI do you need?',
+        paragraphs: [
+          'Look at what you will plug in. For a guitar amp, use a DI that sits between the amp and the speaker, so the crowd hears the real amp tone. For a pedalboard with no amp, use a DI that copies the sound of a speaker cabinet. For recording, a studio DI gives you more ways to shape the tone.',
+          'The [JDX 48](/shop/amps-effects/radial-jdx-48-amplifier-direct-box/) is the Radial direct box for amps. The [JDX Direct-Drive](/shop/amps-effects/radial-tonebone-jdx-direct-drive-amp-simulator-di/) suits a pedalboard, and the [HDI](/shop/music-audio/radial-hdi-high-definition-studio-grade-direct-box-di/) is the studio model.',
+        ],
+      },
+      {
+        heading: 'What is a load box for?',
+        paragraphs: [
+          'A load box lets you turn up a tube amp without shaking the house. It takes the place of a speaker, or it reduces the power that reaches one. You can then record the amp in silence or play at a sensible level. Match the ohms of the amp and box exactly, because a mismatch can damage the amp.',
+          'The [Headload Prodigy](/shop/amps-effects/radial-headload-prodigy-load-box-di-attenuator/) is a load box, a DI and a volume reducer in one. To share one cabinet between two amps, see the [Headbone VT](/shop/amps-effects/radial-headbone-vt-guitar-amp-head-switcher/).',
+        ],
+      },
+      {
+        heading: 'What helps acoustic and keyboard players?',
+        paragraphs: [
+          'Acoustic players need control over tone and feedback, because a hollow guitar can howl on a loud stage. A preamp with an EQ and a notch filter solves most of that. Keyboard players with two or three instruments need a small mixer at their feet. It saves space and sends one tidy signal to the sound desk.',
+          'The [PZ-Pre](/shop/music-audio/radial-pz-pre-acoustic-instrument-preamp/) is an acoustic guitar preamp with an EQ and feedback control. The [Key-Largo](/shop/dj-live-sound/radial-key-largo-keyboard-mixer-and-performance-pedal/) mixes three keyboards and a laptop.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Radial DI box active or passive?', a: 'It depends on the model. Some need power and some do not. Check the product page, and make sure your mixer can supply phantom power if it is needed.' },
+      { q: 'What does the Reamp do?', a: 'The [Reamp JCR](/shop/music-audio/radial-reamp-jcr-studio-reamper/) plays a recorded track back through a real amp, so you can change the tone later.' },
+      { q: 'Can I use an acoustic preamplifier for a violin?', a: 'Yes, if the violin has a pickup. Start with the tone controls flat and turn the volume up slowly.' },
+      { q: 'Is there a Radial Engineering DI for summing mixes?', a: 'That is a different tool. The [Space Heater](/shop/music-audio/radial-space-heater-analog-summing-mixer/) is an eight-channel tube mixer. [Ask us](/contact/) if you need advice on a Radial DI for your studio.' },
+    ],
+  },
+
+  'seymour-duncan': {
+    title: 'Seymour Duncan PowerStage Amps & Pedals',
+    description: 'Compare Seymour Duncan PowerStage power amps for guitar and bass, plus overdrive, distortion, delay and boost pedals. AUD inc. GST, local stock.',
+    h1: 'Seymour Duncan PowerStage Amps and Pedals',
+    intro: 'A Seymour Duncan PowerStage is a small, light power amp that drives a real speaker cabinet from your pedalboard. We also stock the brand’s guitar and bass pedals.',
+    sections: [
+      {
+        heading: 'Which Seymour Duncan PowerStage is right for you?',
+        paragraphs: [
+          'Think about how loud you play and how much you carry. A 200 watt model fits on a pedalboard and suits rehearsals and most small gigs. A 700 watt model stays cleaner at high volume, so it suits loud bands and large stages. If your pedals run in stereo, choose the stereo model and use two cabinets.',
+          'Compare the [PowerStage 200](/shop/amps-effects/seymour-duncan-powerstage-200-pedalboard-guitar-amplifier/), the [Seymour Duncan 700](/shop/amps-effects/seymour-duncan-powerstage-700-amplifier/) and the [PowerStage 100 Stereo](/shop/amps-effects/seymour-duncan-powerstage-100-stereo-pedalboard-amplifier/).',
+        ],
+      },
+      {
+        heading: 'Do you still need a preamp?',
+        paragraphs: [
+          'Yes, something must shape your tone first. That can be a modeller, a preamp pedal or a drive pedal. The power amp then makes it loud enough for a cabinet. If your modeller has a cabinet effect, turn it off for the speaker and leave it on for the PA. Always connect the cabinet before you switch on.',
+          'A Seymour Duncan power amp works well with floor modellers. Bass players can choose the [PowerStage 700 Bass](/shop/amps-effects/seymour-duncan-powerstage-700-bass-amp-head/), a light Seymour Duncan bass amp.',
+        ],
+      },
+      {
+        heading: 'Which pedals does the brand make?',
+        paragraphs: [
+          'There is a pedal for each step in your chain. A compressor evens out your notes. A booster pushes your amp a little harder. An overdrive adds warm grit, and a distortion goes all the way to metal. A delay adds echoes at the end. If you own none of these, start with overdrive, because you will use it most.',
+          'The [Seymour Duncan 805 overdrive](/shop/amps-effects/seymour-duncan-805-overdrive-pedal/) goes from mild to heavy. For high gain, the [Diamondhead](/shop/amps-effects/seymour-duncan-diamondhead-multistage-distortion-boost-pedal/) is the Seymour Duncan distortion and boost in one box. The [Vapor Trail Deluxe](/shop/amps-effects/seymour-duncan-vapor-trail-deluxe-analog-delay-pedal/) is an analogue delay.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you sell Seymour Duncan pickups?', a: 'This page lists amps and pedals. [Ask us](/contact/) about a pickup by name, and we will check if we can get it.' },
+      { q: 'Can I use a Seymour Duncan PowerStage without a cabinet?', a: 'Some models have a headphone or line output. Check the product page, and never connect a speaker output to a mixer.' },
+      { q: 'Is there a Seymour Duncan bass compressor?', a: 'Yes. The [Studio Bass](/shop/amps-effects/seymour-duncan-studio-bass-compressor-pedal/) keeps low notes even without making them dull.' },
+      { q: 'What does the Pickup Booster Mini do?', a: 'The [Pickup Booster Mini](/shop/amps-effects/seymour-duncan-pickup-booster-mini-pedal/) adds clean volume and has a switch that changes how your pickups sound.' },
+    ],
+  },
+
+  teradek: {
+    title: 'Teradek Wireless Video & Bolt 6 Range',
+    description: 'Compare Teradek Bolt 6 wireless video kits and receivers for film sets, from 750 to 5,000 feet, plus SDI cables. AUD inc. GST, Australian stock.',
+    h1: 'Teradek Wireless Video for Film Sets',
+    intro: 'Teradek sends a live camera picture to monitors around a film set without cables. Our range is built on the Bolt 6, with kits, extra receivers and short SDI cables.',
+    sections: [
+      {
+        heading: 'Which Teradek kit do you need?',
+        paragraphs: [
+          'Start with distance and format. The number in the name is the range in feet with a clear view, so walls reduce it. If you shoot for the web and TV, a light kit is enough. If you need 4K at 60 frames a second, look for a 12G model. Buy a little more range than you think you need.',
+          'The [Bolt 6 LT 750](/shop/video/teradek-bolt-6-lt-750/) is the simplest full kit. This Teradek 750 LT set covers most small sets. The [XT 750 12G Deluxe](/shop/video/teradek-bolt-6-xt-750-12g-tx-rx-deluxe-set-v-mount/) handles Teradek 4K video at up to 60 frames a second.',
+        ],
+      },
+      {
+        heading: 'Can you add more receivers?',
+        paragraphs: [
+          'Yes. One transmitter can feed several receivers, so the director, focus puller and client can each have a screen. The receiver must belong to the same family as the transmitter. Check this before you order, because older units may not talk to newer ones. Pair everything at base, and label each unit with tape.',
+          'For Teradek 750 kits, there is a [spare receiver](/shop/video/teradek-bolt-6-lt-750-3g-sdi-hdmi-receiver-with-internal-antennas/). For longer range, see the [LT 1500](/shop/video/teradek-bolt-6-lt-1500-3g-sdi-hdmi-wireless-receiver/) and the [LT MAX](/shop/video/teradek-bolt-6-lt-max-3g-sdi-hdmi-wireless-receiver/).',
+        ],
+      },
+      {
+        heading: 'How do you get a strong signal on set?',
+        paragraphs: [
+          'Keep a clear line between the two units and lift the receiver above people’s heads. Stay away from Wi-Fi routers and metal walls. Keep the antennas upright. A wireless video transmitter gets warm, so do not cover its vents. Always carry a long SDI cable too, because it will save the day when the radio band is crowded.',
+          'A short coiled SDI cable keeps the camera tidy. The [CineCoil cable](/shop/cables-connectors/teradek-cinecoil-3g-hd-sd-sdi-cable-25cm/) is 25cm long, or about 10 inches, and it stretches when you need more.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I put a Bolt 6 Teradek receiver on a SmallHD monitor?', a: 'Yes. The [monitor module](/shop/video/teradek-bolt-6-monitor-module-1500-rx-gold-mount/) fits the back of the Cine 7, Indie 7 and 702 Touch, so your SmallHD Teradek setup is one piece.' },
+      { q: 'Is there a delay with Teradek video?', a: 'It is less than one frame, so a focus puller can work from the picture without a problem.' },
+      { q: 'What is the LEMO power cable for?', a: 'The [AC adapter cable](/shop/cables-connectors/teradek-2-pin-lemo-to-ac-adapter-cable-1-8m/) is a spare for the Bond, Link and Bond II.' },
+      { q: 'Can you help me match a Teradek receiver?', a: 'Yes. [Send us](/contact/) the model name on your transmitter, and we will check it before you order.' },
+    ],
+  },
+
+  thypoch: {
+    title: 'Thypoch Lenses: Simera, Eureka & Cine',
+    description: 'Compare Thypoch lenses for Leica M, Nikon Z and Sony E: Simera f/1.4, Eureka 50mm and Simera-C cine primes. AUD inc. GST, Australian stock.',
+    h1: 'Thypoch Lenses for Photo and Cinema',
+    intro: 'Thypoch makes manual focus lenses with a classic look and fast apertures. The range has three lines: Simera, Eureka and the Simera-C for film.',
+    sections: [
+      {
+        heading: 'Which Thypoch lens should you choose?',
+        paragraphs: [
+          'Choose the focal length first. A 28mm is good for streets and travel. A 50mm sees much as your eye does, so it suits daily use. A 75mm is lovely for faces. A 21mm takes in whole rooms and wide views. Then check the mount, because the lens must fit your camera or work with an adapter you trust.',
+          'The Thypoch Simera 28mm f/1.4 comes for [Nikon Z](/shop/photography/thypoch-simera-28mm-f-1-4-nikon-z-black/) or [Leica M](/shop/photography/thypoch-simera-28mm-f-1-4-type-ii-lens-leica-m-black/). The [Thypoch Simera 75mm](/shop/video/thypoch-simera-75mm-f-1-4-asph-lens-leica-m-black/) is the portrait choice, and the [21mm](/shop/photography/thypoch-simera-21mm-f-1-4-lens-leica-m-silver/) is the widest photo lens.',
+        ],
+      },
+      {
+        heading: 'Are manual focus lenses hard to use?',
+        paragraphs: [
+          'They take a week or two to learn. Turn on focus peaking, which outlines the sharp parts in colour, and zoom in to check. For street photos, set the lens to about three metres and a small aperture, so most things are sharp. You will miss some shots of fast children and pets, so keep an autofocus lens for those.',
+          'Two Thypoch 50 mm lenses suit slow, careful work: the [Simera 50mm f/1.4](/shop/photography/thypoch-simera-50mm-f-1-4-leica-m-black/) and the vintage-style [Eureka 50mm f/2](/shop/photography/thypoch-eureka-50mm-f-2-lens-leica-m-brass/).',
+        ],
+      },
+      {
+        heading: 'What is the Simera-C line for?',
+        paragraphs: [
+          'It is for video. The rings turn smoothly and have teeth, so a follow focus can grip them. The lenses are small and close in size, which helps on a gimbal, and you can swap them quickly. The T number tells you how much light really gets through. If you only take photos, choose the normal Simera instead.',
+          'Our Thypoch cinema lenses are the [21mm T1.5](/shop/video/thypoch-simera-c-21mm-t1-5-cine-lens-sony-e/) for Sony E and the [16mm T1.9](/shop/video/thypoch-simera-c-16mm-t1-9-cine-lens-leica-m/) for Leica M. A [hard case](/shop/cases-bags/thypoch-hard-case-for-4-or-5-simera-c-lenses-silver/) holds four or five.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Thypoch lenses have autofocus?', a: 'No, the ones we list here are all manual focus. Some cameras can still show focus help on the screen.' },
+      { q: 'Can I use a Leica M lens on a Thypoch Sony setup?', a: 'Yes, with an M to E adapter. Buy a good one, because a loose adapter makes the edges soft.' },
+      { q: 'Will the camera record the lens settings?', a: 'Usually not, as most of these lenses have no electronic contacts. Set the focal length in the camera menu for the stabiliser.' },
+      { q: 'Can I return a Thypoch lens I do not like?', a: 'Read our [returns](/returns/) page first. Keep the box, the caps and all of the papers.' },
+    ],
+  },
+
+  apogee: {
+    title: 'Apogee Symphony Studio & Duet Interfaces',
+    description: 'Compare Apogee Symphony Studio interfaces with the Duet 3, BOOM and Jam X for home and pro recording. AUD inc. GST, Australian stock.',
+    h1: 'Apogee Symphony and Duet Audio Interfaces',
+    intro: 'The Apogee Symphony Studio range is for serious mixing rooms, while the smaller Apogee units suit a home desk. All of them turn sound into clean digital audio.',
+    sections: [
+      {
+        heading: 'Which Apogee Symphony Studio do you need?',
+        paragraphs: [
+          'Count your inputs and your speakers. If you record one or two people and mix in surround, choose more outputs. If you mix in stereo and use a few microphones, choose the middle model. If you record a full band, choose the one with the most inputs. Buying enough sockets now costs less than upgrading in a year.',
+          'Compare the [2x12](/shop/music-audio/apogee-symphony-studio-2x12-interface/), the [8x8](/shop/music-audio/apogee-symphony-studio-8x8-interface/) and the [8x16](/shop/music-audio/apogee-symphony-studio-8x16-interface/). The first number is the inputs, and the second is the outputs.',
+        ],
+      },
+      {
+        heading: 'Which model suits a home desk?',
+        paragraphs: [
+          'Most people who record at home need only two inputs, one for a voice and one for a guitar. A small unit is easy to carry and gets its power from the computer. Look for a headphone socket with plenty of volume. Built-in effects are also useful, because you can hear a better sound while you record.',
+          'The [Apogee Duet 3](/shop/music-audio/apogee-duet-3/) is the slim Apogee interface for travel. The [Apogee BOOM](/shop/music-audio/apogee-boom-2-x-2-usb-c-audio-interface-w-built-in-hardware-dsp-fx/) costs less and has effects built in.',
+        ],
+      },
+      {
+        heading: 'What if you only play guitar?',
+        paragraphs: [
+          'A one-input unit may be all you need. Plug in the guitar, connect it to your computer or tablet, and use an amp app for the tone. Look for a low delay setting, so you hear each note as you play it. If you may add a microphone later, spend a little more now and buy two inputs.',
+          'The [Jam X](/shop/music-audio/apogee-jamx-guitar-interface/) is a guitar unit with a compressor inside. It works with bass and keyboards too.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does the Apogee Duet interface work with Windows?', a: 'The Duet 3 works with macOS and PC. Check the maker’s list for your exact version before you buy.' },
+      { q: 'What is Apogee Control?', a: 'The [Control](/shop/keys-synths/apogee-control-controller-for-element-and-ensemble-thunderbolt-interfaces/) is a desk remote with buttons and a knob. It is for Element, Ensemble Thunderbolt and Symphony I/O Mk II units.' },
+      { q: 'Is an Apogee audio interface better than a cheap one?', a: 'You pay for cleaner sound and better headphone power. Good microphones and a quiet room will still make a bigger difference at first.' },
+      { q: 'Do you ship Apogee Symphony units across Australia?', a: 'Yes. We send Apogee Australia-wide, and orders over $500 AUD go free. See [shipping](/shipping/).' },
+    ],
+  },
+
+  azumi: {
+    title: 'Azumi Altus Flute Range for Students',
+    description: 'Choose an Azumi Altus flute by headjoint, footjoint and key style, with Z1, Z2 and Z3 models for growing players. AUD inc. GST, local stock.',
+    h1: 'Azumi Altus Flute Range: Z1, Z2 and Z3',
+    intro: 'An Azumi Altus flute is a step up for a student who has outgrown a first flute. The brand comes from Altus, a Japanese maker known for handmade flutes.',
+    sections: [
+      {
+        heading: 'Which Azumi Altus flute should you choose?',
+        paragraphs: [
+          'The number tells you how much of the flute is silver. The Z1 has a silver lip plate and riser. The Z2 has a full silver headjoint, where most of the tone is made. The Z3 has a silver body and foot as well. More silver costs more and can give a deeper sound. Let the player try each.',
+          'Compare the [Z1](/shop/brass-woodwind/azumi-az-z1e-intermediate-c-flute/), the [Z2](/shop/brass-woodwind/azumi-az-z2e-intermediate-flute-silver-plate-body-c-foot-split-e-offset-g-closed/) and the [Z3](/shop/brass-woodwind/azumi-az-z3rbeo-z3-series-flute-all-silver/). All are concert flute models in C.',
+        ],
+      },
+      {
+        heading: 'Do you want open or closed holes?',
+        paragraphs: [
+          'Closed holes are easier, because the pads cover the hole even if a finger is a little off. Open holes teach neat hand positions and let you bend notes, so teachers often like them for older students. You can fit small plugs in open holes and take them out one by one. Ask the teacher before you decide.',
+          'For open holes, see the [Z1 open hole](/shop/brass-woodwind/azumi-az-z1reo-intermediate-flute-sterling-silver-lip-plate-riser-c-foot-split-e/) or the [Z2 open hole](/shop/brass-woodwind/azumi-az-z2reo-intermediate-flute-silver-plate-body-c-foot-split-e-offset-g-open/).',
+        ],
+      },
+      {
+        heading: 'What does a B foot add?',
+        paragraphs: [
+          'A B foot makes the flute a little longer and gives you one extra low note. Some advanced music needs it. It also adds weight, which a small player may feel in the right hand. A C foot is lighter and covers most school music. If the player plans to study music later, a B foot makes sense.',
+          'B foot models include the [Z1](/shop/brass-woodwind/azumi-az-z1rbeo-intermediate-flute-sterling-silver-lip-plate-riser-b-foot-split/), the [Z2](/shop/brass-woodwind/azumi-az-z2rbeo-z2-series-flute-silver-headjoint/) and a [Z3 with a C sharp trill key](/shop/brass-woodwind/azumi-az-z3rbeo-c-intermediate-flute-sterling-silver-body-b-foot-split-e-offset/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'When is a student ready for an Azumi Altus flute?', a: 'Often after two or three years of lessons. A good sign is when the teacher says the first flute is holding the player back.' },
+      { q: 'What is the flute price range here?', a: 'Our Azumi instruments run from about $2,000 to $4,700. You can spread the cost on eligible orders. See [financing](/financing/).' },
+      { q: 'How do I care for a silver flute?', a: 'Dry the inside after each use and wipe off fingerprints with a soft cloth. Have a repairer check it once a year.' },
+      { q: 'Do you have other flutes for sale?', a: 'Yes. If you need a beginner flute for sale, or a piccolo, [ask us](/contact/) and tell us the player’s age and level.' },
+    ],
+  },
+
+  bose: {
+    title: 'Bose PA System Range: L1, S1 & F1',
+    description: 'Compare each Bose PA system: S1 Pro, L1 Pro8, Pro16 and Pro32 line arrays, F1 speakers and ToneMatch mixers. AUD inc. GST, Australian stock.',
+    h1: 'Bose PA System and Mixer Range',
+    intro: 'A Bose PA system is quick to set up and easy to carry. We stock the live sound range for singers, bands, DJs and events, not headphones or home speakers.',
+    sections: [
+      {
+        heading: 'Which Bose PA system suits your event?',
+        paragraphs: [
+          'Count the people and think about power. For a small party, a class or street music, a battery speaker is the easy choice. For a solo act or a duo in a cafe or hall, a slim line array fills the room evenly. For a loud band or a DJ, choose a larger system with more bass.',
+          'The [Bose S1 Pro speaker](/shop/dj-live-sound/bose-s1-pro-wireless-pa-system/) is the small one. The [L1 Pro8](/shop/dj-live-sound/bose-l1-pro8-portable-line-array-speaker-system/) is the most portable Bose L1, and the [L1 Pro16](/shop/dj-live-sound/bose-l1-pro16-portable-line-array-speaker-system/) adds more power.',
+        ],
+      },
+      {
+        heading: 'Why choose a line array?',
+        paragraphs: [
+          'A line array is a tall, thin column of small speakers. It spreads sound very wide, so people at the sides hear as well as those in front. The level also drops less as you walk back. You can often stand in front of it and hear yourself. Keep microphones a step away to avoid feedback.',
+          'The [L1 Pro32](/shop/dj-live-sound/bose-l1-pro32-portable-line-array-speaker-system/) is the largest Bose L1 speaker, with 32 small drivers. It is sold here without a subwoofer, so plan to add one if you need deep bass.',
+        ],
+      },
+      {
+        heading: 'When are the F1 speakers a better fit?',
+        paragraphs: [
+          'Choose them when you need more punch, or when the crowd sits on steps or a slope. You can bend the front of the speaker to aim the sound up, down or straight ahead. They stand on a pole or on top of a matching subwoofer. They are heavier than the slim systems, so bring a trolley.',
+          'The [Bose F1 812](/shop/dj-live-sound/bose-f1-model-812-powered-speaker/) has the flexible front. Add the [F1 subwoofer](/shop/dj-live-sound/bose-f1-powered-subwoofer/) for DJs and dance floors.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Bose S1 a good Bose party speaker?', a: 'Yes, for small groups. It runs on a battery, takes a microphone and plays music from your phone.' },
+      { q: 'Do I need a mixer?', a: 'Only if you have more sources than sockets. The [T4S](/shop/dj-live-sound/bose-t4s-tonematch-mixer/) has four channels and the [T8S](/shop/dj-live-sound/bose-t8s-tonematch-mixer/) has eight, both with effects.' },
+      { q: 'Can I use Bose PA speakers outside?', a: 'Yes, in dry weather. Sound fades faster outdoors, so choose a larger Bose PA system than you would for a hall.' },
+      { q: 'Do you sell Bose headphones?', a: 'This page covers live sound gear only. [Ask us](/contact/) if you are after something else from Bose.' },
+    ],
+  },
+
+  cioks: {
+    title: 'Cioks Power Supply Range for Pedalboards',
+    description: 'Choose a Cioks power supply for your pedalboard: DC7 v2, SOL, expander kits, CRUX and link cables. AUD inc. GST, genuine Australian stock.',
+    h1: 'Cioks Power Supply Range for Pedals',
+    intro: 'A Cioks power supply gives each pedal its own clean, separate outlet. That cuts hum and noise. The units are thin, so they fit under most pedalboards.',
+    sections: [
+      {
+        heading: 'Which Cioks power supply do you need?',
+        paragraphs: [
+          'Count your pedals, then add two for the future. Write down the voltage and current each pedal needs, which you will find near its power socket. Big digital pedals use much more current than a simple overdrive. Choose a supply with enough outlets, and one that can give your hungriest pedal what it needs with some to spare.',
+          'The [Cioks SOL](/shop/amps-effects/cioks-sol-pedal-power-supply/) is for small boards. The [Cioks DC7 v2](/shop/amps-effects/cioks-dc7-v2-pedal-power-supply/) has seven outlets and suits a medium board.',
+        ],
+      },
+      {
+        heading: 'How do you add more outlets later?',
+        paragraphs: [
+          'You do not have to start again. Expander units plug in to the 24V socket on your main supply and add more outlets. That lets you spread the cost as your board grows. Check the total power as well as the number of outlets, because every expander shares what the main unit can give. Leave space for the plugs.',
+          'The [Cioks 4](/shop/amps-effects/cioks-4-pedal-power-supply-expander-kit/) adds four outlets and the [Cioks 8](/shop/amps-effects/cioks-c8e-expander-kit-8-out-pedal-power-supply/) adds eight. The [Superpower bundle](/shop/amps-effects/cioks-superpower-dc7-v2-c8e-pedal-power-supply-bundle-ci-sp-bundle/) gives you 15 in total.',
+        ],
+      },
+      {
+        heading: 'Why does isolated power matter?',
+        paragraphs: [
+          'When pedals share one power line, noise from one can leak in to the others. You hear it as a hum or whine. Separate outlets stop this. They also let you set a different voltage for each pedal. Never give a pedal more volts than its label allows, because that can break it. More current than it needs is fine.',
+          'For a large device such as the Quad Cortex, the [Cioks CRUX](/shop/amps-effects/cioks-crux-isolated-9-12v-hi-current-output-add-on-for-dc7/) adds one high-current outlet and leaves the others free.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Cioks DC7 the same as the v2?', a: 'The v2 is the newer version of the DC7. It keeps the same slim shape and has been updated by the maker.' },
+      { q: 'Which cable links two units?', a: 'Use a DC link cable. We list a [15cm](/shop/amps-effects/cioks-l2015-dc-link-cable-15cm/) and a [50cm](/shop/amps-effects/cioks-l2050-dc-link-cable-50cm/) length.' },
+      { q: 'Is a pedalboard power supply better than batteries?', a: 'Yes, for more than one or two pedals. It costs less over time and will not go flat during a song.' },
+      { q: 'Will a Cioks power supply work overseas?', a: 'Check the input voltage on the label and the plug type before you travel. [Ask us](/contact/) if you are not sure.' },
+    ],
+  },
+
+  'core-swx': {
+    title: 'Core SWX Batteries, Chargers & Power',
+    description: 'Shop Core SWX V-mount batteries, the slim Powerbase EDGE, NANO Micro 98, a fast quad charger and the Renegade. AUD inc. GST, Australian stock.',
+    h1: 'Core SWX Batteries and Chargers',
+    intro: 'Core SWX makes power gear for film crews. We stock small and large batteries, a four-bay charger and a power station that can run a whole camera cart.',
+    sections: [
+      {
+        heading: 'Which Core SWX battery should you choose?',
+        paragraphs: [
+          'Match the battery to the camera. A small mirrorless camera runs for hours on a slim pack that fits under the body. A cinema camera with a monitor and wireless video needs more. Add up the watts, then divide the watt hours by that number to get the run time. A light pack also keeps your rig balanced.',
+          'The [Core SWX Powerbase EDGE Link](/shop/outdoor-optics/core-swx-powerbase-edge-link-70wh-v-mount-battery-pack/) is a slim 70Wh pack, and the [EDGE Lite](/shop/outdoor-optics/core-swx-powerbase-edge-lite-47wh-battery-pack/) is smaller. The [Core SWX NANO Micro 98](/shop/outdoor-optics/coreswx-core-swx-nano-micro-98-v-mount-battery/) packs 98Wh in to a tiny case. The newer [NanoX V98X](/shop/video/idx-core-swx-nanox-v98x-98w-micro-v-mount-14-8v-battery/) adds a digital fuel gauge and USB-C charging, and the [V150X](/shop/video/core-swx-nanox-micro-v150x-v-mount-14-8v-battery/) has 150Wh for longer days.',
+        ],
+      },
+      {
+        heading: 'What do large lights and cameras need?',
+        paragraphs: [
+          'They need a pack that can deliver a lot of power at once, not just one that lasts. Check the watts your light draws and the volts it expects. Some lights only reach full brightness with a high-voltage battery near 28 volts. A normal 14.8V pack may run them dim. Read the label on the light first.',
+          'The [Hypercore XL](/shop/outdoor-optics/core-swx-hypercore-xl-14-8v-293wh-v-mount-battery/) is a 293Wh Core SWX V mount pack. The [APEX 360](/shop/outdoor-optics/core-swx-apex-360-high-capacity-29-6v-367wh-high-voltage-li-ion-v-mount-battery/) is a 29.6V battery for strong lights.',
+        ],
+      },
+      {
+        heading: 'How do you power a whole cart?',
+        paragraphs: [
+          'Use a power station. It has several sockets with different voltages, so it can run a monitor, a recorder and a charger together. Place it low on the cart, so the cart will not tip. Keep it dry and leave space around it for air. Charge it the night before, because a large battery takes hours to fill.',
+          'The [Renegade](/shop/outdoor-optics/core-swx-renegade-mobile-power-station/) is the mobile power station. The [aluminium caddy](/shop/outdoor-optics/core-swx-power-station-caddy-for-renegade-renegade-xl-and-maverick-block-batteri/) holds it on a stand or cart.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I fly with these batteries?', a: 'Airlines usually allow packs up to 100Wh in the cabin, such as the 47Wh, 70Wh and 98Wh models. Packs from 100Wh to 160Wh usually need the airline’s approval. Packs above 160Wh cannot go with passengers. Check with your airline first.' },
+      { q: 'Which Core SWX charger do you sell?', a: 'The [Compact Quad](/shop/video/core-swx-compact-quad-micro-battery-fast-charger-v-mount/) charges four V-mount packs, so a crew can start the day full.' },
+      { q: 'Do V mount batteries fit a gold mount plate?', a: 'No. The two shapes are different. Check the plate on your camera, or use an adapter plate.' },
+      { q: 'How should I store a Core SWX battery?', a: 'Keep it about half full, in a cool and dry place. Top it up every few months, and stop using it if it swells or smells.' },
+    ],
+  },
+
+  'gator-cases': {
+    title: 'Gator Cases Australia: Screen Bags & Racks',
+    description: 'Shop Gator Cases Australia stock: padded screen bags from 19 to 60 inch, a mic bag, a rolling 4U rack case and a mixer flight case. AUD inc. GST.',
+    h1: 'Gator Cases Australia: Bags and Flight Cases',
+    intro: 'Our Gator Cases Australia range protects screens, microphones, racks and mixers on the road. Choose a soft bag for car trips or a hard case for trucks.',
+    sections: [
+      {
+        heading: 'Which product in our Gator Cases Australia range do you need?',
+        paragraphs: [
+          'Think about who carries it and how. If you load your own car, a padded bag is light and cheap. If other people load a truck, choose a hard case with wood walls and wheels. Measure your gear with its knobs, handles and stand attached. Then compare that with the inside size, because the outside is always larger.',
+          'The [12 mic bag](/shop/cases-bags/gator-gm-12b-12-drop-mic-padded-bag-for-up-to-12-microphones/) is the lowest-priced item. The [mixer flight case](/shop/cases-bags/gator-g-tour-series-ata-flight-case-for-behringer-wing-digital-mixer-with-two-wh/) is made for the Behringer WING.',
+        ],
+      },
+      {
+        heading: 'How do you move a TV or monitor safely?',
+        paragraphs: [
+          'Keep the screen upright and never lay it flat, because its own weight can crack the panel. Use a bag with a stiff shield over the glass. Take the stand off first and wrap the cables, so they cannot press on the screen. Two people should carry anything over 50 inches, and it should be strapped upright in the van.',
+          'Padded bags fit [19 to 24 inch](/shop/cases-bags/gator-small-padded-nylon-carry-tote-bag-for-lcd-screens-19-24in/), [27 to 32 inch](/shop/cases-bags/gator-medium-padded-nylon-carry-tote-bag-for-lcd-screens-27-32in/) and [40 to 45 inch](/shop/cases-bags/gator-large-padded-nylon-carry-tote-bag-for-lcd-screens-40-45in/) screens. There are larger ones for [50](/shop/cases-bags/gator-lcd-tote-series-padded-transport-bag-for-50in-lcd/) and [60 inch](/shop/cases-bags/gator-lcd-tote-series-padded-transport-bag-for-60in-lcd/).',
+        ],
+      },
+      {
+        heading: 'What is a rack case?',
+        paragraphs: [
+          'A rack case holds gear that is 19 inches wide and bolts in to rails. The height is counted in units, so 4U means four units tall. Your gear stays wired inside, which saves time at each show. Leave one unit empty for air if you can. Check the depth too, because long power amps may not fit.',
+          'The [Studio4GO](/shop/cases-bags/gator-grc-studio4go-w-ata-style-case-with-wheels-for-4u-rack-mount-recording-dev/) is a 4U rack case with room for a laptop. It is a Gator case with wheels, so it rolls to the gig.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a mic case or a mic bag better?', a: 'A bag is lighter and fits on a shoulder. A hard mic case is safer for studio microphones. This microphone bag case holds up to 12 handheld mics.' },
+      { q: 'Can I check a flight case on a plane?', a: 'Yes, if it is within the airline’s size and weight limits. Many mixer cases are too heavy, so ask about freight first.' },
+      { q: 'Is everything from Gator Cases Australia-wide in stock?', a: 'The items on this page are listed as in stock. [Ask us](/contact/) before a tour or a tight deadline.' },
+      { q: 'What does it cost to ship a large case?', a: 'Orders over $500 AUD ship free in Australia. For smaller orders, see [shipping](/shipping/).' },
+    ],
+  },
+
+  portastand: {
+    title: 'Portastand Portable Music Stand Range',
+    description: 'Choose a Portastand portable music stand for lessons, gigs or orchestra: Protege, Minstrel, Commoner, Troubadour, Maestro. AUD inc. GST.',
+    h1: 'Portastand Portable Music Stand Range',
+    intro: 'A Portastand portable music stand folds down small but stands firm when it is open. The range suits students, gigging players and orchestras.',
+    sections: [
+      {
+        heading: 'Which portable music stand should you buy?',
+        paragraphs: [
+          'Think about what you put on it and how often you travel. For lessons and a few loose pages, a light stand is enough. For a thick folder, a laptop or outdoor gigs, choose a solid desk and a wider base. If you carry it each day, look for a low weight and a bag.',
+          'The [Protege](/shop/brass-woodwind/portastand-protege-music-stand/) is the lowest-priced folding music stand here. The [Portastand Minstrel](/shop/brass-woodwind/portastand-minstrel-2-0-music-stand-black/) is a step up and still light. The [Commoner](/shop/brass-woodwind/portastand-commoner-music-stand-black/) sits in the middle.',
+        ],
+      },
+      {
+        heading: 'What makes the Troubadour different?',
+        paragraphs: [
+          'It has a solid metal desk instead of thin wires. That means pages do not sag, and it can hold a tablet or a large score. It still folds down for the trip to a gig. The colours help you find your own stand at the end of the night, when ten black ones lean on one wall.',
+          'The Portastand Troubadour comes in [black](/shop/brass-woodwind/portastand-troubadour-music-stand-black/), [blue](/shop/brass-woodwind/portastand-troubadour-music-stand-blue/), [green](/shop/brass-woodwind/portastand-troubadour-music-stand-green/) and [red](/shop/brass-woodwind/portastand-troubadour-music-stand-red/).',
+        ],
+      },
+      {
+        heading: 'How do you stop a stand from tipping?',
+        paragraphs: [
+          'Open the legs all the way and tighten every knob. Turn one leg to point towards the player, because that is where the weight leans. Keep heavy books low on the desk. Outside, use clips on the pages and put a small bag over the base. If the stand still rocks, the floor is uneven, so move it a little.',
+          'If a steady stand matters most, look at the [Maestro](/shop/brass-woodwind/portastand-maestro-orchestral-portable-music-stand-w-bag/). It is made for orchestras and comes with a bag.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use one as a music stand for iPad?', a: 'Yes. Choose a model with a solid desk, such as the Troubadour. Use a non-slip mat, so the tablet cannot slide off.' },
+      { q: 'Will a portable folding music stand last for years?', a: 'Yes, if you do not force it. Loosen each knob before you fold the stand, and never lift it by the desk.' },
+      { q: 'Is a portable music stand good for a school?', a: 'It suits students who take one home. For a music room, a heavy fixed stand is better. [Ask us](/contact/) about buying in bulk.' },
+      { q: 'How much is delivery on one stand?', a: 'Orders under $500 AUD have a delivery charge. See [shipping](/shipping/) for the cost.' },
+    ],
+  },
+
+  tokina: {
+    title: 'Tokina Cinema Lenses: Vista Primes & Zoom',
+    description: 'Compare Tokina cinema lenses: Vista T1.5 primes from 18mm to 135mm and the 25-75mm T2.9 zoom for PL mount. AUD inc. GST, Australian stock.',
+    h1: 'Tokina Cinema Lenses for Film Work',
+    intro: 'Tokina cinema lenses are made for large sensors and working film crews. We stock the fast Vista primes and one zoom, mostly in PL mount.',
+    sections: [
+      {
+        heading: 'Which Tokina cinema lenses should you start with?',
+        paragraphs: [
+          'Most crews begin with three primes: one wide, one normal and one long. That covers rooms, people and close-ups. If you work alone or shoot events, a zoom may help you more, because you can change the frame without swapping glass. Check that each lens covers your sensor, and that your tripod and matte box can take the weight.',
+          'A good Tokina Vista set starts with the [25mm](/shop/video/tokina-vista-25mm-t1-5/), the [40mm](/shop/video/tokina-cinema-vista-40mm-t1-5-lens-for-pl-mount/) and the [85mm](/shop/video/tokina-cinema-vista-85mm-t1-5-lens-for-pl-mount/).',
+        ],
+      },
+      {
+        heading: 'Why do the primes match each other?',
+        paragraphs: [
+          'Each Tokina Vista prime has the same front size, and the focus and iris rings sit in the same place. You can swap lenses without moving the motors or the matte box. Colour and brightness also stay close from lens to lens, so shots cut together well. On a busy set, this can save you several minutes at each change.',
+          'All of the Tokina Cinema Vista primes here are T1.5. The [Tokina Vista 18mm](/shop/video/tokina-cinema-vista-18mm-t1-5-lens-for-pl-mount/) is the widest, and the [Tokina 135mm](/shop/video/tokina-cinema-vista-135mm-t1-5-lens-for-pl-mount/) is the longest.',
+        ],
+      },
+      {
+        heading: 'When does a zoom make more sense?',
+        paragraphs: [
+          'A zoom suits documentaries, interviews and small crews. One lens does the work of three, and you lose no time on changes. It lets in less light than a fast prime, so plan for extra lamps. If you often shoot at night or want a very soft background, stay with primes and rent a zoom when you need it.',
+          'The [25-75mm T2.9](/shop/video/tokina-cinema-25-75mm-t2-9-pl-lens/) is our Tokina PL mount zoom. It is designed to match the brand’s 11-20mm and 50-135mm zooms.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which lens is best for faces?', a: 'Try the Tokina 85mm for a head and shoulders shot. The [105mm](/shop/video/tokina-cinema-vista-105mm-t1-5-lens-for-pl-mount/) is good for tighter close-ups, and the [65mm](/shop/video/tokina-cinema-vista-65mm-t1-5-lens-for-pl-mount/) suits a medium shot.' },
+      { q: 'Can I use a PL lens on a mirrorless camera?', a: 'Yes, with a strong PL adapter and rods to hold the lens. These lenses are heavy, so never let the camera mount take all of the weight.' },
+      { q: 'What does T1.5 mean?', a: 'It measures the light that really passes through the lens. A lower number is brighter, so T1.5 is very fast.' },
+      { q: 'Can I pay for Tokina cinema lenses over time?', a: 'Yes, on eligible orders. Our [financing](/financing/) page has the options and terms.' },
+    ],
+  },
+
+  vsgo: {
+    title: 'VSGO Camera Sensor Cleaning Kit Range',
+    description: 'Choose a VSGO camera sensor cleaning kit for full frame, APS-C or Micro 4/3, plus air blowers and travel lens kits. AUD inc. GST, local stock.',
+    h1: 'VSGO Camera Sensor Cleaning Kit and Blowers',
+    intro: 'A VSGO camera sensor cleaning kit removes the dust spots you see in blue skies. The range also has air blowers and small kits for lenses and screens.',
+    sections: [
+      {
+        heading: 'Which camera sensor cleaning kit fits your camera?',
+        paragraphs: [
+          'The swab must be as wide as your sensor, so it can clean in one smooth pass. Use 24mm swabs for full frame, 16mm for APS-C and 12mm for Micro 4/3. If you do not know your sensor size, look up your camera’s specifications. A wide swab will catch the sides, and a narrow one leaves lines.',
+          'Choose the [24mm full frame kit](/shop/photography/vsgo-vs-s03e-24mm-full-frame-sensor-cleaning-rod-swab-kit-for-digital-slr-camera/), the [16mm APS-C kit](/shop/photography/vsgo-vs-s02e-16mm-aps-c-dslr-sensor-cleaning-rod-swab-kit/) or the [12mm Micro 4/3 kit](/shop/photography/vsgo-vs-s01e-12mm-mirrorless-micro-4-3-sensor-cleaning-rod-swab-kit/).',
+        ],
+      },
+      {
+        heading: 'How do you clean a sensor safely?',
+        paragraphs: [
+          'Charge the battery fully first. Set the camera to its cleaning mode and hold it with the opening facing down. Blow the dust off without touching anything. If spots remain, put two drops on a swab, wipe across once, turn it over and wipe back. Use each swab once. If you feel nervous, let a repair shop do it.',
+          'Always begin with air. The [Tumbler blower](/shop/photography/vsgo-tumbler-air-blower-exclusive-inbuilt-air-filtering-system/) and the [filtered VSGO air blower](/shop/photography/vsgo-filtered-air-blower/) both clean the air before it reaches the sensor.',
+        ],
+      },
+      {
+        heading: 'What do you need for lenses and screens?',
+        paragraphs: [
+          'Dust and fingerprints on a lens are much easier to fix. Blow first, then brush, then wipe with a soft cloth and a little fluid. Put the fluid on the cloth, never straight on the glass. A small kit in your bag is enough for a trip. Wash the cloth often, because a dirty cloth only moves the grit around.',
+          'The [travel kit](/shop/photography/vsgo-travel-camera-cleaning-kit-grey/) is a small VSGO lens cleaning kit. The DKL-20 set comes for [APS-C](/shop/photography/vsgo-dkl-20-portable-camera-cleaning-and-maintenance-kit-for-aps-c-cameras/) and [full frame](/shop/photography/vsgo-dkl-20f-portable-camera-cleaning-and-maintenance-kit-for-full-frame-cameras/), and each includes sensor tools.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How often does a camera need sensor cleaning?', a: 'Only when you see spots. Take a photo of a plain sky at f/16 and zoom in. If it looks clear, leave the sensor alone.' },
+      { q: 'Can a sensor cleaning kit scratch the camera?', a: 'It can if grit is left on the sensor. That is why you blow first, use a new swab each time and press very lightly.' },
+      { q: 'Can I use canned air instead?', a: 'No. It can spray cold liquid on the sensor. A hand blower is safer and costs little.' },
+      { q: 'Can I return a VSGO sensor cleaning kit?', a: 'An opened camera sensor cleaning kit may not be accepted for hygiene reasons. Read [returns](/returns/) before you open the VSGO camera cleaning kit.' },
+    ],
+  },
+
+  wacom: {
+    title: 'Wacom Drawing Tablet Range: Cintiq & Intuos',
+    description: 'Compare each Wacom drawing tablet we stock, from the Intuos Pro to Cintiq 16, 24 and Cintiq Pro pen displays. AUD inc. GST, Australian stock.',
+    h1: 'Wacom Drawing Tablet and Pen Display Range',
+    intro: 'A Wacom drawing tablet lets you draw, retouch and design with a pen instead of a mouse. We stock tablets without a screen and pen displays you draw on.',
+    sections: [
+      {
+        heading: 'Which Wacom drawing tablet should you buy?',
+        paragraphs: [
+          'First decide if you want to draw on a screen. A tablet without a screen costs less, weighs less and keeps your neck straight, but your eyes are on the monitor while your hand is on the desk. That takes a week to learn. A pen display feels natural from day one, but it costs more.',
+          'Without a screen, choose the Wacom Intuos Pro in [small](/shop/computers/wacom-intuos-pro-creative-pen-tablet-small/) or [large](/shop/computers/wacom-intuos-pro-creative-pen-tablet-large/). With a screen, the [Cintiq 16](/shop/computers/wacom-cintiq-16-with-pro-pen-3/) is the lowest-priced pen display here.',
+        ],
+      },
+      {
+        heading: 'What does Cintiq Pro add?',
+        paragraphs: [
+          'The Pro models are for people who draw or retouch for a living. They have sharper 4K screens and show colour more truly, which matters for print and film. They also cost much more. If you are a student or draw for fun, the normal Cintiq is a better deal. Spend the difference on a good chair and lamp.',
+          'Compare the [Wacom Cintiq Pro 16](/shop/computers/wacom-cintiq-pro-16-creative-pen-display/), [Pro 22](/shop/computers/wacom-cintiq-pro-22/), [Wacom Cintiq Pro 24](/shop/computers/wacom-cintiq-pro-24-pen-and-touch/) and [Pro 27](/shop/computers/wacom-cintiq-pro-27-with-wacom-pro-pen-3/). The [Wacom Cintiq 24](/shop/computers/wacom-cintiq-24-touch-with-pro-pen-3/) has touch and a 2.5K screen.',
+        ],
+      },
+      {
+        heading: 'What size suits your desk?',
+        paragraphs: [
+          'Measure the desk before you look at prices. A 24 inch pen display needs a deep desk and room for your arms. A 16 inch model fits beside a laptop. For tablets without a screen, small is fine for photo work and travel. Large suits people who draw from the shoulder with long lines. Leave space for a keyboard.',
+          'If you travel, the Wacom Intuos small size is the easiest to pack. It works well for retouching in a hotel room or on a set.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Wacom tablets work with a Mac and Windows?', a: 'Yes, with the driver from the maker’s site. Check that your version is supported, and that your computer has the right video socket for a pen display.' },
+      { q: 'Does a Wacom drawing tablet need a computer?', a: 'Yes. The models listed here all connect to a computer. They do not run apps by themselves.' },
+      { q: 'Do the pen tips wear out?', a: 'Yes. The tip slowly gets flat, like a pencil. Change it before it becomes sharp on one side, because that can mark the surface.' },
+      { q: 'Is this Wacom Australia stock?', a: 'Yes. It is genuine Australian stock with a local warranty. For a fault, see our [returns](/returns/) page.' },
+    ],
+  },
+
+  yololiv: {
+    title: 'YoloLiv YoloBox & YoloCam for Live Streams',
+    description: 'Compare YoloLiv live streaming gear: YoloBox Mini, Ultra and Extreme, the Instream, YoloCam S3 and S7. AUD inc. GST, Australian stock.',
+    h1: 'YoloLiv Live Streaming Gear',
+    intro: 'YoloLiv makes all-in-one boxes that switch cameras, add titles and send your show to the internet. We also stock its cameras and a control panel.',
+    sections: [
+      {
+        heading: 'Which YoloLiv box do you need?',
+        paragraphs: [
+          'Count your cameras first. For one or two cameras, a small box is light and simple. For a sports match, church or talk show with several cameras, choose a bigger box with more inputs. If you stream to phones, choose the model made for tall video. Think about next year too, because most shows add a camera sooner or later.',
+          'The [YoloLiv YoloBox Mini](/shop/streaming-podcasting/yololiv-yolobox-mini-all-in-one-live-streaming-system/) is the smallest. The [YoloLiv YoloBox Ultra](/shop/streaming-podcasting/yololiv-yolobox-ultra-all-in-one-multicamera-live-streaming-and-switching-system/) suits most multicamera shows, and the [YoloLiv YoloBox Extreme](/shop/streaming-podcasting/yololiv-yolobox-extreme-all-in-one-multi-cam-livestreaming-system/) has the fastest processor.',
+        ],
+      },
+      {
+        heading: 'What is the Instream made for?',
+        paragraphs: [
+          'It is made for vertical video, the tall shape people watch on a phone. You can use real cameras instead of a phone and still go live on apps that expect a tall picture. That suits shops that sell live, as well as music and fitness classes. Turn your camera on its side, so you use the whole sensor.',
+          'The [YoloLiv Instream](/shop/streaming-podcasting/yololiv-instream-vertical-live-streaming-encoder-and-monitor/) works with Instagram and TikTok. App rules change, so check that your account is allowed to go live before the big day.',
+        ],
+      },
+      {
+        heading: 'Which camera should you add?',
+        paragraphs: [
+          'If you sit at a desk, a good webcam is enough. It uses one cable and keeps you sharp. If you want a soft background or work in low light, choose a camera with a larger sensor and a real lens. Either way, light your face from the front. A cheap lamp often helps more than a costly camera.',
+          'The [YoloLiv YoloCam S3](/shop/streaming-podcasting/yololiv-yolocam-s3-ai-powered-4k-live-streaming-webcam/) is a 4K webcam. The YoloLiv S7 takes Micro Four Thirds lenses and comes as a [body](/shop/video/yololiv-yolocam-s7-micro-four-thirds-uhd-4k60-live-streaming-camera/) or with an [18mm lens](/shop/streaming-podcasting/yololiv-yolocam-s7-streaming-camera-18mm-f-1-4-micro-four-thirds-lens-kit/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do I need a computer with a YoloLiv box?', a: 'No. The box does the switching and the streaming. You only need cameras, sound and a good internet link.' },
+      { q: 'What internet speed do I need?', a: 'Aim for an upload speed at least twice your stream rate. For HD video, 10 to 15 Mbps up is a safe target. Test it at the venue.' },
+      { q: 'What does the YoloDeck do?', a: 'The [YoloDeck](/shop/streaming-podcasting/yololiv-yolodeck-control-panel-for-yolobox/) gives your YoloBox 15 real buttons, so you can cut between cameras without touching the screen.' },
+      { q: 'Is the YoloCam S3 good for meetings?', a: 'Yes. It works as a webcam, so you can use it for calls as well as streams. [Ask us](/contact/) if you need help with a setup.' },
+    ],
+  },
+
+  'aston-microphones': {
+    title: 'Aston Microphones: Origin, Spirit & Stealth',
+    description: 'Compare Aston Microphones for voice, music and podcasts: Origin, Spirit, Stealth and Apex Void, with stereo pairs. AUD inc. GST, local stock.',
+    h1: 'Aston Microphones for Studio and Stage',
+    intro: 'Aston Microphones is a British brand with a tough, rough-finished look. We stock studio condensers, a broadcast mic and a handheld for the stage.',
+    sections: [
+      {
+        heading: 'Which Aston Microphones model should you choose?',
+        paragraphs: [
+          'Start with the room and the job. A condenser hears fine detail, so it suits singing and acoustic guitar in a quiet room. It also hears traffic and the fridge. A broadcast mic hears mostly what is close, so it suits podcasts in a normal room. For the stage, choose a handheld that can take a few knocks.',
+          'The [Aston Origin mic bundle](/shop/music-audio/aston-microphones-origin-silver-bundle/) is the simple studio choice. The [Aston Stealth microphone](/shop/music-audio/aston-microphones-stealth-broadcast-mic-inc-sidemount/) is for speech and comes with a side mount.',
+        ],
+      },
+      {
+        heading: 'How do the Origin and Spirit differ?',
+        paragraphs: [
+          'The Origin hears sound from the front only. That suits one singer or guitar, and it costs less. The Spirit has a switch, so it can also hear from all around or from the front and back. That helps with groups, room sound and two people facing each other. Most people need only the first.',
+          'The Aston Spirit microphone comes [by itself](/shop/music-audio/aston-spirit-condenser-microphone/) or as a [bundle](/shop/music-audio/aston-microphones-spirit-silver-bundle-w-pop-filter-shock-mount/) with a pop filter and shock mount.',
+        ],
+      },
+      {
+        heading: 'When do you need a stereo pair?',
+        paragraphs: [
+          'Use two matched mics to record something wide, such as a piano, a choir or a drum kit. Because the mics sound the same, the picture between your speakers stays steady. Place both the same distance from the middle. Record a minute, listen on headphones and move them a little. A small change often makes a big difference.',
+          'There is an [Aston Origin pair](/shop/music-audio/aston-microphones-origin-stereo-pair/) and a [Spirit pair](/shop/music-audio/aston-microphones-spirit-stereo-pair/). Both cost less than two single bundles.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does an Aston condenser microphone need phantom power?', a: 'Yes. The Origin and Spirit need 48V, which most audio interfaces and mixers can supply. Look for a button marked 48V.' },
+      { q: 'What is the Aston Apex microphone?', a: 'The [Apex Void](/shop/music-audio/aston-microphones-apex-void-handheld-mic-black/) is a black handheld mic for live vocals.' },
+      { q: 'Do Aston Microphones need a pop filter?', a: 'The mesh head helps, but singers who stand close may still want a filter. Try it without one first.' },
+      { q: 'What if my microphone arrives with a fault?', a: 'Tell us straight away and keep the box. Our [returns](/returns/) page explains what happens next.' },
+    ],
+  },
 };

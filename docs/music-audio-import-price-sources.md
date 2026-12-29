@@ -194,7 +194,7 @@ Conversion: 1 USD = 1.443 AUD, 1 GBP = 1.907 AUD; overseas prices have local tax
 | Arturia MiniFuse 2 Audio Interface - White | Audio Interfaces | Better Music AU: AUD 241 | — | $241.00 | $228 (single listing) |
 | Arturia MiniFuse 2 Audio Interface - Black | Audio Interfaces | Better Music AU: AUD 241 | — | $241.00 | $228 (single listing) |
 | Arturia MiniFuse 1 Audio Interface - White | Audio Interfaces | Better Music AU: AUD 179 | — | $179.00 | $170 (single listing) |
-| Apogee Duet 3 Audio Interface for macOS + PC | Audio Interfaces | SoundPro US: USD 699; Better Music AU: AUD 1115 | — | $1112.26 | $1056 |
+| Apogee Duet 3 Audio Interface for macOS + PC | Audio Interfaces | SoundPro US: USD 699; Better Music AU: AUD 1115 | — | $1112.26 | $1056. Merged into Apogee Duet 3 on 2026-12-29 (same product, $1056) |
 | Rode AI-1 USB Audio Interface | Audio Interfaces | George's AU: AUD 216.22; Videoguys AU: AUD 199; Videocraft AU: AUD 192; Hot Rod Cameras US: USD 139; Procam US: USD 129; Production Gear UK: GBP 98.49; Better Music AU: AUD 209; digiDirect AU: AUD 189; Mwave AU: AUD 189 | — | $202.91 | $192 |
 | Universal Audio Apollo SOLO USB Interface (for Windows) - Heritage Edition | Audio Interfaces | Better Music AU: AUD 1208 | — | $1208.00 | $1147 (single listing) |
 | Universal Audio Apollo SOLO Thunderbolt 3 Interface - Heritage Edition | Audio Interfaces | Better Music AU: AUD 1299 | — | $1299.00 | $1234 (single listing) |

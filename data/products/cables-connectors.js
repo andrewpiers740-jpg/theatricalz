@@ -14567,50 +14567,6 @@ export const CABLES_CONNECTORS_PRODUCTS = [
     ]
   },
   {
-    "slug": "teradek-cinecoil-3g-hd-sd-sdi-cable-10",
-    "name": "Teradek CineCoil 3G/HD/SD-SDI Coiled BNC Cable (10in)",
-    "brand": "Teradek",
-    "category": "cables-connectors",
-    "subcategory": "Video Cables",
-    "price": 42,
-    "sku": "CineCoil SDI",
-    "stockShort": "In stock",
-    "shortDescription": "SDI 75 Ohm BNC video cable (10in) for cameras, monitors and broadcast systems.",
-    "description": "The Teradek CineCoil 3G/HD/SD-SDI Coiled BNC Cable is a 75 Ohm BNC video cable for SDI signals. It links cameras, monitors, wireless transmitters and switchers with a dependable, locking BNC connection.",
-    "metaTitle": "Teradek CineCoil 3G/HD/SD-SDI Coiled BNC Cable (10in)",
-    "metaDescription": "Teradek CineCoil 3G/HD/SD-SDI Coiled BNC Cable (10in). SDI 75 Ohm BNC video cable (10in) for cameras, monitors and broadcast systems.",
-    "content": [
-      {
-        "h2": "Teradek CineCoil SDI Overview",
-        "body": "The Teradek CineCoil 3G/HD/SD-SDI Coiled BNC Cable is a 75 Ohm BNC video cable for SDI signals. It links cameras, monitors, wireless transmitters and switchers with a dependable, locking BNC connection."
-      },
-      {
-        "h2": "Key Features",
-        "sub": [
-          {
-            "h3": "SDI Video",
-            "body": "Suited to HD-SDI and 3G-SDI camera and monitoring signals."
-          },
-          {
-            "h3": "Locking BNC",
-            "body": "Bayonet connectors stay put when the rig moves."
-          },
-          {
-            "h3": "75 Ohm",
-            "body": "Impedance-matched for clean video transmission."
-          }
-        ]
-      },
-      {
-        "h2": "Ideal Applications",
-        "body": "Ideal for camera rigs, video village monitoring, studio patching and live production."
-      }
-    ],
-    "images": [
-      "/images/products/cables-connectors/teradek-cinecoil-3g-hd-sd-sdi-cable-10.webp"
-    ]
-  },
-  {
     "slug": "tether-tools-tetherboost-pro-usb-c-core-controller-extension-cable-black",
     "name": "Tether Tools TetherBoost Pro USB-C Core Controller Extension Cable (Black)",
     "brand": "Tether Tools",

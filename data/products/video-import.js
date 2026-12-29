@@ -5043,22 +5043,22 @@ export const VIDEO_IMPORT_PRODUCTS = [
  },
  {
   "slug": "idx-core-swx-nanox-v98x-98w-micro-v-mount-14-8v-battery",
-  "name": "IDX Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery",
-  "brand": "IDX",
+  "name": "Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery",
+  "brand": "Core SWX",
   "category": "video",
   "subcategory": "Batteries & Power",
   "price": 521,
   "sku": "core-swx-nanox-v98x-98w-micro-v-mount-14-8v-battery",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Battery and power product from IDX. Powers cameras, lights or monitors on location. 98 W output.",
-  "description": "The IDX Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery is a battery and power product from IDX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name. Key details from the model name: 98 W output.",
-  "metaTitle": "IDX Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery",
-  "metaDescription": "Battery and power product from IDX. Powers cameras, lights or monitors on location. 98 W output. The IDX Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery…",
+  "shortDescription": "Battery and power product from Core SWX. Powers cameras, lights or monitors on location. 98Wh capacity.",
+  "description": "The Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery is a battery and power product from Core SWX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name. Key details from the model name: 98Wh capacity.",
+  "metaTitle": "Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery",
+  "metaDescription": "Battery and power product from Core SWX. Powers cameras, lights or monitors on location. 98Wh capacity. The Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery…",
   "content": [
    {
-    "h2": "IDX Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery Overview",
-    "body": "The IDX Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery is a battery and power product from IDX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name. Key details from the model name: 98 W output."
+    "h2": "Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery Overview",
+    "body": "The Core SWX NanoX V98X 98w Micro V Mount 14.8v Battery is a battery and power product from Core SWX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name. Key details from the model name: 98Wh capacity."
    },
    {
     "h2": "Key Features",
@@ -5809,21 +5809,21 @@ export const VIDEO_IMPORT_PRODUCTS = [
  {
   "slug": "core-swx-nanox-micro-v150x-v-mount-14-8v-battery",
   "name": "Core SWX NanoX Micro V150X V-Mount 14.8v Battery",
-  "brand": "Core",
+  "brand": "Core SWX",
   "category": "video",
   "subcategory": "Batteries & Power",
   "price": 740,
   "sku": "core-swx-nanox-micro-v150x-v-mount-14-8v-battery",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Battery and power product from Core. Powers cameras, lights or monitors on location.",
-  "description": "The Core SWX NanoX Micro V150X V-Mount 14.8v Battery is a battery and power product from Core. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
+  "shortDescription": "Battery and power product from Core SWX. Powers cameras, lights or monitors on location.",
+  "description": "The Core SWX NanoX Micro V150X V-Mount 14.8v Battery is a battery and power product from Core SWX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
   "metaTitle": "Core SWX NanoX Micro V150X V-Mount 14.8v Battery",
-  "metaDescription": "Battery and power product from Core. Powers cameras, lights or monitors on location. The Core SWX NanoX Micro V150X V-Mount 14.8v Battery is a battery and…",
+  "metaDescription": "Battery and power product from Core SWX. Powers cameras, lights or monitors on location. The Core SWX NanoX Micro V150X V-Mount 14.8v Battery is a battery and…",
   "content": [
    {
     "h2": "Core SWX NanoX Micro V150X V-Mount 14.8v Battery Overview",
-    "body": "The Core SWX NanoX Micro V150X V-Mount 14.8v Battery is a battery and power product from Core. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
+    "body": "The Core SWX NanoX Micro V150X V-Mount 14.8v Battery is a battery and power product from Core SWX. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
    },
    {
     "h2": "Key Features",

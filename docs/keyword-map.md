@@ -5573,6 +5573,238 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | hughes & kettner ampman | (none) | 20 | n/a |
 | hughes & kettner black spirit 200 | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 15 (Semrush Australia, approved 2026-12-29)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Modal | modal | wavetable synthesizer |
+| OPUS Percussion | opus percussion tongue drum | opus percussion |
+| Polyend | polyend synth | polyend |
+| Radial | radio radial delay | radial di |
+| Seymour Duncan | seymour duncan guitar pickups | seymour duncan powerstage |
+| Teradek | teradek camera | teradek |
+| Thypoch | thypoch lens | thypoch |
+| Apogee | apogee duet interface | apogee symphony |
+| BOSE | bose headphones | bose pa system |
+| Cioks | cioks 24v cable | cioks power supply |
+| Core SWX | core swx battery | core swx |
+| Gator Cases | gator cases bag | gator cases australia |
+| Portastand | portastand music stand | portable music stand |
+| Tokina | tokina lenses | tokina cinema lenses |
+| VSGO | vsgo camera backpack | camera sensor cleaning kit |
+| Wacom | wacom mobile studio | wacom drawing tablet |
+| YoloLiv | yololiv camera | yololiv |
+
+### `/brands/meris/` Meris (primary: meris)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| meris mercury x | IC | 90 | 21 |
+| meris enzo x | IT | 70 | 12 |
+| meris mercury 7 | (none) | 50 | n/a |
+| meris enzo | (none) | 30 | n/a |
+| meris hedra | (none) | 30 | n/a |
+| meris polymoon | (none) | 30 | n/a |
+
+### `/brands/modal/` Modal (primary: wavetable synthesizer)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| portable synthesizer | C | 170 | 10 |
+| analogue synths | C | 90 | 20 |
+| synthesizer keyboard | C | 320 | 12 |
+| portable synth | C | 170 | 11 |
+| keyboard synthesizers | IC | 70 | 17 |
+
+### `/brands/opus-percussion/` OPUS Percussion (primary: opus percussion)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| opus percussion tongue drum | (none) | 20 | n/a |
+| hand drum | IC | 590 | 9 |
+| darbuka drums | IT | 70 | 24 |
+| percussion hand drum | (none) | 40 | n/a |
+| opus percussion cajon | (none) | 20 | n/a |
+
+### `/brands/polyend/` Polyend (primary: polyend)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| polyend tracker | IC | 170 | 22 |
+| polyend drums | (none) | 50 | n/a |
+| polyend guitar pedal | (none) | 30 | n/a |
+| polyend mini | (none) | 20 | n/a |
+| polyend drum machine | (none) | 20 | n/a |
+| polyend loop | (none) | 20 | n/a |
+| polyend compressor | (none) | 20 | n/a |
+
+### `/brands/radial/` Radial (primary: radial di)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| radial engineering di | IT | 110 | 23 |
+| radial engineering | C | 70 | 21 |
+| radial di box | IT | 50 | 16 |
+| radial direct box | IT | 50 | 12 |
+| acoustic guitar preamp | C | 140 | 12 |
+| acoustic preamplifier | C | 50 | 9 |
+
+### `/brands/seymour-duncan/` Seymour Duncan (primary: seymour duncan powerstage)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| seymour duncan power amp | IC | 140 | 9 |
+| seymour duncan 700 | C | 50 | 12 |
+| seymour duncan 805 overdrive | (none) | 20 | n/a |
+| seymour duncan bass amp | (none) | 20 | n/a |
+| seymour duncan bass compressor | (none) | 20 | n/a |
+| seymour duncan distortion | (none) | 50 | n/a |
+| seymour duncan pickups | NT | 390 | 32 |
+
+### `/brands/teradek/` Teradek (primary: teradek)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| wireless video transmitter | C | 70 | 7 |
+| bolt 6 teradek | (none) | 20 | n/a |
+| teradek 750 | (none) | 20 | n/a |
+| teradek 750 lt | (none) | 20 | n/a |
+| smallhd teradek | (none) | 20 | n/a |
+| teradek 4k | (none) | 20 | n/a |
+
+### `/brands/thypoch/` Thypoch (primary: thypoch)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| thypoch lenses | (none) | 40 | n/a |
+| thypoch lens | NT | 50 | 7 |
+| thypoch cinema lenses | (none) | 30 | n/a |
+| thypoch simera 28mm f/1.4 | (none) | 30 | n/a |
+| thypoch simera 75mm | (none) | 30 | n/a |
+| thypoch 50 | (none) | 30 | n/a |
+| thypoch sony | (none) | 30 | n/a |
+
+### `/brands/apogee/` Apogee (primary: apogee symphony)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| apogee duet | IC | 90 | 18 |
+| apogee duet interface | IC | 70 | 19 |
+| apogee boom | (none) | 20 | n/a |
+| apogee interface | (none) | 30 | n/a |
+| apogee audio interface | (none) | 20 | n/a |
+| apogee australia | (none) | 30 | n/a |
+
+### `/brands/azumi/` Azumi (primary: azumi altus flute)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| flutes for sale | T | 170 | 9 |
+| flute for sale | T | 140 | 9 |
+| concert flute | IT | 140 | 21 |
+| azumi instruments | (none) | 30 | n/a |
+| flute price | T | 210 | 7 |
+
+### `/brands/bose/` BOSE (primary: bose pa system)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bose l1 | T | 170 | 16 |
+| bose s1 | IC | 480 | 28 |
+| bose s1 pro speaker | IC | 140 | 28 |
+| bose l1 speaker | C | 140 | 11 |
+| bose f1 812 | T | 70 | 11 |
+| bose pa speakers | C | 70 | 18 |
+| bose party speaker | C | 110 | 28 |
+
+### `/brands/cioks/` Cioks (primary: cioks power supply)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| cioks dc7 | C | 590 | 16 |
+| cioks sol | C | 110 | 16 |
+| cioks crux | IT | 70 | 16 |
+| cioks 4 | C | 70 | 6 |
+| cioks dc7 v2 | C | 70 | 6 |
+| cioks 8 | (none) | 20 | n/a |
+| pedalboard power supply | C | 210 | 11 |
+
+### `/brands/core-swx/` Core SWX (primary: core swx)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| core swx battery | (none) | 20 | n/a |
+| core swx powerbase edge | (none) | 20 | n/a |
+| core swx nano | (none) | 20 | n/a |
+| core swx nano micro | (none) | 20 | n/a |
+| core swx charger | (none) | 20 | n/a |
+| core swx v mount | (none) | 20 | n/a |
+| v mount batteries | C | 90 | 8 |
+
+### `/brands/gator-cases/` Gator Cases (primary: gator cases australia)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mic case | C | 90 | 9 |
+| flight case | IC | 210 | 10 |
+| 4u rack case | IC | 110 | 12 |
+| rack case | IT | 390 | 11 |
+| microphone bag case | (none) | 20 | n/a |
+| gator case with wheels | (none) | 20 | n/a |
+
+### `/brands/portastand/` Portastand (primary: portable music stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| portastand | (none) | 20 | n/a |
+| portastand troubadour | (none) | 20 | n/a |
+| portastand minstrel | (none) | 20 | n/a |
+| folding music stand | C | 210 | 14 |
+| music stand for ipad | IC | 70 | 7 |
+| portable folding music stand | (none) | 40 | n/a |
+
+### `/brands/tokina/` Tokina (primary: tokina cinema lenses)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tokina vista | (none) | 20 | n/a |
+| tokina cinema vista | (none) | 20 | n/a |
+| tokina vista prime | (none) | 20 | n/a |
+| tokina pl mount | (none) | 20 | n/a |
+| tokina vista 18mm | (none) | 20 | n/a |
+| tokina 135mm | (none) | 20 | n/a |
+| tokina 85mm | (none) | 20 | n/a |
+
+### `/brands/vsgo/` VSGO (primary: camera sensor cleaning kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vsgo | N | 50 | 17 |
+| camera sensor cleaning | IC | 170 | 17 |
+| sensor cleaning kit | C | 110 | 8 |
+| vsgo air blower | (none) | 20 | n/a |
+| vsgo sensor cleaning kit | (none) | 20 | n/a |
+| vsgo camera cleaning kit | (none) | 20 | n/a |
+| vsgo lens cleaning kit | (none) | 20 | n/a |
+
+### `/brands/wacom/` Wacom (primary: wacom drawing tablet)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| wacom tablets | C | 480 | 25 |
+| wacom intuos pro | C | 1,000 | 27 |
+| wacom australia | NC | 210 | 23 |
+| wacom intuos small | T | 210 | 30 |
+| wacom cintiq pro 24 | IT | 110 | 24 |
+| wacom cintiq 24 | (none) | 40 | n/a |
+| wacom cintiq pro 16 | IT | 70 | 31 |
+
+### `/brands/yololiv/` YoloLiv (primary: yololiv)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| yololiv yolocam s3 | IT | 70 | 17 |
+| yololiv yolobox ultra | (none) | 20 | n/a |
+| yololiv yolobox extreme | (none) | 20 | n/a |
+| yololiv yolobox mini | (none) | 20 | n/a |
+| yololiv instream | (none) | 20 | n/a |
+| yolocam s3 | IT | 210 | 22 |
+| yololiv s7 | (none) | 30 | n/a |
+
+### `/brands/aston-microphones/` Aston Microphones (primary: aston microphones)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| aston origin | IC | 90 | 10 |
+| aston origin mic | C | 110 | 11 |
+| aston spirit microphone | (none) | 20 | n/a |
+| aston stealth microphone | (none) | 20 | n/a |
+| aston apex microphone | (none) | 20 | n/a |
+| aston condenser microphone | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -5878,24 +6110,24 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: HDFury | hdfury | NT | 50 | 6 |
 | Brand: Hughes & Kettner | hughes and kettner | N | 170 | 17 |
 | Brand: Meris | meris | N | 320 | 27 |
-| Brand: Modal | modal | IN | 5400 | 50 |
-| Brand: OPUS Percussion | opus percussion tongue drum | (none) | 20 | n/a |
-| Brand: Polyend | polyend synth | I | 90 | 16 |
-| Brand: Radial | radio radial delay | I | 140 | 10 |
-| Brand: Seymour Duncan | seymour duncan guitar pickups | NT | 170 | 21 |
-| Brand: Teradek | teradek camera | (none) | 20 | n/a |
-| Brand: Thypoch | thypoch lens | NT | 50 | 7 |
-| Brand: Apogee | apogee duet interface | IC | 70 | 19 |
+| Brand: Modal | wavetable synthesizer | T | 70 | 24 |
+| Brand: OPUS Percussion | opus percussion | (none) | 20 | n/a |
+| Brand: Polyend | polyend | NC | 110 | 22 |
+| Brand: Radial | radial di | IT | 140 | 9 |
+| Brand: Seymour Duncan | seymour duncan powerstage | C | 170 | 10 |
+| Brand: Teradek | teradek | N | 210 | 31 |
+| Brand: Thypoch | thypoch | N | 170 | 27 |
+| Brand: Apogee | apogee symphony | IT | 140 | 24 |
 | Brand: Azumi | azumi altus flute | (none) | 20 | n/a |
-| Brand: BOSE | bose headphones | T | 18100 | 28 |
-| Brand: Cioks | cioks 24v cable | (none) | 20 | n/a |
-| Brand: Core SWX | core swx battery | (none) | 20 | n/a |
-| Brand: Gator Cases | gator cases bag | (none) | 20 | n/a |
-| Brand: Portastand | portastand music stand | (none) | 20 | n/a |
-| Brand: Tokina | tokina lenses | (none) | 40 | n/a |
-| Brand: VSGO | vsgo camera backpack | (none) | 20 | n/a |
-| Brand: Wacom | wacom mobile studio | (none) | 30 | n/a |
-| Brand: YoloLiv | yololiv camera | (none) | 20 | n/a |
+| Brand: BOSE | bose pa system | T | 170 | 17 |
+| Brand: Cioks | cioks power supply | NC | 140 | 17 |
+| Brand: Core SWX | core swx | (none) | 20 | n/a |
+| Brand: Gator Cases | gator cases australia | C | 50 | 6 |
+| Brand: Portastand | portable music stand | C | 170 | 8 |
+| Brand: Tokina | tokina cinema lenses | (none) | 20 | n/a |
+| Brand: VSGO | camera sensor cleaning kit | C | 170 | 11 |
+| Brand: Wacom | wacom drawing tablet | IT | 880 | 28 |
+| Brand: YoloLiv | yololiv | N | 110 | 16 |
 | Brand: Aston Microphones | aston microphones | (none) | 30 | n/a |
 | Brand: Bremner | billy bremner guitar | (none) | 20 | n/a |
 | Brand: DR Strings | dr strings bass | (none) | 20 | n/a |
@@ -10027,7 +10259,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: tentacle-sync-tentacle-to-din-1-0-2-3-cable-30cm | tentacle sync tentacle to din 1 0 2 3 cable 30cm | Name | n/a | n/a |
 | Product: tentacle-sync-tentacle-to-dslr-3-5mm-mini-jack-cable-right-angle-30cm | tentacle sync tentacle to dslr 3 5mm mini jack cable right angle 30cm | Name | n/a | n/a |
 | Product: teradek-2-pin-lemo-to-ac-adapter-cable-1-8m | teradek 2 pin lemo to ac adapter cable 1 8m | Name | n/a | n/a |
-| Product: teradek-cinecoil-3g-hd-sd-sdi-cable-10 | teradek cinecoil 3g hd sd sdi coiled bnc cable 10in | Name | n/a | n/a |
 | Product: teradek-cinecoil-3g-hd-sd-sdi-cable-25cm | teradek cinecoil 3g hd sd sdi cable 25cm | Name | n/a | n/a |
 | Product: tether-tools-tetherboost-pro-usb-c-core-controller-extension-cable-black | tether tools tetherboost pro usb c core controller extension cable black | Name | n/a | n/a |
 | Product: tether-tools-tetherpro-hdmi-2-0-to-hdmi-2-0-30cm-black | tether tools tetherpro hdmi 2 0 to hdmi 2 0 cable 30cm black | Name | n/a | n/a |
@@ -11287,7 +11518,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: hollyland-vcore-wireless-transmission-kit | hollyland vcore wireless transmission kit | Name | n/a | n/a |
 | Product: hoodman-magnetic-mount-hood-kit-for-atomos-shogun-connect-no-box | hoodman magnetic mount hood kit for atomos shogun connect no box | Name | n/a | n/a |
 | Product: idx-cinepower-hv-160b-28-7v-153wh-b-mount-battery | idx cinepower hv 160b 28 7v 153wh b mount battery | Name | n/a | n/a |
-| Product: idx-core-swx-nanox-v98x-98w-micro-v-mount-14-8v-battery | idx core swx nanox v98x 98w micro v mount 14 8v battery | Name | n/a | n/a |
+| Product: idx-core-swx-nanox-v98x-98w-micro-v-mount-14-8v-battery | core swx nanox v98x 98w micro v mount 14 8v battery | Name | n/a | n/a |
 | Product: idx-p-v2-endura-v-mount-plate-w-2-pin-d-tap-dc-out-and-digi-view | idx p v2 endura v mount plate w 2 pin d tap dc out and digi view | Name | n/a | n/a |
 | Product: idx-system-technology-a-vmicro2pd-micro-dual-v-mount-hot-swap-adapter | idx system technology a vmicro2pd micro dual v mount hot swap adapter | Name | n/a | n/a |
 | Product: idx-system-technology-c-ebxlr-endura-individual-power-system-one-v-mount-adapter | idx system technology c ebxlr endura individual power system one v mount adapter plate with 4 pin xlr connector | Name | n/a | n/a |
@@ -14423,7 +14654,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: ams-xtreme-ma341-desktop-microphone-stand | ams xtreme ma341 desktop microphone stand | Name | n/a | n/a |
 | Product: apogee-boom-2-x-2-usb-c-audio-interface-w-built-in-hardware-dsp-fx | apogee boom 2 x 2 usb c audio interface w built in hardware dsp fx | Name | n/a | n/a |
 | Product: apogee-duet-3 | apogee duet 3 | Informational | 90 | 32 |
-| Product: apogee-duet-3-audio-interface-for-macos-pc | apogee duet 3 audio interface for macos pc | Name | n/a | n/a |
 | Product: apogee-jamx-guitar-interface | apogee jamx guitar interface | Name | n/a | n/a |
 | Product: apogee-symphony-studio-2x12-interface | apogee symphony studio 2x12 interface | Name | n/a | n/a |
 | Product: apogee-symphony-studio-8x16-interface | apogee symphony studio 8x16 interface | Name | n/a | n/a |

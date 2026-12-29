@@ -339,7 +339,7 @@ Conversion: 1 USD = 1.443, 1 EUR = 1.621, 1 GBP = 1.907, 1 NZD = 0.91, 1 SGD = 1
 | Sony VMC-BNCM1 Multi Terminal to BNC Timecode Adapter Cable | pictureline.com (≈A$79.29); vistek.ca (≈A$109.71); proav.co.uk (≈A$101.39); cathayphoto.com.sg (≈A$133.37) | $105.94 | $100.00 |
 | Sony VMC-BNCU1 USB-C to BNC Timecode Adapter Cable | videocraft.com.au (≈A$129.00); georges.com.au (≈A$128.00); sony.ca (≈A$132.81); glazerscamera.com (≈A$158.71) | $137.13 | $130.00 |
 | Sprig Cable Management Clips for Camera Rigs, 1/4"-20 (Yellow, 6-Pack) | hotrodcameras.com (≈A$25.40); hotrodcameras.com (≈A$36.51) | $30.95 | $29.00 |
-| Teradek CineCoil 3G/HD/SD-SDI Coiled BNC Cable (10in) | store.teradek.com (≈A$39.68); markertek.com (≈A$39.68); videoguys.com.au (≈A$50.00); georges.com.au (≈A$52.00); vocas.nl (≈A$38.62); fujiya-camera.co.jp (≈A$50.00) | $45.00 | $42.00 |
+| Teradek CineCoil 3G/HD/SD-SDI Coiled BNC Cable (10in) | store.teradek.com (≈A$39.68); markertek.com (≈A$39.68); videoguys.com.au (≈A$50.00); georges.com.au (≈A$52.00); vocas.nl (≈A$38.62); fujiya-camera.co.jp (≈A$50.00) | $45.00 | $42.00. Merged into the 25cm listing on 2026-12-29 (same cable, $47) |
 | Tether Tools TetherBoost Pro USB-C Core Controller Extension Cable (Black) | glazerscamera.com (≈A$111.10); walmart.com (≈A$111.10); colorconfidence.com (≈A$122.37); theflashcentre.com (≈A$103.14) | $111.92 | $106.00 |
 | Tether Tools TetherPro HDMI 2.0 to HDMI 2.0 Cable (30cm, Black) | robertscamera.com (≈A$47.60) | $47.60 | $45.00 |
 | Tether Tools TetherPro HDMI 2.0 to HDMI 2.0 Cable (3m, Black) | robertscamera.com (≈A$63.48) | $63.48 | $60.00 |

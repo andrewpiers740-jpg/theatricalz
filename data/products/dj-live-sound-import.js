@@ -14493,7 +14493,7 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
  },
  {
   "slug": "bose-l1-pro32-portable-line-array-speaker-system",
-  "name": "BOSE L1 Pro32 Portable Line Array Speaker System",
+  "name": "BOSE L1 Pro32 Portable Line Array Speaker System (No Subwoofer)",
   "brand": "BOSE",
   "category": "dj-live-sound",
   "subcategory": "Column & Portable PA",
@@ -14501,21 +14501,21 @@ export const DJ_LIVE_SOUND_IMPORT_PRODUCTS = [
   "sku": "bose-l1-pro32-portable-line-array-speaker-system-no-sub",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Portable PA system from BOSE. All-in-one sound that sets up in minutes.",
-  "description": "The BOSE L1 Pro32 Portable Line Array Speaker System is a portable PA system from BOSE. All-in-one sound that sets up in minutes. Even sound for small to medium audiences.",
-  "metaTitle": "BOSE L1 Pro32 Portable Line Array Speaker System",
-  "metaDescription": "Portable PA system from BOSE. All-in-one sound that sets up in minutes. The BOSE L1 Pro32 Portable Line Array Speaker System is a portable PA system from…",
+  "shortDescription": "Portable line array from BOSE. Subwoofer not included.",
+  "description": "The BOSE L1 Pro32 Portable Line Array Speaker System is a portable line array from BOSE. It is sold without a subwoofer. Even sound for small to medium audiences.",
+  "metaTitle": "BOSE L1 Pro32 Line Array (No Subwoofer)",
+  "metaDescription": "BOSE L1 Pro32 line array with built-in mixer and Bluetooth, sold without a subwoofer. Add a Bose Sub1 or Sub2 for deep bass. AUD inc. GST.",
   "content": [
    {
     "h2": "BOSE L1 Pro32 Portable Line Array Speaker System Overview",
-    "body": "The BOSE L1 Pro32 Portable Line Array Speaker System is a portable PA system from BOSE. All-in-one sound that sets up in minutes. Even sound for small to medium audiences."
+    "body": "The BOSE L1 Pro32 Portable Line Array Speaker System is a portable line array from BOSE. It is sold without a subwoofer. Even sound for small to medium audiences."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
       "h3": "Fast Setup",
-      "body": "All-in-one sound that sets up in minutes."
+      "body": "The array sets up in minutes. Add a subwoofer for deep bass."
      },
      {
       "h3": "Wide Coverage",

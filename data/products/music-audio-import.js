@@ -8462,51 +8462,6 @@ export const MUSIC_AUDIO_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "apogee-duet-3-audio-interface-for-macos-pc",
-  "name": "Apogee Duet 3 Audio Interface for macOS + PC",
-  "brand": "Apogee",
-  "category": "music-audio",
-  "subcategory": "Audio Interfaces",
-  "price": 1056,
-  "sku": "apogee-duet-3-interface",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Audio interface from Apogee. Clean preamps for microphones and instruments.",
-  "description": "The Apogee Duet 3 Audio Interface for macOS + PC is an audio interface from Apogee. Clean preamps for microphones and instruments. Connects to a computer for recording.",
-  "metaTitle": "Apogee Duet 3 Audio Interface for macOS + PC",
-  "metaDescription": "Audio interface from Apogee. Clean preamps for microphones and instruments. The Apogee Duet 3 Audio Interface for macOS + PC is an audio interface from…",
-  "content": [
-   {
-    "h2": "Apogee Duet 3 Audio Interface for macOS + PC Overview",
-    "body": "The Apogee Duet 3 Audio Interface for macOS + PC is an audio interface from Apogee. Clean preamps for microphones and instruments. Connects to a computer for recording."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Mic Preamps",
-      "body": "Clean preamps for microphones and instruments."
-     },
-     {
-      "h3": "Computer Recording",
-      "body": "Connects to a computer for recording."
-     },
-     {
-      "h3": "Monitoring",
-      "body": "Headphone and speaker outputs."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For home studios, podcasters and musicians."
-   }
-  ],
-  "images": [
-   "/images/products/music-audio/apogee-duet-3-audio-interface-for-macos-pc.webp"
-  ]
- },
- {
   "slug": "rode-ai-1-usb-audio-interface",
   "name": "Rode AI-1 USB Audio Interface",
   "brand": "RODE",

@@ -7563,17 +7563,11 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: dell-ultrasharp-u4323qe-42-5in-4k-uhd-ips-led-monitor-with-90w-usb-c | dell ultrasharp u4323qe 42 5 4k uhd ips led monitor with 90w usb c | Name | n/a | n/a |
 | Product: dell-ultrasharp-u4924dw-49in-qhd-ips-curved-usb-c-hub-monitor | dell ultrasharp 49 curved usb-c hub monitor - u4924dw | Informational/Commercial | 70 | 8 |
 | Product: dell-xps-13-9350-laptop-with-u7-258v-32gb-1tb-ssd | dell xps 13 9350 laptop with u7 258v 32gb 1tb ssd | Name | n/a | n/a |
-| Product: eizo-cg2700s-wqhd-hdr-monitor | eizo cg2700s wqhd hdr monitor | Name | n/a | n/a |
 | Product: eizo-coloredge-cg2700s-27-inch-hdr-monitor | eizo coloredge cg2700s 27 | Fallback (US) | 20 | n/a |
 | Product: eizo-coloredge-cg2700x-27-inch-4k-hdr-monitor | eizo coloredge cg2700x 27 inch monitor | Fallback (US) | 20 | n/a |
-| Product: eizo-coloredge-cg2700x-27in-4k-monitor | eizo coloredge cg2700x monitor | Informational/Transactional (US) | 70 | 7 |
-| Product: eizo-coloredge-cg3100x-30-5in-4k-hdr-monitor-with-type-c | eizo coloredge cg3100x 30 5 4k hdr monitor with type c | Name | n/a | n/a |
 | Product: eizo-coloredge-cg3100x-4k-30-inch-hdr-monitor | eizo coloredge cg3100x 4k 30 inch hdr monitor | Name | n/a | n/a |
 | Product: eizo-coloredge-cs2400s-24-inch-led-monitor | eizo coloredge cs2400s 24 inch led monitor | Name | n/a | n/a |
-| Product: eizo-coloredge-cs2400s-24in-led-monitor | eizo coloredge cs2400s 24 led monitor | Name | n/a | n/a |
 | Product: eizo-coloredge-cs2731-27-inch-ips-monitor | eizo coloredge cs2731 27 | Fallback (US) | 20 | n/a |
-| Product: eizo-coloredge-cs2731-27in-wqhd-professional-ips-led-monitor-black | eizo coloredge cs2731 27 wqhd professional ips led monitor black | Name | n/a | n/a |
-| Product: eizo-coloredge-cs2740-27in-4k-monitor-with-usb-type-c-black | eizo coloredge cs2740 27 4k monitor with usb type c black | Name | n/a | n/a |
 | Product: eizo-coloredge-cs2740-4k-27-inch-led-monitor | eizo coloredge cs2740 4k 27 inch led monitor | Name | n/a | n/a |
 | Product: eizo-ex5-calibration-sensor-monitor-calibrator | eizo ex5 calibration sensor monitor calibrator | Name | n/a | n/a |
 | Product: eizo-flexscan-ev2795-27-inch-led-monitor | eizo flexscan ev2795 27 inch led monitor | Name | n/a | n/a |
@@ -7630,7 +7624,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: lg-ultragear-32gr93u-b-31-5in-4k-1ms-144hz-ips-gaming-monitor | lg ultragear 32gr93u b 31 5 4k 1ms 144hz ips gaming monitor | Name | n/a | n/a |
 | Product: lg-ultragear-34g630a-b-34in-uwqhd-240hz-1ms-displayhdr-400-curved-gaming-monitor | lg ultragear 34g630a b 34 uwqhd 240hz 1ms displayhdr 400 curved gaming monitor | Name | n/a | n/a |
 | Product: lg-ultragear-45gx90sa-b-44-5in-wqhd-240hz-0-03ms-g-sync-oled-curved-gaming-monit | lg ultragear 45gx90sa b 44 5 wqhd 240hz 0 03ms g sync oled curved gaming monitor | Name | n/a | n/a |
-| Product: lilliput-a13-13-3in-oled-4k-broadcast-monitor | lilliput a13 13 3 oled 4k broadcast monitor | Name | n/a | n/a |
 | Product: lilliput-bm150-4ks-15-6in-4k-monitor-with-3d-luts-and-hdr | lilliput bm150 4ks 15 6 4k monitor with 3d luts and hdr | Name | n/a | n/a |
 | Product: logitech-ergo-k860-wireless-keyboard-black | logitech ergo k860 keyboard | Informational/Commercial (US) | 880 | 19 |
 | Product: logitech-g-pro-x-tkl-lightspeed-gaming-keyboard-white | logitech g pro x keyboard | Fallback (US) | 720 | 46 |
@@ -10394,7 +10387,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: datavideo-tlm-434h-4-x-4-3in-lcd-monitor | datavideo tlm 434h 4 x 4 3 lcd monitor | Name | n/a | n/a |
 | Product: decimator-dmon-4s-4-x-sd-hd-3g-sdi-to-hdmi-converter-with-quad-multi-viewer-func | decimator dmon 4s 4 x sd hd 3g sdi to hdmi converter with quad multi viewer function | Name | n/a | n/a |
 | Product: decimator-dmon-6s-6-channel-multi-viewer-with-hdmi-and-sdi-outputs | decimator dmon 6s 6 channel multi viewer with hdmi and sdi outputs | Name | n/a | n/a |
-| Product: decimator-md-hx-miniature-hdmi-sdi-cross-converter-with-scaling-and-frame-rate-c | decimator md hx miniature hdmi sdi cross converter | Fallback (US) | 30 | n/a |
 | Product: decimator-power-supply-pack-12v-dc-with-metal-lock-collar | decimator power supply pack 12v dc with metal lock collar | Name | n/a | n/a |
 | Product: deity-c19-3-5-locking-trs-to-din1-0-2-3-timecode-c | deity c19 3 5 locking trs to din1 0 2 3 timecode c | Name | n/a | n/a |
 | Product: desview-r5ii-5-5in-on-camera-touch-monitor | desview r5ii 5 5 on camera touch monitor | Name | n/a | n/a |
@@ -10642,7 +10634,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: lilliput-a13-13-3in-4k-hdmi-3g-sdi-oled-broadcast-monitor | lilliput a13 13 3 4k hdmi 3g sdi oled broadcast monitor | Name | n/a | n/a |
 | Product: lilliput-a5-5in-4k-hdmi-full-hd-on-camera-monitor | lilliput a5 5 4k hdmi full hd on camera monitor | Name | n/a | n/a |
 | Product: lilliput-a7s | lilliput a7s 7 monitor | Fallback (US) | 20 | n/a |
-| Product: lilliput-a7s-7in-full-hd-monitor-with-4k-support | lilliput a7s 7 full hd monitor | Fallback (US) | 20 | n/a |
 | Product: lilliput-fs7-7in-4k-hdmi-3g-sdi-monitor | lilliput fs7 7 4k hdmi 3g sdi monitor | Name | n/a | n/a |
 | Product: lilliput-h7s-7in-4k-hdmi-3g-sdi-ultra-bright-on-camera-monitor | lilliput h7s 7 4k hdmi 3g sdi ultra bright on camera monitor | Name | n/a | n/a |
 | Product: lilliput-pvm210s-21-5in-3g-sdi-hdmi-professional-production-monitor | lilliput pvm210s 21 5 3g sdi hdmi professional production monitor | Name | n/a | n/a |

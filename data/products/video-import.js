@@ -7877,51 +7877,6 @@ export const VIDEO_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "decimator-md-hx-miniature-hdmi-sdi-cross-converter-with-scaling-and-frame-rate-c",
-  "name": "DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion",
-  "brand": "Decimator",
-  "category": "audio-visual",
-  "subcategory": "Converters & Mini Converters",
-  "price": 388,
-  "sku": "decimator-md-hx-miniature-hdmi-sdi-cross-converter-with-scaling-frame-rate-conversion",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Video converter from Decimator. Converts between the signals listed in the product name.",
-  "description": "The DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion is a video converter from Decimator. Converts between the signals listed in the product name. Made for broadcast, AV and live production.",
-  "metaTitle": "DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with…",
-  "metaDescription": "Video converter from Decimator. Converts between the signals listed in the product name. The DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling…",
-  "content": [
-   {
-    "h2": "DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion Overview",
-    "body": "The DECIMATOR MD-HX Miniature HDMI/SDI Cross Converter with Scaling & Frame Rate Conversion is a video converter from Decimator. Converts between the signals listed in the product name. Made for broadcast, AV and live production."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Signal Conversion",
-      "body": "Converts between the signals listed in the product name."
-     },
-     {
-      "h3": "Production Ready",
-      "body": "Made for broadcast, AV and live production."
-     },
-     {
-      "h3": "Local Support",
-      "body": "Backed by local warranty and support."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For broadcast crews, AV installers and live events."
-   }
-  ],
-  "images": [
-   "/images/products/video/decimator-md-hx-miniature-hdmi-sdi-cross-converter-with-scaling-and-frame-rate-c.webp"
-  ]
- },
- {
   "slug": "smallrig-1053-15mm-aluminium-rod-pair-black-30cm-12in",
   "name": "SmallRig 1053 15mm Aluminium Rod (Pair, Black, 30cm / 12\")",
   "brand": "SmallRig",
@@ -8999,51 +8954,6 @@ export const VIDEO_IMPORT_PRODUCTS = [
   ],
   "images": [
    "/images/products/video/nashua-511-premium-neon-matte-gaffer-tape-24mm-x-45m-yellow.webp"
-  ]
- },
- {
-  "slug": "lilliput-a7s-7in-full-hd-monitor-with-4k-support",
-  "name": "Lilliput A7S 7\" Full HD Monitor with 4K Support",
-  "brand": "Lilliput",
-  "category": "video",
-  "subcategory": "Monitors & Recorders",
-  "price": 271,
-  "sku": "lilliput-a7s-7-full-hd-monitor-with-4k-support",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Monitor or recorder from Lilliput. Accurate on-camera monitoring. 7-inch size.",
-  "description": "The Lilliput A7S 7\" Full HD Monitor with 4K Support is a monitor or recorder from Lilliput. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model. Key details from the model name: 7-inch size.",
-  "metaTitle": "Lilliput A7S 7\" Full HD Monitor with 4K Support",
-  "metaDescription": "Monitor or recorder from Lilliput. Accurate on-camera monitoring. 7-inch size. The Lilliput A7S 7\" Full HD Monitor with 4K Support is a monitor or recorder…",
-  "content": [
-   {
-    "h2": "Lilliput A7S 7\" Full HD Monitor with 4K Support Overview",
-    "body": "The Lilliput A7S 7\" Full HD Monitor with 4K Support is a monitor or recorder from Lilliput. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model. Key details from the model name: 7-inch size."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "See Your Shot",
-      "body": "Accurate on-camera monitoring."
-     },
-     {
-      "h3": "Pro Inputs",
-      "body": "Connects to cameras via HDMI or SDI, depending on model."
-     },
-     {
-      "h3": "Field Ready",
-      "body": "Built for set use."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For camera operators, directors and DITs."
-   }
-  ],
-  "images": [
-   "/images/products/video/lilliput-a7s-7in-full-hd-monitor-with-4k-support.webp"
   ]
  },
  {
@@ -18133,7 +18043,9 @@ export const VIDEO_IMPORT_PRODUCTS = [
    }
   ],
   "images": [
-   "/images/products/video/lilliput-a13-13-3in-4k-hdmi-3g-sdi-oled-broadcast-monitor.webp"
+   "/images/products/computers/lilliput-a13-13-3in-oled-4k-broadcast-monitor.webp",
+   "/images/products/computers/lilliput-a13-13-3in-oled-4k-broadcast-monitor-2.webp",
+   "/images/products/computers/lilliput-a13-13-3in-oled-4k-broadcast-monitor-3.webp"
   ]
  },
  {

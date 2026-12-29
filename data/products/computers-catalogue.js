@@ -7518,7 +7518,7 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "brand": "EIZO",
     "category": "computers",
     "subcategory": "Monitors & Calibration",
-    "price": 2875,
+    "price": 3552,
     "sku": "eizo-coloredge-cg2700s-27-inch-hdr-monitor",
     "stockShort": "In stock",
     "shortDescription": "Computer monitor from EIZO. High-resolution viewing.",
@@ -8475,52 +8475,6 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
       "/images/products/computers/eizo-coloredge-cs2400s-24-inch-led-monitor.webp",
       "/images/products/computers/eizo-coloredge-cs2400s-24-inch-led-monitor-2.webp",
       "/images/products/computers/eizo-coloredge-cs2400s-24-inch-led-monitor-3.webp"
-    ]
-  },
-  {
-    "slug": "lilliput-a13-13-3in-oled-4k-broadcast-monitor",
-    "name": "Lilliput A13 13.3\" OLED 4K Broadcast Monitor",
-    "brand": "Lilliput",
-    "category": "computers",
-    "subcategory": "Monitors & Calibration",
-    "price": 1149,
-    "sku": "lilliput-a13-13-3-oled-4k-broadcast-monitor",
-    "stockShort": "In stock",
-    "shortDescription": "Computer monitor from Lilliput. High-resolution viewing.",
-    "description": "The Lilliput A13 - 13.3\" OLED Monitor is a computer monitor from Lilliput. High-resolution viewing. Accurate colour on professional models.",
-    "metaTitle": "Lilliput A13 13.3\" OLED 4K Broadcast Monitor",
-    "metaDescription": "Computer monitor from Lilliput. High-resolution viewing. The Lilliput A13 - 13.3\" OLED Monitor is a computer monitor from Lilliput. High-resolution viewing.…",
-    "content": [
-      {
-        "h2": "Lilliput A13 13.3\" OLED 4K Broadcast Monitor Overview",
-        "body": "The Lilliput A13 - 13.3\" OLED Monitor is a computer monitor from Lilliput. High-resolution viewing. Accurate colour on professional models."
-      },
-      {
-        "h2": "Key Features",
-        "sub": [
-          {
-            "h3": "Sharp Display",
-            "body": "High-resolution viewing."
-          },
-          {
-            "h3": "Colour Performance",
-            "body": "Accurate colour on professional models."
-          },
-          {
-            "h3": "Flexible Connectivity",
-            "body": "Modern inputs, depending on model."
-          }
-        ]
-      },
-      {
-        "h2": "Ideal Applications",
-        "body": "For editing, design, office and gaming."
-      }
-    ],
-    "images": [
-      "/images/products/computers/lilliput-a13-13-3in-oled-4k-broadcast-monitor.webp",
-      "/images/products/computers/lilliput-a13-13-3in-oled-4k-broadcast-monitor-2.webp",
-      "/images/products/computers/lilliput-a13-13-3in-oled-4k-broadcast-monitor-3.webp"
     ]
   },
   {

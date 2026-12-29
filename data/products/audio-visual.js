@@ -11185,7 +11185,7 @@ export const AUDIO_VISUAL_PRODUCTS = [
     "brand": "Decimator Design",
     "category": "audio-visual",
     "subcategory": "Converters & Mini Converters",
-    "price": 379,
+    "price": 388,
     "sku": "MD-HX",
     "stockShort": "In stock",
     "shortDescription": "Decimator MD-HX miniature HDMI/SDI cross converter with scaling and frame rate conversion.",

@@ -6303,7 +6303,7 @@ export const BRAND_CONTENT = {
         heading: 'What helps when you film in sunlight?',
         paragraphs: [
           'Brightness matters most. A normal screen is hard to read in direct sun, so look for a model described as ultra-bright. A sun hood helps as well. Bright screens use more power, so pack extra batteries. Turn the brightness down indoors, or your picture will look lighter than it really is.',
-          'The [Lilliput H7S](/shop/video/lilliput-h7s-7in-4k-hdmi-3g-sdi-ultra-bright-on-camera-monitor/) is the ultra-bright 7 inch choice. Indoors, the [A13 OLED](/shop/computers/lilliput-a13-13-3in-oled-4k-broadcast-monitor/) gives deep blacks for checking dark scenes.',
+          'The [Lilliput H7S](/shop/video/lilliput-h7s-7in-4k-hdmi-3g-sdi-ultra-bright-on-camera-monitor/) is the ultra-bright 7 inch choice. Indoors, the [A13 OLED](/shop/video/lilliput-a13-13-3in-4k-hdmi-3g-sdi-oled-broadcast-monitor/) gives deep blacks for checking dark scenes.',
         ],
       },
     ],

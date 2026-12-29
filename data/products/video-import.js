@@ -27549,7 +27549,7 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "brand": "Portkeys",
   "category": "video",
   "subcategory": "Monitors & Recorders",
-  "price": 1193,
+  "price": 1349,
   "sku": "portkeys-bm5-iv-wr-5-5-hdmi-sdi-touchscreen-monitor-with-camera-control",
   "stockShort": "In stock",
   "imported": true,

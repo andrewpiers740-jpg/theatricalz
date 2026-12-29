@@ -621,7 +621,7 @@ Conversion: 1 USD = 1.443 AUD, 1 GBP = 1.907 AUD; overseas prices have local tax
 | Lilliput A5 5" 4K HDMI Full HD On-Camera Monitor | Monitors & Recorders | George's AU: AUD 249; Videoguys AU: AUD 249.95; Production Gear UK: GBP 111 | CineGear Pro UK: GBP 99300 | $243.93 | $231 |
 | Tilta Monitor Mounting Bracket for Boulder Camera Cart | Monitor Mounts & Accessories | George's AU: AUD 429; Videoguys AU: AUD 479; AVC Store US: USD 219 | Hot Rod Cameras US: USD 39 | $418.54 | $397 |
 | Accsoon CineView M7 7" Recording Monitor | Monitors & Recorders | Videoguys AU: AUD 1499 | — | $1499.00 | $1424 (single listing) |
-| PORTKEYS BM5 IV WR 5.5" HDMI/SDI Touchscreen Monitor with Camera Control | Monitors & Recorders | George's AU: AUD 1220.9; Videoguys AU: AUD 1449; Videocraft AU: AUD 1175; Hot Rod Cameras US: USD 749; digiDirect AU: AUD 1249 | — | $1256.56 | $1193 |
+| PORTKEYS BM5 IV WR 5.5" HDMI/SDI Touchscreen Monitor with Camera Control | Monitors & Recorders | Videocraft AU (WR): AUD 1349 sale, 1449 regular; Videoguys AU: AUD 1449. Set by owner 2026-12-29; earlier sources were mostly the standard BM5 IV | — | — | $1349 |
 | Lilliput V7 7" 4K HDMI Voice Control Camera Monitor | Monitors & Recorders | Videoguys AU: AUD 329 | — | $329.00 | $312 (single listing) |
 | SmallHD Camera Control Kit for RED DSMC2 (Cine 7, Indie 7, 702 Touch) | Monitors & Recorders | George's AU: AUD 559; Videoguys AU: AUD 560; Production Gear UK: GBP 237.49 | — | $539.06 | $512 |
 | Hoodman Magnetic Mount Hood Kit for Atomos Shogun Connect - No Box | Monitor Mounts & Accessories | Videoguys AU: AUD 239 | — | $239.00 | $227 (single listing) |

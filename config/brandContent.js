@@ -6530,4 +6530,724 @@ export const BRAND_CONTENT = {
       { q: 'Where can I buy an EIZO monitor in Australia?', a: 'You can order any EIZO monitor Australia-wide from us. Orders over $500 AUD ship free, and our [shipping](/shipping/) page has the details.' },
     ],
   },
+
+  'furch-guitars': {
+    title: 'Furch Guitars: Pioneer, Vintage & Nylon',
+    description: 'Compare Furch guitars in Australia: Pioneer travel models, Vintage OM, dreadnoughts, Little Jane and nylon string. AUD inc. GST, local stock.',
+    h1: 'Furch Guitars from the Czech Republic',
+    intro: 'Furch guitars are acoustic guitars made in the Czech Republic. We stock travel models, full-size steel strings and nylon string guitars.',
+    sections: [
+      {
+        heading: 'Which Furch guitars suit your playing?',
+        paragraphs: [
+          'Start with the body shape. A small travel body is easy to carry and sits close to you. An OM is balanced and suits fingerpicking. A dreadnought is bigger and louder, so it suits strumming with singers. Then choose the top wood. Cedar sounds warm and soft, while spruce sounds brighter and clearer.',
+          'A Furch OM guitar such as the [Vintage 1 OM](/shop/guitars-basses/furch-vintage-1-om-sr-a-om-acoustic-guitar-spruce-rosewood/) is a good all-rounder. For strumming, see the [Orange SR dreadnought](/shop/guitars-basses/furch-guitars-orange-sr-dreadnought-acoustic-guitar-w-stagepro-anthem-case/), which comes with a pickup and a case.',
+        ],
+      },
+      {
+        heading: 'Is a travel model a good main guitar?',
+        paragraphs: [
+          'It can be, if you like a smaller body and play mostly at home or on the road. You lose some volume and bass compared with a full-size guitar. You gain comfort and a case that fits in more places. Try to compare the scale length too, because shorter strings feel softer.',
+          'The Furch Pioneer guitar comes in several woods, from the [Pioneer EM](/shop/guitars-basses/furch-pioneer-em-a-travel-acoustic-guitar-engelmann-spruce-african-mahogany/) to the [Pioneer ER](/shop/guitars-basses/furch-pioneer-er-a-travel-acoustic-guitar-engelmann-spruce-indian-rosewood/). The [Furch Little Jane guitar](/shop/guitars-basses/furch-little-jane-lj-10-cm-travel-guitar-cedar-mahogany/) is a Furch travel guitar made to pack down small.',
+        ],
+      },
+      {
+        heading: 'Do you need a pickup?',
+        paragraphs: [
+          'You need one if you plan to play through an amp or a PA. A pickup saves you from standing still in front of a microphone. If you only play at home, you can skip it and put the money into better wood. A pickup can also be fitted later by a guitar technician.',
+          'The [Blue Dc-SW](/shop/guitars-basses/furch-guitars-blue-dc-sw-acoustic-guitar-w-lr-baggs-eas-vtc-pickup/) and the [Violet Gc-EM](/shop/guitars-basses/furch-violet-gc-em-a-grand-auditorium-acoustic-guitar-w-eas-vtc-pickup-engelmann/) both have one fitted.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are there Furch nylon string guitars?', a: 'Yes. We list the [GNc 2-CW](/shop/guitars-basses/furch-gnc-2-cw-a-nylon-string-guitar-cedar-black-walnut/) in cedar and walnut, and the [GNc 4-SR](/shop/guitars-basses/furch-gnc-4-sr-a-nylon-string-guitar-sitka-spruce-indian-rosewood/) in spruce and rosewood.' },
+      { q: 'Can I buy Furch guitars Australia-wide?', a: 'Yes. We send orders across Australia, and orders over $500 AUD ship free. See [shipping](/shipping/).' },
+      { q: 'How do I look after a solid wood guitar?', a: 'Keep it in its case with a humidity pack when the air is very dry. Never leave it in a hot car, because heat can loosen the glue.' },
+      { q: 'Can I pay for Furch guitars over time?', a: 'Yes, on eligible orders. Our [financing](/financing/) page explains the options and the terms.' },
+    ],
+  },
+
+  'hosa-technology': {
+    title: 'Hosa Technology Cables: BNC & Adapters',
+    description: 'Shop Hosa Technology cables: BNC leads from 3ft to 100ft, 75 ohm Pro coax and handy BNC, RCA and headphone adapters. AUD inc. GST, local stock.',
+    h1: 'Hosa Technology Cables and Adapters',
+    intro: 'Hosa Technology cables join video, sync and audio gear. Our range is mostly BNC leads in many lengths, with a few small adapters.',
+    sections: [
+      {
+        heading: 'Which Hosa Technology cables do you need for video?',
+        paragraphs: [
+          'For SDI video, choose a 75 ohm cable, because video gear is built to that number. The Pro range is listed as 75 ohm RG-6 coax. Measure the path the cable will really take, along walls and around doors, then add a little extra. A cable that is too tight pulls on the plug.',
+          'A BNC video cable in the Pro line comes in [3ft](/shop/cables-connectors/hosa-technology-pro-bnc-to-bnc-75-ohm-coax-rg-6-u-cable-3ft-0-9m/), [25ft](/shop/cables-connectors/hosa-technology-pro-bnc-to-bnc-75-ohm-coax-rg-6-u-cable-25ft-7-6m/) and [100ft](/shop/cables-connectors/hosa-technology-pro-bnc-to-bnc-75-ohm-coax-rg-6-u-cable-100ft-30-5m/) lengths, with others between.',
+        ],
+      },
+      {
+        heading: 'What length should you buy?',
+        paragraphs: [
+          'Buy the shortest cable that reaches with some slack. Long cables weaken a signal, and high-resolution video is affected first. Short leads suit racks and camera rigs. Middle lengths suit a desk or a small stage. For a long run at high resolution, check the limit in your camera and monitor manuals first.',
+          'The standard BNC leads run from [3ft](/shop/cables-connectors/hosa-technology-bnc-male-to-bnc-male-cable-3ft-0-9m/) and [10ft](/shop/cables-connectors/hosa-technology-bnc-male-to-bnc-male-cable-10ft-3m/) up to [100ft](/shop/cables-connectors/hosa-technology-bnc-male-to-bnc-male-cable-100ft-30-5m/).',
+        ],
+      },
+      {
+        heading: 'When do you need an adapter?',
+        paragraphs: [
+          'Use an adapter when the signal is right but the plug is wrong. A BNC to RCA adapter lets a BNC lead reach an RCA socket. A joiner connects two leads into one longer lead. An adapter only changes the shape of the plug. It cannot turn SDI into HDMI, which needs a powered converter.',
+          'Popular Hosa adapters are the [BNC to RCA](/shop/cables-connectors/hosa-technology-nbr271-female-bnc-to-male-rca-adapter/) and the [BNC joiner](/shop/cables-connectors/hosa-technology-nbn302-female-bnc-to-female-bnc-adapter/). Both are simple coax cable connectors with no power needed.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is the Hosa GPM 103?', a: 'The [GPM-103](/shop/cables-connectors/hosa-gpm-103-female-stereo-3-5mm-mini-to-male-stereo-1-4in-6-5mm-phone-adaptor/) lets headphones with a small 3.5mm plug fit a large 6.5mm socket.' },
+      { q: 'Can I use one as a BNC timecode cable?', a: 'Yes, if both devices use BNC sockets for timecode. Check the socket type on your camera and recorder first.' },
+      { q: 'How does a coaxial cable BNC connector lock?', a: 'Push the plug on and turn it a quarter turn. It clicks into place, so it will not fall out during a shoot.' },
+      { q: 'Do you ship Hosa cables Australia-wide?', a: 'Yes. We send Hosa Technology cables to every state and territory. See [shipping](/shipping/) for costs on small orders.' },
+    ],
+  },
+
+  krk: {
+    title: 'KRK Monitors: Rokit G5, Kreate & V Series',
+    description: 'Compare KRK monitors for home and pro studios: Rokit G5, Kreate, V Series, GoAux and matching subwoofers. AUD inc. GST, Australian stock.',
+    h1: 'KRK Monitors and Subwoofers',
+    intro: 'KRK monitors are powered studio speakers, best known for their yellow cones. We stock the Rokit, Kreate and V Series, plus subwoofers.',
+    sections: [
+      {
+        heading: 'Which KRK monitors should you choose?',
+        paragraphs: [
+          'Match the size to your room. A 5 inch model suits a bedroom or a small desk. A 7 inch model suits a medium room. An 8 inch model plays deeper and louder, but it needs more space around it. In a small room, big speakers can make the bass sound stronger than it really is.',
+          'The [KRK Rokit 5](/shop/music-audio/krk-rokit5-g5-5in-2-way-active-studio-monitor-single/) is the usual first choice. The [Rokit 7](/shop/music-audio/krk-rokit7-g5-7in-2-way-active-studio-monitor-single/) sits in the middle, and the [KRK Rokit 8](/shop/music-audio/krk-rokit8-g5-8in-2-way-active-studio-monitor-single/) is the largest.',
+        ],
+      },
+      {
+        heading: 'What is the difference between Kreate, Rokit and V Series?',
+        paragraphs: [
+          'Kreate is the lower-cost line for creators, gamers and first studios. Rokit is the middle line, made for music production. The V Series is aimed at professional mixing, where a flat and detailed sound matters most. All three are powered, so you do not need an amplifier for any of them.',
+          'The [KRK Kreate 3](/shop/music-audio/krk-kreate-3-studio-monitors-pair/) is sold as a pair. The [KRK Kreate 8](/shop/music-audio/krk-kreate-8-studio-monitor-single/) is the biggest in that line. For mixing work, see the [V6 S4](/shop/music-audio/krk-v6-s4-6in-powered-studio-monitor-single/).',
+        ],
+      },
+      {
+        heading: 'Do you need a subwoofer?',
+        paragraphs: [
+          'Not at first. Learn how your speakers sound before you add one. A sub helps when you make bass-heavy music or work with film sound, and your room has some acoustic treatment. Start with the level low, then raise it until you just notice it. If neighbours are close, headphones may be kinder.',
+          'A KRK subwoofer comes in [8 inch](/shop/music-audio/krk-s8-4-8in-studio-subwoofer/), [10 inch](/shop/music-audio/krk-s10-4-10in-studio-subwoofer/) and [12 inch](/shop/music-audio/krk-s12-4-12in-studio-subwoofer/) sizes. The 10 inch model is the KRK S10.4.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are KRK monitors sold as a pair?', a: 'Most are listed one at a time, so order two for stereo. The Kreate 3 is listed as a pair.' },
+      { q: 'Which KRK 8 speakers do you stock?', a: 'We list the Rokit 8 G5, the Kreate 8 and the [V8 S4](/shop/music-audio/krk-v8-s4-8in-powered-studio-monitor-single/).' },
+      { q: 'Is there a portable set?', a: 'Yes. The [GoAux3](/shop/music-audio/krk-goaux3-portable-studio-monitors-w-stands-transport-bag/) comes with stands and a bag, so you can work away from home.' },
+      { q: 'What is the KRK 12sHO subwoofer for?', a: 'The [12sHO](/shop/music-audio/krk-12sho-high-output-active-studio-subwoofer/) is a high-output model for larger studios that need more bass.' },
+    ],
+  },
+
+  moog: {
+    title: 'Moog Synthesizers: Minimoog to Mavis',
+    description: 'Compare Moog synthesizers: Minimoog Model D, Muse, Matriarch, Subsequent 37, Messenger and semi-modular boxes. AUD inc. GST, Australian stock.',
+    h1: 'Moog Synthesizers in Australia',
+    intro: 'Moog synthesizers are known for thick bass and warm lead sounds. The range runs from small desktop boxes to full keyboards for the stage and studio.',
+    sections: [
+      {
+        heading: 'Which Moog synthesizers are best to start with?',
+        paragraphs: [
+          'Decide if you want a keyboard first. A keyboard model lets you play straight away and learn by turning knobs. A desktop box costs less, but you may need a separate keyboard or a sequencer to play it. Pick one with a clear control for each job, because it teaches you what each part does.',
+          'The [Messenger](/shop/keys-synths/moog-messenger-synthesizer/) is a Moog Messenger analog synthesizer with keys. The [Grandmother](/shop/keys-synths/moog-grandmother-semi-modular-analog-synthesizer/) adds patch points and a spring reverb. The [Mavis](/shop/keys-synths/moog-mavis-semi-modular-analog-synth/) is the lowest-cost box here.',
+        ],
+      },
+      {
+        heading: 'How many notes can you play at once?',
+        paragraphs: [
+          'Many classic models play one note at a time, which suits bass and solos. Some play a few notes that share one filter, which is called paraphonic. A true polyphonic model gives every note its own voice, so you can play full chords. More voices cost more, so think about the parts you will play.',
+          'The [Moog Matriarch](/shop/keys-synths/moog-matriarch-semi-modular-patchable-4-note-paraphonic-analogue-synthesiser/) is a four-note paraphonic model. The [Muse](/shop/keys-synths/moog-muse-8-voice-polyphonic-synthesizer/) has eight voices for chords. The [Moog Subsequent 37](/shop/keys-synths/moog-subsequent-37-polyphonic-analog-synthesizer/) is a favourite for bass and leads.',
+        ],
+      },
+      {
+        heading: 'What does semi-modular mean?',
+        paragraphs: [
+          'It means the synth works as soon as you turn it on, but you can also change the sound path with small cables. You can link several boxes and let one control another. This is a friendly way to learn modular sound without building a system from parts. You can add more boxes over time.',
+          'The [Moog Mother 32 synthesizer](/shop/keys-synths/moog-mother-32-semi-modular-desktop-synthesizer/) has its own sequencer. The [DFAM](/shop/keys-synths/moog-dfam-semi-modular-analog-percussion-synthesizer/) makes drum sounds, and the [Moog Spectravox](/shop/keys-synths/moog-spectravox-semi-modular-analog-spectral-processor/) shapes voices and other sounds.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Minimoog the original design?', a: 'The [Minimoog Model D](/shop/keys-synths/moog-minimoog-model-d-synthesizer/) is a modern Moog Model D synthesizer based on the classic from the 1970s.' },
+      { q: 'What is the Moog Theremini?', a: 'The [Theremini](/shop/keys-synths/moog-theremini-mini-theremin/) is played by moving your hands in the air near two antennas. It can help you stay in tune.' },
+      { q: 'Do Moog synthesizers have speakers?', a: 'Most do not. You will need headphones, an amp or an audio interface to hear them. The Theremini has a small speaker inside.' },
+      { q: 'Can I control one from a computer?', a: 'Many have MIDI by USB or a MIDI socket. Check the connections on the product page, or [ask us](/contact/).' },
+    ],
+  },
+
+  portkeys: {
+    title: 'Portkeys Monitor Range with Camera Control',
+    description: 'Find a Portkeys monitor for your camera: PT5 II, PT6, LH5C, LH7P, LS7P, BM5 IV and BM7 II, plus EVFs. AUD inc. GST, Australian stock.',
+    h1: 'Portkeys Monitor and EVF Range',
+    intro: 'A Portkeys monitor sits on your camera and gives you a bigger, brighter picture. Many models can also change camera settings from the touchscreen.',
+    sections: [
+      {
+        heading: 'Which Portkeys monitor fits your camera?',
+        paragraphs: [
+          'Check two things first. Look at the video socket on your camera, because some screens take HDMI only and others also take SDI. Then check the camera control list for your exact model. Control may work by cable or without one, and it does not cover every camera or every setting.',
+          'For HDMI cameras, the [Portkeys PT5 II](/shop/video/portkeys-pt5-ii-5in-4k-hdmi-touchscreen-monitor-with-3d-lut-support/) and [Portkeys PT6](/shop/video/portkeys-pt6-5-2in-4k-hdmi-touchscreen-monitor/) are simple small screens. The [Portkeys LH5C](/shop/video/portkeys-lh5c-4k-hdmi-touchscreen-monitor-with-wired-camera-control/) adds camera control by cable.',
+        ],
+      },
+      {
+        heading: 'Do you want a 5 inch or a 7 inch screen?',
+        paragraphs: [
+          'A 5 inch screen is lighter, so it suits a gimbal or a handheld camera. A 7 inch screen is easier to focus with and easier to share with someone beside you. It weighs more and uses more power. If your rig already feels heavy at the front, stay with the smaller size.',
+          'In the larger size, compare the [Portkeys LH7P](/shop/video/portkeys-lh7p-7in-high-bright-touchscreen-monitor-with-wireless-control-black/), the [Portkeys LS7P](/shop/video/portkeys-ls7p-7in-hdmi-sdi-high-bright-monitor-with-wireless-camera-control/) with SDI, and the [Portkeys BM7 II](/shop/video/portkeys-bm7-ii-ds-7in-high-bright-monitor-with-wireless-camera-control/).',
+        ],
+      },
+      {
+        heading: 'When is a viewfinder better than a monitor?',
+        paragraphs: [
+          'A viewfinder is better in strong sun, because you put your eye against it and block the light. It also steadies the camera against your face. A monitor is better on a tripod, on a gimbal or when others need to see. Some operators fit both and use each when it suits.',
+          'The [Portkeys LEYE III](/shop/video/portkeys-leye-iii-4k-hdmi-2-4in-lcd-electronic-viewfinder/) takes HDMI. The [LEYE SDI](/shop/video/portkeys-leye-3g-sdi-and-hdmi-2-4in-lcd-electronic-viewfinder/) takes both SDI and HDMI.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a very bright Portkeys monitor?', a: 'Yes. The [LH5P II](/shop/video/portkeys-lh5p-ii/) is rated at 2000 nits, which helps when you film outdoors in daylight.' },
+      { q: 'What does the Portkeys BM5 IV add?', a: 'The [BM5 IV](/shop/video/portkeys-bm5-iv-wr-5-5in-hdmi-sdi-touchscreen-monitor-with-camera-control/) has HDMI and SDI sockets and camera control in a 5.5 inch size.' },
+      { q: 'Do these monitors record video?', a: 'No, not the models listed here. They show and help control the picture, while the camera does the recording.' },
+      { q: 'Can you check my camera before I buy?', a: 'Yes. Send us your camera model through our [contact](/contact/) page, and we will check which controls should work.' },
+    ],
+  },
+
+  zeiss: {
+    title: 'Zeiss Binoculars, Scopes & Lenses',
+    description: 'Compare Zeiss binoculars from the Terra ED to Conquest and Victory Pocket, plus spotting scopes and lenses. AUD inc. GST, Australian stock.',
+    h1: 'Zeiss Binoculars and Optics',
+    intro: 'Zeiss binoculars are a favourite with birdwatchers and travellers. We also stock Zeiss spotting scopes and a small choice of camera lenses.',
+    sections: [
+      {
+        heading: 'Which Zeiss binoculars should you buy?',
+        paragraphs: [
+          'Read the two numbers. The first is how many times closer things look. The second is the width of the front lens in millimetres, and a wider lens lets in more light. An 8x is steadier in your hands. A 10x shows more detail. A 25mm pair fits in a pocket, while a 42mm pair suits all-day use.',
+          'The [Zeiss Terra ED binoculars](/shop/outdoor-optics/zeiss-terra-ed-10x42-binoculars-black-green/) are the lowest-cost full-size pair here. The [Conquest HD](/shop/outdoor-optics/zeiss-conquest-hd-10x42-t-lotutec-black-binoculars/) is a step up in Zeiss binoculars 10x42. The [8x32](/shop/outdoor-optics/zeiss-conquest-hd-8x32-t-lotutec-black-binoculars-32mm-8x-roof-prism/) is lighter to carry.',
+        ],
+      },
+      {
+        heading: 'Are compact binoculars good enough?',
+        paragraphs: [
+          'Yes, for walks, travel, sport and the theatre in good light. They are light, so you will have them with you more often. They gather less light than a full-size pair, so the view gets dim sooner in the evening. If you mostly watch birds at dawn or dusk, choose a wider front lens.',
+          'The [Zeiss Victory Pocket 8x25](/shop/outdoor-optics/zeiss-victory-pocket-8x25-t-binoculars-25mm-8x-roof-prism/) and [10x25](/shop/outdoor-optics/zeiss-victory-pocket-10x25-t-binoculars/) fold small. For low light, the [Zeiss Conquest HDX 10x56](/shop/outdoor-optics/zeiss-conquest-hdx-10x56-binoculars/) has much larger front lenses.',
+        ],
+      },
+      {
+        heading: 'When do you need a spotting scope?',
+        paragraphs: [
+          'Choose a scope when birds or animals are too far away for binoculars, such as across water or a wide paddock. A scope zooms much further, so it must sit on a steady tripod. An angled body is comfortable to look down into and easy to share between people of different heights.',
+          'The [Zeiss Conquest Gavia](/shop/outdoor-optics/zeiss-conquest-gavia-30-60x85-angled-spotting-scope-with-ocular/) comes with an eyepiece. The [Zeiss Victory Harpia 95](/shop/outdoor-optics/zeiss-victory-harpia-95-body-angled-spotting-scope/) is listed as a body, so you need to add an eyepiece.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I look at the sun with Zeiss binoculars?', a: 'Never. Looking at the sun through any binoculars or scope can blind you in an instant.' },
+      { q: 'Do you stock Zeiss camera lenses?', a: 'Yes. We list the [Batis 135mm f/2.8](/shop/photography/zeiss-batis-135mm-f-2-8-lens-for-sony-e-mount/) for Sony E mount and the [CP.3 50mm](/shop/video/zeiss-cp3-50mm-t2-1/) cinema lens.' },
+      { q: 'How should I clean the lenses?', a: 'Blow off the grit first, then wipe gently with a clean lens cloth. Rubbing dust into the glass can scratch the coating.' },
+      { q: 'Are your Zeiss binoculars Australia stock?', a: 'Yes. We sell genuine Australian stock with the local maker’s warranty.' },
+    ],
+  },
+
+  'bartel-amplifiers': {
+    title: 'Bartel Amplifiers: Combos, Heads & Cabs',
+    description: 'See Bartel Amplifiers in Australia: Sugarland 12W, Starwood 28W and Roseland 45W tube combos, heads and cabs. AUD inc. GST, local stock.',
+    h1: 'Bartel Amplifiers: Hand-Built Tube Amps',
+    intro: 'Bartel Amplifiers are hand-built in the USA by Mark Bartel. We stock three models: the Sugarland, the Starwood and the Roseland.',
+    sections: [
+      {
+        heading: 'Which of the Bartel Amplifiers suits you?',
+        paragraphs: [
+          'Think about how loud you play. A 12 watt amp gives you a rich, pushed sound at a level that works in a studio or a small room. A 28 watt amp covers most gigs. A 45 watt amp stays clean at higher volume, which suits bigger stages and players who use pedals.',
+          'The [Sugarland 12W](/shop/amps-effects/bartel-sugarland-12w-1x12in-guitar-amp-combo-cream-brown/) is the smallest combo tube guitar amp here. The [Starwood 28W](/shop/amps-effects/bartel-starwood-28w-1x12in-guitar-amp-combo-cream-green/) is the middle model, and the [Roseland 45W](/shop/amps-effects/bartel-roseland-45w-1x12in-guitar-amp-combo-emerald-green/) is the most powerful.',
+        ],
+      },
+      {
+        heading: 'Should you buy a combo or a head?',
+        paragraphs: [
+          'An electric guitar amp combo has the speaker built in, so you carry one box and plug in. A head has no speaker, so you need a cabinet as well. Heads let you change the speaker later and split the weight into two trips. Combos are simpler for home, rehearsals and small gigs.',
+          'We list two guitar amp heads: the [Starwood head](/shop/amps-effects/bartel-starwood-28w-guitar-amp-head-cream-green/) and the [Roseland head](/shop/amps-effects/bartel-roseland-45w-guitar-amp-head-tweed-brown/). Match a tube guitar amp head to a cabinet with the same ohms.',
+        ],
+      },
+      {
+        heading: 'Which cabinet should you pair with a head?',
+        paragraphs: [
+          'Match the ohms first, because the wrong load can damage a tube amp. Then check that the speaker can handle the power. After that, choose by shape and colour. A straight cabinet is easy to stack a head on. A slanted one points more sound up toward your ears when you stand close.',
+          'Each cabinet here has one 12 inch Fane speaker. See the [Starwood straight cab](/shop/amps-effects/bartel-starwood-1x12in-straight-cab-cream-green-fane-speaker/) and the [Roseland slant cab](/shop/amps-effects/bartel-roseland-1x12in-slant-cab-black-fane-speaker/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Where are Bartel Amplifiers made?', a: 'They are hand-built by Mark Bartel in his workshop in the United States.' },
+      { q: 'Do tube amps need more care?', a: 'Yes, a little. Tubes wear out and need changing over time. Inside a tube amp there are dangerous voltages, even when it is unplugged, so leave repairs to a technician.' },
+      { q: 'Is a valve guitar amp head the same as a tube head?', a: 'Yes. Valve is the British and Australian word, and tube is the American word.' },
+      { q: 'Can I pay for one in stages?', a: 'Payment options are listed on our [financing](/financing/) page. Terms apply, so read them before you order.' },
+    ],
+  },
+
+  brinno: {
+    title: 'Brinno Time-Lapse Camera Range & Kits',
+    description: 'Choose a Brinno time-lapse camera for building sites, gardens or events: TLC300, TLC2020, BCC2000 and 4K BCC5000. AUD inc. GST, local stock.',
+    h1: 'Brinno Time-Lapse Camera Range',
+    intro: 'A Brinno time-lapse camera takes a photo at set times and joins them into a video for you. That makes a job of many months easy to watch in a minute.',
+    sections: [
+      {
+        heading: 'Which Brinno time-lapse camera should you choose?',
+        paragraphs: [
+          'Start with how long the job runs and who will see the video. For a garden, a hobby or a short event, a single camera is enough. For a building site, choose a kit with a weather housing and a clamp. If the video is for clients or marketing, a 4K model gives you more detail.',
+          'The [Brinno TLC300](/shop/radio-security/brinno-tlc300-outdoor-time-lapse-camera/) and the [Brinno TLC2020](/shop/radio-security/brinno-empower-tlc2020-outdoor-time-lapse-camera/) are single cameras. The [TLC2020-C bundle](/shop/radio-security/brinno-empower-tlc2020-c-outdoor-time-lapse-camera-bundle-with-waterproof-housin/) adds a waterproof housing and a clamp.',
+        ],
+      },
+      {
+        heading: 'What do you need for a building site?',
+        paragraphs: [
+          'You need a camera, a weatherproof housing, a strong mount and enough power for the whole job. Put the camera high, facing away from direct sun, where nobody will move it. Check the picture in the first week. A small change in angle halfway through will show as a jump in the finished video.',
+          'For a construction time lapse camera, compare the [Brinno BCC2000 kit](/shop/radio-security/brinno-bcc2000-construction-camera-kit-plus/) with the [Brinno BCC5000 kit](/shop/radio-security/brinno-bcc5000-time-lapse-camera-kit-with-wifi-4k/), which records in 4K and has WiFi.',
+        ],
+      },
+      {
+        heading: 'How do you keep the camera running for months?',
+        paragraphs: [
+          'Take fewer photos to save power. One photo every few minutes is plenty for slow work such as building. For long jobs, add a rechargeable pack or a solar panel, and place the panel where it gets clear sun. Visit now and then to clean the lens and check the memory card.',
+          'The [solar power kit](/shop/video/brinno-asp1000-p-solar-power-kit/) helps on sites with no power point. We do not list solar powered time lapse cameras as one unit, so you add the panel. There is also a [rechargeable battery kit](/shop/video/brinno-apb1000-rechargable-battery-kit/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Brinno time-lapse camera waterproof?', a: 'Use a housing for rain. Some kits include one. If you buy a camera alone, check its weather rating before you leave it outside.' },
+      { q: 'How do I mount an outdoor time lapse camera?', a: 'Use the [Clamp Plus](/shop/video/brinno-acc1000p-outdoor-camera-clamp-plus/) on a pole or rail, or the [wall mount](/shop/video/brinno-awm100-wall-mount-for-time-lapse-cameras/) on a flat surface.' },
+      { q: 'Do I need permission to film a site?', a: 'Ask the site owner first. If the camera can see a street or a neighbour, check the privacy and surveillance rules in your state.' },
+      { q: 'Do I need editing software?', a: 'Not for a simple video, because the camera makes the clip itself. You can still trim it or add music on a computer.' },
+    ],
+  },
+
+  dexibell: {
+    title: 'Dexibell Digital Piano & Stage Range',
+    description: 'Compare every Dexibell digital piano we stock: VIVO H10 home models, S-series stage pianos and the CLASSICO organ. AUD inc. GST, local stock.',
+    h1: 'Dexibell Digital Piano Range',
+    intro: 'A Dexibell digital piano is designed in Italy for players who want a real piano feel. The range covers the home, the stage and the organ bench.',
+    sections: [
+      {
+        heading: 'Which Dexibell digital piano is right for you?',
+        paragraphs: [
+          'Decide where it will live. A home model has a cabinet and speakers and looks like furniture. A stage model is a flat keyboard that you carry to shows, and most need an amp or PA. Then check the number of keys. A full piano has 88, and fewer keys make a lighter case.',
+          'For the home, the [Dexibell VIVO H10](/shop/keys-synths/dexibell-vivo-h10-88-note-premium-digital-piano-black-matte-made-in-italy/) comes in matte and polished finishes. The [H10MG](/shop/keys-synths/dexibell-vivo-h10mg-mini-grand-digital-piano-black-polished/) has a mini grand shape.',
+        ],
+      },
+      {
+        heading: 'Which stage model should you take to a gig?',
+        paragraphs: [
+          'Think about weight and the parts you play. If you play full piano pieces, choose 88 hammer action keys. If you mostly play chords, organ and strings in a band, 68 or 73 keys may be enough and much easier to carry. Models with speakers help at rehearsals, but they weigh more.',
+          'For a stage piano 88 keys wide, compare the [Dexibell VIVO S10](/shop/keys-synths/dexibell-vivo-s10-88-note-stage-piano-w-wood-hybrid-keyboard/) with the [S8M](/shop/keys-synths/dexibell-vivo-s8m-88-note-stage-piano-w-hammer-action-keyboard-onboard-speakers/), which has speakers. The [Dexibell VIVO S2](/shop/keys-synths/dexibell-vivo-s2-68-key-digital-stage-piano/) is a lighter digital stage piano with 68 keys.',
+        ],
+      },
+      {
+        heading: 'What does hammer action mean?',
+        paragraphs: [
+          'Inside a real piano, each key lifts a small hammer. Hammer action keys copy that weight, so they push back and feel heavier at the low end. This helps your fingers get strong and makes it easier to move to an acoustic piano. Organ and synth players often prefer lighter keys.',
+          'The [VIVO S4](/shop/keys-synths/dexibell-vivo-s4-73-note-stage-piano-w-hammer-action-keyboard/) gives you hammer action in a 73-note size, and the [S8](/shop/keys-synths/dexibell-vivo-s8-88-note-stage-piano-w-hammer-action-keyboard/) gives you all 88.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I get the sounds without a keyboard?', a: 'Yes. The [Dexibell VIVO SX8](/shop/keys-synths/dexibell-vivo-sx8-rack-desktop-sound-module/) is a sound module. You play it from a MIDI keyboard you already own.' },
+      { q: 'What is the Dexibell CLASSICO L4?', a: 'The [CLASSICO L4](/shop/keys-synths/dexibell-classico-l4-76-note-digital-organ-made-in-italy/) is a 76-note digital organ made in Italy, suited to churches and classical players.' },
+      { q: 'Can I practise a Dexibell digital piano with headphones?', a: 'Yes. Plug in headphones and nobody else will hear you, which is helpful in a flat or late at night.' },
+      { q: 'How are large pianos delivered?', a: 'They go by road freight. Read our [shipping](/shipping/) page, then [tell us](/contact/) about any stairs or narrow doors.' },
+    ],
+  },
+
+  elixir: {
+    title: 'Elixir Guitar Strings: Nanoweb & Attune',
+    description: 'Shop Elixir guitar strings for acoustic: Nanoweb 80/20, phosphor bronze and Attune sets from 10-47 to 13-56. AUD inc. GST, Australian stock.',
+    h1: 'Elixir Guitar Strings for Acoustic',
+    intro: 'Elixir guitar strings have a thin coating that keeps out sweat and dirt, so they stay bright for longer. All the sets we list are for acoustic guitar.',
+    sections: [
+      {
+        heading: 'Which Elixir guitar strings should you choose?',
+        paragraphs: [
+          'Pick the thickness first. Extra light sets from 10 to 47 are the easiest to press, so they suit beginners and sore fingers. Light sets from 12 to 53 are the most common choice. Medium sets from 13 to 56 are louder but harder to bend. If unsure, match the set that is on your guitar now.',
+          'The [Elixir Nanoweb 12-53](/shop/guitars-basses/elixir-nanoweb-phosphor-bronze-acoustic-string-set-12-53-light/) is a safe start. For a softer feel, try the [10-47 set](/shop/guitars-basses/elixir-nanoweb-phosphor-bronze-acoustic-string-set-10-47-extra-light/). For more volume, try the [13-56 set](/shop/guitars-basses/elixir-nanoweb-phosphor-bronze-acoustic-string-set-13-56-medium/).',
+        ],
+      },
+      {
+        heading: 'What is the difference between 80/20 and phosphor bronze?',
+        paragraphs: [
+          'The metal changes the tone. Strings made from 80/20 bronze sound bright and crisp, which helps a dark or small guitar cut through. Phosphor bronze sounds warmer and fuller, which suits fingerpicking and singers. Neither one is better. Many players try both and keep the one that suits their guitar.',
+          'Compare the [80/20 light set](/shop/guitars-basses/elixir-nanoweb-80-20-bronze-acoustic-string-set-12-53-light/) with Elixir phosphor bronze Nanoweb acoustic guitar strings in the same gauge. Both are Elixir Nanoweb strings with the thin coating.',
+        ],
+      },
+      {
+        heading: 'Do coated strings really last longer?',
+        paragraphs: [
+          'In most cases, yes. The coating slows down rust and stops grime from filling the gaps in the wound strings. They cost more per set, but you change them less often. You can help any string last by washing your hands before you play and wiping the strings down afterwards.',
+          'If you play every day, Elixir acoustic guitar strings can save you time as well as money. A dull sound, dark spots or trouble staying in tune all mean it is time for a new set.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you stock Elixir ATTUNE?', a: 'Yes. [Attune](/shop/guitars-basses/elixir-attune-phosphor-bronze-strings-light-12-53/) phosphor bronze sets come in extra light, custom light, light and medium.' },
+      { q: 'Is there a set for a 12-string guitar?', a: 'Yes. The [12-string light set](/shop/guitars-basses/elixir-nanoweb-80-20-bronze-acoustic-string-set-12-string-light/) is made for 12-string acoustics.' },
+      { q: 'Can I put these on an electric or classical guitar?', a: 'No. Elixir light acoustic guitar strings are for steel string acoustics. On a classical guitar, steel strings can damage the neck and bridge.' },
+      { q: 'How often should I change Elixir guitar strings?', a: 'It depends on how much you play. Change them when the sound goes dull or the strings feel rough.' },
+    ],
+  },
+
+  'ernie-ball': {
+    title: 'Ernie Ball Guitar Strings: Earthwood & Nylon',
+    description: 'Shop Ernie Ball guitar strings for acoustic, 12-string and classical: Earthwood, Bell Bronze and nylon sets. AUD inc. GST, Australian stock.',
+    h1: 'Ernie Ball Guitar Strings',
+    intro: 'Our Ernie Ball guitar strings are for acoustic and classical players. The range covers Earthwood steel sets, Bell Bronze sets and nylon sets.',
+    sections: [
+      {
+        heading: 'Which Ernie Ball guitar strings suit your acoustic?',
+        paragraphs: [
+          'Choose by thickness, which is called gauge. The numbers are the thinnest and thickest strings in the set. A set from 10 to 50 is easy on your fingers. A set from 11 to 52 is a good all-round choice. A set from 13 to 56 is louder and stiffer, so it suits strong hands.',
+          'New players can start with the [Earthwood extra light 10-50](/shop/guitars-basses/ernie-ball-earthwood-acoustic-guitar-strings-extra-light-10-50/). The [light 11-52](/shop/guitars-basses/ernie-ball-earthwood-acoustic-guitar-string-set-light-11-52/) and [medium light 12-54](/shop/guitars-basses/ernie-ball-earthwood-acoustic-guitar-string-set-medium-light-12-54/) are popular Ernie Ball acoustic strings.',
+        ],
+      },
+      {
+        heading: 'What is different about Bell Bronze?',
+        paragraphs: [
+          'It is a different metal mix, so it has its own tone. Ernie Ball Earthwood strings in the standard sets are the everyday choice at a lower price. Bell Bronze costs more and is made with a bronze like the kind used in bells and cymbals. Try one set of each on the same guitar and compare.',
+          'Ernie Ball Bell Bronze comes in [11-52](/shop/guitars-basses/ernie-ball-earthwood-bell-bronze-acoustic-strings-light-11-52/), [12-54](/shop/guitars-basses/ernie-ball-earthwood-bell-bronze-acoustic-strings-medium-light-12-54/) and [13-56](/shop/guitars-basses/ernie-ball-earthwood-bell-bronze-acoustic-strings-medium-13-56/) sets.',
+        ],
+      },
+      {
+        heading: 'Which strings go on a classical guitar?',
+        paragraphs: [
+          'Use nylon only. A classical guitar is built lightly, and steel strings pull much harder, so they can bend the neck or lift the bridge. Nylon sets come with plain ends that you tie, or ball ends that slot in. Ball ends are quicker to fit, but check that your bridge accepts them.',
+          'The [2409 set](/shop/guitars-basses/ernie-ball-inernesto-pallain-medium-tension-classical-strings-ball-end-2409/) is for players who want Ernie Ball ball end nylon strings. There is also a [clear and silver set](/shop/guitars-basses/ernie-ball-ernesto-palla-nylon-classical-guitar-strings-clear-silver/) and a [Tim Henson signature set](/shop/guitars-basses/ernie-ball-tim-henson-signature-classical-string-set-medium-tension/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you have Ernie Ball 12 string sets?', a: 'Yes. We list [light 9-46](/shop/guitars-basses/ernie-ball-earthwood-12-string-acoustic-guitar-strings-light-9-46/) and [custom light 10-48](/shop/guitars-basses/ernie-ball-earthwood-12-string-acoustic-guitar-strings-custom-light-10-48/) sets for 12-string acoustics.' },
+      { q: 'Do you stock Ernie Ball guitar strings for electric guitar?', a: 'Not at the moment. Our range is acoustic and classical. [Contact us](/contact/) if you need an electric set.' },
+      { q: 'What is the Ernie Ball VOLT?', a: 'The [VOLT](/shop/amps-effects/ernie-ball-volt-pedal-power-supply/) is a power supply for guitar pedals. Match the voltage and current to each pedal.' },
+      { q: 'When should I change my strings?', a: 'Change them when they sound dull, feel rough or will not hold their tuning. Regular players often do this every month or two.' },
+    ],
+  },
+
+  jupio: {
+    title: 'Jupio Battery Range: V-Mount, NP-F & More',
+    description: 'Find a Jupio battery for your camera, light or monitor: NP-F, NP-FZ100, BP-U and V-mount packs, plus chargers. AUD inc. GST, Australian stock.',
+    h1: 'Jupio Battery and Charger Range',
+    intro: 'A Jupio battery is a replacement or spare for cameras, lights and monitors. We stock small NP-F packs, camcorder packs and large V-mount batteries.',
+    sections: [
+      {
+        heading: 'Which Jupio battery fits your gear?',
+        paragraphs: [
+          'Look at the label on your old battery and match the model code exactly. Codes such as NP-F, NP-FZ100 and BP-U are different shapes and voltages, so they do not swap. If you have no old battery, check the camera manual. Never force a pack into place, because that can damage the contacts.',
+          'For many lights and monitors, choose the [NP-F550](/shop/video/jupio-proline-np-f550-3350mah-l-series-type-battery/), the [Jupio NP-F750](/shop/video/jupio-proline-np-f750-6700mah-l-series-type-battery/) or the [NP-F970](/shop/outdoor-optics/jupio-np-f970-lithium-ion-battery-pack-7-2v-7400mah/). For newer Sony cameras, the [Jupio NP-FZ100 value pack](/shop/video/jupio-pair-of-np-fz100-v3-batteries-and-usb-dual-charger-value-pack-2040mah/) has two batteries and a charger.',
+        ],
+      },
+      {
+        heading: 'How much capacity do you need?',
+        paragraphs: [
+          'A bigger number in mAh means longer running time in the same battery type. It also means more weight. For a small on-camera light, a light pack keeps the rig balanced. For a monitor or a light on a stand, a large pack saves you from swapping. Carry one more than you think you need.',
+          'In the camcorder shape, compare the [BP-U60](/shop/video/jupio-proline-bp-u60-battery-6700mah/) with the [BP-U100](/shop/outdoor-optics/jupio-proline-bp-u100-14-4v-6700mah-lithium-ion-battery-pack/). Both are in the Jupio ProLine range.',
+        ],
+      },
+      {
+        heading: 'When should you use V-mount batteries?',
+        paragraphs: [
+          'Use them when you need to run a cinema camera, a strong light or several devices at once. They lock onto a plate, hold a lot of power and often have extra outputs. They are heavy, so they also help balance a shoulder rig. Check the voltage and the power draw of your camera first.',
+          'See the [ProLine 155 Extreme](/shop/outdoor-optics/jupio-proline-155w-extreme-v-mount-battery/) and the [142Wh pack](/shop/outdoor-optics/jupio-14-8v-142wh-v-mount-battery-for-red-raven-dragon/) made for RED Raven and Dragon cameras.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I fly with a Jupio battery?', a: 'Spare lithium batteries go in your carry-on, not in checked bags. Packs over 100Wh, such as large V-mounts, usually need approval from the airline, so ask before you travel.' },
+      { q: 'Which Jupio charger do you stock?', a: 'We list a [duo charger](/shop/video/jupio-dedicated-duo-charger-for-sony-np-f-l-series-batteries/) for Sony NP-F packs. It charges two at once.' },
+      { q: 'Is a third-party Jupio camera battery safe to use?', a: 'Yes, if you match the right model and use a suitable charger. Stop using any battery that swells, leaks or gets very hot.' },
+      { q: 'How do I dispose of an old battery?', a: 'Never put it in a household bin, because it can start a fire. Tape the contacts and take it to a battery recycling point.' },
+    ],
+  },
+
+  obsbot: {
+    title: 'OBSBOT Camera Range: Tiny, Meet & Tail',
+    description: 'Choose an OBSBOT camera for calls, teaching or live shows: Tiny 2, Meet 2, Tail Air and Tail 2, plus adapters. AUD inc. GST, Australian stock.',
+    h1: 'OBSBOT Camera Range',
+    intro: 'An OBSBOT camera can follow you as you move, so you do not need someone behind it. The range runs from small webcams to a live production camera.',
+    sections: [
+      {
+        heading: 'Which OBSBOT camera should you buy?',
+        paragraphs: [
+          'It depends on how you work. If you sit at a desk for calls, a small fixed webcam is enough. If you stand, teach or walk around, choose a model with a motor that turns to follow you. If you stream events or need a camera far from the computer, choose one of the Tail models.',
+          'For a desk, see the [OBSBOT Meet 2 webcam](/shop/streaming-podcasting/obsbot-meet-2-4k-webcam/). To be followed as you move, see the [OBSBOT Tiny 2 Lite](/shop/streaming-podcasting/obsbot-tiny-2-lite-ai-powered-4k-ptz-webcam/) or the [Tiny 2](/shop/streaming-podcasting/obsbot-tiny-2-ai-powered-ptz-4k-webcam/).',
+        ],
+      },
+      {
+        heading: 'What is the difference between Tiny, Meet and Tail?',
+        paragraphs: [
+          'Tiny webcams sit on a small motor, so they really turn and tilt. Meet webcams stay still and adjust the picture digitally. Tail models are stand-alone cameras for streaming and events, with more ways to connect. Prices rise in that order for the most part, so start with the simplest one that does your job.',
+          'The [OBSBOT Tail Air camera](/shop/streaming-podcasting/obsbot-tail-air-ai-powered-ptz-streaming-camera/) suits solo streamers. The [OBSBOT Tail 2 camera](/shop/streaming-podcasting/obsbot-tail-2-ai-powered-ptzr-4k-live-production-camera/) is made for live production and can also rotate the picture.',
+        ],
+      },
+      {
+        heading: 'How do you connect one to a switcher or TV?',
+        paragraphs: [
+          'A webcam sends its picture over USB, but most switchers and TVs want HDMI. An adapter changes one into the other, so you can use the webcam without a computer. NDI is another option. It sends video over your network cable, which helps when the camera is in a different room.',
+          'For OBSBOT USB to HDMI, use the [UVC to HDMI adapter](/shop/audio-visual/obsbot-uvc-to-hdmi-adapter/). For OBSBOT NDI over a network, use the [UVC to NDI adapter](/shop/audio-visual/obsbot-uvc-to-ndi-adapter/). Check that your webcam model is supported.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does an OBSBOT camera work with Zoom and Teams?', a: 'Yes. The webcams connect by USB and appear in the camera list of your video app.' },
+      { q: 'Is there an OBSBOT remote?', a: 'Yes. The [smart remote](/shop/streaming-podcasting/obsbot-smart-remote-controller-with-usb-a-dongle-for-tiny-2/) is made for the Tiny 2. It plugs a small dongle into your computer.' },
+      { q: 'What is the lowest-cost model?', a: 'Prices change, so sort this page by price. The [Meet 1080](/shop/streaming-podcasting/obsbot-meet-1080-webcam/) and [Tiny SE](/shop/streaming-podcasting/obsbot-tiny-se-webcam/) are the simpler webcams.' },
+      { q: 'Can I use a longer cable?', a: 'Yes. The [5m USB cable](/shop/cables-connectors/obsbot-usb-a-to-usb-c-cable-for-tiny-meet-series-5m/) is made for the Tiny and Meet series.' },
+    ],
+  },
+
+  soldano: {
+    title: 'Soldano Amps: SLO, Astro-20, Cabs & Pedals',
+    description: 'Compare Soldano amps: SLO-100, SLO-30, Astro-20 and SLO Mini, plus cabinets, the X88-IR preamp and pedals. AUD inc. GST, Australian stock.',
+    h1: 'Soldano Amps, Cabinets and Pedals',
+    intro: 'Soldano amps are known for smooth, singing high-gain sound. The most famous is the SLO, short for Super Lead Overdrive, and we stock it in several sizes.',
+    sections: [
+      {
+        heading: 'Which Soldano amps suit home, studio or stage?',
+        paragraphs: [
+          'For home, choose a small head or a pedal, because a big tube amp only sounds its best when it is loud. For recording and small gigs, 20 or 30 watts is plenty. For large stages, 100 watts stays clear and strong. Think about the volume you can really use, not the biggest number.',
+          'The [Soldano SLO Mini](/shop/amps-effects/soldano-slo-mini-30w-mini-guitar-amp-head/) is the small, low-cost head. The [Soldano Astro 20](/shop/amps-effects/soldano-astro-20-3ch-20w-tube-guitar-head/) has three channels. The [SLO-30](/shop/amps-effects/soldano-slo30-classic-super-lead-overdrive-amp-head/) and [Soldano SLO100](/shop/amps-effects/soldano-slo100-custom-super-lead-overdrive-amp-head-snake-skin/) are the classic heads.',
+        ],
+      },
+      {
+        heading: 'Can you get the sound without a big amp?',
+        paragraphs: [
+          'Yes. A preamp pedal gives you the front end of the amp in a small box, so you can use it with an amp you already own. A rack preamp does the same job for a larger rig. Both let you record or practise quietly, which is hard to do with a full tube head.',
+          'The [Soldano SLO pedal](/shop/amps-effects/soldano-slo-preamp-overdrive-distortion-pedal/) is the simple version, and the [SLO Plus](/shop/amps-effects/soldano-slo-plus-preamp-overdrive-distortion-pedal/) gives you more control. The [Soldano X88-IR](/shop/music-audio/soldano-x88-ir-3-ch-all-tube-stereo-rackmount-preamp/) is a three-channel rack preamp.',
+        ],
+      },
+      {
+        heading: 'Which cabinet should you use?',
+        paragraphs: [
+          'Match the ohms to your head first, then check that the speakers can take the power. A 1x12 is easy to carry. A 2x12 sounds wider and suits most stages. A 4x12 is loud and heavy, and it moves a lot of air. A smaller cabinet is often enough when the PA carries your sound.',
+          'See the [1x12](/shop/amps-effects/soldano-1x12in-closed-back-speaker-cabinet/), the [Soldano 2x12 vertical](/shop/amps-effects/soldano-2x12in-vertical-cab-black-tolex-black-grille/) and the [Soldano 4x12](/shop/amps-effects/soldano-4x12in-slant-cab-snake-skin/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are all Soldano amplifiers tube amps?', a: 'No. The SLO-30, SLO-100 and Astro-20 use tubes. The SLO Mini is a small solid-state head, so it is lighter and costs less.' },
+      { q: 'Do Soldano amps come as combos?', a: 'Yes. We list the [Astro-20 combo](/shop/amps-effects/soldano-astro-20-1x12-20w-tube-guitar-combo/) and the [SLO-30 combo](/shop/amps-effects/soldano-slo30-1x12in-guitar-combo-snakeskin/).' },
+      { q: 'Can I run a tube head with no speaker?', a: 'No. Always connect a cabinet or a proper load box with the right ohms, or you can damage the amp.' },
+      { q: 'Is delivery free on a head or cabinet?', a: 'Orders over $500 AUD ship free in Australia. See [shipping](/shipping/) for the details.' },
+    ],
+  },
+
+  'source-audio': {
+    title: 'Source Audio Pedals: Delay, Reverb & EQ',
+    description: 'Compare Source Audio pedals: Collider, Nemesis, Ventris, C4 Synth, EQ2, Atlas and Pathways for guitar and bass. AUD inc. GST, Australian stock.',
+    h1: 'Source Audio Pedals for Guitar and Bass',
+    intro: 'Source Audio pedals put many sounds into a small box. Our range covers delay, reverb, chorus, fuzz, compression, EQ and a synth pedal.',
+    sections: [
+      {
+        heading: 'Which Source Audio pedals should you try first?',
+        paragraphs: [
+          'Pick the effect you will use on the most songs. For most players that is delay or reverb. If your board is small, choose one pedal that does both. If you already have those, look at an EQ or a compressor, because they improve the sound you have instead of adding a new one.',
+          'The [Source Audio Collider](/shop/amps-effects/source-audio-collider-stereo-delay-reverb-pedal/) joins delay and reverb in one stereo box. For a single job, choose the [Source Audio Nemesis delay](/shop/amps-effects/source-audio-nemesis-delay-pedal/) or the [Source Audio Ventris](/shop/amps-effects/source-audio-ventris-dual-reverb-pedal/) reverb.',
+        ],
+      },
+      {
+        heading: 'What is the difference between the reverb and delay models?',
+        paragraphs: [
+          'A plain reverb gives your sound a sense of space. A dual reverb can run two at once. A delay repeats what you play. An ambient pedal blends both into long, dreamy sounds. Simple models are quicker to set on stage, while larger ones give you more sounds to save and recall.',
+          'The [True Spring](/shop/amps-effects/source-audio-true-spring-reverb-pedal/) does classic spring reverb. The [Source Audio Pathways](/shop/amps-effects/source-audio-pathways-stereo-reverb-tremolo-pedal/) adds tremolo. The [Encounter](/shop/amps-effects/source-audio-encounter-ambient-delay-reverb-effects-pedal/) is the ambient choice, and the [Source Audio Artifakt](/shop/amps-effects/source-audio-artifakt-lofi-elements-pedal/) makes sounds feel old and worn.',
+        ],
+      },
+      {
+        heading: 'Are they useful for bass players?',
+        paragraphs: [
+          'Yes. A compressor evens out loud and soft notes, and an EQ helps you fit with the kick drum. A synth pedal can turn a bass line into something like a keyboard part. Place the compressor early in the chain and the EQ near the end, then adjust them while the band is playing.',
+          'See the [Atlas compressor](/shop/amps-effects/source-audio-atlas-compressor-pedal/), the [Source Audio EQ2 pedal](/shop/amps-effects/source-audio-eq2-equaliser-pedal/) and the [Source Audio C4 Synth](/shop/amps-effects/source-audio-c4-synth-pedal/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Source Audio pedals work with an app?', a: 'Many of them can be edited with the Neuro software from Source Audio. Check the product page for your model before you buy.' },
+      { q: 'What does the Source Audio ZIO do?', a: 'The [ZIO](/shop/amps-effects/source-audio-zio-analog-front-end-boost-pedal/) is an analogue boost for the front of your board. It lifts the signal and shapes the tone.' },
+      { q: 'Is there a chorus and a fuzz?', a: 'Yes. The [Gemini](/shop/amps-effects/source-audio-gemini-chorus-pedal/) is a chorus and the [Kingmaker](/shop/amps-effects/source-audio-kingmaker-fuzz-pedal/) is a fuzz.' },
+      { q: 'Which power supply should I use?', a: 'Match the voltage, current and polarity printed on the pedal. Digital pedals often need more current than simple ones, so check before you plug in.' },
+    ],
+  },
+
+  symply: {
+    title: 'Symply LTO-9 Tape Drives & Cartridges',
+    description: 'Compare Symply LTO-9 tape drives for post houses and film sets: Thunderbolt, SAS and Ethernet, plus 18TB tapes. AUD inc. GST, Australian stock.',
+    h1: 'Symply LTO-9 Tape Drives',
+    intro: 'Symply LTO drives save large video projects to tape, so you can store them safely for years. We stock desktop, rackmount and on-set models, plus cartridges.',
+    sections: [
+      {
+        heading: 'Which Symply LTO drive should you choose?',
+        paragraphs: [
+          'Choose by how it connects. Thunderbolt suits editors who plug straight into a Mac or PC. SAS suits a server that has a SAS card. Ethernet lets several people reach the drive over a network. Then choose the shape: a desktop box for a suite, or a 1RU unit for a rack.',
+          'For a desk, see the [PRO XTH](/shop/audio-visual/symply-pro-xth-half-height-archiving-drive-lto-9/) with Thunderbolt or the [SAS XTH](/shop/audio-visual/symply-sas-xth-half-height-archiving-drive-lto-9/). For a rack, compare the [Thunderbolt 3 rackmount](/shop/audio-visual/symply-pro-thunderbolt-3-half-height-rackmount-tape-drive-lto-9/) with the [Ethernet model](/shop/audio-visual/symply-pro-1u-ethernet-rackmount-tape-drive-lto-9/).',
+        ],
+      },
+      {
+        heading: 'Is tape better than RAID for old projects?',
+        paragraphs: [
+          'They do different jobs. RAID data storage is fast, so it is right for projects you are editing now. Tape is slower to search, but a cartridge costs less for each terabyte and uses no power on the shelf. It also stays offline, so a virus on your network cannot reach it.',
+          'Many studios use Thunderbolt RAID storage or NAS storage with RAID for current work, then move finished jobs to tape. RAID 5 NAS storage can survive one failed disk, but it is not a backup by itself, because deleted files are gone from every disk.',
+        ],
+      },
+      {
+        heading: 'What do you need besides the drive?',
+        paragraphs: [
+          'You need cartridges, a suitable cable or card, and software that can write to tape. Plan two copies of every job and keep one in a different building. Label each tape and keep a list of what is on it. Test a restore now and then, because a copy you cannot read is no help.',
+          'We list a standard [18TB LTO-9 cartridge](/shop/audio-visual/symply-lto-9-ultrium-data-cartridge-tape-18tb/) and a [pre-optimised cartridge](/shop/audio-visual/symply-lto-9-pre-optimised-ultrium-data-cartridge-tape-18tb/), which skips the set-up step a new LTO-9 tape needs on first use.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How much does one LTO-9 tape hold?', a: 'Each LTO-9 cartridge holds 18TB before compression. Video files are already compressed, so plan on 18TB and not more.' },
+      { q: 'Is there a Symply LTO drive for film sets?', a: 'Yes. The [Symply DIT](/shop/audio-visual/symply-dit-half-height-archiving-drive-lto-9/) and [DIT XTH](/shop/audio-visual/symply-dit-xth-half-height-archiving-drive-lto-9/) are made for data work on location.' },
+      { q: 'Can tape replace my RAID backup storage?', a: 'It can take over long-term storage. Keep a fast disk copy of anything you may need today, and use tape for finished work.' },
+      { q: 'Can you help me choose?', a: 'Yes. [Tell us](/contact/) your computer, your software and how many terabytes you save each month, and we will suggest a drive.' },
+    ],
+  },
+
+  'xtreme-bags': {
+    title: 'Xtreme Guitar Bag, Pedal Case & Stand Range',
+    description: 'Shop the Xtreme guitar bag range for small classical guitars, plus pedal board cases, stands and a piano stool. AUD inc. GST, Australian stock.',
+    h1: 'Xtreme Guitar Bag and Case Range',
+    intro: 'An Xtreme guitar bag is a low-cost way to protect a student guitar. The brand also makes pedal cases, stands and a hydraulic piano stool.',
+    sections: [
+      {
+        heading: 'Which Xtreme guitar bag fits your guitar?',
+        paragraphs: [
+          'The bags we list are for small classical guitars in 1/4, 1/2 and 3/4 sizes. The size is usually printed on the label inside the sound hole. If you cannot find it, measure the full length and ask us. A bag that is too big lets the guitar slide around and take knocks.',
+          'Choose the [1/4 size bag](/shop/guitars-basses/xtreme-heavy-duty-1-4-size-classical-guitar-bag/), the [1/2 size bag](/shop/guitars-basses/xtreme-heavy-duty-1-2-size-classical-guitar-bag/) or the [3/4 size bag](/shop/guitars-basses/xtreme-tb305c36-heavy-duty-3-4-size-classical-guitar-bag/). These guitar bags are listed as heavy duty.',
+        ],
+      },
+      {
+        heading: 'Which pedal board should you buy?',
+        paragraphs: [
+          'Lay out your pedals on the floor, leave room for the cables, and measure the space. A board with a bag is light and easy to carry on your shoulder. A pedal board case has hard sides, so it protects your gear better in a van. Buy a little bigger than you need today.',
+          'The Pro boards come with a bag in [small](/shop/amps-effects/xtreme-pro-pedal-board-w-bag-small-xpb3715/), [medium](/shop/amps-effects/xtreme-pro-pedal-board-w-bag-medium-xpb5023/) and [large](/shop/amps-effects/xtreme-pro-pedal-board-w-bag-large-xpb5629/). For a guitar pedal case with a vintage look, see the [tweed medium](/shop/amps-effects/xtreme-pc315-tweed-pedal-case-medium/) and [tweed large](/shop/amps-effects/xtreme-pc320-tweed-pedal-case-large/).',
+        ],
+      },
+      {
+        heading: 'Are the stands and stool right for home use?',
+        paragraphs: [
+          'Yes, they suit home, school and rehearsal rooms. For a keyboard, check the width and the weight the stand can hold. A bench style stand is steadier than a simple folding one. For a piano stool, choose one you can adjust, so that your elbows sit level with the keys.',
+          'The [KS-141](/shop/keys-synths/xtreme-ks-141-bench-style-keyboard-stand/) is a bench style Xtreme keyboard stand. The [KTW23 stool](/shop/keys-synths/xtreme-easy-lift-hydraulic-piano-stool-ktw23/) uses a hydraulic lift to change height.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Xtreme bags protect a guitar like a hard case?', a: 'No. A soft bag guards against scratches, dust and light knocks. For flights or a packed van, use a hard case.' },
+      { q: 'Is there an Xtreme guitar bag for a full-size guitar?', a: 'Not in our current range. We list the smaller sizes. [Contact us](/contact/) and we can suggest another brand.' },
+      { q: 'Which Xtreme music stand do you stock?', a: 'We list the [MS88 Pro](/shop/brass-woodwind/xtreme-ms88-pro-music-stand/), a full-size stand for practice and performance.' },
+      { q: 'What is the difference between the PC215 and PC220?', a: 'It is the size. The [PC215](/shop/amps-effects/xtreme-pc215-large-pedal-board-case/) is listed as large and the [PC220](/shop/amps-effects/xtreme-pc220-extra-large-pedal-board-case/) as extra large.' },
+    ],
+  },
+
+  xvive: {
+    title: 'Xvive Wireless In-Ear & Microphone Systems',
+    description: 'Compare Xvive wireless systems: U4 and U45 in-ear monitors, extra receivers and the U3C for condenser mics. AUD inc. GST, Australian stock.',
+    h1: 'Xvive Wireless Systems and Audio Gear',
+    intro: 'Xvive wireless gear frees singers and players from cables. Most of our range is in-ear monitoring, with a microphone system and small recording tools.',
+    sections: [
+      {
+        heading: 'Which Xvive wireless in-ear system should you choose?',
+        paragraphs: [
+          'Count how many people need to hear the mix. One person needs one transmitter and one receiver. A band sharing the same mix can use one transmitter with several receivers. If each person wants a different mix, you need a separate transmitter for each one and enough outputs on your mixer.',
+          'The [Xvive U4 IEM system](/shop/dj-live-sound/xvive-u4-in-ear-wireless-monitor-system/) is a set for one person. The [U4R2](/shop/dj-live-sound/xvive-u4r2-wireless-monitor-system-for-in-ear-monitors-2-receivers/) has two receivers, and the [U4R4](/shop/dj-live-sound/xvive-u4r4-wireless-monitor-system-for-in-ear-monitors-4-receivers/) has four.',
+        ],
+      },
+      {
+        heading: 'What is the difference between the U4 and U45?',
+        paragraphs: [
+          'The main difference is the radio band. The U4 uses 2.4GHz, which is shared with a lot of WiFi and Bluetooth gear. The U45 uses 5.8GHz, which can be less crowded at a busy venue. The U45D is listed as stereo and comes with a case. Always test at the venue before the show.',
+          'Compare the [Xvive U45](/shop/dj-live-sound/xvive-u45-in-ear-monitor-system-5-8ghz/) with the [Xvive U45D](/shop/dj-live-sound/xvive-u45d-5-8ghz-stereo-wireless-in-ear-monitor-system-w-case/). Transmitters and receivers must use the same system, so do not mix the two.',
+        ],
+      },
+      {
+        heading: 'Do you need earphones as well?',
+        paragraphs: [
+          'Yes, unless you buy a set that includes them. The receiver clips to your belt and has a socket for earphones. Earphones made for monitoring block out the stage noise, so you can keep the volume lower and protect your hearing. Start with the level low, then raise it slowly.',
+          'The [Xvive T9](/shop/dj-live-sound/xvive-t9-in-ear-monitors/) is the Xvive in-ear model. The [U4T9](/shop/dj-live-sound/xvive-u4t9-wireless-in-ear-monitor-system/) puts the T9 and the U4 system together in one set.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there an Xvive wireless system for condenser mics?', a: 'Yes. The [U3C](/shop/music-audio/xvive-u3c-wireless-system-for-condenser-microphone/) plugs into an XLR microphone and is made for condenser models.' },
+      { q: 'Can I buy another receiver later?', a: 'Yes. The [U4R](/shop/dj-live-sound/xvive-u4r-in-ear-monitor-receiver/) adds one more person to a U4 system.' },
+      { q: 'What is the Xvive More You Hub?', a: 'The [More You Hub](/shop/music-audio/xvive-more-you-hub-audio-interface/) is an audio interface. A [2X expansion unit](/shop/music-audio/xvive-more-you-2x-expansion-unit/) is also listed for it.' },
+      { q: 'How do I pair an Xvive transmitter and receiver?', a: 'Set both to the same channel, then check the light on each one. The guide in the box shows the steps for your model.' },
+    ],
+  },
+
+  aer: {
+    title: 'AER Amp Range: Compact 60, Domino & Bass',
+    description: 'Find the right AER amp for acoustic guitar, voice or bass: Compact 60, Alpha, Compact Mobile, Domino and Amp Three. AUD inc. GST, local stock.',
+    h1: 'AER Amp Range for Acoustic Players',
+    intro: 'An AER amp makes an acoustic guitar louder without changing how it sounds. The German brand is a favourite with solo players, duos and small groups.',
+    sections: [
+      {
+        heading: 'Which AER amp should you choose?',
+        paragraphs: [
+          'Count what you need to plug in. If it is only a guitar, a small one-channel amp will do. If you also sing, choose a model with a second channel for a microphone. For a duo, look for more inputs and more power. Then think about the weight, because you will carry it to every gig.',
+          'The [Alpha](/shop/amps-effects/aer-alpha-40w-acoustic-guitar-amp/) is the simple choice at 40 watts. The [AER Compact 60](/shop/amps-effects/aer-compact-60-acoustic-guitar-amp/) is the best-known model. The [Domino 3](/shop/amps-effects/aer-domino-3-acoustic-instrument-amplifier/) suits players with several inputs.',
+        ],
+      },
+      {
+        heading: 'Why not use an electric guitar amp?',
+        paragraphs: [
+          'An electric guitar amp adds its own colour, which is part of its charm. An acoustic guitar usually sounds boxy or harsh through one. Acoustic guitar amps are made to stay clean and to cover the high notes that give an acoustic its sparkle. Many also have an input for a voice.',
+          'If you want an AER acoustic amp with a little more power, see the [AER Compact 80 Pro](/shop/amps-effects/aer-compact-80-pro-acoustic-instrument-amplifier/) or the [Domino 2](/shop/amps-effects/aer-domino2-100w-acoustic-guitar-amp/) at 100 watts.',
+        ],
+      },
+      {
+        heading: 'Which model works away from a power point?',
+        paragraphs: [
+          'Look for a model that runs on a battery, which suits busking, markets and outdoor weddings. Running time drops as you turn up, so test it at your real volume before the day. Charge it fully the night before, and take the mains lead in case there is power nearby.',
+          'The [AER Compact Mobile](/shop/amps-effects/aer-compact-mobile-60w-acoustic-guitar-amp-v2/) is the 60 watt portable model. For playing music between sets, the [Cubello](/shop/amps-effects/aer-incubelloin-80w-acoustic-instrument-amplifier-w-bluetooth/) has Bluetooth.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there an AER bass amplifier?', a: 'Yes. The [Amp Three](/shop/amps-effects/aer-amp-three-2x8in-bass-amp-combo/) is a combo with two 8 inch speakers, and the [Head One](/shop/amps-effects/aer-head-one-bass-amp-head/) is a bass head.' },
+      { q: 'What is the AER AG8 for?', a: 'The [AG8/3](/shop/dj-live-sound/aer-ag8-3-compact-active-60w-twin-cone-8in-monitor-speaker-system/) is a small powered speaker. Use it as a monitor or to spread the sound wider.' },
+      { q: 'Can I sing through an AER amp?', a: 'Yes, on models with a microphone channel, such as the Compact 60. Check the inputs on the product page first.' },
+      { q: 'Is every AER amplifier made for guitar only?', a: 'No. Many suit violin, ukulele, double bass and other acoustic instruments that have a pickup.' },
+    ],
+  },
+
+  avenger: {
+    title: 'Avenger Light Stand, C Stand & Boom Range',
+    description: 'Shop the Avenger light stand range: C stands, grip heads, extension arms, mini booms and a roller case for sets. AUD inc. GST, Australian stock.',
+    h1: 'Avenger Light Stand and Grip Range',
+    intro: 'An Avenger light stand is made for film and photo sets, where gear must stay where you put it. We stock C stands, arms, booms and small grip parts.',
+    sections: [
+      {
+        heading: 'Which Avenger light stand should you choose?',
+        paragraphs: [
+          'Think about the floor first. On flat ground, a standard base is fine. On stairs or a slope, choose a sliding leg, because one leg moves up to sit on a higher step. A turtle base comes apart, so it packs flat for travel. Then check the height and the weight it can hold.',
+          'The [A2033FCB](/shop/lighting-studio/avenger-a2033fcb-black-c-stand/) is a black C stand that will not reflect light into your shot. The [A2033L](/shop/lighting-studio/avenger-a2033l-c-stand-33-w-sliding-leg/) has a sliding leg. The [Avenger turtle base C stand kit](/shop/lighting-studio/avenger-turtle-base-c-stand-grip-arm-kit-3m-black/) includes an arm.',
+        ],
+      },
+      {
+        heading: 'What makes a C stand different?',
+        paragraphs: [
+          'A C stand, or century stand, has three legs at different heights. That lets you slide several stands close together around a subject. It also takes a grip head and arm, which can hold flags, reflectors and small lights at almost any angle. A normal folding stand is lighter, but it is not as steady.',
+          'To build up a C stand light stand, add a [double grip head](/shop/lighting-studio/avenger-d100-double-grip-head/) and a [40 inch extension arm](/shop/lighting-studio/avenger-d520b-40-inch-extension-grip-arm-black/).',
+        ],
+      },
+      {
+        heading: 'When do you need a boom arm?',
+        paragraphs: [
+          'Use a boom when the light must hang over a person or a table and the stand has to stay out of the picture. A boom puts weight out to one side, so it can tip. Put sandbags on the stand, add a counterweight, and point the longest leg in the same direction as the arm.',
+          'The [Avenger D600 mini boom arm](/shop/lighting-studio/avenger-d600-mini-boom-chrome-plated/) suits small lights and also comes in [black](/shop/lighting-studio/avenger-d600cb-mini-boom-in-black/). The [Avenger D650 boom arm](/shop/lighting-studio/avenger-d650-junior-boom-arm-with-counterweight-chrome-plated/) comes with a counterweight for heavier work.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do I need sandbags with an Avenger light stand?', a: 'Yes, for almost every set-up, and always outdoors or with a boom arm light stand. Place the bag on the highest leg so that it hangs clear of the floor.' },
+      { q: 'How do I tighten a grip head properly?', a: 'Set the arm so that the weight pulls the head tighter, not looser. On most stands, that means the load sits on the right side when you face the knob.' },
+      { q: 'How can I carry several stands?', a: 'The [Triple C-Stand case](/shop/lighting-studio/avenger-triple-c-stand-roller-case/) has wheels and holds three.' },
+      { q: 'Can I hang a light from a drop ceiling?', a: 'The [C1000 scissor clamp](/shop/lighting-studio/avenger-c1000-drop-ceiling-scissor-clamp/) is made for that with small lights only. Check the load limit and add a safety cable.' },
+    ],
+  },
 };

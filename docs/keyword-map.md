@@ -4859,6 +4859,239 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | monitor calibrator | C | 70 | 17 |
 | eizo monitor australia | (none) | 30 | n/a |
 
+## Brand page secondary keywords, batch 12 (Semrush Australia, approved 2026-12-29)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Moog | moog modular synthesizer | moog synthesizers |
+| Zeiss | lens carl zeiss | zeiss binoculars |
+| Jupio | jupio battery charger | jupio battery |
+| OBSBOT | obsbot camera software | obsbot camera |
+| Source Audio | open source audio capture | source audio pedals |
+| Symply | symply | symply lto |
+| Xtreme Bags | xtreme bags guitar | xtreme guitar bag |
+| Avenger | avenger | avenger light stand |
+
+### `/brands/furch-guitars/` Furch Guitars (primary: furch guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| furch guitars australia | C | 70 | 7 |
+| furch om guitar | (none) | 20 | n/a |
+| furch travel guitar | (none) | 20 | n/a |
+| furch little jane guitar | (none) | 20 | n/a |
+| furch pioneer guitar | (none) | 20 | n/a |
+| furch nylon string guitars | (none) | 20 | n/a |
+
+### `/brands/hosa-technology/` Hosa Technology (primary: hosa technology cables)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bnc video cable | (none) | 20 | n/a |
+| coaxial cable bnc connector | (none) | 70 | n/a |
+| coax cable connectors | C | 110 | 12 |
+| hosa adapters | (none) | 20 | n/a |
+| hosa gpm 103 | (none) | 20 | n/a |
+| bnc timecode cable | (none) | 20 | n/a |
+| hosa cables australia | (none) | 20 | n/a |
+
+### `/brands/krk/` Krk (primary: krk monitors)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| krk rokit 5 | IC | 720 | 21 |
+| krk rokit 8 | IT | 260 | 21 |
+| krk subwoofer | C | 210 | 12 |
+| krk kreate 3 | IC | 90 | 10 |
+| krk kreate 8 | (none) | 20 | n/a |
+| krk s10.4 | (none) | 30 | n/a |
+| krk 12sho subwoofer | (none) | 20 | n/a |
+| krk 8 speakers | IC | 170 | 11 |
+
+### `/brands/moog/` Moog (primary: moog synthesizers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| moog matriarch | IC | 320 | 15 |
+| moog subsequent 37 | IT | 260 | 14 |
+| moog model d synthesizer | T | 320 | 23 |
+| moog mother 32 synthesizer | C | 140 | 10 |
+| moog theremini | IC | 170 | 20 |
+| moog messenger analog synthesizer | (none) | 50 | n/a |
+| moog spectravox | (none) | 40 | n/a |
+
+### `/brands/portkeys/` Portkeys (primary: portkeys monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| portkeys lh5c | (none) | 50 | n/a |
+| portkeys ls7p | (none) | 30 | n/a |
+| portkeys pt5 ii | (none) | 20 | n/a |
+| portkeys pt6 | (none) | 20 | n/a |
+| portkeys bm5 iv | (none) | 20 | n/a |
+| portkeys bm7 ii | (none) | 20 | n/a |
+| portkeys leye iii | (none) | 20 | n/a |
+
+### `/brands/zeiss/` Zeiss (primary: zeiss binoculars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| zeiss terra ed binoculars | (none) | 40 | n/a |
+| zeiss binoculars 10x42 | (none) | 30 | n/a |
+| zeiss conquest hdx | (none) | 20 | n/a |
+| zeiss victory pocket | (none) | 20 | n/a |
+| zeiss victory harpia | (none) | 20 | n/a |
+| zeiss conquest gavia | (none) | 20 | n/a |
+| zeiss binoculars australia | C | 140 | 7 |
+| zeiss camera lenses | (none) | 50 | n/a |
+
+### `/brands/bartel-amplifiers/` Bartel Amplifiers (primary: bartel amplifiers)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tube amps | IC | 170 | 29 |
+| guitar amp heads | (none) | 50 | n/a |
+| electric guitar amp combo | IC | 50 | 5 |
+| tube guitar amp head | (none) | 20 | n/a |
+| valve guitar amp head | (none) | 20 | n/a |
+| combo tube guitar amp | C | 50 | 14 |
+
+### `/brands/brinno/` Brinno (primary: brinno time-lapse camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| construction time lapse camera | C | 390 | 27 |
+| outdoor time lapse camera | C | 170 | 17 |
+| brinno tlc2020 | (none) | 40 | n/a |
+| brinno tlc300 | (none) | 20 | n/a |
+| brinno bcc5000 | (none) | 30 | n/a |
+| brinno bcc2000 | (none) | 20 | n/a |
+| solar powered time lapse cameras | IC | 50 | 14 |
+
+### `/brands/dexibell/` Dexibell (primary: dexibell digital piano)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| digital stage piano | C | 140 | 11 |
+| stage piano 88 keys | (none) | 20 | n/a |
+| dexibell vivo s10 | (none) | 20 | n/a |
+| dexibell vivo h10 | (none) | 20 | n/a |
+| dexibell vivo s2 | (none) | 20 | n/a |
+| dexibell vivo sx8 | (none) | 20 | n/a |
+| dexibell classico l4 | (none) | 20 | n/a |
+
+### `/brands/elixir/` Elixir (primary: elixir guitar strings)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| elixir acoustic guitar strings | C | 260 | 13 |
+| elixir nanoweb strings | (none) | 40 | n/a |
+| elixir light acoustic guitar strings | C | 260 | 13 |
+| elixir phosphor bronze nanoweb acoustic guitar strings | T | 170 | 8 |
+| elixir nanoweb 12-53 | (none) | 20 | n/a |
+| elixir attune | (none) | 20 | n/a |
+
+### `/brands/ernie-ball/` Ernie Ball (primary: ernie ball guitar strings)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ernie ball acoustic strings | C | 50 | 7 |
+| ernie ball earthwood strings | (none) | 30 | n/a |
+| ernie ball bell bronze | (none) | 20 | n/a |
+| ernie ball 12 string | (none) | 20 | n/a |
+| ernie ball ball end nylon strings | (none) | 20 | n/a |
+| ernie ball volt | (none) | 30 | n/a |
+
+### `/brands/jupio/` Jupio (primary: jupio battery)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| v-mount batteries | C | 50 | 10 |
+| jupio np f750 | (none) | 20 | n/a |
+| jupio np-fz100 | (none) | 20 | n/a |
+| jupio proline | (none) | 20 | n/a |
+| jupio charger | (none) | 20 | n/a |
+| jupio camera battery | (none) | 20 | n/a |
+
+### `/brands/obsbot/` OBSBOT (primary: obsbot camera)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| obsbot tiny 2 lite | N | 90 | 28 |
+| obsbot meet 2 webcam | (none) | 30 | n/a |
+| obsbot tail 2 camera | (none) | 40 | n/a |
+| obsbot tail air camera | (none) | 20 | n/a |
+| obsbot remote | (none) | 20 | n/a |
+| obsbot usb to hdmi | (none) | 20 | n/a |
+| obsbot ndi | (none) | 20 | n/a |
+
+### `/brands/soldano/` Soldano (primary: soldano amps)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| soldano amplifiers | T | 70 | 19 |
+| soldano astro 20 | (none) | 30 | n/a |
+| soldano slo mini | (none) | 20 | n/a |
+| soldano slo pedal | (none) | 20 | n/a |
+| soldano x88 ir | (none) | 20 | n/a |
+| soldano 2x12 | (none) | 20 | n/a |
+| soldano 4x12 | (none) | 20 | n/a |
+| soldano slo100 | (none) | 20 | n/a |
+
+### `/brands/source-audio/` Source Audio (primary: source audio pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| source audio collider | C | 140 | 15 |
+| source audio nemesis delay | (none) | 30 | n/a |
+| source audio ventris | (none) | 30 | n/a |
+| source audio artifakt | (none) | 30 | n/a |
+| source audio pathways | (none) | 30 | n/a |
+| source audio c4 synth | (none) | 20 | n/a |
+| source audio eq2 pedal | (none) | 20 | n/a |
+| source audio zio | (none) | 20 | n/a |
+
+### `/brands/symply/` Symply (primary: symply lto)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| raid data storage | IC | 140 | 26 |
+| raid backup storage | (none) | 20 | n/a |
+| thunderbolt raid storage | (none) | 20 | n/a |
+| nas storage with raid | (none) | 20 | n/a |
+| raid 5 nas storage | (none) | 20 | n/a |
+
+### `/brands/xtreme-bags/` Xtreme Bags (primary: xtreme guitar bag)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| xtreme bags | (none) | 30 | n/a |
+| xtreme music stand | C | 50 | 0 |
+| xtreme keyboard stand | (none) | 30 | n/a |
+| pedal board case | IT | 70 | 8 |
+| guitar pedal case | (none) | 30 | n/a |
+| guitar bags | C | 70 | 12 |
+
+### `/brands/xvive/` Xvive (primary: xvive wireless)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| xvive u45 | T | 210 | 23 |
+| xvive u45d | (none) | 90 | n/a |
+| xvive u4 iem system | (none) | 30 | n/a |
+| xvive in-ear | (none) | 30 | n/a |
+| xvive more you hub | (none) | 30 | n/a |
+| xvive t9 | (none) | 20 | n/a |
+| xvive transmitter and receiver | (none) | 40 | n/a |
+
+### `/brands/aer/` AER (primary: aer amp)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| aer compact 60 | C | 110 | 10 |
+| aer amplifier | IT | 90 | 8 |
+| aer acoustic amp | (none) | 30 | n/a |
+| aer compact mobile | (none) | 20 | n/a |
+| aer compact 80 pro | (none) | 20 | n/a |
+| aer bass amplifier | (none) | 20 | n/a |
+| aer ag8 | (none) | 20 | n/a |
+| acoustic guitar amps | C | 170 | 16 |
+
+### `/brands/avenger/` Avenger (primary: avenger light stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| c stand | IC | 720 | 10 |
+| century stand | IC | 720 | 15 |
+| avenger turtle base c stand | (none) | 20 | n/a |
+| avenger d600 mini boom arm | (none) | 20 | n/a |
+| avenger d650 boom arm | (none) | 20 | n/a |
+| c stand light stand | (none) | 20 | n/a |
+| boom arm light stand | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -5107,23 +5340,23 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Furch Guitars | furch guitars | NC | 320 | 18 |
 | Brand: Hosa Technology | hosa technology cables | (none) | 20 | n/a |
 | Brand: Krk | krk monitors | IT | 140 | 17 |
-| Brand: Moog | moog modular synthesizer | IT | 90 | 30 |
+| Brand: Moog | moog synthesizers | (none) | 30 | n/a |
 | Brand: Portkeys | portkeys monitor | IT | 90 | 21 |
-| Brand: Zeiss | lens carl zeiss | IT | 320 | 21 |
+| Brand: Zeiss | zeiss binoculars | (none) | 390 | 10 |
 | Brand: Bartel Amplifiers | bartel amplifiers | (none) | 20 | n/a |
 | Brand: Brinno | brinno time-lapse camera | NT | 50 | 17 |
 | Brand: Dexibell | dexibell digital piano | (none) | 20 | n/a |
 | Brand: Elixir | elixir guitar strings | C | 480 | 19 |
 | Brand: Ernie Ball | ernie ball guitar strings | NT | 390 | 17 |
-| Brand: Jupio | jupio battery charger | (none) | 30 | n/a |
-| Brand: OBSBOT | obsbot camera software | (none) | 40 | n/a |
+| Brand: Jupio | jupio battery | (none) | 20 | n/a |
+| Brand: OBSBOT | obsbot camera | (none) | 20 | n/a |
 | Brand: Soldano | soldano amps | T | 70 | 24 |
-| Brand: Source Audio | open source audio capture | (none) | 20 | n/a |
-| Brand: Symply | symply | (none) | 10 | n/a |
-| Brand: Xtreme Bags | xtreme bags guitar | (none) | 20 | n/a |
+| Brand: Source Audio | source audio pedals | (none) | 20 | n/a |
+| Brand: Symply | symply lto | (none) | 20 | n/a |
+| Brand: Xtreme Bags | xtreme guitar bag | (none) | 20 | n/a |
 | Brand: Xvive | xvive wireless | N | 50 | 14 |
 | Brand: AER | aer amp | T | 90 | 7 |
-| Brand: Avenger | avenger | IT | 1300 | 94 |
+| Brand: Avenger | avenger light stand | (none) | 20 | n/a |
 | Brand: Bourbon Street | bourbon street flash | (none) | 20 | n/a |
 | Brand: Buffet | buffet | (none) | 18100 | 25 |
 | Brand: Harmon | harmon kardon speakers | C | 720 | 24 |

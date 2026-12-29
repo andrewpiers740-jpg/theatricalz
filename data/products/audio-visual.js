@@ -21129,50 +21129,6 @@ export const AUDIO_VISUAL_PRODUCTS = [
     ]
   },
   {
-    "slug": "symply-pro-lto-xth-half-height-desktop-tape-drive-lto-9",
-    "name": "Symply PRO LTO XTH Half-Height Desktop LTO-9 Tape Drive",
-    "brand": "Symply",
-    "category": "audio-visual",
-    "subcategory": "Storage & Archiving",
-    "price": 12175,
-    "sku": "PRO LTO XTH Desktop",
-    "stockShort": "In stock",
-    "shortDescription": "Symply PRO LTO XTH half-height desktop LTO-9 tape drive.",
-    "description": "The Symply PRO LTO XTH is a desktop LTO-9 drive for post-production archiving.",
-    "metaTitle": "Symply PRO LTO XTH Desktop — Buy in Australia",
-    "metaDescription": "Symply PRO LTO XTH half-height desktop LTO-9 tape drive.",
-    "content": [
-      {
-        "h2": "Symply PRO LTO XTH Desktop Overview",
-        "body": "The Symply PRO LTO XTH is a desktop LTO-9 drive for post-production archiving."
-      },
-      {
-        "h2": "Key Features",
-        "sub": [
-          {
-            "h3": "Desktop Design",
-            "body": "Easy use."
-          },
-          {
-            "h3": "LTO-9",
-            "body": "High capacity."
-          },
-          {
-            "h3": "Thunderbolt",
-            "body": "Fast transfers."
-          }
-        ]
-      },
-      {
-        "h2": "Ideal Applications",
-        "body": "Ideal for editors."
-      }
-    ],
-    "images": [
-      "/images/products/audio-visual/symply-pro-lto-xth-half-height-desktop-tape-drive-lto-9.webp"
-    ]
-  },
-  {
     "slug": "symply-pro-thunderbolt-3-half-height-rackmount-tape-drive-lto-9",
     "name": "Symply PRO Thunderbolt 3 Half-Height Rackmount LTO-9 Tape Drive",
     "brand": "Symply",

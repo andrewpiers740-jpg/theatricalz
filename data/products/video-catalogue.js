@@ -4143,21 +4143,21 @@ export const VIDEO_CATALOGUE_PRODUCTS = [
     "price": 1195,
     "sku": "portkeys-bm5-iv-5-5-inch-hdmi-touchscreen-monitor-with-camera-control",
     "stockShort": "In stock",
-    "shortDescription": "5.5\" HDMI/SDI touchscreen monitor with wireless camera control for supported cameras.",
-    "description": "The Portkeys BM5 IV WR is a 5.5-inch HDMI/SDI touchscreen on-camera monitor with camera control, for filmmakers who need precise image control and flexible connectivity.",
+    "shortDescription": "5.5\" HDMI/SDI touchscreen monitor with wired camera control for supported cameras.",
+    "description": "The Portkeys BM5 IV is a 5.5-inch on-camera touchscreen monitor with HDMI and SDI connections and wired control for supported cameras. For wireless camera control, choose the BM5 IV WR.",
     "metaTitle": "Portkeys BM5 IV - 5.5-inch HDMI Touchscreen Monitor with…",
-    "metaDescription": "5.5\" HDMI/SDI touchscreen monitor with wireless camera control for supported cameras. The Portkeys BM5 IV WR is a 5.5-inch HDMI/SDI touchscreen on-camera…",
+    "metaDescription": "Portkeys BM5 IV 5.5-inch touchscreen monitor with HDMI, SDI and wired control for supported cameras. AUD inc. GST, genuine Australian stock.",
     "content": [
       {
         "h2": "Portkeys BM5 IV - 5.5-inch HDMI Touchscreen Monitor with Camera Control Overview",
-        "body": "The Portkeys BM5 IV WR is a 5.5-inch HDMI/SDI touchscreen on-camera monitor with camera control, for filmmakers who need precise image control and flexible connectivity."
+        "body": "The Portkeys BM5 IV is a 5.5-inch on-camera touchscreen monitor with HDMI and SDI connections and wired control for supported cameras. For wireless camera control, choose the BM5 IV WR."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
             "h3": "Camera Control",
-            "body": "Control supported cameras wirelessly."
+            "body": "Control supported cameras by cable. Ask us to check your camera model before you order."
           },
           {
             "h3": "HDMI and SDI",

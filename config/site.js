@@ -439,6 +439,9 @@ export const REDIRECTS = [
   { from: '/shop/video/lilliput-a7s-7in-full-hd-monitor-with-4k-support/', to: '/shop/video/lilliput-a7s/' },
   { from: '/shop/computers/lilliput-a13-13-3in-oled-4k-broadcast-monitor/', to: '/shop/video/lilliput-a13-13-3in-4k-hdmi-3g-sdi-oled-broadcast-monitor/' },
   { from: '/shop/audio-visual/decimator-md-hx-miniature-hdmi-sdi-cross-converter-with-scaling-and-frame-rate-c/', to: '/shop/audio-visual/decimator-md-hx-miniature-hdmi-sdi-cross-converter-with-scaling-frame-rate-conversion/' },
+  { from: '/shop/video/portkeys-pt6-monitor/', to: '/shop/video/portkeys-pt6-5-2in-4k-hdmi-touchscreen-monitor/' },
+  { from: '/shop/lighting-studio/avenger-a2033l-c-stand-33-w-sliding-leg/', to: '/shop/lighting-studio/avenger-a2033l-sliding-leg-c-stand-3-25m-chrome-plated/' },
+  { from: '/shop/audio-visual/symply-pro-lto-xth-half-height-desktop-tape-drive-lto-9/', to: '/shop/audio-visual/symply-pro-xth-half-height-archiving-drive-lto-9/' },
   // Products moved to the right category
   { from: '/shop/amps-effects/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/' },
   { from: '/shop/amps-effects/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/' },

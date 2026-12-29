@@ -6705,7 +6705,7 @@ export const BRAND_CONTENT = {
     ],
     faq: [
       { q: 'Is there a very bright Portkeys monitor?', a: 'Yes. The [LH5P II](/shop/video/portkeys-lh5p-ii/) is rated at 2000 nits, which helps when you film outdoors in daylight.' },
-      { q: 'What does the Portkeys BM5 IV add?', a: 'The [BM5 IV](/shop/video/portkeys-bm5-iv-wr-5-5in-hdmi-sdi-touchscreen-monitor-with-camera-control/) has HDMI and SDI sockets and camera control in a 5.5 inch size.' },
+      { q: 'What does the Portkeys BM5 IV add?', a: 'The [BM5 IV](/shop/video/portkeys-bm5-iv-5-5-inch-hdmi-touchscreen-monitor-with-camera-control/) has HDMI and SDI sockets and wired camera control. The [BM5 IV WR](/shop/video/portkeys-bm5-iv-wr-5-5in-hdmi-sdi-touchscreen-monitor-with-camera-control/) adds wireless control for supported cameras.' },
       { q: 'Do these monitors record video?', a: 'No, not the models listed here. They show and help control the picture, while the camera does the recording.' },
       { q: 'Can you check my camera before I buy?', a: 'Yes. Send us your camera model through our [contact](/contact/) page, and we will check which controls should work.' },
     ],
@@ -7225,7 +7225,7 @@ export const BRAND_CONTENT = {
         heading: 'Which Avenger light stand should you choose?',
         paragraphs: [
           'Think about the floor first. On flat ground, a standard base is fine. On stairs or a slope, choose a sliding leg, because one leg moves up to sit on a higher step. A turtle base comes apart, so it packs flat for travel. Then check the height and the weight it can hold.',
-          'The [A2033FCB](/shop/lighting-studio/avenger-a2033fcb-black-c-stand/) is a black C stand that will not reflect light into your shot. The [A2033L](/shop/lighting-studio/avenger-a2033l-c-stand-33-w-sliding-leg/) has a sliding leg. The [Avenger turtle base C stand kit](/shop/lighting-studio/avenger-turtle-base-c-stand-grip-arm-kit-3m-black/) includes an arm.',
+          'The [A2033FCB](/shop/lighting-studio/avenger-a2033fcb-black-c-stand/) is a black C stand that will not reflect light into your shot. The [A2033L](/shop/lighting-studio/avenger-a2033l-sliding-leg-c-stand-3-25m-chrome-plated/) has a sliding leg. The [Avenger turtle base C stand kit](/shop/lighting-studio/avenger-turtle-base-c-stand-grip-arm-kit-3m-black/) includes an arm.',
         ],
       },
       {

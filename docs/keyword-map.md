@@ -6619,7 +6619,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: aputure-storm-cs32-tunable-color-led-monolight | aputure storm cs32 tunable color led monolight | Name | n/a | n/a |
 | Product: aputure-storm-xt52 | aputure storm xt52 | Fallback | 20 | n/a |
 | Product: avenger-a2033fcb-black-c-stand | avenger a2033fcb black c stand | Name | n/a | n/a |
-| Product: avenger-a2033l-c-stand-33-w-sliding-leg | avenger a2033l c stand | Fallback | 10 | n/a |
 | Product: avenger-a2033l-sliding-leg-c-stand-3-25m-chrome-plated | avenger a2033l sliding leg c stand 3 25m chrome plated | Name | n/a | n/a |
 | Product: avenger-d100-double-grip-head | avenger d100 double grip head | Name | n/a | n/a |
 | Product: avenger-d520b-40-inch-extension-grip-arm-black | avenger d520b 40 inch extension grip arm black | Name | n/a | n/a |
@@ -8621,7 +8620,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: symply-lto-9-pre-optimised-ultrium-data-cartridge-tape-18tb | symply lto 9 pre optimised ultrium data cartridge 18tb | Name | n/a | n/a |
 | Product: symply-lto-9-ultrium-data-cartridge-tape-18tb | symply lto 9 ultrium data cartridge 18tb | Name | n/a | n/a |
 | Product: symply-pro-1u-ethernet-rackmount-tape-drive-lto-9 | symply pro 1ru ethernet rackmount lto 9 tape drive | Name | n/a | n/a |
-| Product: symply-pro-lto-xth-half-height-desktop-tape-drive-lto-9 | symply pro lto xth half height desktop lto 9 tape drive | Name | n/a | n/a |
 | Product: symply-pro-thunderbolt-3-half-height-rackmount-tape-drive-lto-9 | symply pro thunderbolt 3 half height rackmount lto 9 tape drive | Name | n/a | n/a |
 | Product: symply-pro-xtf-half-height-archiving-drive-lto-9 | symply pro xtf half height lto 9 archiving drive | Name | n/a | n/a |
 | Product: symply-pro-xth-half-height-archiving-drive-lto-9 | symply pro xth half height lto 9 archiving drive | Name | n/a | n/a |
@@ -10991,7 +10989,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: portkeys-ls7p-7in-hdmi-sdi-high-bright-monitor-with-wireless-camera-control | portkeys ls7p 7 hdmi sdi high bright monitor with wireless camera control | Name | n/a | n/a |
 | Product: portkeys-pt5-ii-5in-4k-hdmi-touchscreen-monitor-with-3d-lut-support | portkeys pt5 ii 5 4k hdmi touchscreen monitor with 3d lut support | Name | n/a | n/a |
 | Product: portkeys-pt6-5-2in-4k-hdmi-touchscreen-monitor | portkeys pt6 5 2 4k hdmi touchscreen monitor | Name | n/a | n/a |
-| Product: portkeys-pt6-monitor | portkeys pt6 monitor | Fallback | 20 | n/a |
 | Product: red-komodo-x-6k-production-pack | red digital cinema komodo x 6k | Fallback (US) | 10 | n/a |
 | Product: rockn-boompole-holder-cradle-mount-support | rockn boompole holder cradle mount support | Name | n/a | n/a |
 | Product: rockn-colour-clapboard-slate-with-pen | rockn colour clapboard slate with pen | Name | n/a | n/a |

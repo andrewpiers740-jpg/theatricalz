@@ -9176,51 +9176,6 @@ export const LIGHTING_STUDIO_CATALOGUE_PRODUCTS = [
     ]
   },
   {
-    "slug": "avenger-a2033l-c-stand-33-w-sliding-leg",
-    "name": "Avenger A2033L C-Stand 33 w/Sliding Leg",
-    "brand": "Avenger",
-    "category": "lighting-studio",
-    "subcategory": "Stands & Grip",
-    "price": 389,
-    "sku": "avenger-a2033l-c-stand-33-wsliding-leg",
-    "stockShort": "In stock",
-    "shortDescription": "C-stand from Avenger for safe, flexible rigging of lights and modifiers.",
-    "description": "The Avenger A2033L C-Stand 33 w/Sliding Leg is a C-stand from Avenger, built for safe, flexible rigging on set and in the studio.",
-    "metaTitle": "Avenger A2033L C-Stand 33 w/Sliding Leg",
-    "metaDescription": "C-stand from Avenger for safe, flexible rigging of lights and modifiers. The Avenger A2033L C-Stand 33 w/Sliding Leg is a C-stand from Avenger, built for…",
-    "content": [
-      {
-        "h2": "Avenger A2033L C-Stand 33 w/Sliding Leg Overview",
-        "body": "The Avenger A2033L C-Stand 33 w/Sliding Leg is a C-stand from Avenger, built for safe, flexible rigging on set and in the studio."
-      },
-      {
-        "h2": "Key Features",
-        "sub": [
-          {
-            "h3": "Rugged Build",
-            "body": "Built for daily use on professional sets."
-          },
-          {
-            "h3": "Flexible Rigging",
-            "body": "Position lights and modifiers exactly where needed."
-          },
-          {
-            "h3": "Secure Locking",
-            "body": "Holds equipment safely."
-          }
-        ]
-      },
-      {
-        "h2": "Ideal Applications",
-        "body": "For film sets, photo studios, events and broadcast."
-      }
-    ],
-    "images": [
-      "/images/products/lighting-studio/avenger-a2033l-c-stand-33-w-sliding-leg.webp",
-      "/images/products/lighting-studio/avenger-a2033l-c-stand-33-w-sliding-leg-2.webp"
-    ]
-  },
-  {
     "slug": "manfrotto-wall-mounted-boom-black",
     "name": "Manfrotto Wall Mounted Boom Black",
     "brand": "Manfrotto",

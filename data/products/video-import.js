@@ -5447,51 +5447,6 @@ export const VIDEO_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "portkeys-pt6-monitor",
-  "name": "Portkeys PT6 Monitor",
-  "brand": "Portkeys",
-  "category": "video",
-  "subcategory": "Monitors & Recorders",
-  "price": 325,
-  "sku": "portkeys-pt6-monitor",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Monitor or recorder from Portkeys. Accurate on-camera monitoring.",
-  "description": "The Portkeys PT6 Monitor is a monitor or recorder from Portkeys. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model.",
-  "metaTitle": "Portkeys PT6 Monitor",
-  "metaDescription": "Monitor or recorder from Portkeys. Accurate on-camera monitoring. The Portkeys PT6 Monitor is a monitor or recorder from Portkeys. Accurate on-camera…",
-  "content": [
-   {
-    "h2": "Portkeys PT6 Monitor Overview",
-    "body": "The Portkeys PT6 Monitor is a monitor or recorder from Portkeys. Accurate on-camera monitoring. Connects to cameras via HDMI or SDI, depending on model."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "See Your Shot",
-      "body": "Accurate on-camera monitoring."
-     },
-     {
-      "h3": "Pro Inputs",
-      "body": "Connects to cameras via HDMI or SDI, depending on model."
-     },
-     {
-      "h3": "Field Ready",
-      "body": "Built for set use."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For camera operators, directors and DITs."
-   }
-  ],
-  "images": [
-   "/images/products/video/portkeys-pt6-monitor.webp"
-  ]
- },
- {
   "slug": "shimoda-action-x30-v2-starter-kit-yellow",
   "name": "Shimoda Action X30 V2 Starter Kit - Yellow",
   "brand": "Shimoda",

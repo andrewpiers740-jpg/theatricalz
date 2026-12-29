@@ -9410,4 +9410,724 @@ export const BRAND_CONTENT = {
       { q: 'What if my microphone arrives with a fault?', a: 'Tell us straight away and keep the box. Our [returns](/returns/) page explains what happens next.' },
     ],
   },
+
+  bremner: {
+    title: 'Bremner Trumpet Practice Mute & Brass Mutes',
+    description: 'Find a Bremner sshhmute trumpet practice mute, plus mutes for piccolo trumpet, flugelhorn, tenor horn and trombone. AUD inc. GST, Australian stock.',
+    h1: 'Bremner Trumpet Practice Mute and Brass Range',
+    intro: 'Need a trumpet practice mute for a flat, a hotel or a late night? Bremner makes the sshhmute range for trumpet, flugelhorn, tenor horn and trombone.',
+    sections: [
+      {
+        heading: 'Which Bremner trumpet practice mute do you need?',
+        paragraphs: [
+          'Match the mute to your exact instrument, because the bells are different sizes. A standard trumpet, a piccolo trumpet and a flugelhorn each have their own model. A mute that is the wrong size can fall out or leak sound. If you play two instruments, plan on one mute for each of them rather than sharing.',
+          'The [trumpet model](/shop/brass-woodwind/bremner-sshh-mute-trumpet-shtpt/) is the usual mute for trumpet practice at home. There are separate ones for [piccolo trumpet](/shop/brass-woodwind/bremner-sshh-mute-piccolo-trumpet-shptpt/) and [flugelhorn](/shop/brass-woodwind/bremner-sshh-mute-flugelhorn-shflg/).',
+        ],
+      },
+      {
+        heading: 'Why does back pressure matter?',
+        paragraphs: [
+          'Most practice mutes push back against your air. That can make the horn feel stuffy and tempt you to blow in a different way. Bremner designs the sshhmute to create very little back pressure, so your air moves more freely. You will still notice a change, so finish each session with a few minutes of open playing if you can.',
+          'The mutes are made from light, hard-wearing ABS plastic, with no parts to break or fall off.',
+        ],
+      },
+      {
+        heading: 'What is the difference between a practice mute and a straight mute?',
+        paragraphs: [
+          'A practice mute is for quiet. It keeps the sound down so you can play without bothering others. A straight mute is for performance. It gives a bright, focused tone that composers ask for in the part. If your music says to use a straight mute, a practice mute will be far too soft for the job.',
+          'Bremner also makes a [trumpet straight mute](/shop/brass-woodwind/bremner-sshh-mute-straight-trumpet-mute-shstpt/), made in New Zealand. It suits trumpet or cornet, and it is not a practice model.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Bremner trombone mute?', a: 'Yes. There are two trombone mutes: one for [tenor trombone](/shop/brass-woodwind/bremner-sshh-mute-trombone-shtbn/) and one for [bass trombone](/shop/brass-woodwind/bremner-sshh-mute-bass-trombone-shbtbn/).' },
+      { q: 'Does a trumpet practice mute make playing silent?', a: 'No. It makes the sound much softer, but people close by may still hear you. Playing a trumpet with mute fitted in a carpeted room helps too.' },
+      { q: 'Do you have one for tenor horn?', a: 'Yes, the [tenor horn sshhmute](/shop/brass-woodwind/bremner-sshh-mute-tenor-horn-shth/) is made for that instrument.' },
+      { q: 'Will I play out of tune with a mute?', a: 'Any mute can shift your pitch a little. Check with a tuner, and adjust your tuning slide if you need to.' },
+    ],
+  },
+
+  'dr-strings': {
+    title: 'DR Strings: Acoustic & Classical Sets',
+    description: 'Shop DR Strings for acoustic, 12-string and classical guitar: Dragon Skin, RARE, Veritas and nylon sets. AUD inc. GST, genuine Australian stock.',
+    h1: 'DR Strings for Acoustic and Classical Guitar',
+    intro: 'DR Strings makes guitar strings with a loyal following. Our range covers coated and uncoated acoustic sets, 12-string sets and a nylon set for classical guitar.',
+    sections: [
+      {
+        heading: 'Which DR Strings set suits your guitar?',
+        paragraphs: [
+          'Start with the type of guitar. A classical guitar needs nylon strings, while a steel-string acoustic needs bronze ones. Never fit steel strings to a classical guitar, because the extra pull can damage it. Then choose a gauge. Lighter strings are easier on your fingers, and heavier strings tend to give more volume and a fuller low end.',
+          'For classical guitar, see the [Accurate nylon set](/shop/guitars-basses/dr-strings-accurate-nylon-classical-string-set-hard-tension/) in hard tension. The rest of our DR acoustic strings are for steel-string guitars.',
+        ],
+      },
+      {
+        heading: 'Should you buy coated or uncoated strings?',
+        paragraphs: [
+          'Coated strings have a thin layer that helps keep sweat and grime away, so they hold their tone for longer. Uncoated strings feel more traditional, and many players like their fresh sound. If your strings go dull within days, try a coated set. If you change strings often anyway, uncoated sets may be all you need.',
+          'DR Dragon Skin strings are coated and come in two-packs, in [11-50](/shop/guitars-basses/dr-strings-dragon-skin-coated-acoustic-strings-11-50-2-pack/) and [12-54](/shop/guitars-basses/dr-strings-dragon-skin-coated-acoustic-strings-12-54-2-pack/). [Veritas](/shop/guitars-basses/dr-strings-veritas-coated-acoustic-strings-13-56/) is another coated set, in 13-56.',
+        ],
+      },
+      {
+        heading: 'What do the RARE strings sound like?',
+        paragraphs: [
+          'DR describes them as loud and warm, with low tension and a deeper bottom end than a standard bronze string. They are made from phosphor bronze. They suit players who want a fat, ringing sound for strumming or fingerpicking. If your guitar already sounds boomy, a brighter string may be the better match for it.',
+          'DR RARE acoustic strings come in a [13-56 set](/shop/guitars-basses/dr-strings-rare-acoustic-string-set-13-56/) and a [12-string set](/shop/guitars-basses/dr-strings-rare-acoustic-12-string-set-10-48/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I buy DR Strings in Australia?', a: 'Yes. We sell DR Strings Australia-wide, with prices in Australian dollars including GST. See our [shipping page](/shipping/) for delivery details.' },
+      { q: 'Do you have 12-string sets?', a: 'Yes. As well as RARE, there is a [Dragon Skin 12-string set](/shop/guitars-basses/dr-strings-dragon-skin-coated-acoustic-12-string-set-10-48/). Both are 10-48.' },
+      { q: 'How often should I change DR acoustic guitar strings?', a: 'Change them when they sound dull, feel rough or will not stay in tune. That may be weeks or months, depending on how much you play.' },
+      { q: 'Will a heavier gauge need a setup?', a: 'It might. A big jump in gauge can change the neck and the string height. Ask a guitar technician if the guitar feels different.' },
+    ],
+  },
+
+  kremona: {
+    title: 'Kremona Guitars: Classical & Acoustic',
+    description: 'Compare Kremona guitars: Sofia and Rondo classical models, the Rosa Diva flamenco and steel-string acoustics with cases. AUD inc. GST, local stock.',
+    h1: 'Kremona Guitars: Classical, Flamenco and Acoustic',
+    intro: 'Kremona guitars come from Bulgaria. Our range includes nylon-string classical models, a flamenco guitar and two steel-string acoustics.',
+    sections: [
+      {
+        heading: 'Which Kremona guitars are best for classical players?',
+        paragraphs: [
+          'Look first at the wood on top, because it shapes the tone. Red cedar sounds warm and rich from the start. Spruce sounds brighter and crisper. Neither one is better, so pick the sound you prefer. Then check the neck. Classical necks are wide, which leaves room for fingerpicking but can feel big if you are used to electric guitar.',
+          'The [Kremona S65C](/shop/guitars-basses/kremona-s65c-sofia-classical-guitar-w-hard-foam-case-red-cedar-sapele/), also called the Kremona Sofia, has a solid cedar top. The [Kremona Rondo R65S](/shop/guitars-basses/kremona-r65s-rondo-classical-guitar-w-hard-foam-case-spruce-walnut/) has a solid spruce top with walnut back and sides.',
+        ],
+      },
+      {
+        heading: 'What is the Green Globe series?',
+        paragraphs: [
+          'Green Globe is a pair of Kremona models built with responsibly sourced woods. Both use a Balkan maple neck, with purpleheart for the fingerboard and bridge in place of rosewood. You can choose a nylon-string classical or a steel-string acoustic. They have a plain, modern look, and the purple-brown fingerboard makes them easy to spot.',
+          'See the [S65CGG classical](/shop/guitars-basses/kremona-s65cgg-green-globe-classical-guitar-red-cedar-mahogany/) with a cedar top, or the [M10GG acoustic](/shop/guitars-basses/kremona-m10gg-green-globe-acoustic-guitar-w-case/) with a solid spruce top and a case.',
+        ],
+      },
+      {
+        heading: 'How is a flamenco guitar different?',
+        paragraphs: [
+          'A flamenco guitar is made for a quick, percussive attack. The notes jump out and fade faster than on a classical guitar, which helps in fast rhythm playing. The strings often sit lower too. You can still play classical music on one, but the sound will be drier. Choose it if flamenco is your main style.',
+          'The [Rosa Diva](/shop/guitars-basses/kremona-rosa-diva-flamenco-guitar-w-case-spruce-silver-oak/) pairs a solid European spruce top with Indian silver oak, and it comes with a case.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Kremona guitars sold in Australia?', a: 'Yes. We sell Kremona guitars Australia-wide, with prices in Australian dollars including GST.' },
+      { q: 'Do you have a steel-string Kremona guitar with a cutaway?', a: 'Yes. The [M25](/shop/guitars-basses/kremona-m25-acoustic-guitar-w-case/) has a cutaway for the high frets, a solid spruce top and a solid mahogany back.' },
+      { q: 'Can I put steel strings on a Kremona classical guitar?', a: 'No. Use nylon strings only. Steel strings pull much harder and can damage a classical guitar.' },
+      { q: 'What is the difference between the Rondo RS and R65S?', a: 'Both pair spruce and walnut. The [Rondo RS](/shop/guitars-basses/kremona-rs-rondo-classical-guitar-w-case-spruce-walnut/) is the higher-priced model. Compare the specifications on each page, or [ask us](/contact/).' },
+    ],
+  },
+
+  'maha-powerex': {
+    title: 'Maha Powerex Chargers & NiMH Batteries',
+    description: 'Shop Maha Powerex battery chargers and rechargeable AA, AAA and 9V-size NiMH cells for flashes, audio and field kits. AUD inc. GST, local stock.',
+    h1: 'Maha Powerex Battery Chargers and Rechargeable Batteries',
+    intro: 'Maha Powerex makes chargers and NiMH rechargeable batteries for people who use a lot of them, such as sound recordists, photographers and event crews.',
+    sections: [
+      {
+        heading: 'Which Maha Powerex charger should you choose?',
+        paragraphs: [
+          'Count the batteries you charge and check their sizes. If you only use AA and AAA cells, an eight-slot charger with a screen is handy. If you also use C or D cells, you need a larger model. For 9V-size batteries you need a different charger, because those have snap terminals and do not fit a normal slot.',
+          'The [Maha Powerex MH-C980](/shop/video/maha-powerex-mh-c980-turbo-aa-aaa-battery-charger-analyser/) charges up to eight AA or AAA cells. The [MH-C808M](/shop/video/maha-powerex-mh-c808m-ultimate-professional-charger-for-8x-aa-aaa-c-d-nimh-or-ni/) also takes C and D sizes.',
+        ],
+      },
+      {
+        heading: 'What do mAh and precharged mean?',
+        paragraphs: [
+          'The mAh figure tells you how much charge a battery holds, so a higher number usually means longer use. Precharged batteries hold their charge well in storage, so they are ready when you open the bag. For a flash you use every week, go for high capacity. For a torch or spare set, go for precharged.',
+          'The [AA Pro cells](/shop/video/maha-powerex-pro-rechargeable-aa-nimh-batteries-1-2v-2700mah-4-pack/) are rated at 2700mAh. The [precharged AAA cells](/shop/video/maha-powerex-precharged-rechargeable-aaa-nimh-batteries-1-2v-1000mah-4-pack/) are rated at 1000mAh and keep up to 85% of that after a year.',
+        ],
+      },
+      {
+        heading: 'How do you look after rechargeable batteries?',
+        paragraphs: [
+          'Keep them in matched sets, and charge each set together. Do not mix old and new cells, or different brands, in one device. Store them in a case so the ends cannot touch metal. Use a charger made for NiMH cells, and never put normal alkaline or lithium batteries in it, because they can leak or overheat.',
+          'For travel, the [MH-C401FS](/shop/video/maha-powerex-mh-c401fs-100-min-cool-charger-with-car-adapter/) comes with a car adapter and charges AA cells in around 100 minutes.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Maha Powerex battery charger for 9V batteries?', a: 'Yes. The [MH-C490F](/shop/video/maha-powerex-mh-c490f-stealth-two-hour-compact-4-bank-9v-nimh-battery-charger/) charges up to four 9V-size NiMH batteries within two hours.' },
+      { q: 'What is the 9.6V battery for?', a: 'The [9.6V battery](/shop/video/maha-powerex-precharged-rechargeable-nimh-battery-9-6v-230mah/) is a 9V-size cell with slightly higher voltage. Check that your device accepts 9.6V first.' },
+      { q: 'Which sizes does the MH-C808M charge?', a: 'Yes. The Maha Powerex MH C808M, also written Maha Powerex C808M, takes AA, AAA, C and D cells, in NiMH or NiCD.' },
+      { q: 'Do rechargeable batteries work in a flash?', a: 'Usually, yes. Many flashes work well with NiMH cells. Check your flash manual to be sure.' },
+    ],
+  },
+
+  'music-hygiene-company': {
+    title: 'Trumpet Cleaning Kit & Brass Care Kits',
+    description: 'Pick a trumpet cleaning kit from Music Hygiene Company, plus care kits for flute, French horn, trombone and low brass. AUD inc. GST, local stock.',
+    h1: 'Music Hygiene Company Trumpet Cleaning Kit and Care Range',
+    intro: 'A trumpet cleaning kit saves you hunting for each part. Music Hygiene Company packs the basics together for trumpet, flute, French horn, trombone and low brass.',
+    sections: [
+      {
+        heading: 'What should a trumpet cleaning kit include?',
+        paragraphs: [
+          'You need three things to start. A flexible snake cleans inside the tubes, valve oil keeps the valves moving, and a spray freshens the mouthpiece. A soft cloth is useful for wiping off fingerprints. Slides also need grease at times. If you already own some of these, you may only need to replace the part that has worn out.',
+          'The [Trumpet Care Kit](/shop/brass-woodwind/music-hygiene-company-trumpet-care-kit/) includes SteriSpray, Bach valve oil and a trumpet snake. You can also buy the [vinyl-coated snake](/shop/brass-woodwind/music-hygiene-company-trumpet-snake-vinyl-coated/) by itself.',
+        ],
+      },
+      {
+        heading: 'How do you clean a trumpet at home?',
+        paragraphs: [
+          'Take out the slides and valves with care, and keep the valves in order. Run lukewarm water through the tubes, then pull the snake through gently. Never use hot water, because it can harm the lacquer. Rinse, dry each part with a soft cloth, then add fresh grease and oil before you put it together again.',
+          'If a slide or valve is stuck, stop there. A repair technician can free it safely, while force can bend the horn.',
+        ],
+      },
+      {
+        heading: 'How to clean a trumpet mouthpiece?',
+        paragraphs: [
+          'Wash it in lukewarm water with a little mild dish soap, then rinse it well and let it dry. Do this about once a week if you play often. Between washes, a mouthpiece spray is a quick option. Cleaning a trumpet mouthpiece takes two minutes, and it stops old grime from building up in the throat.',
+          'A clean trumpet mouthpiece matters even more when students share instruments, so give it a wash between players.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a French horn cleaning kit?', a: 'Yes. The [French Horn Care Kit](/shop/brass-woodwind/music-hygiene-company-french-horn-care-kit/) includes rotor oil, slide grease, a polish cloth and a covered snake.' },
+      { q: 'Which one works as a euphonium cleaning kit?', a: 'Look at the [Low Brass Care Kit](/shop/brass-woodwind/music-hygiene-company-low-brass-care-kit/). For trombone, choose the [Trombone Care Kit](/shop/brass-woodwind/music-hygiene-company-trombone-care-kit/).' },
+      { q: 'What is in the flute kits?', a: 'The [standard flute kit](/shop/brass-woodwind/music-hygiene-company-flute-care-kit-standard/) has a swab, a polish cloth and SteriSpray. The [deluxe kit](/shop/brass-woodwind/music-hygiene-company-flute-care-kit-deluxe/) includes a silk swab.' },
+      { q: 'Can I use a trumpet cleaning kit on a cornet?', a: 'Usually, yes. A cornet needs the same oil and a similar snake. [Ask us](/contact/) if you are not sure about the fit.' },
+    ],
+  },
+
+  nashua: {
+    title: 'Nashua Gaffer Tape: 357 Black & 511 Neon',
+    description: 'Buy Nashua gaffer tape for stage, film and events: 357 in black, and 511 neon matte in pink, yellow, orange and chroma green. AUD inc. GST.',
+    h1: 'Nashua Gaffer Tape for Stage, Film and Events',
+    intro: 'Nashua gaffer tape is a familiar sight on film sets and stages. We stock the 357 in black and the 511 neon range in bright matte colours.',
+    sections: [
+      {
+        heading: 'Which Nashua gaffer tape do you need?',
+        paragraphs: [
+          'Use black when you want the tape to disappear, such as over cables on a dark stage. Use neon when you want people to see it, such as for marks, labels and trip edges. Then choose the width. Wide tape covers cables well, while narrow tape is better for marks and labels and wastes less.',
+          '[Nashua 357 gaffer tape](/shop/video/nashua-357-gaffer-tape-48mm-x-40m-black/) is 48mm wide, 40 metres long and black. The [511 in neon pink](/shop/video/nashua-511-premium-neon-matte-gaffer-tape-24mm-x-45m-pink/) is 24mm wide and 45 metres long.',
+        ],
+      },
+      {
+        heading: 'Why use gaffer tape and not duct tape?',
+        paragraphs: [
+          'Gaffer tape has a matte cloth back, so it does not shine under lights. It tears by hand in a straight line, and it is made to come off without leaving much behind. Duct tape is shiny and often leaves glue on floors and cables. For a show or a shoot, gaffer tape saves time at pack-down.',
+          'Nashua tape 357 is known for its strong cloth back and clean tear. It hangs straight, so it is easier to apply on your own.',
+        ],
+      },
+      {
+        heading: 'How do you tape down cables safely?',
+        paragraphs: [
+          'Wipe the floor first, because dust stops tape from sticking. Lay the cable flat, then run the tape along its length and not only across it. Press down the edges. For busy walkways, a cable ramp is safer than tape. Test a small spot first on carpet, timber or painted floors, then peel the tape back slowly.',
+          'A bright strip helps people see an edge. Try the [511 in yellow](/shop/video/nashua-511-premium-neon-matte-gaffer-tape-48mm-x-45m-yellow/), which is 48mm wide.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Nashua tape waterproof?', a: 'Do not count on gaffer tape to seal out water. The cloth back can cope with some damp, but use a proper waterproof tape for wet jobs.' },
+      { q: 'Can I buy Nashua gaffer tape in Australia?', a: 'Yes. We sell Nashua gaffer tape Australia-wide, priced in Australian dollars including GST.' },
+      { q: 'Is there a chroma key green?', a: 'Yes. It comes in [24mm](/shop/lighting-studio/nashua-511-premium-neon-matte-gaffer-tape-24mm-x-45m-chroma-key-green/) and [48mm](/shop/lighting-studio/nashua-511-premium-neon-matte-gaffer-tape-48mm-x-45m-chroma-key-green/). Use it to join or mark green screens.' },
+      { q: 'Is Nashua gaffa tape the same thing?', a: 'Yes. Gaffa and gaffer are two spellings of the same kind of tape. We also have [neon orange](/shop/video/nashua-511-premium-neon-matte-gaffer-tape-24mm-x-45m-orange/).' },
+    ],
+  },
+
+  nektar: {
+    title: 'Nektar MIDI Keyboards & Controllers',
+    description: 'Compare Nektar MIDI keyboards: Impact LX+ and GXP with 49, 61 or 88 keys, plus the Panorama P4 for Reason. AUD inc. GST, Australian stock.',
+    h1: 'Nektar MIDI Keyboards and Controllers',
+    intro: 'Nektar makes MIDI keyboards that connect to your music software. They have no sounds of their own, so you play and control the instruments on your computer.',
+    sections: [
+      {
+        heading: 'Which Nektar MIDI keyboard should you buy?',
+        paragraphs: [
+          'Start with how you play. If you mostly add beats and bass lines, 49 keys take up less desk space. If you play with two hands, 61 keys give you more room. Piano players will want 88. Then think about controls. Pads and faders help if you mix and make beats, while a simpler layout suits players.',
+          'The [Nektar LX49+](/shop/keys-synths/nektar-lx49-usb-49-key-midi-controller-keyboard/) and [Nektar LX61+](/shop/keys-synths/nektar-lx61-usb-61-key-midi-controller-keyboard/) share the same design in two sizes. The [LX88+](/shop/keys-synths/nektar-impact-lx88-midi-controller-keyboard/) has the full 88 keys.',
+        ],
+      },
+      {
+        heading: 'What is the difference between the LX+ and GXP?',
+        paragraphs: [
+          'Both belong to the Nektar Impact family. The LX+ gives you more hands-on control of your software, so it suits producers. The GXP puts playing first. It has semi-weighted keys with aftertouch, plus a repeat engine for rhythm parts. If feel matters more to you than knobs, start with the GXP range.',
+          'Choose from the [GXP49](/shop/keys-synths/nektar-gxp49-midi-controller-keyboard-w-aftertouch/), [GXP61](/shop/keys-synths/nektar-gxp61-midi-controller-keyboard-w-aftertouch/) or [Nektar GXP88](/shop/keys-synths/nektar-gxp88-midi-controller-keyboard/).',
+        ],
+      },
+      {
+        heading: 'Will a Nektar keyboard work with your software?',
+        paragraphs: [
+          'Nektar keyboards send standard MIDI over USB, so they can play almost any music program. Nektar also makes its own setup files that link the controls to popular software. For the LX+ these cover Cubase, FL Studio, GarageBand, Logic, Reaper, Reason, Studio One and others. Check the maker’s site for your version before you buy.',
+          'The [Nektar Panorama P4](/shop/keys-synths/nektar-panorama-p4-intelligent-midi-controller/) is built with Reason in mind, with deep control of that program.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Nektar MIDI controller make sound by itself?', a: 'No. It needs a computer, tablet or sound module. Your software makes the sound.' },
+      { q: 'Are the 88-key models fully weighted?', a: 'No. The GXP88 has semi-weighted keys, which are lighter than a real piano. Choose a stage piano if you want heavy keys.' },
+      { q: 'What is aftertouch?', a: 'It lets you press harder on a key you are already holding to change the sound, such as adding vibrato.' },
+      { q: 'Can I return a keyboard that does not suit me?', a: 'See our [returns page](/returns/) for the conditions and how to start a return.' },
+    ],
+  },
+
+  razer: {
+    title: 'Razer Mic & Webcam Range for Streaming',
+    description: 'Find the right Razer mic for streaming: Seiren V3 Mini, Chroma and Pro, plus Kiyo V2 webcams and a work mouse. AUD inc. GST, Australian stock.',
+    h1: 'Razer Mic, Webcam and Streaming Range',
+    intro: 'Want a Razer mic for streaming, calls or podcasts? We stock three Seiren microphones, along with Kiyo webcams and an ergonomic mouse.',
+    sections: [
+      {
+        heading: 'Which Razer mic should you choose?',
+        paragraphs: [
+          'If you want something small and simple, choose the Mini. It plugs into USB and takes up very little desk space. If you like lights on camera, look at the Chroma. If your room is noisy or you plan to use an audio interface later, choose the Pro, because it works over both USB and XLR.',
+          'Compare the [Seiren V3 Mini](/shop/streaming-podcasting/razer-seiren-v3-mini-ultra-compact-usb-microphone-quartz-edition/), the [Seiren V3 Chroma](/shop/streaming-podcasting/razer-seiren-v3-chroma-32-bit-dsp-wired-supercardioid-condenser-microphone/) and the [Seiren V3 Pro](/shop/streaming-podcasting/razer-seiren-v3-pro-professional-dynamic-with-usb-and-xlr-microphone/).',
+        ],
+      },
+      {
+        heading: 'Do you need a dynamic or a condenser mic?',
+        paragraphs: [
+          'A condenser mic picks up fine detail, which is lovely in a quiet room. It can also pick up fans, keyboards and traffic. A dynamic mic is less sensitive, so it hears more of you and less of the room, but you need to sit close. Think about your space first, then your budget.',
+          'The Pro is the dynamic one in these Razer microphones. The Mini and the Chroma are condensers with a supercardioid pattern, so aim the front at your mouth.',
+        ],
+      },
+      {
+        heading: 'Which Razer webcam is right for you?',
+        paragraphs: [
+          'Decide between sharpness and smooth motion. A 4K camera gives more detail and leaves room to crop. A camera that runs at 60 frames per second looks smoother when you move, which suits games. Most video calls shrink the picture anyway, so good light on your face will help more than extra pixels.',
+          'The [Razer Kiyo V2](/shop/streaming-podcasting/razer-kiyo-v2-4k-30-fps-with-ai-framing-black/) films in 4K at 30 frames per second. The Razer Kiyo V2 X films 1440p at 60, in [black](/shop/streaming-podcasting/razer-kiyo-v2-x-1440p-plug-and-play-webcam-black/) or [white](/shop/streaming-podcasting/razer-kiyo-v2-x-1440p-60-fps-webcam-for-content-creation-and-streaming-white/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Razer mini mic good for calls?', a: 'Yes. The Razer Seiren V3 Mini USB microphone is small, plugs straight in and focuses on the voice in front of it.' },
+      { q: 'Does a Razer mic work with a Mac?', a: 'USB mics often work as a basic input on a Mac, but some software features are for Windows only. Check the product page before you buy.' },
+      { q: 'Do I need an audio interface?', a: 'Not for USB. You only need one if you use the XLR socket on the Pro.' },
+      { q: 'What is the Pro Click V2?', a: 'The [Pro Click V2](/shop/computers/razer-pro-click-v2-wireless-work-ergonomic-mouse/) is a wireless mouse with a 30-degree tilt, made for work and games.' },
+    ],
+  },
+
+  rycote: {
+    title: 'Rycote Shock Mounts, Softies & Pop Filters',
+    description: 'Shop Rycote microphone shock mounts, Softie windshield kits and pop filters for film, broadcast and voice work. AUD inc. GST, Australian stock.',
+    h1: 'Rycote Shock Mounts and Windshields for Microphones',
+    intro: 'Rycote makes the parts that keep bumps and wind out of your recordings. We stock shock mounts for cameras, booms and studios, plus a Softie kit and a pop filter kit.',
+    sections: [
+      {
+        heading: 'Which Rycote shock mount fits your microphone?',
+        paragraphs: [
+          'Measure the width of your mic in millimetres, then check the range on the product page. Shotgun mics are usually around 19 to 25mm wide, while studio mics can be much fatter. Check the weight too, because a heavy mic can sag in a light mount. Then decide if it will sit on a camera, a boom or a stand.',
+          'The [on-camera mount](/shop/streaming-podcasting/rycote-invision-on-camera-shockmount-for-microphones-and-cameras/) is for small shotgun mics. The [INV-HG mkIII](/shop/streaming-podcasting/rycote-ryc041118-invision-inv-hg-mkiii-microphone-suspension-lyre-shockmount/) takes heavier mics from 19 to 34mm.',
+        ],
+      },
+      {
+        heading: 'What is the Rycote Lyre?',
+        paragraphs: [
+          'The Rycote Lyre is a springy clip that holds the mic and flexes to soak up bumps. Older mounts use rubber bands, which stretch, slip and snap over time. The Lyre has no elastic to replace. It lets the mic float, so less handling noise reaches the recording when you move the boom or walk with the camera.',
+          'The Rycote InVision range is built around it. The [INV-Lite boom mount](/shop/streaming-podcasting/rycote-inv-lite-boom-shockmount-for-short-shotgun-mics/) weighs 110g and suits short shotgun mics indoors.',
+        ],
+      },
+      {
+        heading: 'When do you need a windshield?',
+        paragraphs: [
+          'You need one any time you record outside, and even when you move a boom quickly indoors. Foam alone helps with light air. Fur over foam does far more, because it breaks up the wind before it gets to the mic. Choose the length to match your mic, so the slots along the side are fully covered.',
+          'The [Rycote Softie kit](/shop/streaming-podcasting/rycote-18cm-standard-hole-classic-softie-with-lyre-mount-and-pistol-grip-kit-19/) includes an 18cm fur windshield, a Lyre mount and a Rycote pistol grip.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Rycote kit for voiceover?', a: 'Yes. The [INV-7 Pop Filter Kit](/shop/streaming-podcasting/rycote-invision-inv-7-pop-filter-kit/) pairs a shock mount with a pop filter. It takes shotgun mics from 19 to 25mm wide.' },
+      { q: 'How do I clean a Rycote windshield?', a: 'Let it dry fully, then brush the fur gently. Damp, matted fur does not stop wind as well.' },
+      { q: 'What is the difference between the Universal and Universal Lite?', a: 'The [Universal](/shop/streaming-podcasting/rycote-invision-universal-microphone-shock-mount/) and [Universal Lite](/shop/streaming-podcasting/rycote-invision-universal-lite-microphone-shock-mount/) suit different mic weights. [Tell us your mic](/contact/) and we can help you choose.' },
+      { q: 'Can I buy Rycote in Australia?', a: 'Yes. We sell Rycote Australia-wide, with prices in Australian dollars including GST.' },
+    ],
+  },
+
+  suzuki: {
+    title: 'Suzuki Hand Held Percussion Instruments',
+    description: 'Suzuki hand held percussion instruments for schools and groups: tone chimes, chime bars, music pads and a glockenspiel. AUD inc. GST, local stock.',
+    h1: 'Suzuki Hand Held Percussion Instruments and Omnichord',
+    intro: 'These hand held percussion instruments from Suzuki are made for classrooms, choirs and community groups. We also stock the Omnichord, an electronic instrument with a big following.',
+    sections: [
+      {
+        heading: 'Which hand held percussion instruments suit a group?',
+        paragraphs: [
+          'Choose instruments that let each person play one or two notes. Tone chimes work this way. Everyone holds a chime, watches the leader and plays when their note comes up. Nobody needs to read music. A set with only the main scale notes is simplest to teach, while a set with sharps and flats can play more songs.',
+          'Suzuki tone chimes come as a [10-note diatonic set](/shop/drums-percussion/suzuki-hb10-tone-chimes-10-note-diatonic-set/) or a [16-note set](/shop/drums-percussion/suzuki-hb16-tone-chimes-16-note-set/). They bring a sound like percussion hand bells to a school or church.',
+        ],
+      },
+      {
+        heading: 'What works well for young children?',
+        paragraphs: [
+          'Young children learn best when they can move. Look for instruments they can press, tap or step on, with a clear sound each time. Avoid small loose parts for very young ones, and always have an adult nearby. A set with one octave is plenty for simple songs, and children can share it by taking a note each.',
+          'With the [MP-8 set](/shop/drums-percussion/suzuki-mp-8-music-pads-set/), each music pad plays one note, and children can use hands, elbows or knees. The [P-Tunes push pumps](/shop/drums-percussion/suzuki-mpp-8-p-tunes/) sound when you press them down.',
+        ],
+      },
+      {
+        heading: 'What is the Omnichord?',
+        paragraphs: [
+          'The Omnichord is an electronic instrument that Suzuki first released in 1981. You press a chord button with one hand and slide a finger along a touch strip with the other, and it plays a harp-like run. It has backing rhythms too. You only need to know the chord names of a song, so beginners can play along quickly.',
+          'The [OM108](/shop/keys-synths/suzuki-om108-omnichord/) is the current model in our range.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are hand held percussion instruments good for schools?', a: 'Yes. Hand percussion instruments are quick to pass around. With percussion instruments hand held by each student, it is easy to include a whole class in one song.' },
+      { q: 'What is a chime bar set?', a: 'It is a set of tuned metal bars you tap with a beater. The [SB8](/shop/drums-percussion/suzuki-sb8-8-chime-bar-set/) has eight notes, set out like steps.' },
+      { q: 'Does the glockenspiel come with a stand?', a: 'Yes. The [32-bar glockenspiel](/shop/drums-percussion/suzuki-32-bar-chromatic-glockenspiel-w-stand-sg-320st/) comes with a stand and mallets.' },
+      { q: 'Can a school order from you?', a: 'Yes. [Contact us](/contact/) with your list and we can help with the order.' },
+    ],
+  },
+
+  synco: {
+    title: 'SYNCO Intercom: Xtalk Wireless Headsets',
+    description: 'Compare SYNCO intercom kits for film and event crews: Xtalk XPro, XMax and Master headsets for 2 to 9 people. AUD inc. GST, Australian stock.',
+    h1: 'SYNCO Intercom Headsets for Film and Event Crews',
+    intro: 'A SYNCO intercom lets your crew talk hands-free on set, at an event or in a venue. The Xtalk range has no base station, so setup is quick.',
+    sections: [
+      {
+        heading: 'Which SYNCO intercom should you choose?',
+        paragraphs: [
+          'Count the people who need to talk, then add one or two for growth. Next, think about noise. A single-ear headset lets you hear the room around you, which suits camera and stage crews. A dual-ear headset blocks more sound, which helps near speakers. Then check the range you need, and remember that walls and crowds will shorten it.',
+          'For two people, start with the [Synco Xtalk XPro2](/shop/radio-security/synco-xtalk-xpro2-wireless-intercom-system-with-2-single-ear-headsets-2-4-ghz/). The [XPro5](/shop/radio-security/synco-xtalk-xpro5-wireless-intercom-system-with-5-single-ear-headsets-2-4-ghz/) and [XPro9](/shop/radio-security/synco-xtalk-xpro9-wireless-intercom-system-with-9-single-ear-headsets-2-4-ghz/) suit bigger crews.',
+        ],
+      },
+      {
+        heading: 'How does a system without a base station work?',
+        paragraphs: [
+          'In many systems one headset or box acts as the master, and if it drops out, everyone loses contact. With these Synco headsets, any unit can take the master role, and the system assigns it for you. You turn them on and talk. That means less gear to carry, less to charge and fewer things to go wrong.',
+          'The Synco Xtalk Master links up to eight people directly. It comes with [four headsets](/shop/radio-security/synco-xtalk-master-intercom-system-with-4-single-ear-headsets/) or [eight headsets](/shop/radio-security/synco-xtalk-master-intercom-system-with-8-single-ear-headsets/).',
+        ],
+      },
+      {
+        heading: 'How far will the headsets reach?',
+        paragraphs: [
+          'Synco rates the XPro and XMax at up to 500 metres in a clear line of sight. Real jobs are rarely that open. Walls, steel, crowds and busy Wi-Fi all cut the distance, because these headsets share the 2.4 GHz band with other devices. Walk the site with a partner before the day and note any dead spots.',
+          'The Synco Xtalk XMax range has dual-ear headsets. Buy a [five-headset kit](/shop/radio-security/synco-xtalk-xmax5-wireless-intercom-with-5-dual-ear-headsets-2-4-ghz/), or add a [single XMax1](/shop/radio-security/synco-xtalk-xmax1-wireless-intercom-master-remote-headset-2-4-ghz/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I add more headsets later?', a: 'Often, yes. Synco says the XMax works with XTalk X and XPro models. [Ask us](/contact/) about your exact kit before you order.' },
+      { q: 'Can everyone talk at the same time on a SYNCO intercom?', a: 'Yes. The XPro and XMax are full-duplex, so people can speak and listen at once, like a phone call.' },
+      { q: 'Is this a home wireless intercom system?', a: 'No. It is a headset system for crews. For a front door or a house, you need a different product.' },
+      { q: 'Can remote people join in?', a: 'The Xtalk Master can connect to a computer by USB-C, so people on a video call can join your crew chat.' },
+    ],
+  },
+
+  truetone: {
+    title: 'Truetone 1 SPOT Pedal Power Supplies',
+    description: 'Compare Truetone pedal power: the 1 SPOT adaptor, and the 1 SPOT Pro CS6, CS7, CS11 and CS12 with isolated outputs. AUD inc. GST, local stock.',
+    h1: 'Truetone 1 SPOT Power Supplies for Pedalboards',
+    intro: 'Truetone is best known for the 1 SPOT, a small adaptor that can run a whole row of pedals. The 1 SPOT Pro range adds isolated outputs for bigger boards.',
+    sections: [
+      {
+        heading: 'Which Truetone power supply do you need?',
+        paragraphs: [
+          'Count your pedals and look at the power each one needs. If you have a few simple 9V pedals, one adaptor with a daisy chain may be all you need. If you hear hum, or you mix digital and analogue pedals, choose a supply with isolated outputs. Leave a spare output or two, because most boards grow over time.',
+          'The [Truetone 1 SPOT 9V power supply](/shop/amps-effects/truetone-1spot-9v-pedal-power-adaptor/) is the simple choice, with up to 1700mA. The [Truetone CS7](/shop/amps-effects/truetone-1-spot-pro-cs7-isolated-pedal-power-supply/) is a step up, with isolated outputs.',
+        ],
+      },
+      {
+        heading: 'What do isolated outputs do?',
+        paragraphs: [
+          'An isolated output keeps each pedal’s power separate from the others. That stops noise from one pedal leaking into the next, which is a common cause of hum and whine. A daisy chain shares one line between every pedal. It is cheap and light, but some mixes of pedals will be noisy on it. Isolation costs more and fixes that.',
+          'The [Truetone CS6](/shop/amps-effects/truetone-1-spot-pro-cs6-low-profile-isolated-pedal-power-supply/) is a slim model, made to fit under low boards.',
+        ],
+      },
+      {
+        heading: 'What suits a large pedalboard?',
+        paragraphs: [
+          'Large boards need more outputs, more current and often more than one voltage. Add up the milliamps for every pedal, then choose a supply that gives each output enough. Digital delays and modellers can use several times more than a simple overdrive. If you are still short of sockets, an expander box can add 9V outputs to what you have.',
+          'See the [Truetone 1 SPOT Pro CS12](/shop/amps-effects/truetone-1-spot-pro-cs12-isolated-pedal-power-supply/) and the [CS11](/shop/amps-effects/truetone-1spot-pro-cs11-pedalboard-power-supply/). The [XP5-PS](/shop/amps-effects/truetone-1spot-pro-xp5-ps-pedalboard-power-supply/) and [XP8-PS](/shop/amps-effects/truetone-1spot-pro-xp8-ps-pedalboard-power-supply/) come with their own adapter.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will a Truetone pedal power supply work with my pedals?', a: 'Check three things on each pedal: the voltage, the current in mA and the plug polarity. All three need to match the output you use.' },
+      { q: 'Can I give a pedal more milliamps than it needs?', a: 'Yes. A pedal only draws the current it needs. Too much voltage is the real danger, so never guess that part.' },
+      { q: 'What is the difference between the XP5 and XP8?', a: 'The XP5-PS has five outputs and the XP8-PS has eight. Each XP8 output gives 9V and at least 500mA.' },
+      { q: 'Can I use Truetone overseas?', a: 'Check the input voltage and plugs on the product page. The XP5-PS adapter comes with a set of international plugs.' },
+    ],
+  },
+
+  vemuram: {
+    title: 'Vemuram Overdrive, Fuzz & Boost Pedals',
+    description: 'Compare Vemuram pedals: Jan Ray overdrive, Budi-G boost, Butter Machine, Las Lunas, Rage E and the Shanks models. AUD inc. GST, Australian stock.',
+    h1: 'Vemuram Overdrive, Distortion, Fuzz and Boost Pedals',
+    intro: 'Vemuram is a Japanese maker of boutique guitar pedals. The range covers clean boost, touch-sensitive overdrive, distortion and fuzz.',
+    sections: [
+      {
+        heading: 'Which Vemuram pedal should you buy first?',
+        paragraphs: [
+          'Work out how much gain you want. If you like a clean amp with more life, choose a low-gain overdrive. If you want your amp to push harder, choose a boost. For rock rhythm and lead sounds, look at a distortion. For a thick vintage sound, choose a fuzz. Many players start with the Jan Ray.',
+          'The [Vemuram Jan Ray pedal](/shop/amps-effects/vemuram-jan-ray-boost-overdrive-pedal/) aims for the clear, punchy sound of a Blackface Fender amp. The [Vemuram Budi-G](/shop/amps-effects/vemuram-budi-g-ingritty-gainin-boost-pedal/) is a boost with a little grit.',
+        ],
+      },
+      {
+        heading: 'What makes the artist models different?',
+        paragraphs: [
+          'These pedals were made with working guitarists, so each one follows a clear idea of tone. The Butter Machine took more than two years and many test versions, with Michael Landau trying them on tour and in sessions. The Shanks pedals come from work with John Shanks. You do not need to play like them to enjoy the sound.',
+          'See the [Vemuram Butter Machine](/shop/amps-effects/vemuram-butter-machine-michael-landau-signature-distortion-pedal/), the [Vemuram Shanks II](/shop/amps-effects/vemuram-shanks-ii-fuzz-boost-pedal/) fuzz and the [Shanks ODS-1](/shop/amps-effects/vemuram-shanks-ods-1-overdrive-pedal/) overdrive.',
+        ],
+      },
+      {
+        heading: 'How do you set a low-gain overdrive?',
+        paragraphs: [
+          'Start with the gain low and the volume level with your clean sound. Play a few chords, then raise the gain until notes just start to break up when you dig in. Now roll back your guitar volume and hear how it cleans up. Set the bass and treble last, with your amp at the volume you will really use.',
+          'Several of these pedals also have a small trimmer for saturation. Turn it gently with the right screwdriver, and note where it began.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What power do Vemuram pedals use?', a: 'The Jan Ray runs on a 9V battery or a regulated 9V centre-negative supply. Vemuram does not recommend 18V for it.' },
+      { q: 'What was the first pedal they made?', a: 'The [Vemuram Rage E](/shop/amps-effects/vemuram-rage-e-overdrive-distortion-pedal/). It is an overdrive and distortion pedal in a brass body.' },
+      { q: 'Which one has the most tone controls?', a: 'Look at the [Vemuram Las Lunas](/shop/amps-effects/vemuram-las-lunas-distortion-pedal/). It has a wide-range three-band tone section.' },
+      { q: 'Can I use two of them together?', a: 'Yes. The Budi-G is made to stack well with other drive pedals. Try the boost before and after the drive, and keep the order you like.' },
+    ],
+  },
+
+  '1010music': {
+    title: '1010music Samplers, Mixers & MIDI Cables',
+    description: 'Shop 1010music for Eurorack and desktop setups: Bitbox samplers, the Bluebox mixer and recorder, and MIDI cables. AUD inc. GST, Australian stock.',
+    h1: '1010music Eurorack Samplers, Bluebox Mixer and Cables',
+    intro: '1010music makes touchscreen samplers and mixers for electronic musicians. Our range covers two Eurorack modules, a compact mixer and the small cables that connect it all.',
+    sections: [
+      {
+        heading: 'What does 1010music make?',
+        paragraphs: [
+          'The company is known for small boxes that do big jobs without a computer. You touch the screen to load sounds, slice them, mix them and add effects. That suits people who want to make music away from a laptop. Some models fit inside a Eurorack case, and others sit on a desk, so check the format before you buy.',
+          'The [Bitbox Micro](/shop/keys-synths/1010music-1010-music-bitbox-micro-compact-sampling-module-eurorack-module/) is a rack module, while the [Bluebox](/shop/music-audio/1010music-1010-music-bluebox-compact-digital-mixer-recorder/) is a desktop unit.',
+        ],
+      },
+      {
+        heading: 'Which 1010music Bitbox is right for your rack?',
+        paragraphs: [
+          'Measure the free space in your case first. The Micro needs only 18 HP, so it suits small systems and smaller budgets. The Mk2 is the larger module, with a 3.5-inch touchscreen, clip launching, slicing and granular sounds. There is no single best Eurorack sampler, so weigh screen size and features against the space you have left.',
+          'The 1010music Bitbox Micro holds eight stereo sample pads. The [1010music Bitbox Mk2](/shop/keys-synths/1010music-1010-music-bitbox-mk2-intuitive-sampling-module-eurorack-module/) can stream large samples straight from a microSD card.',
+        ],
+      },
+      {
+        heading: 'Who is the Bluebox for?',
+        paragraphs: [
+          'It is for people with several synths, drum machines or modules and no room for a full mixer. You plug them in, set levels and effects on the screen, and record your set. It is small enough for a live rig. If you need microphone inputs, look elsewhere, because it is made for line-level electronic gear.',
+          'The 1010music Bluebox has six stereo inputs on 3.5mm sockets. Each track has its own volume, gain and four-band EQ.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Which cable connects MIDI to 1010music gear?', a: 'Check the MIDI type in your manual. We stock a [TRS to 5-pin cable](/shop/cables-connectors/1010music-midi-3-5mm-trs-to-5-pin-din-cable-1-4m/) and a [Type B adapter](/shop/cables-connectors/1010music-midi-adapter-type-b-male-3-5mm-trs-to-female-5-pin-din/).' },
+      { q: 'What is the breakout cable for?', a: 'The [breakout cable](/shop/cables-connectors/1010music-3-5mm-to-2x-6-35mm-stereo-breakout-cable-1-4m/) turns one 3.5mm stereo socket into two 6.35mm plugs, for a mixer or interface.' },
+      { q: 'Do the modules need a separate case?', a: 'Yes. Eurorack modules need a powered case. Check the free space and the power your case can supply.' },
+      { q: 'Can you help me choose?', a: 'Yes. [Send us](/contact/) a list of your gear and we will help you match it.' },
+    ],
+  },
+
+  acer: {
+    title: 'Acer Gaming Laptop Range: Nitro V & Aspire',
+    description: 'Compare Acer gaming laptop models: Nitro V 15 and 16-inch with RTX 40 and 50 series graphics, plus the Aspire 7. AUD inc. GST, Australian stock.',
+    h1: 'Acer Gaming Laptop Range for Play and Editing',
+    intro: 'An Acer gaming laptop can handle games at night and photo or video work by day. We stock the Nitro V in two sizes, along with the Aspire 7.',
+    sections: [
+      {
+        heading: 'Which Acer gaming laptop should you buy?',
+        paragraphs: [
+          'Start with the graphics chip, because you cannot upgrade it later. A higher RTX number in the same series is faster. Next, look at memory. 16GB suits most games, while 32GB helps with video editing and lots of open programs. Then choose the size. A 15.6-inch laptop is easier to carry, and a 16-inch screen gives you more room.',
+          'The [16-inch Nitro V with 32GB](/shop/computers/acer-nitro-v-16in-gaming-laptop-with-intel-core-7-240h-32gb-1tb-ssd-rtx-5060/) has RTX 5060 graphics. There is also a [16GB version](/shop/computers/acer-nitro-v-16in-gaming-laptop-with-intel-core-7-240h-16gb-1tb-ssd-rtx-5060/).',
+        ],
+      },
+      {
+        heading: 'What are the choices in the Nitro V 15?',
+        paragraphs: [
+          'The Acer Nitro V 15 comes with different processors, graphics chips and storage. Compare those three things side by side and ignore the rest at first. Storage fills up fast, since one big game can take over 100GB. If two models are close in price, the one with the better graphics chip usually lasts longer for games.',
+          'Compare the [Core 5 with RTX 4050](/shop/computers/acer-nitro-v-15-6in-gaming-laptop-with-intel-core-5-210h-16gb-512gb-ssd-rtx-4050/), the [Core 7 with RTX 4050](/shop/computers/acer-nitro-v-15-6in-gaming-laptop-with-i7-240h-16gb-512gb-ssd-rtx-4050/) and the [i7 with RTX 5050](/shop/computers/acer-nitro-v-15-6in-gaming-laptop-with-i7-13620h-16gb-1tb-ssd-rtx-5050/).',
+        ],
+      },
+      {
+        heading: 'Can you edit photos and video on one?',
+        paragraphs: [
+          'Yes. The graphics chip that runs games also speeds up many editing programs. Look for 1TB of storage if you work with video, and plan on an external drive for backups. For colour work, a separate monitor that has been calibrated is safer than any laptop screen. Keep the charger plugged in too, because speed drops on battery.',
+          'The [Acer Aspire 7](/shop/computers/acer-aspire-7-15-6in-gaming-laptop-with-u7-13620h-16gb-512gb-ssd-rtx3050/) has RTX 3050 graphics and a sleek metal body, so it suits lighter games and everyday work.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Acer Nitro V good for beginners?', a: 'Yes. An Acer Nitro V gaming laptop arrives ready to use, so you only need to install your games and updates.' },
+      { q: 'Why do Acer gaming laptops get loud?', a: 'The fans spin up to keep the parts cool. Use a hard, flat surface so the vents stay clear.' },
+      { q: 'How long does the battery last in games?', a: 'Not long on any gaming laptop. Plan to play with the charger connected.' },
+      { q: 'Can I pay for an Acer gaming laptop over time?', a: 'Yes, on eligible orders. See our [financing](/financing/) page for the options and terms.' },
+    ],
+  },
+
+  asm: {
+    title: 'ASM Hydrasynth & Leviasynth Synthesizers',
+    description: 'Compare every Hydrasynth we stock: Explorer, Keyboard, Desktop and Deluxe, plus the newer ASM Leviasynth models. AUD inc. GST, Australian stock.',
+    h1: 'ASM Hydrasynth and Leviasynth Synthesizers',
+    intro: 'The Hydrasynth made ASM’s name. It is a digital synth with deep sound design and keys that react to each finger. The Leviasynth is the newer and larger design.',
+    sections: [
+      {
+        heading: 'Which Hydrasynth should you buy?',
+        paragraphs: [
+          'The Explorer, Keyboard and Desktop share the same eight-voice sound engine, so choose by size and keys. The Explorer is small and runs on batteries. The Keyboard has full-size keys for playing with two hands. The Desktop has no keys, so it suits people who own a controller. The Deluxe doubles up to 16 voices for layers and splits.',
+          'Compare the [ASM Hydrasynth Explorer](/shop/keys-synths/asm-hydrasynth-explorer/), the [ASM Hydrasynth Keyboard](/shop/keys-synths/asm-hydrasynth-keyboard/) and the [ASM Hydrasynth Deluxe](/shop/keys-synths/asm-hydrasynth-deluxe-16-voice-dual-engine-synth/).',
+        ],
+      },
+      {
+        heading: 'Why do players like the PolyTouch keys?',
+        paragraphs: [
+          'On most synths, pressing harder changes every note you hold. With PolyTouch, each key responds by itself. Hold a chord, then press one finger harder to bring out that note. It feels closer to playing strings or a choir. If you mostly program patterns on a computer, you may not need it, so the Desktop could be enough.',
+          'The [ASM Hydrasynth module](/shop/keys-synths/asm-hydrasynth-desktop-module/) has the same sound engine without the keys, so it takes up far less space.',
+        ],
+      },
+      {
+        heading: 'How is the Leviasynth different?',
+        paragraphs: [
+          'The Leviasynth builds sounds by letting eight oscillators per voice act on each other, in patterns called algorithms. It has 16 voices and 144 ready-made algorithms, and you can also draw your own. That opens up bell, metal and shifting sounds. It costs more and takes longer to learn, so try some demos before you choose between the two.',
+          'It comes as a [keyboard](/shop/keys-synths/asm-leviasynth-keyboard/) or a [desktop module](/shop/keys-synths/asm-leviasynth-desktop-module/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Hydrasynth good for beginners?', a: 'Yes, if you like to explore. Start with the presets, then change one thing at a time to learn what it does.' },
+      { q: 'Can the Explorer run on batteries?', a: 'Yes. The ASM Hydrasynth Explorer can use eight AA batteries, so you can play away from a power point.' },
+      { q: 'Does it work with modular gear?', a: 'The Deluxe has CV and gate connections for modular synths. Check the product page for the other models.' },
+      { q: 'Does a Hydrasynth have built-in speakers?', a: 'No. Plan to use headphones, studio monitors or a keyboard amp.' },
+    ],
+  },
+
+  atlona: {
+    title: 'Atlona HDMI Switchers & AV Distribution',
+    description: 'Shop Atlona HDMI switchers, a matrix switcher, an HDMI splitter and a mixer amplifier for meeting rooms and venues. AUD inc. GST, local stock.',
+    h1: 'Atlona HDMI Switchers and AV Gear for Meeting Rooms',
+    intro: 'Atlona makes the boxes behind the screens in meeting rooms, classrooms and shops. They switch, split and send video, and some handle the sound as well.',
+    sections: [
+      {
+        heading: 'Which Atlona switcher does your room need?',
+        paragraphs: [
+          'List what you plug in and what you show it on. If you have a few laptops and one screen, a simple switcher is enough. If you have many sources and two screens, you need a matrix. If one source must appear on several screens, you need a splitter. Check the plugs too, because older laptops may still use VGA.',
+          'The [Atlona AT-HD-SC-500](/shop/audio-visual/atlona-at-hd-sc-500-3-input-switcher-and-scaler/) switches HDMI and VGA. The [Atlona matrix switcher](/shop/audio-visual/atlona-4k-uhd-8x2-multi-format-matrix-switcher-with-dual-hdbaset-mirrored-hdmi/) sends eight sources to two outputs.',
+        ],
+      },
+      {
+        heading: 'What does the Omega range do?',
+        paragraphs: [
+          'Omega units pull several jobs into one box for small and medium rooms. You get a video switcher, a sound mixer, an amplifier for the room speakers and a USB hub for a camera and microphone. That means fewer boxes, fewer cables and less to explain to the person giving the talk. It suits rooms built around video calls.',
+          'Choose the [Atlona Omega HDMI switcher](/shop/audio-visual/atlona-3x1-hdmi-switcher-with-audio-mixer-amplifier-usb-hub/), or the [version with HDBaseT](/shop/audio-visual/atlona-3x1-hdmi-hdbaset-switcher-with-audio-mixer-amplifier-usb-hub/) for longer cable runs.',
+        ],
+      },
+      {
+        heading: 'When should you use HDBaseT?',
+        paragraphs: [
+          'HDMI cables work best over short distances. Once a screen is across a large room or in the ceiling, the picture can drop out. HDBaseT sends video over network-style cable, which goes much further and is easier to run through walls. You need HDBaseT gear at both ends, so plan the whole path before you buy any part of it.',
+          'Atlona HDBaseT models are marked in the product name. If you are not sure, [send us](/contact/) a sketch of the room and the cable lengths.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do I show one Atlona HDMI source on four screens?', a: 'Use the [Rondo 444](/shop/audio-visual/atlona-rondo-444-4k-hdr-1x4-hdmi-distribution-amplifier/). It splits one source to four displays and supports 4K HDR.' },
+      { q: 'Does Atlona make an amplifier?', a: 'Yes. The [AT-GAIN-M50-LZ](/shop/audio-visual/atlona-at-gain-m50-lz-50w-mixer-amplifier/) gives 50W to room speakers and mixes microphone and line sources.' },
+      { q: 'Can I buy Atlona in Australia?', a: 'Yes. We sell Atlona Australia-wide, priced in Australian dollars including GST.' },
+      { q: 'What is the Atlona AT HD SC 500 used for?', a: 'It switches between three inputs and scales the picture to fit your display, which helps with older laptops.' },
+    ],
+  },
+
+  bg: {
+    title: 'BG Franck Bichon Sax & Clarinet Swabs',
+    description: 'Shop BG Franck Bichon swabs for alto sax, tenor sax, clarinet, bass clarinet and mouthpieces, plus a pad dryer. AUD inc. GST, Australian stock.',
+    h1: 'BG Franck Bichon Swabs for Saxophone and Clarinet',
+    intro: 'BG Franck Bichon makes care products for woodwind players. Our range covers pull-through swabs for sax and clarinet, along with a soft dryer for damp pads.',
+    sections: [
+      {
+        heading: 'Which BG Franck Bichon swab do you need?',
+        paragraphs: [
+          'Choose by instrument, because the size of the tube matters. A swab that is too big can jam, and one that is too small leaves water behind. Alto sax, tenor sax and clarinet each have their own swab. You will also want a small one for the mouthpiece and neck, since that is where most of the moisture collects.',
+          'See the [alto sax swab](/shop/brass-woodwind/bg-franck-bichon-alto-sax-cleaning-swab-bga30/), the [tenor sax swab](/shop/brass-woodwind/bg-franck-bichon-tenor-sax-cleaning-swab-bga30t/) and the [clarinet swab](/shop/brass-woodwind/bg-franck-bichon-clarinet-cleaning-swab-suits-bb-eb-clarinets-bga32/), which suits B flat and E flat clarinets.',
+        ],
+      },
+      {
+        heading: 'How do you use a pull-through swab?',
+        paragraphs: [
+          'Do it every time you finish playing. Check that the cloth has no knots, then drop the weighted end through the wide end of the tube. Pull it slowly and stop if it feels tight. Never force it. One or two passes are enough. Let the swab dry in the open air, not rolled up inside the case.',
+          'Take the reed off first and dry it as well. The [mouthpiece and neck swab](/shop/brass-woodwind/bg-franck-bichon-sax-clarinet-mouthpiece-neck-cleaning-swab-bga31/) fits sax necks and clarinet mouthpieces.',
+        ],
+      },
+      {
+        heading: 'What should you put in a clarinet cleaning kit?',
+        paragraphs: [
+          'Keep it simple. You need a swab for the body, a small swab for the mouthpiece, something to dry the pads and a little cork grease. A soft clarinet cleaning cloth takes fingerprints off the keys. Those few clarinet accessories cover daily care. Leave loose screws, torn pads and sticky keys to a repair technician.',
+          'The [pad dryer](/shop/brass-woodwind/bg-franck-bichon-microfiber-pad-dryer-bga65u/) soaks up water under the pads, and you can wash it in the machine.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a BG Franck Bichon swab for bass clarinet?', a: 'Yes. The [BGA30A](/shop/brass-woodwind/bg-franck-bichon-alto-sax-bass-clarinet-bass-flute-cleaning-swab-bga30a/) suits bass clarinet, bass flute and alto sax.' },
+      { q: 'Can I buy a ready-made clarinet cleaning kit in Australia?', a: 'These BG items are sold one by one. To build your own clarinet cleaning kit Australia-wide, order the swabs and pad dryer together.' },
+      { q: 'Do you have a bassoon cleaning swab?', a: 'None of the BG swabs here is listed for bassoon. [Ask us](/contact/) and we will tell you what we can supply.' },
+      { q: 'How do I wash a swab?', a: 'Follow the care label. In general, wash it gently by hand and let it dry fully before you use it again.' },
+    ],
+  },
+
+  'carson-cable-co': {
+    title: 'Carson Effects Pedal Power Supply Range',
+    description: 'Find a Carson effects pedal power supply in 9V, 12V or 18V, a multi-output unit for pedalboards and spare DC cables. AUD inc. GST, local stock.',
+    h1: 'Carson Effects Pedal Power Supply and Cable Range',
+    intro: 'The right effects pedal power supply ends the hunt for fresh batteries. Carson makes low-cost adaptors for single pedals and a supply that runs a small board.',
+    sections: [
+      {
+        heading: 'Which effects pedal power supply do you need?',
+        paragraphs: [
+          'Read the label next to the power socket on your pedal. It shows the voltage, the current in mA and a small drawing of the plug polarity. Voltage and polarity must match. The supply’s mA figure must be equal or higher. Most pedals use 9V with a negative centre, but always check, because a mistake can damage a pedal.',
+          'For 9V pedals, choose the [500mA model](/shop/amps-effects/carson-rpc90-9v-dc-switch-mode-power-supply-500ma/) or the [1000mA model](/shop/amps-effects/carson-rpc91-9v-dc-switch-mode-power-supply-1000ma/). Both suit most pedals, including Boss.',
+        ],
+      },
+      {
+        heading: 'Do you need one adaptor or a full supply?',
+        paragraphs: [
+          'One adaptor is fine for one pedal. For several pedals, a unit with many outputs is tidier and saves power points. Add up the mA for all your pedals first, then leave some room. If you hear a hum when pedals share power, try running the noisy one from its own adaptor before you replace anything.',
+          'The [Carson DCPS10](/shop/amps-effects/carson-dcps10-pedal-power-supply/) comes with an adaptor and ten DC cables, so you can wire up a board from one box. It is a simple answer if you want the best budget pedalboard power supply for your needs.',
+        ],
+      },
+      {
+        heading: 'What if your pedal is not 9V?',
+        paragraphs: [
+          'Some pedals and small keyboards need 12V or 18V. Use a supply made for that voltage. Running an 18V pedal on 9V usually makes it weak or stops it from working. Running a 9V pedal on 18V can destroy it. Label each adaptor with tape so you do not mix them up in the dark at a gig.',
+          'Carson makes a [12V supply](/shop/amps-effects/carson-rpc12-12v-1000ma-power-supply-2-1mm-centre-neg/) and an [18V adaptor](/shop/amps-effects/carson-rpc18-18v-dc-power-adaptor/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use one as a wah pedal power supply?', a: 'Often, yes, if the wah has a DC socket and the voltage and polarity match. Some older wahs only take a battery.' },
+      { q: 'Is there a Boss distortion pedal power supply here?', a: 'The 9V Carson models suit most Boss pedals. Any distortion pedal power supply should match the label on your pedal.' },
+      { q: 'Can I buy spare cables?', a: 'Yes. The [DC60PK](/shop/amps-effects/carson-dc60pk-pedal-dc-power-cables-10-pack/) is a pack of ten DC cables for pedalboard power supplies.' },
+      { q: 'Can an effects pedal power supply have too many mA?', a: 'No. A pedal only takes the current it needs. The voltage is the figure that must match.' },
+    ],
+  },
+
+  connex: {
+    title: 'Connex XLR Audio Cable & Adapter Range',
+    description: 'Pick a Connex XLR audio cable for mics, speakers and mixers: XLR to XLR, XLR to 1/4-inch and a 3.5mm adapter. AUD inc. GST, Australian stock.',
+    h1: 'Connex XLR Audio Cable and Adapter Range',
+    intro: 'Need an XLR audio cable for a microphone, mixer or powered speaker? Connex makes simple leads for stage and studio, in the plug types people use most.',
+    sections: [
+      {
+        heading: 'Which XLR audio cable do you need?',
+        paragraphs: [
+          'Look at the sockets on both pieces of gear and match them. A microphone has a male XLR plug, so it needs a cable with a female end. Powered speakers may take XLR or a 1/4-inch jack. Then measure the path along walls and around doors, and add a metre or two so it never pulls tight.',
+          'The [Connex 6m cable](/shop/cables-connectors/connex-xmxf-6-pro-xlr-audio-cable-6m/) has XLR on both ends. It works as an XLR to XLR microphone cable or as a lead to an active speaker.',
+        ],
+      },
+      {
+        heading: 'What is the difference in balanced vs unbalanced audio cables?',
+        paragraphs: [
+          'A balanced XLR cable carries the signal twice, so noise picked up along the way can be cancelled out. That is why it suits long runs and microphones. An unbalanced audio cable carries it once. It is fine when short, but a long one can hum. Both ends of your gear must be balanced to get the benefit.',
+          'For a balanced lead with a 1/4-inch end, choose [1 metre](/shop/cables-connectors/connex-xmjs-1-cable-with-male-xlr-and-1-4-inch-balanced-trs-connectors/) or [3 metres](/shop/cables-connectors/connex-xmjs-3-pro-audio-cable-male-xlr-to-1-4-balanced-trs-3m/).',
+        ],
+      },
+      {
+        heading: 'How do you connect a phone or laptop to XLR?',
+        paragraphs: [
+          'Use a cable that goes from a 3.5mm plug to XLR. Check what it does with stereo, because there are two kinds. One splits left and right into separate plugs. The other merges both sides and sends the same sound to each plug. Merging is handy for speech or music through two speakers when you do not need stereo.',
+          'The [Connex Y cable](/shop/cables-connectors/connex-yxmj3s-3-5mm-trs-to-y-split-merging-xlr-male-adapter-cable-0-3m/) is the merging kind. It will not give you separate left and right channels.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you have a stereo pair?', a: 'Yes. The [twin cable](/shop/cables-connectors/connex-xmxf-6t-pro-xlr-audio-twin-cable-6m/) is a 6m Connex cable for two channels, such as a pair of speakers.' },
+      { q: 'Can an XLR audio cable plug into a guitar amp?', a: 'Not directly on most amps. The [female XLR to 1/4-inch lead](/shop/cables-connectors/connex-xfjm-1-pro-audio-cable-female-xlr-to-1-4-unbalanced-ts-1-5m/) fits a jack socket, but it is unbalanced.' },
+      { q: 'Can I join two XLR cables together?', a: 'Yes. The male end of one plugs into the female end of the next. One longer cable is more reliable, though.' },
+      { q: 'How should I store cables?', a: 'Coil them loosely in big loops and tie them. Tight wraps around your elbow twist the wires inside and shorten their life.' },
+    ],
+  },
 };

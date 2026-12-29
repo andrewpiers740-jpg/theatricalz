@@ -10983,7 +10983,7 @@ export const COMPUTERS_IMPORT_PRODUCTS = [
  },
  {
   "slug": "acer-aspire-7-15-6in-gaming-laptop-with-u7-13620h-16gb-512gb-ssd-rtx3050",
-  "name": "Acer Aspire 7 15.6\" Gaming Laptop with u7-13620H, 16GB, 512GB SSD, RTX3050",
+  "name": "Acer Aspire 7 15.6\" Gaming Laptop with i7-13620H, 16GB, 512GB SSD, RTX3050",
   "brand": "Acer",
   "category": "computers",
   "subcategory": "Laptops & Notebooks",
@@ -10992,13 +10992,13 @@ export const COMPUTERS_IMPORT_PRODUCTS = [
   "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Laptop from Acer. Processor, memory and storage as listed in the product name. 15.6-inch size, 16GB capacity.",
-  "description": "The Acer Aspire 7 15.6\" Gaming Laptop with u7-13620H, 16GB, 512GB SSD, RTX3050 is a laptop from Acer. Processor, memory and storage as listed in the product name. Take your projects on the road. Key details from the model name: 15.6-inch size, 16GB capacity.",
-  "metaTitle": "Acer Aspire 7 15.6\" Gaming Laptop with u7-13620H, 16GB,…",
+  "description": "The Acer Aspire 7 15.6\" Gaming Laptop with i7-13620H, 16GB, 512GB SSD, RTX3050 is a laptop from Acer. Processor, memory and storage as listed in the product name. Take your projects on the road. Key details from the model name: 15.6-inch size, 16GB capacity.",
+  "metaTitle": "Acer Aspire 7 15.6\" Gaming Laptop with i7-13620H, 16GB,…",
   "metaDescription": "Laptop from Acer. Processor, memory and storage as listed in the product name. 15.6-inch size, 16GB capacity. The Acer Aspire 7 15.6\" Gaming Laptop with…",
   "content": [
    {
-    "h2": "Acer Aspire 7 15.6\" Gaming Laptop with u7-13620H, 16GB, 512GB SSD, RTX3050 Overview",
-    "body": "The Acer Aspire 7 15.6\" Gaming Laptop with u7-13620H, 16GB, 512GB SSD, RTX3050 is a laptop from Acer. Processor, memory and storage as listed in the product name. Take your projects on the road. Key details from the model name: 15.6-inch size, 16GB capacity."
+    "h2": "Acer Aspire 7 15.6\" Gaming Laptop with i7-13620H, 16GB, 512GB SSD, RTX3050 Overview",
+    "body": "The Acer Aspire 7 15.6\" Gaming Laptop with i7-13620H, 16GB, 512GB SSD, RTX3050 is a laptop from Acer. Processor, memory and storage as listed in the product name. Take your projects on the road. Key details from the model name: 15.6-inch size, 16GB capacity."
    },
    {
     "h2": "Key Features",
@@ -11707,7 +11707,7 @@ export const COMPUTERS_IMPORT_PRODUCTS = [
   "brand": "Acer",
   "category": "computers",
   "subcategory": "Laptops & Notebooks",
-  "price": 2658,
+  "price": 1898,
   "sku": "acer-nitro-v-16-gaming-laptop-with-intel-core-7-240h-16gb-1tb-ssd-rtx-5060",
   "stockShort": "In stock",
   "imported": true,

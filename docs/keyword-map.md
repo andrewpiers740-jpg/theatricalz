@@ -5805,6 +5805,224 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | aston apex microphone | (none) | 20 | n/a |
 | aston condenser microphone | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 16 (Semrush Australia, approved 2026-12-29)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Bremner | billy bremner guitar | trumpet practice mute |
+| DR Strings | dr strings bass | dr strings |
+| Kremona | guitar kremona | kremona guitars |
+| Maha Powerex | maha powerex battery charger | maha powerex |
+| Music Hygiene Company | (none) | trumpet cleaning kit |
+| Nashua | nashua lee guitar | nashua gaffer tape |
+| Nektar | keyboard nektar | nektar |
+| Razer | razer speakers | razer mic |
+| Rycote | rycote mic flag | rycote |
+| Suzuki | suzuki | hand held percussion instruments |
+| SYNCO | siemens synco controller | synco intercom |
+| Truetone | truetone guitar pedals | truetone |
+| Vemuram | vemuram pedals | vemuram |
+| Acer | acer computer monitor | acer gaming laptop |
+| ASM | asm | hydrasynth |
+| Atlona | atlona camera | atlona |
+| BG | light blue bg | bg franck bichon |
+| Carson Cable Co | carson cable co | effects pedal power supply |
+| Connex | connex cameras | xlr audio cable |
+
+### `/brands/bremner/` Bremner (primary: trumpet practice mute)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mute for trumpet | (none) | 30 | n/a |
+| trumpet straight mute | IC | 70 | 7 |
+| trombone mute | IC | 70 | 7 |
+| trombone mutes | (none) | 30 | n/a |
+| trumpet with mute | (none) | 40 | n/a |
+
+### `/brands/dr-strings/` DR Strings (primary: dr strings)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| dr strings australia | (none) | 20 | n/a |
+| dr acoustic strings | (none) | 20 | n/a |
+| dr dragon skin strings | (none) | 20 | n/a |
+| dr rare acoustic strings | (none) | 20 | n/a |
+| dr acoustic guitar strings | (none) | 20 | n/a |
+
+### `/brands/kremona/` Kremona (primary: kremona guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| kremona guitar | (none) | 20 | n/a |
+| kremona classical guitar | (none) | 20 | n/a |
+| kremona guitars australia | (none) | 20 | n/a |
+| kremona s65c | (none) | 20 | n/a |
+| kremona sofia | (none) | 20 | n/a |
+| kremona rondo | (none) | 20 | n/a |
+
+### `/brands/maha-powerex/` Maha Powerex (primary: maha powerex)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| maha powerex charger | (none) | 20 | n/a |
+| maha powerex battery charger | (none) | 20 | n/a |
+| maha powerex mh c808m | (none) | 20 | n/a |
+| maha powerex mh c980 | (none) | 20 | n/a |
+| maha powerex c808m | (none) | 20 | n/a |
+
+### `/brands/music-hygiene-company/` Music Hygiene Company (primary: trumpet cleaning kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| french horn cleaning kit | (none) | 20 | n/a |
+| euphonium cleaning kit | (none) | 20 | n/a |
+| how to clean a trumpet mouthpiece | (none) | 20 | n/a |
+| cleaning a trumpet mouthpiece | (none) | 20 | n/a |
+| clean trumpet mouthpiece | (none) | 20 | n/a |
+
+### `/brands/nashua/` Nashua (primary: nashua gaffer tape)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| nashua 357 gaffer tape | N | 50 | 9 |
+| nashua gaffa tape | (none) | 30 | n/a |
+| nashua gaffer tape australia | (none) | 20 | n/a |
+| nashua tape 357 | (none) | 20 | n/a |
+| is nashua tape waterproof | (none) | 20 | n/a |
+
+### `/brands/nektar/` Nektar (primary: nektar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| nektar midi keyboard | (none) | 20 | n/a |
+| nektar midi controller | (none) | 20 | n/a |
+| nektar impact | (none) | 20 | n/a |
+| nektar lx61 | (none) | 20 | n/a |
+| nektar lx49 | (none) | 20 | n/a |
+| nektar gxp88 | (none) | 20 | n/a |
+| nektar panorama p4 | (none) | 20 | n/a |
+
+### `/brands/razer/` Razer (primary: razer mic)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| razer microphones | T | 50 | 32 |
+| razer mini mic | C | 90 | 28 |
+| razer kiyo v2 | N | 90 | 28 |
+| razer kiyo v2 x | (none) | 40 | n/a |
+| razer seiren v3 mini usb microphone | (none) | 50 | n/a |
+
+### `/brands/rycote/` Rycote (primary: rycote)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| rycote softie | (none) | 20 | n/a |
+| rycote lyre | (none) | 20 | n/a |
+| rycote shock mount | (none) | 20 | n/a |
+| rycote invision | (none) | 20 | n/a |
+| rycote pistol grip | (none) | 20 | n/a |
+| rycote windshield | (none) | 20 | n/a |
+| rycote australia | (none) | 20 | n/a |
+
+### `/brands/suzuki/` Suzuki (primary: hand held percussion instruments)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| percussion instruments hand held | IC | 70 | n/a |
+| hand percussion instruments | (none) | 40 | n/a |
+| percussion hand bells | (none) | 30 | n/a |
+| music pad | C | 70 | 10 |
+| percussion instruments hand | (none) | 30 | n/a |
+
+### `/brands/synco/` SYNCO (primary: synco intercom)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| synco xtalk | (none) | 20 | n/a |
+| synco headsets | (none) | 20 | n/a |
+| synco xtalk master | (none) | 20 | n/a |
+| synco xtalk xpro | (none) | 20 | n/a |
+| synco xtalk xmax | (none) | 20 | n/a |
+| wireless intercom system | IC | 90 | 6 |
+
+### `/brands/truetone/` Truetone (primary: truetone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| truetone cs6 | T | 90 | 11 |
+| truetone cs7 | (none) | 30 | n/a |
+| truetone 1 spot | (none) | 30 | n/a |
+| truetone 1 spot pro cs12 | C | 70 | 8 |
+| truetone pedal power supply | (none) | 20 | n/a |
+| truetone 1 spot 9v power supply | (none) | 20 | n/a |
+
+### `/brands/vemuram/` Vemuram (primary: vemuram)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vemuram pedals | (none) | 30 | n/a |
+| vemuram jan ray pedal | (none) | 20 | n/a |
+| vemuram budi g | (none) | 20 | n/a |
+| vemuram butter machine | (none) | 20 | n/a |
+| vemuram las lunas | (none) | 40 | n/a |
+| vemuram shanks ii | (none) | 20 | n/a |
+| vemuram rage e | (none) | 20 | n/a |
+
+### `/brands/1010music/` 1010music (primary: 1010music)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| 1010music bluebox | (none) | 20 | n/a |
+| 1010music bitbox | (none) | 20 | n/a |
+| 1010music bitbox micro | (none) | 20 | n/a |
+| 1010music bitbox mk2 | (none) | 20 | n/a |
+| best eurorack sampler | (none) | 20 | n/a |
+
+### `/brands/acer/` Acer (primary: acer gaming laptop)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| acer nitro v | IT | 1,000 | 26 |
+| acer nitro v 15 | IT | 720 | 27 |
+| acer aspire 7 | IC | 880 | 20 |
+| acer gaming laptops | IT | 140 | 27 |
+| acer nitro v gaming laptop | IC | 320 | 29 |
+
+### `/brands/asm/` ASM (primary: hydrasynth)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| asm hydrasynth | (none) | 170 | 19 |
+| asm hydrasynth explorer | IT | 70 | 17 |
+| asm hydrasynth deluxe | (none) | 20 | n/a |
+| asm hydrasynth keyboard | (none) | 20 | n/a |
+| asm hydrasynth module | (none) | 20 | n/a |
+
+### `/brands/atlona/` Atlona (primary: atlona)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| atlona omega | (none) | 20 | n/a |
+| atlona hdmi | (none) | 20 | n/a |
+| atlona matrix switcher | (none) | 20 | n/a |
+| atlona hdbaset | (none) | 20 | n/a |
+| atlona switcher | (none) | 20 | n/a |
+| atlona at hd sc 500 | (none) | 20 | n/a |
+| atlona australia | (none) | 20 | n/a |
+
+### `/brands/bg/` BG (primary: bg franck bichon)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| clarinet cleaning cloth | (none) | 40 | n/a |
+| clarinet cleaning kit | (none) | 30 | n/a |
+| clarinet accessories | (none) | 30 | n/a |
+| clarinet cleaning kit australia | (none) | 30 | n/a |
+| bassoon cleaning swab | (none) | 20 | n/a |
+
+### `/brands/carson-cable-co/` Carson Cable Co (primary: effects pedal power supply)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pedalboard power supplies | (none) | 30 | n/a |
+| wah pedal power supply | (none) | 20 | n/a |
+| distortion pedal power supply | (none) | 20 | n/a |
+| boss distortion pedal power supply | (none) | 20 | n/a |
+| best budget pedalboard power supply | (none) | 20 | n/a |
+
+### `/brands/connex/` Connex (primary: xlr audio cable)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| balanced xlr cable | IC | 50 | 9 |
+| xlr to xlr microphone cable | IT | 210 | 6 |
+| connex cable | (none) | 20 | n/a |
+| unbalanced audio cable | IC | 170 | 17 |
+| balanced vs unbalanced audio cables | IC | 70 | 27 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -6129,31 +6347,32 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Wacom | wacom drawing tablet | IT | 880 | 28 |
 | Brand: YoloLiv | yololiv | N | 110 | 16 |
 | Brand: Aston Microphones | aston microphones | (none) | 30 | n/a |
-| Brand: Bremner | billy bremner guitar | (none) | 20 | n/a |
-| Brand: DR Strings | dr strings bass | (none) | 20 | n/a |
-| Brand: Kremona | guitar kremona | (none) | 20 | n/a |
-| Brand: Maha Powerex | maha powerex battery charger | (none) | 20 | n/a |
-| Brand: Nashua | nashua lee guitar | (none) | 20 | n/a |
-| Brand: Nektar | keyboard nektar | (none) | 20 | n/a |
-| Brand: Razer | razer speakers | IT | 210 | 31 |
-| Brand: Rycote | rycote mic flag | (none) | 20 | n/a |
-| Brand: Suzuki | suzuki | (none) | 33100 | 42 |
-| Brand: SYNCO | siemens synco controller | (none) | 20 | n/a |
-| Brand: Truetone | truetone guitar pedals | (none) | 30 | n/a |
-| Brand: Vemuram | vemuram pedals | (none) | 30 | n/a |
+| Brand: Bremner | trumpet practice mute | (none) | 30 | n/a |
+| Brand: DR Strings | dr strings | NT | 110 | 24 |
+| Brand: Kremona | kremona guitars | (none) | 20 | n/a |
+| Brand: Maha Powerex | maha powerex | (none) | 20 | n/a |
+| Brand: Nashua | nashua gaffer tape | C | 110 | 6 |
+| Brand: Nektar | nektar | N | 210 | 24 |
+| Brand: Razer | razer mic | IN | 260 | 32 |
+| Brand: Rycote | rycote | N | 70 | 15 |
+| Brand: Suzuki | hand held percussion instruments | IC | 70 | 9 |
+| Brand: SYNCO | synco intercom | (none) | 20 | n/a |
+| Brand: Truetone | truetone | IN | 110 | 22 |
+| Brand: Vemuram | vemuram | (none) | 40 | n/a |
 | Brand: 1010music | 1010music | (none) | 20 | n/a |
-| Brand: Acer | acer computer monitor | T | 720 | 24 |
-| Brand: ASM | asm | I | 2400 | 45 |
-| Brand: Atlona | atlona camera | (none) | 20 | n/a |
-| Brand: BG | light blue bg | I | 1000 | 31 |
-| Brand: Carson Cable Co | carson cable co | (none) | 20 | n/a |
-| Brand: Connex | connex cameras | (none) | 30 | n/a |
+| Brand: Acer | acer gaming laptop | IT | 590 | 28 |
+| Brand: ASM | hydrasynth | IT | 260 | 26 |
+| Brand: Atlona | atlona | (none) | 40 | n/a |
+| Brand: BG | bg franck bichon | (none) | 20 | n/a |
+| Brand: Carson Cable Co | effects pedal power supply | C | 320 | 18 |
+| Brand: Connex | xlr audio cable | C | 110 | 11 |
 | Brand: CPK | cpk deluxe stand | (none) | 20 | n/a |
 | Brand: DANELECTRO | danelectro guitars | T | 260 | 25 |
 | Brand: DRUMnBASE | drumnbase | (none) | 10 | n/a |
 | Brand: Gretsch Guitars | gretsch guitars bass | IC | 50 | 16 |
 | Brand: Mogami | mogami cable | C | 140 | 12 |
 | Brand: Neotech | neotech bass strap | (none) | 20 | n/a |
+| Brand: Music Hygiene Company | trumpet cleaning kit | C | 90 | 15 |
 | Brand: V-Gear | v mount battery | IC | 390 | 13 |
 | Brand: One Control | one control bjf | (none) | 20 | n/a |
 | Brand: Pentax | pentax camera | IT | 590 | 28 |
@@ -8272,7 +8491,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 
 | Page | Primary | Intent | Volume | KD |
 |---|---|---|---|---|
-| Product: acer-aspire-7-15-6in-gaming-laptop-with-u7-13620h-16gb-512gb-ssd-rtx3050 | acer aspire 7 15 6 gaming laptop with u7 13620h 16gb 512gb ssd rtx3050 | Name | n/a | n/a |
+| Product: acer-aspire-7-15-6in-gaming-laptop-with-u7-13620h-16gb-512gb-ssd-rtx3050 | acer aspire 7 15 6 gaming laptop with i7 13620h 16gb 512gb ssd rtx3050 | Name | n/a | n/a |
 | Product: acer-nitro-v-15-6in-gaming-laptop-with-i7-13620h-16gb-1tb-ssd-rtx-5050 | acer nitro v 15 6 gaming laptop with i7 13620h 16gb 1tb ssd rtx 5050 | Name | n/a | n/a |
 | Product: acer-nitro-v-15-6in-gaming-laptop-with-i7-240h-16gb-512gb-ssd-rtx-4050 | acer nitro v 15 6 gaming laptop with i7 240h 16gb 512gb ssd rtx 4050 | Name | n/a | n/a |
 | Product: acer-nitro-v-15-6in-gaming-laptop-with-intel-core-5-210h-16gb-512gb-ssd-rtx-4050 | acer nitro v 15 6 gaming laptop with intel core 5 210h 16gb 512gb ssd rtx 4050 | Name | n/a | n/a |

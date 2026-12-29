@@ -256,7 +256,7 @@ Conversion: 1 USD = 1.443 AUD, 1 GBP = 1.907 AUD; overseas prices have local tax
 | Apple MacBook Pro 14" with M5 Pro, 15C CPU/16C GPU, 24GB, 2TB SSD (Space Black) | Laptops & Notebooks | digiDirect AU: AUD 4747; Mwave AU: AUD 4749 | — | $4748.00 | $4510 |
 | Apple MacBook Pro 14" with M5 Pro, 18C CPU/20C GPU, 24GB, 2TB SSD (Space Black) | Laptops & Notebooks | digiDirect AU: AUD 4876; Mwave AU: AUD 5049 | — | $4962.50 | $4714 |
 | Apple MacBook Pro 14" with M5 10C CPU/10C GPU, 24GB, 1TB SSD (Silver) | Laptops & Notebooks | digiDirect AU: AUD 3346; Mwave AU: AUD 3499 | — | $3422.50 | $3251 |
-| Acer Aspire 7 15.6" Gaming Laptop with u7-13620H, 16GB, 512GB SSD, RTX3050 | Laptops & Notebooks | digiDirect AU: AUD 1198; Mwave AU: AUD 1299 | — | $1248.50 | $1186 |
+| Acer Aspire 7 15.6" Gaming Laptop with i7-13620H, 16GB, 512GB SSD, RTX3050 | Laptops & Notebooks | digiDirect AU: AUD 1198; Mwave AU: AUD 1299 | — | $1248.50 | $1186 |
 | Asus ProArt P16 16" 120Hz 4K Copilot+ Laptop RAI 9 HX 370 64GB 2TB RTX5080 W11P | Laptops & Notebooks | digiDirect AU: AUD 7599; Mwave AU: AUD 7599 | — | $7599.00 | $7219 |
 | Dell XPS 13 9350 Laptop with U7-258V, 32GB, 1TB SSD | Laptops & Notebooks | digiDirect AU: AUD 3999; Mwave AU: AUD 3999 | — | $3999.00 | $3799 |
 | Dell Latitude 9440 14" QHD+ Touch Laptop (i7-1365U CPU, 16GB, 512GB SSD) | Laptops & Notebooks | digiDirect AU: AUD 3997; Mwave AU: AUD 3997 | — | $3997.00 | $3797 |
@@ -272,7 +272,7 @@ Conversion: 1 USD = 1.443 AUD, 1 GBP = 1.907 AUD; overseas prices have local tax
 | Apple MacBook Air 15" with M5 Chip, 10C CPU/10C GPU, 16GB, 1TB SSD (Silver) | Laptops & Notebooks | digiDirect AU: AUD 2947; Mwave AU: AUD 2949 | — | $2948.00 | $2800 |
 | Lenovo Flex 5i 14" WUXGA Laptop I5-1235U, 8GB, 256GB | Laptops & Notebooks | digiDirect AU: AUD 970 | — | $970.00 | $921 (single listing) |
 | Asus Vivobook Pro 15.6" OLED R7-5800H/8GB/512GB SSD/RTX3050 4GB Laptop | Laptops & Notebooks | digiDirect AU: AUD 1979 | — | $1979.00 | $1880 (single listing) |
-| Acer Nitro V 16" Gaming Laptop with Intel Core 7-240H, 16GB, 1TB SSD, RTX 5060 | Laptops & Notebooks | digiDirect AU: AUD 2798 | — | $2798.00 | $2658 (single listing) |
+| Acer Nitro V 16" Gaming Laptop with Intel Core 7-240H, 16GB, 1TB SSD, RTX 5060 | Laptops & Notebooks | digiDirect AU: AUD 2798 | — | $2798.00 | $1898 (set by the owner on 2026-12-29, was $2658; web search showed Domayne $1898, Harvey Norman $1998, Bing Lee $2697, shop pages not opened) |
 | Acer Nitro V 15.6" Gaming Laptop with i7-240H, 16GB, 512GB SSD, RTX 4050 | Laptops & Notebooks | digiDirect AU: AUD 1338.17 | — | $1338.17 | $1271 (single listing) |
 | Lenovo Thinkbook 14" WUXGA Laptop I5-1335U, 16GB, 256GB SSD | Laptops & Notebooks | digiDirect AU: AUD 1799 | — | $1799.00 | $1709 (single listing) |
 | Panasonic Toughbook 55 Mk3 14" FHD Laptop with i5-1345U, 16GB, 512GB SSD (4G) | Laptops & Notebooks | digiDirect AU: AUD 5118 | — | $5118.00 | $4862 (single listing) |

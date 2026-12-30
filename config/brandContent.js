@@ -11487,7 +11487,7 @@ export const BRAND_CONTENT = {
         heading: 'What does a straight mute do?',
         paragraphs: [
           'It makes the sound thinner, brighter and quieter. Composers ask for it in band and orchestra parts, often with the words con sordino. A metal one cuts through more than a card or a plastic one. Push it in gently with a small twist, and take it out the same way, so it does not fall.',
-          'The [CSLL3000](/shop/brass-woodwind/conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3000/) is a trumpet straight mute. The maker’s text for the [CSLL3002](/shop/brass-woodwind/conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3002/) describes a trombone mute, so check with us before you order it.',
+          'The [CSLL3000](/shop/brass-woodwind/conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3000/) is a trumpet straight mute. The [CSLL3002](/shop/brass-woodwind/conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3002/) is the larger one for tenor trombone, and it will not fit a trumpet.',
         ],
       },
     ],

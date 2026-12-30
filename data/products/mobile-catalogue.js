@@ -3259,7 +3259,7 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
   },
   {
     "slug": "boya-by-wm8-pro-k2-is-an-upgraded-uhf-dual-channel-wireless-microphone-system",
-    "name": "BOYA BY-WM8 Pro-K2 is an upgraded UHF Dual-Channel Wireless Microphone System",
+    "name": "BOYA BY-WM8 Pro-K2 UHF Dual-Channel Wireless Microphone System",
     "brand": "BOYA",
     "category": "mobile",
     "subcategory": "Mobile Microphones",
@@ -3267,13 +3267,13 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
     "sku": "boya-by-wm8-pro-k2-is-an-upgraded-uhf-dual-channel-wireless-microphone-system",
     "stockShort": "In stock",
     "shortDescription": "Mobile microphone from BOYA. Clearer sound than the built-in mic.",
-    "description": "The BOYA BY-WM8 Pro-K2 is an upgraded UHF Dual-Channel Wireless Microphone System is a mobile microphone from BOYA. Clearer sound than the built-in mic. Connects to supported phones, depending on connector.",
-    "metaTitle": "BOYA BY-WM8 Pro-K2 is an upgraded UHF Dual-Channel…",
-    "metaDescription": "Mobile microphone from BOYA. Clearer sound than the built-in mic. The BOYA BY-WM8 Pro-K2 is an upgraded UHF Dual-Channel Wireless Microphone System is a…",
+    "description": "The BOYA BY-WM8 Pro-K2 UHF Dual-Channel Wireless Microphone System is a wireless microphone kit from BOYA. Clearer sound than the built-in mic. Made for cameras, and for phones with the right adapter cable.",
+    "metaTitle": "BOYA BY-WM8 Pro-K2 UHF Dual-Channel Wireless Mic",
+    "metaDescription": "Mobile microphone from BOYA. Clearer sound than the built-in mic. The BOYA BY-WM8 Pro-K2 UHF Dual-Channel Wireless Microphone System is a…",
     "content": [
       {
-        "h2": "BOYA BY-WM8 Pro-K2 is an upgraded UHF Dual-Channel Wireless Microphone System Overview",
-        "body": "The BOYA BY-WM8 Pro-K2 is an upgraded UHF Dual-Channel Wireless Microphone System is a mobile microphone from BOYA. Clearer sound than the built-in mic. Connects to supported phones, depending on connector."
+        "h2": "BOYA BY-WM8 Pro-K2 UHF Dual-Channel Wireless Microphone System Overview",
+        "body": "The BOYA BY-WM8 Pro-K2 UHF Dual-Channel Wireless Microphone System is a wireless microphone kit from BOYA. Clearer sound than the built-in mic. Made for cameras, and for phones with the right adapter cable."
       },
       {
         "h2": "Key Features",
@@ -3284,7 +3284,7 @@ export const MOBILE_CATALOGUE_PRODUCTS = [
           },
           {
             "h3": "Phone Compatible",
-            "body": "Connects to supported phones, depending on connector."
+            "body": "Made for cameras, and for phones with the right adapter cable."
           },
           {
             "h3": "Compact",

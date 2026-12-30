@@ -31548,7 +31548,7 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
  },
  {
   "slug": "conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3002",
-  "name": "Conn-Selmer Alessi-Vacchiano Trumpet Mute Straight (CSLL3002)",
+  "name": "Conn-Selmer Alessi-Vacchiano Tenor Trombone Straight Mute (CSLL3002)",
   "brand": "Conn-Selmer",
   "category": "brass-woodwind",
   "subcategory": "Mutes",
@@ -31556,14 +31556,14 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "sku": "alessi-vacchiano-trumpet-mute-straight-csll3002",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Mute from Conn-Selmer. Changes the instrument’s sound for different musical styles.",
-  "description": "The Conn-Selmer Alessi-Vacchiano Trumpet Mute Straight (CSLL3002) is a mute from Conn-Selmer. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice.",
-  "metaTitle": "Conn-Selmer Alessi-Vacchiano Trumpet Mute Straight",
-  "metaDescription": "Mute from Conn-Selmer. Changes the instrument’s sound for different musical styles. The Conn-Selmer Alessi-Vacchiano Trumpet Mute Straight (CSLL3002) is a…",
+  "shortDescription": "Tenor trombone straight mute from Conn-Selmer. Changes the instrument’s sound for different musical styles.",
+  "description": "The Conn-Selmer Alessi-Vacchiano Tenor Trombone Straight Mute (CSLL3002) is a straight mute for tenor trombone from Conn-Selmer. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice.",
+  "metaTitle": "Conn-Selmer Alessi-Vacchiano Tenor Trombone Straight Mute",
+  "metaDescription": "Tenor trombone straight mute from Conn-Selmer. Changes the instrument’s sound for different musical styles. The Conn-Selmer Alessi-Vacchiano Tenor Trombone Straight Mute (CSLL3002) is a…",
   "content": [
    {
-    "h2": "Conn-Selmer Alessi-Vacchiano Trumpet Mute Straight Overview",
-    "body": "The Conn-Selmer Alessi-Vacchiano Trumpet Mute Straight (CSLL3002) is a mute from Conn-Selmer. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice."
+    "h2": "Conn-Selmer Alessi-Vacchiano Tenor Trombone Straight Mute Overview",
+    "body": "The Conn-Selmer Alessi-Vacchiano Tenor Trombone Straight Mute (CSLL3002) is a straight mute for tenor trombone from Conn-Selmer. Changes the instrument’s sound for different musical styles. Many mutes also reduce volume for practice."
    },
    {
     "h2": "Key Features",
@@ -31578,13 +31578,13 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Instrument Specific",
-      "body": "Made for the instrument listed in the product name."
+      "body": "Made for tenor trombone. It does not fit a trumpet."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For brass players in jazz, orchestral and band settings."
+    "body": "For trombone players in jazz, orchestral and band settings."
    }
   ],
   "images": [

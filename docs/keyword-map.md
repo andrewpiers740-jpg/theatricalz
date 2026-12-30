@@ -7012,7 +7012,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: audio-technica-atr3700-monaural-omnidirectional-lavalier-microphone | audio technica atr3700 monaural omnidirectional lavalier microphone | Name | n/a | n/a |
 | Product: benro-bk70-mini-tripod-and-selfie-stick-with-bluetooth-remote | benro bk70 mini tripod and selfie stick | Informational (US) | 480 | 10 |
 | Product: boya-by-m2-lavalier-microphone-for-ios-devices | boya by m2 lavalier microphone | Fallback | 20 | n/a |
-| Product: boya-by-wm8-pro-k2-is-an-upgraded-uhf-dual-channel-wireless-microphone-system | boya by wm8 pro k2 is an upgraded uhf dual channel wireless microphone system | Name | n/a | n/a |
+| Product: boya-by-wm8-pro-k2-is-an-upgraded-uhf-dual-channel-wireless-microphone-system | boya by wm8 pro k2 uhf dual channel wireless microphone system | Name | n/a | n/a |
 | Product: boya-by-xm6-s2-ultra-compact-2-4ghz-dual-channel-wireless-microphone-1xrx-and-2x | boya by xm6 s2 ultra compact 2 4ghz dual channel wireless microphone 1xrx and 2xtx | Name | n/a | n/a |
 | Product: deity-microphones-asm2-pro-adjustable-shockmount-kit | deity microphones asm2 pro adjustable shockmount kit | Name | n/a | n/a |
 | Product: deity-v-mic-d4-mini-for-camera-or-phone-with-aux | deity microphones v-mic d4 mini | Fallback (US) | 20 | n/a |
@@ -7209,7 +7209,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 
 | Page | Primary | Intent | Volume | KD |
 |---|---|---|---|---|
-| Product: anton-bauer-dionic-xt-90wh-v-mount-battery | anton bauer dionic xt 90wh v mount battery | Name | n/a | n/a |
+| Product: anton-bauer-dionic-xt-90wh-v-mount-battery | anton bauer dionic xt 90 v mount battery | Name | n/a | n/a |
 | Product: anton-bauer-dionic-xt90-gold-mount-battery | anton bauer dionic xt90 gold mount battery | Name | n/a | n/a |
 | Product: anton-bauer-micro-v-mount-battery-slide-pro-for-sony-fx6 | anton bauer micro v mount battery slide pro for sony fx6 | Name | n/a | n/a |
 | Product: anton-bauer-titon-sl-150-143wh-gold-mount-battery | anton bauer titon sl 150 143wh gold mount battery | Name | n/a | n/a |
@@ -9132,7 +9132,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: calibrite-display-pro-hl | calibrite display pro hl | Informational | 110 | 13 |
 | Product: canon-cn-e-18-80mm-t4-4-compact-servo-cinema-zoom-lens-ef-mount | canon cn e 18 80mm t4 4 compact servo | Fallback (US) | 20 | n/a |
 | Product: datacolor-spyder-checkr-photo | datacolor spyder checkr photo | Fallback | 20 | n/a |
-| Product: datacolor-spyder-essential-free-chekr-photo | datacolor spyder essential free chekr photo | Name | n/a | n/a |
+| Product: datacolor-spyder-essential-free-chekr-photo | datacolor spyder essential free checkr photo | Name | n/a | n/a |
 | Product: datacolor-spyder-print-studio | datacolor spyder print studio | Fallback | 20 | n/a |
 | Product: dell-e2225h-21-5in-fhd-va-monitor | dell e2225h 21 5 fhd va monitor | Name | n/a | n/a |
 | Product: dell-e2424hs-24in-fhd-va-monitor | dell 24 monitor e2424hs | Fallback (US) | 20 | n/a |
@@ -12839,7 +12839,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: buffet-r13-bb-pro-african-blackwood-professional-clarinet-bc1131-2-0 | buffet r13 bb pro african blackwood professional clarinet bc1131 2 0 | Name | n/a | n/a |
 | Product: buffet-rc-professional-b-flat-clarinet-bc1114-2-0 | buffet rc professional b flat clarinet bc1114 2 0 | Name | n/a | n/a |
 | Product: conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3000 | conn selmer alessi vacchiano trumpet mute straight csll3000 | Name | n/a | n/a |
-| Product: conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3002 | conn selmer alessi vacchiano trumpet mute straight csll3002 | Name | n/a | n/a |
+| Product: conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3002 | conn selmer alessi vacchiano tenor trombone straight mute csll3002 | Name | n/a | n/a |
 | Product: conn-selmer-conn-bore-oil-cbo4105 | conn selmer conn bore oil cbo4105 | Name | n/a | n/a |
 | Product: conn-selmer-conn-step-up-model-52h-tenor-trombone | conn selmer conn step up model 52h tenor trombone | Name | n/a | n/a |
 | Product: denis-wick-01-dw5883-1-tenor-horn-mouthpiece-19mm-cup-silver | denis wick 01 dw5883 1 tenor horn mouthpiece 19mm cup silver | Name | n/a | n/a |

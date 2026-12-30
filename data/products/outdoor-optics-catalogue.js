@@ -7997,7 +7997,7 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
   },
   {
     "slug": "anton-bauer-dionic-xt-90wh-v-mount-battery",
-    "name": "Anton Bauer Dionic XT 90Wh V-Mount Battery",
+    "name": "Anton Bauer Dionic XT 90 V-Mount Battery",
     "brand": "Anton Bauer",
     "category": "outdoor-optics",
     "subcategory": "Outdoor Power",
@@ -8005,13 +8005,13 @@ export const OUTDOOR_OPTICS_CATALOGUE_PRODUCTS = [
     "sku": "anton-bauer-dionic-xt-90wh-v-mount-battery",
     "stockShort": "In stock",
     "shortDescription": "Camera battery from Anton Bauer. Powers cameras and accessories for longer.",
-    "description": "The Anton Bauer Dionic XT 90Wh V-Mount Battery is a camera battery from Anton Bauer. Powers cameras and accessories for longer. Standard battery mounts.",
-    "metaTitle": "Anton Bauer Dionic XT 90Wh V-Mount Battery",
-    "metaDescription": "Camera battery from Anton Bauer. Powers cameras and accessories for longer. The Anton Bauer Dionic XT 90Wh V-Mount Battery is a camera battery from Anton…",
+    "description": "The Anton Bauer Dionic XT 90 V-Mount Battery is a camera battery from Anton Bauer. Powers cameras and accessories for longer. Standard battery mounts.",
+    "metaTitle": "Anton Bauer Dionic XT 90 V-Mount Battery",
+    "metaDescription": "Camera battery from Anton Bauer. Powers cameras and accessories for longer. The Anton Bauer Dionic XT 90 V-Mount Battery is a camera battery from Anton…",
     "content": [
       {
-        "h2": "Anton Bauer Dionic XT 90Wh V-Mount Battery Overview",
-        "body": "The Anton Bauer Dionic XT 90Wh V-Mount Battery is a camera battery from Anton Bauer. Powers cameras and accessories for longer. Standard battery mounts."
+        "h2": "Anton Bauer Dionic XT 90 V-Mount Battery Overview",
+        "body": "The Anton Bauer Dionic XT 90 V-Mount Battery is a camera battery from Anton Bauer. Powers cameras and accessories for longer. Standard battery mounts."
       },
       {
         "h2": "Key Features",

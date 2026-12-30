@@ -7422,7 +7422,7 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
   },
   {
     "slug": "datacolor-spyder-essential-free-chekr-photo",
-    "name": "Datacolor Spyder Essential + Free Chekr Photo",
+    "name": "Datacolor Spyder Essential + Free Checkr Photo",
     "brand": "Datacolor",
     "category": "computers",
     "subcategory": "Monitors & Calibration",
@@ -7431,11 +7431,11 @@ export const COMPUTERS_CATALOGUE_PRODUCTS = [
     "stockShort": "In stock",
     "shortDescription": "Colour calibration tool from Datacolor. Calibrate displays or cameras to a reference.",
     "description": "The Datacolor Spyder Essential Colorimeter is a colour calibration tool from Datacolor. Calibrate displays or cameras to a reference. Match colour across devices.",
-    "metaTitle": "Datacolor Spyder Essential + Free Chekr Photo",
+    "metaTitle": "Datacolor Spyder Essential + Free Checkr Photo",
     "metaDescription": "Colour calibration tool from Datacolor. Calibrate displays or cameras to a reference. The Datacolor Spyder Essential Colorimeter is a colour calibration…",
     "content": [
       {
-        "h2": "Datacolor Spyder Essential + Free Chekr Photo Overview",
+        "h2": "Datacolor Spyder Essential + Free Checkr Photo Overview",
         "body": "The Datacolor Spyder Essential Colorimeter is a colour calibration tool from Datacolor. Calibrate displays or cameras to a reference. Match colour across devices."
       },
       {

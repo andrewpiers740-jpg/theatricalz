@@ -6242,6 +6242,225 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | gopro action camera | C | 210 | 11 |
 | gopro in australia | C | 320 | 27 |
 
+## Brand page secondary keywords, batch 18 (Semrush Australia, approved 2026-12-30)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Jackson | jackson guitars guitar | jackson electric guitar |
+| Matthews | matthews | c stand |
+| MUTEC | mutec mc-3+ usb | plastic trumpet mouthpiece |
+| Primacoustic | primacoustic bass trap | primacoustic |
+| Rosco | rosco audio | rosco lens cleaner |
+| S by Solar | s by solar guitars | s by solar |
+| Singular Sound (Beatbuddy) | (none) | drum machine pedal |
+| SX | sx guitars | guitar pedal boards |
+| Teisco | guitar teisco | teisco pedals |
+| Trace Elliot | trace elliot acoustic amp | trace elliot |
+| Apricorn | apricorn encrypted usb | apricorn aegis secure key usb |
+| BOYA | boya wireless microphone | boya microphone |
+| Conn-Selmer | (none) | conn selmer |
+| Conner | conner | piano bench |
+| Datacolor | datacolor light meter | datacolor spyder |
+
+### `/brands/jackson/` Jackson (primary: jackson electric guitar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| jackson js series | C | 70 | 15 |
+| jackson js 11 | (none) | 40 | n/a |
+| jackson js dinky | (none) | 20 | n/a |
+| jackson js guitars | (none) | 20 | n/a |
+| jackson js dinky arch top | (none) | 20 | n/a |
+
+### `/brands/matthews/` Matthews (primary: c stand)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| c stands | IC | 320 | 10 |
+| matthews slider stand | (none) | 20 | n/a |
+| light stands | C | 320 | 10 |
+| led light stand | C | 320 | 13 |
+| monitor stand for multiple monitors | IT | 1,900 | 19 |
+
+### `/brands/mutec/` MUTEC (primary: plastic trumpet mouthpiece)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| trumpet mouthpiece for beginners | (none) | 20 | n/a |
+| 3c trumpet mouthpiece | (none) | 20 | n/a |
+| 5c trumpet mouthpiece | (none) | 20 | n/a |
+| 7c trumpet mouthpiece | (none) | 20 | n/a |
+| 6.5 al trombone mouthpiece | (none) | 20 | n/a |
+
+### `/brands/optoma/` Optoma (primary: optoma projector)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| optoma projectors | T | 70 | 10 |
+| optoma short throw projector | C | 90 | 14 |
+| optoma laser projector | (none) | 20 | n/a |
+| optoma full hd projector | (none) | 20 | n/a |
+| optoma australia | (none) | 20 | n/a |
+
+### `/brands/primacoustic/` Primacoustic (primary: primacoustic)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| primacoustic london 8 | (none) | 20 | n/a |
+| primacoustic london 10 | (none) | 20 | n/a |
+| primacoustic london 12 room kit | (none) | 20 | n/a |
+| primacoustic broadway panels | (none) | 20 | n/a |
+| acoustic treatment panels | C | 210 | 28 |
+| primacoustic australia | (none) | 20 | n/a |
+
+### `/brands/rosco/` Rosco (primary: rosco lens cleaner)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| rosco lens tissue | (none) | 20 | n/a |
+| rosco chroma key paint | (none) | 20 | n/a |
+| rosco chroma key green paint | (none) | 20 | n/a |
+| rosco chroma key | (none) | 20 | n/a |
+| rosco lens cleaning tissues | (none) | 20 | n/a |
+
+### `/brands/s-by-solar/` S by Solar (primary: s by solar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| s by solar guitars | (none) | 20 | n/a |
+| s by solar 7 string | (none) | 20 | n/a |
+| 7 string electric guitar | C | 90 | 15 |
+| solar 7 string guitar | (none) | 20 | n/a |
+| s by solar australia | (none) | 20 | n/a |
+
+### `/brands/singular-sound-beatbuddy/` Singular Sound (Beatbuddy) (primary: drum machine pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| drum machine pedal for guitar | (none) | 20 | n/a |
+| singular sound beatbuddy | (none) | 20 | n/a |
+| singular sound beatbuddy mini 2 | (none) | 20 | n/a |
+| beatbuddy drum pedal | (none) | 20 | n/a |
+| aeros looper | (none) | 30 | n/a |
+| aeros looper gold | (none) | 20 | n/a |
+| aeros looper pedal | (none) | 20 | n/a |
+
+### `/brands/sx/` SX (primary: guitar pedal boards)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pedal boards | C | 210 | 9 |
+| mini pedalboard | (none) | 30 | n/a |
+| pedal board small | C | 90 | 6 |
+| guitar pedalboard | C | 210 | 16 |
+| pedalboards | C | 140 | 23 |
+| pedalboard and case | C | 90 | 9 |
+
+### `/brands/teisco/` Teisco (primary: teisco pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| teisco overdrive | (none) | 20 | n/a |
+| teisco fuzz | (none) | 20 | n/a |
+| teisco delay | (none) | 20 | n/a |
+| teisco distortion | (none) | 20 | n/a |
+| teisco boost | (none) | 20 | n/a |
+| teisco guitar pedals | (none) | 20 | n/a |
+| teisco octave fuzz | (none) | 20 | n/a |
+
+### `/brands/thomastik/` Thomastik (primary: thomastik strings)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| thomastik plectrum | (none) | 20 | n/a |
+| thomastik plectrum strings | (none) | 20 | n/a |
+| thomastik acoustic guitar strings | (none) | 20 | n/a |
+| 12 string acoustic guitar strings | C | 210 | 9 |
+| thomastik guitar strings | (none) | 20 | n/a |
+| thomastik ac111 | (none) | 20 | n/a |
+| thomastik ac110 | (none) | 20 | n/a |
+| thomastik ac112 | (none) | 20 | n/a |
+
+### `/brands/trace-elliot/` Trace Elliot (primary: trace elliot)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| trace elliot bass amp | (none) | 20 | n/a |
+| trace elliot elf combo | (none) | 20 | n/a |
+| trace elliot elf head | (none) | 20 | n/a |
+| trace elliot elf cabinet | (none) | 20 | n/a |
+| trace elliot elf 1x10 combo | (none) | 20 | n/a |
+| trace elliot australia | (none) | 20 | n/a |
+
+### `/brands/ambertec/` Ambertec (primary: ambertec cables)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| xlr to xlr microphone cable | IT | 210 | 6 |
+| balanced xlr cable | IC | 50 | 9 |
+| neutrik xlr cable | C | 70 | 12 |
+| ambertec | (none) | 20 | n/a |
+| neutrik microphone cable | (none) | 20 | n/a |
+
+### `/brands/anton-bauer/` Anton Bauer (primary: anton bauer battery)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| anton bauer gold mount battery | (none) | 20 | n/a |
+| anton bauer v mount battery | (none) | 20 | n/a |
+| anton bauer dionic | (none) | 20 | n/a |
+| anton bauer titon | (none) | 20 | n/a |
+| anton bauer titon 150 | (none) | 20 | n/a |
+| anton bauer v mount | (none) | 20 | n/a |
+
+### `/brands/apricorn/` Apricorn (primary: apricorn aegis secure key usb)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| apricorn aegis secure key | (none) | 20 | n/a |
+| apricorn encrypted usb | (none) | 20 | n/a |
+| apricorn flash drive | (none) | 20 | n/a |
+| apricorn usb drive | (none) | 20 | n/a |
+| apricorn secure key | (none) | 20 | n/a |
+
+### `/brands/boya/` BOYA (primary: boya microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| boya mic | NC | 320 | 24 |
+| boya wireless microphone | IT | 110 | 17 |
+| boya wireless mic | C | 110 | 21 |
+| boya by m2 | (none) | 20 | n/a |
+| boya by xm6 | (none) | 20 | n/a |
+| boya by wm8 pro | (none) | 20 | n/a |
+| boya lapel mic | (none) | 20 | n/a |
+
+### `/brands/chiayo/` Chiayo (primary: chiayo microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| chiayo | (none) | 30 | n/a |
+| chiayo wireless microphone | (none) | 20 | n/a |
+| chiayo portable pa system | (none) | 20 | n/a |
+| chiayo coach 400 | (none) | 20 | n/a |
+| chiayo focus 505 | (none) | 20 | n/a |
+| portable pa with wireless microphone | IC | 110 | 7 |
+| chiayo australia | (none) | 20 | n/a |
+
+### `/brands/conn-selmer/` Conn-Selmer (primary: conn selmer)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| conn selmer company | (none) | 30 | n/a |
+| conn-selmer inc | (none) | 20 | n/a |
+| trumpet straight mute | IC | 70 | 7 |
+| conn selmer trumpet | (none) | 20 | n/a |
+| prelude by conn selmer | (none) | 20 | n/a |
+
+### `/brands/conner/` Conner (primary: piano bench)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| piano chair | C | 320 | 10 |
+| piano seat | IT | 170 | 7 |
+| piano stool and stand | IC | 90 | 7 |
+| keyboard stool | IT | 140 | 11 |
+| stool for piano | C | 110 | 7 |
+
+### `/brands/datacolor/` Datacolor (primary: datacolor spyder)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| spyder datacolor | (none) | 30 | n/a |
+| datacolor | NT | 90 | 15 |
+| datacolor spyder essential | (none) | 20 | n/a |
+| datacolor monitor calibration | (none) | 20 | n/a |
+| datacolor color checker | (none) | 20 | n/a |
+| datacolor australia | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -6591,6 +6810,8 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Gretsch Guitars | gretsch guitars | NC | 1300 | 19 |
 | Brand: Mogami | mogami cable | C | 140 | 12 |
 | Brand: Neotech | neotech sax strap | (none) | 20 | n/a |
+| Brand: Conn-Selmer | conn selmer | (none) | 30 | n/a |
+| Brand: Singular Sound (Beatbuddy) | drum machine pedal | IT | 50 | 9 |
 | Brand: Little Lightning Devices | fuzz guitar pedal | C | 50 | 8 |
 | Brand: Music Hygiene Company | trumpet cleaning kit | C | 90 | 15 |
 | Brand: V-Gear | v mount battery | IC | 390 | 13 |
@@ -6608,24 +6829,24 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: FireFly | flexible tripod | IC | 110 | 28 |
 | Brand: Fishman | fishman loudbox | T | 90 | 9 |
 | Brand: GoPro | gopro cameras | C | 390 | 27 |
-| Brand: Jackson | jackson guitars guitar | C | 1900 | 30 |
-| Brand: Matthews | matthews | I | 1000 | 34 |
-| Brand: MUTEC | mutec mc-3+ usb | (none) | 20 | n/a |
+| Brand: Jackson | jackson electric guitar | C | 170 | 14 |
+| Brand: Matthews | c stand | IC | 720 | 10 |
+| Brand: MUTEC | plastic trumpet mouthpiece | (none) | 20 | n/a |
 | Brand: Optoma | optoma projector | IT | 390 | 31 |
-| Brand: Primacoustic | primacoustic bass trap | (none) | 30 | n/a |
-| Brand: Rosco | rosco audio | (none) | 30 | n/a |
-| Brand: S by Solar | s by solar guitars | (none) | 20 | n/a |
-| Brand: SX | sx guitars | C | 480 | 9 |
-| Brand: Teisco | guitar teisco | IC | 110 | 12 |
+| Brand: Primacoustic | primacoustic | NC | 90 | 21 |
+| Brand: Rosco | rosco lens cleaner | (none) | 20 | n/a |
+| Brand: S by Solar | s by solar | N | 70 | 14 |
+| Brand: SX | guitar pedal boards | C | 320 | 10 |
+| Brand: Teisco | teisco pedals | (none) | 20 | n/a |
 | Brand: Thomastik | thomastik strings | (none) | 40 | n/a |
-| Brand: Trace Elliot | trace elliot acoustic amp | (none) | 20 | n/a |
+| Brand: Trace Elliot | trace elliot | IT | 70 | 13 |
 | Brand: Ambertec | ambertec cables | (none) | 40 | n/a |
 | Brand: Anton Bauer | anton bauer battery | (none) | 20 | n/a |
-| Brand: Apricorn | apricorn encrypted usb | (none) | 20 | n/a |
-| Brand: BOYA | boya wireless microphone | IT | 110 | 17 |
+| Brand: Apricorn | apricorn aegis secure key usb | (none) | 40 | n/a |
+| Brand: BOYA | boya microphone | C | 480 | 16 |
 | Brand: Chiayo | chiayo microphone | (none) | 20 | n/a |
-| Brand: Conner | conner | N | 5400 | 49 |
-| Brand: Datacolor | datacolor light meter | (none) | 20 | n/a |
+| Brand: Conner | piano bench | IC | 390 | 10 |
+| Brand: Datacolor | datacolor spyder | IT | 110 | 22 |
 | Brand: Decimator | decimator | NC | 320 | 17 |
 | Brand: Deity | deity deftrap pedals | IC | 70 | 6 |
 | Brand: Desview | desview monitor | (none) | 20 | n/a |

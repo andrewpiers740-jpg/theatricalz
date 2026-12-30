@@ -10850,4 +10850,724 @@ export const BRAND_CONTENT = {
       { q: 'Do your GoPro cameras have a local warranty?', a: 'Yes. We sell GoPro in Australia with local warranty cover. Prices are in AUD and include GST, and [returns are explained here](/returns/).' },
     ],
   },
+
+  jackson: {
+    title: 'Jackson Electric Guitar Range: JS Dinky',
+    description: 'Choose a Jackson electric guitar from the JS Series: the JS11 Dinky in four colours and the JS22 arch top. AUD inc. GST, genuine Australian stock.',
+    h1: 'Jackson Electric Guitar Range',
+    intro: 'A Jackson electric guitar is built for fast playing and heavy tones. We stock the JS Series Dinky, the entry point to the brand, in five finishes.',
+    sections: [
+      {
+        heading: 'Which Jackson electric guitar is best for a beginner?',
+        paragraphs: [
+          'The JS11 Dinky is the easiest place to start. It has a light poplar body, a maple neck with graphite bars inside to keep it stable, and 22 jumbo frets. The fingerboard is fairly flat, with a 12 inch radius, so chords sit well and string bends do not choke out.',
+          'The Jackson JS 11 comes in [metallic blue](/shop/guitars-basses/jackson-js-series-dinky-js11-amaranth-fingerboard-metallic-blue/), [metallic red](/shop/guitars-basses/jackson-js-series-dinky-js11-amaranth-fingerboard-metallic-red/), [gloss black](/shop/guitars-basses/jackson-js-series-dinky-js11-amaranth-fingerboard-gloss-black/) and [snow white](/shop/guitars-basses/jackson-js-series-dinky-js11-amaranth-fingerboard-snow-white/).',
+        ],
+      },
+      {
+        heading: 'What does the JS22 arch top add?',
+        paragraphs: [
+          'The JS22 has a curved top, which feels softer under your picking arm than a flat body. Its fingerboard also changes shape along the neck. It is rounder near the nut for chords, at 12 inches, and flatter near the body for solos, at 16 inches. The neck has graphite inside as well.',
+          'See the [JS22 DKA in satin black](/shop/guitars-basses/jackson-js-series-dinky-arch-top-js22-dka-amaranth-fingerboard-satin-black/). The Jackson JS Dinky arch top costs a little more than the JS11.',
+        ],
+      },
+      {
+        heading: 'What else do you need to get started?',
+        paragraphs: [
+          'You need an amplifier, a cable, a few picks and a tuner. A small practice amp is plenty at home, and one with a headphone socket keeps the peace. Choose an amp with a high gain channel if you want metal sounds, since that is where these guitars shine. Add a strap and a stand later.',
+          'All five of our Jackson JS guitars use a bolt-on neck. That keeps the price down and makes repairs simpler for a guitar tech.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Jackson electric guitar only for metal?', a: 'No. The fast neck suits rock, blues and pop too. Turn the gain down on your amp and use the neck pickup for a softer sound.' },
+      { q: 'What is the Jackson JS Series?', a: 'The Jackson JS Series is the brand’s most affordable line. It keeps the shapes and the quick necks of the dearer models with simpler parts.' },
+      { q: 'Does the JS11 have a tremolo?', a: 'Yes. The Jackson JS Dinky model JS11 has a fulcrum tremolo bridge in black. You can use it for light vibrato.' },
+      { q: 'How long does delivery take?', a: 'We send orders from our Melbourne warehouse. See our [shipping page](/shipping/) for times and costs in your state.' },
+    ],
+  },
+
+  matthews: {
+    title: 'Matthews C Stand, Slider & Monitor Stands',
+    description: 'Shop a Matthews C stand with grip head and arm in 20 or 40 inch, plus slider, monitor and steel light stands. AUD inc. GST, Australian stock.',
+    h1: 'Matthews C Stand and Grip Support Range',
+    intro: 'A C stand holds lights, flags and reflectors where a normal tripod cannot. Matthews makes them for film sets, along with stands for sliders and monitors.',
+    sections: [
+      {
+        heading: 'What is a C stand used for?',
+        paragraphs: [
+          'It holds things in awkward places. The legs sit at different heights, so you can slide it between furniture or nest several side by side. A grip head and arm clamp to the top. With those you can hang a flag, hold a reflector over a subject, or reach a small light across a set.',
+          'C stands like the [40 inch model with a sliding leg](/shop/lighting-studio/matthews-40in-c-stand-with-sliding-leg-grip-head-and-arm-black-10-5/) also cope with stairs and sloping ground, because one leg moves up the column.',
+        ],
+      },
+      {
+        heading: 'Should you choose the 20 or the 40 inch size?',
+        paragraphs: [
+          'Pick the 40 inch for most lighting work, as it reaches over people and set pieces. Pick the 20 inch when the light must stay low, such as on a table top or behind a sofa. It also packs shorter, which helps in a small car. Many crews carry some of each.',
+          'The [20 inch C+Stand](/shop/lighting-studio/matthews-20in-c-stand-with-spring-loaded-turtle-base-grip-head-and-arm-black/) goes from about 83 to 146 cm. Its turtle base comes off and works as a floor stand on its own.',
+        ],
+      },
+      {
+        heading: 'Which stand suits a slider or a monitor?',
+        paragraphs: [
+          'Use a stand made for the job. A slider moves weight from side to side, so it needs a wide base and a low working height. A monitor needs wheels, so the screen can follow the camera around the set. General light stands are too narrow for either of these tasks when they are loaded.',
+          'The [Matthews slider stand](/shop/lighting-studio/matthews-the-slider-stand-3-8/) is the low, wide choice. The [Monitor Stand II](/shop/audio-visual/matthews-monitor-stand-ii-6-25/) rolls, and the [Maxi Kit Steel Stand](/shop/lighting-studio/matthews-maxi-kit-steel-stand-9-5/) works well as an LED light stand in a travel kit.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do you keep a C stand from tipping?', a: 'Put the tallest leg under the load, and hang a sandbag on it so the bag stays off the floor. Tighten the knuckle so the weight pulls it tighter.' },
+      { q: 'Do these C stands include the grip head and arm?', a: 'Yes, both sizes on this page come with a grip head and an arm.' },
+      { q: 'Is this a monitor stand for multiple monitors?', a: 'It is a rolling set stand, not a desk mount. If you need to carry more than one screen, [ask our team](/contact/) about the mounts and the weight first.' },
+      { q: 'Can I use them outdoors?', a: 'You can, with sandbags on every stand. Take large flags and softboxes down when the wind picks up.' },
+    ],
+  },
+
+  mutec: {
+    title: 'Mutec Plastic Trumpet Mouthpiece Range',
+    description: 'Pick a Mutec plastic trumpet mouthpiece in 3C, 5C or 7C, or a 6.5AL for trombone. Light, low cost and good for students. AUD inc. GST.',
+    h1: 'Mutec Plastic Trumpet Mouthpiece Range',
+    intro: 'A plastic trumpet mouthpiece is light, warm on the lips and cheap to replace. Mutec makes them in the common student sizes, plus one for trombone.',
+    sections: [
+      {
+        heading: 'Is a plastic trumpet mouthpiece any good?',
+        paragraphs: [
+          'Yes, for learning, marching and cold mornings. The plastic does not feel icy the way metal does, and it will not dent if it lands on a hard floor. The sound is a little softer than brass, so many players keep a metal one for concerts and use the plastic one for practice.',
+          'Mutec moulds these from a polymer, so each piece in a size comes out the same. That helps a school that buys several.',
+        ],
+      },
+      {
+        heading: 'Which size should a student choose?',
+        paragraphs: [
+          'Most teachers start students on a 7C, because it is a middle size that is easy to control. A 5C is a little wider, and a 3C is wider again, which gives a fuller sound but asks more of your lips. If a teacher has named a size, follow that advice first.',
+          'We have the [7C trumpet mouthpiece](/shop/brass-woodwind/mutec-polymer-trumpet-mouthpiece-7c-black-mtc7cbl/), the [5C trumpet mouthpiece](/shop/brass-woodwind/mutec-polymer-trumpet-mouthpiece-5c-black-mtc5cbl/) and the 3C trumpet mouthpiece in [black](/shop/brass-woodwind/mutec-polymer-trumpet-mouthpiece-3c-black-mtc3cbl/) or [clear](/shop/brass-woodwind/mutec-polymer-trumpet-mouthpiece-3c-clear-mtc3ccl/).',
+        ],
+      },
+      {
+        heading: 'Will the trombone one fit your instrument?',
+        paragraphs: [
+          'It has a large shank, so it fits trombones with a large receiver. Many student trombones take a small shank instead, and the two do not swap. Look at the end of your current mouthpiece, or measure it. A small shank is close to 11 mm wide at the tip, and a large one is wider.',
+          'The [6.5 AL trombone mouthpiece](/shop/brass-woodwind/mutec-polymer-trombone-mouthpiece-6-5al-large-shank-black-mtcls6halbl/) is a popular size for players who are moving up from a first instrument.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is this a good trumpet mouthpiece for beginners?', a: 'Yes. The brand describes them as a starting point for new players. The low price also helps if a child might lose one.' },
+      { q: 'How do I clean a plastic trumpet mouthpiece?', a: 'Use lukewarm water, mild soap and a mouthpiece brush. Skip boiling water, as heat can warp plastic.' },
+      { q: 'Will it fit a cornet?', a: 'No. A cornet has a smaller shank. A trumpet mouthpiece, plastic or metal, will not seat properly in one.' },
+      { q: 'Can I return a mouthpiece?', a: 'Hygiene matters with these items, so please read our [returns page](/returns/) before you order.' },
+    ],
+  },
+
+  optoma: {
+    title: 'Optoma Projector Range: Laser Models',
+    description: 'Compare each Optoma projector we stock: ZH421 and ZH521 Full HD lasers, the ZU500USTe ultra short throw and ZU1100. AUD inc. GST.',
+    h1: 'Optoma Projector Range for Work and Venues',
+    intro: 'Every Optoma projector on this page uses a laser light source, so there is no lamp to change. The range runs from meeting rooms to large venues.',
+    sections: [
+      {
+        heading: 'Which Optoma projector suits a meeting room?',
+        paragraphs: [
+          'Look at brightness first. For a small or medium room with the lights on, 4,600 lumens is a good level. For a larger room or one with big windows, go for 5,500 lumens. Both of our compact models are Full HD, which is sharp enough for slides, video and most shared screens.',
+          'The [ZH421](/shop/audio-visual/optoma-zh421-compact-4-600-lumen-full-hd-laser-business-projector/) is the smaller Optoma full HD projector. The [ZH521](/shop/audio-visual/optoma-zh521-compact-5-500-lumen-full-hd-laser-business-projector/) is the brighter one, for lecture rooms and churches.',
+        ],
+      },
+      {
+        heading: 'When should you pick an ultra short throw model?',
+        paragraphs: [
+          'Pick one when people stand near the screen. The projector sits very close to the wall, so a teacher or presenter does not block the picture or look into the beam. It also saves running cables across the ceiling. You do need a flat screen or wall, because small bumps show up at that angle.',
+          'The [ZU500USTe](/shop/audio-visual/optoma-zu500uste-5000-lumen-ultra-short-throw-laser-projector/) is a 5,000 lumen unit for classrooms and shops. It goes further than a standard Optoma short throw projector.',
+        ],
+      },
+      {
+        heading: 'What do large venues need?',
+        paragraphs: [
+          'Big rooms need more light and a choice of lenses. The projector often hangs far from the screen, so a long throw lens lets it fill the picture from the back of the hall. Measure the distance and the screen width before you buy, then divide the first by the second to get the throw ratio.',
+          'The [ZU1100](/shop/audio-visual/optoma-zu1100-dlp-laser-projector/) is the large venue Optoma laser projector here. The [BX-CTA22 lens](/shop/audio-visual/optoma-technology-bx-cta22-2-0-4-0-1-motorized-long-throw-zoom-lens-for-select-optoma-projectors/) covers a 2.0 to 4.0:1 ratio on select models, so ask us to confirm the match.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a laser Optoma projector need new lamps?', a: 'No. The laser light source has no lamp to swap, which cuts upkeep. You should still keep the air vents clear of dust.' },
+      { q: 'Are these for home theatre?', a: 'They are built for work, schools and venues. Other Optoma projectors are aimed at home cinema, so tell us about your room if that is the goal.' },
+      { q: 'Is this Optoma Australia stock?', a: 'Yes. It is genuine Australian stock with the local manufacturer’s warranty.' },
+      { q: 'Can you help with the lens choice?', a: 'Yes. [Send us](/contact/) your screen width and the distance to the projector, and we will check the throw for you.' },
+    ],
+  },
+
+  primacoustic: {
+    title: 'Primacoustic London Room Kits',
+    description: 'Shop Primacoustic London 8, London 10 and London 12 room kits with fabric wrapped panels and mounting hardware. AUD inc. GST, Australian stock.',
+    h1: 'Primacoustic London Room Treatment Kits',
+    intro: 'Primacoustic London kits put the right mix of wall panels in one box. You choose by room size, then follow the instructions to hang them.',
+    sections: [
+      {
+        heading: 'Which Primacoustic kit fits your room?',
+        paragraphs: [
+          'Go by floor area. The London 8 is for rooms up to about 9 square metres, such as a bedroom studio. The London 10 covers up to about 12 square metres. The London 12 covers up to about 15 square metres and adds bass traps, so it suits a control room or a home theatre.',
+          'See the [Primacoustic London 10](/shop/music-audio/primacoustic-london-10-room-treatment-kit-beige/) and the [Primacoustic London 12 room kit](/shop/music-audio/primacoustic-london-12-room-treatment-kit-beige/), both in beige.',
+        ],
+      },
+      {
+        heading: 'What do acoustic treatment panels fix?',
+        paragraphs: [
+          'They soak up sound that bounces off hard walls. That removes flutter echo, the quick ringing you hear when you clap in an empty room. It also tames the first reflections beside your speakers, so you hear the mix and not the room. Panels do not stop sound from reaching the neighbours, which is a different job.',
+          'Primacoustic Broadway panels are dense fibreglass, at 96 kg per cubic metre, wrapped in fabric. They take in much more low sound than thin foam does.',
+        ],
+      },
+      {
+        heading: 'Where should you put the panels first?',
+        paragraphs: [
+          'Start with the side walls. Sit where you listen, and have a friend slide a mirror along the wall until you can see a speaker in it. That spot gets a panel. Do the same on the other side, then treat the wall behind your speakers. Put bass traps in the corners last.',
+          'The Primacoustic London 8 comes in [black](/shop/music-audio/primacoustic-london-8-room-treatment-kit-black/), [grey](/shop/music-audio/primacoustic-london-8-room-treatment-kit-grey/) and a [white kit you can paint](/shop/music-audio/primacoustic-london-8-room-treatment-kit-white-paintable/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Primacoustic London kit include mounting parts?', a: 'Yes. Each kit comes with the hardware and the instructions to hang the panels.' },
+      { q: 'Will the panels soundproof my room?', a: 'No. They improve the sound inside the room. To block noise you need heavy walls, sealed doors and air gaps.' },
+      { q: 'Can I buy more panels later?', a: 'Yes, you can add to a kit as your room changes. [Ask us](/contact/) what we can order in.' },
+      { q: 'Do you hold Primacoustic Australia stock?', a: 'Yes. The kits here are genuine Australian stock, priced in AUD with GST included.' },
+    ],
+  },
+
+  rosco: {
+    title: 'Rosco Lens Cleaner and Chroma Key Paint',
+    description: 'Buy Rosco lens cleaner in 60ml and 234ml bottles, lens tissue, and green chroma key and DigiComp HD paint. AUD inc. GST, Australian stock.',
+    h1: 'Rosco Lens Cleaner, Tissue and Green Screen Paint',
+    intro: 'Rosco lens cleaner has been on film sets for more than 50 years. We also stock the brand’s lens tissue and its two green screen paints.',
+    sections: [
+      {
+        heading: 'How do you use Rosco lens cleaner safely?',
+        paragraphs: [
+          'Blow loose dust off the glass first, because rubbing grit into a lens can scratch it. Put a drop on a tissue, not straight on the lens, so no liquid runs inside the barrel. Then wipe from the middle out in small circles. The fluid dries quickly, so you rarely need a second tissue.',
+          'Choose the [60ml bottle](/shop/video/rosco-lens-cleaner-60ml-bottle/) for a camera bag or the [234ml spray](/shop/video/rosco-lens-cleaner-234ml-spray-bottle/) for a studio shelf.',
+        ],
+      },
+      {
+        heading: 'Why not use a shirt or a paper towel?',
+        paragraphs: [
+          'A shirt can hold dust and skin oil, and a paper towel is rough. Both can leave fine marks in a lens coating over time. Lens tissue is soft, clean and thrown away after one use, so dirt from the last job does not come back. It also leaves less lint on the glass.',
+          'Rosco lens tissue comes as a [pad of 100 sheets](/shop/video/rosco-lens-tissue-100-sheets-4-x-6in/). Rosco lens cleaning tissues tear off one at a time, and the pad fits in a pocket.',
+        ],
+      },
+      {
+        heading: 'Which green screen paint should you choose?',
+        paragraphs: [
+          'Both paints come in 3.79 litre tins and both are green. The chroma key paint is the classic choice, with a bright, strong colour. The DigiComp HD paint was made for digital compositing, where software pulls the key. Light the wall evenly in either case, since shadows cause more trouble than the paint does.',
+          'Compare the [Rosco chroma key paint](/shop/lighting-studio/rosco-green-chroma-key-paint-3-79-litres/) and the [DigiComp HD paint](/shop/video/rosco-green-digicomp-hd-digital-compositing-paint-3-79-litres/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use Rosco lens cleaner on filters?', a: 'Yes. It is made for glass lenses, mirrors, dichroic filters and other fine glass optics.' },
+      { q: 'How many coats of paint do I need?', a: 'Plan for two thin coats over a primed wall, and let the first one dry fully. Check the tin for the coverage.' },
+      { q: 'Is Rosco chroma key green paint good for a floor?', a: 'It is mainly a wall paint. Floors get scuffed, so expect to touch them up. Ask us about a Rosco chroma key floor option.' },
+      { q: 'Do prices include GST?', a: 'Yes. All prices are in AUD and include GST. See our [shipping page](/shipping/) for delivery costs.' },
+    ],
+  },
+
+  's-by-solar': {
+    title: 'S by Solar Guitars and Basses',
+    description: 'Shop S by Solar guitars and basses: the AB4.7C 7-string, SB4.6 models with Floyd Rose, and AB4.4 four-string basses. AUD inc. GST.',
+    h1: 'S by Solar Electric Guitars and Basses',
+    intro: 'S by Solar is the lower priced line from Solar Guitars. It keeps the sharp shapes and heavy sound, and we stock guitars and basses from it.',
+    sections: [
+      {
+        heading: 'Which S by Solar model is right for you?',
+        paragraphs: [
+          'It depends on how low you want to go. A six string with a Floyd Rose suits lead players who like wild pitch dives. A seven string adds a low string for heavy riffs. A four string bass fills the bottom end in a band. All three share the same modern, angular look.',
+          'The [flame red SB4.6](/shop/guitars-basses/s-by-solar-sb4-6frfbr-electric-guitar-w-floyd-rose-flame-red/) and the [flame blue SB4.6](/shop/guitars-basses/s-by-solar-sb4-6frfbl-electric-guitar-w-floyd-rose-flame-blue/) are the Floyd Rose models.',
+        ],
+      },
+      {
+        heading: 'What does a 7 string electric guitar give you?',
+        paragraphs: [
+          'It adds one lower string, usually tuned to B. You can play deep riffs without retuning, and still have the normal six strings for solos and chords. The neck is a bit wider, so give your hands a week or two to adjust. It suits metal, but film composers and jazz players use them as well.',
+          'The S by Solar 7 string is the [AB4.7C in carbon black](/shop/guitars-basses/s-by-solar-ab4-7c-7-string-electric-guitar-carbon-black-matte/). It has 24 jumbo frets and high output humbuckers.',
+        ],
+      },
+      {
+        heading: 'Is a Floyd Rose hard to live with?',
+        paragraphs: [
+          'It takes some learning. The strings lock at the nut, so the guitar stays in tune after big dives. The trade is time, since changing strings or moving to another tuning is slower than on a fixed bridge. If you change tunings often, choose a fixed bridge. If you love tricks, it is worth it.',
+          'For bass, there is the [AB4.4C in carbon black](/shop/guitars-basses/s-by-solar-ab4-4c-4-string-electric-bass-carbon-black/) and the [AB4.4W in matte white](/shop/guitars-basses/s-by-solar-ab4-4w-4-string-electric-bass-white-matte/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Who makes S by Solar?', a: 'S by Solar comes from Solar Guitars. It is the more affordable range, and it borrows the shapes of the main line.' },
+      { q: 'Are S by Solar guitars good for beginners?', a: 'They can be. A keen new player can start on one, though a fixed bridge is easier to tune than a Floyd Rose.' },
+      { q: 'Do I need a special amp for a seven string?', a: 'No. A normal guitar amp works. Turn the bass control down a little, so the low string on a Solar 7 string guitar stays clear.' },
+      { q: 'Is this S by Solar Australia stock?', a: 'Yes. It is genuine Australian stock with a local warranty. [Contact us](/contact/) if you want photos of a certain finish.' },
+    ],
+  },
+
+  'singular-sound-beatbuddy': {
+    title: 'Singular Sound Drum Machine Pedal Range',
+    description: 'Find a Singular Sound drum machine pedal: BeatBuddy, BeatBuddy 2 and Mini 2, plus the Aeros Loop Studio. AUD inc. GST, Australian stock.',
+    h1: 'Singular Sound Drum Machine Pedal and Looper Range',
+    intro: 'A drum machine pedal gives a solo player a drummer at their feet. Singular Sound makes the BeatBuddy range, and the Aeros looper to go with it.',
+    sections: [
+      {
+        heading: 'What does a drum machine pedal do?',
+        paragraphs: [
+          'It plays drum beats that you control with your foot. You tap to start, press for a fill, hold to change to the chorus and tap again to finish. Your hands stay on the guitar the whole time. It sounds closer to a live drummer than a fixed backing track, because you decide when each part changes.',
+          'The first [BeatBuddy](/shop/keys-synths/singular-sound-beatbuddy-drum-machine-pedal/) uses 24-bit recordings of real drummers and comes with 10 drum kits.',
+        ],
+      },
+      {
+        heading: 'Which BeatBuddy should you choose?',
+        paragraphs: [
+          'Take the Mini 2 for practice and small gigs. It has 9 drum sets, 24 genres and more than 200 styles, but fewer controls. Take the full size model if you want more kits and more say over each song. The BeatBuddy 2 is the newest, and adds features such as an interactive backing track.',
+          'The [Singular Sound BeatBuddy Mini 2](/shop/keys-synths/singular-sound-beatbuddy-mini-2-drum-machine-pedal/) costs the least. The [BeatBuddy 2](/shop/keys-synths/singular-sound-beatbuddy-2-drum-machine-pedal/) is the one for players who build whole shows.',
+        ],
+      },
+      {
+        heading: 'What can the Aeros looper add?',
+        paragraphs: [
+          'It records what you play and repeats it, so you can stack a bass line, chords and a melody by yourself. A 4.3 inch touch screen shows each loop as a coloured wave, which makes it easy to see where you are. You can mix the tracks during a song and keep adding layers.',
+          'Choose the standard [Aeros Loop Studio](/shop/amps-effects/singular-sound-aeros-loop-studio/) or the [Gold Edition](/shop/amps-effects/singular-sound-aeros-loop-studio-gold-edition/). The Aeros looper Gold offers 2x2 and 6x6 modes and quiet footswitches.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is this a good drum machine pedal for guitar?', a: 'Yes. It was made for guitarists who play alone, and it works for singers, bass players and keyboard players too.' },
+      { q: 'Should drums go through my guitar amp?', a: 'A PA, a keyboard amp or an audio interface sounds better. Guitar amps cut the high and low sounds that drums need.' },
+      { q: 'Where does a BeatBuddy drum pedal go on my board?', a: 'Put it last, or run it to its own channel. Drums through distortion turn to mush.' },
+      { q: 'Can I use an Aeros looper pedal with the Singular Sound BeatBuddy?', a: 'Yes, they are designed as a pair and can follow the same tempo. [Ask us](/contact/) which cable you need.' },
+    ],
+  },
+
+  sx: {
+    title: 'SX Guitar Pedal Boards, Mini to Large',
+    description: 'Shop SX guitar pedal boards in five sizes from 35cm to 80cm. Each light aluminium board comes with a padded gig bag. AUD inc. GST.',
+    h1: 'SX Guitar Pedal Boards in Five Sizes',
+    intro: 'SX guitar pedal boards are light aluminium frames that come with their own padded bag. There are five sizes, from a 35cm strip to an 80cm board.',
+    sections: [
+      {
+        heading: 'What size guitar pedal boards do you need?',
+        paragraphs: [
+          'Lay your pedals on the floor with the cables in, then measure the space they fill. Add room for one more pedal, because most people buy one. As a rough guide, three or four small pedals fit on a 35 to 45cm board, and a 60cm board takes a typical gigging set.',
+          'The [mini pedalboard](/shop/amps-effects/sx-szpb350fbk-mini-flat-pedalboard/) is 35 x 15cm. The [extra-small flat board](/shop/amps-effects/sx-szpb450fbk-extra-small-flat-pedalboard/) is 45 x 15cm, for one row of pedals.',
+        ],
+      },
+      {
+        heading: 'Should the board be flat or sloped?',
+        paragraphs: [
+          'A flat board is fine for one row. Once you have two rows, a slope helps, because the back pedals sit higher and your foot can reach them without hitting the front ones. The deeper SX boards rise from 3cm at the front to 5cm at the back. The two narrow boards are flat.',
+          'If you want a pedal board small enough for a backpack but with two rows, look at the [45 x 31cm board](/shop/amps-effects/sx-szpb450bk-small-pedalboard/).',
+        ],
+      },
+      {
+        heading: 'How do you set up a guitar pedalboard?',
+        paragraphs: [
+          'Place the pedals before you stick anything down. The usual order is tuner, wah, drive, then delay and reverb. Put the soft loop tape on the pedals and the hook tape on the board. Run the cables through the slots so they sit under the frame, and plug everything in before you press it down.',
+          'The [60 x 37cm medium](/shop/amps-effects/sx-szpb600bk-medium-pedalboard/) and the [80 x 41cm large](/shop/amps-effects/sx-szpb800bk-large-pedalboard/) have space for a power supply as well.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do SX guitar pedal boards come with a bag?', a: 'Yes. You get the pedalboard and case together. It is a padded nylon gig bag with a pocket and a shoulder strap.' },
+      { q: 'Is the hook and loop tape included?', a: 'Yes, self-adhesive tape comes with each of these pedalboards.' },
+      { q: 'Do these pedal boards include power?', a: 'No. You need to add a power supply and patch cables. Check the voltage and current for each pedal.' },
+      { q: 'Are they strong enough to step on?', a: 'They are made from a strong aluminium alloy for normal foot use. Do not stand on them with your full weight.' },
+    ],
+  },
+
+  teisco: {
+    title: 'Teisco Pedals: Fuzz, Drive and Delay',
+    description: 'Compare Teisco pedals: boost, overdrive, distortion, octave fuzz and analog delay, all in solid zinc cases. AUD inc. GST, Australian stock.',
+    h1: 'Teisco Pedals for Electric Guitar',
+    intro: 'Teisco pedals take a guitar name from the past and put it on modern effects. There are five, and each one covers a clear job on your board.',
+    sections: [
+      {
+        heading: 'Which Teisco pedals should you start with?',
+        paragraphs: [
+          'Start with the overdrive if you have none. It adds a light, clear grit and still lets your guitar and amp come through. Its Kick switch pushes it into medium gain when you need more. If your amp already gives you a good crunch, the boost will do more for your solos.',
+          'See the [Teisco overdrive](/shop/amps-effects/teisco-overdrive-pedal/) and the [Teisco boost](/shop/amps-effects/teisco-boost-pedal/). The boost can also run as a buffer, and takes 9V or 24V.',
+        ],
+      },
+      {
+        heading: 'How are the fuzz and the distortion different?',
+        paragraphs: [
+          'Fuzz is thick, woolly and a bit wild, and it changes a lot when you turn your guitar down. Distortion is tighter and easier to control in a mix. The fuzz here has an upper octave you can switch on for ringing leads. The distortion has two channels, so you can set two sounds.',
+          'The [Teisco fuzz](/shop/amps-effects/teisco-fuzz-pedal/) is a silicon circuit with a 1970s idea behind it. The [Teisco distortion](/shop/amps-effects/teisco-distortion-pedal/) has a British voice and a Muscle switch for extra gain.',
+        ],
+      },
+      {
+        heading: 'What does the delay sound like?',
+        paragraphs: [
+          'It is an analog style of echo, so the repeats are warm and dark and get softer as they fade. You can set up to 600 milliseconds of delay. A modulation section adds a gentle wobble, which suits slow chords. There is also a direct output, for sending the dry sound to a second amp.',
+          'The [Teisco delay](/shop/amps-effects/teisco-delay-pedal/) works well at the end of your chain, after any drive pedals.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What power do Teisco pedals need?', a: 'They run on a standard 9V DC supply with a centre negative plug. The boost draws the most, at 65mA.' },
+      { q: 'Is there a Teisco octave fuzz?', a: 'Yes. The fuzz has an octave on and off switch, so it covers both sounds in one pedal.' },
+      { q: 'Can I run all five at once?', a: 'Yes, with a supply that has enough outlets. The usual order is fuzz, overdrive, distortion, boost and then delay.' },
+      { q: 'Do Teisco guitar pedals work with bass?', a: 'They will not be harmed by a bass. Some low end may drop away, so try a setting before a gig. Our [returns page](/returns/) explains your options.' },
+    ],
+  },
+
+  thomastik: {
+    title: 'Thomastik Strings for Acoustic Guitar',
+    description: 'Shop Thomastik strings for acoustic guitar: Plectrum bronze sets in 10-41, 11-50 and 12-59, plus 12-string sets. AUD inc. GST, Australian stock.',
+    h1: 'Thomastik Strings for 6 and 12 String Acoustic',
+    intro: 'We stock Thomastik strings from the Plectrum series, made for steel string acoustic guitars. There are three six string sets and two for 12 string.',
+    sections: [
+      {
+        heading: 'Which Thomastik strings suit your playing?',
+        paragraphs: [
+          'Go by how hard you play. A 10-41 set is easy on the fingers and good for light strumming and bends. An 11-50 set gives more volume without much extra effort. A 12-59 set is the fullest and suits a big bodied guitar and firm strumming. New players are usually happiest with the lightest set.',
+          'The sets are the [Thomastik AC110, 10-41](/shop/guitars-basses/thomastik-plectrum-phosphor-bronze-acoustic-guitar-strings-10-41/), the [Thomastik AC111, 11-50](/shop/guitars-basses/thomastik-plectrum-phosphor-bronze-acoustic-guitar-strings-11-50/) and the [Thomastik AC112, 12-59](/shop/guitars-basses/thomastik-plectrum-phosphor-bronze-acoustic-guitar-strings-12-59/).',
+        ],
+      },
+      {
+        heading: 'Which 12 string acoustic guitar strings should you use?',
+        paragraphs: [
+          'Lighter is safer. Twelve strings pull on the neck far harder than six do, so many players choose a 10 set and some tune down a half step. Move up to an 11 set only if your guitar is built for it. The maker’s website or manual will say what your guitar can take.',
+          'We have a [10-41 set](/shop/guitars-basses/thomastik-plectrum-12-string-acoustic-guitar-strings-10-41/) and an [11-50 set](/shop/guitars-basses/thomastik-plectrum-12-string-acoustic-guitar-strings-11-50/) for 12 string guitars.',
+        ],
+      },
+      {
+        heading: 'How often should you change strings?',
+        paragraphs: [
+          'Change them when the tone goes dull or the guitar will not hold its tuning. For someone who plays most days, that is often every one to three months. Wipe the strings down after you play, since sweat is what wears them out. Swap one string at a time, so the neck keeps a steady pull.',
+          'Thomastik plectrum strings are bronze wound, so they start bright and then settle. Write the date on the packet to keep track.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are these Thomastik strings for classical guitar?', a: 'No. The sets on this page are steel strings. They can damage a classical guitar, which needs nylon or a similar low tension set.' },
+      { q: 'What does the Thomastik Plectrum name mean?', a: 'Plectrum is the name of the series. The sets are made for acoustic guitars played with a pick, but fingerstyle works too.' },
+      { q: 'Do you have other Thomastik guitar strings?', a: 'We list the Plectrum range now. [Ask us](/contact/) about flat wound or jazz sets and we will check with the supplier.' },
+      { q: 'Will a new gauge change my guitar?', a: 'It can. Heavier Thomastik acoustic guitar strings pull harder, so the action may rise. A tech can adjust the neck in a few minutes.' },
+    ],
+  },
+
+  'trace-elliot': {
+    title: 'Trace Elliot ELF Bass Amps and Cabs',
+    description: 'Shop Trace Elliot ELF bass gear: the pocket size 200W head, 1x8 and 1x10 combos, and light 2x8 and 1x10 cabinets. AUD inc. GST.',
+    h1: 'Trace Elliot ELF Bass Amps and Cabinets',
+    intro: 'Trace Elliot packs 200 watts into the ELF, a bass head that fits in a pocket. We stock the head, two combos and two cabinets made to match.',
+    sections: [
+      {
+        heading: 'Which Trace Elliot ELF setup do you need?',
+        paragraphs: [
+          'Buy a combo if you want one thing to carry. Buy the head and a cabinet if you want to add a second speaker later, or if the venue has cabinets on stage. The head alone also makes sense as a spare, since it weighs about 700 grams and hides in a gig bag.',
+          'Start with the [Trace Elliot ELF head](/shop/amps-effects/trace-elliot-elf-bass-amp-head/) and add a Trace Elliot ELF cabinet such as the [1x10](/shop/amps-effects/trace-elliot-elf-1x10in-bass-cabinet/).',
+        ],
+      },
+      {
+        heading: 'Is 200 watts enough for a gig?',
+        paragraphs: [
+          'For rehearsals, cafes and small stages, yes. The ELF gives 200 watts RMS into 4 ohms, and it gives less into a single 8 ohm speaker. With a loud drummer in a bigger room, you will want a second cabinet or a feed to the PA. Let the PA fill the room, and use the amp to hear yourself.',
+          'The [2x8 cabinet](/shop/amps-effects/trace-elliot-elf-2x8in-bass-cabinet/) has two parallel inputs. You can link another cabinet from it, as long as the total stays at 4 ohms or more.',
+        ],
+      },
+      {
+        heading: 'What is the difference between the two combos?',
+        paragraphs: [
+          'They share the same ELF amplifier, so the speaker is what changes. The 1x8 weighs about 7.7 kg and sounds tight and clear, which is good for practice and small rooms. The 1x10 weighs about 8.2 kg and moves more air, so the low notes feel bigger. The weight gap is tiny.',
+          'Compare the [1x8 combo](/shop/amps-effects/trace-elliot-elf-1x8in-bass-amp-combo/) with the [Trace Elliot ELF 1x10 combo](/shop/amps-effects/trace-elliot-elf-1x10in-bass-amp-combo/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Trace Elliot only for bass?', a: 'The gear on this page is for bass guitar. The brand is best known for bass, though it has made acoustic amps too.' },
+      { q: 'Can I use a Trace Elliot bass amp at home?', a: 'Yes. Each Trace Elliot ELF combo is light and small, and it sounds good at low volume.' },
+      { q: 'Does the head sit safely on the cabinets?', a: 'Yes. The ELF cabinets have a dip in the top that holds the head in place.' },
+      { q: 'Do you ship Trace Elliot Australia wide?', a: 'Yes, we deliver to every state. See our [shipping page](/shipping/) for the details.' },
+    ],
+  },
+
+  ambertec: {
+    title: 'Ambertec Cables: XLR and Guitar Leads',
+    description: 'Buy Ambertec cables with REAN connectors: XLR microphone leads in 3m, 6m and 20m, and a 3m angled guitar cable. AUD inc. GST, Australian stock.',
+    h1: 'Ambertec Cables for Microphone and Guitar',
+    intro: 'Ambertec cables are simple, sturdy leads for stage and studio. They use REAN plugs, and we keep three microphone lengths and one guitar lead.',
+    sections: [
+      {
+        heading: 'Which Ambertec cables do you need?',
+        paragraphs: [
+          'Use an XLR lead for microphones, and a jack lead for guitar or bass. They are not swappable. An XLR lead is balanced, which means it cancels noise over a long run. A guitar lead is not, so it should stay short. If you are not sure, look at the sockets on both pieces of gear.',
+          'Each XLR to XLR microphone cable has a female end for the mic and a male end for the mixer. The [3m lead](/shop/cables-connectors/ambertec-amb0-xx3-m0-030-microphone-cable-rean-xlr-m-f-3m/) is right for a desk or a home studio.',
+        ],
+      },
+      {
+        heading: 'How long should a microphone cable be?',
+        paragraphs: [
+          'Measure the path the cable will take, not the straight line, and add a metre or two. Use 3m at a desk, 6m on a small stage, and 20m from the stage to a mixer at the back of a room. Extra cable is safer than a tight one, which can pull a stand over.',
+          'We have a [6m lead](/shop/cables-connectors/ambertec-amb0-xx3-m0-060-microphone-cable-rean-xlr-m-f-6m/) and a [20m lead](/shop/cables-connectors/ambertec-amb0-xx3-m0-200-microphone-cable-rean-xlr-m-f-20m/). A balanced XLR cable handles that distance with no trouble.',
+        ],
+      },
+      {
+        heading: 'Why choose an angled guitar plug?',
+        paragraphs: [
+          'An angled plug sits flat against the guitar, so it is harder to knock or bend. It suits guitars with the socket on the front or the side edge. Put the straight end in the amp or the first pedal. If your guitar has a deep, slanted socket like a Strat, use the straight end there instead.',
+          'The [3m guitar cable](/shop/cables-connectors/ambertec-amb0-qr2-i0-030-guitar-cable-rean-connectors-straight-right-angle-black-3m/) has one straight and one right-angle plug.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What are REAN connectors?', a: 'REAN is a budget friendly plug brand from the makers of Neutrik. If you have used a Neutrik XLR cable or a Neutrik microphone cable, these will feel familiar.' },
+      { q: 'How do I make Ambertec cables last?', a: 'Coil them in loose loops, pull on the plug and not the lead, and keep them off walkways.' },
+      { q: 'Will they carry phantom power?', a: 'Yes. A standard XLR microphone lead passes 48V phantom power to a condenser mic.' },
+      { q: 'Can I order Ambertec leads in bulk?', a: 'Yes. [Contact us](/contact/) with the lengths and the number you need for a school, church or venue.' },
+    ],
+  },
+
+  'anton-bauer': {
+    title: 'Anton Bauer Battery Range: Gold and V Mount',
+    description: 'Choose an Anton Bauer battery in Gold Mount or V Mount: the Dionic XT 90 and Titon SL 150, plus a Sony FX6 power plate. AUD inc. GST.',
+    h1: 'Anton Bauer Battery and Power Range',
+    intro: 'An Anton Bauer battery runs a cinema camera and its accessories from one pack. We stock Gold Mount and V Mount types, and a plate for the Sony FX6.',
+    sections: [
+      {
+        heading: 'Which Anton Bauer battery fits your camera?',
+        paragraphs: [
+          'Check the plate on the back of the camera first. A Gold Mount plate has three round pins that twist into keyholes. A V Mount plate has a V shaped wedge that slides down. The two do not fit each other without an adapter, so buy the type that matches the plates and chargers you own.',
+          'The Dionic comes in both. Pick the [Gold Mount version](/shop/outdoor-optics/anton-bauer-dionic-xt90-gold-mount-battery/) or the [V Mount version](/shop/outdoor-optics/anton-bauer-dionic-xt-90wh-v-mount-battery/).',
+        ],
+      },
+      {
+        heading: 'How much battery capacity do you need?',
+        paragraphs: [
+          'Add up the watts of everything the battery will run, then divide the watt hours by that number. A 143Wh pack with a 50 watt rig gives a bit under three hours in ideal conditions. Plan for less in the cold or as the pack ages. Carry one more battery than your maths suggests.',
+          'The [Titon SL 150](/shop/outdoor-optics/anton-bauer-titon-sl-150-143wh-gold-mount-battery/) is the bigger pack. The Anton Bauer Titon 150 suits long takes, while the Anton Bauer Dionic is lighter on the shoulder.',
+        ],
+      },
+      {
+        heading: 'How do you power a Sony FX6 from a V Mount?',
+        paragraphs: [
+          'You need a plate that raises the voltage, because the FX6 runs on a higher voltage than a standard camera pack gives. The Micro Battery Slide Pro does this. It fixes to the extension unit connector on the back of the camera and holds a standard or a micro size V Mount battery.',
+          'See the [Slide Pro for Sony FX6](/shop/outdoor-optics/anton-bauer-micro-v-mount-battery-slide-pro-for-sony-fx6/). The Anton Bauer V Mount plate also helps to balance a long lens.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I fly with an Anton Bauer battery?', a: 'Usually, in your cabin bag with the contacts covered. Packs from 100Wh to 160Wh, such as the 143Wh Titon, need the airline’s approval first. Check with your airline.' },
+      { q: 'Does the Dionic show how much charge is left?', a: 'Yes. The Dionic XT has a backlit display on the side that shows the battery level.' },
+      { q: 'Can I use any charger?', a: 'No. Use a charger made for the mount and for lithium-ion packs. An Anton Bauer Gold Mount battery needs a Gold Mount charger.' },
+      { q: 'How should I store an Anton Bauer V Mount battery?', a: 'Keep it cool, dry and about half charged. Top it up every few months. [Ask us](/contact/) if you have an old pack to replace.' },
+    ],
+  },
+
+  apricorn: {
+    title: 'Apricorn Aegis Secure Key USB Drives',
+    description: 'Shop the Apricorn Aegis Secure Key USB 3.0 drive in 240GB, 480GB, 1TB and 2TB, with a PIN pad and 256-bit AES encryption. AUD inc. GST.',
+    h1: 'Apricorn Aegis Secure Key USB Drives',
+    intro: 'An Apricorn Aegis Secure Key USB drive has a keypad on the drive itself. Type your PIN, plug it in, and your files open. Without the PIN they stay locked.',
+    sections: [
+      {
+        heading: 'How does an Apricorn Aegis Secure Key USB drive work?',
+        paragraphs: [
+          'You enter a PIN of 7 to 16 digits on the drive, then plug it into a computer. The drive unlocks and acts like any other USB stick. The encryption happens inside the drive with 256-bit AES, so there is no software to install. When you unplug it, it locks again by itself.',
+          'That makes an Apricorn encrypted USB useful on shared or work computers, where you often cannot install programs.',
+        ],
+      },
+      {
+        heading: 'Which size should you buy?',
+        paragraphs: [
+          'Think about what you carry. For contracts, photos and office files, 240GB is plenty. For video projects or client backups, look at 1TB or more. The security is the same on each one, so you are only paying for space. Leave about a fifth of the drive free, so you are not caught short.',
+          'Sizes are [240GB](/shop/computers/apricorn-240gb-aegis-secure-key-usb-3-0-flash-drive/), [480GB](/shop/computers/apricorn-480gb-aegis-secure-key-usb-3-0-flash-drive/), [1TB](/shop/computers/apricorn-1tb-aegis-secure-key-usb-3-0-flash-drive/) and [2TB](/shop/computers/apricorn-2tb-aegis-secure-key-usb-3-0-flash-drive/).',
+        ],
+      },
+      {
+        heading: 'What happens if you lose the drive or forget the PIN?',
+        paragraphs: [
+          'If you lose it, a finder cannot read the files without the PIN. If you forget the PIN, no one can get the files back for you, and that is the point of it. You can reset the drive and use it again, but a reset wipes everything. Always keep a second copy somewhere safe.',
+          'The case is aluminium with an IP68 rating, so an Apricorn flash drive also copes with dust and water.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does the Apricorn Aegis Secure Key USB drive work on a Mac?', a: 'Yes. It works with Windows, Mac and Linux, and with most devices that can read a USB drive.' },
+      { q: 'Do I need special software?', a: 'No. The Apricorn Secure Key does its work on the drive, so nothing is installed on the computer.' },
+      { q: 'Is an Apricorn USB drive good for client footage?', a: 'Yes, for moving it safely. Keep your main copy on another drive, since any single drive can fail.' },
+      { q: 'Can a business order several?', a: 'Yes. [Contact us](/contact/) with the number and size you need, and we will confirm stock and a price in AUD.' },
+    ],
+  },
+
+  boya: {
+    title: 'BOYA Microphone Range: Wireless and USB',
+    description: 'Find a BOYA microphone for video, interviews or calls: the BY-XM6-S2 and BY-WM8 Pro-K2 wireless kits, BY-M2 lapel and BY-CM6A USB.',
+    h1: 'BOYA Microphone Range for Video and Calls',
+    intro: 'A BOYA microphone is a simple step up from the one in your phone or camera. We stock two wireless kits, a wired lapel mic and a USB desk model.',
+    sections: [
+      {
+        heading: 'Which BOYA microphone should you buy?',
+        paragraphs: [
+          'Match it to what you record on. For an iPhone or iPad with a Lightning port, a wired lapel mic is the cheapest fix. For a camera and two people, get a wireless kit with two transmitters. For video calls at a desk, a USB model is the easiest, with nothing to charge.',
+          'The [BOYA BY M2](/shop/mobile/boya-by-m2-lavalier-microphone-for-ios-devices/) plugs into Lightning. The [BY-CM6A](/shop/streaming-podcasting/boya-by-cm6a-usb-microphone/) is the USB one, with a 1080p camera built in.',
+        ],
+      },
+      {
+        heading: 'How do the two wireless kits differ?',
+        paragraphs: [
+          'They use different radio bands. The XM6 works on 2.4GHz, the same band as Wi-Fi. It is tiny, and it clips straight to a shirt. The WM8 works on UHF, with belt packs and separate lapel mics. UHF tends to cope better with walls and busy Wi-Fi, but the packs are larger.',
+          'Both kits record two people. Compare the [BOYA BY XM6-S2](/shop/mobile/boya-by-xm6-s2-ultra-compact-2-4ghz-dual-channel-wireless-microphone-1xrx-and-2x/) and the [BOYA BY WM8 Pro-K2](/shop/mobile/boya-by-wm8-pro-k2-is-an-upgraded-uhf-dual-channel-wireless-microphone-system/).',
+        ],
+      },
+      {
+        heading: 'How do you get clean sound from a lapel mic?',
+        paragraphs: [
+          'Clip it to the middle of the chest, about a hand width below the chin. Keep it clear of hair, necklaces and scarves, which rub and crackle. Turn off fans and close windows. Then record ten seconds and listen on headphones before the real take. Outdoors, a small foam or fur cover cuts wind noise.',
+          'A BOYA lapel mic picks up sound from all around, so a quiet room matters more than a perfect angle.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will a BOYA wireless mic work with my phone?', a: 'Often, with the right lead. Check whether your phone has Lightning, USB-C or a headphone socket, then [ask us](/contact/) which cable you need.' },
+      { q: 'Is a BOYA microphone good for YouTube?', a: 'Yes. Clear speech makes a bigger difference than a better camera, and a BOYA wireless microphone lets you move around.' },
+      { q: 'Can two people talk at once?', a: 'Yes. Both wireless kits come with two transmitters and one receiver.' },
+      { q: 'Does the BY-M2 fit a USB-C iPhone?', a: 'Not directly, because it has a Lightning plug. For a newer iPhone, choose a BOYA mic with USB-C or use a wireless kit.' },
+    ],
+  },
+
+  chiayo: {
+    title: 'Chiayo Microphone and Portable PA Range',
+    description: 'Shop a Chiayo microphone in the 520 or 650 MHz band, the Coach 400 portable PA and a Focus 505 power supply. AUD inc. GST, Australian stock.',
+    h1: 'Chiayo Microphone and Portable PA Range',
+    intro: 'A Chiayo microphone pairs with the brand’s portable PA systems, which are used in schools, gyms and tour groups. We stock two handhelds, a PA and a charger.',
+    sections: [
+      {
+        heading: 'Which Chiayo microphone matches your system?',
+        paragraphs: [
+          'Match the frequency band to your receiver. A 520 MHz microphone will not talk to a 650 MHz receiver, even though they look the same. Read the label on your PA or on your old handheld, and look for the MHz range or the model number. If you are not sure, send us a photo of the label.',
+          'We have the [SQ5116-5A for 520 MHz](/shop/music-audio/chiayo-16-ch-handheld-mic-520mhz-sq5116-5a/) and the [SQ5116-6 for 650 MHz](/shop/music-audio/chiayo-16-ch-handheld-mic-650mhz-sq5116-6/). Each one has 16 channels to choose from.',
+        ],
+      },
+      {
+        heading: 'Who is the Coach 400 for?',
+        paragraphs: [
+          'It is for people who talk to groups while they move. Think of sports coaches, tour guides, teachers and auctioneers. It is a 40 watt portable speaker with a shoulder bag, so you can wear it and keep your hands free. It suits a class or a group outdoors, but it is not made for a band.',
+          'The [Chiayo Coach 400](/shop/dj-live-sound/chiayo-coach-400-40-watt-portable-pa-system/) makes a neat portable PA with wireless microphone for a school oval. Tell us if you need the mic added to your order.',
+        ],
+      },
+      {
+        heading: 'Can you replace a lost charger for a Focus 505?',
+        paragraphs: [
+          'Yes. The power supply is sold on its own, so you do not have to replace the whole PA. It both runs and charges the unit. Check that your speaker is a Focus 505 before you order, since other models use different supplies. A wrong supply can harm the battery or the speaker.',
+          'Order the [Chiayo Focus 505 power supply](/shop/video/chiayo-replacement-power-supply-for-focus-505/) here.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Chiayo microphone legal to use in Australia?', a: 'Wireless mics may use 520 to 694 MHz here. Both bands we stock, 520 and 650 MHz, sit inside that range.' },
+      { q: 'Can I use two at once?', a: 'Yes, with two receivers or a dual receiver. Set each Chiayo wireless microphone to its own channel.' },
+      { q: 'How do I choose a Chiayo portable PA system?', a: 'Count your audience and check if you have power. A small unit is enough for a class, and a larger one suits a hall. [Contact us](/contact/) for advice.' },
+      { q: 'Is this Chiayo Australia stock?', a: 'Yes. It is genuine Australian stock with a local warranty, priced in AUD with GST.' },
+    ],
+  },
+
+  'conn-selmer': {
+    title: 'Conn Selmer Trombone, Mutes and Bore Oil',
+    description: 'Shop Conn Selmer brass gear: the Conn 52H tenor trombone, Alessi-Vacchiano straight mutes and Conn bore oil. AUD inc. GST, Australian stock.',
+    h1: 'Conn Selmer Trombone, Mutes and Care',
+    intro: 'Conn Selmer is the American company behind several well known band instrument names. We stock a Conn trombone, two straight mutes and bore oil.',
+    sections: [
+      {
+        heading: 'What does Conn Selmer make?',
+        paragraphs: [
+          'It makes brass, woodwind and string instruments under several names. Conn is one of the oldest, and began in 1875 in Elkhart, Indiana. The Conn Selmer company also owns Bach, whose trumpets and mouthpieces many players know. Alessi-Vacchiano is its name for a line of straight mutes for trumpet and trombone.',
+          'If you see Conn-Selmer Inc on a box or a manual, it is the same business.',
+        ],
+      },
+      {
+        heading: 'Who is the Conn 52H trombone for?',
+        paragraphs: [
+          'It is for a student who has outgrown a first trombone. Step-up models like this sit between a basic school instrument and a professional one. The tone is fuller and the build is stronger, so it can last through high school and into community bands. It has a clear lacquer finish that adds a little warmth.',
+          'See the [Conn 52H tenor trombone](/shop/brass-woodwind/conn-selmer-conn-step-up-model-52h-tenor-trombone/). Talk to your teacher about the shank size before you buy a new mouthpiece for it.',
+        ],
+      },
+      {
+        heading: 'What does a straight mute do?',
+        paragraphs: [
+          'It makes the sound thinner, brighter and quieter. Composers ask for it in band and orchestra parts, often with the words con sordino. A metal one cuts through more than a card or a plastic one. Push it in gently with a small twist, and take it out the same way, so it does not fall.',
+          'The [CSLL3000](/shop/brass-woodwind/conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3000/) is a trumpet straight mute. The maker’s text for the [CSLL3002](/shop/brass-woodwind/conn-selmer-alessi-vacchiano-trumpet-mute-straight-csll3002/) describes a trombone mute, so check with us before you order it.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Conn Selmer the same as Selmer Paris?', a: 'No. They are separate companies with a shared past. Selmer Paris makes its saxophones and clarinets in France.' },
+      { q: 'What is bore oil for?', a: 'Bore oil protects the wood inside a clarinet, an oboe or a wooden flute. The [Conn bore oil](/shop/brass-woodwind/conn-selmer-conn-bore-oil-cbo4105/) is not for brass valves or slides.' },
+      { q: 'Do you sell a Conn Selmer trumpet?', a: 'Not on this page. Student trumpets often carry the name Prelude by Conn Selmer. [Ask us](/contact/) if you are looking for a certain model.' },
+      { q: 'Can I pay for the trombone over time?', a: 'Yes. You can see the ways to pay on our [financing page](/financing/).' },
+    ],
+  },
+
+  conner: {
+    title: 'Conner Piano Bench Range, Fixed to Duet',
+    description: 'Choose a Conner piano bench: adjustable models in black or white, one with storage, and a wide duet bench. AUD inc. GST, Australian stock.',
+    h1: 'Conner Piano Bench Range',
+    intro: 'The right piano bench puts your arms level with the keys, so you can play for longer without strain. Conner makes four, with padded seats and oak frames.',
+    sections: [
+      {
+        heading: 'How high should a piano bench be?',
+        paragraphs: [
+          'Sit down with your feet flat and your hands on the keys. Your elbows should be level with the keys, or just above them. If your shoulders lift, the seat is too low. If your wrists drop, it is too high. Most adults end up with a seat between 48 and 53cm from the floor.',
+          'The [PJ007](/shop/keys-synths/conner-pj007-deluxe-adjustable-piano-bench-w-storage-ebony/) adjusts from 49 to 56cm, so a tall adult and a teenager can share it.',
+        ],
+      },
+      {
+        heading: 'Do you need an adjustable seat?',
+        paragraphs: [
+          'Yes, if more than one person plays. A child and a parent need very different heights, and stacking cushions is not steady. It also helps as a child grows. If just one adult plays and the height already feels right, a fixed bench is cheaper and has fewer moving parts.',
+          'Choose the [PJ009W in gloss white](/shop/keys-synths/conner-pj009w-adjustable-piano-bench-gloss-white/) or the [PJ012 premium in gloss black](/shop/keys-synths/conner-pj012-premium-adjustable-piano-bench-seat-gloss-black/). Both change height.',
+        ],
+      },
+      {
+        heading: 'When is a duet bench worth it?',
+        paragraphs: [
+          'Get one if two people sit at the piano, such as a teacher and a student, or two children who play together. It is wide enough for both, so nobody hangs off the end. It takes up more room when you are not playing. Check that it slides under your keyboard before you order.',
+          'The [PJ001 duet bench](/shop/keys-synths/conner-pj001-duet-piano-bench-gloss-ebony/) has a padded double seat on an oak frame.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a piano chair better than a bench?', a: 'A piano chair has a back, which some players like for long sessions. A bench lets you slide from side to side, which a round stool for piano does not.' },
+      { q: 'Can I store music in a piano bench?', a: 'Yes, in the PJ007. The seat lifts to show a space for books and sheets.' },
+      { q: 'Will it suit a digital piano?', a: 'Yes. It can replace a keyboard stool, since height matters more than the type of piano. If your keyboard needs a piano stool and stand, measure the stand first.' },
+      { q: 'How do I clean the piano seat?', a: 'Wipe the faux leather with a damp cloth and dry it. Keep polish off the seat, as it can turn slippery.' },
+    ],
+  },
+
+  datacolor: {
+    title: 'Datacolor Spyder Calibration Tools',
+    description: 'Shop Datacolor Spyder tools for matching colour from camera to screen to print: Essential, Checkr Photo and Print Studio. AUD inc. GST.',
+    h1: 'Datacolor Spyder Calibration Range',
+    intro: 'A Datacolor Spyder makes the colours on your screen match real life. We stock tools for the camera, the monitor and the printer, and kits with more than one.',
+    sections: [
+      {
+        heading: 'What does a Datacolor Spyder do?',
+        paragraphs: [
+          'It measures your screen and corrects it. You hang the sensor on the monitor, start the software and wait a few minutes while it reads a set of colours. It then saves a profile that your computer uses from that point on. Without this step, you may edit a photo to suit a screen that is wrong.',
+          'The [Datacolor Spyder Essential](/shop/computers/datacolor-spyder-essential-free-chekr-photo/) is the simplest way to start, and this pack adds a colour chart for your camera.',
+        ],
+      },
+      {
+        heading: 'When do you need a colour chart?',
+        paragraphs: [
+          'Use one when the colour has to be right, such as for clothing, artwork or food. You photograph the chart in the same light as the subject. Later, the software compares those patches with their known values and fixes the rest of the shoot. It takes one extra frame each time the light changes.',
+          'The [Spyder Checkr Photo](/shop/computers/datacolor-spyder-checkr-photo/) is a Datacolor color checker for that job. It is a chart in a case, so it has no sensor for your screen.',
+        ],
+      },
+      {
+        heading: 'Why do your prints look darker than the screen?',
+        paragraphs: [
+          'Most screens are set too bright. A print only reflects light, so it looks dull next to a glowing monitor. Turn the screen down, calibrate it, and view the print under good light. If the colours are still off, make a profile for each paper and ink you use, since each pair prints in its own way.',
+          'The [Spyder Print Studio](/shop/computers/datacolor-spyder-print-studio/) covers the printer. The [25th Celebration Kit](/shop/computers/datacolor-spyder-25th-celebration-kit/) pairs a 2024 Spyder for the monitor with a Checkr 24 chart.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How often should I use my Datacolor Spyder?', a: 'Once a month is a good habit. Screens drift slowly, and you will not notice it by eye.' },
+      { q: 'Does Datacolor monitor calibration work on a laptop?', a: 'Yes. Set the brightness by hand first, and turn off automatic brightness and night colour modes.' },
+      { q: 'Can I use one Spyder on two screens?', a: 'Yes, in most cases. A Spyder Datacolor sensor can be moved from one screen to the next, though the software level sets how many it supports.' },
+      { q: 'Is this Datacolor Australia stock?', a: 'Yes. It is genuine Australian stock with a local warranty. [Contact us](/contact/) if you are unsure which kit fits your work.' },
+    ],
+  },
 };

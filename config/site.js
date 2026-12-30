@@ -452,6 +452,7 @@ export const REDIRECTS = [
   { from: '/brands/core/', to: '/brands/core-swx/' },
   { from: '/shop/music-audio/apogee-duet-3-audio-interface-for-macos-pc/', to: '/shop/music-audio/apogee-duet-3/' },
   { from: '/shop/cables-connectors/teradek-cinecoil-3g-hd-sd-sdi-cable-10/', to: '/shop/cables-connectors/teradek-cinecoil-3g-hd-sd-sdi-cable-25cm/' },
+  { from: '/shop/cables-connectors/deity-c12-3-5-locking-trs-to-trs-coiled/', to: '/shop/cables-connectors/deity-c12-3-5-locking-trs-to-trs-coiled-audio-cable/' },
   // Products moved to the right category
   { from: '/shop/amps-effects/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-12-mkii-powered-speaker-drum-amp/' },
   { from: '/shop/amps-effects/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/', to: '/shop/dj-live-sound/alesis-strikeamp-8-mkii-powered-speaker-drum-amp/' },

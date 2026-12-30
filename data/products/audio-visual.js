@@ -19465,14 +19465,14 @@ export const AUDIO_VISUAL_PRODUCTS = [
     "price": 256,
     "sku": "SB-5W",
     "stockShort": "In stock",
-    "shortDescription": "Radial StageBug SB-5W wall-mounted stereo direct box.",
-    "description": "The Radial SB-5W is a wall-plate direct box for connecting laptops and players in installed systems.",
+    "shortDescription": "Radial StageBug SB-5W wall-mounted stereo direct box with 3.5mm and RCA inputs. Passive, no power needed.",
+    "description": "The Radial SB-5W is a passive wall-mounted stereo direct box. It connects laptops, phones and tablets to a PA through 3.5mm or RCA inputs.",
     "metaTitle": "Radial Engineering SB-5W — Buy in Australia",
-    "metaDescription": "Radial StageBug SB-5W wall-mounted stereo direct box.",
+    "metaDescription": "Radial StageBug SB-5W wall-mounted stereo direct box with 3.5mm and RCA inputs. Passive, no power needed. AUD inc. GST, Australian stock.",
     "content": [
       {
         "h2": "Radial Engineering SB-5W Overview",
-        "body": "The Radial SB-5W is a wall-plate direct box for connecting laptops and players in installed systems."
+        "body": "The Radial SB-5W is a passive wall-mounted stereo direct box. It connects laptops, phones and tablets to a PA through 3.5mm or RCA inputs."
       },
       {
         "h2": "Key Features",

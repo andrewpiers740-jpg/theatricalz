@@ -2956,24 +2956,24 @@ export const CABLES_CONNECTORS_PRODUCTS = [
     "brand": "Deity",
     "category": "cables-connectors",
     "subcategory": "Audio Cables",
-    "price": 17.73,
+    "price": 9.38,
     "sku": "C12",
     "stockShort": "In stock",
-    "shortDescription": "Jack audio cable for instruments, headphones, interfaces, mixers and cameras.",
-    "description": "The Deity C12 Locking 3.5mm TRS to TRS Coiled Audio Cable connects 1/4\" and 3.5mm jack devices, including instruments, headphones, interfaces, mixers, recorders and cameras, using the plug types named.",
+    "shortDescription": "Coiled 3.5mm TRS cable for wireless receivers, microphones, timecode boxes and cameras.",
+    "description": "The Deity C12 is a short coiled cable with 3.5mm TRS plugs. It links the output of a wireless receiver, a microphone or a timecode box to your camera.",
     "metaTitle": "Deity C12 Locking 3.5mm TRS to TRS Coiled Audio Cable",
-    "metaDescription": "Deity C12 Locking 3.5mm TRS to TRS Coiled Audio Cable. Jack audio cable for instruments, headphones, interfaces, mixers and cameras.",
+    "metaDescription": "Deity C12 coiled 3.5mm TRS to TRS cable with a locking right-angle plug, for wireless receivers, microphones, timecode boxes and cameras.",
     "content": [
       {
         "h2": "Deity C12 Overview",
-        "body": "The Deity C12 Locking 3.5mm TRS to TRS Coiled Audio Cable connects 1/4\" and 3.5mm jack devices, including instruments, headphones, interfaces, mixers, recorders and cameras, using the plug types named."
+        "body": "The Deity C12 is a short coiled cable with 3.5mm TRS plugs. It links the output of a wireless receiver, a microphone or a timecode box to your camera."
       },
       {
         "h2": "Key Features",
         "sub": [
           {
             "h3": "Jack Connectors",
-            "body": "Terminated with the TS, TRS or TRRS plugs named."
+            "body": "A locking 3.5mm TRS plug on one end and a standard 3.5mm TRS plug on the other. Both are right-angled."
           },
           {
             "h3": "Clean Signal",
@@ -2987,7 +2987,7 @@ export const CABLES_CONNECTORS_PRODUCTS = [
       },
       {
         "h2": "Ideal Applications",
-        "body": "Ideal for guitar rigs, home studios, headphone monitoring, cameras and mobile recording."
+        "body": "For camera rigs, wireless audio and timecode."
       }
     ],
     "images": [

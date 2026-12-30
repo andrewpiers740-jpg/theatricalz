@@ -191,14 +191,14 @@ export const PHOTOGRAPHY_IMPORT_PRODUCTS = [
   "sku": "samyang-af-18mm-f-2-8-sony-fe-full-frame-auto-focus-super-wide-lens",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Lens from Samyang. Shapes the look of your photos and video. Sony FE Mount finish.",
-  "description": "The Samyang 18mm f/2.8 Super Wide AF Lens - Sony FE Mount is a lens from Samyang. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Sony FE Mount finish.",
+  "shortDescription": "Compact 18mm f/2.8 autofocus lens for Sony FE mount cameras. It weighs 145g and gives a 100° view on full frame.",
+  "description": "The Samyang 18mm f/2.8 Super Wide AF Lens - Sony FE Mount is a compact autofocus lens that weighs 145g and gives a 100° view on full-frame Sony cameras.",
   "metaTitle": "Samyang 18mm f/2.8 Super Wide AF Lens - Sony FE Mount",
-  "metaDescription": "Lens from Samyang. Shapes the look of your photos and video. Sony FE Mount finish. The Samyang 18mm f/2.8 Super Wide AF Lens - Sony FE Mount is a lens from…",
+  "metaDescription": "Samyang 18mm f/2.8 autofocus lens for Sony FE mount. Weighs 145g and gives a 100° view on full frame. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Samyang 18mm f/2.8 Super Wide AF Lens - Sony FE Mount Overview",
-    "body": "The Samyang 18mm f/2.8 Super Wide AF Lens - Sony FE Mount is a lens from Samyang. Shapes the look of your photos and video. Fits the mount listed in the product name. Key details from the model name: Sony FE Mount finish."
+    "body": "The Samyang 18mm f/2.8 Super Wide AF Lens - Sony FE Mount is a compact autofocus lens that weighs 145g and gives a 100° view on full-frame Sony cameras."
    },
    {
     "h2": "Key Features",

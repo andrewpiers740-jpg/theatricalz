@@ -5763,7 +5763,7 @@ export const VIDEO_IMPORT_PRODUCTS = [
  },
  {
   "slug": "lacie-60-tb-2big-dock-v2-thunderbolt-4-usb-c-external-desktop-hard-drive",
-  "name": "LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive",
+  "name": "LaCie 60 TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive",
   "brand": "Lacie",
   "category": "computers",
   "subcategory": "Storage & RAID",
@@ -5772,13 +5772,13 @@ export const VIDEO_IMPORT_PRODUCTS = [
   "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Desktop hard drive from Lacie. Room for large media libraries. 60TB capacity.",
-  "description": "The LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 60TB capacity.",
-  "metaTitle": "LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External…",
-  "metaDescription": "Desktop hard drive from Lacie. Room for large media libraries. 60TB capacity. The LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive…",
+  "description": "The LaCie 60 TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 60TB capacity.",
+  "metaTitle": "LaCie 60 TB 2big Dock v2 Thunderbolt 3 USB-C External…",
+  "metaDescription": "Desktop hard drive from Lacie. Room for large media libraries. 60TB capacity. The LaCie 60 TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive…",
   "content": [
    {
-    "h2": "LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive Overview",
-    "body": "The LaCie 60 TB 2big Dock v2 Thunderbolt 4 USB-C External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 60TB capacity."
+    "h2": "LaCie 60 TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive Overview",
+    "body": "The LaCie 60 TB 2big Dock v2 Thunderbolt 3 USB-C External Desktop Hard Drive is a desktop hard drive from Lacie. Room for large media libraries. Plug in and back up. Key details from the model name: 60TB capacity."
    },
    {
     "h2": "Key Features",

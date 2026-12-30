@@ -11570,4 +11570,724 @@ export const BRAND_CONTENT = {
       { q: 'Is this Datacolor Australia stock?', a: 'Yes. It is genuine Australian stock with a local warranty. [Contact us](/contact/) if you are unsure which kit fits your work.' },
     ],
   },
+
+  deity: {
+    title: 'Deity Timecode Cable and Audio Adapters',
+    description: 'Shop a Deity timecode cable with 9-pin LEMO, a coiled 3.5mm lead, an XLR adapter and a TA5F lavalier adapter. AUD inc. GST, Australian stock.',
+    h1: 'Deity Timecode Cable and Audio Adapter Range',
+    intro: 'A timecode cable keeps your camera and sound recorder in step. This page has Deity cables and adapters, for sync and for connecting microphones.',
+    sections: [
+      {
+        heading: 'What does a timecode cable do?',
+        paragraphs: [
+          'It carries a clock signal from a timecode box to your camera or recorder. Every clip is then stamped with the same time. In the edit, your software lines up the picture and the sound in seconds, with no clapping or guessing. It matters most when you have two cameras or more, or a separate sound recorder.',
+          'The [C17 cable](/shop/cables-connectors/deity-microphones-c17-right-angle-locking-3-5mm-trs-to-right-angle-9-pin-lemo-timecode-cable/) goes from a locking 3.5mm plug to a 9-pin LEMO. Both ends are angled, so the lead stays close to the camera.',
+        ],
+      },
+      {
+        heading: 'How do you know which cable fits your camera?',
+        paragraphs: [
+          'Look up the timecode port in the camera manual first. Cinema cameras may use LEMO, BNC or DIN, and many smaller cameras use a USB or a multi port. Two sockets can look the same and be wired in different ways, so match the cable to the camera model and not just to the plug shape.',
+          'The C17 is not a Sony timecode cable for small bodies. For an FX3 timecode cable, see the Deity C23 timecode cable on our [Deity Microphones page](/brands/deity-microphones/).',
+        ],
+      },
+      {
+        heading: 'Which adapter connects a microphone to your gear?',
+        paragraphs: [
+          'It depends on both ends. A small camera mic has a 3.5mm plug, and a mixer or a cinema camera takes XLR, so you need an adapter between them. A lapel mic with a Microdot end needs a different part to fit a wireless pack with a TA5F socket. Check the plug names before you order.',
+          'Use the [D-XLR](/shop/cables-connectors/deity-d-xlr-3-5mm-trs-trrs-to-3-pin-xlr/) for 3.5mm to XLR, and the [DA5S](/shop/cables-connectors/deity-microphones-da5s-microdot-to-ta5f-adapter/) for Microdot to TA5F. The [C12 coiled lead](/shop/cables-connectors/deity-c12-3-5-locking-trs-to-trs-coiled-audio-cable/) links a mic or a receiver to a camera.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do I need a timecode cable for one camera?', a: 'Not usually. With one camera and a recorder, you can match the sound by its waveform. Timecode saves time on long days and bigger shoots.' },
+      { q: 'Do these cables work with a Deity timecode box?', a: 'Yes. The C17 is made to link a 3.5mm timecode output, as found on Deity timecode sync boxes, to a 9-pin LEMO input.' },
+      { q: 'Is the D-XLR like a Rode 3.5mm to XLR adapter?', a: 'It does the same job. It turns a 3.5mm plug into a standard 3-pin XLR. Check if your mic needs plug-in power, as that varies.' },
+      { q: 'Why choose a coiled cable?', a: 'It stretches when you move and shrinks when you do not, so there is no loose loop to catch. [Ask us](/contact/) if you need a certain length.' },
+    ],
+  },
+
+  desview: {
+    title: 'Desview Teleprompter and Monitor Range',
+    description: 'Compare each Desview teleprompter we stock: the T2, the T3 and the 21.5 inch T22 set, plus the R5II touch monitor. AUD inc. GST, Australian stock.',
+    h1: 'Desview Teleprompter and Camera Monitor Range',
+    intro: 'A Desview teleprompter puts your script in front of the lens, so you can read and still look at your viewer. We stock three, and a small camera monitor.',
+    sections: [
+      {
+        heading: 'Which Desview teleprompter should you buy?',
+        paragraphs: [
+          'For one person filming at home, pick a small model that uses your phone as the screen. It costs less and fits in a bag. For a studio, a church or a presenter who stands far back, pick the large set. The words are much bigger, so people can read them from across the room.',
+          'The [Desview T22 teleprompter](/shop/streaming-podcasting/desview-t22-teleprompter-set-with-21-5in-self-reversing-monitor/) has a 21.5 inch Full HD screen that flips its own picture. It uses 70/30 glass to keep the text clear.',
+        ],
+      },
+      {
+        heading: 'Desview T2 vs T3: what is the difference?',
+        paragraphs: [
+          'They are close in price and in what they do. Both use your phone or tablet, both come with a remote, and both include nine rings to fit common lenses. The T2 takes devices smaller than 8 inches. The T3 can also be held in the hand, which suits fast work with a phone or a small camera.',
+          'See the [Desview T2 teleprompter](/shop/streaming-podcasting/desview-t2-teleprompter-for-smartphones-tablets-and-dslr-cameras/) and the [Desview T3 teleprompter](/shop/streaming-podcasting/desview-t3-teleprompter-for-smartphone-tablet-dslr/).',
+        ],
+      },
+      {
+        heading: 'Do you need an on-camera monitor as well?',
+        paragraphs: [
+          'It helps if your camera screen is small or faces the wrong way. A monitor shows focus and exposure at a size you can trust, and you can turn it to face you. If you film yourself with a prompter, set the frame on the monitor first, then sit down and read.',
+          'The [Desview R5II](/shop/video/desview-r5ii-5-5in-on-camera-touch-monitor/) is a 5.5 inch touch monitor. It takes HDMI up to DCI 4K at 24 frames, loads custom LUTs and can de-squeeze anamorphic shots.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Desview teleprompter app?', a: 'Yes, there is a free app for iOS and Android. You can use another prompter app if you like that better.' },
+      { q: 'Will a Desview teleprompter fit my lens?', a: 'The T2 and T3 use adapter rings. Read the size on the front of your lens and check it against the list on the product page.' },
+      { q: 'How far away can I read the text?', a: 'With a phone, plan on about one to two metres. With the T22 you can stand several metres back. Larger text helps in both cases.' },
+      { q: 'Does the Desview monitor need a battery?', a: 'Yes, small monitors run from a camera style battery or a power lead. [Ask us](/contact/) which one suits your kit.' },
+    ],
+  },
+
+  'f-stop': {
+    title: 'F-Stop Hiking Camera Bag and Sling Range',
+    description: 'Find an f-stop hiking camera bag: the 37L AJNA backpack in green or black, the DYOTA 11 sling and the Master Cine insert. AUD inc. GST.',
+    h1: 'F-Stop Hiking Camera Bag and Insert Range',
+    intro: 'A hiking camera bag has to carry like a hiking pack and still protect your lenses. F-stop builds for that, with tough packs and padded inserts.',
+    sections: [
+      {
+        heading: 'What makes a good hiking camera bag?',
+        paragraphs: [
+          'The harness matters most. The weight should sit on your hips, not hang from your shoulders. Next is weather protection, because rain does not wait. Then look at access. A pack that opens at the back keeps your gear out of the mud, and lets you change lenses without taking everything out.',
+          'The f-stop AJNA 37L is slim and made from a light, weather resistant fabric. Choose [cypress green](/shop/cases-bags/f-stop-ajna-duradiamond-37l-travel-and-adventure-photo-backpack-cypress-green/) or [anthracite black](/shop/cases-bags/f-stop-ajna-duradiamond-37l-travel-and-adventure-photo-backpack-anthracite-black/).',
+        ],
+      },
+      {
+        heading: 'What is an ICU and do you need one?',
+        paragraphs: [
+          'ICU is short for internal camera unit. It is a padded box with dividers that slides into an f-stop pack. You choose its size to suit the trip, and the rest of the pack is free for food and clothes. When you get home, you lift the box out and the pack is a normal backpack.',
+          'The [Master ICU for cine](/shop/photography/f-stop-master-icu-black-cine/) is a large f-stop camera insert for built up video rigs. It opens from the top and the back.',
+        ],
+      },
+      {
+        heading: 'When is a sling better than a backpack?',
+        paragraphs: [
+          'Choose a sling for a day in the city or a short walk. You can swing it to the front and get to the camera without stopping. It holds less, and the weight sits on one shoulder, so it is not the one for an all day climb. Many people own both and switch.',
+          'The [DYOTA 11 sling](/shop/cases-bags/f-stop-dyota-11-sling/) fits a DSLR or mirrorless camera in a padded section with four dividers. That section lifts out, so it also works as a day bag.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use a hiking camera bag as carry-on?', a: 'Often, but airlines set their own limits. Measure the pack when it is full, and check the size and weight rules before you fly.' },
+      { q: 'Is the ICU sold with the backpack?', a: 'Not always. Please check the product page, or [ask us](/contact/), before you order. An f-stop camera cube is an extra in many cases.' },
+      { q: 'Is the AJNA a good camera bag for travel?', a: 'Yes. At 37 litres it has room for camera gear and a few days of light clothing. It also looks like a normal pack.' },
+      { q: 'Which travel camera bag is best for one camera and two lenses?', a: 'The sling is enough. Move up to the backpack if you carry a tripod, a drone or warm clothes.' },
+    ],
+  },
+
+  glanz: {
+    title: 'Glanz Lighting, Reflector and Backdrop',
+    description: 'Shop Glanz lighting and studio basics: the LED-312 video light, a 110cm reflector kit, a green muslin backdrop and a cleaning kit. AUD inc. GST.',
+    h1: 'Glanz Lighting and Studio Accessories',
+    intro: 'Glanz lighting and studio gear covers the basics at a low cost. We stock an LED light, a reflector, a green backdrop and a camera cleaning kit.',
+    sections: [
+      {
+        heading: 'What Glanz lighting do you need to start?',
+        paragraphs: [
+          'One light and one reflector will do a lot. Put the light to one side of the face, a little above eye level. Hold the reflector on the other side to fill in the shadow. This simple set works for interviews, portraits and product shots, and it packs up in a minute.',
+          'The [LED-312](/shop/lighting-studio/glanz-led-312-varicolor-pro-video-and-dslr-led-light/) is an LED video light with 312 bulbs. The Glanz 312A LED light runs on batteries, and they come with it, along with a charger and a bag.',
+        ],
+      },
+      {
+        heading: 'Which side of the reflector should you use?',
+        paragraphs: [
+          'White is soft and the safest choice for faces. Silver is brighter and cooler, so it helps on dull days. Gold warms the skin, but it is easy to overdo. Black takes light away and adds shape. The clear white centre goes between the sun and the person, to soften hard light.',
+          'The [110cm kit](/shop/lighting-studio/glanz-5-in-1-reflector-kit-110cm/) is a 5 in 1 light reflector with all of these. It folds into a carry case.',
+        ],
+      },
+      {
+        heading: 'How do you light a green backdrop?',
+        paragraphs: [
+          'Light the cloth and the person apart. The green should be even from edge to edge, with no bright spots or folds. Keep the person about two metres in front, so that green light does not bounce onto their hair. Then use a second light on the person, set the way you like it.',
+          'The [chroma green muslin](/shop/lighting-studio/glanz-chroma-muslin-background-chroma-green-3m-x-6m/) is 3 x 6 metres. That is long enough to run along the floor, so this photography backdrop works for full body shots.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I change the colour of the Glanz LED light?', a: 'Yes. It goes from warm light at 3200K to daylight at 5600K, and you can dim it without steps.' },
+      { q: 'Is Glanz lighting good for video calls?', a: 'Yes. Place the light behind your screen, a little above it, and turn it down until your face looks natural.' },
+      { q: 'How do I get creases out of muslin?', a: 'Hang it overnight, or use a steamer from the back. Pull the edges tight with clamps before you shoot.' },
+      { q: 'What else should I buy?', a: 'A light stand, and a [cleaning kit](/shop/photography/glanz-large-camera-cleaning-kit/) for your lenses. [Contact us](/contact/) if you want help with a small studio list.' },
+    ],
+  },
+
+  haida: {
+    title: 'Haida Filters: 2-in-1 CPL and Variable ND',
+    description: 'Shop Haida filters that join a polariser and a 3 to 7 stop variable ND in one ring. Sizes 67, 72, 77 and 82mm. AUD inc. GST, Australian stock.',
+    h1: 'Haida Filters: PROII CPL-VND Range',
+    intro: 'These Haida filters do two jobs at once. Each one is a polariser and a variable ND filter in a single slim ring, so you carry less and swap less.',
+    sections: [
+      {
+        heading: 'What do these Haida filters do?',
+        paragraphs: [
+          'The ND part cuts the light by 3 to 7 stops, like sunglasses for your lens. That lets you use a wide aperture in the sun, or a slow shutter for smooth water. The polariser part cuts glare from water and glass, and makes a blue sky deeper. You turn the ring to set the strength.',
+          'Small dots on the front ring show each setting. You can come back to the same spot for the next shot, which is handy for video.',
+        ],
+      },
+      {
+        heading: 'Which size do you need?',
+        paragraphs: [
+          'Look for the number after the ø sign on the front of your lens, or inside the lens cap. That is the size in millimetres. If you own a few lenses, buy the filter for the largest one and use cheap step-up rings on the others. That costs far less than one filter each.',
+          'Sizes are [67mm](/shop/video/haida-proii-cpl-vnd-2-in-1-filter-67mm/), [72mm](/shop/video/haida-proii-cpl-vnd-2-in-1-filter-72mm/), [77mm](/shop/video/haida-proii-cpl-vnd-2-in-1-filter-77mm/) and [82mm](/shop/video/haida-proii-cpl-vnd-2-in-1-filter-82mm/).',
+        ],
+      },
+      {
+        heading: 'When is a variable ND the right choice?',
+        paragraphs: [
+          'It is best when the light keeps changing, such as at a wedding or on a travel shoot. One turn sets the exposure. A fixed ND filter is a better choice for very long exposures. On very wide lenses, any variable type can show a dark cross at its strongest setting, so stay away from the end stop.',
+          'A Haida CPL ND filter is also a neat option for a gimbal, because changing filters means balancing it again.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Haida vs NiSi filters: which should I buy?', a: 'Both make good glass. Compare the size, the range of stops and the price for the filter you need. We deliver Haida filters Australia wide, so [ask us](/contact/) if you want help to compare.' },
+      { q: 'Can I turn off the polariser?', a: 'No. It is built in. If you want an ND with no polariser effect, buy a separate Haida ND filter. If you only want less glare, buy a plain Haida CPL filter.' },
+      { q: 'Do Haida filters cause dark corners?', a: 'The frame is very slim to help prevent that. On ultra wide lenses, take off any other filter first.' },
+      { q: 'How do I clean them?', a: 'Blow off the dust, then wipe gently with a clean lens cloth. Keep each filter in its case when it is not on the lens.' },
+    ],
+  },
+
+  'hk-audio': {
+    title: 'HK Audio Polar Column PA Systems',
+    description: 'Shop HK Audio Polar 10 MK2 and Polar 12 MK2 column PA systems in black or white, with a 4-channel mixer and Bluetooth. AUD inc. GST.',
+    h1: 'HK Audio Polar Column PA Range',
+    intro: 'HK Audio is a German brand that makes PA gear for bands, DJs and venues. We stock the Polar MK2 range, which gives you a sub, a slim column and a mixer in one kit.',
+    sections: [
+      {
+        heading: 'Which HK Audio Polar should you choose?',
+        paragraphs: [
+          'The Polar 10 is the easier one to carry. It suits solo acts, speeches and small functions. The Polar 12 has a bigger 12 inch woofer in a larger box, so it gives you deeper bass. Pick it for DJ sets, full bands and dance floors. The controls are the same on both.',
+          'See the HK Audio Polar 10 in [black](/shop/dj-live-sound/hk-audio-polar-10-mk2-column-pa-system-black/) or [white](/shop/dj-live-sound/hk-audio-polar-10-mk2-column-pa-system-white/).',
+        ],
+      },
+      {
+        heading: 'Why use a column speaker?',
+        paragraphs: [
+          'It spreads sound wide and evenly. People at the side hear almost what people in the middle hear, and the front row is not blasted. It is also quick to set up. The sub sits on the floor and the poles slot into the top, so there are no tripods and fewer cables on show.',
+          'A portable column PA system also looks tidy at weddings. The HK Audio Polar 12 comes in [black](/shop/dj-live-sound/hk-audio-polar-12-mk2-column-pa-system-black/) and [white](/shop/dj-live-sound/hk-audio-polar-12-mk2-column-pa-system-white/).',
+        ],
+      },
+      {
+        heading: 'What can you plug in?',
+        paragraphs: [
+          'Both models have a built-in mixer with four channels. You can connect microphones, a guitar or a keyboard, and there is phantom power for condenser mics. Bluetooth 5.0 plays music from your phone. A USB-C port charges the phone too. For a small gig, you may not need a separate mixer at all.',
+          'If you own two, they can link over Bluetooth and play in stereo. That turns one column PA speaker system into a full left and right rig.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is HK Audio good for live bands?', a: 'Yes. For a loud drummer or a big crowd, choose the 12 inch model, or use two systems.' },
+      { q: 'Does it run on a battery?', a: 'The Polar MK2 models need mains power. If you play in parks, [ask us](/contact/) about battery powered systems.' },
+      { q: 'Where should I put the column?', a: 'Place it to one side, a little in front of your microphones, so that they do not pick it up and squeal.' },
+      { q: 'Do you sell HK Audio Australia wide?', a: 'Yes, we deliver to every state. These are large boxes, so see our [shipping page](/shipping/) for freight details.' },
+    ],
+  },
+
+  'iso-acoustics': {
+    title: 'IsoAcoustics Stands and Iso-Pucks',
+    description: 'Shop IsoAcoustics isolation for studio monitors and amps: ISO-155 desktop stands, Iso-Puck, Iso-Puck 76 and Iso-Puck Mini packs. AUD inc. GST.',
+    h1: 'IsoAcoustics Isolation Stands and Pucks',
+    intro: 'IsoAcoustics makes stands and pucks that stop your speakers from shaking the desk. The bass gets tighter, and you hear the speaker instead of the furniture.',
+    sections: [
+      {
+        heading: 'What does IsoAcoustics gear do?',
+        paragraphs: [
+          'It breaks the link between the speaker and the surface under it. A speaker shakes as it plays, and a desk or a shelf will ring along with it, which blurs the low notes. The soft joints in a stand or a puck soak up that movement. The effect is easiest to hear on kick drums and bass.',
+          'They do more than plain foam speaker isolation pads, because they also stop the speaker from sliding and rocking.',
+        ],
+      },
+      {
+        heading: 'Should you choose stands or pucks?',
+        paragraphs: [
+          'Choose stands for studio monitors on a desk. They lift the speaker and tilt it, so the tweeter points at your ears. Choose pucks when the height is already right, or for a guitar amp, a turntable or a sub. Pucks almost disappear under the gear, and you can use as many as the weight needs.',
+          'The [desktop stands](/shop/music-audio/isoacoustics-desktop-studio-monitor-isolation-stands/) are the IsoAcoustics ISO-155 size. They have 14 height and tilt settings and are rated to 40 lb, or about 18 kg, per speaker.',
+        ],
+      },
+      {
+        heading: 'How many pucks do you need?',
+        paragraphs: [
+          'Use at least three under each speaker, and four under a wide one. Place them near the edges for balance. Then check the total weight of your gear against the rating on the pack. If a puck is squashed flat, it cannot do its job, so add more or go up a size.',
+          'You can buy the [Iso-Puck 2 pack](/shop/music-audio/isoacoustics-iso-puck-speaker-isolation-puck-2-pack/), the larger [Iso-Puck 76 2 pack](/shop/music-audio/isoacoustics-iso-puck-76-2-per-pack/) or the [Mini 8 pack](/shop/music-audio/isoacoustics-iso-puck-mini-pack-8-per-pack/). The Iso Acoustics Iso-Puck Mini is for small speakers.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do IsoAcoustics stands stop noise to the neighbours?', a: 'They cut the vibration that goes into the floor or the desk. They do not block sound in the air, so turn down at night.' },
+      { q: 'Can I use an IsoAcoustics Iso-Puck under a guitar amp?', a: 'Yes. It helps on hollow stages and wooden floors, where an amp can boom.' },
+      { q: 'Do IsoAcoustics speaker stands suit hi-fi speakers?', a: 'Yes, as long as the base fits and the weight is within the limit. The ISO-155 is 155mm wide and 190mm deep.' },
+      { q: 'Is this IsoAcoustics Australia stock?', a: 'Yes. It is genuine Australian stock with a local warranty. [Contact us](/contact/) with your speaker model if you are unsure of the size.' },
+    ],
+  },
+
+  lacie: {
+    title: 'LaCie Hard Drive Range: 1big and 2big Dock',
+    description: 'Choose a LaCie hard drive for the desk: the 20TB 1big Dock, or the two-bay 2big Dock in 16TB, 48TB and 60TB. AUD inc. GST, Australian stock.',
+    h1: 'LaCie Hard Drive Range for Studios',
+    intro: 'Each LaCie hard drive on this page is a desktop dock. It stores your footage, and it also gives your laptop more ports through a single cable.',
+    sections: [
+      {
+        heading: 'Which LaCie hard drive suits your work?',
+        paragraphs: [
+          'Decide between one drive and two. The 1big has one drive inside, so it is simple and takes up less room. The 2big has two drives that work as a team. They can run together for speed and space, or they can copy each other, so a failed drive does not stop your day.',
+          'The [1big Dock 20TB](/shop/computers/lacie-1big-dock-20tb-7200rpm-thunderbolt-3-external-desktop-hard-drive/) is the single drive model. The [2big Dock 16TB](/shop/computers/lacie-16tb-2big-dock-v2-thunderbolt-3-usb-c-external-desktop-hard-drive/) is the smallest pair.',
+        ],
+      },
+      {
+        heading: 'How much space do you need for video?',
+        paragraphs: [
+          'Look at what you shot last year and double it. One hour of 4K can take from about 50GB to several hundred, and it depends on the format. Remember that a mirrored pair gives you half of the number on the box. A 48TB unit set to mirror gives you 24TB to use.',
+          'For big libraries, see the [48TB 2big](/shop/computers/lacie-48tb-2big-dock-2-bay-thunderbolt-3-raid-array-black/) and the [60TB 2big](/shop/computers/lacie-60-tb-2big-dock-v2-thunderbolt-4-usb-c-external-desktop-hard-drive/).',
+        ],
+      },
+      {
+        heading: 'Is a dock with a drive inside worth it?',
+        paragraphs: [
+          'Yes, if you use a laptop with few ports. You plug in one cable, and the laptop gets its storage, a link to a monitor and some charge. The dock also has card slots, so you can copy footage straight onto the drive. If you work from a desktop with lots of ports, a plain drive costs less.',
+          'The 2big models use Seagate IronWolf Pro drives that spin at 7200 rpm and are built for heavy use.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a LaCie hard drive good for editing?', a: 'Yes, for most HD and 4K work, and more so with two drives set for speed. For heavy raw footage, edit from a LaCie SSD and store it on the big drive.' },
+      { q: 'Do LaCie hard drives work on Windows and Mac?', a: 'Yes. Some come set up for Mac and some for both. You may need to reformat the drive first, which wipes it.' },
+      { q: 'Do you sell a LaCie Rugged?', a: 'This page has desktop models. If you want a LaCie external hard drive for travel, or a smaller LaCie 8TB unit, [ask us](/contact/) what we can get.' },
+      { q: 'Is a mirrored LaCie HDD a backup?', a: 'No. It protects you from one failed drive, not from theft or a deleted file. Keep another copy in a different place.' },
+    ],
+  },
+
+  leblanc: {
+    title: 'Leblanc Student Saxophone, Clarinet & Flute',
+    description: 'Choose a Leblanc student saxophone in alto or tenor, or a student clarinet or flute. Made for school bands. AUD inc. GST, Australian stock.',
+    h1: 'Leblanc Student Saxophone, Clarinet and Flute',
+    intro: 'A Leblanc student saxophone is made for small hands and busy school bags. The student range also has a clarinet and a flute, and we stock all four.',
+    sections: [
+      {
+        heading: 'Which student saxophone should a beginner choose?',
+        paragraphs: [
+          'Most beginners start on the alto. It is lighter, the keys are closer together and it needs less air. It also costs less than a tenor. Choose the tenor if the player is taller, or if the band needs one. The fingering is the same on both, so it is easy to switch later on.',
+          'The [LAS211](/shop/brass-woodwind/leblanc-las211-student-eb-alto-saxophone/) is the student alto saxophone. The [LTS211](/shop/brass-woodwind/leblanc-lts211-student-bb-tenor-saxophone/) is the tenor. Both play up to high F sharp.',
+        ],
+      },
+      {
+        heading: 'What should you look for in a student clarinet?',
+        paragraphs: [
+          'Look for a plastic body and strong keys. Plastic does not crack when the weather changes, and it copes with a bus trip better than wood does. The keys should feel light, and close with no gap. A teacher can check this in a minute, and can also suggest a reed strength to begin with.',
+          'The [LCL211S Debut](/shop/brass-woodwind/leblanc-lcl211s-debut-student-bb-clarinet/) is a beginner clarinet with an ABS body and silver-plated keys.',
+        ],
+      },
+      {
+        heading: 'Is a closed hole flute better for beginners?',
+        paragraphs: [
+          'Yes, for most. On a closed hole flute the keys seal by themselves, so small fingers do not have to cover a gap. A split E part helps with high E, a note that many learners find hard. Players can move to open holes later, once their hands have grown and their teacher agrees.',
+          'The [LFL211E](/shop/brass-woodwind/leblanc-lfl211e-student-concert-flute-in-c-closed-hole-split-e/) is a silver-plated concert flute with closed holes, an offset G and split E.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What age can a child start on a student saxophone?', a: 'Many start at about nine or ten, when they can reach the keys and hold the weight. A good neck strap helps.' },
+      { q: 'Is the LAS211 a good alto saxophone for beginners?', a: 'Yes. The keys are set close together for smaller hands, and the bell brace helps it to cope with school use.' },
+      { q: 'What else do we need to buy?', a: 'Reeds for a sax or a clarinet, a cleaning cloth, a music stand and a tuner. Ask the teacher which reeds to get.' },
+      { q: 'Can we pay in parts?', a: 'Yes. Our [financing page](/financing/) shows the ways to spread the cost of an instrument.' },
+    ],
+  },
+
+  'mee-audio': {
+    title: 'MEE Audio Wired In Ear Monitors',
+    description: 'Compare MEE Audio wired in ear monitors: MX1, MX2, MX3 and MX4 PRO, with one to four drivers and cables you can replace. AUD inc. GST.',
+    h1: 'MEE Audio Wired In Ear Monitors',
+    intro: 'These wired in ear monitors from MEE Audio are made for the stage. All four resist sweat and have cables that you can swap when one breaks.',
+    sections: [
+      {
+        heading: 'Which wired in ear monitors suit your instrument?',
+        paragraphs: [
+          'Think about what you need to hear. Drummers and bass players like more low end. Singers and guitarists want clear mids, because that is where voices sit. If you mix or play in a busy band, more drivers help you to pick out each part. If it is your first pair, start with the single driver model.',
+          'The [MEE Audio MX1 PRO](/shop/dj-live-sound/mee-audio-mx1-pro-in-ear-monitors-clear/) has one driver and a balanced sound. The [MEE Audio MX2 PRO](/shop/dj-live-sound/mee-audio-mx2-pro-in-ear-monitors-clear/) has more bass, and grew out of a drummers’ model.',
+        ],
+      },
+      {
+        heading: 'What do more drivers give you?',
+        paragraphs: [
+          'Each driver handles part of the sound, so none of them has to do it all. You hear more detail when many instruments play together. More is not always better, though. Fit makes a bigger difference than the number of drivers, because a loose tip loses the bass and lets in noise from the stage.',
+          'The [MEE Audio MX3 PRO](/shop/dj-live-sound/mee-audio-mx3-pro-in-ear-monitors-clear/) has three drivers. The [MEE Audio MX4 PRO](/shop/dj-live-sound/mee-audio-mx4-pro-in-ear-monitors-clear/) has four, and is the top model.',
+        ],
+      },
+      {
+        heading: 'How do you use them on stage?',
+        paragraphs: [
+          'Plug them into a headphone output on a mixer, or into a wireless belt pack. Ask the engineer for a mix with your own voice or instrument on top. Start with the volume low and raise it slowly. Keep both ears in, since taking one out makes people turn the other one up too far.',
+          'In ear monitors for musicians also protect your hearing, as they block some of the stage noise and let you listen at a lower level.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use wired in ear monitors with a wireless system?', a: 'Yes. The earphones plug into the belt pack, and the pack receives the sound. You can keep the same pair if you change systems.' },
+      { q: 'Do they work with a phone?', a: 'Yes, if the phone has a headphone socket or an adapter. A second cable with a headset function comes in the box.' },
+      { q: 'Which ear tips should I use?', a: 'Try every size. The right one stays in when you sing, and the bass sounds full. It can be a different size in each ear.' },
+      { q: 'Can I return MEE Audio in ear monitors?', a: 'Please read our [returns page](/returns/) before you open the tips, as they are worn in the ear. Ask us first if you are not sure about the fit.' },
+    ],
+  },
+
+  microsoft: {
+    title: 'Microsoft Surface Laptops: 13.8 & 15 Inch',
+    description: 'Compare Microsoft Surface laptops with Snapdragon X chips, 16GB of memory and 512GB of storage in 13.8 and 15 inch sizes. AUD inc. GST.',
+    h1: 'Microsoft Surface Laptops for Creative Work',
+    intro: 'The Microsoft Surface laptops we stock are thin, quick and made to last all day on a charge. All four are 7th Edition Copilot+ PCs with a touch screen.',
+    sections: [
+      {
+        heading: 'Which Microsoft Surface laptops should you compare?',
+        paragraphs: [
+          'Start with the screen. The 13.8 inch models are easy to carry and fit on a plane tray. The 15 inch model gives you more room for a timeline or two windows side by side. Then look at the chip. X Plus is fine for office work and light edits, and X Elite is faster for heavy jobs.',
+          'The best value is the [13.8 inch X Plus](/shop/computers/microsoft-surface-laptop-13-8in-snapdragon-x-plus-16gb-512gb-ssd-platinum/). The Surface Laptop 15 inch is the [X Elite in black](/shop/computers/microsoft-surface-laptop-15in-snapdragon-x-elite-16gb-512gb-ssd-black/).',
+        ],
+      },
+      {
+        heading: 'Will your programs run on a Snapdragon chip?',
+        paragraphs: [
+          'Most will, but check first. These laptops use Arm chips, which are not the same as Intel or AMD. The big names have Arm versions, and Windows can run many others through a built-in translator. Some audio plug-ins, drivers for older hardware and certain games do not work. Look up your key programs before you buy.',
+          'This matters most for studio gear. An audio interface or a capture card needs a driver made for Windows on Arm.',
+        ],
+      },
+      {
+        heading: 'Is 16GB of memory enough?',
+        paragraphs: [
+          'It is enough for documents, web work, photo editing and simple video. The memory cannot be added later, so think about the next four years and not just today. The 512GB drive fills up fast with video. Plan on an external drive for your projects, and keep the inside drive for programs.',
+          'All four share the same 16GB and 512GB. The X Elite 13.8 inch comes in [Sapphire](/shop/computers/microsoft-surface-laptop-7th-copilot-pc-13-8in-x-elite-12c-16gb-512gb-ssd-sapphi/) and [Dune](/shop/computers/microsoft-surface-laptop-13-8in-snapdragon-x-elite-16gb-512gb-ssd-dune/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is this the latest Surface laptop?', a: 'These are the 7th Edition. Microsoft updates the line often, so [ask us](/contact/) if you want to know what else we can order.' },
+      { q: 'How do they differ from the Surface Laptop 6?', a: 'The Surface Laptop 6 was a business model with Intel chips. The 7th Edition moved to Snapdragon, with longer battery life.' },
+      { q: 'Is there a Surface Laptop Pro?', a: 'No. Surface Pro is a tablet with a keyboard that clips on. Surface Laptop has a fixed keyboard, which is better on your lap.' },
+      { q: 'Are Microsoft Surface laptops good for photo editing?', a: 'Yes. The bright touch screen is sharp, and the main photo programs run well. Surface laptops suit travel in particular.' },
+    ],
+  },
+
+  promuco: {
+    title: 'Promuco Drumsticks, Brushes and Rods',
+    description: 'Shop Promuco drumsticks and quiet options: the John Bonham signature sticks, nylon and wire brushes, and bamboo rods. AUD inc. GST.',
+    h1: 'Promuco Drumsticks, Brushes and Rods',
+    intro: 'Promuco drumsticks are best known for the pair that John Bonham used in the 1970s. We stock those, along with brushes and rods for quieter playing.',
+    sections: [
+      {
+        heading: 'Who are the Bonham Promuco drumsticks for?',
+        paragraphs: [
+          'They are for drummers who hit hard and like a solid stick. Bonham called his the Trees, which tells you a lot. These copy the size and weight of his own pair and carry his logo. They are 41cm long with a wooden tip. New players and jazz drummers may like something lighter.',
+          'See the [John Bonham signature sticks](/shop/drums-percussion/promuco-john-bonham-signature-premium-hickory-drumsticks-p19015jb/). They are premium hickory drumsticks.',
+        ],
+      },
+      {
+        heading: 'When should you use brushes or rods?',
+        paragraphs: [
+          'Use them when sticks are too loud. Brushes are the softest and can sweep across the snare, which suits jazz, ballads and small rooms. Rods sit in the middle. They still give you a clear hit, but with less volume, so they work for cafes, acoustic sets and practice at home.',
+          'The [bamboo rods](/shop/drums-percussion/promuco-bamboo-rods-fat-p1805/) are the louder of the two. If you know Vic Firth hot rods, the idea is the same.',
+        ],
+      },
+      {
+        heading: 'Are nylon or wire brushes better?',
+        paragraphs: [
+          'Wire is the classic choice. It has a crisp sound and a nice sweep on a coated drum head. Nylon is a bit warmer and louder, and it lasts longer if you play hard. Both of these pull back into the handle, so you can change how wide they spread, and they stay safe in a stick bag.',
+          'Compare the [wire brushes](/shop/drums-percussion/promuco-wire-brushes-medium-p1806/) with the [nylon brushes](/shop/drums-percussion/promuco-retractable-nylon-brushes-p1807/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Promuco drumsticks good for beginners?', a: 'The Bonham model is on the heavy side. Most beginners do better with a lighter 5A stick, then move up if they like more weight.' },
+      { q: 'Why are most drumsticks hickory?', a: 'Drumsticks in hickory soak up shock well, so your hands get less tired. The wood is also strong for its weight.' },
+      { q: 'Can I use rods on an electronic kit?', a: 'Better not. Splinters can mark mesh heads and rubber pads. Use normal drumsticks for drums with electronic pads.' },
+      { q: 'How long do brushes last?', a: 'It depends on how you play. Pull the wires in when you finish, and do not use them for rim shots. See our [returns page](/returns/) if yours arrive damaged.' },
+    ],
+  },
+
+  qnap: {
+    title: 'QNAP NAS Range: 2, 4 and 6 Bay Models',
+    description: 'Compare each QNAP NAS we stock: the TS-233, TS-433, TS-464 and TVS-h674, from two bays for home to six for a studio. AUD inc. GST.',
+    h1: 'QNAP NAS Storage Range',
+    intro: 'A QNAP NAS is a box of drives that everyone on your network can reach. We stock four, from a small home unit to one that a video team can edit from.',
+    sections: [
+      {
+        heading: 'Which QNAP NAS is right for you?',
+        paragraphs: [
+          'Count your users and your files. For a home with photos and backups, two bays are enough. For a small office, four bays give you more space and better protection. For a team that edits video from the same place, you want a faster chip, more memory and six bays. It is wise to buy one size up.',
+          'The [QNAP TS 233](/shop/computers/qnap-ts-233-2-bay-nas-with-arm-2-0ghz-quad-core-cpu-and-2gb-ram/) is the home model. The [TVS-h674](/shop/computers/qnap-tvs-h674-i5-32g-6-bay-nas-with-i5-12400-cpu-and-32gb-ram/) is the studio one, with a Core i5 and 32GB of memory.',
+        ],
+      },
+      {
+        heading: 'How do the two four bay models differ?',
+        paragraphs: [
+          'The chip and the memory are the main points. The TS-433 has an Arm chip and 4GB, which is fine for storing files and running backups. The TS-464 has an Intel Celeron and 8GB, so it copes better with more people, apps and video playback. If you only want a safe place for files, save the money.',
+          'Compare the [QNAP TS 433](/shop/computers/qnap-ts-433-4g-4-bay-diskless-nas-with-arm-cortex-a55-2ghz-cpu-4gb-ram/) with the [TS-464](/shop/computers/qnap-ts-464-8g-4-bay-nas-with-celeron-2-9ghz-quad-core-cpu-and-8gb-ram/). Each is a QNAP 4 bay NAS.',
+        ],
+      },
+      {
+        heading: 'What else do you need to buy?',
+        paragraphs: [
+          'You need hard drives, as a NAS is normally sold without them. Pick drives made for NAS use, since they are built to run all day. Buy at least two of the same size, so that one can fail without losing your files. You also need a network cable and a spare port on your router.',
+          'With QNAP NAS drives, keep a cold spare on the shelf if your work depends on it. Swapping a failed drive then takes minutes.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a QNAP NAS a backup?', a: 'Only in part. It guards against one failed drive. You still need a second copy somewhere else, in case of fire, theft or ransomware.' },
+      { q: 'QNAP vs Synology: which is better?', a: 'QNAP often gives you more hardware for the price. Synology is known for simple software. If you like to adjust settings, QNAP is a good fit.' },
+      { q: 'Can I edit video from QNAP NAS storage?', a: 'Yes, with the right model and a fast network. The QNAP TS-464-8G NAS suits light work, and the TVS-h674 is for a team.' },
+      { q: 'Is it hard to set up?', a: 'No. You fit the drives, plug it in and follow the steps in a web browser. [Ask us](/contact/) if you want help to choose drives.' },
+    ],
+  },
+
+  'radial-engineering': {
+    title: 'Radial Engineering Isolators and Switchers',
+    description: 'Shop Radial Engineering problem solvers: the BigShot EFX loop switcher, SB-6 isolator, SB-5W wall DI and Power-1 rack unit. AUD inc. GST.',
+    h1: 'Radial Engineering Isolators, DI and Switchers',
+    intro: 'Radial Engineering makes solid boxes that fix common sound problems, such as hum, noise and tone loss. We stock four of them on this page.',
+    sections: [
+      {
+        heading: 'Which Radial Engineering box fixes hum?',
+        paragraphs: [
+          'Use an isolator when hum starts as soon as you join two pieces of gear. The cause is often a ground loop, where both units are earthed in different places. The isolator passes the sound through a transformer and breaks that path. It has no power supply, so there is nothing to plug in or turn on.',
+          'The [Radial Engineering SB 6](/shop/audio-visual/radial-engineering-stagebug-sb-6-isolator/) is a stereo line isolator. Put it between a DJ mixer or a laptop interface and the PA.',
+        ],
+      },
+      {
+        heading: 'When do you need a DI?',
+        paragraphs: [
+          'You need one when a laptop, a phone or a keyboard has to go into a mixer that is far away. A direct box turns the signal into a balanced one, which can run a long way with no noise. For a meeting room, a DI in the wall is tidy, and no one can walk off with it.',
+          'The [SB-5W](/shop/audio-visual/radial-engineering-stagebug-sb5w-wall-mounted-stereo-direct-box/) is a wall mounted stereo model, made for North American wall boxes, so check the fit first. If you want a Radial DI box for the stage, see our [Radial page](/brands/radial/).',
+        ],
+      },
+      {
+        heading: 'What does a loop switcher do for guitarists?',
+        paragraphs: [
+          'It takes a group of pedals in and out of your sound with one tap. When the loop is off, your guitar skips those pedals completely, so your clean tone stays clean. It also saves you from tap dancing. You can set up a solo sound with three pedals, then bring it all in at once.',
+          'The [BigShot EFX](/shop/audio-visual/radial-engineering-bigshot-efx-effects-loop-switcher/) does this with true bypass. For racks, the [Power-1](/shop/audio-visual/radial-engineering-power-1-surge-suppressor-and-power-conditioner/) guards your gear from power spikes in one rack space.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Radial Engineering the same as Radial?', a: 'Yes. It is one company in Canada. We list some of its products under each name, so look at both pages.' },
+      { q: 'Does a Radial direct box need phantom power?', a: 'Some do and some do not. Passive models need no power. Active ones take 48V from the mixer.' },
+      { q: 'What is the difference between a Radial Engineering DI and an isolator?', a: 'A Radial Engineering direct box changes an instrument or laptop signal to suit a mic input. An isolator keeps the level the same and just removes the hum.' },
+      { q: 'Do you have Radial Engineering Australia stock?', a: 'Yes. It is genuine Australian stock with a local warranty. [Contact us](/contact/) if you are not sure which box you need.' },
+    ],
+  },
+
+  samyang: {
+    title: 'Samyang Sony FE Lenses and XEEN Cine',
+    description: 'Shop Samyang Sony FE lenses: the 18mm f/2.8, and the V-AF 24mm and 35mm T1.9 for video. Plus the XEEN CF 50mm T1.5. AUD inc. GST.',
+    h1: 'Samyang Sony FE Lenses and XEEN Cine Lens',
+    intro: 'Samyang Sony FE lenses give you full frame quality for less than most own brand glass. We stock three autofocus models and one XEEN cinema lens.',
+    sections: [
+      {
+        heading: 'Which Samyang Sony FE lenses are best for video?',
+        paragraphs: [
+          'Look at the V-AF lenses. They are made for video first, and still have autofocus. The V-AF lenses share the same shape and size, so you can swap one for another on a gimbal and hardly need to balance it again. T1.9 is bright enough for a dim room and gives a soft background.',
+          'Choose the [24mm T1.9](/shop/photography/samyang-24mm-t1-9-v-af-lens-sony-fe-mount/) for small spaces and walking shots. The [35mm T1.9](/shop/photography/samyang-35mm-t1-9-v-af-lens-sony-fe-mount/) is the 35mm Samyang Sony users pick for people and interviews.',
+        ],
+      },
+      {
+        heading: 'What is the 18mm lens good for?',
+        paragraphs: [
+          'It suits travel, buildings and landscapes. It sees a 100 degree view on a full frame camera, so you can fit in a whole room or a wide valley. It weighs only 145 grams, which is less than many phones. Keep the camera level, because buildings lean in when you tilt a wide lens up or down.',
+          'See the [18mm f/2.8](/shop/photography/samyang-18mm-f-2-8-super-wide-af-lens-sony-fe-mount/). It is an easy lens to leave on a small body all day.',
+        ],
+      },
+      {
+        heading: 'What sets the XEEN lens apart?',
+        paragraphs: [
+          'It is a true cinema lens, so you focus by hand. The focus ring turns a long way for fine control, and it has teeth for a follow focus. Every lens in the set keeps its gears in the same place, which makes swaps fast. The barrel uses carbon fibre to keep the weight down.',
+          'The [XEEN CF 50mm T1.5](/shop/video/samyang-xeen-cf-50mm-t1-5/) is a good first buy among XEEN cinema lenses. Ask us to confirm the mount before you order.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Samyang Sony FE lenses work on APS-C bodies?', a: 'Yes. The picture is cropped, so a 24mm looks like about 36mm. The Samyang Sony FE mount is the same E-mount.' },
+      { q: 'What are the best Samyang lenses for Sony beginners?', a: 'Start with the 35mm if you film people. Start with the 18mm if you travel and like wide views.' },
+      { q: 'What is the difference between T1.9 and f/1.9?', a: 'An f number is worked out from the lens size. A T number is the light that really gets through, so it is more exact for video.' },
+      { q: 'Where can I buy a Samyang lens in Australia?', a: 'Right here. We send each Samyang lens Australia wide, with a local warranty. [Contact us](/contact/) for other focal lengths.' },
+    ],
+  },
+
+  savarez: {
+    title: 'Savarez Strings: Classical and Gypsy Jazz',
+    description: 'Shop Savarez strings for classical guitar in normal or high tension, and Argentine loop end sets for gypsy jazz. AUD inc. GST, Australian stock.',
+    h1: 'Savarez Strings for Classical and Gypsy Jazz Guitar',
+    intro: 'Savarez strings are made in France and are a long time favourite of classical players. We stock two nylon sets and two for gypsy jazz guitar.',
+    sections: [
+      {
+        heading: 'Which Savarez strings do you need?',
+        paragraphs: [
+          'Match the string to the guitar. A classical guitar takes nylon strings that tie at the bridge. A gypsy jazz guitar takes steel strings with a loop at the end that hooks onto a tailpiece. Never put steel strings on a classical guitar, because the extra pull can bend the neck or lift the bridge.',
+          'The Savarez classical guitar strings are the 520 sets. The Savarez Argentine strings are the 1510 sets.',
+        ],
+      },
+      {
+        heading: 'Should you choose normal or high tension?',
+        paragraphs: [
+          'Normal tension is easier on the fingers and suits most players and guitars. High tension feels firmer and can sound louder, and it helps players with a strong right hand. If your guitar buzzes a little, more tension may help. If your fingers get sore or the guitar is old, stay with normal.',
+          'The [Savarez 520R](/shop/guitars-basses/savarez-classical-guitar-strings-set-normal-tension-520r/) is the normal set with the red card. The [Savarez 520 P](/shop/guitars-basses/savarez-classical-guitar-strings-set-high-tension-520p/) is the high tension set.',
+        ],
+      },
+      {
+        heading: 'Which gypsy jazz set should you use?',
+        paragraphs: [
+          'The 10-45 set is the light one, and it is the usual choice for fast lead playing in the Django style. The 11-46 set is a little heavier. It gives more volume for rhythm and stands up to a hard pick. Both sets have silver plated windings over a steel core, for a bright and dry sound.',
+          'See the [10-45 set](/shop/guitars-basses/savarez-1510-argentine-gypsy-jazz-loop-end-guitar-string-set-10-45/) and the [11-46 set](/shop/guitars-basses/savarez-1510mf-argentine-gypsy-jazz-loop-end-guitar-string-set-11-46/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How long do Savarez strings last?', a: 'If you play every day, change them every one to three months. The bass strings go dull first. Wash your hands before you play and they will last longer.' },
+      { q: 'Why do new nylon strings go out of tune?', a: 'They stretch for a few days. Tune up, pull each string gently and tune again. Savarez nylon strings settle after some playing.' },
+      { q: 'What does rectified nylon mean?', a: 'The string is ground to an even thickness. It feels slightly rough and helps the note stay in tune along the neck.' },
+      { q: 'Can I get other Savarez guitar strings?', a: 'We list these four now. [Ask us](/contact/) about carbon trebles or other tensions and we will check with the supplier.' },
+    ],
+  },
+
+  shape: {
+    title: 'SHAPE Camera Accessories, Cart and Mounts',
+    description: 'Shop SHAPE camera accessories for set: the Wagon 40 cart, a 100mm bowl kit, a VESA monitor mount and a slim BNC cable. AUD inc. GST.',
+    h1: 'SHAPE Camera Accessories and Camera Cart',
+    intro: 'SHAPE camera accessories are made in Canada for working crews. This page covers the cart side of the range, with mounts and a cable to go with it.',
+    sections: [
+      {
+        heading: 'Which SHAPE camera accessories help on set?',
+        paragraphs: [
+          'A cart saves the most time. It holds the built camera, the monitors and the cases in one place, and it rolls to the next set-up. Without one, someone carries it all, again and again. Once you have a cart, add mounts, so that screens and tripod heads have a proper home and nothing sits loose.',
+          'The [Wagon 40](/shop/audio-visual/shape-wagon-40-camera-cart/) has large wheels for rough ground. It is one to compare if you are also looking at a Tilta camera cart.',
+        ],
+      },
+      {
+        heading: 'What does a 100mm bowl do on a cart?',
+        paragraphs: [
+          'It lets you sit a fluid head on the cart, just as you would on a tripod. You can park the camera there between takes, still ready to shoot, or film from the cart on a smooth floor. Check the size of your head first. A 100mm bowl fits a 100mm head, and a 75mm head needs a ring.',
+          'The [100mm bowl kit](/shop/audio-visual/shape-100mm-bowl-kit-for-camera-cart/) is one of the most useful camera cart accessories. Ask us which carts it fits.',
+        ],
+      },
+      {
+        heading: 'How do you mount a monitor on a stand?',
+        paragraphs: [
+          'Use a VESA plate with a stand fitting. The plate screws to the four holes on the back of the monitor, and the other end grips the stand. Check two things: the hole spacing on the monitor, and its weight. Then put a sandbag on the stand, because a screen makes it top heavy.',
+          'The [push-button mount](/shop/audio-visual/shape-push-button-vesa-monitor-mount-to-c-stand-or-baby-pin/) clips onto a C-stand or a baby pin. It is quicker to use than most VESA mounts.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you sell a SHAPE camera cage?', a: 'Not on this page. If you want a SHAPE camera rig or cage, [tell us](/contact/) your camera model and we will check what we can order.' },
+      { q: 'What is the slim BNC cable for?', a: 'It carries SDI video from a camera to a monitor or a transmitter. The [24 inch cable](/shop/cables-connectors/shape-90-degree-skinny-bnc-cable-24-blue/) has an angled plug for tight rigs.' },
+      { q: 'Will these SHAPE camera accessories fit other carts?', a: 'Some will, if the bars and holes match. Send us a photo of your cart and we will compare the sizes.' },
+      { q: 'How is a cart delivered?', a: 'It ships as large freight. See our [shipping page](/shipping/), and check that you have room to unpack it.' },
+    ],
+  },
+
+  skb: {
+    title: 'SKB Acoustic Guitar Hard Case Range',
+    description: 'Find an SKB acoustic guitar hard case for a dreadnought, 000, Taylor GS Mini or thin-line guitar. Moulded shell, plush lining. AUD inc. GST.',
+    h1: 'SKB Acoustic Guitar Hard Case Range',
+    intro: 'An acoustic guitar hard case is the best protection you can buy for travel and storage. SKB moulds each one to suit a body shape, with a padded lining.',
+    sections: [
+      {
+        heading: 'Which acoustic guitar hard case fits your guitar?',
+        paragraphs: [
+          'Measure the body, not the brand. Take the length of the body, the width at the widest part and the depth at the deepest part. Then compare them with the maximum sizes for the case. The guitar should sit snugly and not slide, but you should never have to press the lid down to close it.',
+          'The [SKB dreadnought case](/shop/guitars-basses/skb-acoustic-dreadnought-guitar-case-black-guitar-not-included/) takes a body up to about 52cm long and 42cm wide. The [SKB 000 case](/shop/guitars-basses/skb-000-grand-concert-acoustic-guitar-case-black/) takes one up to about 50cm by 39cm.',
+        ],
+      },
+      {
+        heading: 'Is there a case for a small or thin guitar?',
+        paragraphs: [
+          'Yes, and it is worth getting the right one. A small guitar in a big case will bang around inside. The Taylor GS Mini has its own case, because its body is only about 47cm long. Thin-line and classical guitars fit a case with less depth, so the body does not move up and down.',
+          'See the [Taylor GS Mini case](/shop/guitars-basses/skb-taylor-gs-mini-acoustic-guitar-case-black-guitar-not-included/) and the [thin-line and classical guitar case](/shop/guitars-basses/skb-thin-line-acoustic-classical-guitar-case-black-guitar-not-included/).',
+        ],
+      },
+      {
+        heading: 'Do you need a hard case or a gig bag?',
+        paragraphs: [
+          'Get a hard case if the guitar goes in a van, a plane or a shed, or if it stays in storage. A gig bag is lighter and easier to carry on a train, but it will not stop a heavy knock. If the guitar cost more than a few hundred dollars, a hard case is cheap insurance.',
+          'An SKB guitar case has bumpers in the shell and support along the neck, which is the part that breaks most often.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I fly with an acoustic guitar hard case?', a: 'Yes. Slacken the strings a little, and pack around the headstock. Ask the airline if you can take it on board, as a flight case is stronger for the hold.' },
+      { q: 'Is the guitar included?', a: 'No. The price is for the case only.' },
+      { q: 'Does the SKB GS Mini case lock?', a: 'Yes. It has TSA accepted locks, so staff at the airport can open it without breaking it.' },
+      { q: 'What if my SKB acoustic guitar case does not fit?', a: 'Measure first and you should be fine. If it is wrong, our [returns page](/returns/) explains what to do.' },
+    ],
+  },
+
+  'solar-guitars': {
+    title: 'Solar Guitars Headless 7-String and Pedals',
+    description: 'Shop Solar Guitars: the H2.7C headless 7-string, plus the CHUG Lite, CHUG CAPO and CHUG SOLO pedals for heavy tones. AUD inc. GST.',
+    h1: 'Solar Guitars Headless 7-String and CHUG Pedals',
+    intro: 'Solar Guitars was started by touring metal player Ola Englund. We stock the headless H2.7C and three pedals that are built around tight, heavy riffs.',
+    sections: [
+      {
+        heading: 'What is special about Solar Guitars headless models?',
+        paragraphs: [
+          'There is no headstock, so the guitar is shorter, lighter and better balanced. It fits in more places and does not dip at the neck when you let go. The H2.7C has seven strings and a slanted fret layout. The low strings are longer, which keeps them tight, and the high strings stay easy to bend.',
+          'The [H2.7C](/shop/guitars-basses/solar-h2-7c-headless-7-string-electric-guitar-carbon-black/) makes a serious headless travel guitar. It has a basswood body, 24 frets and a gig bag.',
+        ],
+      },
+      {
+        heading: 'Which CHUG pedal should you buy first?',
+        paragraphs: [
+          'Start with the distortion if your amp does not get heavy enough. It has bass, treble and strong control of the mids, which is what shapes a metal tone. If you are happy with your gain but tune down a lot, the pitch pedal will save you more time than anything else on the board.',
+          'The [CHUG Lite](/shop/amps-effects/solar-chug-lite-high-gain-distortion-pedal/) is the small CHUG distortion pedal. The [CHUG CAPO](/shop/amps-effects/solar-chug-capo-low-latency-professional-pitch-pedal/) moves your pitch up or down by as many as 12 semitones.',
+        ],
+      },
+      {
+        heading: 'What does the CHUG SOLO do?',
+        paragraphs: [
+          'It puts three lead effects in one box. The doubler makes single notes sound thicker. The echo runs from a short slap to a long two second delay, and it is filtered so that it stays out of the way. The reverb adds space. You set them once and step on a single pedal when your solo starts.',
+          'See the [CHUG SOLO](/shop/amps-effects/solar-guitars-chug-solo-3-in-1-doubler-echo-reverb-pedal/). It goes well after a distortion pedal, or in an effects loop.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Solar Guitars only for metal?', a: 'They are made with metal in mind, but the necks and pickups suit rock and fusion too. Roll back the volume for cleaner sounds.' },
+      { q: 'Is a Solar Guitars 7 string hard to learn on?', a: 'It takes some practice, as the neck is wider. If you already play a six string, give it a couple of weeks.' },
+      { q: 'How do S by Solar guitars differ?', a: 'S by Solar guitars are the lower priced line. See them on our [S by Solar page](/brands/s-by-solar/).' },
+      { q: 'Do Solar Guitars CHUG pedal models include power?', a: 'Check the product page. The CHUG Lite needs a 9V supply that is sold on its own. For Solar Guitars Australia stock and parts, [contact us](/contact/).' },
+    ],
+  },
+
+  spl: {
+    title: 'SPL Audio Compressor and Control Range',
+    description: 'Shop SPL Audio studio gear: the VENOS tube bus compressor in black or red, the 2Control monitor controller and Volume 2. AUD inc. GST.',
+    h1: 'SPL Audio Compressor and Monitor Control Range',
+    intro: 'SPL Audio designs high end studio gear in Germany. We stock its VENOS stereo compressor and two units that control how you listen.',
+    sections: [
+      {
+        heading: 'What is SPL Audio known for?',
+        paragraphs: [
+          'It is known for clean, high voltage analog gear. Many of its units run at 120 volts inside, which is far more than normal studio gear. That leaves a lot of room before the sound starts to break up. Engineers use it for mixing and mastering, where small faults are easy to hear.',
+          'Many people met the brand through the SPL Transient Designer, a unit that shapes the attack of drums. We do not list it now, but we can ask for you.',
+        ],
+      },
+      {
+        heading: 'Who should buy the VENOS compressor?',
+        paragraphs: [
+          'It is for mix and mastering engineers who want tube warmth on a full stereo mix. It is a variable bias design, so it acts gently and gets firmer as the sound gets louder. A Solid State Logic bus compressor is faster and punchier. This one is rounder, and it glues a mix together.',
+          'The SPL VENOS comes in [black](/shop/music-audio/spl-venos-stereo-bus-compressor-black/) and [red](/shop/music-audio/spl-venos-stereo-bus-compressor-red/). The two do the same job, so compare the price as well as the colour.',
+        ],
+      },
+      {
+        heading: 'Do you need a monitor controller?',
+        paragraphs: [
+          'Yes, if you turn your speakers up and down with a mouse. A controller puts a real knob on the desk, and it lets you swap between sources and speakers. It also helps you to work at the same level each day. For one source and one pair of speakers, a simple volume unit will do.',
+          'The [2Control](/shop/music-audio/spl-2-control-monitor-and-headphone-controller/) handles two sources and two sets of headphones. The [Volume 2](/shop/keys-synths/spl-volume-2-stereo-volume-controller/) is a plain stereo volume control.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the 2Control the best studio headphone amp for mixing?', a: 'It is a strong choice, because its Crossfeed makes headphones feel more like speakers. If you need only a headphone amp, you can spend less.' },
+      { q: 'Is SPL Audio the same as an SPL meter?', a: 'No. SPL Audio is a brand. An SPL meter is a tool that measures loudness, and other companies make those.' },
+      { q: 'Can I hear a unit before I buy?', a: 'Please [contact us](/contact/) and tell us how you work. We will help you to compare the options.' },
+      { q: 'Is this SPL Australia stock?', a: 'Yes. It is genuine Australian stock with the local manufacturer’s warranty. Large orders can use our [financing options](/financing/).' },
+    ],
+  },
 };

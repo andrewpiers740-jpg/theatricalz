@@ -6461,6 +6461,229 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | datacolor color checker | (none) | 20 | n/a |
 | datacolor australia | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 19 (Semrush Australia, approved 2026-12-30)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Deity | deity deftrap pedals | timecode cable |
+| Desview | desview monitor | desview teleprompter |
+| f-stop | f-stop | hiking camera bag |
+| Glanz | glanz binoculars | glanz lighting |
+| Haida | haida nd filter | haida filters |
+| HK Audio | hk audio active speakers | hk audio |
+| ISO Acoustics | iso acoustics speaker stands | isoacoustics |
+| Lacie | lacie usb c | lacie hard drive |
+| Leblanc | leblanc clarinet bliss | student saxophone |
+| MEE Audio | mee audio headphones | wired in ear monitors |
+| Microsoft | microsoft | microsoft surface laptops |
+| PROMUCO | promuco | promuco drumsticks |
+| QNAP | qnap | qnap nas |
+| Radial Engineering | radial engineering usb pro | radial engineering |
+| Samyang | lens samyang | samyang sony fe lenses |
+| Savarez | savarez 500cj strings | savarez strings |
+| SHAPE | shape | shape camera accessories |
+| SKB | case skb | acoustic guitar hard case |
+| Solar Guitars | solar guitars bass | solar guitars |
+| SPL | spl sound meter | spl audio |
+
+### `/brands/deity/` Deity (primary: timecode cable)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| deity timecode | (none) | 20 | n/a |
+| deity timecode sync | (none) | 20 | n/a |
+| sony timecode cable | (none) | 20 | n/a |
+| deity c23 timecode cable | (none) | 20 | n/a |
+| fx3 timecode cable | (none) | 20 | n/a |
+| rode 3.5mm to xlr | (none) | 20 | n/a |
+
+### `/brands/desview/` Desview (primary: desview teleprompter)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| desview t2 teleprompter | (none) | 20 | n/a |
+| desview t3 teleprompter | (none) | 20 | n/a |
+| desview t22 teleprompter | (none) | 20 | n/a |
+| desview t2 vs t3 | (none) | 20 | n/a |
+| desview r5ii | (none) | 20 | n/a |
+| desview teleprompter app | (none) | 20 | n/a |
+| desview monitor | (none) | 20 | n/a |
+
+### `/brands/f-stop/` f-stop (primary: hiking camera bag)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera bag for travel | C | 110 | 28 |
+| f-stop ajna 37l | (none) | 20 | n/a |
+| f stop camera insert | (none) | 20 | n/a |
+| f stop camera cube | (none) | 20 | n/a |
+| travel camera bag | C | 210 | 24 |
+
+### `/brands/glanz/` Glanz (primary: glanz lighting)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| glanz led light | (none) | 20 | n/a |
+| glanz 312a led light | (none) | 20 | n/a |
+| led video light | C | 170 | 10 |
+| photography backdrop | C | 720 | 29 |
+| 5 in 1 light reflector | (none) | 20 | n/a |
+
+### `/brands/haida/` Haida (primary: haida filters)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| haida nd filter | (none) | 30 | n/a |
+| haida vs nisi filters | (none) | 20 | n/a |
+| haida cpl filter | (none) | 20 | n/a |
+| haida cpl nd filter | (none) | 20 | n/a |
+| haida filters australia | (none) | 20 | n/a |
+
+### `/brands/hk-audio/` HK Audio (primary: hk audio)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| hk audio polar 12 | (none) | 30 | n/a |
+| hk audio polar 10 | (none) | 20 | n/a |
+| portable column pa system | C | 140 | 9 |
+| column pa speaker system | (none) | 30 | n/a |
+| hk audio australia | (none) | 20 | n/a |
+| column speaker | C | 90 | 6 |
+
+### `/brands/iso-acoustics/` ISO Acoustics (primary: isoacoustics)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| isoacoustics iso-puck | (none) | 20 | n/a |
+| iso acoustics iso-puck mini | (none) | 50 | n/a |
+| isoacoustics iso-155 | (none) | 50 | n/a |
+| isoacoustics speaker stands | (none) | 30 | n/a |
+| speaker isolation pads | C | 110 | 19 |
+| isoacoustics australia | (none) | 20 | n/a |
+
+### `/brands/lacie/` Lacie (primary: lacie hard drive)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lacie external hard drive | C | 110 | 23 |
+| lacie hard drives | C | 50 | 26 |
+| lacie rugged | IC | 140 | 17 |
+| lacie ssd | C | 260 | 26 |
+| lacie hdd | C | 110 | 31 |
+| lacie 8tb | C | 70 | 13 |
+
+### `/brands/leblanc/` Leblanc (primary: student saxophone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| student alto saxophone | C | 90 | 6 |
+| alto saxophone for beginners | IC | 50 | 12 |
+| student clarinet | C | 110 | 24 |
+| beginner clarinet | IC | 110 | 7 |
+| concert flute | IT | 140 | 21 |
+
+### `/brands/mee-audio/` MEE Audio (primary: wired in ear monitors)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mee audio | (none) | 40 | n/a |
+| mee audio mx1 pro | (none) | 20 | n/a |
+| mee audio mx2 pro | (none) | 20 | n/a |
+| mee audio mx3 pro | (none) | 20 | n/a |
+| mee audio mx4 pro | (none) | 20 | n/a |
+| mee audio in ear monitors | (none) | 20 | n/a |
+| in ear monitors for musicians | IC | 90 | 6 |
+
+### `/brands/microsoft/` Microsoft (primary: microsoft surface laptops)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| surface laptops | C | 590 | 21 |
+| surface laptop 15 inch | IT | 140 | 30 |
+| latest surface laptop | IC | 170 | 32 |
+| surface laptop pro | C | 170 | 31 |
+| surface laptop 6 | IC | 390 | 32 |
+
+### `/brands/promuco/` PROMUCO (primary: promuco drumsticks)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| promuco | (none) | 20 | n/a |
+| hickory drumsticks | IC | 70 | 6 |
+| drumsticks hickory | IT | 50 | 6 |
+| drumsticks for drums | C | 110 | 18 |
+| vic firth hot rods | (none) | 20 | n/a |
+
+### `/brands/qnap/` QNAP (primary: qnap nas)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| qnap nas storage | C | 590 | 18 |
+| qnap ts 233 | T | 260 | 17 |
+| qnap 4 bay nas | C | 110 | 13 |
+| qnap ts 433 | (none) | 30 | n/a |
+| qnap ts-464-8g nas | (none) | 30 | n/a |
+| qnap vs synology | C | 110 | 18 |
+| qnap nas drives | T | 50 | 17 |
+
+### `/brands/radial-engineering/` Radial Engineering (primary: radial engineering)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| radial di box | IT | 50 | 16 |
+| radial direct box | IT | 50 | 12 |
+| radial engineering di | IT | 110 | 23 |
+| radial engineering sb 6 | (none) | 20 | n/a |
+| radial engineering australia | (none) | 20 | n/a |
+| radial engineering direct box | (none) | 30 | n/a |
+
+### `/brands/samyang/` Samyang (primary: samyang sony fe lenses)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| samyang lens australia | (none) | 40 | n/a |
+| xeen cinema lenses | (none) | 20 | n/a |
+| samyang sony fe | (none) | 20 | n/a |
+| 35mm samyang sony | (none) | 20 | n/a |
+| best samyang lenses for sony | (none) | 20 | n/a |
+
+### `/brands/savarez/` Savarez (primary: savarez strings)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| savarez 520r | (none) | 20 | n/a |
+| savarez 520 p | (none) | 20 | n/a |
+| savarez classical guitar strings | (none) | 20 | n/a |
+| savarez argentine strings | (none) | 20 | n/a |
+| savarez guitar strings | (none) | 20 | n/a |
+| savarez nylon strings | (none) | 20 | n/a |
+
+### `/brands/shape/` SHAPE (primary: shape camera accessories)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| shape camera rig | (none) | 20 | n/a |
+| shape camera cage | (none) | 20 | n/a |
+| camera cart accessories | (none) | 20 | n/a |
+| vesa mounts | C | 210 | 13 |
+| tilta camera cart | (none) | 20 | n/a |
+
+### `/brands/skb/` SKB (primary: acoustic guitar hard case)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| skb guitar case | (none) | 50 | n/a |
+| skb acoustic guitar case | (none) | 20 | n/a |
+| skb gs mini case | (none) | 20 | n/a |
+| taylor gs mini case | (none) | 20 | n/a |
+| skb dreadnought case | (none) | 20 | n/a |
+| skb 000 case | (none) | 20 | n/a |
+| classical guitar case | T | 50 | 6 |
+
+### `/brands/solar-guitars/` Solar Guitars (primary: solar guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| solar guitars australia | C | 170 | 13 |
+| solar guitars 7 string | (none) | 20 | n/a |
+| headless travel guitar | (none) | 30 | n/a |
+| solar guitars chug pedal | (none) | 20 | n/a |
+| chug distortion pedal | (none) | 20 | n/a |
+| s by solar guitars | (none) | 20 | n/a |
+
+### `/brands/spl/` SPL (primary: spl audio)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| spl venos | (none) | 30 | n/a |
+| spl transient designer | (none) | 40 | n/a |
+| spl australia | (none) | 50 | n/a |
+| solid state logic bus compressor | (none) | 30 | n/a |
+| best studio headphone amp | (none) | 20 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -6848,26 +7071,26 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Conner | piano bench | IC | 390 | 10 |
 | Brand: Datacolor | datacolor spyder | IT | 110 | 22 |
 | Brand: Decimator | decimator | NC | 320 | 17 |
-| Brand: Deity | deity deftrap pedals | IC | 70 | 6 |
-| Brand: Desview | desview monitor | (none) | 20 | n/a |
-| Brand: f-stop | f-stop | I | 260 | 26 |
-| Brand: Glanz | glanz binoculars | (none) | 20 | n/a |
-| Brand: Haida | haida nd filter | (none) | 30 | n/a |
-| Brand: HK Audio | hk audio active speakers | (none) | 20 | n/a |
-| Brand: ISO Acoustics | iso acoustics speaker stands | (none) | 20 | n/a |
-| Brand: Lacie | lacie usb c | (none) | 70 | n/a |
-| Brand: Leblanc | leblanc clarinet bliss | (none) | 30 | n/a |
-| Brand: MEE Audio | mee audio headphones | (none) | 50 | n/a |
-| Brand: Microsoft | microsoft | N | 165000 | 94 |
-| Brand: PROMUCO | promuco | (none) | 20 | n/a |
-| Brand: QNAP | qnap | IT | 1900 | 36 |
-| Brand: Radial Engineering | radial engineering usb pro | (none) | 20 | n/a |
-| Brand: Samyang | lens samyang | IC | 70 | 16 |
-| Brand: Savarez | savarez 500cj strings | (none) | 20 | n/a |
-| Brand: SHAPE | shape | T | 4400 | 48 |
-| Brand: SKB | case skb | IT | 140 | 21 |
-| Brand: Solar Guitars | solar guitars bass | (none) | 20 | n/a |
-| Brand: SPL | spl sound meter | IC | 170 | 25 |
+| Brand: Deity | timecode cable | (none) | 20 | n/a |
+| Brand: Desview | desview teleprompter | (none) | 20 | n/a |
+| Brand: f-stop | hiking camera bag | C | 90 | 13 |
+| Brand: Glanz | glanz lighting | (none) | 20 | n/a |
+| Brand: Haida | haida filters | (none) | 30 | n/a |
+| Brand: HK Audio | hk audio | NC | 90 | 15 |
+| Brand: ISO Acoustics | isoacoustics | NC | 260 | 19 |
+| Brand: Lacie | lacie hard drive | C | 720 | 32 |
+| Brand: Leblanc | student saxophone | (none) | 50 | n/a |
+| Brand: MEE Audio | wired in ear monitors | IC | 110 | 12 |
+| Brand: Microsoft | microsoft surface laptops | C | 480 | 30 |
+| Brand: PROMUCO | promuco drumsticks | (none) | 20 | n/a |
+| Brand: QNAP | qnap nas | C | 880 | 6 |
+| Brand: Radial Engineering | radial engineering | C | 70 | 21 |
+| Brand: Samyang | samyang sony fe lenses | (none) | 20 | n/a |
+| Brand: Savarez | savarez strings | (none) | 20 | n/a |
+| Brand: SHAPE | shape camera accessories | (none) | 20 | n/a |
+| Brand: SKB | acoustic guitar hard case | IC | 140 | 7 |
+| Brand: Solar Guitars | solar guitars | N | 880 | 16 |
+| Brand: SPL | spl audio | (none) | 30 | n/a |
 | Brand: Stringjoy | stringjoy strings | IT | 90 | 26 |
 | Brand: Torso Electronics | torso electronics | (none) | 20 | n/a |
 | Brand: Two Notes | two notes audio | IC | 140 | 12 |
@@ -10520,7 +10743,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: connex-xmxf-6t-pro-xlr-audio-twin-cable-6m | connex xmxf 6t pro xlr audio twin cable 6m | Name | n/a | n/a |
 | Product: connex-yxmj3s-3-5mm-trs-to-y-split-merging-xlr-male-adapter-cable-0-3m | connex yxmj3s 3 5mm trs to y split merging xlr male adapter cable 0 3m | Name | n/a | n/a |
 | Product: crdbag-cable-patch-3-pack | crdbag cable patch 3 pack | Name | n/a | n/a |
-| Product: deity-c12-3-5-locking-trs-to-trs-coiled | deity c12 3 5 locking trs to trs coiled | Name | n/a | n/a |
 | Product: deity-c12-3-5-locking-trs-to-trs-coiled-audio-cable | deity c12 locking 3 5mm trs to trs coiled audio cable | Name | n/a | n/a |
 | Product: deity-d-xlr-3-5mm-trs-trrs-to-3-pin-xlr | deity d xlr 3 5mm trs trrs to 3 pin xlr adapter | Name | n/a | n/a |
 | Product: deity-microphones-c17-right-angle-locking-3-5mm-trs-to-right-angle-9-pin-lemo-timecode-cable | deity c17 right angle locking 3 5mm trs to right angle 9 pin lemo timecode cable | Name | n/a | n/a |
@@ -12227,7 +12449,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: lacie-16tb-2big-dock-v2-thunderbolt-3-usb-c-external-desktop-hard-drive | lacie 16tb 2big dock v2 thunderbolt 3 usb c external desktop hard drive | Name | n/a | n/a |
 | Product: lacie-1big-dock-20tb-7200rpm-thunderbolt-3-external-desktop-hard-drive | lacie 1big dock 20tb 7200rpm thunderbolt 3 external desktop hard drive | Name | n/a | n/a |
 | Product: lacie-48tb-2big-dock-2-bay-thunderbolt-3-raid-array-black | lacie 48tb 2big dock 2 bay thunderbolt 3 raid array black | Name | n/a | n/a |
-| Product: lacie-60-tb-2big-dock-v2-thunderbolt-4-usb-c-external-desktop-hard-drive | lacie 60 tb 2big dock v2 thunderbolt 4 usb c external desktop hard drive | Name | n/a | n/a |
+| Product: lacie-60-tb-2big-dock-v2-thunderbolt-4-usb-c-external-desktop-hard-drive | lacie 60 tb 2big dock v2 thunderbolt 3 usb c external desktop hard drive | Name | n/a | n/a |
 | Product: libec-th-z | libec th z tripod system | Name | n/a | n/a |
 | Product: lilliput-a11-10-1in-4k-hdmi-3g-sdi-vga-field-monitor | lilliput a11 10 1 4k hdmi 3g sdi vga field monitor | Name | n/a | n/a |
 | Product: lilliput-a13-13-3in-4k-hdmi-3g-sdi-oled-broadcast-monitor | lilliput a13 13 3 4k hdmi 3g sdi oled broadcast monitor | Name | n/a | n/a |

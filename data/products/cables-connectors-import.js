@@ -6482,51 +6482,6 @@ export const CABLES_CONNECTORS_IMPORT_PRODUCTS = [
   ]
  },
  {
-  "slug": "deity-c12-3-5-locking-trs-to-trs-coiled",
-  "name": "Deity C12 3.5 Locking TRS To TRS Coiled",
-  "brand": "Deity Microphones",
-  "category": "cables-connectors",
-  "subcategory": "Audio Cables",
-  "price": 9.38,
-  "sku": "deity-c12-3-5-locking-trs-to-trs-coiled",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Audio cable from Deity Microphones. Reliable audio connection.",
-  "description": "The Deity C12 3.5 Locking TRS To TRS Coiled is an audio cable from Deity Microphones. Reliable audio connection. Length as listed in the product name.",
-  "metaTitle": "Deity C12 3.5 Locking TRS To TRS Coiled",
-  "metaDescription": "Audio cable from Deity Microphones. Reliable audio connection. The Deity C12 3.5 Locking TRS To TRS Coiled is an audio cable from Deity Microphones.…",
-  "content": [
-   {
-    "h2": "Deity C12 3.5 Locking TRS To TRS Coiled Overview",
-    "body": "The Deity C12 3.5 Locking TRS To TRS Coiled is an audio cable from Deity Microphones. Reliable audio connection. Length as listed in the product name."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "Clean Signal",
-      "body": "Reliable audio connection."
-     },
-     {
-      "h3": "Length as Listed",
-      "body": "Length as listed in the product name."
-     },
-     {
-      "h3": "Pro Build",
-      "body": "Built for regular use."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For musicians, engineers and crews."
-   }
-  ],
-  "images": [
-   "/images/products/cables-connectors/deity-c12-3-5-locking-trs-to-trs-coiled.webp"
-  ]
- },
- {
   "slug": "hosa-technology-pro-bnc-to-bnc-75-ohm-coax-rg-6-u-cable-50ft-15m",
   "name": "Hosa Technology Pro BNC to BNC 75-ohm Coax RG-6/U Cable (50ft/15m)",
   "brand": "Hosa Technology",

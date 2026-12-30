@@ -149,7 +149,7 @@ Conversion: 1 USD = 1.443 AUD, 1 GBP = 1.907 AUD; overseas prices have local tax
 | Manfrotto 151 Adaptor Stud 5/8" to 3/8" Spigot | Adapters & Connectors | Videoguys AU: AUD 14 | — | $14.00 | $13.3 (single listing) |
 | General Brand Mini HDMI Plug to HDMI Socket Adaptor | Adapters & Connectors | Videoguys AU: AUD 16 | — | $16.00 | $15.2 (single listing) |
 | SmallRig 4795 Ultra-Slim Micro to Full 4K HDMI Data Cable (100cm) | Video Cables | Videoguys AU: AUD 18.9 | — | $18.90 | $17.95 (single listing) |
-| Deity C12 3.5 Locking TRS To TRS Coiled | Audio Cables | George's AU: AUD 9.75; Videoguys AU: AUD 10 | — | $9.88 | $9.38 |
+| Deity C12 3.5 Locking TRS To TRS Coiled | Audio Cables | George's AU: AUD 9.75; Videoguys AU: AUD 10 | — | $9.88 | $9.38. Merged into Deity C12 Locking 3.5mm TRS to TRS Coiled Audio Cable on 2026-12-30 (same cable, $9.38) |
 | Hosa Technology Pro BNC to BNC 75-ohm Coax RG-6/U Cable (50ft/15m) | Video Cables | Videoguys AU: AUD 117 | — | $117.00 | $111 (single listing) |
 | Kondor Blue D-Tap to Canon LP-E6 Dummy Battery Cable (Blue) | Power & Data Cables | Videoguys AU: AUD 138 | — | $138.00 | $131 (single listing) |
 | Kondor Blue DC to DC 2.1/5.5 Male Coiled Power Cable (Black) | Power & Data Cables | Videoguys AU: AUD 30; digiDirect AU: AUD 34.83 | — | $32.42 | $30 |

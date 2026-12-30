@@ -75,7 +75,7 @@ Conversion: 1 USD = 1.443, 1 EUR = 1.621, 1 GBP = 1.907, 1 NZD = 0.91, 1 SGD = 1
 | Canare TCD-35CA Crimp Die Set for L-2.5CFB, L-3C2VS, L-3CFB, V-3C, V-3CFB and V-5C | bluejeanscable.com (≈A$174.60); adorama.com (≈A$193.65); bhphotovideo.com (≈A$207.22); daleproaudio.com (≈A$220.16); markertek.com (≈A$261.83) | $211.49 | $200.00 |
 | Canare TS100U 5-in-1 Coaxial Cable Stripper | markertek.com (≈A$152.30); adorama.com (≈A$147.62); masterfoto.lv (≈A$192.35) | $164.09 | $155.00 |
 | Canare Twisted Pair Microphone Cable (656ft Reel, Black) | markertek.com (L-2B2AT 656ft) (≈A$185.11); markertek.com (≈A$196.75) | $190.93 | $181.00 |
-| Deity C12 Locking 3.5mm TRS to TRS Coiled Audio Cable | shop.deitymic.com (≈A$30.16); glazerscamera.com (≈A$30.16); videoguys.com.au (≈A$10.00); georges.com.au (≈A$9.00); audiosense.be (≈A$14.86); syntex.tv (≈A$17.83) | $18.67 | $17.73 |
+| Deity C12 Locking 3.5mm TRS to TRS Coiled Audio Cable | shop.deitymic.com (≈A$30.16); glazerscamera.com (≈A$30.16); videoguys.com.au (≈A$10.00); georges.com.au (≈A$9.00); audiosense.be (≈A$14.86); syntex.tv (≈A$17.83) | $18.67 | $9.38 on 2026-12-30 (was $17.73), the Australian price from the duplicate listing |
 | Deity D-XLR 3.5mm TRS/TRRS to 3-Pin XLR Adapter | wexphotovideo.com (≈A$38.46); avlgear.com (≈A$38.10); mediagear.ee (≈A$44.22); pricespy.co.nz (≈A$45.26) | $41.51 | $39.00 |
 | Deity C17 Right-Angle Locking 3.5mm TRS to Right-Angle 9-Pin LEMO Timecode Cable | markertek.com (≈A$71.43); trewaudio.com (≈A$71.43); wexphotovideo.com (≈A$82.16); audiosense.be (≈A$66.87); mediagear.ee (≈A$82.91) | $74.96 | $71.00 |
 | Deity DA5S Microdot to TA5F Adapter | shop.deitymic.com (≈A$63.48); georges.com.au (≈A$61.88); cathayphoto.com.sg (≈A$73.47) | $66.27 | $62.00 |

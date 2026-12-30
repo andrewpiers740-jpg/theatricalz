@@ -10130,4 +10130,724 @@ export const BRAND_CONTENT = {
       { q: 'How should I store cables?', a: 'Coil them loosely in big loops and tie them. Tight wraps around your elbow twist the wires inside and shorten their life.' },
     ],
   },
+
+  cpk: {
+    title: 'CPK Hand Percussion Instruments',
+    description: 'Shop CPK hand percussion instruments: maracas, castanets, claves and a tone block, plus a clamp-on stick holder. AUD inc. GST, Australian stock.',
+    h1: 'CPK Hand Percussion Instruments and Stick Holder',
+    intro: 'CPK makes simple hand percussion instruments that anyone can pick up and play. We stock maracas, castanets, claves, a tone block and a drum stick holder.',
+    sections: [
+      {
+        heading: 'Which hand percussion instruments suit beginners?',
+        paragraphs: [
+          'Maracas and claves are the easiest place to start, because you can get a clear sound on the first try. Maracas shake, and claves are struck together. Castanets take more finger control. A tone block gives you two sounds, a knock from the beater and a scrape along the ribbed edge.',
+          'Try the [painted wooden maracas](/shop/drums-percussion/cpk-tropical-design-wood-maracas/), the [oval plastic maracas](/shop/drums-percussion/cpk-10in-oval-shaped-maracas-orange/) or a pair of [hardwood claves](/shop/drums-percussion/cpk-ams-hardwood-claves-pair/). All of them are small enough for a classroom box.',
+        ],
+      },
+      {
+        heading: 'What can you use latin percussion for?',
+        paragraphs: [
+          'Latin percussion adds a light rhythm that sits on top of drums and guitar. Claves mark a short repeating pattern, maracas fill the gaps between beats, and a scraped block gives a longer sound. Singers often play one of these while they sing, since most need only one or two hands.',
+          'Among latin percussion instruments, the [tone block with beater](/shop/drums-percussion/cpk-ams-10-1-2-inch-handheld-tone-block-with-beater/) is the most flexible one here. You can also use it as a guiro. The [red and blue castanets](/shop/drums-percussion/cpk-wooden-castanets-red-blue/) suit dance and school music.',
+        ],
+      },
+      {
+        heading: 'How do you keep sticks and beaters handy?',
+        paragraphs: [
+          'Clamp a stick holder to a stand near your playing hand, so you can swap sticks without looking down. The CPK holder is a twin pipe type. It clips onto most parts of a drum kit, such as a hi-hat stand or a cymbal stand, and stays out of the way.',
+          'Add the [clamp-style stick holder](/shop/drums-percussion/cpk-db757-clamp-style-drum-stick-holder/) to a kit or a percussion table. It is a small fix for sticks that keep rolling onto the floor.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do you sell hand percussion drums from CPK?', a: 'Not at the moment. The CPK range here is shakers, claves, castanets and a tone block. If you want hand percussion drums, ask our team which other brands we have.' },
+      { q: 'Are these hand percussion instruments good for schools?', a: 'Yes, they are simple, low in cost and easy to share. They are percussion instruments hand held by one player, so a class can use several at once. Small children should be supervised.' },
+      { q: 'Do they work with a full drum kit?', a: 'They do. Hand sounds sit well beside drum percussion instruments, and a second player can add maracas or claves in a chorus.' },
+      { q: 'Can I order several sets for a class?', a: 'Yes. Prices are in AUD and include GST. [Contact us](/contact/) if you need a larger number and we will check the stock.' },
+    ],
+  },
+
+  danelectro: {
+    title: 'Danelectro Pedals: Fuzz, Reverb and Delay',
+    description: 'Compare Danelectro pedals: the 3699 octave fuzz, Nichols 1966, Roebuck, Back Talk and Spring King Junior reverb. AUD inc. GST, Australian stock.',
+    h1: 'Danelectro Pedals for Guitar',
+    intro: 'Danelectro pedals bring old and rare guitar sounds back in new, sturdy boxes. Our range covers fuzz, overdrive, reverse delay and a real spring reverb.',
+    sections: [
+      {
+        heading: 'Which Danelectro pedals should you try first?',
+        paragraphs: [
+          'Start with the sound you are missing. For thick, ringing lead lines, look at a fuzz. For a drive that keeps more of your guitar tone, look at an overdrive. If your amp has no reverb, a spring unit will change your sound the most. Delay is best left until the basics are covered.',
+          'The [Roebuck](/shop/amps-effects/danelectro-roebuck-overdrive-distortion-pedal/) is the overdrive and distortion choice. The Danelectro Roebuck takes its idea from a 1990s pedal seen on many session players’ boards.',
+        ],
+      },
+      {
+        heading: 'How do the two fuzz pedals differ?',
+        paragraphs: [
+          'The 3699 is about the octave. It adds a higher note on top of your fuzz, and you can switch that octave on and off with your foot. The Nichols 1966 has no such focus on the octave. It sits between a fuzz and a drive, with controls that affect each other.',
+          'Pick the [3699](/shop/amps-effects/danelectro-3699-octave-fuzz-pedal/) if you want a Danelectro octave fuzz for solos. Pick the [Nichols 1966](/shop/amps-effects/danelectro-nichols-1966-fuzz-drive-pedal/) if you want a Danelectro fuzz with a mid sixties flavour.',
+        ],
+      },
+      {
+        heading: 'Does the Spring King Junior use a real spring?',
+        paragraphs: [
+          'Yes, there is a real spring tank inside, not a digital copy. The first Danelectro Spring King was a very large pedal. The Junior keeps the tank but shrinks the box, so it fits on a normal board. Like any spring unit, it can make a noise if it is knocked.',
+          'See the [Spring King Junior](/shop/amps-effects/danelectro-spring-king-jr-reverb-pedal/) if you want a Danelectro reverb pedal. For stranger sounds, the [Back Talk](/shop/amps-effects/danelectro-back-talk-reverse-delay-pedal/) is a Danelectro reverse delay that plays your notes backwards.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How can I power Danelectro pedals from batteries?', a: 'The [Battery Billionaire](/shop/amps-effects/danelectro-battery-billionare/) holds batteries in one box and has four 9 volt outputs. It also has a switch that cuts power to all four at once.' },
+      { q: 'Do you stock Danelectro guitars?', a: 'This page covers pedals and power only. Ask our team if you are after a guitar and we will tell you what we can get.' },
+      { q: 'Where should a fuzz sit on my pedal board?', a: 'Most players put it first, right after the guitar. Fuzz circuits often react best to a guitar plugged straight in. Try it both ways and trust your ears.' },
+      { q: 'Are these Danelectro pedals Australian stock?', a: 'Yes. We sell Danelectro pedals Australia wide with a local warranty. Prices are in AUD and include GST, and [shipping details are here](/shipping/).' },
+    ],
+  },
+
+  drumnbase: {
+    title: 'DRUMnBASE Drum Throne Seat & Amp Mat Range',
+    description: 'See each DRUMnBASE drum throne seat in full grain leather, plus Pedal Amp stage mats in four colours. AUD inc. GST with Australian warranty.',
+    h1: 'DRUMnBASE Drum Throne Seat and Stage Mat Range',
+    intro: 'DRUMnBASE makes the drum throne seat for players who want car-interior comfort behind the kit. It also makes small stage mats for guitar pedals and amps.',
+    sections: [
+      {
+        heading: 'What makes a leather drum throne seat different?',
+        paragraphs: [
+          'Full grain leather is the outer layer of the hide, so it is strong and softens with use. These seats are made by hand in the Netherlands by a high-end car interior builder. Leather costs more than vinyl or cloth, but many drummers find it cooler and nicer to sit on during long sets.',
+          'Choose a leather drum throne finish in [grey](/shop/drums-percussion/drumnbase-rlst-gry-gray-full-grain-leather-throne-seat-290197/) or [brown](/shop/drums-percussion/drumnbase-rlst-brwn-brown-full-grain-leather-throne-seat-290195/). The prices differ, so check both pages.',
+        ],
+      },
+      {
+        heading: 'Will the seat fit the base you already own?',
+        paragraphs: [
+          'Check this before you order. A drum throne top fixes to its base with a clamp or a post, and the size of that post varies between brands. Measure the post on your current base and note the brand. Send us those details and we will confirm the fit for you.',
+          'If you need a drum throne seat replacement for a worn cushion, this check matters even more. [Send us a photo](/contact/) of the underside of your current seat.',
+        ],
+      },
+      {
+        heading: 'What do the Pedal Amp stage mats do?',
+        paragraphs: [
+          'They stop your pedals and amp from sliding, and they soften vibration from the floor. Each mat is 80 x 60cm, which suits a small pedal board or a combo amp. A mat also cuts sound bouncing off a hard stage and helps prevent unwanted noise from a spring reverb.',
+          'They come in [black and red](/shop/amps-effects/drumnbase-vppa-pedal-amp-blr-black-red-stage-mat-80x60cm-290156/), [classic worn](/shop/amps-effects/drumnbase-vppa-pedal-amp-clw-classic-worn-stage-mat-80x60cm-290155/), [original red](/shop/amps-effects/drumnbase-vppa-pedal-amp-ord-original-red-stage-mat-80x60cm-290153/) and [grey](/shop/amps-effects/drumnbase-vppa-pedal-amp-gry-gray-stage-mat-80x60cm-290154/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is this a drum throne seat only, or does it include a base?', a: 'Both products are listed as throne seats. If you need a base as well, tell us before you order so we can confirm exactly what is in the box.' },
+      { q: 'Is there a DRUMnBASE rug for a whole drum kit?', a: 'Not in our current range. The mats here are 80 x 60cm, so they suit an amp or pedals. For a full-size DRUMnBASE rug, ask us what we can order.' },
+      { q: 'How do I look after a leather drum throne seat?', a: 'Wipe it with a soft, dry cloth after a gig and keep it out of direct sun. Test any leather cleaner on a hidden spot first.' },
+      { q: 'What if the seat does not fit my stand?', a: 'Contact us before you use it. Our [returns page](/returns/) explains how returns work and what condition items need to be in.' },
+    ],
+  },
+
+  'gretsch-guitars': {
+    title: 'Gretsch Guitars: Acoustic, Resonator, Baritone',
+    description: 'Browse Gretsch guitars: Jim Dandy parlor, concert and dreadnought acoustics, a Boxcar resonator and a Jet baritone. AUD inc. GST, local warranty.',
+    h1: 'Gretsch Guitars',
+    intro: 'Our Gretsch guitars cover three very different sounds: small-bodied acoustics, a metal-coned resonator and a long-scale electric baritone. Here is how to choose.',
+    sections: [
+      {
+        heading: 'Which Gretsch guitars suit a first acoustic?',
+        paragraphs: [
+          'The Jim Dandy models are the friendly choice. They are light, they are based on simple 1930s mail-order guitars, and they cost less than many acoustics. Choose by body size. The parlor is the smallest, the concert is in the middle, and the dreadnought is the largest and fullest.',
+          'For a small Gretsch acoustic guitar, see the [Jim Dandy Parlor](/shop/guitars-basses/gretsch-jim-dandy-parlor-walnut-fingerboard-black-pickguard-deep-cherry-burst/) with its 24 inch scale. The [Concert](/shop/guitars-basses/gretsch-jim-dandy-concert-walnut-fingerboard-black-pickguard-deep-cherry-burst/) and [Dreadnought](/shop/guitars-basses/gretsch-jim-dandy-dreadnought-walnut-fingerboard-black-pickguard-deep-cherry-bur/) are the same price.',
+        ],
+      },
+      {
+        heading: 'What does a resonator guitar sound like?',
+        paragraphs: [
+          'It is louder and more metallic than a normal acoustic. A thin aluminium cone inside the body works a bit like a speaker, so notes jump out quickly. That suits blues, folk and slide playing. A round neck means you can hold it and fret it like a standard guitar.',
+          'The [G9200 Boxcar](/shop/guitars-basses/gretsch-g9200-boxcar-round-neck-resonator-guitar/) is the Gretsch resonator guitar in our range. It has a long mahogany body and a hand-spun cone.',
+        ],
+      },
+      {
+        heading: 'When would you want a baritone?',
+        paragraphs: [
+          'Choose a baritone when you want notes lower than a standard guitar but do not want a bass. The longer neck keeps the thicker strings tight, so low chords stay clear. It is popular for heavy riffs, film music and twangy lines. The fret spacing is wider, so allow time to adjust.',
+          'The [Electromatic Jet Baritone](/shop/guitars-basses/gretsch-electromatic-jet-baritone-rosewood-fingerboard-imperial-stain/) is a Gretsch baritone guitar with a 29.75 inch scale, a mahogany body and two humbuckers.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Jim Dandy Parlor the same as the Rex Burst model?', a: 'They share the same small body style. The [Rex Burst](/shop/guitars-basses/gretsch-jim-dandy-parlour-rex-burst/) is a different finish. Either Gretsch parlor guitar is easy to carry and store.' },
+      { q: 'Is a Gretsch Jim Dandy guitar good for children?', a: 'The parlor size can suit older children and smaller adults because the body and scale are short. If you can, have the player hold one first.' },
+      { q: 'Do you sell Gretsch guitars Australia wide?', a: 'Yes, we ship around the country, and freight is free on orders over $500. See [shipping](/shipping/) for the details.' },
+      { q: 'Do these Gretsch guitars come with a case?', a: 'Check the product page for what is included. If a case is not listed, assume you will need one and ask us which size fits.' },
+    ],
+  },
+
+  'little-lightning-devices': {
+    title: 'Little Lightning Fuzz Guitar Pedal Range',
+    description: 'Pick a fuzz guitar pedal hand-built in Canberra by Little Lightning Devices, plus an overdrive, a boost and a preamp. AUD inc. GST, local warranty.',
+    h1: 'Little Lightning Devices Fuzz Guitar Pedal Range',
+    intro: 'Want a fuzz guitar pedal made in Australia? Little Lightning Devices builds its pedals by hand in Canberra, with three fuzzes, an overdrive, a boost and a preamp.',
+    sections: [
+      {
+        heading: 'Which fuzz guitar pedal suits your sound?',
+        paragraphs: [
+          'Choose by how wild you want it. BIG FUZZ is the smooth, thick classic with lots of sustain. SUPER FUZZ adds a ringing octave and suits doom and stoner rock. FORGE is the one to tweak, because its bias control goes from a full fuzz to a spitting, broken sound.',
+          'Compare the [BIG FUZZ](/shop/amps-effects/little-lightning-devices-big-fuzz-pedal-violet-era-logo/), the [SUPER FUZZ](/shop/amps-effects/little-lightning-devices-super-fuzz-pedal-clouds-jpn/) and the [FORGE](/shop/amps-effects/little-lightning-devices-forge-silicon-fuzz-emerald-green/). All three fuzz guitar pedals are true to older circuits.',
+        ],
+      },
+      {
+        heading: 'Do you need fuzz, overdrive or a boost?',
+        paragraphs: [
+          'Overdrive adds warm grit and still follows how hard you play. Fuzz is thicker and covers more of your guitar’s own tone. A boost adds little colour. It makes your signal louder so your amp or next pedal works harder. Many players start with an overdrive and add a fuzz later.',
+          'The [MASSES v2](/shop/amps-effects/little-lightning-devices-masses-v2-overdrive/) is an overdrive guitar pedal with three clipping settings. The small [LOFT](/shop/amps-effects/little-lightning-devices-loft-mosfet-boost-textured-white/) is a simple boost for solos.',
+        ],
+      },
+      {
+        heading: 'What does the AMPERE preamp add?',
+        paragraphs: [
+          'It gives you the sound of a guitar plugged straight into an old tape machine. The circuit is based on a late 1960s microphone preamp, with a two-band tone control and a bias control. It can be clean and full, or pushed until it breaks up. That makes it useful for recording.',
+          'Read more about the [AMPERE](/shop/amps-effects/little-lightning-devices-ampere-discrete-analog-gain-stage-preamp/) if you like direct, close guitar tones. It works as a guitar effects pedal on a board too.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What power supply do they need?', a: 'They run on standard 9V DC, centre negative. Power supplies are not included. A supply with isolated outputs helps keep noise down.' },
+      { q: 'Can I use a fuzz guitar pedal with bass?', a: 'You can, but some fuzzes thin out the low end. The mid control inside the BIG FUZZ can help keep a fuller sound.' },
+      { q: 'Is the BIG FUZZ a fuzz distortion pedal?', a: 'It sits between the two. It has the long sustain of a fuzz and the smooth, even edge of distortion, which is why people use both names.' },
+      { q: 'Where are these pedals made?', a: 'They are hand-built in Canberra. If you look for effects pedals Australia makes itself, this is a small local maker to try.' },
+    ],
+  },
+
+  mogami: {
+    title: 'Mogami Cable: Gold Studio XLR, TRS & Speaker',
+    description: 'Choose the right Mogami cable: Gold Studio XLR for microphones, XLR to TRS for monitors, or a jack speaker lead. AUD inc. GST, Australian stock.',
+    h1: 'Mogami Cable Range for Studio and Stage',
+    intro: 'The right Mogami cable depends on what you are joining together. We stock Gold Studio leads for microphones and monitors, plus a short speaker lead for amps.',
+    sections: [
+      {
+        heading: 'Which Mogami cable do you need?',
+        paragraphs: [
+          'Look at the sockets on both pieces of gear. A microphone into an interface needs XLR at both ends. Powered monitors often need a jack at one end and XLR at the other. A guitar amp head into a speaker cabinet needs a proper speaker lead, never a guitar lead.',
+          'For a microphone, take the [6ft Gold Studio XLR](/shop/cables-connectors/mogami-gold-studio-microphone-cable-xlr-6ft/). This Mogami XLR cable also works between a mixer and other gear with XLR sockets.',
+        ],
+      },
+      {
+        heading: 'Do you need the male or female XLR to TRS lead?',
+        paragraphs: [
+          'Follow the signal. Male XLR pins go into an input, so a male XLR to TRS lead runs from an interface’s jack outputs to monitors with XLR inputs. A female XLR end takes the signal from an XLR output and feeds it into a jack input.',
+          'The male lead comes in [6ft](/shop/cables-connectors/mogami-gold-studio-speaker-cable-male-xlr-to-trs-6ft/) and [10ft](/shop/cables-connectors/mogami-gold-studio-speaker-cable-male-xlr-to-trs-10ft/). The female lead also comes in [6ft](/shop/cables-connectors/mogami-gold-studio-speaker-cable-female-xlr-to-trs-6ft/) and [10ft](/shop/cables-connectors/mogami-gold-studio-speaker-cable-female-xlr-to-trs-10ft/).',
+        ],
+      },
+      {
+        heading: 'What is the jack speaker lead for?',
+        paragraphs: [
+          'It joins a guitar or bass amplifier to a speaker cabinet. A speaker lead carries far more power than a guitar lead, so the wire inside is thicker and unshielded. Using a guitar lead in its place can overheat the cable and harm the amp. Keep the two clearly labelled.',
+          'Our [3ft Mogami speaker cable](/shop/cables-connectors/mogami-speaker-cable-1-4in-jacks-3ft/) suits a head sitting on top of its cabinet. Measure first if your cabinet is further away.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How long should my Mogami cable be?', a: 'Measure the path the lead will take, not the straight line, and add a little slack. For a desk, 6ft is often enough. Go to 10ft if monitors sit on stands.' },
+      { q: 'Can Mogami Gold XLR leads carry phantom power?', a: 'Yes. A standard balanced XLR lead passes phantom power to a condenser microphone.' },
+      { q: 'Is a Mogami Gold TRS lead balanced?', a: 'A TRS plug has three contacts, so it can carry a balanced signal when both pieces of gear support it. That helps reject hum on longer runs.' },
+      { q: 'Is the Mogami Gold Studio range for stage use?', a: 'It is made with studios in mind. You can use it live, but coil it loosely and keep it away from foot traffic. Ask us if you need stage leads.' },
+    ],
+  },
+
+  neotech: {
+    title: 'Neotech Sax Strap & Brass Accessories',
+    description: 'Find a Neotech sax strap with a swivel or open hook, a trumpet mute case and a French horn hand guard. AUD inc. GST, with Australian stock.',
+    h1: 'Neotech Sax Strap and Brass Accessory Range',
+    intro: 'A Neotech sax strap spreads the weight of your horn, so your neck is not doing all the work. We also stock Neotech accessories for trumpet and French horn.',
+    sections: [
+      {
+        heading: 'Which Neotech sax strap should you choose?',
+        paragraphs: [
+          'Choose by the hook, because the padding is the same. A swivel snap hook closes around the ring on your sax, so it cannot slip off by accident. An open hook is quicker to put on and take off, which helps if you swap instruments during a show.',
+          'The Neotech Soft Sax strap comes with a swivel hook in [royal blue](/shop/brass-woodwind/neotech-soft-sax-swivel-royal-blue-neosoftswrb/) or [navy](/shop/brass-woodwind/neotech-soft-sax-swivel-navy-neosoftswn/). The [red one](/shop/brass-woodwind/neotech-soft-sax-open-hook-red-neosoftohr/) has the open hook.',
+        ],
+      },
+      {
+        heading: 'Why is a padded strap more comfortable?',
+        paragraphs: [
+          'A thin strap presses on a small strip of skin, so your neck gets sore quickly. A wider pad shares the weight over a larger area. The Soft Sax uses neoprene with a stretchy backing, so it also gives a little as you move. That takes away some of the bounce.',
+          'If you still get neck pain with a padded saxophone neck strap, stop and rest. A harness puts the load on your shoulders, so [ask us](/contact/) about that option.',
+        ],
+      },
+      {
+        heading: 'How do you protect mutes and brass finishes?',
+        paragraphs: [
+          'Keep metal away from metal. A soft pouch stops mutes from knocking against your trumpet and keeps dust and moisture off them. On a French horn, a wrap goes where your hand rests. It gives you a firmer grip and keeps sweat away from the lacquer during long rehearsals.',
+          'See the neoprene [trumpet mute case](/shop/brass-woodwind/neotech-trumpet-mute-case-neomctpt/), which stretches to hold different shapes. The [Brass Wrap](/shop/brass-woodwind/neotech-brass-wrap-french-horn-neobwfh/) fastens on and comes off for cleaning.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does one Neotech sax strap fit alto and tenor?', a: 'Straps differ in length, so tell us your height and which sax you play. We will check the length of the Neotech neck strap before you order.' },
+      { q: 'Can I wash Neotech straps?', a: 'Wipe the strap with a damp cloth and let it dry in the air. Do not leave it wet inside your case.' },
+      { q: 'Is the trumpet mute bag big enough for a plunger?', a: 'It stretches to fit many shapes and sizes, but not every one. Measure your widest mute and ask us to check it against the trumpet mute bag.' },
+      { q: 'Do you have cornet accessories?', a: 'Yes. From Bach, there is a silver-plated [6C cornet mouthpiece](/shop/brass-woodwind/neotech-bach-cornet-mouthpiece-6c-silver-plate/) with a medium cup. Check that you need a cornet shank, not a trumpet one.' },
+    ],
+  },
+
+  pentax: {
+    title: 'Pentax Binoculars and WG-8 Tough Camera',
+    description: 'Compare Pentax binoculars, from the close-focus Papilio II to the ZD 8x43 and 10x50, plus the WG-8 tough camera. AUD inc. GST, local warranty.',
+    h1: 'Pentax Binoculars and Cameras',
+    intro: 'Pentax binoculars range from a tiny pair for butterflies to bright, tough pairs for birds and the bush. We also stock the waterproof WG-8 camera.',
+    sections: [
+      {
+        heading: 'Which Pentax binoculars suit birdwatching?',
+        paragraphs: [
+          'An 8x43 pair is the safe choice. The lower power gives a wider, steadier view, which helps you find a moving bird. A 10x pair shows more detail, but it also magnifies every shake of your hands. Pick 10x if you mostly watch far-off birds over water or open ground.',
+          'The [ZD 8x43 ED](/shop/outdoor-optics/pentax-zd-8x43-ed-binoculars-43mm-8x-roof-prism/) is the birding pair in the Pentax ZD family. The [ZD 10x43 WP](/shop/outdoor-optics/pentax-zd-10x43-wp-binoculars-43mm-10x-roof-prism/) adds reach at a lower price.',
+        ],
+      },
+      {
+        heading: 'What does the Papilio do that others cannot?',
+        paragraphs: [
+          'It focuses on things right in front of you. Most binoculars need several metres before the picture is sharp. The Papilio is built for close subjects such as butterflies, flowers and museum displays. It is also small and light, so it is easy to carry all day.',
+          'The [Papilio II 8.5x21](/shop/outdoor-optics/pentax-8-5x21-u-series-papilio-ii-binocular/) has small 21mm lenses, so Pentax Papilio binoculars work best in daylight. Choose a bigger pair for dusk.',
+        ],
+      },
+      {
+        heading: 'Is ED glass worth paying more for?',
+        paragraphs: [
+          'It can be, if you look at fine detail for long periods. ED means extra-low dispersion. This glass cuts the coloured fringes you may see around a dark branch against a bright sky. If you only use binoculars now and then, a standard waterproof pair is better value.',
+          'You can compare two Pentax 10x50 binoculars here: the [ZD 10x50 ED](/shop/outdoor-optics/pentax-zd-10x50-ed-binoculars-50mm-10x-roof-prism/) and the lower-priced [ZD 10x50 WP](/shop/outdoor-optics/pentax-binoculars-zd-10x50-wp/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Pentax WG-8 waterproof?', a: 'Yes. The [WG-8](/shop/photography/pentax-wg-8-digital-camera/) can go down to about 20 metres. It has a 20MP sensor, a 5x zoom, 4K video and a ring light for close-ups.' },
+      { q: 'Can I use Pentax binoculars with glasses?', a: 'Often, yes. Fold or twist the eyecups down so your glasses sit closer. Ask us for the eye relief figure of the pair you like.' },
+      { q: 'What do the numbers on Pentax binoculars mean?', a: 'In 10x43, the 10 is the power and 43 is the width of the front lens in millimetres. Wider lenses let in more light but weigh more.' },
+      { q: 'Where can I buy Pentax binoculars Australia wide?', a: 'We ship across the country with a local warranty. Prices are in AUD and include GST. See [shipping](/shipping/) for delivery details.' },
+    ],
+  },
+
+  phottix: {
+    title: 'Phottix Softbox Range and Light Stand',
+    description: 'Pick a Phottix softbox from the quick-folding Raja line: parabolic, deep, strip and rectangular shapes, plus a stand. AUD inc. GST, local stock.',
+    h1: 'Phottix Softbox and Light Stand Range',
+    intro: 'A Phottix softbox from the Raja line opens like an umbrella, so you can start shooting in seconds. We stock five shapes and an air-cushioned stand.',
+    sections: [
+      {
+        heading: 'Which Phottix softbox shape should you buy?',
+        paragraphs: [
+          'Buy for the subject. A parabolic shape gives round highlights in the eyes, so it suits portraits. A strip is long and thin, which works for edge light on people or bottles. A rectangle copies window light and covers a full body or a table of products.',
+          'For one person, look at the [41 inch parabolic](/shop/lighting-studio/phottix-raja-parabolic-softbox-41in/), also known as the Phottix Raja 105. For tight spaces, the [26 inch](/shop/lighting-studio/phottix-raja-parabolic-softbox-26in/) is the Phottix Raja 65.',
+        ],
+      },
+      {
+        heading: 'Why choose a deep softbox?',
+        paragraphs: [
+          'A deep softbox keeps light going forward instead of spilling to the sides. That gives you more contrast and more control over what stays dark. The trade-off is a smaller lit area. Pick a shallow shape if you want an even spread over two people or a wide background.',
+          'The [24 inch deep parabolic](/shop/lighting-studio/phottix-raja-deep-parabolic-softbox-24in/) is a good fit for head shots in a small room, where stray light would bounce off white walls.',
+        ],
+      },
+      {
+        heading: 'When do you need a grid?',
+        paragraphs: [
+          'Use a grid when light is landing where you do not want it. A grid is a fabric mesh that fits over the front and narrows the beam. It keeps light off the background and out of your lens. You will lose some brightness, so expect to turn the light up.',
+          'Two models come with one: the [32 x 47 inch rectangle](/shop/lighting-studio/phottix-raja-rectangular-softbox-with-grid-32-x-47in/) and the [12 x 55 inch strip](/shop/lighting-studio/phottix-raja-strip-softbox-with-grid-12-x-55in/). The Phottix Raja strip is handy for hair light.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will a Phottix softbox fit my light?', a: 'Check the mount first. The strip model lists a Bowens mount, which many studio lights use. Tell us your light’s model and we will confirm the fit.' },
+      { q: 'Which stand should I use with it?', a: 'The [Saldo 280](/shop/lighting-studio/phottix-saldo-280-air-cushioned-light-stand-9/) reaches about 2.8 metres and holds up to about 3 kg. Add up the light and the softbox before you choose this Phottix light stand.' },
+      { q: 'What does air-cushioned mean on a Phottix Saldo?', a: 'When you loosen a lock, the section sinks slowly on trapped air instead of dropping. That protects your light and your fingers.' },
+      { q: 'Can I use a sandbag with the stand?', a: 'You should. A large softbox acts like a sail, so weigh down the base, even indoors.' },
+    ],
+  },
+
+  udg: {
+    title: 'UDG Case Range for DJ Controllers & Vinyl',
+    description: 'Find a UDG case for the DDJ-FLX4, XDJ-RX3 or OPUS-QUAD, plus flight cases and a bag for vinyl. AUD inc. GST, with Australian stock and warranty.',
+    h1: 'UDG Case and Bag Range for DJs',
+    intro: 'The right UDG case depends on your controller and how you travel. We stock light hardcases for certain models, flight cases for vans and a bag for records.',
+    sections: [
+      {
+        heading: 'Which UDG case fits your controller?',
+        paragraphs: [
+          'Match the case to the exact model name first. The Creator hardcases are shaped for one unit each, so nothing moves around inside. If your controller has no case of its own, look at a multi format case and compare the inside size with your controller, including knobs and cables.',
+          'There is a UDG Creator hardcase for the [DDJ-FLX4](/shop/dj-live-sound/udg-creator-pioneer-ddj-flx4-hardcase-black/), the [XDJ-RX3](/shop/dj-live-sound/udg-creator-pioneer-xdj-rx3-hardcase-black/) and the [OPUS-QUAD](/shop/dj-live-sound/udg-creator-pioneer-opus-quad-hardcase-black/).',
+        ],
+      },
+      {
+        heading: 'Do you need a hardcase or a flight case?',
+        paragraphs: [
+          'Choose a hardcase if you carry your gear by hand or in a car. It is made from moulded foam with a nylon skin, so it is light. Choose a flight case if your gear is stacked in a van or handled by other people. It is heavier, but far tougher.',
+          'The [UDG Ultimate Flight Case XL](/shop/cases-bags/udg-ultimate-flight-case-multi-format-xl-black-mk3-plus-laptop-shelf/) includes a laptop shelf. The [Pick Foam case](/shop/cases-bags/udg-ultimate-pick-foam-flight-case-multi-format-large-black/) lets you shape the inside around your gear.',
+        ],
+      },
+      {
+        heading: 'What should you carry vinyl in?',
+        paragraphs: [
+          'Use a bag with a flat base and firm sides, so sleeves do not bend. Work out how many records you play in a set, then allow a few extra. Records are heavy, and about 50 is plenty to carry on one shoulder. Never leave them in a hot car.',
+          'The [Starter Bag](/shop/dj-live-sound/udg-gear-ultimate-starter-bag-for-vinyl-records-accessories/) is a UDG record bag that holds around 50 records. It can also carry a small controller, an interface and headphones.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a UDG hard case waterproof?', a: 'No. It guards against knocks, scratches and splashes of liquid, but it is not made to sit in heavy rain. Use a cover outdoors.' },
+      { q: 'Will the UDG RX3 case fit the first XDJ-RX?', a: 'Do not assume so, since the units differ in size. The case is shaped for the XDJ-RX3. Send us your model and we will check.' },
+      { q: 'Can I fly with a UDG flight case?', a: 'It is built for transport, but airlines set their own size and weight limits. Check the outside size and total weight with your airline.' },
+      { q: 'Does the UDG case include the controller?', a: 'No. Gear shown in the photos is only there as an example. You are buying the case or bag.' },
+    ],
+  },
+
+  zgcine: {
+    title: 'ZGCINE V Mount Dummy Battery Cables',
+    description: 'Run your camera longer with a ZGCINE V mount dummy battery cable: D-Tap or USB-C to NP-FZ100, NP-F, LP-E6 and more. AUD inc. GST, local stock.',
+    h1: 'ZGCINE V Mount Dummy Battery and Power Cables',
+    intro: 'A V mount dummy battery cable lets one big battery run your camera or monitor for hours. ZGCINE makes them with D-Tap or USB-C at the power end.',
+    sections: [
+      {
+        heading: 'How does a V mount dummy battery work?',
+        paragraphs: [
+          'It is a battery-shaped plug on a cable. You slide the plug into the battery slot of your camera, then join the other end to a larger battery. The camera takes power as if a normal battery were inside. This means fewer battery changes on long shoots and live streams.',
+          'For a V mount battery with a D-Tap socket, use the [D-Tap to NP-FZ100](/shop/cables-connectors/zgcine-d-tap-to-np-fz100-dummy-battery-cable-60cm/) for recent Sony cameras. Use the [D-Tap to LP-E6](/shop/cables-connectors/zgcine-d-tap-to-lp-e6-dummy-battery-cable-60cm/) for Canon cameras that take that battery.',
+        ],
+      },
+      {
+        heading: 'Should you pick D-Tap or USB-C?',
+        paragraphs: [
+          'Look at the outputs on your battery. D-Tap is the common socket on V mount batteries and it holds firmly. USB-C works with power banks and chargers that support Power Delivery, or PD, so it is easier to find power when you travel. A plain USB port without PD will not do.',
+          'USB-C versions come for [NP-FZ100](/shop/cables-connectors/zgcine-usb-c-pd-to-np-fz100-dummy-battery-cable-60cm/), [NP-F](/shop/cables-connectors/zgcine-usb-c-pd-to-np-f-l-series-dummy-battery-cable-60cm/) and [Blackmagic Pocket 4K and 6K](/shop/cables-connectors/zgcine-usb-c-pd-to-2-pin-power-cable-for-bmpcc-6k-4k-60cm/) cameras.',
+        ],
+      },
+      {
+        heading: 'How do you check a cable is safe for your gear?',
+        paragraphs: [
+          'Check three things before you plug in: the battery type, the voltage and the plug size. A plug that fits is not proof that the voltage is right. Read the power label on your device or its manual. If any of the three does not match, stop and ask us.',
+          'This matters most with the [D-Tap to DC 5.5 x 2.5mm](/shop/cables-connectors/zgcine-d-tap-to-dc-5-5-x-2-5mm-power-cable-60cm/) cable. Many devices share that round plug but need different voltages.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a Sony FX3 dummy battery here?', a: 'Yes. The FX3 uses the NP-FZ100, so either NP-FZ100 cable suits it. The same type also works as a Sony ZV E10 II dummy battery. The first ZV-E10 uses a different battery.' },
+      { q: 'What works as an Atomos Ninja dummy battery?', a: 'Ninja monitors that take NP-F batteries can use the NP-F cable. It can serve as an Atomos Shinobi dummy battery too. Check your exact model first.' },
+      { q: 'Is a V mount dummy battery cable long enough for a rig?', a: 'All of these ZGCINE cables are 60cm. That suits a battery mounted on the same rig, but not one on the floor.' },
+      { q: 'Does the kit include the V mount battery?', a: 'No. You are buying the cable only. Ask us if you need a battery and plate to go with it.' },
+    ],
+  },
+
+  zilr: {
+    title: 'ZILR HDMI and SDI Cables for Camera Rigs',
+    description: 'Choose a thin ZILR HDMI cable or a 12G-SDI BNC cable for your camera, monitor or recorder, plus an NP-F970 battery. AUD inc. GST, local stock.',
+    h1: 'ZILR HDMI and SDI Cable Range',
+    intro: 'A ZILR HDMI cable is thin and light, so it will not drag on a gimbal or a small camera. The range also has 12G-SDI cables and a high-capacity battery.',
+    sections: [
+      {
+        heading: 'Which ZILR HDMI cable fits your camera?',
+        paragraphs: [
+          'Check the socket on your camera. Many mirrorless cameras use a small Micro HDMI port, while larger ones use a full-size port. Then measure the distance to your monitor. On a rig, a short cable is tidier and less likely to catch. For a desk or a tripod, go longer.',
+          'The [45cm cable](/shop/cables-connectors/zilr-8kp60-hyper-thin-ultra-high-speed-hdmi-secure-cable-micro-connector-45cm/) has a micro connector and suits a camera-top monitor. The [1m cable](/shop/cables-connectors/zilr-zrhaa04-hyper-thin-ultra-high-speed-hdmi-cable-with-ethernet-1m/) is the longer choice.',
+        ],
+      },
+      {
+        heading: 'When should you use SDI instead?',
+        paragraphs: [
+          'Use SDI when your camera and monitor both have BNC sockets. The plugs twist and lock, so they do not fall out when someone bumps the cable. SDI is also better over long distances. HDMI is fine for short links and is what most mirrorless cameras have.',
+          'Each 12G-SDI cable can carry 4K video through one lead. Pick a length: [45cm](/shop/cables-connectors/zilr-sdi-12g-bnc-cable-45cm/), [1m](/shop/cables-connectors/zilr-12g-sdi-bnc-cable-1m/) or [2m](/shop/cables-connectors/zilr-12g-sdi-bnc-to-bnc-cable-2m/).',
+        ],
+      },
+      {
+        heading: 'What does the NP-F970 battery power?',
+        paragraphs: [
+          'It runs gear that takes Sony L-series batteries, such as many monitors and LED lights. It holds 74Wh, which is a lot for its size. It also has a USB-C port, so it can charge a phone or tablet between takes. That means one less charger in your bag.',
+          'See the [ZILR L-series battery](/shop/video/zilr-74-37wh-l-series-np-f970-lithium-ion-battery-with-usb-type-c-pd-output/). Check that a battery of this depth fits your device before you order.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will a ZILR HDMI cable carry 8K?', a: 'The 45cm model is listed for 8K at 60 frames per second. Your camera and screen must both support it as well.' },
+      { q: 'Do you need an HDMI to Micro HDMI adapter?', a: 'Not if you choose the cable with the micro connector. One cable is stronger than a cable plus an adapter on a moving rig.' },
+      { q: 'Can I use any BNC video cable for 12G-SDI?', a: 'Not safely. An older BNC video cable may work for HD but drop out at 4K. Look for a 75 Ohm cable that is rated for 12G.' },
+      { q: 'Is a short HDMI cable better?', a: 'For a camera rig, yes. A short HDMI lead weighs less, looks neater and puts less strain on the socket. ZILR also makes longer ones for other jobs.' },
+    ],
+  },
+
+  'alliance-brass': {
+    title: 'Alliance Brass Bell Covers for Band',
+    description: 'Shop Alliance Brass cotton bell covers for trumpet, clarinet, saxophone, French horn, euphonium and more. AUD inc. GST, with Australian stock.',
+    h1: 'Alliance Brass Bell Covers',
+    intro: 'Alliance Brass makes cotton bell covers for brass and woodwind players. There are five covers in our range, and each one is made for certain instruments.',
+    sections: [
+      {
+        heading: 'Which Alliance Brass cover fits your instrument?',
+        paragraphs: [
+          'Pick the cover by the instrument in its name. Bells vary a lot in width, from a small clarinet to a wide euphonium, so one size does not suit all. The edge is elastic and needs a snug fit. If your bell is an unusual size, measure straight across it first.',
+          'There is one for [trumpet, alto saxophone and bass clarinet](/shop/brass-woodwind/alliance-brass-bell-cover-for-trumpet-alto-saxophone-bass-clarinet/), and one for [clarinet and bassoon](/shop/brass-woodwind/alliance-brass-bell-cover-for-clarinet-bassoon/).',
+        ],
+      },
+      {
+        heading: 'Do bell covers change the sound?',
+        paragraphs: [
+          'The maker says the effect on the sound is small. You may notice a slightly softer top end, mostly when you play loudly. The best test is to play a scale with the cover on and then off. In a group, make sure everyone uses one so the balance stays even.',
+          'Players of both trumpet and flugelhorn will need two covers. The [flugelhorn and tenor saxophone cover](/shop/brass-woodwind/alliance-brass-bell-cover-for-flugelhorn-tenor-saxophone/) is made for the wider bell.',
+        ],
+      },
+      {
+        heading: 'How should a school band order covers?',
+        paragraphs: [
+          'List every instrument and count the players, then add a few spares for the ones that go missing. Give each player their own cover and write their name on it. Cotton is easy to look after, so covers can be washed between terms. Order early, before the busy concert season.',
+          'For larger instruments, see the [euphonium, French horn and mellophone cover](/shop/brass-woodwind/alliance-brass-bell-cover-for-euphonium-french-horn-mellophone/) and the [tenor horn and baritone saxophone cover](/shop/brass-woodwind/alliance-brass-bell-cover-for-alto-tenor-horns-baritone-saxophone/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does Alliance Brass make other products?', a: 'This page has bell covers only. For French horn accessories such as mutes, or clarinet accessories such as reeds, ask us or search the shop.' },
+      { q: 'Is the instrument in the photo included?', a: 'No. It is only there to show how the cover looks. You are buying the cotton cover.' },
+      { q: 'Can I leave the cover on in the case?', a: 'Yes, if it is dry. Take a damp cover off first, because trapped moisture is bad for the finish on euphonium brass and other bells.' },
+      { q: 'Do you sell Alliance Brass covers to schools?', a: 'Yes. We supply players and schools with accessories for brass instruments Australia wide. [Contact us](/contact/) with your list for a class order.' },
+    ],
+  },
+
+  alogic: {
+    title: 'ALOGIC Monitor Range: Clarity 27 and 32 Inch',
+    description: 'Compare each ALOGIC monitor: Clarity 27 inch, Clarity Max 32 inch and Pro models with a webcam, plus a fold stand. AUD inc. GST, local warranty.',
+    h1: 'ALOGIC Monitor and Stand Range',
+    intro: 'Every ALOGIC monitor here has a sharp 4K screen and charges your laptop over one USB-C cable. The choice is about size, a webcam and how much power you need.',
+    sections: [
+      {
+        heading: 'Which ALOGIC monitor should you buy?',
+        paragraphs: [
+          'Start with your desk. A 27 inch screen suits most desks and looks very sharp in 4K. A 32 inch screen gives you more room for timelines and large sheets, but you need to sit further back. Then decide on a webcam. Pro models have one built in, and the others do not.',
+          'The [Clarity 27](/shop/computers/alogic-clarity-27in-uhd-4k-monitor-with-90w-pd/) is the lowest-priced screen. The [Clarity Max 32](/shop/computers/alogic-clarity-max-32in-uhd-4k-monitor-with-65w-pd/) is the larger one without a webcam.',
+        ],
+      },
+      {
+        heading: 'Will it charge your laptop?',
+        paragraphs: [
+          'It should, if your laptop charges over USB-C. Check the wattage on your laptop’s charger and compare it with the screen. The ALOGIC Clarity 27 supplies up to 90W, and the other three supply up to 65W. A large gaming laptop may need more than either, so keep its own charger.',
+          'If you use a powerful laptop, the 90W model is the safer pick. All of these ALOGIC monitors also have standard video inputs for a desktop computer.',
+        ],
+      },
+      {
+        heading: 'Is the built-in webcam worth it?',
+        paragraphs: [
+          'It is worth it if you have video calls most days and want a clear desk. On the Pro models the 8MP webcam stays hidden until you need it, which is also good for privacy. If you already own a good camera, save the money and choose a model without one.',
+          'Compare the [Clarity Pro 27](/shop/streaming-podcasting/alogic-clarity-pro-27in-uhd-4k-monitor-with-65w-pd-and-webcam/) with the [Clarity Max Pro 32](/shop/streaming-podcasting/alogic-clarity-max-pro-32in-uhd-4k-monitor-with-65w-pd-and-webcam/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is an ALOGIC 4K monitor good for photo editing?', a: 'Yes, the IPS panel keeps colours steady when you look from the side. For print work, calibrate the screen with a colour tool.' },
+      { q: 'Is an ALOGIC monitor good for gaming?', a: 'It is fine for slower games. The 32 inch models run at 60Hz, so fast shooters will look smoother on a gaming screen.' },
+      { q: 'What does the Clarity Fold Stand do?', a: 'The [Fold Stand](/shop/computers/alogic-clarity-fold-stand/) lets you turn the screen right around or lay it low. It also fits other monitors with a 100 x 100mm VESA mount.' },
+      { q: 'What is the difference between ALOGIC Clarity and Max?', a: 'Size. The standard ALOGIC Clarity models are 27 inch, while ALOGIC Clarity Max models are 32 inch. If you search for an ALOGIC Clarity 32, the Max is the one you want.' },
+    ],
+  },
+
+  boomwhackers: {
+    title: 'Boomwhacker Sets and Octave Caps',
+    description: 'Choose a Boomwhacker set for class or home: pentatonic, diatonic and bass tubes, plus Octavator caps. AUD inc. GST, with Australian stock.',
+    h1: 'Boomwhacker Tuned Percussion Sets',
+    intro: 'A Boomwhacker is a coloured plastic tube that plays one note when you hit it. Hand them around and a group can play a tune together within minutes.',
+    sections: [
+      {
+        heading: 'Which Boomwhacker set should you start with?',
+        paragraphs: [
+          'For young children, start with the pentatonic set. Its notes all sound good together, so there are no wrong ones. For real songs, choose an eight-note diatonic set, which plays a full major scale. Add sharps, flats and low notes later, once the group is used to playing in time.',
+          'The [6-note pentatonic set](/shop/drums-percussion/boomwhackers-6-note-pentatonic-c-major-set/) is the simple first step. The [Diatonic Power Pack](/shop/drums-percussion/boomwhackers-8-note-diatonic-power-pack/) has eight notes and two caps, so it is the fuller Boomwhackers set.',
+        ],
+      },
+      {
+        heading: 'What do the Octavator caps do?',
+        paragraphs: [
+          'A cap makes a tube sound one octave lower. You push it onto one end of the tube, and the pitch drops. This gives you low notes without buying a new set. Take the cap off and the tube goes back to its normal note, so one set can do two jobs.',
+          'The [Octavator 8-pack](/shop/drums-percussion/boomwhackers-octavator-tube-caps-8-pack/) has enough caps for a full scale. It is the cheapest way to get more from the Boomwhacker tubes you already own.',
+        ],
+      },
+      {
+        heading: 'When should you add bass tubes?',
+        paragraphs: [
+          'Add them when the group can hold a steady beat and you want a fuller sound. One or two players can keep a low part going while the others play the tune. Bass tubes are longer, so give them to older children or adults who have space to swing.',
+          'The [7-note bass set](/shop/drums-percussion/boomwhackers-7-note-bass-diatonic-set/) runs from C to B and extends a standard Boomwhackers diatonic set. The [5-note bass set](/shop/drums-percussion/boomwhackers-5-note-bass-chromatic-set/) adds the sharps and flats below it.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do you play a Boomwhacker?', a: 'Hold it near one end and tap it on your palm, your leg, a carpet or a chair. You do not need to hit hard. A firm surface gives a brighter note.' },
+      { q: 'How many people can play one set?', a: 'Give each person one or two tubes. An eight-note set suits four to eight players, so a class will need several sets.' },
+      { q: 'Do I need a Boomwhackers chromatic set?', a: 'Only if your songs use sharps or flats. Many easy songs in C major need none, so buy the diatonic notes first.' },
+      { q: 'Where can I buy a Boomwhackers instrument set for school?', a: 'Right here. We sell Boomwhackers Australia wide, with prices in AUD including GST. [Contact us](/contact/) for a class order.' },
+    ],
+  },
+
+  'bright-tangerine': {
+    title: 'Bright Tangerine Matte Boxes & Camera Gear',
+    description: 'See Bright Tangerine matte boxes and rig parts: Misfit Atom, Misfit Kick, a NATO top handle and baseplates. AUD inc. GST, Australian warranty.',
+    h1: 'Bright Tangerine Matte Boxes and Camera Support',
+    intro: 'Bright Tangerine makes light, strong parts for film cameras. Our range has two Misfit matte boxes, a top handle and base parts for RED and Canon cameras.',
+    sections: [
+      {
+        heading: 'Which Bright Tangerine matte box is right for you?',
+        paragraphs: [
+          'Go by the size of your rig. If you shoot on a mirrorless camera or a gimbal, weight matters most, so choose a small clip-on model. If you shoot on a larger cinema camera and stack several filters, choose a bigger system with more trays and room to add parts.',
+          'The [Misfit Atom](/shop/video/bright-tangerine-misfit-atom/) clips to the lens and holds two filters. The [Misfit Kick Mk II kit](/shop/video/bright-tangerine-misfit-kick-mk-ii-3-stage-one-tray-kit/) has three stages and a carbon fibre top flag.',
+        ],
+      },
+      {
+        heading: 'What size filters do they take?',
+        paragraphs: [
+          'Both take 4 x 5.65 inch and 4 x 4 inch filters, which are the common sizes for film work. The Misfit Kick kit can also hold a round 138mm filter in its ONE Tray. Check the front width of your lenses too, because you may need an adapter ring for some of them.',
+          'If you own filters already, measure one before you order. Ask us about rings for the Bright Tangerine Misfit Atom if your lenses have different front sizes.',
+        ],
+      },
+      {
+        heading: 'What do the handle and base parts do?',
+        paragraphs: [
+          'A top handle lets you carry the camera and shoot low. It also gives you spots to mount a monitor or microphone. A baseplate joins the camera to a tripod or shoulder rig. A riser lifts the camera to the right height for rods. Each part is made for certain cameras.',
+          'See the [NATO top handle](/shop/video/bright-tangerine-nato-top-handle/), the [DSMC2 baseplate core](/shop/video/bright-tangerine-baseplate-core-for-dsmc2/) and the [Canon C70 riser](/shop/video/bright-tangerine-canon-c70-dji-zhiyun-riser-for-15mm-baseplate/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Misfit Kick heavier than the Atom?', a: 'Yes. The Bright Tangerine Misfit Kick has more stages and trays. The Atom is the one for gimbals, where every gram counts.' },
+      { q: 'Which cameras does the Bright Tangerine baseplate fit?', a: 'The one here is made for RED DSMC2 cameras and works with ARRI standard dovetail plates. The dovetail plate is sold separately.' },
+      { q: 'Does the Bright Tangerine top handle fit any camera?', a: 'It clamps to a NATO rail, and the kit includes one. Your camera or cage needs matching screw holes for that rail, so check first.' },
+      { q: 'What is the Bright Tangerine C70 riser for?', a: 'It lets you move a Canon C70 between a DJI or Zhiyun gimbal and a 15mm baseplate. A safety catch stops the camera from sliding out.' },
+    ],
+  },
+
+  'fender-squier': {
+    title: 'Fender Squier Bass Guitars & Stratocaster',
+    description: 'Compare every Fender Squier bass in our range: Sonic Bronco, Affinity PJ and Classic Vibe, plus a Stratocaster. AUD inc. GST, local warranty.',
+    h1: 'Fender Squier Bass and Guitar Range',
+    intro: 'A Fender Squier bass gives you a well-known Fender shape at a friendlier price. We stock four basses and one Stratocaster, from first instrument to stage-ready.',
+    sections: [
+      {
+        heading: 'Which Fender Squier bass is best for beginners?',
+        paragraphs: [
+          'The Bronco is the easiest to play. It has a short 30 inch scale, a slim neck and a light body, so your fretting hand does not have to stretch as far. Choose a full-size bass if you have larger hands, or if you want the feel most teachers and bands use.',
+          'Start with the [Sonic Bronco](/shop/guitars-basses/fender-squier-squier-fsr-sonic-bronco-bass-maple-fingerboard-white-pickguard-she/) for a small player. The [Affinity Precision PJ](/shop/guitars-basses/fender-squier-squier-affinity-series-precision-bass-pj-black-pickguard-lake-plac/) is the full-size starter.',
+        ],
+      },
+      {
+        heading: 'Should you choose a Precision or a Jazz Bass?',
+        paragraphs: [
+          'A Precision has a thick, simple sound that sits well under a rock band. A Jazz Bass has two pickups and a thinner neck at the nut, so it has a brighter voice and more sounds to choose from. A PJ model puts one pickup of each type in a single bass.',
+          'For a vintage look, compare the [Classic Vibe ’60s Precision](/shop/guitars-basses/fender-squier-squier-classic-vibe-60s-precision-bass-3-colour-sunburst/) with the [Classic Vibe ’60s Jazz](/shop/guitars-basses/fender-squier-squier-fsr-classic-vibe-60s-jazz-bass-laurel-fingerboard-tortoises/).',
+        ],
+      },
+      {
+        heading: 'What is the difference between the Squier series?',
+        paragraphs: [
+          'Price and detail. Sonic is the entry point, with light bodies and simple parts. Affinity steps up a little and is a common first full-size choice. Classic Vibe costs more and copies older Fender designs, with vintage-style bridges and period looks. All three can be played on stage.',
+          'If you play guitar as well, the Squier Affinity line has a [Stratocaster in Olympic White](/shop/guitars-basses/fender-squier-squier-affinity-series-stratocaster-white-pickguard-olympic-white/). It has a slim neck and a light body.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Squier made by Fender?', a: 'Yes, Squier is owned by Fender and uses its shapes. That is why a Fender Squier Stratocaster looks so close to the more costly one.' },
+      { q: 'Can I use a Fender Squier bass with a guitar amp?', a: 'Quietly, yes. Low notes can damage a small guitar speaker at high volume, so buy a bass amp for practice with others.' },
+      { q: 'What else do I need with a Squier bass guitar?', a: 'A lead, a tuner, a strap and an amp or headphone amp. Check the product page to see what is in the box.' },
+      { q: 'Is the Fender Squier Precision Bass good for metal?', a: 'It can be. A Squier Precision Bass has a strong low middle that cuts through loud guitars. A Fender Squier Jazz Bass gives more bite from its bridge pickup.' },
+    ],
+  },
+
+  firefly: {
+    title: 'FireFly Flexible Tripod & Mini Tripod Range',
+    description: 'Pick a FireFly flexible tripod for a phone or small camera, a sturdy mini tabletop tripod or a ball head. AUD inc. GST, with Australian stock.',
+    h1: 'FireFly Flexible Tripod and Mini Tripod Range',
+    intro: 'A flexible tripod can stand on a rock, hug a pole or hang from a branch. FireFly makes low-cost ones for phones and small cameras, plus mini tabletop legs.',
+    sections: [
+      {
+        heading: 'When is a flexible tripod the best choice?',
+        paragraphs: [
+          'Choose one when there is no flat ground. The legs bend, so you can wrap them around a railing, a fence or a tree branch. That makes it good for travel and hiking. On a flat desk, stiff legs are steadier, so a mini tabletop model is the better buy there.',
+          'The [FFT-F2](/shop/video/firefly-fft-f2-flexible-tripod/) holds up to 1.5kg, which is enough for many mirrorless cameras with a small lens. The [FFT-F1C](/shop/video/firefly-fft-f1c-flexible-tripod-with-phone-holder/) comes with a phone holder you can remove.',
+        ],
+      },
+      {
+        heading: 'Which small tripod is best for a desk?',
+        paragraphs: [
+          'Use stiff metal legs. The FMT-T2 has legs with aluminium inside and is rated to 5kg, so it can take a heavier camera than the bendy ones. A button lets you set the legs at two angles. Set them wide and low for the steadiest shot.',
+          'See the [FMT-T2 tabletop tripod](/shop/video/firefly-fmt-t2-mini-tabletop-tripod/) if you need a small camera tripod for product shots, video calls or time-lapse on a table.',
+        ],
+      },
+      {
+        heading: 'What should you use for vlogging?',
+        paragraphs: [
+          'Pick a kit that works as a handle and as legs. With the legs closed, you hold it like a grip while you walk. Open them and it stands by itself. A phone holder that hides inside is handy, since you can switch between phone and camera without packing extra parts.',
+          'The [Video Creator kit](/shop/video/firefly-pocket-mini-tripod-video-creator/) joins the FMT-T2 legs with a hidden phone holder. It can hold a phone and a mirrorless camera at the same time.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Will these phone tripods fit a large phone?', a: 'The FFT-F1C holder fits phones from 56mm to 94mm wide. Measure your phone with its case on before you order.' },
+      { q: 'How much can a flexible tripod hold?', a: 'It depends on the model. Stay well under the limit, because bent legs carry less than straight ones. Include the lens in the weight.' },
+      { q: 'Do I need a ball head?', a: 'It helps you level and tilt the camera quickly. The [FBH-K2](/shop/video/firefly-fbh-k2-ball-head/) holds up to 2kg, turns for upright shots and fits a 1/4 inch thread.' },
+      { q: 'Can one stand be a mini tripod for phone and camera use?', a: 'Yes, if it has a phone holder and a 1/4 inch screw. The FFT-F2 works as a phone camera tripod and as a mini tripod for camera use.' },
+    ],
+  },
+
+  fishman: {
+    title: 'Fishman Loudbox Acoustic Amp Range',
+    description: 'Compare every Fishman Loudbox amp we stock: Micro, Mini, Mini Charge, Artist and Performer, from 40 to 180 watts. AUD inc. GST, local warranty.',
+    h1: 'Fishman Loudbox Acoustic Amp Range',
+    intro: 'The Fishman Loudbox family is made for acoustic guitar and voice. There are five sizes here, from a small 40 watt combo to a 180 watt stage amp.',
+    sections: [
+      {
+        heading: 'Which Fishman Loudbox should you choose?',
+        paragraphs: [
+          'Go by the size of the room. For home and small cafes, 40 or 60 watts is plenty. For a busy pub or a wedding, look at 120 watts. For bigger rooms or a louder group, choose 180 watts. If you are between two sizes, the larger one will stay cleaner when turned up.',
+          'The [Loudbox Micro](/shop/amps-effects/fishman-loudbox-micro-40w-acoustic-instrument-amp/) has 40 watts and is the lowest in price. The [Loudbox Mini](/shop/amps-effects/fishman-loudbox-mini-w-bluetooth-acoustic-amplifier/) has 60 watts and Bluetooth.',
+        ],
+      },
+      {
+        heading: 'Do you need a battery-powered amp?',
+        paragraphs: [
+          'You do if you busk or play where there is no power point. A battery amp also makes setting up in a park or at a market much faster. If you always play indoors, a mains model costs less for the same 60 watts, and you never have to think about charging.',
+          'The [Loudbox Mini Charge](/shop/amps-effects/fishman-loudbox-mini-charge-portable-acoustic-amplifier/) is estimated to run for 12 hours at average volume, or about 4 hours at full volume.',
+        ],
+      },
+      {
+        heading: 'What do the larger models add?',
+        paragraphs: [
+          'They add power, stronger low notes and more effects. They also give you more headroom, so your guitar stays clear when you strum hard. Both of the larger amps have Bluetooth for backing tracks. The Performer tilts back too, which points the sound at your ears when you stand close.',
+          'Compare the 120 watt [Loudbox Artist](/shop/amps-effects/fishman-loudbox-artist-120w-acoustic-amp-w-bluetooth/) with the 180 watt [Loudbox Performer](/shop/amps-effects/fishman-loudbox-performer-acoustic-amplifier-w-bluetooth/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I plug in a microphone and a guitar together?', a: 'Yes. The Fishman Loudbox Micro has a microphone channel and an instrument channel, and the Fishman Loudbox Mini has two channels as well.' },
+      { q: 'Is a Fishman Loudbox good for electric guitar?', a: 'It is made for clean acoustic sound, so an electric will sound plain and bright. Use a pedal with an amp model, or choose an electric guitar amp.' },
+      { q: 'Can I use a Fishman acoustic amp with a PA?', a: 'Yes, if it has a balanced output. The Mini has an XLR output that goes to a mixer, so the amp can be your own monitor on stage.' },
+      { q: 'Is the Fishman Loudbox Artist amp loud enough for a band?', a: 'For a small acoustic group, yes. With a full drum kit, the Fishman Loudbox Performer or a PA feed is safer.' },
+    ],
+  },
+
+  gopro: {
+    title: 'GoPro Cameras: HERO13, HERO12, MAX and MAX2',
+    description: 'Compare GoPro cameras side by side: HERO13 Black, HERO12 Black, the compact HERO, MAX and MAX2 360 models. AUD inc. GST, Australian warranty.',
+    h1: 'GoPro Cameras',
+    intro: 'GoPro cameras are small, tough and easy to mount almost anywhere. Our range has three HERO models and two 360 cameras, and this guide shows who each one suits.',
+    sections: [
+      {
+        heading: 'Which GoPro cameras are best for most people?',
+        paragraphs: [
+          'The HERO13 Black is the all-rounder. It shoots 5.3K video, has a bigger battery than the HERO12, and works with add-on lenses. If you want nearly the same picture for a little less, look at the HERO12 Black. If you want something tiny and simple, choose the compact HERO.',
+          'See the [HERO13 Black](/shop/video/gopro-hero13-black/), the [HERO12 Black](/shop/video/gopro-hero12-black/) and the [compact HERO](/shop/video/gopro-hero-compact-action-camera/), which records 4K at 30 frames per second.',
+        ],
+      },
+      {
+        heading: 'When does a 360 camera make sense?',
+        paragraphs: [
+          'Choose one when you cannot aim. It films in every direction at once, and you pick the view later when you edit. That is great for skiing, riding and solo travel. The trade-off is extra editing time. For quick clips you want to share at once, a HERO is easier.',
+          'The [MAX2](/shop/video/gopro-max2/) records 360 video in 8K and has lenses you can replace. The older [MAX](/shop/video/gopro-max-360-action-camera/) costs less and records at a lower resolution.',
+        ],
+      },
+      {
+        heading: 'What should you buy with it?',
+        paragraphs: [
+          'Buy a fast memory card and a spare battery first. High-resolution video fills cards quickly, and cold weather drains batteries. Then add one mount for the thing you do most, such as a helmet, chest or handlebar mount. Leave the rest until you know what you need.',
+          'Tell us your camera model when you order extras, since batteries and lens mods do not fit every GoPro action camera. You can [ask our team](/contact/) to check.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the GoPro HERO 13 Black waterproof?', a: 'Yes, to 10 metres without a housing. For deeper dives you need a dive housing. Rinse it in fresh water after salt water.' },
+      { q: 'Is the GoPro HERO12 still worth buying?', a: 'Yes. It records 5.3K at 60 frames per second and takes 27MP photos. You miss the bigger battery and the newer lens mods.' },
+      { q: 'Which GoPro 360 model is better for travel?', a: 'The MAX2 has the sharper picture. The GoPro MAX 360 camera is fine for social clips and saves you some money.' },
+      { q: 'Do your GoPro cameras have a local warranty?', a: 'Yes. We sell GoPro in Australia with local warranty cover. Prices are in AUD and include GST, and [returns are explained here](/returns/).' },
+    ],
+  },
 };

@@ -6023,6 +6023,225 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | unbalanced audio cable | IC | 170 | 17 |
 | balanced vs unbalanced audio cables | IC | 70 | 27 |
 
+## Brand page secondary keywords, batch 17 (Semrush Australia, approved 2026-12-30)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| CPK | cpk deluxe stand | hand percussion instruments |
+| DANELECTRO | danelectro guitars | danelectro pedals |
+| DRUMnBASE | drumnbase | drum throne seat |
+| Gretsch Guitars | gretsch guitars bass | gretsch guitars |
+| Little Lightning Devices | (none) | fuzz guitar pedal |
+| Neotech | neotech bass strap | neotech sax strap |
+| Pentax | pentax camera | pentax binoculars |
+| Phottix | flash phottix | phottix softbox |
+| UDG | udg dj booth | udg case |
+| ZGCINE | zgcine battery | v mount dummy battery |
+| Boomwhackers | boomwhackers sound | boomwhacker |
+| Bright Tangerine | bright tangerine fx6 cage | bright tangerine |
+| Fender Squier | electric fender squier guitar | fender squier bass |
+| FireFly | firefly guitars | flexible tripod |
+| Fishman | guitar pickups fishman | fishman loudbox |
+| GoPro | gopro hero4 camera | gopro cameras |
+
+### `/brands/cpk/` CPK (primary: hand percussion instruments)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| latin percussion | N | 70 | 31 |
+| latin percussion instruments | C | 70 | 15 |
+| percussion instruments hand held | IC | 70 | n/a |
+| drum percussion instruments | IC | 140 | 22 |
+| hand percussion drums | (none) | 20 | n/a |
+
+### `/brands/danelectro/` DANELECTRO (primary: danelectro pedals)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| danelectro fuzz | (none) | 20 | n/a |
+| danelectro octave fuzz | (none) | 20 | n/a |
+| danelectro reverse delay | (none) | 20 | n/a |
+| danelectro spring king | (none) | 20 | n/a |
+| danelectro reverb pedal | (none) | 20 | n/a |
+| danelectro roebuck | (none) | 20 | n/a |
+| danelectro pedals australia | (none) | 20 | n/a |
+
+### `/brands/drumnbase/` DRUMnBASE (primary: drum throne seat)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| leather drum throne | (none) | 20 | n/a |
+| drum throne top | (none) | 20 | n/a |
+| drum throne seat only | (none) | 20 | n/a |
+| drum throne seat replacement | (none) | 20 | n/a |
+| drumnbase rug | (none) | 20 | n/a |
+
+### `/brands/gretsch-guitars/` Gretsch Guitars (primary: gretsch guitars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| gretsch acoustic guitar | C | 110 | 14 |
+| gretsch jim dandy guitar | C | 210 | 17 |
+| gretsch parlor guitar | (none) | 30 | n/a |
+| gretsch resonator guitar | IT | 70 | 17 |
+| gretsch baritone guitar | IT | 50 | 8 |
+| gretsch guitars australia | C | 210 | 21 |
+
+### `/brands/little-lightning-devices/` Little Lightning Devices (primary: fuzz guitar pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fuzz guitar pedals | IC | 70 | 11 |
+| fuzz distortion pedal | C | 320 | 9 |
+| overdrive guitar pedal | C | 140 | 18 |
+| guitar effects pedal | C | 170 | 10 |
+| effects pedals australia | C | 90 | 12 |
+
+### `/brands/mogami/` Mogami (primary: mogami cable)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mogami gold | C | 140 | 9 |
+| mogami gold xlr | C | 140 | 9 |
+| mogami xlr cable | C | 140 | 9 |
+| mogami speaker cable | (none) | 30 | n/a |
+| mogami gold trs | (none) | 20 | n/a |
+| mogami gold studio | (none) | 20 | n/a |
+
+### `/brands/neotech/` Neotech (primary: neotech sax strap)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| neotech soft sax strap | (none) | 20 | n/a |
+| neotech neck strap | (none) | 20 | n/a |
+| neotech straps | (none) | 20 | n/a |
+| saxophone neck strap | C | 110 | 6 |
+| trumpet mute case | (none) | 20 | n/a |
+| trumpet mute bag | (none) | 20 | n/a |
+
+### `/brands/pentax/` Pentax (primary: pentax binoculars)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| pentax binoculars australia | N | 110 | 14 |
+| pentax zd | (none) | 20 | n/a |
+| pentax papilio | (none) | 40 | n/a |
+| pentax papilio binoculars | (none) | 30 | n/a |
+| pentax 10x50 binoculars | (none) | 20 | n/a |
+| pentax wg-8 | IT | 70 | 25 |
+
+### `/brands/phottix/` Phottix (primary: phottix softbox)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| phottix raja | (none) | 20 | n/a |
+| phottix raja 105 | (none) | 20 | n/a |
+| phottix raja 65 | (none) | 20 | n/a |
+| phottix raja strip | (none) | 20 | n/a |
+| phottix saldo | (none) | 20 | n/a |
+| phottix light stand | (none) | 20 | n/a |
+
+### `/brands/udg/` UDG (primary: udg case)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| udg creator hardcase | (none) | 20 | n/a |
+| udg hard case | (none) | 20 | n/a |
+| udg flight case | (none) | 20 | n/a |
+| udg ultimate flight case | (none) | 20 | n/a |
+| udg record bag | (none) | 40 | n/a |
+| udg rx3 case | (none) | 20 | n/a |
+
+### `/brands/zgcine/` ZGCINE (primary: v mount dummy battery)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| zgcine | (none) | 20 | n/a |
+| sony fx3 dummy battery | (none) | 20 | n/a |
+| sony zv e10 ii dummy battery | (none) | 40 | n/a |
+| atomos ninja dummy battery | (none) | 20 | n/a |
+| atomos shinobi dummy battery | (none) | 20 | n/a |
+
+### `/brands/zilr/` ZILR (primary: zilr hdmi)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| zilr | (none) | 30 | n/a |
+| bnc video cable | (none) | 20 | n/a |
+| short hdmi cable | C | 390 | 25 |
+| hdmi to micro hdmi | C | 260 | 13 |
+| short hdmi lead | IC | 260 | 13 |
+
+### `/brands/alliance-brass/` Alliance Brass (primary: alliance brass)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| french horn accessories | (none) | 30 | n/a |
+| clarinet accessories | (none) | 30 | n/a |
+| trumpet and flugelhorn | (none) | 40 | n/a |
+| brass instruments australia | C | 50 | n/a |
+| euphonium brass | IC | 3,600 | 17 |
+
+### `/brands/alogic/` ALOGIC (primary: alogic monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| alogic monitors | NT | 70 | 25 |
+| alogic clarity | (none) | 20 | n/a |
+| alogic clarity 27 | (none) | 20 | n/a |
+| alogic clarity 32 | (none) | 20 | n/a |
+| alogic clarity max | (none) | 20 | n/a |
+| alogic 4k monitor | (none) | 20 | n/a |
+
+### `/brands/boomwhackers/` Boomwhackers (primary: boomwhacker)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| boomwhackers set | (none) | 20 | n/a |
+| boomwhackers australia | (none) | 40 | n/a |
+| boomwhackers chromatic set | (none) | 20 | n/a |
+| boomwhackers diatonic set | (none) | 20 | n/a |
+| boomwhackers instrument | (none) | 20 | n/a |
+| boomwhacker tubes | (none) | 20 | n/a |
+
+### `/brands/bright-tangerine/` Bright Tangerine (primary: bright tangerine)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| bright tangerine matte box | (none) | 20 | n/a |
+| bright tangerine misfit | (none) | 20 | n/a |
+| bright tangerine misfit atom | (none) | 20 | n/a |
+| bright tangerine misfit kick | (none) | 20 | n/a |
+| bright tangerine top handle | (none) | 20 | n/a |
+| bright tangerine baseplate | (none) | 20 | n/a |
+| bright tangerine c70 | (none) | 20 | n/a |
+
+### `/brands/fender-squier/` Fender Squier (primary: fender squier bass)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| squier bass guitar | C | 320 | 10 |
+| squier precision bass | IC | 170 | 9 |
+| fender squier precision bass | T | 50 | 18 |
+| fender squier jazz bass | (none) | 40 | n/a |
+| squier affinity | C | 140 | 15 |
+| fender squier stratocaster | IC | 720 | 16 |
+
+### `/brands/firefly/` FireFly (primary: flexible tripod)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| small tripod | C | 170 | 15 |
+| phone tripods | C | 320 | 28 |
+| mini tripod for phone | C | 140 | 13 |
+| small camera tripod | C | 110 | 14 |
+| mini tripod for camera | C | 70 | 13 |
+| phone camera tripod | C | 210 | 25 |
+
+### `/brands/fishman/` Fishman (primary: fishman loudbox)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fishman loudbox mini | IC | 210 | 17 |
+| fishman loudbox micro | (none) | 40 | n/a |
+| fishman loudbox artist amp | (none) | 30 | n/a |
+| fishman loudbox performer | (none) | 30 | n/a |
+| fishman acoustic amp | (none) | 30 | n/a |
+
+### `/brands/gopro/` GoPro (primary: gopro cameras)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| gopro hero 13 black | IT | 720 | 28 |
+| gopro hero12 | IC | 590 | 28 |
+| gopro 360 | C | 590 | 29 |
+| gopro max 360 | IC | 390 | 24 |
+| gopro action camera | C | 210 | 11 |
+| gopro in australia | C | 320 | 27 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -6366,28 +6585,29 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: BG | bg franck bichon | (none) | 20 | n/a |
 | Brand: Carson Cable Co | effects pedal power supply | C | 320 | 18 |
 | Brand: Connex | xlr audio cable | C | 110 | 11 |
-| Brand: CPK | cpk deluxe stand | (none) | 20 | n/a |
-| Brand: DANELECTRO | danelectro guitars | T | 260 | 25 |
-| Brand: DRUMnBASE | drumnbase | (none) | 10 | n/a |
-| Brand: Gretsch Guitars | gretsch guitars bass | IC | 50 | 16 |
+| Brand: CPK | hand percussion instruments | (none) | 40 | n/a |
+| Brand: DANELECTRO | danelectro pedals | (none) | 20 | n/a |
+| Brand: DRUMnBASE | drum throne seat | (none) | 20 | n/a |
+| Brand: Gretsch Guitars | gretsch guitars | NC | 1300 | 19 |
 | Brand: Mogami | mogami cable | C | 140 | 12 |
-| Brand: Neotech | neotech bass strap | (none) | 20 | n/a |
+| Brand: Neotech | neotech sax strap | (none) | 20 | n/a |
+| Brand: Little Lightning Devices | fuzz guitar pedal | C | 50 | 8 |
 | Brand: Music Hygiene Company | trumpet cleaning kit | C | 90 | 15 |
 | Brand: V-Gear | v mount battery | IC | 390 | 13 |
 | Brand: One Control | one control bjf | (none) | 20 | n/a |
-| Brand: Pentax | pentax camera | IT | 590 | 28 |
-| Brand: Phottix | flash phottix | (none) | 20 | n/a |
-| Brand: UDG | udg dj booth | (none) | 40 | n/a |
-| Brand: ZGCINE | zgcine battery | (none) | 20 | n/a |
+| Brand: Pentax | pentax binoculars | T | 260 | 17 |
+| Brand: Phottix | phottix softbox | (none) | 20 | n/a |
+| Brand: UDG | udg case | (none) | 20 | n/a |
+| Brand: ZGCINE | v mount dummy battery | (none) | 20 | n/a |
 | Brand: ZILR | zilr hdmi | (none) | 20 | n/a |
 | Brand: Alliance Brass | alliance brass | (none) | 20 | n/a |
 | Brand: ALOGIC | alogic monitor | NT | 210 | 28 |
-| Brand: Boomwhackers | boomwhackers sound | (none) | 20 | n/a |
-| Brand: Bright Tangerine | bright tangerine fx6 cage | (none) | 30 | n/a |
-| Brand: Fender Squier | electric fender squier guitar | T | 70 | 14 |
-| Brand: FireFly | firefly guitars | IT | 260 | 28 |
-| Brand: Fishman | guitar pickups fishman | C | 70 | 24 |
-| Brand: GoPro | gopro hero4 camera | IT | 480 | 20 |
+| Brand: Boomwhackers | boomwhacker | IC | 1300 | 23 |
+| Brand: Bright Tangerine | bright tangerine | N | 110 | 17 |
+| Brand: Fender Squier | fender squier bass | C | 320 | 11 |
+| Brand: FireFly | flexible tripod | IC | 110 | 28 |
+| Brand: Fishman | fishman loudbox | T | 90 | 9 |
+| Brand: GoPro | gopro cameras | C | 390 | 27 |
 | Brand: Jackson | jackson guitars guitar | C | 1900 | 30 |
 | Brand: Matthews | matthews | I | 1000 | 34 |
 | Brand: MUTEC | mutec mc-3+ usb | (none) | 20 | n/a |
@@ -12785,7 +13005,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: mutec-polymer-trumpet-mouthpiece-3c-clear-mtc3ccl | mutec polymer trumpet mouthpiece 3c clear mtc3ccl | Name | n/a | n/a |
 | Product: mutec-polymer-trumpet-mouthpiece-5c-black-mtc5cbl | mutec polymer trumpet mouthpiece 5c black mtc5cbl | Name | n/a | n/a |
 | Product: mutec-polymer-trumpet-mouthpiece-7c-black-mtc7cbl | mutec polymer trumpet mouthpiece 7c black mtc7cbl | Name | n/a | n/a |
-| Product: neotech-bach-cornet-mouthpiece-6c-silver-plate | neotech bach cornet mouthpiece 6c silver plate | Name | n/a | n/a |
+| Product: neotech-bach-cornet-mouthpiece-6c-silver-plate | bach cornet mouthpiece 6c silver plate | Name | n/a | n/a |
 | Product: neotech-brass-wrap-french-horn-neobwfh | neotech brass wrap french horn neobwfh | Name | n/a | n/a |
 | Product: neotech-soft-sax-open-hook-red-neosoftohr | neotech soft sax open hook red neosoftohr | Name | n/a | n/a |
 | Product: neotech-soft-sax-swivel-navy-neosoftswn | neotech soft sax swivel navy neosoftswn | Name | n/a | n/a |
@@ -18406,7 +18626,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: cioks-superpower-dc7-v2-c8e-pedal-power-supply-bundle-ci-sp-bundle | cioks superpower dc7 v2 c8e pedal power supply bundle ci sp bundle | Name | n/a | n/a |
 | Product: danelectro-3699-octave-fuzz-pedal | danelectro 3699 octave fuzz pedal | Name | n/a | n/a |
 | Product: danelectro-back-talk-reverse-delay-pedal | danelectro back talk reverse delay | Fallback | 20 | n/a |
-| Product: danelectro-battery-billionare | danelectro battery billionare | Name | n/a | n/a |
+| Product: danelectro-battery-billionare | danelectro battery billionaire | Name | n/a | n/a |
 | Product: danelectro-nichols-1966-fuzz-drive-pedal | danelectro nichols 1966 fuzz pedal | Fallback | 20 | n/a |
 | Product: danelectro-roebuck-overdrive-distortion-pedal | danelectro roebuck overdrive distortion pedal | Name | n/a | n/a |
 | Product: danelectro-spring-king-jr-reverb-pedal | danelectro spring king reverb pedal | Fallback | 20 | n/a |

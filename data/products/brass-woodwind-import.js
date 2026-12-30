@@ -29523,22 +29523,22 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
  },
  {
   "slug": "neotech-bach-cornet-mouthpiece-6c-silver-plate",
-  "name": "Neotech Bach Cornet Mouthpiece 6C - Silver Plate",
-  "brand": "Neotech",
+  "name": "Bach Cornet Mouthpiece 6C - Silver Plate",
+  "brand": "Bach",
   "category": "brass-woodwind",
   "subcategory": "Mouthpieces",
   "price": 157,
   "sku": "bach-cornet-mouthpiece-6c-silver-plate",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Mouthpiece from Neotech. Cup and rim design affect tone, range and endurance. Silver Plate finish.",
-  "description": "The Neotech Bach Cornet Mouthpiece 6C - Silver Plate is a mouthpiece from Neotech. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name. Key details from the model name: Silver Plate finish.",
-  "metaTitle": "Neotech Bach Cornet Mouthpiece 6C - Silver Plate",
-  "metaDescription": "Mouthpiece from Neotech. Cup and rim design affect tone, range and endurance. Silver Plate finish. The Neotech Bach Cornet Mouthpiece 6C - Silver Plate is a…",
+  "shortDescription": "Mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Silver Plate finish.",
+  "description": "The Bach Cornet Mouthpiece 6C - Silver Plate is a mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name. Key details from the model name: Silver Plate finish.",
+  "metaTitle": "Bach Cornet Mouthpiece 6C - Silver Plate",
+  "metaDescription": "Mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Silver Plate finish. The Bach Cornet Mouthpiece 6C - Silver Plate is a…",
   "content": [
    {
-    "h2": "Neotech Bach Cornet Mouthpiece 6C - Silver Plate Overview",
-    "body": "The Neotech Bach Cornet Mouthpiece 6C - Silver Plate is a mouthpiece from Neotech. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name. Key details from the model name: Silver Plate finish."
+    "h2": "Bach Cornet Mouthpiece 6C - Silver Plate Overview",
+    "body": "The Bach Cornet Mouthpiece 6C - Silver Plate is a mouthpiece from Bach. Cup and rim design affect tone, range and endurance. Made for the instrument listed in the product name. Key details from the model name: Silver Plate finish."
    },
    {
     "h2": "Key Features",
@@ -35193,7 +35193,7 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
  },
  {
   "slug": "hercules-travlite-in-footjoint-flute-stand",
-  "name": "Hercules TravLite‚Ñ¢ In-Footjoint Flute stand",
+  "name": "Hercules TravLite™ In-Footjoint Flute stand",
   "brand": "Hercules",
   "category": "brass-woodwind",
   "subcategory": "Music & Instrument Stands",
@@ -35202,13 +35202,13 @@ export const BRASS_WOODWIND_IMPORT_PRODUCTS = [
   "stockShort": "In stock",
   "imported": true,
   "shortDescription": "Stand from Hercules. Holds music or instruments safely.",
-  "description": "The Hercules TravLite‚Ñ¢ In-Footjoint Flute stand is a stand from Hercules. Holds music or instruments safely. Set the right height and angle.",
-  "metaTitle": "Hercules TravLite‚Ñ¢ In-Footjoint Flute stand",
-  "metaDescription": "Stand from Hercules. Holds music or instruments safely. The Hercules TravLite‚Ñ¢ In-Footjoint Flute stand is a stand from Hercules. Holds music or…",
+  "description": "The Hercules TravLite™ In-Footjoint Flute stand is a stand from Hercules. Holds music or instruments safely. Set the right height and angle.",
+  "metaTitle": "Hercules TravLite™ In-Footjoint Flute stand",
+  "metaDescription": "Stand from Hercules. Holds music or instruments safely. The Hercules TravLite™ In-Footjoint Flute stand is a stand from Hercules. Holds music or…",
   "content": [
    {
-    "h2": "Hercules TravLite‚Ñ¢ In-Footjoint Flute stand Overview",
-    "body": "The Hercules TravLite‚Ñ¢ In-Footjoint Flute stand is a stand from Hercules. Holds music or instruments safely. Set the right height and angle."
+    "h2": "Hercules TravLite™ In-Footjoint Flute stand Overview",
+    "body": "The Hercules TravLite™ In-Footjoint Flute stand is a stand from Hercules. Holds music or instruments safely. Set the right height and angle."
    },
    {
     "h2": "Key Features",

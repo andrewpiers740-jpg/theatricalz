@@ -57378,43 +57378,43 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
  },
  {
   "slug": "danelectro-battery-billionare",
-  "name": "Danelectro Battery Billionare",
+  "name": "Danelectro Battery Billionaire",
   "brand": "DANELECTRO",
   "category": "amps-effects",
-  "subcategory": "Overdrive Pedals",
+  "subcategory": "Pedal Power, Boards & Cables",
   "price": 109,
   "sku": "danelectro-battery-billionare",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Overdrive pedal from DANELECTRO. Adds warm, touch-sensitive breakup to your tone.",
-  "description": "The Danelectro Battery Billionare is an overdrive pedal from DANELECTRO. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals.",
-  "metaTitle": "Danelectro Battery Billionare",
-  "metaDescription": "Overdrive pedal from DANELECTRO. Adds warm, touch-sensitive breakup to your tone. The Danelectro Battery Billionare is an overdrive pedal from DANELECTRO.…",
+  "shortDescription": "Battery power box from DANELECTRO. Runs up to four 9V pedals without a mains supply.",
+  "description": "The Danelectro Battery Billionaire is a battery power box from DANELECTRO. It runs up to four 9V pedals without a mains supply. One switch cuts power to all four outputs.",
+  "metaTitle": "Danelectro Battery Billionaire",
+  "metaDescription": "Battery power box from DANELECTRO. Runs up to four 9V pedals without a mains supply. The Danelectro Battery Billionaire is a battery power box from DANELECTRO.…",
   "content": [
    {
-    "h2": "Danelectro Battery Billionare Overview",
-    "body": "The Danelectro Battery Billionare is an overdrive pedal from DANELECTRO. Adds warm, touch-sensitive breakup to your tone. Works with your amp’s own drive or other pedals."
+    "h2": "Danelectro Battery Billionaire Overview",
+    "body": "The Danelectro Battery Billionaire is a battery power box from DANELECTRO. It runs up to four 9V pedals without a mains supply. One switch cuts power to all four outputs."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Amp-Like Drive",
-      "body": "Adds warm, touch-sensitive breakup to your tone."
+      "h3": "Four 9V Outputs",
+      "body": "Runs up to four 9V pedals at once, with four DC cables included."
      },
      {
-      "h3": "Stackable",
-      "body": "Works with your amp’s own drive or other pedals."
+      "h3": "Kill Switch",
+      "body": "One switch cuts power to all four outputs."
      },
      {
       "h3": "Pedalboard Ready",
-      "body": "A compact stompbox built for live use."
+      "body": "A diecast case with an easy open lid for quick battery changes."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For blues, rock, country and indie guitarists."
+    "body": "For guitarists and bassists who play where there is no power point, or who prefer battery power."
    }
   ],
   "images": [

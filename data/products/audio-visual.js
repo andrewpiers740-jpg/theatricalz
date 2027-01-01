@@ -11276,14 +11276,14 @@ export const AUDIO_VISUAL_PRODUCTS = [
     "price": 75,
     "sku": "Decimator 12V PSU",
     "stockShort": "In stock",
-    "shortDescription": "12VDC power supply with locking coax connector for Decimator converters.",
-    "description": "This Decimator power supply provides 12VDC with a locking connector, ensuring reliable power for select Decimator devices.",
+    "shortDescription": "12VDC power supply with a plastic locking plug for select Decimator devices.",
+    "description": "This Decimator power supply provides 12VDC at 1.25A through a plastic locking plug, for select Decimator devices.",
     "metaTitle": "Decimator Design Decimator 12V PSU — Buy in Australia",
-    "metaDescription": "12VDC power supply with locking coax connector for Decimator converters.",
+    "metaDescription": "Decimator 12VDC, 1.25A power supply with a plastic locking plug for select Decimator devices. AUD inc. GST, Australian stock.",
     "content": [
       {
         "h2": "Decimator Design Decimator 12V PSU Overview",
-        "body": "This Decimator power supply provides 12VDC with a locking connector, ensuring reliable power for select Decimator devices."
+        "body": "This Decimator power supply provides 12VDC at 1.25A through a plastic locking plug, for select Decimator devices."
       },
       {
         "h2": "Key Features",

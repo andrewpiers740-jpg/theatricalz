@@ -6203,7 +6203,7 @@ export const BRAND_CONTENT = {
       { q: 'Is Decimator Design an Australian company?', a: 'Yes. It is an Australian company that designs video equipment for broadcast and live events.' },
       { q: 'Which model works as an HDMI to SDI converter?', a: 'The MD-HX, MD-CROSS V2 and 12G-CROSS all convert HDMI to SDI, and they also convert in the other direction.' },
       { q: 'Is there an HDMI multiviewer?', a: 'Our multiviewers are built around SDI inputs, and several have an HDMI output. If your cameras only have HDMI, ask us before you order.' },
-      { q: 'Can I buy a spare power supply?', a: 'Yes. The [12V supply with a locking plug](/shop/audio-visual/decimator-power-supply-12-vdc-with-locking-coax-connector-for-select-decimator-devices/) fits select Decimator devices. Check your model first.' },
+      { q: 'Can I buy a spare power supply?', a: 'Yes. The [metal lock supply](/shop/video/decimator-power-supply-pack-12v-dc-with-metal-lock-collar/) suits the MD-HX, MD-CROSS and DMON-4S. There is also a [plastic lock one](/shop/audio-visual/decimator-power-supply-12-vdc-with-locking-coax-connector-for-select-decimator-devices/) for other models, so check your plug first.' },
     ],
   },
 
@@ -12288,6 +12288,726 @@ export const BRAND_CONTENT = {
       { q: 'Is SPL Audio the same as an SPL meter?', a: 'No. SPL Audio is a brand. An SPL meter is a tool that measures loudness, and other companies make those.' },
       { q: 'Can I hear a unit before I buy?', a: 'Please [contact us](/contact/) and tell us how you work. We will help you to compare the options.' },
       { q: 'Is this SPL Australia stock?', a: 'Yes. It is genuine Australian stock with the local manufacturer’s warranty. Large orders can use our [financing options](/financing/).' },
+    ],
+  },
+
+  stringjoy: {
+    title: 'Stringjoy Acoustic Guitar Strings',
+    description: 'Shop Stringjoy acoustic guitar strings: coated Foxwoods in light, medium and super light gauge, plus a Nashville tuning set. AUD inc. GST.',
+    h1: 'Stringjoy Acoustic Guitar Strings',
+    intro: 'Stringjoy makes its strings in Nashville, Tennessee. We stock the coated Foxwoods range for acoustic guitar, and a special set for Nashville tuning.',
+    sections: [
+      {
+        heading: 'Which Stringjoy gauge should you choose?',
+        paragraphs: [
+          'Start with light, 12 to 54, if you are not sure. It suits most acoustic guitars and most hands. Choose super light, 11 to 52, if your fingers get sore or you bend a lot. Choose medium, 13 to 56, if you strum hard and want more volume, but check that your guitar is built for the extra pull.',
+          'All three are Stringjoy Foxwoods sets: [super light](/shop/guitars-basses/stringjoy-foxwoods-super-light-gauge-11-52-coated-phosphor-bronze-acoustic-guita/), [light](/shop/guitars-basses/stringjoy-foxwoods-light-gauge-12-54-coated-phosphor-bronze-acoustic-guitar-stri/) and [medium](/shop/guitars-basses/stringjoy-foxwoods-medium-gauge-13-56-coated-phosphor-bronze-acoustic-guitar-str/).',
+        ],
+      },
+      {
+        heading: 'Are coated strings worth it?',
+        paragraphs: [
+          'Yes, if you do not like changing strings. A thin coating keeps out sweat and dirt, so the sound stays fresh for longer. They cost a little more, but you buy them less often. Some players find that coated strings feel smoother. If you love the bright snap of a new uncoated set, you may still prefer plain bronze.',
+          'Foxwoods use phosphor bronze over a steel core, which gives a warm sound. The coating is there to protect that tone and not to hide it.',
+        ],
+      },
+      {
+        heading: 'What is Nashville tuning?',
+        paragraphs: [
+          'It is a studio trick that makes a normal guitar sparkle. You swap the four low strings for thin ones that are tuned an octave higher, and leave the top two as they are. All of your chord shapes stay the same. When you record it next to a normal guitar, the pair sounds a lot like a twelve string.',
+          'The [Stringjoy Naturals 12-28 set](/shop/guitars-basses/stringjoy-naturals-nashville-tuning-12-28-phosphor-bronze-acoustic-guitar-string/) is made for this, so the tension feels even across the neck.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Stringjoy Foxwoods vs Elixir: which is better?', a: 'Both are coated and both last well. Foxwoods aim for a feel that is close to an uncoated string. The best test is to try one set of each on the same guitar.' },
+      { q: 'Are Stringjoy strings good for beginners?', a: 'Yes. New players should pick the super light set, because it is easier to press down.' },
+      { q: 'Do Stringjoy acoustic guitar strings fit a classical guitar?', a: 'No. These are steel strings and they can damage a classical guitar. Use nylon strings for that.' },
+      { q: 'Is this Stringjoy Australia stock?', a: 'Yes, it is genuine Australian stock. The Stringjoy Nashville set and the Foxwoods sets ship from Melbourne. See our [shipping page](/shipping/) for times.' },
+    ],
+  },
+
+  'torso-electronics': {
+    title: 'Torso Electronics S-4 Sampler and T-1',
+    description: 'Shop Torso Electronics: the S-4 sculpting sampler and the T-1 algorithmic sequencer, each in black or white. AUD inc. GST, Australian stock.',
+    h1: 'Torso Electronics S-4 Sampler and T-1 Sequencer',
+    intro: 'Torso Electronics builds two music machines for people who like to explore. One turns sounds into something new, and the other writes patterns with you.',
+    sections: [
+      {
+        heading: 'Should you buy the Torso Electronics S-4 or T-1?',
+        paragraphs: [
+          'Decide what you need more, sounds or notes. The S-4 is a sampler. It records audio and reshapes it into textures, loops and beats. The T-1 makes no sound of its own. It sends notes to your synths and drum machines, and helps you to find rhythms you would not have played by hand. Many people use both.',
+          'The Torso Electronics S4 comes in [black](/shop/keys-synths/torso-s4-sculpting-sampler-black/) and [white](/shop/keys-synths/torso-s4-sculpting-sampler-white/). The Torso Electronics T1 comes in [black](/shop/keys-synths/torso-t1-algorithmic-sequencer-black/) and [white](/shop/keys-synths/torso-t1-algorithmic-sequencer-white/).',
+        ],
+      },
+      {
+        heading: 'What makes the S-4 different from other samplers?',
+        paragraphs: [
+          'Most samplers cut a sound into pieces and play them back. The S-4 is built to melt and stretch a sound until it becomes a new one. Eight knobs and four effect buttons can each control many settings at once, so a small move makes a big change. If you go too far, it can snap back.',
+          'You can save up to 128 scenes in a project. That lets you build a whole live set from a few recordings.',
+        ],
+      },
+      {
+        heading: 'How does the T-1 make patterns?',
+        paragraphs: [
+          'It uses Euclidean rhythm, which is a simple idea. You choose how many steps a loop has and how many notes to play, and it spreads them out evenly. The results often sound like dance or world rhythms. You can then change single steps by hand, or add quick repeats, so the pattern is still your own.',
+          'If you have looked for a Euclidean sequencer Eurorack module, the T-1 does the same job in a desktop box, and works with more than one instrument.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the T-1 like an Arturia BeatStep Pro sequencer?', a: 'Both control other gear. The BeatStep Pro is about entering steps yourself. The T-1 is about shaping patterns with knobs.' },
+      { q: 'Do I need a computer?', a: 'No. Both can work without one. You can also use them next to your music software.' },
+      { q: 'Do black and white models sound the same?', a: 'Yes. Only the colour is different. Check both prices, as they are not always equal.' },
+      { q: 'Is Torso Electronics good for beginners?', a: 'They are fun, but they reward time and patience. If this is your first machine, [ask us](/contact/) about simpler options too.' },
+    ],
+  },
+
+  'two-notes': {
+    title: 'Two Notes Audio Load Boxes: Captor, Reload',
+    description: 'Shop Two Notes Audio load boxes for tube amps: the Torpedo Captor in 4, 8 or 16 ohm, and the Torpedo Reload II. AUD inc. GST, Australian stock.',
+    h1: 'Two Notes Audio Load Boxes for Tube Amps',
+    intro: 'Two Notes Audio makes boxes that let you turn a tube amp up without the noise. You get the tone of a loud amp at home, on stage or in a recording.',
+    sections: [
+      {
+        heading: 'What does a Two Notes Audio load box do?',
+        paragraphs: [
+          'It takes the place of your speaker. A tube amp needs something plugged into it to soak up its power, or it can be damaged. A load box does that in silence, and sends the signal on to your recorder. It can also pass a quieter signal to your cabinet, so you can play late without upsetting anyone.',
+          'A plain guitar amp attenuator only makes the amp quieter. A Two Notes Torpedo unit gives you a line out for recording as well.',
+        ],
+      },
+      {
+        heading: 'Which Captor do you need: 4, 8 or 16 ohm?',
+        paragraphs: [
+          'Match it to your amp. Look at the back, next to the speaker sockets, and read the number. If your amp has a switch or a few sockets, choose the size that matches the cabinet you own too. That way you can use the box and the cabinet together. If you are not sure, ask before you plug it in.',
+          'The Two Notes Captor 8 is the common one. See the [8 ohm](/shop/amps-effects/two-notes-torpedo-captor-compact-loadbox-and-amp-di-8-ohm/), [16 ohm](/shop/amps-effects/two-notes-torpedo-captor-compact-loadbox-and-amp-di-16-ohm/) and [4 ohm](/shop/amps-effects/two-notes-torpedo-captor-compact-loadbox-and-amp-di-4-ohm/) models.',
+        ],
+      },
+      {
+        heading: 'Is the Reload II worth the extra money?',
+        paragraphs: [
+          'It is, if you own several amps or play on stage a lot. You can set it to different ohm ratings, so one box works with all of them. It has two channels, and its own power amp of up to 215 watts per side. You can set the speaker level anywhere from a whisper to full volume.',
+          'The [Torpedo Reload II](/shop/amps-effects/two-notes-torpedo-reload-ii-multi-impedance-reactive-load-box/) is the top Two Notes load box here. The Captor is enough if you own one amp.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What is the difference between the Two Notes Captor and Captor X?', a: 'The Two Notes Torpedo Captor X adds speaker sounds and effects inside the box. The standard Captor needs you to add a speaker sound in your software.' },
+      { q: 'Can I use a Two Notes Reload with a solid state amp?', a: 'Load boxes are made with tube amps in mind. Check the manual for your amp first, or [ask us](/contact/).' },
+      { q: 'Will a load box hurt my amp?', a: 'Not if the ohm rating matches and you stay within the power limit. Running at full volume does wear tubes faster.' },
+      { q: 'Do I still need a cabinet with a Two Notes Audio load box?', a: 'Not for recording or headphones. Keep one for the stage if you like to feel the sound behind you.' },
+    ],
+  },
+
+  vandoren: {
+    title: 'Vandoren Saxophone Reeds and Mouthpieces',
+    description: 'Shop Vandoren saxophone reeds: V12 alto boxes of 10 in strength 2.5 and 3, plus SP4 and SL5 soprano sax mouthpieces. AUD inc. GST.',
+    h1: 'Vandoren Saxophone Reeds and Soprano Mouthpieces',
+    intro: 'Vandoren saxophone reeds are made in France and used by students and professionals. We stock the V12 for alto, and two mouthpieces for soprano.',
+    sections: [
+      {
+        heading: 'Which Vandoren saxophone reeds strength is right?',
+        paragraphs: [
+          'Most players who have a year or two behind them use 2.5 or 3. A softer reed starts more easily and is kinder on low notes. A harder one gives you a fuller sound and safer high notes, but it needs more breath. If the sound is airy, go softer. If high notes go flat or squeak, go harder.',
+          'Compare the [strength 2.5](/shop/brass-woodwind/vandoren-v12-alto-saxophone-reeds-box-of-10-strength-2-5/) and [strength 3.0](/shop/brass-woodwind/vandoren-v12-alto-saxophone-reeds-box-of-10-strength-3-0/) boxes. Total beginners often start on 1.5 or 2.',
+        ],
+      },
+      {
+        heading: 'What is the V12 reed good for?',
+        paragraphs: [
+          'It is known for a clean start to each note and an even sound from low to high. That suits concert band, classical study and exams. It grew out of a popular clarinet reed. Jazz players often like a brighter cut, so if you play in a big band, ask your teacher whether V12 is the best choice.',
+          'These are alto saxophone reeds only. Tenor, soprano and baritone saxes all take a different size.',
+        ],
+      },
+      {
+        heading: 'Which soprano mouthpiece should you choose?',
+        paragraphs: [
+          'Both of ours suit classical players. The Optimum SL5 has long been a favourite for a focused, even tone. The Profile SP4 is a newer design with a thinner beak, which many people find more comfortable. It has a round sound and quick response. If you can, try them with the reed you already use.',
+          'See the [Optimum SL5](/shop/brass-woodwind/vandoren-sop-sax-optimum-mouthpiece-sl5-vasm703/) and the [Profile SP4](/shop/brass-woodwind/vandoren-soprano-sax-mouthpiece-profile-sp4-vasm904/). Both fit a soprano saxophone, not an alto.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How long do Vandoren saxophone reeds last?', a: 'About two to four weeks of daily playing. Swap between three or four so that each one can dry out.' },
+      { q: 'Are Vandoren alto sax reeds 2.5 the same as another brand’s 2.5?', a: 'No. Each maker has its own scale. Vandoren reeds often feel a little harder than others with the same number.' },
+      { q: 'Do you sell Vandoren clarinet reeds or other Vandoren sax mouthpieces?', a: 'This page shows what we have listed now. [Ask us](/contact/) and we will check other sizes with the supplier.' },
+      { q: 'Can I return opened Vandoren alto saxophone reeds?', a: 'Reeds go in the mouth, so please check the size and strength first. Our [returns page](/returns/) has the details.' },
+    ],
+  },
+
+  vanguard: {
+    title: 'Vanguard Camera Backpack and Trolley Bags',
+    description: 'Compare each Vanguard camera backpack and trolley: VEO Select 58T and 42T, Alta Fly 62T and the VEO Active Birder 56. AUD inc. GST.',
+    h1: 'Vanguard Camera Backpack and Trolley Range',
+    intro: 'A Vanguard camera backpack can be more than a bag for your shoulders. Three of these also roll on wheels, and one is made for bird watchers.',
+    sections: [
+      {
+        heading: 'Which Vanguard camera backpack is best for flying?',
+        paragraphs: [
+          'Look at size first, then wheels. The VEO Select 42T is a small case on four wheels that you can also carry on your back. It looks like normal luggage, so it does not shout that there is a camera inside. Check your airline’s size and weight limits, as they differ, and weigh the bag when it is full.',
+          'The [VEO Select 42T](/shop/cases-bags/vanguard-veo-select-42t-backpack-black/) has a holder for a tripod on one side and a bottle pocket on the other.',
+        ],
+      },
+      {
+        heading: 'When do you need a bigger trolley?',
+        paragraphs: [
+          'Choose one when you carry more than one body or a very long lens. The weight adds up fast, and your back will thank you for the wheels. The big bags also hold a laptop, flashes and chargers. For rough ground you still need straps, so think about where the trip ends and not just about the airport.',
+          'The [VEO Select 58T](/shop/cases-bags/vanguard-veo-select-58t-camera-trolley-backpack-black/) rolls and also has backpack straps. The [Alta Fly 62T](/shop/cases-bags/vanguard-alta-fly-62t-trolley-bag/) fits two to three pro bodies and up to 11 lenses.',
+        ],
+      },
+      {
+        heading: 'What is different about the Birder 56?',
+        paragraphs: [
+          'It is made for people who carry a spotting scope instead of a studio. The Vanguard VEO Active range is a trekking pack at heart, with a padded back that lets air through. The Birder adds room for a scope and binoculars. The fabric is tough nylon, the zips are waterproof and there is a rain cover.',
+          'See the [VEO Active Birder 56](/shop/cases-bags/vanguard-veo-active-birder-56-backpack-gray/). It is a good match for a scope, a tripod and your bird watching binoculars.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do these compare with a Lowepro camera trolley bag?', a: 'They do a similar job. Compare the inside size, the weight when empty and whether it has backpack straps. A Tenba rolling camera bag is worth a look too.' },
+      { q: 'Is a Vanguard VEO bag a good camera bag for travel?', a: 'Yes. The VEO Select bags look plain on purpose, and the dividers move to fit your gear.' },
+      { q: 'Will my laptop fit in a Vanguard camera backpack?', a: 'The 58T has a sleeve for a laptop of up to 16 inches and one for a tablet of up to 11 inches.' },
+      { q: 'Can I return a bag if it is too big?', a: 'Yes, if it is unused and you follow our [returns policy](/returns/). Measure your largest lens before you order.' },
+    ],
+  },
+
+  verbatim: {
+    title: 'Verbatim Portable Monitor: 14 to 17.3 Inch',
+    description: 'Choose a Verbatim portable monitor in 14, 15.6 or 17.3 inch. Full HD 1080p, with metal touchscreen models. AUD inc. GST, Australian stock.',
+    h1: 'Verbatim Portable Monitor Range',
+    intro: 'A Verbatim portable monitor gives you a second screen that fits in your bag. We stock four, all in Full HD, from a basic 14 inch to a big 17.3 inch.',
+    sections: [
+      {
+        heading: 'Which Verbatim portable monitor size is best?',
+        paragraphs: [
+          'Match it to your laptop and your bag. A 14 inch screen is the easiest to carry and sits well next to a small laptop. The 15.6 inch is the middle choice, and text is easier to read. The 17.3 inch feels almost like a desk monitor, but it needs a large bag and more room on the table.',
+          'Compare the [15.6 inch](/shop/computers/verbatim-portable-touchscreen-monitor-15-6in-full-hd-1080p-metal/) and the [17.3 inch](/shop/computers/verbatim-portable-touchscreen-monitor-17-3in-full-hd-1080p-metal/).',
+        ],
+      },
+      {
+        heading: 'Do you need a touchscreen?',
+        paragraphs: [
+          'Only if you will use it. Touch is great for showing a client some work, signing a document or running a simple control panel. If you just want space for email or a timeline, save the money. Touch works best with Windows. On a Mac it may need extra software, or it may not work at all.',
+          'The [14 inch touchscreen](/shop/computers/verbatim-portable-touchscreen-monitor-14in-full-hd-1080p-metal/) has a metal body. The [standard 14 inch](/shop/computers/verbatim-portable-monitor-14in-full-hd-1080p/) is the low cost model.',
+        ],
+      },
+      {
+        heading: 'How do you connect a portable monitor?',
+        paragraphs: [
+          'One USB-C cable is the neat way, because it can carry both picture and power. Your laptop needs a USB-C port that sends video, and not all of them do. Look for a small DP or lightning mark next to the port. If yours does not, use HDMI for the picture and a USB lead for power.',
+          'Set it up as a second screen for laptop work in your display settings, and choose “extend” so that you get more space.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use a Verbatim portable monitor with a camera?', a: 'You can if the camera has an HDMI output. It is fine for framing, but it is not a colour checked field monitor.' },
+      { q: 'Do I need a portable monitor stand?', a: 'Not always. Many people lean it on its cover or stand. A separate portable monitor stand helps if you want it at eye level.' },
+      { q: 'How does it compare with an ASUS or ViewSonic portable monitor?', a: 'Compare the screen size, touch, ports and weight. An ASUS portable monitor or a ViewSonic portable monitor of the same size will do a similar job.' },
+      { q: 'Is a Verbatim 14 inch portable monitor sharp enough?', a: 'Yes. Full HD on a small screen looks crisp. If you need help with ports, [contact us](/contact/).' },
+    ],
+  },
+
+  viewsonic: {
+    title: 'ViewSonic Monitor Range: Touch, Office, Pro',
+    description: 'Find a ViewSonic monitor for editing, the office or a shop counter: ColorPro 34 inch, VG2456 and two touch screens. AUD inc. GST.',
+    h1: 'ViewSonic Monitor Range',
+    intro: 'The right ViewSonic monitor depends on the job. We stock one for colour work, one for the office, and two touch screens for shops and front desks.',
+    sections: [
+      {
+        heading: 'Which ViewSonic monitor is best for editing?',
+        paragraphs: [
+          'Choose the ColorPro. It is a wide, curved 34 inch screen, so you can keep a long timeline and your tools in view. It also has controls that keep the colour even from one side to the other. Plug in a laptop with one USB-C cable, and it works as a dock for your other gear.',
+          'The [ViewSonic ColorPro VP3481a](/shop/computers/viewsonic-colorpro-vp3481a-34in-100hz-curved-monitor-with-usb-c-dock/) runs at 3440 x 1440 and 100Hz.',
+        ],
+      },
+      {
+        heading: 'What should you look for in an office monitor?',
+        paragraphs: [
+          'Look at the stand before the screen. You will sit in front of it for hours, so it should go up, down and to the side. Next, count the ports. A monitor with USB-C and a network port turns a laptop into a desk computer with a single plug. Full HD is fine at 24 inches.',
+          'The [VG2456](/shop/computers/viewsonic-vg2456-23-8in-ips-fhd-business-monitor/) does all of this, and the screen also turns upright for long documents.',
+        ],
+      },
+      {
+        heading: 'Where does a touch screen make sense?',
+        paragraphs: [
+          'Use one where people stand. It suits a shop counter, a sign-in desk, a cafe or a museum. A mouse gets lost or dirty, and a finger does not. The small one can lie flat for a customer to sign. The larger one can be used with a stylus, and has a hard surface that resists scratches.',
+          'Compare the [15.6 inch TD1630-3](/shop/computers/viewsonic-15-6in-td1630-3-wxga-tn-10-point-touch-screen-led-monitor/) and the [21.5 inch TD2223-2](/shop/computers/viewsonic-21-5in-td2223-2-fhd-va-ir-touch-screen-led-monitor/). Both read up to 10 fingers.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are ViewSonic monitors good?', a: 'Yes. The brand has made screens for a long time. Pick by task, as an office model is not made for colour work.' },
+      { q: 'Is a ViewSonic 34 inch monitor better than two screens?', a: 'It is tidier, and there is no gap in the middle. Two screens can cost less. A ViewSonic 24 inch monitor is a good size for a pair.' },
+      { q: 'Will a ViewSonic computer monitor work with a Mac?', a: 'Yes, through USB-C or HDMI. Touch features are best supported on Windows.' },
+      { q: 'Do you have a ViewSonic 22 inch monitor?', a: 'The 21.5 inch touch model is the closest. For other ViewSonic Australia models, [ask us](/contact/).' },
+    ],
+  },
+
+  akg: {
+    title: 'AKG Conference Mic and Boundary Range',
+    description: 'Shop an AKG conference mic: the CBL 410 PCC USB boundary microphone in black or white, and the PCC 160 for tables and stages. AUD inc. GST.',
+    h1: 'AKG Conference Mic and Boundary Range',
+    intro: 'An AKG conference mic lies flat on the table and picks up the people around it. We stock two styles, one for video calls and one for stages and boardrooms.',
+    sections: [
+      {
+        heading: 'Which AKG conference mic do you need?',
+        paragraphs: [
+          'If you make calls on a computer, choose the USB model. You plug it in and it works, with no mixer and no extra box. If the mic has to feed a sound system, choose the PCC 160. It is a professional mic that connects to a mixer, and it is just as useful at the front of a stage.',
+          'The AKG CBL 410 PCC comes in [black](/shop/audio-visual/akg-cbl-410-pcc-conference-voip-microphone-black/) and [white](/shop/audio-visual/akg-cbl-410-pcc-conference-voip-microphone-white/).',
+        ],
+      },
+      {
+        heading: 'How does a boundary microphone work?',
+        paragraphs: [
+          'It sits on a flat surface and uses that surface to help it hear. Sound that reaches it straight and sound that bounces off the table arrive together, so speech stays clear and does not sound hollow. It also keeps the table tidy, because there is no stand in front of anyone’s face.',
+          'The [PCC 160](/shop/audio-visual/akg-pcc160-phase-coherent-cardioid-microphone/) hears mostly from the front. That helps it to ignore noise from the room behind it.',
+        ],
+      },
+      {
+        heading: 'Where should you put it?',
+        paragraphs: [
+          'Place it on a hard, flat table, with the front facing the people who speak. Keep it away from laptops, projectors and air vents, because it will hear their fans. Ask people not to tap pens or shuffle paper near it. One mic suits about four to six people. For a long table, use two.',
+          'On a stage, put the PCC 160 near the front edge. It can pick up actors and tap shoes without being seen.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does the CBL 410 work with Zoom and Teams?', a: 'Yes. Your computer sees it as a USB microphone. Choose it in the sound settings of your meeting app.' },
+      { q: 'Is a conference mic better than a laptop microphone?', a: 'Yes. It sits closer to the people and picks up voices around the table more evenly.' },
+      { q: 'How do these compare with a Shure boundary microphone?', a: 'The idea is the same. Compare the connection, the pick-up pattern and the price. The PCC 160 is a condenser boundary microphone, so check that your mixer has phantom power.' },
+      { q: 'Do you sell other AKG microphones?', a: 'This page has the conference range. If you want another AKG microphone, [ask us](/contact/). We supply genuine AKG Australia stock.' },
+    ],
+  },
+
+  audinate: {
+    title: 'Audinate Dante AVIO Adapters: XLR and USB',
+    description: 'Shop Audinate Dante AVIO adapters: 2-channel XLR input, 2-channel XLR output and USB 2x2. Join older gear to a Dante network. AUD inc. GST.',
+    h1: 'Audinate Dante AVIO Adapters',
+    intro: 'Audinate Dante sends audio over normal network cable. These small AVIO adapters let you add gear that has no Dante port, one or two channels at a time.',
+    sections: [
+      {
+        heading: 'Which Audinate Dante adapter do you need?',
+        paragraphs: [
+          'Follow the sound. If it starts at a mixer or a mic preamp and has to get onto the network, you need the input model. If it has to come off the network and go to a speaker or a recorder, you need the output model. If a computer is the source or the target, choose USB.',
+          'See the [XLR input](/shop/audio-visual/audinate-dante-avio-2-channel-analog-input-adapter-for-dante-audio-network/), the [XLR output](/shop/audio-visual/audinate-dante-avio-2-channel-xlr-analog-output-adapter-for-dante-audio-network/) and the [Audinate AVIO USB](/shop/cables-connectors/audinate-dante-avio-2x2-usb-i-o-adapter-for-dante-audio-network/).',
+        ],
+      },
+      {
+        heading: 'Why put audio on a network?',
+        paragraphs: [
+          'One network cable can replace a thick bundle of audio cables. You can send a sound to any room, and change where it goes on a screen instead of moving plugs. The sound stays digital, so it does not pick up hum on a long run. It suits churches, schools, theatres and offices with more than one room.',
+          'You can also start small. Keep the mixer you have, and add Audinate AVIO adapters where you need them.',
+        ],
+      },
+      {
+        heading: 'What else do you need to set it up?',
+        paragraphs: [
+          'You need a network switch that sends power over the cable, known as PoE. It runs the XLR adapters, so they need no plug packs. You also need Audinate’s free Dante Controller program on a computer. It finds each adapter by itself, and you click on a grid to join a source to a speaker.',
+          'Use a wired network, not Wi-Fi. For a busy office, ask your IT person to keep the audio on its own switch or section.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the USB model a Dante audio interface?', a: 'In a simple way, yes. It gives a computer two channels in and two channels out, with no driver to install.' },
+      { q: 'Does the XLR input adapter have a mic preamp?', a: 'No. It is made for line level sound. Put a preamp or a mixer in front of a microphone.' },
+      { q: 'Can I mix an Audinate Dante adapter with other brands?', a: 'Yes. Dante gear from different makers can share one network, and that is the main reason people choose it.' },
+      { q: 'Is Audinate Australian?', a: 'Yes. Audinate is an Australian company, based in Sydney. We sell genuine Audinate Australia stock, and you can [contact us](/contact/) for help with a system.' },
+    ],
+  },
+
+  augustine: {
+    title: 'Augustine Classical Guitar Strings',
+    description: 'Shop Augustine classical guitar strings in low, medium and high tension. Nylon sets from a trusted classical name. AUD inc. GST, Australian stock.',
+    h1: 'Augustine Classical Guitar Strings: Three Tensions',
+    intro: 'Augustine classical guitar strings have been a standard for nylon players for many years. We stock three sets, and the only real choice is the tension.',
+    sections: [
+      {
+        heading: 'Which Augustine classical guitar strings should you buy?',
+        paragraphs: [
+          'Begin with medium tension. It suits most guitars, most players and most music. If your hands get tired, or the guitar is old or light, go down to low. If your guitar sounds quiet or the strings slap against the frets, go up to high. Change one step at a time and give each set a week.',
+          'See the [medium set](/shop/guitars-basses/augustine-classical-guitar-strings-medium-tension/). Many players know it as the red one, so look for Augustine red classical guitar strings.',
+        ],
+      },
+      {
+        heading: 'What does string tension change?',
+        paragraphs: [
+          'It changes the feel and the sound. Low tension strings are soft under the fingers and have a warm, relaxed tone. High tension strings push back more. They can be louder and clearer, and they suit a strong right hand. Neither one is better. Your guitar will often tell you which it likes within a few minutes.',
+          'Compare the [low tension](/shop/guitars-basses/augustine-classical-guitar-strings-low-tension/) and the [high tension](/shop/guitars-basses/augustine-classical-guitar-strings-high-tension/) sets. High tension is also sold as Augustine blue classical guitar strings.',
+        ],
+      },
+      {
+        heading: 'When should you change nylon strings?',
+        paragraphs: [
+          'Change them when the bass strings look dark or sound dull, or when the guitar will not stay in tune. For daily players that is every one to three months. If you play once a week, twice a year is enough. Wash your hands before you play, and wipe the strings after, and they will last longer.',
+          'Change one string at a time. This keeps some pull on the neck, and makes it easier to copy the knot at the bridge.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What are the best classical guitar strings for a beginner?', a: 'A medium or low tension nylon set. They are easy to press, and they do not cost much, so you can experiment.' },
+      { q: 'Are classical guitar strings nylon or steel?', a: 'Classical guitar strings are nylon for the top three, and wound for the bottom three. Never fit steel strings, as they can damage the guitar.' },
+      { q: 'Are classical guitar strings high tension bad for my guitar?', a: 'Not for a modern guitar in good condition. For an old or delicate one, use low tension to be safe.' },
+      { q: 'Are Augustine classical guitar strings good classical guitar strings for me?', a: 'Trust your ears and your hands. If you want help, [ask us](/contact/) and tell us which guitar you have.' },
+    ],
+  },
+
+  brightsign: {
+    title: 'BrightSign Media Player Range: HD, XD, XT',
+    description: 'Compare each BrightSign media player we stock: the HD226, XD236 and XT245 for shops, venues and video walls. AUD inc. GST, Australian stock.',
+    h1: 'BrightSign Media Player Range',
+    intro: 'A BrightSign media player is a small box that runs the screens in a shop, a lobby or a venue. It plays your content all day, with no computer behind it.',
+    sections: [
+      {
+        heading: 'Which BrightSign media player should you choose?',
+        paragraphs: [
+          'Think about what will be on the screen. For video, photos and simple pages in 4K, the HD series is enough. If you want several moving zones, live data or rich web pages, choose the XD series. The XT series is for the hardest jobs, such as a flagship shop or a large video wall.',
+          'Compare the [HD226](/shop/audio-visual/brightsign-hd226-4k-digital-signage-media-player-standard-i-o/), the [XD236](/shop/audio-visual/brightsign-xd236-4k-digital-signage-media-player-standard-i-o/) and the [XT245](/shop/audio-visual/brightsign-xt245-professional-digital-signage-media-player-standard-i-o/).',
+        ],
+      },
+      {
+        heading: 'Why not just use a computer or a smart TV?',
+        paragraphs: [
+          'You can, but you will spend time on it. A computer wants updates, shows pop-ups and can freeze at the wrong moment. The apps in a TV can change or stop working. A digital signage media player does one job. It starts by itself when the power comes on, and plays until you tell it to stop.',
+          'It is also small enough to hide behind the screen. There is less to steal and nothing for customers to touch.',
+        ],
+      },
+      {
+        heading: 'How do you put content on the player?',
+        paragraphs: [
+          'There are two ways. For one or two screens, you can build a playlist on a computer and load it with a memory card. For many screens, use the network. You can then change a price or a poster in every shop from one desk. Plan the network point when you plan the screen, as it is cheaper.',
+          'BrightSign software is used to build the playlist. Many other signage systems also support these players, so check with the one you use.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a BrightSign media player hard to set up?', a: 'A simple loop on one BrightSign player is quick to set up. Larger jobs with touch or live data are best left to an installer.' },
+      { q: 'What does Standard I/O mean?', a: 'It refers to the set of ports on the box. [Ask us](/contact/) if you need to connect buttons, sensors or a serial cable, as a different version may suit you better.' },
+      { q: 'Does a digital signage player need the internet?', a: 'No. A signage player can run from its own storage. You need a network only to update it from far away.' },
+      { q: 'Do you have BrightSign Australia stock?', a: 'Yes, it is genuine Australian stock with a local warranty. For a group of screens, ask us for a quote.' },
+    ],
+  },
+
+  'denon-dj': {
+    title: 'Denon DJ Standalone Consoles: Prime and SC',
+    description: 'Compare Denon DJ standalone systems: the PRIME 4 G2, SC LIVE 4 and battery powered PRIME GO+. No laptop needed. AUD inc. GST.',
+    h1: 'Denon DJ Standalone Console Range',
+    intro: 'Denon DJ makes consoles that work without a laptop. Your music, your mixer and your effects are in one unit, with a touch screen in the middle.',
+    sections: [
+      {
+        heading: 'Which Denon DJ console is right for you?',
+        paragraphs: [
+          'Start with where you play. If you go to parties, parks and small rooms, the battery model is the easy one. If you play at home and at events, the SC LIVE 4 gives you four decks for much less than the top unit. If you earn your living from it, the PRIME 4 G2 has the most control.',
+          'The [SC LIVE 4](/shop/dj-live-sound/denon-sc-live-4-4-deck-standalone-dj-controller/) is the best place to start. Use the Denon SC LIVE 4 DJ controller with built-in Wi-Fi to stream songs.',
+        ],
+      },
+      {
+        heading: 'What does the PRIME 4 G2 add?',
+        paragraphs: [
+          'It adds tools for people who remix live. You can split a song into the voice and the music, and turn each one up or down as it plays. The pads can be split into zones, so each one does more. There are more effects too. All of this runs on the unit, so you do not need a computer.',
+          'See the [PRIME 4 G2](/shop/dj-live-sound/denon-prime-4-g2-4-channel-standalone-dj-system/). It follows the older Denon DJ PRIME 4 controller, which had the same four deck layout.',
+        ],
+      },
+      {
+        heading: 'Is a battery powered console any good?',
+        paragraphs: [
+          'Yes, for the right job. You can play on a beach, at a market or in a garden with no power point nearby. The Denon DJ PRIME GO+ has two decks, and that is all most sets need. It is also light enough to carry in a backpack. You still need speakers, so choose battery ones to match.',
+          'The [PRIME GO+](/shop/dj-live-sound/denon-prime-go-2-deck-rechargeable-smart-dj-console/) also plays from streaming services, so it is a complete portable DJ system.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use a Denon DJ all in one unit with streaming?', a: 'Yes, with a paid account and Wi-Fi. Always bring some songs on a USB stick too, in case the internet drops out.' },
+      { q: 'Will my rekordbox library work?', a: 'Denon DJ uses its own free program, which can bring in playlists from other DJ software. Do this at home and test it before the event.' },
+      { q: 'Is a Denon DJ console good for beginners?', a: 'Yes. The SC LIVE 4 has built-in speakers, so you can practise at once. You will not outgrow four decks quickly.' },
+      { q: 'Can I pay it off?', a: 'Yes. See our [financing page](/financing/) for the options. All units are genuine Denon DJ Australia stock.' },
+    ],
+  },
+
+  digitalfoto: {
+    title: 'DigitalFoto Gimbal Vest and Dummy Batteries',
+    description: 'Shop DigitalFoto: the THANOS-SE gimbal support vest, and dummy battery cables for Sony NP-FW50 and NP-FZ100 cameras. AUD inc. GST.',
+    h1: 'DigitalFoto Gimbal Vest and Power Cables',
+    intro: 'DigitalFoto makes low cost gear that keeps you shooting for longer. We stock a vest that carries your gimbal, and two cables that power your camera.',
+    sections: [
+      {
+        heading: 'Who needs the DigitalFoto THANOS vest?',
+        paragraphs: [
+          'Anyone whose arms shake after ten minutes with a gimbal. The vest moves the weight to your body, and a spring arm takes out some of the bounce as you walk. It helps most on weddings, events and long takes. For a short clip or a very light camera, you will not need it.',
+          'The [DigitalFoto THANOS SE](/shop/video/digitalfoto-thanos-se-compact-tiltable-universal-single-handle-gimbal-supporting/) carries 2 to 8kg. It works with single handle gimbals.',
+        ],
+      },
+      {
+        heading: 'What is a dummy battery?',
+        paragraphs: [
+          'It is a plastic shell in the shape of your camera battery, with a cable on it. It goes in the battery slot and feeds power from outside. You can then run for hours from a power bank, a V-mount battery or a wall plug. It is ideal for streaming, time-lapse and long interviews.',
+          'It does not store any power itself. If the cable comes loose, the camera turns off, so tape or clamp it down.',
+        ],
+      },
+      {
+        heading: 'Which cable fits your Sony camera?',
+        paragraphs: [
+          'Look at the name on your battery. Small and older bodies use NP-FW50. Newer full frame bodies use NP-FZ100. The two are different sizes and cannot be swapped. Then look at the power source. One cable runs from USB-C with fast charging, and the other has a round plug for a V-mount plate.',
+          'Choose the [NP-FW50 USB-C cable](/shop/cables-connectors/digitalfoto-usb-c-pd-to-np-fw50-dummy-battery-coiled-power-cable-1m/) or the [NP-FZ100 cable](/shop/cables-connectors/digitalfoto-coiled-sony-np-fz100-fully-decoded-dummy-battery-cable-36cm-to-100cm/).',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is there a dummy battery for the Sony ZV-E10?', a: 'Yes. The first ZV-E10 uses the NP-FW50, so the USB-C cable is the dummy battery Sony ZV-E10 owners need. The Mark II uses a different battery.' },
+      { q: 'Can I use one as a Sony FX3 dummy battery?', a: 'The FX3 takes the NP-FZ100 size. It is not named in the maker’s list for this cable, so [ask us](/contact/) before you order.' },
+      { q: 'Will any power bank work with the DigitalFoto cable?', a: 'For the USB-C cable you need one with Power Delivery that gives 9V or 12V. A basic 5V one will not run it.' },
+      { q: 'Is this a real battery Sony NP-FW50 charger?', a: 'No. It powers the camera only. You still need a normal charger for your batteries.' },
+    ],
+  },
+
+  dod: {
+    title: 'DOD Fuzz Pedal, Wah and Analogue Delay',
+    description: 'Shop a DOD fuzz pedal or delay: the Chthonic Fuzz, the DOD x Morley Wah-ocTo-Fuzz and the Rubberneck analogue delay. AUD inc. GST.',
+    h1: 'DOD Fuzz Pedal and Analogue Delay Range',
+    intro: 'A DOD fuzz pedal is a good way to get a thick, old school sound. We stock two of them, and a deep analogue delay from the same American brand.',
+    sections: [
+      {
+        heading: 'Which DOD fuzz pedal should you choose?',
+        paragraphs: [
+          'Pick the Chthonic if you want one great fuzz sound that is easy to set. It is dark and heavy, and it was made with bright guitars and clean amps in mind. Pick the Morley one if you want to play with your foot. It has a wah, a fuzz and an octave in a single treadle.',
+          'The [Chthonic Fuzz](/shop/amps-effects/dod-chthonic-fuzz-pedal/) cleans up when you turn down your guitar, so you can go from a growl to a crunch with one finger.',
+        ],
+      },
+      {
+        heading: 'What can a fuzz wah pedal do?',
+        paragraphs: [
+          'It lets you shape the fuzz as you play. Rock the pedal and the tone opens and closes, like a voice. With the octave on, you get a second note that sounds a bit wild and broken. It saves space as well, because it does the work of three pedals and needs only one cable in and out.',
+          'The [Wah-ocTo-Fuzz](/shop/amps-effects/dod-x-morley-wah-octo-fuzz-wtf-pedal/) joins a Morley wah pedal, a 1970s style Morley fuzz and the octave from an old DOD pedal.',
+        ],
+      },
+      {
+        heading: 'Why choose an analogue delay?',
+        paragraphs: [
+          'Choose one for warmth. Each repeat is a little darker than the last, so the echoes sit behind your notes and do not fight with them. A digital delay is cleaner and can run for longer. For slapback, ambient parts and solos, many players like the softer sound of the analogue type.',
+          'The [Rubberneck](/shop/amps-effects/dod-digitech-dod-rubberneck-analogue-delay/) gives you up to 1.5 seconds, tap tempo and a foot control that bends the pitch.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How is the Rubberneck different from an MXR Carbon Copy analogue delay?', a: 'The Carbon Copy is small and simple. The Rubberneck is larger, and adds tap tempo, tails and more control over the repeats.' },
+      { q: 'Is the Morley fuzz wah pedal good for bass?', a: 'It was made for guitar. It can work on bass, but the wah may thin out the low notes.' },
+      { q: 'Do you sell a DOD overdrive pedal or a DOD distortion pedal?', a: 'We list these three now. [Ask us](/contact/) about other DOD models and we will check with the supplier.' },
+      { q: 'Where does a DOD fuzz pedal go in the chain?', a: 'Put it first, straight after the guitar. Delay goes near the end.' },
+    ],
+  },
+
+  duracell: {
+    title: 'Duracell Alkaline Battery Packs: Procell',
+    description: 'Buy a Duracell alkaline battery pack for crews and venues: Procell Intense AA and AAA in 24s, and 9V in 12s. AUD inc. GST, Australian stock.',
+    h1: 'Duracell Alkaline Battery Bulk Packs',
+    intro: 'Need more than one Duracell alkaline battery? These are bulk packs of Procell Intense, the professional range, for wireless mics, flashes and tools.',
+    sections: [
+      {
+        heading: 'Which Duracell alkaline battery pack do you need?',
+        paragraphs: [
+          'Look inside the battery door of your gear. Most wireless mics and flashes take AA. Small remotes and some recorders take AAA. Older mic packs, active guitars and many pedals take 9V. Then count how many you use on a normal job, and buy enough for two. Flat batteries always turn up at the worst time.',
+          'We have [24 AA](/shop/video/duracell-px1500-procell-intense-high-drain-1-5v-aa-alkaline-batteries-24-pack/), [24 AAA](/shop/video/duracell-px2400-procell-intense-high-drain-1-5v-aaa-alkaline-batteries-24-pack/) and [12 of the 9V](/shop/video/duracell-procell-intense-9v-alkaline-battery-12-pack/).',
+        ],
+      },
+      {
+        heading: 'What does Procell Intense mean?',
+        paragraphs: [
+          'Procell is the Duracell line for business. Intense is made for gear that draws a lot of power, such as a flash or a wireless transmitter. It is not the best value for a wall clock, which needs very little. The packs are plain and every battery has a date on it, so you can use the oldest first.',
+          'Procell batteries come in a box and not in a shop blister pack. That means less rubbish and a lower price for each one.',
+        ],
+      },
+      {
+        heading: 'Should you use rechargeable batteries instead?',
+        paragraphs: [
+          'Use both. Rechargeables are cheaper over time and better for the planet, so they are great for rehearsals. Alkaline batteries hold their charge on the shelf for years, so they are the safe choice for the show and for the emergency kit. Never mix the two kinds, or old and new, in the same device.',
+          'Take batteries out of gear that you will store. An old one can leak and ruin the contacts.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Procell vs Duracell: which lasts longer?', a: 'Duracell Procell is made by the same company. For high drain gear, the Intense type is the one to choose. In a clock or a remote, you may not see a difference.' },
+      { q: 'Energizer vs Duracell: does it matter?', a: 'Both are good brands. The type matters more than the name, so match it to how much power your gear uses.' },
+      { q: 'Can I use a 9V Duracell alkaline battery in a guitar pedal?', a: 'Yes. A Duracell 9V battery works in most of them. Unplug the guitar lead when you stop, because many pedals stay on while it is plugged in.' },
+      { q: 'Can you send Duracell AA batteries and Duracell AAA batteries by post?', a: 'Yes. Alkaline batteries can be shipped in the normal way. See our [shipping page](/shipping/).' },
+    ],
+  },
+
+  easyrig: {
+    title: 'Easyrig Vario 5 and Minimax Camera Supports',
+    description: 'Shop Easyrig camera supports: the Vario 5 with Cinema Flex or Gimbal Rig vest, and the Minimax with Stabil Light. AUD inc. GST.',
+    h1: 'Easyrig Camera Support Range',
+    intro: 'An Easyrig hangs your camera from a line above your head. The weight goes to your hips and not your arms, so you can shoot handheld for much longer.',
+    sections: [
+      {
+        heading: 'Which Easyrig suits your camera?',
+        paragraphs: [
+          'Weigh your camera first, with the lens, battery, monitor and matte box all on. The Minimax is the small one, for light mirrorless and compact kits. The Vario 5 is for bigger cinema cameras, and you can change its pull to suit. If you are near the edge of a range, ask us, as the wrong one will not balance.',
+          'The [Vario 5 with Cinema Flex vest](/shop/video/easyrig-vario-5-cinema-flex/) is set up for cameras from 5 to 17kg.',
+        ],
+      },
+      {
+        heading: 'What does the Stabil arm do?',
+        paragraphs: [
+          'It smooths out your steps. A normal Easyrig holds the weight, but the picture can still bounce when you walk. The Stabil is a sprung arm at the top that takes some of that movement away. It is well worth it if you follow people on foot, or if you hang a gimbal from the line.',
+          'The [Vario 5 with Easyrig Stabil G3](/shop/video/easyrig-vario-5-with-gimbal-rig-vest-and-stabil-g3-stabiliser/) comes with the Gimbal Rig vest. The [Minimax](/shop/video/easyrig-minimax-with-stabil-light-stabiliser-with-quick-release-camera-system/) has the lighter Stabil Light.',
+        ],
+      },
+      {
+        heading: 'Is it better to buy or rent one?',
+        paragraphs: [
+          'Rent first if you have never worn one. A day on a real job will tell you more than any review. Then add up how often you need it. If you shoot handheld a few times a month, buying soon makes sense, because your own vest stays set to your body and your back gets a rest on every job.',
+          'If you look at Easyrig hire, ask for the same vest and arm that you plan to buy. The fit makes a big difference.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use an Easyrig with a gimbal?', a: 'Yes. The Easyrig Gimbal Rig vest is made for it. Leave enough room above your head and watch out for doorways.' },
+      { q: 'Is the Easyrig Minimax strong enough for a cinema camera?', a: 'Only for a small, light one. Weigh your kit and [ask us](/contact/) before you order. The Easyrig Vario 5 is the safer choice for heavy builds.' },
+      { q: 'Will one size fit everyone?', a: 'The straps adjust a lot, but very small or very tall users should check the size of the vest first.' },
+      { q: 'Can I pay for a camera Easyrig in parts?', a: 'Yes. See our [financing page](/financing/). Each unit is genuine Easyrig Australia stock with a local warranty.' },
+    ],
+  },
+
+  esp: {
+    title: 'ESP LTD Guitars and Basses: MH, Surveyor',
+    description: 'Shop ESP LTD: the MH-400HT electric guitar, the Surveyor 204 bass and the Tom Araya TA-204 FRX signature bass. AUD inc. GST, Australian stock.',
+    h1: 'ESP LTD Guitars and Basses',
+    intro: 'ESP LTD is the line that brings ESP shapes to a lower price. We stock one electric guitar and two basses, and all three lean toward rock and metal.',
+    sections: [
+      {
+        heading: 'What is the difference between ESP and ESP LTD?',
+        paragraphs: [
+          'It comes down to where and how they are made. The top ESP guitars are built in Japan and cost a lot more. ESP LTD models use the same shapes and ideas, but are made in larger numbers to keep the price down. Many touring players use LTD on stage, so do not think of it as a toy.',
+          'If you see “ESP” on a very cheap guitar, check that it is real. Buy from a seller with local stock and a warranty.',
+        ],
+      },
+      {
+        heading: 'Which ESP LTD bass should you choose?',
+        paragraphs: [
+          'Choose the Surveyor for most kinds of music. It has two pickups that you can blend, and a boost for more punch. Choose the Tom Araya model for metal. It has a longer 35 inch scale, which keeps low tunings tight and clear, though the first frets are a bit further to reach.',
+          'Compare the [Surveyor 204](/shop/guitars-basses/esp-ltd-surveyor-204-red-burst/) and the [Tom Araya TA-204 FRX](/shop/guitars-basses/esp-ltd-tom-araya-ta-204-frx-signature-bass-black/). Each LTD bass here has four strings.',
+        ],
+      },
+      {
+        heading: 'Who is the MH-400HT for?',
+        paragraphs: [
+          'It is for players who like speed and a warm, thick tone. The body is mahogany with a quilted maple top, and the neck is made of three pieces of maple to stay straight. The HT in the name means hardtail, so the bridge does not move. It stays in tune better and is easier to restring.',
+          'See the [ESP LTD MH 400 HT](/shop/guitars-basses/esp-ltd-mh400-ht-qm-see-thru-black-sunburst/) in see-through black sunburst.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is an ESP bass good for beginners?', a: 'Yes. The Surveyor is easy to play. The Araya model has a longer neck, so smaller hands may find it hard at first.' },
+      { q: 'Do ESP LTD guitars come with a case?', a: 'Not always. [Ask us](/contact/) what is in the box for the model you want.' },
+      { q: 'Can I tune an ESP LTD bass down?', a: 'Yes. Use heavier strings and have the guitar set up again. The 35 inch scale helps.' },
+      { q: 'Where can I buy ESP guitars in Australia?', a: 'Right here. We have ESP guitars Australia wide delivery, with genuine ESP Australia stock. You can also use our [financing options](/financing/).' },
+    ],
+  },
+
+  freewell: {
+    title: 'Freewell iPhone Lenses: Tele and Anamorphic',
+    description: 'Shop Freewell iPhone lenses with a 17mm mount: 1.7x and 6x telephoto, and a 1.33x gold anamorphic for wide film looks. AUD inc. GST.',
+    h1: 'Freewell iPhone Lenses with 17mm Mount',
+    intro: 'Freewell iPhone lenses screw onto the front of a phone case. They give you real glass zoom and a wide film look that an app cannot fully copy.',
+    sections: [
+      {
+        heading: 'Which of these iPhone lenses should you get first?',
+        paragraphs: [
+          'Get the 1.7x if you film people. It lets you stand back a little, and faces look more natural. Get the 6x for things that are far away, like birds, sport or a stage. Get the anamorphic if you want a wide cinema frame with streaks of light. Most people will use the 1.7x more than the others.',
+          'See the [Freewell 1.7x telephoto lens](/shop/mobile/freewell-1-7x-telephoto-lens-with-17mm-mount-for-freewell-17mm-mount-iphone-case/) and the [Freewell 6x telephoto lens](/shop/mobile/freewell-6x-telephoto-lens-with-17mm-mount-for-freewell-17mm-mount-iphone-cases/).',
+        ],
+      },
+      {
+        heading: 'What do you need to attach them?',
+        paragraphs: [
+          'You need a Freewell case or rig with a 17mm thread. The lens will not hold on to a bare phone or a normal case. Twist it in until it stops, over the main 1x camera. Then make sure that your camera app is using that camera, as phones like to swap to another one by themselves.',
+          'Buy the Freewell iPhone case that matches your exact phone model, because the camera sits in a different place on each one.',
+        ],
+      },
+      {
+        heading: 'What does an anamorphic lens do?',
+        paragraphs: [
+          'It squeezes a wide view onto your sensor. When you stretch the picture back out, you get a long, thin frame like the ones at the movies. Bright lights also make a soft streak across the shot. You must stretch the video in an app or when you edit, or everyone will look tall and thin.',
+          'The [Freewell anamorphic lens](/shop/mobile/freewell-1-33x-gold-anamorphic-lens-with-17mm-mount-for-freewell-17mm-mount-ipho/) is a 1.33x model with gold flares and a small level to help you to keep it straight.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do these fit a case for a Moment iPhone lens?', a: 'Do not count on it. A Moment iPhone lens uses a different kind of mount. Use the Freewell 17mm case.' },
+      { q: 'Do I need a tripod with the 6x lens?', a: 'Yes, or at least something to lean on. At that zoom every small shake shows.' },
+      { q: 'Can I add Freewell ND filters?', a: 'Some Freewell kits take filters on a phone rig. [Ask us](/contact/) with your phone model and we will check the size.' },
+      { q: 'Will these iPhone lenses work on an Android phone?', a: 'Only if there is a 17mm case for your phone. These are listed for the Freewell iPhone cases.' },
+    ],
+  },
+
+  gitzo: {
+    title: 'Gitzo Tripod Range: Mountaineer Carbon',
+    description: 'Compare each Gitzo tripod in the Mountaineer carbon fibre range: the compact GT0542, the GT2542 and the strong GT3532. AUD inc. GST.',
+    h1: 'Gitzo Tripod Range: Mountaineer Carbon Fibre',
+    intro: 'A Gitzo tripod is something you buy once and keep. The Mountaineer range is the classic one, with carbon fibre legs that are light, stiff and strong.',
+    sections: [
+      {
+        heading: 'Which Gitzo tripod should you choose?',
+        paragraphs: [
+          'Pick by your heaviest lens and by how far you walk. Series 0 is the smallest, for light kits and long hikes. Series 2 is the best all-rounder, and suits most cameras with a 70-200mm lens. Series 3 has thicker legs for long lenses and windy places. A higher number means more weight in your hand too.',
+          'The [Gitzo GT2542](/shop/photography/gitzo-gt2542-mountaineer-series-2-carbon-fiber-tripod/) holds 18kg, goes up to 167cm and folds down to 56cm.',
+        ],
+      },
+      {
+        heading: 'Why pay more for a carbon fibre tripod?',
+        paragraphs: [
+          'You pay for less weight and less shake. Carbon settles faster than metal after you touch the camera, so long exposures are sharper. It is also nicer to hold on a cold morning. If your tripod stays in a studio, a metal one is fine. If it goes up a hill with you, carbon is worth it.',
+          'The [GT0542](/shop/photography/gitzo-gt0542-mountaineer-series-0-carbon-fiber-tripod/) is the most compact Gitzo Mountaineer, and has four leg sections.',
+        ],
+      },
+      {
+        heading: 'When do you need the Series 3?',
+        paragraphs: [
+          'You need it when the lens is big or the wind is strong. Think of a 400mm lens for sport, or a panorama on a cliff. Thicker tubes and only three sections per leg make it very steady. The trade-off is size, as it is longer when it is folded, so check that it will fit in your bag.',
+          'The [Gitzo GT3532](/shop/photography/gitzo-gt3532-mountaineer-series-3-carbon-fiber-tripod/) holds 21kg, goes up to 161cm and folds down to 64cm.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Gitzo tripod come with a head?', a: 'These listings are for the legs. You need a ball head or another head to go on top. [Ask us](/contact/) for a match.' },
+      { q: 'Gitzo vs Manfrotto: what is the difference?', a: 'They belong to the same group. Gitzo is the premium line with lighter, stiffer legs. Manfrotto covers more styles and lower prices.' },
+      { q: 'Can a Gitzo carbon fibre tripod go near the sea?', a: 'Yes, but rinse the legs with fresh water after, and let them dry before you fold them. Sand and salt wear out the locks.' },
+      { q: 'Do you have Gitzo Australia stock?', a: 'Yes, it is genuine Australian stock with a local warranty. Spread the cost with our [financing options](/financing/) if you like.' },
+    ],
+  },
+
+  mapex: {
+    title: 'Mapex Drum Kit and Black Panther Snares',
+    description: 'Shop a Mapex drum kit or snare: the Mars Maple 5 piece shell pack, and the Black Panther Hydro and Pegasus snares. AUD inc. GST.',
+    h1: 'Mapex Drum Kit and Snare Range',
+    intro: 'A Mapex drum kit gives you a lot of drum for the money. We stock the Mars Maple shell pack and two snares from the well known Black Panther line.',
+    sections: [
+      {
+        heading: 'Is the Mars Maple a good Mapex drum kit?',
+        paragraphs: [
+          'Yes, for a player who is ready for real maple. The shells are all maple, which gives a warm and smooth tone that works for most music. The edges are cut so that the heads sit flat, and this makes tuning easier. It is a good step up from a first kit, and it is ready for the stage.',
+          'The [Mars Maple shell pack](/shop/drums-percussion/mapex-mars-maple-5pc-drum-kit-shell-pack-w-snare-natural/) has five pieces, with a snare, in a natural finish. The toms hang on a system that comes from the dearer Mapex Saturn kits.',
+        ],
+      },
+      {
+        heading: 'What else do you need with a shell pack?',
+        paragraphs: [
+          'You need stands, pedals, cymbals and a stool. A shell pack is only the drums, and that is on purpose. Many drummers already own hardware that they like. If you are starting from zero, plan for a hi-hat stand, a snare stand, two cymbal stands and a kick pedal, and add this to your budget before you order.',
+          'Fresh heads and a careful tune will change the sound more than any extra. Do that first if the kit does not sound right.',
+        ],
+      },
+      {
+        heading: 'Which Black Panther snare should you choose?',
+        paragraphs: [
+          'Choose by size and by wood. The Hydro is 13 inches wide and 7 deep, so it is small across but has a deep punch. It makes a great second snare. The Pegasus is 14 by 5.5, which is the size most people use every day. Its thin maple and walnut shell sounds a little darker.',
+          'Compare the [Mapex Hydro](/shop/drums-percussion/mapex-black-panther-hydro-13x7in-snare-drum/) with the [Pegasus](/shop/drums-percussion/mapex-black-panther-pegasus-14x5-5in-snare-drum/). Each Mapex Black Panther snare has a smooth cylinder strainer.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Mapex drums good for beginners?', a: 'Yes. The Mapex Mars drum kit is more than a beginner needs, but it is one you can keep for years.' },
+      { q: 'Do you have a full Mapex drum kit for sale with cymbals?', a: 'This one is a shell pack, without cymbals or hardware. [Ask us](/contact/) and we can help you to build a full set.' },
+      { q: 'Will a 13 inch snare fit my stand?', a: 'Most snare stands close down to 13 inches, but check yours first. Some older ones do not.' },
+      { q: 'How do you ship Mapex drums for sale online?', a: 'They come in large boxes by freight. See our [shipping page](/shipping/), and check the boxes for damage when they arrive.' },
     ],
   },
 };

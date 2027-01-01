@@ -9056,21 +9056,21 @@ export const COMPUTERS_IMPORT_PRODUCTS = [
   "sku": "viewsonic-vg2456-23-8-ips-fhd-business-monitor",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Computer monitor from Viewsonic. Resolution and size as listed in the product name. 23.8-inch size.",
-  "description": "The ViewSonic VG2456 23.8\" IPS FHD Business Monitor is a computer monitor from Viewsonic. Resolution and size as listed in the product name. Suited to work, editing and entertainment. Key details from the model name: 23.8-inch size.",
+  "shortDescription": "23.8-inch Full HD office monitor with USB-C, a network port and a stand that adjusts for height.",
+  "description": "The ViewSonic VG2456 23.8\" IPS FHD Business Monitor is an office monitor with a 1920 x 1080 IPS screen. One USB-C cable can carry the picture, the network and up to 60W of power for a laptop.",
   "metaTitle": "ViewSonic VG2456 23.8\" IPS FHD Business Monitor",
-  "metaDescription": "Computer monitor from Viewsonic. Resolution and size as listed in the product name. 23.8-inch size. The ViewSonic VG2456 23.8\" IPS FHD Business Monitor is a…",
+  "metaDescription": "ViewSonic VG2456 23.8-inch Full HD office monitor with USB-C charging, a network port, USB hub and adjustable stand. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "ViewSonic VG2456 23.8\" IPS FHD Business Monitor Overview",
-    "body": "The ViewSonic VG2456 23.8\" IPS FHD Business Monitor is a computer monitor from Viewsonic. Resolution and size as listed in the product name. Suited to work, editing and entertainment. Key details from the model name: 23.8-inch size."
+    "body": "The ViewSonic VG2456 23.8\" IPS FHD Business Monitor is an office monitor with a 1920 x 1080 IPS screen. One USB-C cable can carry the picture, the network and up to 60W of power for a laptop."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
       "h3": "Sharp Display",
-      "body": "Resolution and size as listed in the product name."
+      "body": "1920 x 1080 on a 23.8-inch IPS panel."
      },
      {
       "h3": "Everyday Performance",
@@ -9078,7 +9078,7 @@ export const COMPUTERS_IMPORT_PRODUCTS = [
      },
      {
       "h3": "Easy Connection",
-      "body": "Standard display inputs."
+      "body": "USB-C, HDMI, DisplayPort and a network port."
      }
     ]
    },

@@ -4752,9 +4752,10 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | promark classic 5b | (none) | 20 | n/a |
 | promark drum sticks | (none) | 30 | n/a |
 
-### `/brands/decimator-design/` Decimator Design (primary: decimator design)
+### `/brands/decimator-design/` Decimator Design (primary: decimator)
 | Keyword | Intent | Volume | KD |
 |---|---|---|---|
+| decimator design | (none) | 20 | n/a |
 | decimator design md-hx | (none) | 20 | n/a |
 | sdi multiviewer | (none) | 20 | n/a |
 | hdmi multiviewer | IC | 90 | 9 |
@@ -6684,6 +6685,234 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | solid state logic bus compressor | (none) | 30 | n/a |
 | best studio headphone amp | (none) | 20 | n/a |
 
+## Brand page secondary keywords, batch 20 (Semrush Australia, approved 2027-01-01)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| Stringjoy | stringjoy strings | stringjoy |
+| Vanguard | vanguard | vanguard camera backpack |
+| Verbatim | verbatim headphones | verbatim portable monitor |
+| AKG | akg headphones | conference mic |
+| Audinate | audinate avio usb | audinate dante |
+| Augustine | augustine | augustine classical guitar strings |
+| BrightSign | brightsign audio | brightsign media player |
+| Denon DJ | denon dj controller | denon dj |
+| DOD | dod | dod fuzz pedal |
+| Easyrig | camera easyrig | easyrig |
+| ESP | esp guitar | esp ltd |
+| Freewell | freewell nd filter | iphone lenses |
+| Mapex | mapex drums drum | mapex drum kit |
+
+### `/brands/stringjoy/` Stringjoy (primary: stringjoy)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| stringjoy strings | IT | 90 | 26 |
+| stringjoy foxwoods | (none) | 20 | n/a |
+| stringjoy acoustic guitar strings | (none) | 20 | n/a |
+| stringjoy naturals | (none) | 20 | n/a |
+| stringjoy nashville | (none) | 20 | n/a |
+| stringjoy australia | (none) | 30 | n/a |
+| stringjoy foxwoods vs elixir | (none) | 20 | n/a |
+
+### `/brands/torso-electronics/` Torso Electronics (primary: torso electronics)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| torso electronics s4 | (none) | 20 | n/a |
+| torso electronics t1 | (none) | 20 | n/a |
+| samplers | IC | 210 | 23 |
+| euclidean sequencer eurorack | (none) | 20 | n/a |
+| arturia beatstep pro sequencer | (none) | 30 | n/a |
+
+### `/brands/two-notes/` Two Notes (primary: two notes audio)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| two notes torpedo | (none) | 40 | n/a |
+| two notes captor | (none) | 20 | n/a |
+| two notes reload | (none) | 20 | n/a |
+| guitar amp attenuator | IC | 110 | 18 |
+| two notes load box | (none) | 20 | n/a |
+| two notes captor 8 | (none) | 20 | n/a |
+| two notes torpedo captor x | (none) | 40 | n/a |
+
+### `/brands/vandoren/` Vandoren (primary: vandoren saxophone reeds)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vandoren reeds | IT | 110 | 16 |
+| vandoren alto saxophone reeds | (none) | 30 | n/a |
+| alto saxophone reeds | C | 90 | 6 |
+| vandoren alto sax reeds 2.5 | (none) | 20 | n/a |
+| vandoren sax mouthpieces | (none) | 30 | n/a |
+| vandoren clarinet reeds | C | 170 | 8 |
+| soprano saxophone | C | 1,000 | 17 |
+
+### `/brands/vanguard/` Vanguard (primary: vanguard camera backpack)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| vanguard veo | (none) | 20 | n/a |
+| vanguard veo active | (none) | 20 | n/a |
+| lowepro camera trolley bag | (none) | 20 | n/a |
+| tenba rolling camera bag | (none) | 20 | n/a |
+| camera bag for travel | C | 110 | 28 |
+| bird watching binoculars | C | 1,000 | 12 |
+
+### `/brands/verbatim/` Verbatim (primary: verbatim portable monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| verbatim 14 inch portable monitor | (none) | 20 | n/a |
+| second screen for laptop | C | 390 | 31 |
+| portable monitor stand | C | 390 | 23 |
+| viewsonic portable monitor | IT | 90 | 21 |
+| asus portable monitor | T | 480 | 32 |
+
+### `/brands/viewsonic/` Viewsonic (primary: viewsonic monitor)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| viewsonic monitors | NT | 210 | 31 |
+| viewsonic computer monitor | IT | 260 | 22 |
+| viewsonic colorpro | (none) | 20 | n/a |
+| viewsonic 34 inch monitor | (none) | 20 | n/a |
+| viewsonic 24 inch monitor | (none) | 20 | n/a |
+| viewsonic 22 inch monitor | (none) | 20 | n/a |
+| viewsonic australia | (none) | 30 | n/a |
+
+### `/brands/akg/` AKG (primary: conference mic)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| akg microphones | NT | 170 | 12 |
+| akg microphone | IT | 170 | 15 |
+| akg australia | N | 390 | 20 |
+| akg cbl 410 pcc | (none) | 20 | n/a |
+| condenser boundary microphone | (none) | 20 | n/a |
+| shure boundary microphone | (none) | 20 | n/a |
+
+### `/brands/audinate/` Audinate (primary: audinate dante)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| audinate avio | (none) | 20 | n/a |
+| audinate avio usb | (none) | 20 | n/a |
+| audinate dante adapter | (none) | 20 | n/a |
+| audinate avio adapters | (none) | 20 | n/a |
+| dante audio interface | IC | 50 | 11 |
+| audinate australia | (none) | 20 | n/a |
+
+### `/brands/augustine/` Augustine (primary: augustine classical guitar strings)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| classical guitar strings nylon | T | 170 | 7 |
+| best classical guitar strings | C | 70 | 8 |
+| classical guitar strings high tension | (none) | 30 | n/a |
+| good classical guitar strings | IC | 50 | 11 |
+| augustine blue classical guitar strings | (none) | 20 | n/a |
+| augustine red classical guitar strings | (none) | 20 | n/a |
+
+### `/brands/brightsign/` BrightSign (primary: brightsign media player)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| digital signage media player | C | 90 | 11 |
+| brightsign player | IT | 110 | 20 |
+| brightsign australia | NC | 170 | 1 |
+| digital signage player | IC | 260 | 13 |
+| signage player | C | 90 | 7 |
+| brightsign software | NT | 50 | 28 |
+
+### `/brands/denon-dj/` Denon DJ (primary: denon dj)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| denon dj console | IT | 140 | 17 |
+| denon dj prime go | (none) | 40 | n/a |
+| denon dj prime 4 controller | (none) | 30 | n/a |
+| denon sc live 4 dj controller | (none) | 30 | n/a |
+| denon dj all in one | (none) | 20 | n/a |
+| portable dj system | C | 90 | n/a |
+| denon dj australia | (none) | 20 | n/a |
+
+### `/brands/digitalfoto/` DigitalFoto (primary: digitalfoto)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| digitalfoto thanos | (none) | 20 | n/a |
+| digitalfoto thanos se | (none) | 20 | n/a |
+| dummy battery sony zv-e10 | (none) | 30 | n/a |
+| battery sony np-fw50 | C | 90 | 19 |
+| sony fx3 dummy battery | (none) | 20 | n/a |
+
+### `/brands/dod/` DOD (primary: dod fuzz pedal)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| fuzz wah pedal | (none) | 20 | n/a |
+| morley wah pedal | C | 70 | 7 |
+| morley fuzz wah pedal | (none) | 20 | n/a |
+| dod overdrive pedal | (none) | 20 | n/a |
+| dod distortion pedal | (none) | 20 | n/a |
+| mxr carbon copy analogue delay | (none) | 40 | n/a |
+
+### `/brands/duracell/` Duracell (primary: duracell alkaline battery)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| procell batteries | IC | 110 | 8 |
+| duracell procell | (none) | 30 | n/a |
+| duracell 9v battery | IC | 480 | 11 |
+| duracell aa batteries | IT | 880 | 28 |
+| duracell aaa batteries | C | 590 | 24 |
+| procell vs duracell | (none) | 30 | n/a |
+| energizer vs duracell | C | 210 | 21 |
+
+### `/brands/easyrig/` Easyrig (primary: easyrig)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| easyrig vario 5 | (none) | 30 | n/a |
+| easyrig minimax | C | 70 | 5 |
+| easyrig stabil | (none) | 20 | n/a |
+| easyrig gimbal rig | (none) | 20 | n/a |
+| camera easyrig | (none) | 20 | n/a |
+| easyrig australia | (none) | 20 | n/a |
+| easyrig hire | (none) | 20 | n/a |
+
+### `/brands/esp/` ESP (primary: esp ltd)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ltd bass | IC | 90 | 13 |
+| esp ltd bass | (none) | 20 | n/a |
+| esp ltd mh 400 | (none) | 70 | n/a |
+| esp bass | IT | 50 | 23 |
+| esp guitars australia | C | 210 | 16 |
+| esp australia | N | 210 | 25 |
+
+### `/brands/freewell/` Freewell (primary: iphone lenses)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| freewell | N | 260 | 26 |
+| freewell iphone case | (none) | 20 | n/a |
+| freewell 6x telephoto lens | (none) | 20 | n/a |
+| freewell 1.7x telephoto lens | (none) | 20 | n/a |
+| freewell anamorphic lens | (none) | 20 | n/a |
+| moment iphone lens | C | 90 | 25 |
+| freewell nd filters | NC | 210 | 31 |
+
+### `/brands/gitzo/` Gitzo (primary: gitzo tripod)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| carbon fibre tripod | C | 140 | 8 |
+| gitzo mountaineer | (none) | 20 | n/a |
+| gitzo gt2542 | (none) | 20 | n/a |
+| gitzo gt3532 | (none) | 20 | n/a |
+| gitzo carbon fibre tripod | (none) | 20 | n/a |
+| gitzo vs manfrotto | (none) | 20 | n/a |
+| gitzo australia | (none) | 20 | n/a |
+
+### `/brands/mapex/` Mapex (primary: mapex drum kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| mapex drums | N | 170 | 29 |
+| mapex black panther snare | (none) | 30 | n/a |
+| mapex mars drum kit | (none) | 30 | n/a |
+| mapex hydro | (none) | 30 | n/a |
+| mapex drum kit for sale | (none) | 30 | n/a |
+| mapex drums for sale | (none) | 30 | n/a |
+| mapex saturn | (none) | 50 | n/a |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -6920,7 +7149,7 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Parallel Audio | parallel audio | (none) | 20 | n/a |
 | Brand: Polar Pro | polarpro | IC | 320 | 28 |
 | Brand: Promark | promark drumsticks | C | 110 | 19 |
-| Brand: Decimator Design | decimator design | (none) | 20 | n/a |
+| Brand: Decimator Design | decimator | NC | 320 | 17 |
 | Brand: DXP | dxp drums | IC | 90 | 6 |
 | Brand: Dynaudio | dynaudio speakers | T | 170 | 27 |
 | Brand: Lilliput | lilliput monitor | C | 90 | 15 |
@@ -7070,7 +7299,6 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: Chiayo | chiayo microphone | (none) | 20 | n/a |
 | Brand: Conner | piano bench | IC | 390 | 10 |
 | Brand: Datacolor | datacolor spyder | IT | 110 | 22 |
-| Brand: Decimator | decimator | NC | 320 | 17 |
 | Brand: Deity | timecode cable | (none) | 20 | n/a |
 | Brand: Desview | desview teleprompter | (none) | 20 | n/a |
 | Brand: f-stop | hiking camera bag | C | 90 | 13 |
@@ -7091,29 +7319,29 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: SKB | acoustic guitar hard case | IC | 140 | 7 |
 | Brand: Solar Guitars | solar guitars | N | 880 | 16 |
 | Brand: SPL | spl audio | (none) | 30 | n/a |
-| Brand: Stringjoy | stringjoy strings | IT | 90 | 26 |
+| Brand: Stringjoy | stringjoy | N | 210 | 12 |
 | Brand: Torso Electronics | torso electronics | (none) | 20 | n/a |
 | Brand: Two Notes | two notes audio | IC | 140 | 12 |
 | Brand: Vandoren | vandoren saxophone reeds | T | 70 | 11 |
-| Brand: Vanguard | vanguard | IT | 60500 | 52 |
-| Brand: Verbatim | verbatim headphones | T | 140 | 21 |
+| Brand: Vanguard | vanguard camera backpack | C | 140 | 12 |
+| Brand: Verbatim | verbatim portable monitor | (none) | 20 | n/a |
 | Brand: Viewsonic | viewsonic monitor | IT | 590 | 21 |
-| Brand: AKG | akg headphones | NT | 720 | 26 |
-| Brand: Audinate | audinate avio usb | (none) | 20 | n/a |
-| Brand: Augustine | augustine | IT | 1300 | 20 |
-| Brand: BrightSign | brightsign audio | (none) | 20 | n/a |
-| Brand: Denon DJ | denon dj controller | (none) | 20 | n/a |
+| Brand: AKG | conference mic | C | 170 | 11 |
+| Brand: Audinate | audinate dante | N | 210 | 21 |
+| Brand: Augustine | augustine classical guitar strings | (none) | 20 | n/a |
+| Brand: BrightSign | brightsign media player | IT | 390 | 18 |
+| Brand: Denon DJ | denon dj | N | 170 | 11 |
 | Brand: DigitalFoto | digitalfoto | (none) | 20 | n/a |
-| Brand: DOD | dod | I | 2900 | 72 |
+| Brand: DOD | dod fuzz pedal | (none) | 20 | n/a |
 | Brand: Duracell | duracell alkaline battery | IT | 320 | 20 |
-| Brand: Easyrig | camera easyrig | (none) | 20 | n/a |
-| Brand: ESP | esp guitar | IT | 480 | 10 |
-| Brand: Freewell | freewell nd filter | (none) | 40 | n/a |
+| Brand: Easyrig | easyrig | (none) | 170 | 16 |
+| Brand: ESP | esp ltd | NT | 480 | 11 |
+| Brand: Freewell | iphone lenses | C | 90 | 22 |
 | Brand: Gitzo | gitzo tripod | IT | 140 | 27 |
 | Brand: HODGE | hodge | I | 320 | 25 |
 | Brand: HuddleCamHD | huddlecamhd | (none) | 30 | n/a |
 | Brand: Lava Music | lava music amp | (none) | 30 | n/a |
-| Brand: Mapex | mapex drums drum | IT | 140 | 22 |
+| Brand: Mapex | mapex drum kit | C | 210 | 22 |
 | Brand: Marantz | marantz amp | T | 320 | 18 |
 | Brand: Metabones | metabones lens adapter | (none) | 20 | n/a |
 | Brand: Motu | motu interface | NT | 90 | 28 |
@@ -12208,8 +12436,6 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: crdbag-misc-01-embroidery-patches-18-pack | crdbag misc 01 embroidery patches 18 pack | Name | n/a | n/a |
 | Product: datacolor-spyder-25th-celebration-kit | datacolor spyder 25th celebration kit | Name | n/a | n/a |
 | Product: datavideo-tlm-434h-4-x-4-3in-lcd-monitor | datavideo tlm 434h 4 x 4 3 lcd monitor | Name | n/a | n/a |
-| Product: decimator-dmon-4s-4-x-sd-hd-3g-sdi-to-hdmi-converter-with-quad-multi-viewer-func | decimator dmon 4s 4 x sd hd 3g sdi to hdmi converter with quad multi viewer function | Name | n/a | n/a |
-| Product: decimator-dmon-6s-6-channel-multi-viewer-with-hdmi-and-sdi-outputs | decimator dmon 6s 6 channel multi viewer with hdmi and sdi outputs | Name | n/a | n/a |
 | Product: decimator-power-supply-pack-12v-dc-with-metal-lock-collar | decimator power supply pack 12v dc with metal lock collar | Name | n/a | n/a |
 | Product: deity-c19-3-5-locking-trs-to-din1-0-2-3-timecode-c | deity c19 3 5 locking trs to din1 0 2 3 timecode c | Name | n/a | n/a |
 | Product: desview-r5ii-5-5in-on-camera-touch-monitor | desview r5ii 5 5 on camera touch monitor | Name | n/a | n/a |

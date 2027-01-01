@@ -598,8 +598,8 @@ Conversion: 1 USD = 1.443 AUD, 1 GBP = 1.907 AUD; overseas prices have local tax
 | Manfrotto MVT502AM Aluminium Telescopic Twin Leg Video Tripod | Gimbals & Tripods | Videoguys AU: AUD 599 | — | $599.00 | $569 (single listing) |
 | NiSi True Colour ND-VARIO Pro Nano 1 to 5-Stop Variable ND Filter (95mm) | Filters & Matte Boxes | Videoguys AU: AUD 290; Videocraft AU: AUD 290 | — | $290.00 | $275 |
 | Blackmagic 2110 IP Mini BiDirect 12G | Rigs & Wireless Video | George's AU: AUD 575.52; Videoguys AU: AUD 545; Videocraft AU: AUD 551; Production Gear UK: GBP 280 | — | $564.72 | $536 |
-| DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs | Rigs & Wireless Video | Videoguys AU: AUD 1059 | — | $1059.00 | $1006 (single listing) |
-| DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function | Rigs & Wireless Video | Videoguys AU: AUD 809 | — | $809.00 | $768 (single listing) |
+| DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs | Rigs & Wireless Video | Videoguys AU: AUD 1059 | — | $1059.00 | $1006 (single listing). Merged into Decimator DMON-6S 6-Channel Multiviewer with HDMI and SDI Outputs on 2026-12-30 (same product and price) |
+| DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function | Rigs & Wireless Video | Videoguys AU: AUD 809 | — | $809.00 | $768 (single listing). Merged into Decimator DMON-4S 4x 3G-SDI to HDMI Converter with Quad Multiviewer on 2026-12-30 (same product and price) |
 | Roland V-8HD HDMI Video Switcher (Version 2.0) | Rigs & Wireless Video | George's AU: AUD 2380; Videoguys AU: AUD 2549; Videocraft AU: AUD 2477 | — | $2468.67 | $2345 |
 | Brinno EMPOWER TLC2020-C Outdoor Time-Lapse Camera Bundle with Waterproof Housing and Outdoor Camera Clamp Plus | Camera Cages & Plates | Videoguys AU: AUD 1029 | — | $1029.00 | $977 (single listing) |
 | Canon XA70 UHD 4K30 Camcorder with Dual-Pixel Autofocus | Cinema Cameras | George's AU: AUD 3259; Videoguys AU: AUD 3499; Hot Rod Cameras US: USD 2699; Glazer's US: USD 2699; AVC Store US: USD 2699; Procam US: USD 2699; Production Gear UK: GBP 1703 | — | $3923.84 | $3727 |

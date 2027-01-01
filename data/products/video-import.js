@@ -8509,32 +8509,32 @@ export const VIDEO_IMPORT_PRODUCTS = [
  {
   "slug": "decimator-power-supply-pack-12v-dc-with-metal-lock-collar",
   "name": "DECIMATOR Power Supply Pack +12V DC with Metal Lock Collar",
-  "brand": "Decimator",
+  "brand": "Decimator Design",
   "category": "video",
   "subcategory": "Batteries & Power",
   "price": 37,
   "sku": "decimator-power-supply-pack-12v-dc-with-metal-lock-collar",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Battery and power product from Decimator. Powers cameras, lights or monitors on location.",
-  "description": "The DECIMATOR Power Supply Pack +12V DC with Metal Lock Collar is a battery and power product from Decimator. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name.",
+  "shortDescription": "12VDC power supply with a metal locking collar for Decimator MD-HX, MD-CROSS and DMON-4S.",
+  "description": "The DECIMATOR Power Supply Pack +12V DC with Metal Lock Collar is a mains power supply for Decimator converters. It gives 12VDC at 1.25A, and the metal collar screws onto the MD-HX, MD-CROSS and DMON-4S.",
   "metaTitle": "DECIMATOR Power Supply Pack +12V DC with Metal Lock Collar",
-  "metaDescription": "Battery and power product from Decimator. Powers cameras, lights or monitors on location. The DECIMATOR Power Supply Pack +12V DC with Metal Lock Collar is…",
+  "metaDescription": "Decimator 12VDC, 1.25A power supply with a metal locking collar for the MD-HX, MD-CROSS and DMON-4S. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "DECIMATOR Power Supply Pack +12V DC with Metal Lock Collar Overview",
-    "body": "The DECIMATOR Power Supply Pack +12V DC with Metal Lock Collar is a battery and power product from Decimator. Powers cameras, lights or monitors on location. Designed for the mount or device listed in the product name."
+    "body": "The DECIMATOR Power Supply Pack +12V DC with Metal Lock Collar is a mains power supply for Decimator converters. It gives 12VDC at 1.25A, and the metal collar screws onto the MD-HX, MD-CROSS and DMON-4S."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
       "h3": "Keep Shooting",
-      "body": "Powers cameras, lights or monitors on location."
+      "body": "Runs your Decimator converter from a power point."
      },
      {
       "h3": "Fit as Listed",
-      "body": "Designed for the mount or device listed in the product name."
+      "body": "For the MD-HX, MD-CROSS and DMON-4S."
      },
      {
       "h3": "Reliable",
@@ -8544,7 +8544,7 @@ export const VIDEO_IMPORT_PRODUCTS = [
    },
    {
     "h2": "Ideal Applications",
-    "body": "For film crews, photographers and content creators."
+    "body": "For live events, studios and AV installs."
    }
   ],
   "images": [
@@ -26416,96 +26416,6 @@ export const VIDEO_IMPORT_PRODUCTS = [
   ],
   "images": [
    "/images/products/video/blackmagic-2110-ip-mini-bidirect-12g.webp"
-  ]
- },
- {
-  "slug": "decimator-dmon-6s-6-channel-multi-viewer-with-hdmi-and-sdi-outputs",
-  "name": "DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs",
-  "brand": "Decimator",
-  "category": "audio-visual",
-  "subcategory": "Distribution & Multiviewers",
-  "price": 1006,
-  "sku": "decimator-dmon-6s-6-channel-multi-viewer-with-hdmi-sdi-outputs",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Video distribution product from Decimator. Splits, converts or monitors several video signals.",
-  "description": "The DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs is a video distribution product from Decimator. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name.",
-  "metaTitle": "DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI…",
-  "metaDescription": "Video distribution product from Decimator. Splits, converts or monitors several video signals. The DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI…",
-  "content": [
-   {
-    "h2": "DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs Overview",
-    "body": "The DECIMATOR DMON-6S 6 Channel Multi-Viewer with HDMI & SDI Outputs is a video distribution product from Decimator. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "More Outputs or Views",
-      "body": "Splits, converts or monitors several video signals."
-     },
-     {
-      "h3": "Listed Clearly",
-      "body": "Inputs and outputs as listed in the product name."
-     },
-     {
-      "h3": "Local Support",
-      "body": "Backed by local warranty and support."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For live production, studios and AV installs."
-   }
-  ],
-  "images": [
-   "/images/products/video/decimator-dmon-6s-6-channel-multi-viewer-with-hdmi-and-sdi-outputs.webp"
-  ]
- },
- {
-  "slug": "decimator-dmon-4s-4-x-sd-hd-3g-sdi-to-hdmi-converter-with-quad-multi-viewer-func",
-  "name": "DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function",
-  "brand": "Decimator",
-  "category": "audio-visual",
-  "subcategory": "Distribution & Multiviewers",
-  "price": 768,
-  "sku": "decimator-dmon-4s-4-x-sd-hd-3g-sdi-to-hdmi-converter-with-quad-multi-viewer-function",
-  "stockShort": "In stock",
-  "imported": true,
-  "shortDescription": "Video distribution product from Decimator. Splits, converts or monitors several video signals.",
-  "description": "The DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function is a video distribution product from Decimator. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name.",
-  "metaTitle": "DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with…",
-  "metaDescription": "Video distribution product from Decimator. Splits, converts or monitors several video signals. The DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with…",
-  "content": [
-   {
-    "h2": "DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function Overview",
-    "body": "The DECIMATOR DMON-4S 4 x SD/HD/3G-SDI to HDMI Converter with Quad Multi-Viewer Function is a video distribution product from Decimator. Splits, converts or monitors several video signals. Inputs and outputs as listed in the product name."
-   },
-   {
-    "h2": "Key Features",
-    "sub": [
-     {
-      "h3": "More Outputs or Views",
-      "body": "Splits, converts or monitors several video signals."
-     },
-     {
-      "h3": "Listed Clearly",
-      "body": "Inputs and outputs as listed in the product name."
-     },
-     {
-      "h3": "Local Support",
-      "body": "Backed by local warranty and support."
-     }
-    ]
-   },
-   {
-    "h2": "Ideal Applications",
-    "body": "For live production, studios and AV installs."
-   }
-  ],
-  "images": [
-   "/images/products/video/decimator-dmon-4s-4-x-sd-hd-3g-sdi-to-hdmi-converter-with-quad-multi-viewer-func.webp"
   ]
  },
  {

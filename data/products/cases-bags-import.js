@@ -6213,7 +6213,7 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
  },
  {
   "slug": "prompter-people-promper-people-stagepro-presidential-pair-17in-hb-monitors-and-1",
-  "name": "Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case",
+  "name": "Prompter People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Travel Case",
   "brand": "Prompter People",
   "category": "streaming-podcasting",
   "subcategory": "Webcams & Streaming Kits",
@@ -6221,35 +6221,35 @@ export const CASES_BAGS_IMPORT_PRODUCTS = [
   "sku": "promper-people-stagepro-presidential-pair-17-hb-monitors-1690-hard-tavel-case",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Teleprompter from Prompter People. Natural eye contact on camera. 17-inch size.",
-  "description": "The Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case is a teleprompter from Prompter People. Natural eye contact on camera. Works with your camera and device. Key details from the model name: 17-inch size.",
-  "metaTitle": "Prompter People Promper People StagePro Presidential Pair…",
-  "metaDescription": "Teleprompter from Prompter People. Natural eye contact on camera. 17-inch size. The Prompter People Promper People StagePro Presidential Pair 17\" HB…",
+  "shortDescription": "Pair of 17-inch presidential teleprompters for stage, with software and a hard travel case.",
+  "description": "The Prompter People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Travel Case is a pair of stage teleprompters. The speaker reads from two sheets of glass and keeps looking at the audience.",
+  "metaTitle": "Prompter People StagePro Presidential Pair…",
+  "metaDescription": "Prompter People StagePro Presidential Pair: two 17-inch stage teleprompters with software and a hard travel case. AUD inc. GST, Australian stock.",
   "content": [
    {
-    "h2": "Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case Overview",
-    "body": "The Prompter People Promper People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Tavel Case is a teleprompter from Prompter People. Natural eye contact on camera. Works with your camera and device. Key details from the model name: 17-inch size."
+    "h2": "Prompter People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Travel Case Overview",
+    "body": "The Prompter People StagePro Presidential Pair 17\" HB Monitors & 1690 Hard Travel Case is a pair of stage teleprompters. The speaker reads from two sheets of glass and keeps looking at the audience."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "Read While Looking at the Lens",
-      "body": "Natural eye contact on camera."
+      "h3": "Read While Facing the Audience",
+      "body": "One glass on each side of the lectern, so the speaker can turn from side to side."
      },
      {
       "h3": "Easy Setup",
-      "body": "Works with your camera and device."
+      "body": "The system goes together without tools."
      },
      {
       "h3": "Portable",
-      "body": "Packs down for travel."
+      "body": "Comes with a hard travel case."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For presenters, YouTubers and corporate video."
+    "body": "For speeches, conferences, churches and live events."
    }
   ],
   "images": [

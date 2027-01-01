@@ -6913,6 +6913,231 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | mapex drums for sale | (none) | 30 | n/a |
 | mapex saturn | (none) | 50 | n/a |
 
+## Brand page secondary keywords, batch 21 (Semrush Australia, approved 2027-01-01)
+The next 20 brands by number of products. Primaries are in the "Brand pages" table below. Copy: `config/brandContent.js`.
+
+Primaries changed in this batch because the old phrase did not suit the range or read naturally:
+
+| Brand | Old primary | New primary |
+|---|---|---|
+| HODGE | hodge | french horn cleaning |
+| Lava Music | lava music amp | lava music |
+| Marantz | marantz amp | usb condenser microphone |
+| Metabones | metabones lens adapter | metabones |
+| OKKO | okko diablo pedal | nd filter 77mm |
+| Rico | rico camera | alto saxophone reeds |
+| Samson | samson sr850 headphones | drum microphone kit |
+| Sound Devices | sound devices 302 mixer | sound devices mixpre |
+| Tannoy | tannoy speaker | tannoy |
+| Traveler Guitar | traveler guitar bass | traveler guitar |
+| Turbosound | turbosound speakers | turbosound |
+| Wandrd | wandrd camera bag | wandrd |
+| Xlite | pulsar xlite wireless | photography reflector |
+| XO Professional Brass | xo professional brass | trumpet for sale |
+| Afidus | afidus camera | time lapse camera for construction |
+
+### `/brands/hodge/` HODGE (primary: french horn cleaning)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| french horn cleaning kit | (none) | 20 | n/a |
+| french horn accessories | (none) | 30 | n/a |
+| trumpet cleaning kit | C | 90 | 15 |
+| trumpet mouthpiece cleaning | (none) | 20 | n/a |
+| bassoon cleaning swab | (none) | 20 | n/a |
+
+### `/brands/huddlecamhd/` HuddleCamHD (primary: huddlecamhd)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| huddlecamhd minitrack 4k pro | (none) | 20 | n/a |
+| huddlecamhd simpltrack3 | (none) | 20 | n/a |
+| tracking camera | IC | 90 | 19 |
+| video conferencing camera for teams | C | 170 | 17 |
+| logitech conference camera | IT | 210 | 31 |
+| logitech meetup conference camera | (none) | 40 | n/a |
+
+### `/brands/lava-music/` Lava Music (primary: lava music)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| lava studio amp australia | (none) | 50 | 6 |
+| smart guitar amp | C | 70 | 10 |
+| modelling amp guitar | C | 140 | 23 |
+| lava music studio | (none) | 20 | n/a |
+| lava me 4 | IT | 70 | 29 |
+| lava music amp | (none) | 30 | n/a |
+
+### `/brands/marantz/` Marantz (primary: usb condenser microphone)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| usb microphone for podcasting | C | 140 | 22 |
+| podcast microphone kit | C | 140 | 23 |
+| boom arm microphone | C | 140 | 12 |
+| shotgun microphone | (none) | 590 | 21 |
+| podcast microphone with stand | (none) | 40 | n/a |
+| usb condenser microphone for gaming | C | 70 | 15 |
+
+### `/brands/metabones/` Metabones (primary: metabones)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| metabones adapter | (none) | 20 | n/a |
+| metabones canon ef to sony e mount | (none) | 20 | n/a |
+| metabones nikon to sony | (none) | 20 | n/a |
+| metabones pl to rf | (none) | 20 | n/a |
+| metabones smart adapter | (none) | 20 | n/a |
+| metabones speed booster | (none) | 20 | n/a |
+| canon ef to sony e adapter | (none) | 30 | n/a |
+
+### `/brands/motu/` Motu (primary: motu interface)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| motu m2 | C | 720 | 15 |
+| motu m4 | C | 480 | 31 |
+| motu m6 | NT | 140 | 27 |
+| motu audio interface | IN | 70 | 32 |
+| motu australia | (none) | 20 | n/a |
+| motu m2 vs audient id4 | (none) | 20 | n/a |
+
+### `/brands/okko/` OKKO (primary: nd filter 77mm)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| camera uv filter | IC | 90 | 18 |
+| camera lens uv filter | C | 110 | 17 |
+| uv filters for cameras | (none) | 50 | n/a |
+| camera lens protector filter | (none) | 30 | n/a |
+| nd filters for camera | (none) | 50 | n/a |
+| camera lenses and filters | C | 110 | 17 |
+
+### `/brands/prompter-people/` Prompter People (primary: prompter people)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| prompter people teleprompter | (none) | 20 | n/a |
+| desview teleprompter | (none) | 20 | n/a |
+| padcaster parrot teleprompter | (none) | 20 | n/a |
+| smallrig multifunctional teleprompter | (none) | 20 | n/a |
+| desview t12 teleprompter | (none) | 20 | n/a |
+
+### `/brands/qsc/` QSC (primary: qsc power amplifier)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| qsc amplifier | C | 90 | 25 |
+| qsc amp | C | 90 | 24 |
+| qsc gx5 | (none) | 30 | n/a |
+| pa amplifier | C | 140 | 7 |
+| pa system power amplifier | C | 140 | 15 |
+| dj amp rack | IC | 90 | 10 |
+| qsc australia | (none) | 20 | n/a |
+
+### `/brands/rico/` Rico (primary: alto saxophone reeds)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| saxophone reeds | C | 390 | 7 |
+| rico reeds vs vandoren | (none) | 20 | n/a |
+| reeds for a saxophone | C | 50 | 9 |
+| saxophone mouthpiece with reed | (none) | 30 | n/a |
+
+### `/brands/samson/` Samson (primary: drum microphone kit)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| drum mics | IT | 260 | 12 |
+| drum mic set | C | 90 | 11 |
+| kick drum mic | C | 140 | 10 |
+| bass drum microphone | C | 110 | 8 |
+| drum microphones | T | 140 | 9 |
+| samson mic | IN | 110 | 21 |
+
+### `/brands/sound-devices/` Sound Devices (primary: sound devices mixpre)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| sound devices mixpre 3 ii | (none) | 30 | n/a |
+| sound devices mixpre 6 | (none) | 30 | n/a |
+| sound devices mixpre 10 ii | (none) | 20 | n/a |
+| sound devices field recorder | (none) | 20 | n/a |
+| sound devices 32 bit float | (none) | 20 | n/a |
+| sound devices australia | (none) | 20 | n/a |
+| sound devices mixer | (none) | 20 | n/a |
+
+### `/brands/tannoy/` Tannoy (primary: tannoy)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| tannoy speaker | IT | 260 | 24 |
+| tannoy gold 7 | (none) | 30 | n/a |
+| tannoy loudspeakers | C | 260 | 18 |
+| near field studio monitors | IC | 110 | 10 |
+| good studio monitors | IC | 140 | 18 |
+| is tannoy a good speaker | (none) | 20 | n/a |
+
+### `/brands/traveler-guitar/` Traveler Guitar (primary: traveler guitar)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| travel guitar | C | 590 | 15 |
+| acoustic electric travel guitar | C | 90 | 12 |
+| travel guitar electric | C | 90 | 9 |
+| traveller guitar | IT | 210 | 10 |
+| headless travel guitar | (none) | 30 | n/a |
+| traveler guitar ultra light acoustic guitar | (none) | 30 | n/a |
+| small acoustic guitar | C | 110 | 15 |
+
+### `/brands/turbosound/` Turbosound (primary: turbosound)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| turbosound speakers | (none) | 40 | n/a |
+| turbosound ip2000 v2 | (none) | 20 | n/a |
+| turbosound ip1000 v2 | (none) | 20 | n/a |
+| turbosound ip300 | (none) | 20 | n/a |
+| column speaker | C | 90 | 6 |
+| portable column pa system | C | 140 | 9 |
+
+### `/brands/wandrd/` Wandrd (primary: wandrd)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| wandrd camera bag | IT | 110 | 16 |
+| wandrd rogue sling | (none) | 30 | n/a |
+| wandrd rogue sling 9l | (none) | 30 | n/a |
+| camera bag sling | C | 170 | 12 |
+| sling bag photography | C | 390 | 26 |
+| wandrd australia | C | 50 | 15 |
+| wandrd rogue sling 6l vs 9l | (none) | 20 | n/a |
+
+### `/brands/xlite/` Xlite (primary: photography reflector)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| c-stand | C | 170 | 10 |
+| c stands | IC | 320 | 10 |
+| xlite | IC | 140 | 8 |
+| 5 in 1 reflector photography | IT | 70 | 16 |
+| light reflectors | IT | 70 | 23 |
+| heavy duty light stand | C | 50 | 7 |
+
+### `/brands/xo-professional-brass/` XO Professional Brass (primary: trumpet for sale)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| brass trumpet for sale | T | 210 | 9 |
+| trumpets for sale | T | 170 | 10 |
+| trumpet price | T | 140 | 8 |
+| trumpet australia | IC | 70 | 6 |
+| xo flugelhorn | (none) | 20 | n/a |
+| piccolo trumpet trumpets | IC | 210 | 16 |
+
+### `/brands/afidus/` Afidus (primary: time lapse camera for construction)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| time lapse camera | IC | 880 | 25 |
+| construction time lapse camera | C | 390 | 27 |
+| outdoor time lapse camera | C | 170 | 17 |
+| time lapse camera australia | C | 70 | 8 |
+| construction time lapse camera 4k | IC | 70 | 24 |
+| afidus | (none) | 20 | n/a |
+| brinno time lapse camera | NC | 110 | 14 |
+
+### `/brands/ampete/` Ampete (primary: ampete amp switcher)
+| Keyword | Intent | Volume | KD |
+|---|---|---|---|
+| ampete | (none) | 20 | n/a |
+| ampete switcher | (none) | 20 | n/a |
+| ampete 88s | (none) | 20 | n/a |
+| ampete 444 | (none) | 20 | n/a |
+| guitar amp head switcher | (none) | 20 | n/a |
+| guitar amp attenuator | IC | 110 | 18 |
+
 ## Legacy secondary keywords (outdated URLs — rewrite as each page is mapped)
 1. `cinema cameras australia` -> /shop/video-cinema/
 2. `sony fx3 buy australia` -> /shop/video-cinema/sony-fx3-cinema-line-camera/
@@ -7338,27 +7563,27 @@ Primaries changed in this batch because the old phrase did not suit the range or
 | Brand: ESP | esp ltd | NT | 480 | 11 |
 | Brand: Freewell | iphone lenses | C | 90 | 22 |
 | Brand: Gitzo | gitzo tripod | IT | 140 | 27 |
-| Brand: HODGE | hodge | I | 320 | 25 |
+| Brand: HODGE | french horn cleaning | (none) | 20 | n/a |
 | Brand: HuddleCamHD | huddlecamhd | (none) | 30 | n/a |
-| Brand: Lava Music | lava music amp | (none) | 30 | n/a |
+| Brand: Lava Music | lava music | IT | 170 | 20 |
 | Brand: Mapex | mapex drum kit | C | 210 | 22 |
-| Brand: Marantz | marantz amp | T | 320 | 18 |
-| Brand: Metabones | metabones lens adapter | (none) | 20 | n/a |
+| Brand: Marantz | usb condenser microphone | C | 720 | 20 |
+| Brand: Metabones | metabones | (none) | 40 | n/a |
 | Brand: Motu | motu interface | NT | 90 | 28 |
 | Brand: O'Connor | o'connor | I | 3600 | 31 |
-| Brand: OKKO | okko diablo pedal | (none) | 20 | n/a |
+| Brand: OKKO | nd filter 77mm | T | 50 | 8 |
 | Brand: Prompter People | prompter people | (none) | 20 | n/a |
 | Brand: QSC | qsc power amplifier | IT | 90 | 17 |
-| Brand: Rico | rico camera | C | 110 | 25 |
-| Brand: Samson | samson sr850 headphones | C | 110 | 22 |
-| Brand: Sound Devices | sound devices 302 mixer | (none) | 20 | n/a |
-| Brand: Tannoy | tannoy speaker | IT | 260 | 24 |
-| Brand: Traveler Guitar | traveler guitar bass | (none) | 20 | n/a |
-| Brand: Turbosound | turbosound speakers | (none) | 40 | n/a |
-| Brand: Wandrd | wandrd camera bag | IT | 110 | 16 |
-| Brand: Xlite | pulsar xlite wireless | (none) | 20 | n/a |
-| Brand: XO Professional Brass | xo professional brass | (none) | 10 | n/a |
-| Brand: Afidus | afidus camera | (none) | 20 | n/a |
+| Brand: Rico | alto saxophone reeds | C | 90 | 6 |
+| Brand: Samson | drum microphone kit | C | 140 | 12 |
+| Brand: Sound Devices | sound devices mixpre | (none) | 20 | n/a |
+| Brand: Tannoy | tannoy | N | 590 | 14 |
+| Brand: Traveler Guitar | traveler guitar | C | 260 | 19 |
+| Brand: Turbosound | turbosound | N | 70 | 21 |
+| Brand: Wandrd | wandrd | N | 480 | 30 |
+| Brand: Xlite | photography reflector | C | 140 | 18 |
+| Brand: XO Professional Brass | trumpet for sale | T | 260 | 11 |
+| Brand: Afidus | time lapse camera for construction | IC | 320 | 17 |
 | Brand: Ampete | ampete amp switcher | (none) | 20 | n/a |
 | Brand: Armour | under armour bag | NT | 1000 | 21 |
 
@@ -9257,7 +9482,7 @@ Strict = KD 0-32 and volume 20+; Fallback = real Semrush keyword outside those l
 | Product: pro-tec-leather-trumpet-small-brass-mouthpiece-pouch | pro tec leather trumpet small brass mouthpiece pouch | Name | n/a | n/a |
 | Product: pro-tec-nylon-large-brass-mouthpiece-pouch-w-velcro | pro tec nylon large brass mouthpiece pouch w velcro | Name | n/a | n/a |
 | Product: pro-tec-trumpet-small-brass-mouthpiece-pouch | pro tec trumpet small brass mouthpiece pouch | Name | n/a | n/a |
-| Product: prompter-people-promper-people-stagepro-presidential-pair-17in-hb-monitors-and-1 | prompter people promper people stagepro presidential pair 17 hb monitors and 1690 hard tavel case | Name | n/a | n/a |
+| Product: prompter-people-promper-people-stagepro-presidential-pair-17in-hb-monitors-and-1 | prompter people stagepro presidential pair 17 hb monitors and 1690 hard travel case | Name | n/a | n/a |
 | Product: protec-german-clarinet-lux-messenger-case-lx307ger | pro tec protec german clarinet lux messenger case lx307ger | Name | n/a | n/a |
 | Product: protec-lux-clarinet-messenger-pro-pac-lx307 | protec lux clarinet messenger pro pac lx307 | Name | n/a | n/a |
 | Product: sachtler-case-30 | sachtler case 30 | Name | n/a | n/a |

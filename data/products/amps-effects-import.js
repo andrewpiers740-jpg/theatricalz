@@ -11351,29 +11351,29 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "fryette-g2902s",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. 90 W output.",
-  "description": "The Fryette Amplification Two/Ninety/Two Master-Built 90w Stereo Power Amplifier G2902S-230VAU is a guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 90 W output.",
+  "shortDescription": "Stereo valve power amp for guitar: 90W per channel from KT88 valves. Needs a preamp and a speaker cabinet.",
+  "description": "The Fryette Amplification Two/Ninety/Two Master-Built 90w Stereo Power Amplifier G2902S-230VAU is a stereo valve power amp for guitar. It gives 90W per channel. You need a preamp or modeller, and one or two speaker cabinets.",
   "metaTitle": "Fryette Amplification Two/Ninety/Two Master-Built 90w…",
-  "metaDescription": "Guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. 90 W output.",
+  "metaDescription": "Fryette Amplification Two/Ninety/Two stereo valve power amp for guitar, 90W per channel with KT88 valves. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Fryette Amplification Two/Ninety/Two Master-Built 90w Stereo Power Amplifier G2902S-230VAU Overview",
-    "body": "The Fryette Amplification Two/Ninety/Two Master-Built 90w Stereo Power Amplifier G2902S-230VAU is a guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 90 W output."
+    "body": "The Fryette Amplification Two/Ninety/Two Master-Built 90w Stereo Power Amplifier G2902S-230VAU is a stereo valve power amp for guitar. It gives 90W per channel. You need a preamp or modeller, and one or two speaker cabinets."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a stereo guitar rig with two speaker cabinets."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Real Valve Power",
+      "body": "90W per channel from KT88 valves."
      },
      {
       "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "body": "Depth and Presence controls set the low and high end."
      }
     ]
    },
@@ -17741,29 +17741,29 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "fryette-g2502s",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. 50 W output.",
-  "description": "The Fryette Amplification Two/Fifty/Two Master-Built 50w Stereo Power Amplifier (G2502S-230VAU) is a guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 50 W output.",
+  "shortDescription": "Stereo valve power amp for guitar: 50W per channel from EL34 valves. Needs a preamp and a speaker cabinet.",
+  "description": "The Fryette Amplification Two/Fifty/Two Master-Built 50w Stereo Power Amplifier (G2502S-230VAU) is a stereo valve power amp for guitar. It gives 50W per channel. You need a preamp or modeller, and one or two speaker cabinets.",
   "metaTitle": "Fryette Amplification Two/Fifty/Two Master-Built 50w…",
-  "metaDescription": "Guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. 50 W output.",
+  "metaDescription": "Fryette Amplification Two/Fifty/Two stereo valve power amp for guitar, 50W per channel with EL34 valves. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Fryette Amplification Two/Fifty/Two Master-Built 50w Stereo Power Amplifier Overview",
-    "body": "The Fryette Amplification Two/Fifty/Two Master-Built 50w Stereo Power Amplifier (G2502S-230VAU) is a guitar amplifier combo from Fryette Amplification. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 50 W output."
+    "body": "The Fryette Amplification Two/Fifty/Two Master-Built 50w Stereo Power Amplifier (G2502S-230VAU) is a stereo valve power amp for guitar. It gives 50W per channel. You need a preamp or modeller, and one or two speaker cabinets."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a stereo guitar rig with two speaker cabinets."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Real Valve Power",
+      "body": "50W per channel from EL34 valves."
      },
      {
       "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "body": "Depth and Presence controls set the low and high end."
      }
     ]
    },
@@ -47441,35 +47441,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-km400-stereo-power-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Behringer KM400 Stereo Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 120W per channel at 8 ohms.",
+  "description": "The Behringer KM400 Stereo Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 120W per channel at 8 ohms and 190W at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer KM400 Stereo Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. The Behringer KM400 Stereo Power Amplifier is a guitar…",
+  "metaDescription": "Behringer KM400 Stereo Power Amplifier: two channels, 120W each at 8 ohms and 190W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer KM400 Stereo Power Amplifier Overview",
-    "body": "The Behringer KM400 Stereo Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Behringer KM400 Stereo Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 120W per channel at 8 ohms and 190W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "120W per channel at 8 ohms and 190W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "A built-in limiter and clip lights help you avoid overload."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -47486,35 +47486,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-nx3000d",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Behringer NX3000D Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 900W per channel at 4 ohms.",
+  "description": "The Behringer NX3000D Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 900W per channel at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer NX3000D Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. The Behringer NX3000D Power Amplifier is a guitar amplifier…",
+  "metaDescription": "Behringer NX3000D Power Amplifier: two channels, 900W each at 4 ohms, built-in DSP, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer NX3000D Power Amplifier Overview",
-    "body": "The Behringer NX3000D Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Behringer NX3000D Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 900W per channel at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "900W per channel at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "Built-in processing with delay, crossover, EQ and limiting."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -47531,35 +47531,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-nx6000d",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Behringer NX6000D Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 1600W per channel at 8 ohms.",
+  "description": "The Behringer NX6000D Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 1600W per channel at 8 ohms and 3000W at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer NX6000D Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. The Behringer NX6000D Power Amplifier is a guitar amplifier…",
+  "metaDescription": "Behringer NX6000D Power Amplifier: two channels, 1600W each at 8 ohms and 3000W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer NX6000D Power Amplifier Overview",
-    "body": "The Behringer NX6000D Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Behringer NX6000D Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 1600W per channel at 8 ohms and 3000W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "1600W per channel at 8 ohms and 3000W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "Built-in DSP and limiters."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -47576,35 +47576,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-nx1000",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 1000 W output.",
-  "description": "The Behringer NX1000 1000w Power Amplifier with SmartSense is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 1000 W output.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 160W per channel at 8 ohms.",
+  "description": "The Behringer NX1000 1000w Power Amplifier with SmartSense is a two-channel amplifier for passive PA speakers. It gives 160W per channel at 8 ohms and 300W at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer NX1000 1000w Power Amplifier with SmartSense",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 1000 W output. The Behringer NX1000 1000w Power Amplifier…",
+  "metaDescription": "Behringer NX1000 1000w Power Amplifier with SmartSense: two channels, 160W each at 8 ohms and 300W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer NX1000 1000w Power Amplifier with SmartSense Overview",
-    "body": "The Behringer NX1000 1000w Power Amplifier with SmartSense is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 1000 W output."
+    "body": "The Behringer NX1000 1000w Power Amplifier with SmartSense is a two-channel amplifier for passive PA speakers. It gives 160W per channel at 8 ohms and 300W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "160W per channel at 8 ohms and 300W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "A built-in crossover splits the sound between a sub and a top box."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -47621,35 +47621,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-km750-power-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Behringer KM750 Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 200W per channel at 8 ohms.",
+  "description": "The Behringer KM750 Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 200W per channel at 8 ohms and 400W at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer KM750 Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. The Behringer KM750 Power Amplifier is a guitar amplifier…",
+  "metaDescription": "Behringer KM750 Power Amplifier: two channels, 200W each at 8 ohms and 400W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer KM750 Power Amplifier Overview",
-    "body": "The Behringer KM750 Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Behringer KM750 Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 200W per channel at 8 ohms and 400W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "200W per channel at 8 ohms and 400W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "A switchable limiter helps you avoid overload."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -47666,35 +47666,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-europower-ep4000-pa-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Behringer Europower EP4000 Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 550W RMS per channel at 8 ohms.",
+  "description": "The Behringer Europower EP4000 Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 550W RMS per channel at 8 ohms and 950W RMS at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer Europower EP4000 Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. The Behringer Europower EP4000 Power Amplifier is a guitar…",
+  "metaDescription": "Behringer Europower EP4000 Power Amplifier: two channels, 550W RMS each at 8 ohms and 950W RMS at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer Europower EP4000 Power Amplifier Overview",
-    "body": "The Behringer Europower EP4000 Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Behringer Europower EP4000 Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 550W RMS per channel at 8 ohms and 950W RMS at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "550W RMS per channel at 8 ohms and 950W RMS at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "Use it in stereo, or in bridge mode for a sub."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -47711,35 +47711,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-km3600q-4-channel-power-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Behringer KM3600Q 4-channel Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "4-channel power amplifier for PA speakers: 490W per channel at 8 ohms.",
+  "description": "The Behringer KM3600Q 4-channel Power Amplifier is a four-channel amplifier for passive PA speakers. It gives 490W per channel at 8 ohms and 810W at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer KM3600Q 4-channel Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. The Behringer KM3600Q 4-channel Power Amplifier is a guitar…",
+  "metaDescription": "Behringer KM3600Q 4-channel Power Amplifier: four channels, 490W each at 8 ohms and 810W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer KM3600Q 4-channel Power Amplifier Overview",
-    "body": "The Behringer KM3600Q 4-channel Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Behringer KM3600Q 4-channel Power Amplifier is a four-channel amplifier for passive PA speakers. It gives 490W per channel at 8 ohms and 810W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Four Channels",
+      "body": "Run up to four speaker lines from one unit."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "490W per channel at 8 ohms and 810W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "Built-in limiters help you avoid overload."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -47756,35 +47756,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-nx1000d",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Behringer NX1000D Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 160W per channel at 8 ohms.",
+  "description": "The Behringer NX1000D Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 160W per channel at 8 ohms and 300W at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer NX1000D Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. The Behringer NX1000D Power Amplifier is a guitar amplifier…",
+  "metaDescription": "Behringer NX1000D Power Amplifier: two channels, 160W each at 8 ohms and 300W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer NX1000D Power Amplifier Overview",
-    "body": "The Behringer NX1000D Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Behringer NX1000D Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 160W per channel at 8 ohms and 300W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "160W per channel at 8 ohms and 300W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "Built-in processing with delay, crossover, EQ and limiting."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -47801,35 +47801,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-nx3000",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 3000 W output.",
-  "description": "The Behringer NX3000 3000w Power Amplifier with SmartSense is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 3000 W output.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 440W per channel at 8 ohms.",
+  "description": "The Behringer NX3000 3000w Power Amplifier with SmartSense is a two-channel amplifier for passive PA speakers. It gives 440W per channel at 8 ohms and 900W at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer NX3000 3000w Power Amplifier with SmartSense",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 3000 W output. The Behringer NX3000 3000w Power Amplifier…",
+  "metaDescription": "Behringer NX3000 3000w Power Amplifier with SmartSense: two channels, 440W each at 8 ohms and 900W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer NX3000 3000w Power Amplifier with SmartSense Overview",
-    "body": "The Behringer NX3000 3000w Power Amplifier with SmartSense is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 3000 W output."
+    "body": "The Behringer NX3000 3000w Power Amplifier with SmartSense is a two-channel amplifier for passive PA speakers. It gives 440W per channel at 8 ohms and 900W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "440W per channel at 8 ohms and 900W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "A built-in crossover splits the sound between a sub and a top box."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -47846,35 +47846,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "qsc-gxd8-power-amp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The QSC GXD8 GXD Series Power Amplifier is a guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Two-channel power amplifier for PA speakers: 800W per channel at 8 ohms.",
+  "description": "The QSC GXD8 GXD Series Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 800W per channel at 8 ohms and 1200W at 4 ohms. It has no speaker inside.",
   "metaTitle": "QSC GXD8 GXD Series Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play. The QSC GXD8 GXD Series Power Amplifier is a guitar amplifier…",
+  "metaDescription": "QSC GXD8 GXD Series Power Amplifier: two channels, 800W each at 8 ohms and 1200W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "QSC GXD8 GXD Series Power Amplifier Overview",
-    "body": "The QSC GXD8 GXD Series Power Amplifier is a guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The QSC GXD8 GXD Series Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 800W per channel at 8 ohms and 1200W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers, or a sub and a top box."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "800W per channel at 8 ohms, 1200W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "Built-in processing with crossover, EQ, delay and limiting."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and hire companies."
    }
   ],
   "images": [
@@ -47891,35 +47891,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "qsc-gxd4-power-amp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The QSC GXD4 GXD Series Power Amplifier is a guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Two-channel power amplifier for PA speakers: 400W per channel at 8 ohms.",
+  "description": "The QSC GXD4 GXD Series Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 400W per channel at 8 ohms and 600W at 4 ohms. It has no speaker inside.",
   "metaTitle": "QSC GXD4 GXD Series Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play. The QSC GXD4 GXD Series Power Amplifier is a guitar amplifier…",
+  "metaDescription": "QSC GXD4 GXD Series Power Amplifier: two channels, 400W each at 8 ohms and 600W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "QSC GXD4 GXD Series Power Amplifier Overview",
-    "body": "The QSC GXD4 GXD Series Power Amplifier is a guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The QSC GXD4 GXD Series Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 400W per channel at 8 ohms and 600W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers, or a sub and a top box."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "400W per channel at 8 ohms, 600W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "Built-in processing with crossover, EQ, delay and limiting."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and hire companies."
    }
   ],
   "images": [
@@ -47936,35 +47936,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "qsc-gx5-power-amp",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The QSC GX5 GX Series Power Amplifier is a guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "Two-channel power amplifier for PA speakers: 500W per channel at 8 ohms.",
+  "description": "The QSC GX5 GX Series Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 500W per channel at 8 ohms and 700W at 4 ohms. It has no speaker inside.",
   "metaTitle": "QSC GX5 GX Series Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play. The QSC GX5 GX Series Power Amplifier is a guitar amplifier combo…",
+  "metaDescription": "QSC GX5 GX Series Power Amplifier: two channels, 500W each at 8 ohms and 700W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "QSC GX5 GX Series Power Amplifier Overview",
-    "body": "The QSC GX5 GX Series Power Amplifier is a guitar amplifier combo from QSC. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The QSC GX5 GX Series Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 500W per channel at 8 ohms and 700W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers, or a sub and a top box."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "500W per channel at 8 ohms, 700W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "A built-in crossover splits the sound between a sub and a top box."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and hire companies."
    }
   ],
   "images": [
@@ -47981,35 +47981,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-km1700-power-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play.",
-  "description": "The Behringer KM1700 Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 500W per channel at 8 ohms.",
+  "description": "The Behringer KM1700 Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 500W per channel at 8 ohms and 800W at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer KM1700 Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. The Behringer KM1700 Power Amplifier is a guitar amplifier…",
+  "metaDescription": "Behringer KM1700 Power Amplifier: two channels, 500W each at 8 ohms and 800W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer KM1700 Power Amplifier Overview",
-    "body": "The Behringer KM1700 Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model."
+    "body": "The Behringer KM1700 Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 500W per channel at 8 ohms and 800W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "500W per channel at 8 ohms and 800W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "A switchable limiter helps you avoid overload."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -48071,35 +48071,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-europower-ep2000-pa-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 2000 W output.",
-  "description": "The Behringer Europower EP2000 2000w Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 2000 W output.",
+  "shortDescription": "2-channel power amplifier for PA speakers: 350W RMS per channel at 8 ohms.",
+  "description": "The Behringer Europower EP2000 2000w Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 350W RMS per channel at 8 ohms and 500W RMS at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer Europower EP2000 2000w Power Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 2000 W output. The Behringer Europower EP2000 2000w Power…",
+  "metaDescription": "Behringer Europower EP2000 2000w Power Amplifier: two channels, 350W RMS each at 8 ohms and 500W RMS at 4 ohms. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer Europower EP2000 2000w Power Amplifier Overview",
-    "body": "The Behringer Europower EP2000 2000w Power Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 2000 W output."
+    "body": "The Behringer Europower EP2000 2000w Power Amplifier is a two-channel amplifier for passive PA speakers. It gives 350W RMS per channel at 8 ohms and 500W RMS at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Two Channels",
+      "body": "Run a left and right pair of speakers."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "350W RMS per channel at 8 ohms and 500W RMS at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "Use it in stereo, or in bridge mode for a sub."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [
@@ -48116,35 +48116,35 @@ export const AMPS_EFFECTS_IMPORT_PRODUCTS = [
   "sku": "behringer-europower-epq304-pa-amplifier",
   "stockShort": "In stock",
   "imported": true,
-  "shortDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 300 W output.",
-  "description": "The Behringer Europower EPQ304 300w 4ch PA Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 300 W output.",
+  "shortDescription": "4-channel power amplifier for PA speakers: 50W per channel at 8 ohms.",
+  "description": "The Behringer Europower EPQ304 300w 4ch PA Amplifier is a four-channel amplifier for passive PA speakers. It gives 50W per channel at 8 ohms and 75W at 4 ohms. It has no speaker inside.",
   "metaTitle": "Behringer Europower EPQ304 300w 4ch PA Amplifier",
-  "metaDescription": "Guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. 300 W output. The Behringer Europower EPQ304 300w 4ch PA…",
+  "metaDescription": "Behringer Europower EPQ304 300w 4ch PA Amplifier: four channels, 50W each at 8 ohms and 75W at 4 ohms, for PA speakers. AUD inc. GST, Australian stock.",
   "content": [
    {
     "h2": "Behringer Europower EPQ304 300w 4ch PA Amplifier Overview",
-    "body": "The Behringer Europower EPQ304 300w 4ch PA Amplifier is a guitar amplifier combo from Behringer. Amplifier and speaker in one cabinet — plug in and play. Enough level for practice, rehearsal and stage use, depending on model. Key details from the model name: 300 W output."
+    "body": "The Behringer Europower EPQ304 300w 4ch PA Amplifier is a four-channel amplifier for passive PA speakers. It gives 50W per channel at 8 ohms and 75W at 4 ohms. It has no speaker inside."
    },
    {
     "h2": "Key Features",
     "sub": [
      {
-      "h3": "All-in-One",
-      "body": "Amplifier and speaker in one cabinet — plug in and play."
+      "h3": "Four Channels",
+      "body": "Run up to four speaker lines from one unit."
      },
      {
-      "h3": "Gig and Rehearsal Volume",
-      "body": "Enough level for practice, rehearsal and stage use, depending on model."
+      "h3": "Power for Live Sound",
+      "body": "50W per channel at 8 ohms and 75W at 4 ohms."
      },
      {
-      "h3": "Tone Shaping",
-      "body": "Front-panel controls to dial in clean and driven sounds."
+      "h3": "Sound Control",
+      "body": "Signal lights show the level of each channel."
      }
     ]
    },
    {
     "h2": "Ideal Applications",
-    "body": "For rehearsals, gigs, recording and home practice."
+    "body": "For bands, DJs, venues and installers."
    }
   ],
   "images": [

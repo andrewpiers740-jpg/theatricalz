@@ -13010,4 +13010,724 @@ export const BRAND_CONTENT = {
       { q: 'How do you ship Mapex drums for sale online?', a: 'They come in large boxes by freight. See our [shipping page](/shipping/), and check the boxes for damage when they arrive.' },
     ],
   },
+
+  hodge: {
+    title: 'French Horn Cleaning, Sax & Trumpet Swabs',
+    description: 'Make French horn cleaning quick with a Hodge silk swab. We also stock Hodge silk swabs for alto sax and trumpet. AUD inc. GST, Australian stock.',
+    h1: 'Hodge Silk Swabs for French Horn Cleaning, Sax and Trumpet',
+    intro: 'Hodge makes silk swabs in the USA that you pull through your instrument after you play. They make French horn cleaning, and sax and trumpet care, a one minute job.',
+    sections: [
+      {
+        heading: 'How do you use a swab for French horn cleaning?',
+        paragraphs: [
+          'Take out the main tuning slide and shake out the water first. Drop the chain end of the swab into the leadpipe and let it slide through. Then pull the silk out slowly from the other end. Do not force it. If it stops, pull it back the way it came and check for a knot.',
+          'The [French horn swab](/shop/brass-woodwind/hodge-french-horn-swab-hodfh/) has a ball chain, which bends around the curves of the leadpipe.',
+        ],
+      },
+      {
+        heading: 'Why choose silk over cotton?',
+        paragraphs: [
+          'Silk soaks up water well and does not leave fluff behind. It also squashes down very small, so one swab can pass through a narrow part of the tube and still wipe the wide part. Cotton is thicker, and it can get stuck. Silk also dries fast, so it is ready for your next practice.',
+          'Each swab is 100% silk. The [trumpet swab](/shop/brass-woodwind/hodge-trumpet-swab-hodtpt/) is made in the same way, with a chain instead of a hard weight.',
+        ],
+      },
+      {
+        heading: 'How do you swab an alto sax?',
+        paragraphs: [
+          'Take off the neck and the mouthpiece. Drop the weight into the bell, tip the sax over, and let the weight come out at the top. Pull the silk through once or twice. This dries the pads, so they last longer and do not stick. Do it every time, before the sax goes back in its case.',
+          'The [alto sax swab](/shop/brass-woodwind/hodge-alto-sax-swab-silk-hodas/) has a weight with a plastic coat, so it will not scratch the inside of the body.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a swab enough for French horn cleaning?', a: 'It is for daily care. You still need a bath with warm water a few times a year, and a service by a repairer. A French horn cleaning kit with a flexible brush helps with that.' },
+      { q: 'Does the trumpet swab replace a trumpet cleaning kit?', a: 'No, it works with one. Use the swab each day, and a mouthpiece brush for trumpet mouthpiece cleaning each week.' },
+      { q: 'Can I choose the colour?', a: 'The colour you get will vary. If you care about it, [ask us](/contact/) before you order and we will check.' },
+      { q: 'Do you have a bassoon cleaning swab or other French horn accessories?', a: 'We list these three Hodge swabs now. Each instrument needs its own size, so ask us about others. You can [return](/returns/) an unused one.' },
+    ],
+  },
+
+  huddlecamhd: {
+    title: 'HuddleCamHD Conference & Tracking Cameras',
+    description: 'Shop HuddleCamHD cameras: the portable GO for meetings, the MiniTrack 4K Pro and the SimplTrack3 with 20x zoom. AUD inc. GST, Australian stock.',
+    h1: 'HuddleCamHD Conference and Auto-Tracking Cameras',
+    intro: 'HuddleCamHD makes cameras for people who talk to a room and a screen at the same time. Our range goes from a small travel camera to one that follows a speaker.',
+    sections: [
+      {
+        heading: 'Which HuddleCamHD camera do you need?',
+        paragraphs: [
+          'Start with the room. For a small meeting room, or for work on the road, a simple USB camera is enough. For a classroom or a training room, choose one that follows the speaker. For a large hall, you need optical zoom, because the camera will be a long way from the person on stage.',
+          'The [GO](/shop/audio-visual/huddlecamhd-go-conference-camera-black/) is the small one. The [SimplTrack3](/shop/audio-visual/huddlecamhd-simpltrack3-auto-tracking-ptz-camera-with-20x-optical-zoom/) has 20x optical zoom for big spaces.',
+        ],
+      },
+      {
+        heading: 'What does a tracking camera do?',
+        paragraphs: [
+          'It finds the person who is speaking and keeps them in the picture as they walk. No one has to stand behind it and steer. This is a big help in lessons, sermons and talks, where the speaker moves a lot. It works best when there is one main speaker and good light on their face.',
+          'The [HuddleCamHD MiniTrack 4K Pro](/shop/audio-visual/huddlecamhd-minitrack-4k-pro-4k-auto-tracking-camera/) does this at a low price. The HuddleCamHD SimplTrack3 is the step up, with a moving head.',
+        ],
+      },
+      {
+        heading: 'Where should you put the camera?',
+        paragraphs: [
+          'Put it close to eye level, and point it away from windows. A bright window behind the speaker makes their face dark. In a meeting room, place it just above or below the screen, so people seem to look at each other. In a hall, fix it to the back wall or a balcony rail.',
+          'Measure the cable run before you order. USB works over a short distance only, and a long run needs an extender.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does HuddleCamHD work with Zoom and Teams?', a: 'A USB model shows up as a webcam, so you can pick it in the settings. That makes it an easy video conferencing camera for Teams, Zoom and Meet.' },
+      { q: 'How does it compare with a Logitech conference camera?', a: 'A Logitech MeetUp conference camera also has a microphone and speaker built in. With these cameras, plan your sound on its own and check what you need.' },
+      { q: 'Does the camera record sound?', a: 'Do not rely on it. A table or ceiling microphone will always sound better. [Ask us](/contact/) and we will suggest one.' },
+      { q: 'Can I put one in by myself?', a: 'The small USB cameras are easy. For a hall, we suggest an installer for the cables and the mount. See [delivery times](/shipping/) before you book one.' },
+    ],
+  },
+
+  'lava-music': {
+    title: 'Lava Music Studio Smart Amp & Accessories',
+    description: 'Shop Lava Music: the Lava Studio smart guitar amp, its Bluetooth foot controller and the matching stand. AUD inc. GST, Australian stock.',
+    h1: 'Lava Music Studio Amp and Accessories',
+    intro: 'Lava Music is known for smart guitars and smart amps. We stock the Lava Studio amp, and the foot controller and stand that are made to go with it.',
+    sections: [
+      {
+        heading: 'What is the Lava Music Studio?',
+        paragraphs: [
+          'It is a modelling amp with a computer inside. It can copy the sound of many famous amps and effects, and you choose them on the amp. It can also load sound files that other players have made, so you are not stuck with the ones it came with. Updates add more features over time.',
+          'The [Lava Music Studio amp](/shop/amps-effects/lava-music-studio-digital-modelling-amplifier/) loads NAM amp captures and your own speaker files.',
+        ],
+      },
+      {
+        heading: 'Do you need the foot controller?',
+        paragraphs: [
+          'You do if you play standing up. It lets you change sounds and start drum beats without taking your hands off the guitar. If you only practise on the couch, you can wait and add it later. It links by Bluetooth, so there is no cable to trip on, and it has its own battery.',
+          'The [foot controller](/shop/amps-effects/lava-music-studio-bluetooth-foot-controller/) works from up to 5m away, and controls effects and drums.',
+        ],
+      },
+      {
+        heading: 'Is the stand worth it?',
+        paragraphs: [
+          'Yes, if the amp will sit in one room. An amp on the floor fires at your ankles, so you turn it up too loud. Raise it, and you hear the real sound at a lower volume. This is kinder to your ears and to your neighbours. It also stops the floor from booming.',
+          'The [Lava Studio stand](/shop/music-audio/lava-music-studio-stand/) goes from 32 to 115cm high, so it suits sitting and standing.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Lava Music good for beginners?', a: 'Yes. A smart guitar amp has drums and many sounds to play with, which makes practice more fun. It costs more than a basic amp, so buy it if you plan to stick with guitar.' },
+      { q: 'Can a modelling amp guitar tone match a real tube amp?', a: 'In a recording, it is very hard to tell. In the room, some players still like the push of a big tube amp.' },
+      { q: 'Do you have the Lava Music amp in Australia, in stock?', a: 'Yes. We sell the Lava Studio amp Australia wide, with a local warranty. You can spread the cost with our [financing options](/financing/).' },
+      { q: 'Do you sell the Lava ME 4 guitar?', a: 'This page has the Studio range. For the Lava ME 4 or other models, [ask us](/contact/) and we will check.' },
+    ],
+  },
+
+  marantz: {
+    title: 'Marantz USB Condenser Microphone & Shotgun',
+    description: 'Shop a Marantz USB condenser microphone for podcasts and calls, a Pod Pack with boom arm, and the SG-9P short shotgun mic. AUD inc. GST.',
+    h1: 'Marantz USB Condenser Microphone and Shotgun Range',
+    intro: 'A Marantz USB condenser microphone plugs straight into your computer. We stock two of them for podcasts and calls, and a short shotgun mic for video.',
+    sections: [
+      {
+        heading: 'Which Marantz USB condenser microphone is best?',
+        paragraphs: [
+          'Choose the Pod Pack if your desk is small. It comes with a spring arm that holds the mic in front of you and swings away when you are done. Choose the Umpire if you want a mic that sits on the desk and can be moved to another room. Both plug in with one USB cable.',
+          'See the [Pod Pack 1](/shop/music-audio/marantz-pod-pack-1-usb-microphone-with-broadcast-stand-and-cable/) and the [Umpire](/shop/music-audio/marantz-umpire-desktop-usb-condenser-microphone/).',
+        ],
+      },
+      {
+        heading: 'How do you get a clean voice recording?',
+        paragraphs: [
+          'Get close. A hand’s width from your mouth is about right. Speak just past the mic and not straight into it, so that “p” and “b” sounds do not pop. Turn off fans, and pick a room with a carpet and curtains. A soft room does more for your sound than a dearer mic.',
+          'A boom arm microphone helps, because it stays at the right height and does not pick up as much typing from the desk.',
+        ],
+      },
+      {
+        heading: 'When is a shotgun microphone better?',
+        paragraphs: [
+          'Use one when the mic must stay out of the picture. It hears best in the direction that it points, so it picks up a speaker and less of the noise at the sides. It can go on a camera or on a pole above the scene. It is made for video, not for a desk.',
+          'The [Audio Scope SG-9P](/shop/music-audio/marantz-audio-scope-sg-9p-short-shotgun-mic/) is short and comes with a windscreen, a clip and a case.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a USB condenser microphone good for podcasts?', a: 'Yes, for one person in a quiet room. For two or more people, an audio interface with separate mics works better.' },
+      { q: 'Is the Pod Pack a full podcast microphone kit?', a: 'It has the mic, the arm and the cable. You only need headphones and free software. It is an easy podcast microphone with stand for a first show.' },
+      { q: 'Can I use a USB condenser microphone for gaming?', a: 'Yes. Place it close and keep the level low, as it can also hear your keyboard and your speakers.' },
+      { q: 'Will a USB microphone for podcasting work on a phone?', a: 'Not always. These are made for computers. [Ask us](/contact/) if you want to record on a phone, and see our [returns page](/returns/) too.' },
+    ],
+  },
+
+  metabones: {
+    title: 'Metabones Lens Adapters for Sony & Canon',
+    description: 'Shop Metabones lens adapters: Canon EF to Sony E with autofocus, Nikon F to Sony E, and ARRI PL to Canon RF. AUD inc. GST, Australian stock.',
+    h1: 'Metabones Lens Adapters',
+    intro: 'Metabones makes strong, well fitted adapters that let you keep the lenses you love when you change cameras. We stock three, for Canon, Nikon and PL glass.',
+    sections: [
+      {
+        heading: 'Which Metabones adapter do you need?',
+        paragraphs: [
+          'You need to know two names, the lens mount and the camera mount. The lens comes first. So a Canon lens on a Sony body is “EF to E”. Get one of them wrong and it will not fit at all. Next, ask if you need autofocus, as only the smart type can talk to the lens.',
+          'The [Metabones Canon EF to Sony E mount](/shop/video/metabones-canon-ef-ef-s-lens-to-sony-e-mount-t-smart-adapter-fifth-generation/) model supports autofocus and aperture control.',
+        ],
+      },
+      {
+        heading: 'What is the difference between a smart and a plain adapter?',
+        paragraphs: [
+          'A smart one has contacts and a small computer inside. It passes messages between the lens and the camera, so focus, aperture and lens data can work. A plain one is a precise metal tube. You focus and set the aperture by hand. That costs less, and it is fine for old manual lenses.',
+          'The [Metabones Nikon to Sony](/shop/video/metabones-nikon-f-lens-to-sony-e-mount-camera-t-adapter-iii-black/) adapter is the plain kind, and the [Metabones Smart Adapter](/shop/video/metabones-canon-ef-ef-s-lens-to-sony-e-mount-t-smart-adapter-fifth-generation/) is the other.',
+        ],
+      },
+      {
+        heading: 'Can you use cinema lenses on a Canon RF camera?',
+        paragraphs: [
+          'Yes, with a PL adapter. PL is the mount used on many film sets, so it opens up a huge range of rental lenses. These lenses are heavy, so the adapter must be stiff. Use lens support on rods as well, and do not let the camera mount carry all of the weight.',
+          'The [Metabones PL to RF](/shop/video/metabones-t-cine-adapter-s-mark-ii-for-arri-pl-lens-to-canon-rf-mount-camera/) adapter has shims to set the focus distance, and a foot that comes off.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a Metabones Speed Booster the same thing?', a: 'No. A Speed Booster has glass inside, which makes the view wider and brighter. The ones here have no glass, so they do not change the picture.' },
+      { q: 'Will autofocus be as fast as with a Sony lens?', a: 'Usually not. It works well with many Canon lenses, but some are slower. Test yours before a paid job.' },
+      { q: 'Is a cheap Canon EF to Sony E adapter good enough?', a: 'It can be for casual use. A loose fit can make one side of the photo soft, and that is where a Metabones adapter earns its price.' },
+      { q: 'Can I update my Metabones adapter?', a: 'Smart models can be updated by USB with the maker’s app. [Ask us](/contact/) if you are not sure that your lens is supported.' },
+    ],
+  },
+
+  motu: {
+    title: 'MOTU Interface Range: M2, M4 and M6',
+    description: 'Find the right MOTU interface: compare the M2, M4 and M6 USB audio interfaces by inputs, outputs and price. AUD inc. GST, Australian stock.',
+    h1: 'MOTU Interface Range: M2, M4 and M6',
+    intro: 'A MOTU interface gives you very clean sound for the money. The three M series models share the same quality, so you only need to choose how many inputs you want.',
+    sections: [
+      {
+        heading: 'Which MOTU interface should you choose?',
+        paragraphs: [
+          'Count what you will plug in at the same time. If you record one voice or one guitar, the M2 is enough. If you also own a synth or a drum machine, the M4 has two more line inputs, so you can leave it connected. If you record a band or a podcast, choose the M6 with four mic inputs.',
+          'Compare the [MOTU M2](/shop/music-audio/motu-m2-2-2-usb-audio-interface/), the [MOTU M4](/shop/music-audio/motu-m4-4x4-usb-audio-interface/) and the [MOTU M6](/shop/music-audio/motu-m6-6x4-usb-audio-interface/).',
+        ],
+      },
+      {
+        heading: 'What makes the M series sound good?',
+        paragraphs: [
+          'It uses a converter from ESS, a maker that is found in much dearer gear. The converter turns digital sound into the signal that feeds your speakers. A clean one has very little noise, so you can hear small changes in a mix. All three models have a range of 120 dB on the main outputs.',
+          'They also have a colour screen with real level meters. You can set your level at a glance and avoid a ruined take.',
+        ],
+      },
+      {
+        heading: 'Can you take one on the road?',
+        paragraphs: [
+          'Yes. The M2 and M4 run from the USB port, so you need no power pack. They are small and have metal cases. The M6 can also run from USB, and it comes with a power adapter for when a laptop cannot give enough. Pack a spare USB cable, as it is the part that fails most often.',
+          'The M6 has two headphone outputs, which is handy when you record another person away from home.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the MOTU M4 worth it over the M2?', a: 'Yes, if you need the extra line inputs or outputs, or the knob that blends your live sound with the computer. If not, the M2 sounds just as good.' },
+      { q: 'MOTU M2 vs Audient iD4: which is better?', a: 'The M2 has two mic inputs and a screen. The iD4 has one mic input. If you may record two mics, choose the M2.' },
+      { q: 'Does a MOTU interface work with a Mac and Windows?', a: 'Yes. Install the driver on Windows to get the lowest delay.' },
+      { q: 'Is this MOTU audio interface range genuine MOTU Australia stock?', a: 'Yes, with a local warranty. [Ask us](/contact/) if you need help to choose, or see our [shipping page](/shipping/).' },
+    ],
+  },
+
+  okko: {
+    title: 'OKKO ND Filter 77mm and UV Filter Range',
+    description: 'Shop the OKKO variable ND filter 77mm, plus Pro Lite Protect UV filters in 77mm and 82mm for everyday lens care. AUD inc. GST, Australian stock.',
+    h1: 'OKKO ND Filter 77mm and UV Protection Filters',
+    intro: 'OKKO makes simple, useful filters for everyday shooting. We stock a variable ND filter 77mm wide, and clear UV filters that guard the front of your lens.',
+    sections: [
+      {
+        heading: 'What does an ND filter 77mm wide do?',
+        paragraphs: [
+          'It works like sunglasses for your lens. It cuts the light and leaves the colours alone. You can then use a wide aperture on a bright day for a soft background, or a slow shutter to blur water and clouds. The 77mm part is the size of the screw thread, so it must match your lens.',
+          'The [OKKO Pro ND Variable](/shop/photography/okko-pro-nd-variable-77mm/) lets you turn a ring to make the picture darker or lighter. One filter does the job of several.',
+        ],
+      },
+      {
+        heading: 'Do you need a camera UV filter?',
+        paragraphs: [
+          'It is cheap insurance. On a modern camera it will not change your photos much, but it takes the sand, the salt spray and the knocks. It costs far less to replace a filter than a front element. Take it off if you shoot into the sun or at night, as any extra glass can add flare.',
+          'The Pro Lite Protect comes in [77mm](/shop/photography/okko-pro-lite-protect-uv-77mm/) and [82mm](/shop/photography/okko-pro-lite-protect-uv-82mm/). The thin frame helps to avoid dark corners.',
+        ],
+      },
+      {
+        heading: 'How do you find your filter size?',
+        paragraphs: [
+          'Look at the front of the lens or inside the lens cap. You will see a small circle with a line through it, and then a number. That number is the size in millimetres. It is not the focal length, so do not mix them up. If your lenses differ, buy for the largest and use step-up rings.',
+          'Many f/2.8 zooms take 77mm or 82mm. Check each lens, as a newer version can use a different size from the old one.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I leave an ND filter 77mm on all day?', a: 'You can outdoors in the sun. Take it off indoors, because it will force your camera to use a higher ISO.' },
+      { q: 'Can I use a UV and an ND filter together?', a: 'It is better not to. Two filters can cause dark corners and more flare. Use one at a time.' },
+      { q: 'What is the best camera lens protector filter?', a: 'One with good glass and a thin frame that fits your lens. UV filters for cameras and clear protectors do the same job here.' },
+      { q: 'How do I clean a camera lens UV filter?', a: 'Blow off the dust first, then wipe with a clean microfibre cloth. Need help with camera lenses and filters, or other ND filters for camera work? [Ask us](/contact/).' },
+    ],
+  },
+
+  'prompter-people': {
+    title: 'Prompter People Teleprompters for Stage',
+    description: 'Shop Prompter People teleprompters: the Ultralight and Prompter Pal for tablets, and a StagePro presidential pair for live events. AUD inc. GST.',
+    h1: 'Prompter People Teleprompter Range',
+    intro: 'Prompter People makes teleprompters for video makers and for the stage. We stock two that use your own tablet, and a professional pair for live speeches.',
+    sections: [
+      {
+        heading: 'Which Prompter People teleprompter suits you?',
+        paragraphs: [
+          'For video, choose one that holds your tablet. You read the words on a sheet of glass, and the camera films you through the same glass. The Ultralight is made to pack and carry. The Prompter Pal comes with a camera sled, and can use a phone as well. For a speech to a crowd, you need the stage type.',
+          'Compare the [Ultralight](/shop/streaming-podcasting/prompter-people-ultralight-ipad-android-teleprompter/) and the [Prompter Pal](/shop/streaming-podcasting/prompter-people-pal-pad-prompter-pal-teleprompter-with-tablet-cradle-10-x-10in-g/).',
+        ],
+      },
+      {
+        heading: 'How do you read without looking like it?',
+        paragraphs: [
+          'Stand further back. At two or three metres, no one can see your eyes move from side to side. Keep the lines short and the text large. Write the way that you speak, with short words, and read it out loud before you film. Then slow the scroll down until it follows you, and not the other way round.',
+          'The Prompter Pal is rated for a reading range of up to 10 feet, which is about 3 metres.',
+        ],
+      },
+      {
+        heading: 'What is a presidential teleprompter?',
+        paragraphs: [
+          'It is the pair of clear glass panels that you see beside a speaker at a big event. The speaker can read from the left or the right, so they seem to look at the whole crowd. The audience sees almost nothing. You need someone to run the scroll, and time to set the angles before the doors open.',
+          'The [StagePro Presidential Pair](/shop/streaming-podcasting/prompter-people-promper-people-stagepro-presidential-pair-17in-hb-monitors-and-1/) comes with two 17 inch monitors, software and a hard travel case.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Prompter People better than a small phone prompter?', a: 'A Desview teleprompter or a Padcaster Parrot teleprompter is smaller and costs less. A Prompter People teleprompter for tablets has bigger text, so you can stand further away.' },
+      { q: 'What if I only film with a phone?', a: 'Look at a light option such as a SmallRig multifunctional teleprompter or the Desview T12 teleprompter. They suit short clips.' },
+      { q: 'Do I need an app?', a: 'Yes, for the tablet models. There are free and paid ones. Choose one that can flip the text, as the glass shows it in reverse.' },
+      { q: 'Can I hire or pay over time?', a: 'We sell new units, and our [financing page](/financing/) shows the ways to pay. [Ask us](/contact/) about the stage system before an event, so that we can plan delivery.' },
+    ],
+  },
+
+  qsc: {
+    title: 'QSC Power Amplifier Range: GX and GXD',
+    description: 'Compare each QSC power amplifier we stock: the GX5, and the lighter GXD4 and GXD8 with built-in DSP. AUD inc. GST, Australian stock.',
+    h1: 'QSC Power Amplifier Range: GX5, GXD4 and GXD8',
+    intro: 'A QSC power amplifier drives passive speakers in clubs, halls and mobile rigs. We stock three, and they differ in power, weight and how much they can do.',
+    sections: [
+      {
+        heading: 'Which QSC power amplifier do you need?',
+        paragraphs: [
+          'Look at the program power on your speakers. The amp should give about that much at the same ohm rating. If you already own a crossover or a mixer with good EQ, the GX5 is simple and costs less. If you want the amp to protect and tune the speakers as well, choose a GXD model.',
+          'Compare the [QSC GX5](/shop/amps-effects/qsc-gx5-gx-series-power-amplifier/), the [GXD4](/shop/amps-effects/qsc-gxd4-gxd-series-power-amplifier/) and the [GXD8](/shop/amps-effects/qsc-gxd8-gxd-series-power-amplifier/). The GXD8 is the most powerful of the two GXD models.',
+        ],
+      },
+      {
+        heading: 'What does DSP in an amplifier do?',
+        paragraphs: [
+          'It shapes the sound before it gets to your speakers. You can split the bass from the highs, adjust the tone, add a delay and set a limit on the power. That limit is the best part, because it can save a speaker when a guest DJ turns it all up. You set it on the front panel.',
+          'The GXD models are also much lighter for their power, thanks to a switching power supply and a Class D design.',
+        ],
+      },
+      {
+        heading: 'How do you stop an amp from getting too hot?',
+        paragraphs: [
+          'Give it air. A fan pulls cool air through the case, so never block the vents or lay a cloth on top. In a rack, leave a gap if you can and clean the dust out a few times a year. Also check the ohm load. Too many speakers on one channel will make any amp run hot.',
+          'For a DJ amp rack, put the heavy amp at the bottom, and support it at the back as well as the front.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Can I use a QSC power amplifier with powered speakers?', a: 'No. Powered speakers have an amp inside. This type is only for passive speakers.' },
+      { q: 'Is a QSC amplifier good for a home hi-fi?', a: 'It will work, but the fan makes noise. A PA amplifier is made for a venue and not for a quiet lounge room.' },
+      { q: 'What size PA system power amplifier do I need?', a: 'It depends on your speakers and the room. [Send us](/contact/) the speaker model and we will match a QSC amp to it.' },
+      { q: 'Is this genuine QSC Australia stock?', a: 'Yes, it is genuine Australian stock with a local warranty. See our [financing options](/financing/) if you want to spread the cost.' },
+    ],
+  },
+
+  rico: {
+    title: 'Rico Alto Saxophone Reeds: 1.5, 2.5 and 3',
+    description: 'Shop Rico alto saxophone reeds by D’Addario in strength 1.5, 2.5 and 3.0, in packs of 3. An easy choice for students. AUD inc. GST.',
+    h1: 'Rico Alto Saxophone Reeds by D’Addario',
+    intro: 'Rico alto saxophone reeds are the ones many of us learned on. They are easy to blow and come in packs of three, in strength 1.5, 2.5 and 3.0.',
+    sections: [
+      {
+        heading: 'Which Rico alto saxophone reeds should a beginner buy?',
+        paragraphs: [
+          'Start with 1.5. It is soft, so a new player can get a note without blowing hard. After a few months the sound may turn thin or buzzy, and that is the sign to move up. Go up by half a step at a time. Most school players are happy on 2 or 2.5 for a long while.',
+          'We have [strength 1.5](/shop/brass-woodwind/rico-alto-saxophone-reeds-pack-of-3-strength-1-5/), [strength 2.5](/shop/brass-woodwind/rico-alto-saxophone-reeds-pack-of-3-strength-2-5/) and [strength 3.0](/shop/brass-woodwind/rico-alto-saxophone-reeds-pack-of-3-strength-3-0/).',
+        ],
+      },
+      {
+        heading: 'How do you put a reed on?',
+        paragraphs: [
+          'Wet it in your mouth for a minute first. Lay the flat side on the mouthpiece, and line the tip up with the edge. Hold it there with your thumb while you slide the ligature down. Tighten the screws until the reed is firm, but no more than that. Never touch the thin tip, as it chips very easily.',
+          'If you need a saxophone mouthpiece with reed and ligature as a set, ask us, as these packs have the reeds only.',
+        ],
+      },
+      {
+        heading: 'How do you make reeds last longer?',
+        paragraphs: [
+          'Use all three in turn, and not one until it dies. Wipe each reed when you finish, and keep it in a flat case so that it does not warp. Do not leave it on the mouthpiece overnight. Even with good care, a reed will get tired in a few weeks, so always keep a new one in the case.',
+          'Throw a reed away if it has a chip, a crack or a dark spot. No reed is worth a bad lesson.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Rico reeds vs Vandoren: what is the difference?', a: 'Rico reeds are easy to blow and suit students. Vandoren reeds often feel a little harder for the same number. See our [Vandoren page](/brands/vandoren/) to compare.' },
+      { q: 'Is Rico the same as D’Addario?', a: 'Yes. Rico is made by D’Addario, so you may see both names on the box.' },
+      { q: 'Do alto saxophone reeds fit a tenor?', a: 'No. Reeds for a saxophone come in different sizes for soprano, alto, tenor and baritone. These are reeds for alto saxophone only.' },
+      { q: 'Are these good saxophone reeds for school band?', a: 'Yes. They are made with beginners and teachers in mind. Buy reeds, alto saxophone size, in the strength that the teacher asks for, and check our [returns page](/returns/) first.' },
+    ],
+  },
+
+  samson: {
+    title: 'Samson Drum Microphone Kit & USB Mic Range',
+    description: 'Shop a Samson drum microphone kit in 5 or 7 pieces, plus the G-Track Pro USB microphone with a built-in interface. AUD inc. GST, Australian stock.',
+    h1: 'Samson Drum Microphone Kit and USB Microphone Range',
+    intro: 'A Samson drum microphone kit gives you everything to mic up a set in one box. We stock two sizes, and a USB mic for voice and guitar at home.',
+    sections: [
+      {
+        heading: 'Which Samson drum microphone kit do you need?',
+        paragraphs: [
+          'Count your drums. The 5 piece has one mic for the kick and four for the snare and toms. That is enough for a small stage, where the cymbals are loud already. The 7 piece adds two pencil mics that go above the kit. Choose that one if you plan to record, because the cymbals need it.',
+          'Compare the [DK705 5 piece](/shop/music-audio/samson-dk705-5pc-drum-mic-pack/) and the [DK707 7 piece](/shop/music-audio/samson-dk707-7pc-drum-mic-pack/).',
+        ],
+      },
+      {
+        heading: 'Where do you place drum mics?',
+        paragraphs: [
+          'Begin with the kick drum mic just inside the hole in the front head. Point each clip-on mic at the middle of its drum, a few centimetres above the rim. Put the two overhead mics at the same distance from the snare. Then listen, and move one mic at a time. Small moves make a big change.',
+          'You need one input for each mic. Count the channels on your mixer or interface before you choose a drum mic set.',
+        ],
+      },
+      {
+        heading: 'What is the G-Track Pro for?',
+        paragraphs: [
+          'It is a USB mic for one person who makes music or a show. You can plug a guitar, a bass or a keyboard into it, and record your voice at the same time on its own track. That saves you from buying an interface. It is also good for streams, because you can hear yourself with no delay.',
+          'The [Samson G-Track Pro](/shop/music-audio/samson-g-track-pro-professional-usb-microphone-w-audio-interface/) comes with a stand and a USB lead.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a cheap drum microphone kit good enough to record with?', a: 'Yes, for demos and for learning. New heads and a good tune matter more than the price of the drum microphones.' },
+      { q: 'Do overhead mics need phantom power?', a: 'Yes. The pencil mics in the 7 piece are condensers, so your mixer must supply 48V.' },
+      { q: 'Can I use the bass drum microphone on a bass amp?', a: 'Yes. A mic made for low, loud sounds also suits a bass cabinet.' },
+      { q: 'Which Samson mic is best for a podcast?', a: 'The G-Track Pro. [Ask us](/contact/) if you have more than one speaker, and see [delivery times](/shipping/) if you need it by a date.' },
+    ],
+  },
+
+  'sound-devices': {
+    title: 'Sound Devices MixPre Recorders: 3, 6 and 10',
+    description: 'Compare Sound Devices MixPre II recorders: the MixPre-3, MixPre-6 and MixPre-10, all with 32-bit float. AUD inc. GST, Australian stock.',
+    h1: 'Sound Devices MixPre Field Recorders',
+    intro: 'The Sound Devices MixPre II series is a favourite on film sets and in the wild. All three record in 32-bit float, so the main choice is how many mics you use.',
+    sections: [
+      {
+        heading: 'Which Sound Devices MixPre should you buy?',
+        paragraphs: [
+          'Count your microphones, then add one. The MixPre-3 II has three mic inputs, and suits a solo shooter or a nature recordist. The MixPre-6 II has four, and is the usual choice for interviews and short films. The Sound Devices MixPre-10 II has eight, and adds timecode, so it can run a full drama shoot.',
+          'Compare the [MixPre-3 II](/shop/music-audio/sound-devices-mixpre-3-ii-audio-recorder/), [MixPre-6 II](/shop/music-audio/sound-devices-mixpre-6-ii-audio-recorder/) and [MixPre-10 II](/shop/music-audio/sound-devices-mixpre-10-ii-recorder/).',
+        ],
+      },
+      {
+        heading: 'What is 32-bit float, and why does it help?',
+        paragraphs: [
+          'It is a way to record very quiet and very loud sounds in the same file. If someone shouts, you can turn it down later and it will still be clean. With older recorders, that take would be ruined. You still need a good mic in the right place, but you can stop worrying about the level.',
+          'With Sound Devices 32-bit float recording, you can set the gain once and watch the scene and not the meters.',
+        ],
+      },
+      {
+        heading: 'How do you power one in the field?',
+        paragraphs: [
+          'Plan it before the shoot. These recorders use more power than a small handheld one, mostly when they feed phantom power to mics. There are sleds for AA and for larger camera batteries. For a long day, many people use a USB-C power bank or a battery in the sound bag.',
+          'Take twice as much as you think you need, and change batteries at lunch and not in the middle of a scene.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is the Sound Devices MixPre-3 II still available?', a: 'Yes. Production was paused for a time because of a parts shortage, but it is on sale again. [Ask us](/contact/) for a delivery date before you plan a job around it.' },
+      { q: 'Can a Sound Devices MixPre work as an audio interface?', a: 'Yes. Plug it into a computer by USB and you can record or stream with the same preamps.' },
+      { q: 'Is the Sound Devices MixPre-6 a mixer as well?', a: 'Yes. It records each mic on its own track and makes a stereo mix at the same time, like a small Sound Devices mixer.' },
+      { q: 'Do you sell genuine Sound Devices Australia stock?', a: 'Yes, with a local warranty. Each Sound Devices field recorder can also be paid off. See our [financing options](/financing/).' },
+    ],
+  },
+
+  tannoy: {
+    title: 'Tannoy Gold Studio Monitors: 5, 7 and 8',
+    description: 'Compare Tannoy Gold studio monitors: the 5 inch Gold 5, 6.5 inch Gold 7 and 8 inch Gold 8, each sold singly. AUD inc. GST, Australian stock.',
+    h1: 'Tannoy Gold Studio Monitors',
+    intro: 'Tannoy has made speakers in Britain since the 1920s, and its name is still known around the world. We stock the Gold series of powered studio monitors.',
+    sections: [
+      {
+        heading: 'Which Tannoy Gold monitor fits your room?',
+        paragraphs: [
+          'Match the speaker to the space. The Gold 5 suits a bedroom or a desk against the wall. The Gold 7 is the best all-rounder for a small studio. The Gold 8 goes lower and louder, but it needs a larger room. A big speaker in a small room makes the bass boom, and that will spoil your mixes.',
+          'Compare the [Gold 5](/shop/music-audio/tannoy-gold-5-5in-nearfield-studio-monitor-single/), the [Tannoy Gold 7](/shop/music-audio/tannoy-gold-7-6-5in-nearfield-studio-monitor-single/) and the [Gold 8](/shop/music-audio/tannoy-gold-8-8in-nearfield-studio-monitor-single/).',
+        ],
+      },
+      {
+        heading: 'What is Dual Concentric?',
+        paragraphs: [
+          'It means that the tweeter sits in the middle of the woofer. All of the sound comes from one point, as it would from a real voice. Most speakers have two drivers, one above the other, and the sound can change as you move. With this design, you can lean or shift your chair and still hear the same balance.',
+          'It is the idea that Tannoy is best known for, and it is used in all three Gold models.',
+        ],
+      },
+      {
+        heading: 'How do you set up near field studio monitors?',
+        paragraphs: [
+          'Make a triangle. The two speakers and your head should be the same distance apart. Turn the speakers in so that they point at your ears, and raise the tweeters to ear height. Keep them off the wall if you can. Put foam or stands under them, so that the desk does not shake and blur the bass.',
+          'Then play music that you know very well. You will soon learn how the new speakers tell you the truth.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Tannoy a good speaker brand?', a: 'Yes. It has a long history in studios and homes. When people ask “is Tannoy a good speaker?”, we say to test it with your own music.' },
+      { q: 'Do I need one or two?', a: 'You need two for stereo. Each Tannoy speaker here is sold singly, so add two to your cart.' },
+      { q: 'Are these good studio monitors for hi-fi use?', a: 'They can be. They are honest and not sweet, so a poor recording will sound poor.' },
+      { q: 'Do I need an amp?', a: 'No. Unlike many Tannoy loudspeakers for the home, the Gold series has amps built in. [Ask us](/contact/) about cables, or see our [shipping page](/shipping/).' },
+    ],
+  },
+
+  'traveler-guitar': {
+    title: 'Traveler Guitar: Ultra-Light and Pro-Series',
+    description: 'Shop Traveler Guitar: the Ultra-Light acoustic in mahogany or maple, and the Pro-Series. Full scale, made for flights. AUD inc. GST.',
+    h1: 'Traveler Guitar Ultra-Light and Pro-Series',
+    intro: 'A Traveler Guitar has no headstock. The tuners sit inside the body, so you get a normal playing length in a guitar that is short enough for a plane.',
+    sections: [
+      {
+        heading: 'Which Traveler Guitar should you choose?',
+        paragraphs: [
+          'Choose the Ultra-Light if size is what matters most. It is the smallest and lightest one here, and it plays like an acoustic. Choose the Pro-Series if you want two guitars in one. It has an acoustic type pickup and an electric one, so you can go from a soft strum to a rock lead.',
+          'The Ultra-Light comes in [mahogany](/shop/guitars-basses/traveler-guitar-ultra-light-acoustic-guitar-mahogany/) and [maple](/shop/guitars-basses/traveler-guitar-ultra-light-acoustic-guitar-maple/). The other is the [Pro-Series](/shop/guitars-basses/traveler-guitar-pro-series-antique-brown/).',
+        ],
+      },
+      {
+        heading: 'Is it loud without an amp?',
+        paragraphs: [
+          'No, and you should know this before you buy. The body is solid and thin, so it makes only a quiet sound on its own. That is great in a hotel room. To hear it well, plug it into an amp, a headphone amp or an interface. For a singalong, buy a small acoustic guitar with a hollow body.',
+          'Each one has a normal guitar socket, so any standard lead will work.',
+        ],
+      },
+      {
+        heading: 'Can you take a travel guitar on a plane?',
+        paragraphs: [
+          'Most of the time, yes. The Ultra-Light and its bag can fit in an overhead locker, and the lap rest comes off to make it smaller. Rules are different for each airline, and a full flight can change things. Check the cabin bag size, get on early if you can, and carry it as your one main bag.',
+          'Loosen the strings a little before you fly, and keep the guitar out of a hot car when you land.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does a Traveler Guitar feel like a real guitar?', a: 'Yes. The string length is the same as on a full size guitar, so your fingers land in the right place. Only the body is small.' },
+      { q: 'Is it an acoustic electric travel guitar?', a: 'Yes. The Traveler Guitar Ultra-Light acoustic guitar has a piezo pickup for an acoustic tone. For a travel guitar electric players will like, see the Pro-Series.' },
+      { q: 'Is a headless travel guitar hard to tune?', a: 'No. It uses normal tuners, but they are in the body. It takes a day to get used to reaching for them there.' },
+      { q: 'Is it spelled Traveler or Traveller Guitar?', a: 'The brand uses one “l”. Many people in Australia search for “traveller guitar”, and it is the same thing. [Ask us](/contact/) if you want help, or see our [returns page](/returns/).' },
+    ],
+  },
+
+  turbosound: {
+    title: 'Turbosound iNSPIRE Column Speakers',
+    description: 'Compare Turbosound iNSPIRE column speakers: the compact iP300, the iP1000 V2 and the iP2000 V2 with 12 inch sub. AUD inc. GST.',
+    h1: 'Turbosound iNSPIRE Column Speakers',
+    intro: 'Turbosound iNSPIRE speakers are slim columns that look neat and set up fast. They suit duos, weddings, cafes and talks where a big black box would look wrong.',
+    sections: [
+      {
+        heading: 'Which Turbosound column suits your event?',
+        paragraphs: [
+          'Think about the crowd and the bass. The iP300 is for voice, quiet music and small rooms. The iP1000 V2 adds a proper bass unit, so it works for a duo or a party at home. The iP2000 V2 has a bigger 12 inch sub, and is the one to choose if people will dance.',
+          'Compare the [Turbosound iP300](/shop/dj-live-sound/turbosound-inspire-ip300-column-speaker/), the [iP1000 V2](/shop/dj-live-sound/turbosound-inspire-ip1000-v2-1000-watt-powered-column-loudspeaker/) and the [iP2000 V2](/shop/dj-live-sound/turbosound-inspire-ip2000-v2-1000-watt-powered-column-loudspeaker-w-12in-sub/).',
+        ],
+      },
+      {
+        heading: 'Why choose a column speaker?',
+        paragraphs: [
+          'It spreads the sound wide and keeps it even. People at the front do not get blasted, and people at the back can still hear the words. It is also less likely to squeal when it stands just behind a singer. And it takes up very little floor, which helps in a cafe or a church.',
+          'It is quick too. The column stands on its bass unit, so there are no tripods to trip over.',
+        ],
+      },
+      {
+        heading: 'Do you need one column or two?',
+        paragraphs: [
+          'One is fine for a solo act, a speech or a small room. Put it a little behind you and to one side, so that you can hear it as well. Use two for a wide room, for stereo music or for a bigger crowd. Two also gives you a spare, so the show can go on if one stops.',
+          'A portable column PA system like this is easy to add to. Start with one, then buy the second when your gigs get bigger.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Are Turbosound speakers any good?', a: 'Yes. Turbosound is a British name with a long history in concert sound. The iNSPIRE range brings that to small gigs.' },
+      { q: 'Does the iP300 have a mixer?', a: 'Yes. It has a small digital mixer with reverb, and you can control it from an iPhone or iPad. It also plays music by Bluetooth.' },
+      { q: 'Is the Turbosound iP2000 V2 louder than the Turbosound iP1000 V2?', a: 'Both are rated at 1000W. The iP2000 V2 has the larger 12 inch sub, so you will feel more bass.' },
+      { q: 'Can I use a Turbosound column outside?', a: 'Yes, on a dry day. Sound gets lost in the open, so choose a larger model. [Ask us](/contact/) about your event, or see our [financing options](/financing/).' },
+    ],
+  },
+
+  wandrd: {
+    title: 'Wandrd ROGUE Sling 9L Camera Bags',
+    description: 'Shop the Wandrd ROGUE Sling 9L V2 camera bag in Wasatch Green, Sedona Orange or Yuma Tan. Room for a full-frame kit. AUD inc. GST.',
+    h1: 'Wandrd ROGUE Sling Camera Bags',
+    intro: 'Wandrd makes camera bags that do not look like camera bags. We stock the ROGUE Sling 9L, the largest of its slings, in three earthy colours.',
+    sections: [
+      {
+        heading: 'What fits in the Wandrd ROGUE Sling 9L?',
+        paragraphs: [
+          'It holds a full-frame mirrorless camera with three or four medium lenses. You can also swap the lenses for a medium drone, its controller and a small camera. It can take a laptop of up to 16 inches in a separate case. Pack it once at home before a trip, as a full sling gets heavy on one shoulder.',
+          'The inside is the same in [Wasatch Green](/shop/cases-bags/wandrd-rogue-sling-9l-wasatch-green-v2/), [Sedona Orange](/shop/cases-bags/wandrd-rogue-sling-9l-sedona-orange-v2/) and [Yuma Tan](/shop/cases-bags/wandrd-rogue-sling-9l-yuma-tan-v2/).',
+        ],
+      },
+      {
+        heading: 'Is a sling better than a backpack?',
+        paragraphs: [
+          'It is faster. You swing it to the front, open the top and take the shot, without putting the bag on the ground. That is why a camera bag sling suits streets, markets and weddings. A backpack is better for long walks and heavy lenses, because it puts the weight on both shoulders and your hips.',
+          'Many people own one of each. They use the sling for a day out, and the backpack for a long trip.',
+        ],
+      },
+      {
+        heading: 'How do you wear a sling in comfort?',
+        paragraphs: [
+          'Keep it high and tight on your back, and not down at your hip. Put the heaviest lens close to your body. Change shoulders every hour or so. Take out what you do not need, as most people use only two lenses in a day. If you will walk a lot, test it at home with everything inside.',
+          'Good sling bag photography habits are simple. Close the zip each time, and keep the bag in front of you in a crowd.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Wandrd ROGUE Sling 6L vs 9L: which size?', a: 'The 6L suits one camera and one or two small lenses. The 9L is for a bigger kit or a laptop. If you are in between, think about the weight that you want to carry.' },
+      { q: 'Is a Wandrd camera bag waterproof?', a: 'It can handle a light shower. In heavy rain, use a cover or keep it under your jacket.' },
+      { q: 'Can I take it on a plane?', a: 'It is small enough to count as a personal item on many airlines. Check the rules for yours first.' },
+      { q: 'Is this genuine Wandrd Australia stock?', a: 'Yes, with a local warranty. If the colour is not what you hoped for, see our [returns policy](/returns/) or [ask us](/contact/) for more photos.' },
+    ],
+  },
+
+  xlite: {
+    title: 'Xlite Photography Reflector and C Stands',
+    description: 'Shop the Xlite 5 in 1 photography reflector, 1.5 x 2m, and Xlite turtle base C stands with or without arm. AUD inc. GST, Australian stock.',
+    h1: 'Xlite Photography Reflector and C Stands',
+    intro: 'Xlite makes studio gear that does its job without a big price. We stock a large 5 in 1 photography reflector, and two strong C stands to hold your lights.',
+    sections: [
+      {
+        heading: 'Which side of a photography reflector do you use?',
+        paragraphs: [
+          'White is the safe choice. It fills in shadows with soft light and keeps skin looking real. Silver is brighter and cooler, so use it on a dull day. Gold adds a warm, late afternoon look, but a little goes a long way. Black takes light away, which adds shape to a face. The clear centre softens hard sun.',
+          'The [Xlite 5 in 1 set](/shop/lighting-studio/xlite-1-5m-x-2m-5-in-1-reflector-set/) is 1.5 x 2m, so it is big enough for a full person. For 5 in 1 reflector photography outside, the white side is the one you will use most.',
+        ],
+      },
+      {
+        heading: 'What is a turtle base C stand?',
+        paragraphs: [
+          'It is a stand with legs that come off the pole. The base goes flat, so it packs into a car with ease. You can also use the base by itself to hold a light very close to the floor. The legs sit at different heights, so you can push a few stands close together on a busy set.',
+          'The [stand on its own](/shop/lighting-studio/xlite-turtle-base-c-stand-silver-only/) is a heavy duty light stand, and is fine for most lights. The [one with an arm](/shop/lighting-studio/xlite-turtle-base-c-stand-silver-with-arm-and-2-grip-heads/) has two grip heads, and can hold a flag or a reflector.',
+        ],
+      },
+      {
+        heading: 'How do you use a C-stand safely?',
+        paragraphs: [
+          'Put the tallest leg under the load, and lay a sandbag on it. Turn the arm so that the weight tightens the knob and does not loosen it. Keep the end of the arm above head height, or put a tennis ball on it. Outside, a big reflector acts like a sail, so always have someone hold it.',
+          'Buy the sandbags at the same time. C stands are strong, but any stand can tip if the top is heavy.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'What size photography reflector do I need for portraits?', a: 'About 80cm is fine for a face. For a full body or two people, you want one that is 1.5m or more, like this one.' },
+      { q: 'Can one person use a big reflector?', a: 'Yes, with a C stand and a grip head to hold it. In wind, ask a friend to help.' },
+      { q: 'Are light reflectors better than a flash?', a: 'They are easier to use, because you can see the effect before you shoot. A flash gives you more power and works at night.' },
+      { q: 'Are Xlite C stands heavy to ship?', a: 'Yes, they are steel. See our [shipping page](/shipping/) for costs, or [ask us](/contact/) about a few stands at once.' },
+    ],
+  },
+
+  'xo-professional-brass': {
+    title: 'XO Trumpet for Sale: Professional Bb Models',
+    description: 'Looking for a professional trumpet for sale? Compare the XO 1600I in lacquer or silver, and the XO 1602SS-S4. AUD inc. GST, Australian stock.',
+    h1: 'XO Professional Bb Trumpet for Sale',
+    intro: 'Each XO trumpet for sale here is a professional Bb model. Two are made for lead players, and one is made to do a bit of everything.',
+    sections: [
+      {
+        heading: 'Which XO trumpet for sale suits your playing?',
+        paragraphs: [
+          'Think about the seat you sit in. The 1600I was made with lead player Roger Ingram. It has a smaller bore, which helps with high notes and a bright, focused sound. The 1602 has a slightly larger bore and a more open feel. It is the better choice if you play jazz one night and in an orchestra the next.',
+          'See the [1600IL in lacquer](/shop/brass-woodwind/xo-1600il-professional-bb-trumpet-lacquer/), the [1600ISS in silver](/shop/brass-woodwind/xo-1600iss-professional-bb-trumpet-silver-plate/) and the [1602SS-S4](/shop/brass-woodwind/xo-1602ss-s4-professional-bb-trumpet-silver-plate/).',
+        ],
+      },
+      {
+        heading: 'Is silver plate or lacquer better?',
+        paragraphs: [
+          'Most of it comes down to looks and feel. Many players say that silver sounds a bit brighter and that lacquer sounds a bit warmer, but the difference is small. Silver turns dark and needs a polish. Lacquer needs less care, but it can wear off where your hands sit. Pick the one that you will enjoy picking up.',
+          'The two 1600I models have the same bell, bore and leadpipe. Only the finish is different.',
+        ],
+      },
+      {
+        heading: 'Are you ready for a professional trumpet?',
+        paragraphs: [
+          'You are if your own horn is holding you back. Signs are notes that will not lock in, or a sound that breaks up when you play loud. A pro horn will not fix a weak lip or poor breathing. Ask your teacher to listen first. If you started this year, a good student model is a wiser buy.',
+          'Use the mouthpiece that you know when you try a new horn. That way you test the trumpet and not two things at once.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Why is the trumpet price so much higher than for a student model?', a: 'You pay for better metal, closer hand work and valves that seal well. It also holds its value better.' },
+      { q: 'Do you have another brass trumpet for sale for beginners?', a: 'Yes. We have trumpets for sale from other makers too. [Tell us](/contact/) your level and your budget.' },
+      { q: 'Do you sell an XO flugelhorn or a piccolo model?', a: 'We list these three Bb models now. In a search for piccolo trumpet trumpets, you need a different horn, so ask us to check with the supplier.' },
+      { q: 'Can I buy a trumpet in Australia and pay it off?', a: 'Yes. See our [financing options](/financing/). Each XO trumpet Australia order is genuine local stock with a warranty.' },
+    ],
+  },
+
+  afidus: {
+    title: 'Afidus Time Lapse Camera for Construction',
+    description: 'Shop an Afidus time lapse camera for construction and long projects: the Full HD ATL-230 and the 4K ATL-800i. AUD inc. GST, Australian stock.',
+    h1: 'Afidus Time Lapse Camera for Construction and Long Projects',
+    intro: 'An Afidus time lapse camera for construction can stay on a pole for weeks and make the video by itself. We stock two, one in Full HD and one in 4K.',
+    sections: [
+      {
+        heading: 'Which Afidus time lapse camera for construction is best?',
+        paragraphs: [
+          'Choose the ATL-230 if you want a tough, simple camera for a site. It has a zoom lens, so you can frame the job from where the pole is. Choose the ATL-800i if the video is for a client or a big screen. It records in 4K, has optical zoom, and can also film normal video with sound.',
+          'Compare the [ATL-230 Full HD](/shop/radio-security/afidus-atl-230-full-hd-time-lapse-camera/) and the [ATL-800i 4K](/shop/radio-security/afidus-atl-800i-4k-time-lapse-camera/).',
+        ],
+      },
+      {
+        heading: 'How often should it take a photo?',
+        paragraphs: [
+          'Work back from the video you want. One second of video uses about 30 photos. For a house build over six months, one photo every ten or fifteen minutes in work hours is plenty. For a slab pour in one day, try one every ten seconds. Too many photos only fill the card and run down the battery.',
+          'Set it to sleep at night. Dark frames make the final video flash, and they waste power.',
+        ],
+      },
+      {
+        heading: 'Where should you mount it?',
+        paragraphs: [
+          'Go high, and go where nothing will be built in front of it. A corner of the site, looking across it, works well. Keep the sun behind the camera for most of the day. Use a strong bracket, as a small shift in the wind will show in the video. Lock it, and put up a sign about filming.',
+          'Ask for permission first. Think about workers and neighbours who may be in the picture, and follow your privacy rules.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is a normal camera a good time lapse camera for construction?', a: 'It can work for a day. For weeks, you need something that saves power, keeps out the rain and makes the video for you.' },
+      { q: 'How does Afidus compare with a Brinno time lapse camera?', a: 'Brinno is simple and often costs less. Afidus adds a zoom lens, and the 800i adds 4K and Wi-Fi. See our [Brinno page](/brands/brinno/) too.' },
+      { q: 'Is it an outdoor time lapse camera?', a: 'Both are made for long jobs outside. Check the cover and the seals when you set it up. For a construction time lapse camera 4K clients will like, choose the 800i.' },
+      { q: 'Do you have this time lapse camera Australia wide?', a: 'Yes, we ship to all states. [Ask us](/contact/) about cards, power and mounts for a construction time lapse camera.' },
+    ],
+  },
+
+  ampete: {
+    title: 'Ampete Amp Switcher and FX Loop Systems',
+    description: 'Shop the Ampete amp switcher range: the 88S-STUDIO-2 for eight amps and eight cabinets, and the 8FX loop switcher. AUD inc. GST, made in Germany.',
+    h1: 'Ampete Amp Switcher and FX Loop Range',
+    intro: 'An Ampete amp switcher lets you jump between many amps and cabinets at the push of a button. They are made in Germany for studios, shops and serious collectors.',
+    sections: [
+      {
+        heading: 'What does an Ampete amp switcher do?',
+        paragraphs: [
+          'It connects any amp to any cabinet without moving a cable. You press a lit button for the amp, and another for the cabinet, and you can play. In a studio this saves hours, and it lets you compare two sounds while you still remember the first. It also looks after your amps as it switches.',
+          'The [88S-STUDIO-2](/shop/amps-effects/ampete-88s-studio-2-8x8-amp-cabinet-switcher/) handles eight amps and eight cabinets, and adds a loop for an attenuator.',
+        ],
+      },
+      {
+        heading: 'Why not just swap the cables by hand?',
+        paragraphs: [
+          'You can, but one mistake can be costly. A tube amp must always have a speaker or a load connected while it is on. If you pull the wrong plug, you may damage it. A proper guitar amp head switcher has safety functions to stop this. It also saves wear on the sockets of old amps.',
+          'If you own only two amps, a smaller and cheaper box may do. This one is for a wall of them.',
+        ],
+      },
+      {
+        heading: 'What is the 8FX for?',
+        paragraphs: [
+          'It adds effects loops to the 88S system. Many amps have a loop on the back, where delay and reverb sound best. With eight amps, you would need to move your pedals each time. The 8FX sends the same effects to the loop of the amp that you choose, so your pedals stay where they are.',
+          'The [Ampete 8FX](/shop/amps-effects/ampete-8fx-effects-loop-switching/) takes one rack space, and is made to work with the Ampete 88S range.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does an Ampete amp switcher change the tone?', a: 'It is built so that you should not hear it. Use short, good speaker cables, and keep guitar leads away from power cables.' },
+      { q: 'Can I add a guitar amp attenuator?', a: 'Yes. The 88S-STUDIO-2 has a loop for one, so a single attenuator can work with all of your amps.' },
+      { q: 'What is the difference between the 88S and the Ampete 444?', a: 'The 444 is for up to four amps and has effects loops built in. The 88S is for eight, and you add the 8FX if you need loops.' },
+      { q: 'Is the remote included with this Ampete switcher?', a: 'No, the 88R remote is an extra. [Ask us](/contact/) to quote the full system, or look at our [financing options](/financing/).' },
+    ],
+  },
 };
